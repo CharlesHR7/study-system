@@ -1,6 +1,12 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES, ALL_ANAC_LICENCES } from '@/lib/stripe';
+import {
+  classifyRefund,
+  revokedEntitlementUpdate,
+  shouldRevokeEntitlement,
+  shouldRevokeStandaloneLogbook,
+} from '@/lib/refundPolicy';
 
 // Alvos de concessão de um produto de checkout: o pacote AME libera as 5
 // licenças; o pacote A&P (FAA One, 30/nov/2026) libera as 3 provas; o
@@ -312,8 +318,16 @@ export async function POST(req: NextRequest) {
   }
 
   if (event.type === 'charge.refunded') {
-    // Reembolso (WS2): marca a compra como "refunded", casando pela
-    // charge ou pelo payment_intent gravados no checkout. Defensivo.
+    // Reembolso (WS2 + Missão 4 · F4): casa a compra pela charge ou
+    // pelo payment_intent gravados no checkout e marca 'refunded'
+    // (o registo financeiro NUNCA é apagado). Reembolso TOTAL também
+    // REVOGA os entitlements nascidos dessa compra; reembolso PARCIAL
+    // não revoga nada (só regista) — a decisão pura vive em
+    // lib/refundPolicy.ts e é testada por scripts/test-refund-policy.mjs.
+    // Idempotente: reprocessar o mesmo evento é no-op (a revogação só
+    // casa linhas ainda premium com a assinatura da compra, e a marca
+    // 'refunded' só é gravada uma vez). Defensivo como os outros
+    // ramos: tabela ausente não quebra o webhook.
     // NOTA: o endpoint do webhook no dashboard do Stripe precisa ter o
     // evento charge.refunded habilitado pra este ramo disparar.
     const charge: any = event.data.object;
@@ -324,10 +338,97 @@ export async function POST(req: NextRequest) {
         or.push({ stripePaymentIntentId: charge.payment_intent });
       }
       if (or.length > 0) {
-        await prisma.purchase.updateMany({
-          where: { OR: or },
-          data: { status: 'refunded' },
+        const kind = classifyRefund({
+          amount: charge?.amount,
+          amountRefunded: charge?.amount_refunded,
+          refundedFlag: charge?.refunded,
         });
+        const purchases = await prisma.purchase.findMany({ where: { OR: or } });
+        for (const purchase of purchases) {
+          if (purchase.status !== 'refunded') {
+            await prisma.purchase.update({
+              where: { id: purchase.id },
+              data: { status: 'refunded' },
+            });
+          }
+          if (kind !== 'full') continue; // parcial: regista apenas
+
+          const purchaseSnap = {
+            productKey: purchase.productKey,
+            planType: purchase.planType,
+            expiresAtMs: purchase.expiresAt ? purchase.expiresAt.getTime() : null,
+          };
+          // Protecção F17: outra compra ACTIVA e vigente do mesmo
+          // utilizador que cubra a mesma licença impede o rebaixamento
+          // dela (o schema não distingue a origem do premium).
+          const now = new Date();
+          const others = await prisma.purchase.findMany({
+            where: { userId: purchase.userId, status: 'active', NOT: { id: purchase.id } },
+            select: { productKey: true, expiresAt: true },
+          });
+          const protectedLicences = new Set<string>();
+          let otherStandaloneLogbook = false;
+          for (const o of others) {
+            if (o.expiresAt && o.expiresAt.getTime() <= now.getTime()) continue;
+            if (o.productKey === 'logbook') otherStandaloneLogbook = true;
+            for (const t of grantTargets(o.productKey)) protectedLicences.add(t);
+          }
+
+          if (purchase.productKey === 'logbook') {
+            // Logbook avulso: desliga só onde o relógio próprio é o
+            // desta compra (linhas premium mantêm pelo passe).
+            const rows = await prisma.licenseEntitlement.findMany({
+              where: { userId: purchase.userId },
+            });
+            for (const row of rows) {
+              const snap = {
+                plan: row.plan,
+                planType: row.planType,
+                expiresAtMs: row.expiresAt ? row.expiresAt.getTime() : null,
+                logbook: row.logbook,
+                logbookExpiresAtMs: row.logbookExpiresAt ? row.logbookExpiresAt.getTime() : null,
+              };
+              if (
+                shouldRevokeStandaloneLogbook({
+                  row: snap,
+                  purchase: purchaseSnap,
+                  protectedByOtherPurchase: otherStandaloneLogbook,
+                })
+              ) {
+                await prisma.licenseEntitlement.update({
+                  where: { id: row.id },
+                  data: { logbook: false, logbookExpiresAt: null },
+                });
+              }
+            }
+          } else {
+            for (const licenseId of grantTargets(purchase.productKey)) {
+              const row = await prisma.licenseEntitlement.findUnique({
+                where: { userId_licenseId: { userId: purchase.userId, licenseId } },
+              });
+              if (!row) continue;
+              const snap = {
+                plan: row.plan,
+                planType: row.planType,
+                expiresAtMs: row.expiresAt ? row.expiresAt.getTime() : null,
+                logbook: row.logbook,
+                logbookExpiresAtMs: row.logbookExpiresAt ? row.logbookExpiresAt.getTime() : null,
+              };
+              if (
+                shouldRevokeEntitlement({
+                  row: snap,
+                  purchase: purchaseSnap,
+                  protectedByOtherPurchase: protectedLicences.has(licenseId),
+                })
+              ) {
+                await prisma.licenseEntitlement.update({
+                  where: { id: row.id },
+                  data: revokedEntitlementUpdate(snap, now.getTime()),
+                });
+              }
+            }
+          }
+        }
       }
     } catch { /* tabela ausente = comportamento de hoje */ }
   }

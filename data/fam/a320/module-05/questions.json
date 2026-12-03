@@ -1,1147 +1,1165 @@
 [
- {
-  "id": "FAM-A320-M05-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.1",
-    "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many ELAC, SEC and FAC computers command the primary surfaces?",
-  "options": [
-   {
-    "id": "B",
-    "text": "1 ELAC, 1 SEC, 1 FAC"
-   },
-   {
-    "id": "A",
-    "text": "2 ELAC, 3 SEC and 2 FAC - seven in total"
-   },
-   {
-    "id": "C",
-    "text": "3 ELAC, 2 SEC, 2 FAC"
-   },
-   {
-    "id": "D",
-    "text": "2 ELAC, 2 SEC, 2 FAC"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.1",
-    "locator": "Backbone p. 21",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two ELACs, three SECs, two FACs = seven primary flight control computers (nine in the wider hierarchy).",
-   "whyOthersAreWrong": {
-    "B": "Three computers would give no redundancy.",
-    "C": "The ELAC/SEC counts are swapped.",
-    "D": "Two SECs understates the spoiler/elevator computers."
-   }
+  {
+    "id": "FAM-A320-M05-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.1",
+        "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many ELAC, SEC and FAC computers command the primary surfaces?",
+    "options": [
+      {
+        "id": "B",
+        "text": "1 ELAC, 1 SEC, 1 FAC"
+      },
+      {
+        "id": "A",
+        "text": "2 ELAC, 3 SEC and 2 FAC - seven in total"
+      },
+      {
+        "id": "C",
+        "text": "3 ELAC, 2 SEC, 2 FAC"
+      },
+      {
+        "id": "D",
+        "text": "2 ELAC, 2 SEC, 2 FAC"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two ELACs, three SECs, two FACs = seven primary flight control computers (nine in the wider hierarchy).",
+      "whyOthersAreWrong": {
+        "B": "Three computers would give no redundancy.",
+        "C": "The ELAC/SEC counts are swapped.",
+        "D": "Two SECs understates the spoiler/elevator computers."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A07"],
+    "tags": [
+      "efcs",
+      "computers"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "efcs",
-   "computers"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.1",
-    "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "ELAC stands for:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Elevator Aileron Computer"
-   },
-   {
-    "id": "A",
-    "text": "Engine Load Alleviation Computer"
-   },
-   {
-    "id": "C",
-    "text": "Electrical Load Analysis Computer"
-   },
-   {
-    "id": "D",
-    "text": "Elevator Actuator Controller"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.1",
-    "locator": "Backbone p. 21",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "ELAC = Elevator Aileron Computer - pitch and roll primary control.",
-   "whyOthersAreWrong": {
-    "A": "The other expansions are invented.",
-    "C": "ELAC is a flight control computer, not an electrical load unit.",
-    "D": "Actuation is by PCUs; the ELAC computes."
-   }
+  {
+    "id": "FAM-A320-M05-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.1",
+        "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "ELAC stands for:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Elevator Aileron Computer"
+      },
+      {
+        "id": "A",
+        "text": "Engine Load Alleviation Computer"
+      },
+      {
+        "id": "C",
+        "text": "Electrical Load Analysis Computer"
+      },
+      {
+        "id": "D",
+        "text": "Elevator Actuator Controller"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "ELAC = Elevator Aileron Computer - pitch and roll primary control.",
+      "whyOthersAreWrong": {
+        "A": "The other expansions are invented.",
+        "C": "ELAC is a flight control computer, not an electrical load unit.",
+        "D": "Actuation is by PCUs; the ELAC computes."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A07"],
+    "tags": [
+      "elac"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "elac"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.1",
-    "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The FCDC's job is to:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Interface the flight control system with the other aircraft systems"
-   },
-   {
-    "id": "A",
-    "text": "Drive the rudder directly, through its own hydraulic actuators"
-   },
-   {
-    "id": "B",
-    "text": "Store the navigation database for the FMGC"
-   },
-   {
-    "id": "D",
-    "text": "Generate ECAM warnings for the crew when a system fails"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.1",
-    "locator": "Backbone p. 21",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "FCDC = Flight Control Data Concentrator, the dedicated interface between flight controls and the aircraft systems.",
-   "whyOthersAreWrong": {
-    "A": "Actuation is hydraulic via PCUs.",
-    "B": "The database lives in the FMGC.",
-    "D": "Warnings are FWC work."
-   }
+  {
+    "id": "FAM-A320-M05-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.1",
+        "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The FCDC's job is to:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Interface the flight control system with the other aircraft systems"
+      },
+      {
+        "id": "A",
+        "text": "Drive the rudder directly, through its own hydraulic actuators"
+      },
+      {
+        "id": "B",
+        "text": "Store the navigation database for the FMGC"
+      },
+      {
+        "id": "D",
+        "text": "Generate ECAM warnings for the crew when a system fails"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "FCDC = Flight Control Data Concentrator, the dedicated interface between flight controls and the aircraft systems.",
+      "whyOthersAreWrong": {
+        "A": "Actuation is hydraulic via PCUs.",
+        "B": "The database lives in the FMGC.",
+        "D": "Warnings are FWC work."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A07"],
+    "tags": [
+      "fcdc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fcdc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Rudder Command: Cable, Electric and Hydraulic",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.2",
-    "title": "Rudder Command: Cable, Electric and Hydraulic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Rudder actuation at the surface is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Purely mechanical to the surface"
-   },
-   {
-    "id": "D",
-    "text": "Hydraulic, with one PCU active and another in damping mode"
-   },
-   {
-    "id": "B",
-    "text": "Electric motors only"
-   },
-   {
-    "id": "C",
-    "text": "Pneumatic"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.2",
-    "locator": "Backbone p. 22",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Command is cable + electric; actuation is hydraulic, with active/damping PCU pairing.",
-   "whyOthersAreWrong": {
-    "A": "Cables carry command, not the full actuation force.",
-    "B": "No electric-only rudder actuation is described.",
-    "C": "Pneumatics do not actuate the rudder."
-   }
+  {
+    "id": "FAM-A320-M05-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Rudder Command: Cable, Electric and Hydraulic",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.2",
+        "title": "Rudder Command: Cable, Electric and Hydraulic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rudder actuation at the surface is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Purely mechanical to the surface"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulic, with one PCU active and another in damping mode"
+      },
+      {
+        "id": "B",
+        "text": "Electric motors only"
+      },
+      {
+        "id": "C",
+        "text": "Pneumatic"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Command is cable + electric; actuation is hydraulic, with active/damping PCU pairing.",
+      "whyOthersAreWrong": {
+        "A": "Cables carry command, not the full actuation force.",
+        "B": "No electric-only rudder actuation is described.",
+        "C": "Pneumatics do not actuate the rudder."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A07"],
+    "tags": [
+      "rudder",
+      "pcu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "rudder",
-   "pcu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Rudder Command: Cable, Electric and Hydraulic",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.2",
-    "title": "Rudder Command: Cable, Electric and Hydraulic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A PCU in damping mode is:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Failed and isolated forever"
-   },
-   {
-    "id": "C",
-    "text": "Driving at half power"
-   },
-   {
-    "id": "A",
-    "text": "Following and stabilising without driving the surface"
-   },
-   {
-    "id": "D",
-    "text": "Locked mechanically"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.2",
-    "locator": "Backbone p. 22",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Damping mode is a poised standby state: the unit follows and damps while the active PCU drives.",
-   "whyOthersAreWrong": {
-    "B": "Damping is a normal operating state, not a failure sentence.",
-    "C": "It does not share the drive.",
-    "D": "No mechanical lock is described."
-   }
+  {
+    "id": "FAM-A320-M05-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Rudder Command: Cable, Electric and Hydraulic",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.2",
+        "title": "Rudder Command: Cable, Electric and Hydraulic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A PCU in damping mode is:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Failed and isolated forever"
+      },
+      {
+        "id": "C",
+        "text": "Driving at half power"
+      },
+      {
+        "id": "A",
+        "text": "Following and stabilising without driving the surface"
+      },
+      {
+        "id": "D",
+        "text": "Locked mechanically"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Damping mode is a poised standby state: the unit follows and damps while the active PCU drives.",
+      "whyOthersAreWrong": {
+        "B": "Damping is a normal operating state, not a failure sentence.",
+        "C": "It does not share the drive.",
+        "D": "No mechanical lock is described."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A07"],
+    "tags": [
+      "pcu",
+      "damping"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "pcu",
-   "damping"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many FMGCs are installed and are they interchangeable?",
-  "options": [
-   {
-    "id": "A",
-    "text": "One, fixed"
-   },
-   {
-    "id": "C",
-    "text": "Two, not interchangeable"
-   },
-   {
-    "id": "D",
-    "text": "Three, interchangeable"
-   },
-   {
-    "id": "B",
-    "text": "Two, and they are interchangeable"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two FMGCs, interchangeable, combining FM (database/flight plan) and FG (guidance).",
-   "whyOthersAreWrong": {
-    "A": "A single FMGC would give no dual/single modes.",
-    "C": "Interchangeability is stated in the source.",
-    "D": "Three is the MCDU maximum with the optional unit - not FMGCs."
-   }
+  {
+    "id": "FAM-A320-M05-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many FMGCs are installed and are they interchangeable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One, fixed"
+      },
+      {
+        "id": "C",
+        "text": "Two, not interchangeable"
+      },
+      {
+        "id": "D",
+        "text": "Three, interchangeable"
+      },
+      {
+        "id": "B",
+        "text": "Two, and they are interchangeable"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two FMGCs, interchangeable, combining FM (database/flight plan) and FG (guidance).",
+      "whyOthersAreWrong": {
+        "A": "A single FMGC would give no dual/single modes.",
+        "C": "Interchangeability is stated in the source.",
+        "D": "Three is the MCDU maximum with the optional unit - not FMGCs."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fmgc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "fmgc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The FMS navigation database is loaded on what cycle?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Every 28 days"
-   },
-   {
-    "id": "A",
-    "text": "Every 7 days"
-   },
-   {
-    "id": "B",
-    "text": "Every 90 days"
-   },
-   {
-    "id": "D",
-    "text": "Only at heavy checks"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The flight plan database load cycle is 28 days.",
-   "whyOthersAreWrong": {
-    "A": "Weekly is too frequent.",
-    "B": "90 days is too long for nav data.",
-    "D": "Database currency is a line operation, not a hangar event."
-   }
+  {
+    "id": "FAM-A320-M05-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The FMS navigation database is loaded on what cycle?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Every 28 days"
+      },
+      {
+        "id": "A",
+        "text": "Every 7 days"
+      },
+      {
+        "id": "B",
+        "text": "Every 90 days"
+      },
+      {
+        "id": "D",
+        "text": "Only at heavy checks"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The flight plan database load cycle is 28 days.",
+      "whyOthersAreWrong": {
+        "A": "Weekly is too frequent.",
+        "B": "90 days is too long for nav data.",
+        "D": "Database currency is a line operation, not a hangar event."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fms",
+      "database"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "fms",
-   "database"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In FMGC INDEPENDENT mode:",
-  "options": [
-   {
-    "id": "A",
-    "text": "One FMGC has failed completely, leaving the other in charge"
-   },
-   {
-    "id": "D",
-    "text": "The two FMGCs have lost communication with each other but each still works with its MCDU"
-   },
-   {
-    "id": "B",
-    "text": "Both FMGCs have failed, leaving only the back-up mode available"
-   },
-   {
-    "id": "C",
-    "text": "The autopilot is disconnected by design, as part of this mode"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Independent = pair not communicating (e.g. database disagreement), each still driving its MCDU.",
-   "whyOthersAreWrong": {
-    "A": "One failed FMGC is SINGLE mode.",
-    "B": "Both lost is BACK-UP mode.",
-    "C": "Mode describes computer cooperation, not autopilot engagement."
-   }
+  {
+    "id": "FAM-A320-M05-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In FMGC INDEPENDENT mode:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One FMGC has failed completely, leaving the other in charge"
+      },
+      {
+        "id": "D",
+        "text": "The two FMGCs have lost communication with each other but each still works with its MCDU"
+      },
+      {
+        "id": "B",
+        "text": "Both FMGCs have failed, leaving only the back-up mode available"
+      },
+      {
+        "id": "C",
+        "text": "The autopilot is disconnected by design, as part of this mode"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Independent = pair not communicating (e.g. database disagreement), each still driving its MCDU.",
+      "whyOthersAreWrong": {
+        "A": "One failed FMGC is SINGLE mode.",
+        "B": "Both lost is BACK-UP mode.",
+        "C": "Mode describes computer cooperation, not autopilot engagement."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fmgc",
+      "modes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fmgc",
-   "modes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In FMGC SINGLE mode:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Both FMGCs work normally"
-   },
-   {
-    "id": "C",
-    "text": "Information goes directly to EFIS"
-   },
-   {
-    "id": "A",
-    "text": "One FMGC has failed and the healthy one automatically takes over both MCDUs"
-   },
-   {
-    "id": "D",
-    "text": "The crew must manually rewire the MCDUs"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Single = one failure, automatic takeover of both MCDUs by the survivor.",
-   "whyOthersAreWrong": {
-    "B": "Both working is DUAL mode.",
-    "C": "Direct-to-EFIS is BACK-UP mode.",
-    "D": "Takeover is automatic."
-   }
+  {
+    "id": "FAM-A320-M05-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In FMGC SINGLE mode:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Both FMGCs work normally"
+      },
+      {
+        "id": "C",
+        "text": "Information goes directly to EFIS"
+      },
+      {
+        "id": "A",
+        "text": "One FMGC has failed and the healthy one automatically takes over both MCDUs"
+      },
+      {
+        "id": "D",
+        "text": "The crew must manually rewire the MCDUs"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Single = one failure, automatic takeover of both MCDUs by the survivor.",
+      "whyOthersAreWrong": {
+        "B": "Both working is DUAL mode.",
+        "C": "Direct-to-EFIS is BACK-UP mode.",
+        "D": "Takeover is automatic."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fmgc",
+      "modes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fmgc",
-   "modes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "BACK-UP mode in the auto flight system means:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Dual operation with a spare, ready to take over at any time"
-   },
-   {
-    "id": "C",
-    "text": "Independent operation, with each FMGC working on its own"
-   },
-   {
-    "id": "B",
-    "text": "Both FMS functions are lost and information is sent directly to the EFIS"
-   },
-   {
-    "id": "D",
-    "text": "Single operation, with one FMGC still fully working"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Back-up is the deepest reversion: no FMS, data direct to EFIS.",
-   "whyOthersAreWrong": {
-    "A": "That describes dual/single states.",
-    "C": "Independent still has both FMGCs working.",
-    "D": "Single still has one full FMGC."
-   }
+  {
+    "id": "FAM-A320-M05-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "BACK-UP mode in the auto flight system means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dual operation with a spare, ready to take over at any time"
+      },
+      {
+        "id": "C",
+        "text": "Independent operation, with each FMGC working on its own"
+      },
+      {
+        "id": "B",
+        "text": "Both FMS functions are lost and information is sent directly to the EFIS"
+      },
+      {
+        "id": "D",
+        "text": "Single operation, with one FMGC still fully working"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Back-up is the deepest reversion: no FMS, data direct to EFIS.",
+      "whyOthersAreWrong": {
+        "A": "That describes dual/single states.",
+        "C": "Independent still has both FMGCs working.",
+        "D": "Single still has one full FMGC."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fmgc",
+      "modes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "fmgc",
-   "modes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.4",
-    "title": "FCU, MCDU, FAC and Autothrust Interfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many FCU modules are installed?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Two"
-   },
-   {
-    "id": "C",
-    "text": "One"
-   },
-   {
-    "id": "B",
-    "text": "Three"
-   },
-   {
-    "id": "D",
-    "text": "One per pilot plus a spare"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.4",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The FCU is a single glareshield module.",
-   "whyOthersAreWrong": {
-    "A": "There is no paired FCU.",
-    "B": "Three is the optional MCDU count.",
-    "D": "Pilots share the single FCU."
-   }
+  {
+    "id": "FAM-A320-M05-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.4",
+        "title": "FCU, MCDU, FAC and Autothrust Interfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many FCU modules are installed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two"
+      },
+      {
+        "id": "C",
+        "text": "One"
+      },
+      {
+        "id": "B",
+        "text": "Three"
+      },
+      {
+        "id": "D",
+        "text": "One per pilot plus a spare"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The FCU is a single glareshield module.",
+      "whyOthersAreWrong": {
+        "A": "There is no paired FCU.",
+        "B": "Three is the optional MCDU count.",
+        "D": "Pilots share the single FCU."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fcu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "fcu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.4",
-    "title": "FCU, MCDU, FAC and Autothrust Interfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many MCDUs are normally fitted, and what is the option?",
-  "options": [
-   {
-    "id": "A",
-    "text": "One fitted, no option"
-   },
-   {
-    "id": "B",
-    "text": "Three fitted always"
-   },
-   {
-    "id": "C",
-    "text": "Four fitted"
-   },
-   {
-    "id": "D",
-    "text": "Two fitted, a third optional"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.4",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two MCDUs standard; a third is optional.",
-   "whyOthersAreWrong": {
-    "A": "Two is the standard fit.",
-    "B": "The third is optional, not always fitted.",
-    "C": "Four exceeds the installation."
-   }
+  {
+    "id": "FAM-A320-M05-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.4",
+        "title": "FCU, MCDU, FAC and Autothrust Interfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many MCDUs are normally fitted, and what is the option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One fitted, no option"
+      },
+      {
+        "id": "B",
+        "text": "Three fitted always"
+      },
+      {
+        "id": "C",
+        "text": "Four fitted"
+      },
+      {
+        "id": "D",
+        "text": "Two fitted, a third optional"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two MCDUs standard; a third is optional.",
+      "whyOthersAreWrong": {
+        "A": "Two is the standard fit.",
+        "B": "The third is optional, not always fitted.",
+        "C": "Four exceeds the installation."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["V05"],
+    "tags": [
+      "mcdu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "mcdu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.4",
-    "title": "FCU, MCDU, FAC and Autothrust Interfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The FAC is responsible for which voice message in a low-energy situation?",
-  "options": [
-   {
-    "id": "B",
-    "text": "'TERRAIN, TERRAIN', repeated, with a PFD indication"
-   },
-   {
-    "id": "C",
-    "text": "'WINDSHEAR', called out once, with PFD indication"
-   },
-   {
-    "id": "A",
-    "text": "The repeated 'SPEED, SPEED, SPEED' message, with PFD indication"
-   },
-   {
-    "id": "D",
-    "text": "'TRAFFIC, TRAFFIC', repeated, with PFD indication"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.4",
-    "locator": "Backbone p. 24",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The FAC computes envelope protection and issues the low-energy SPEED callout.",
-   "whyOthersAreWrong": {
-    "B": "Terrain warnings are not a FAC function here.",
-    "C": "Windshear comes from the predictive radar function.",
-    "D": "Traffic is TCAS."
-   }
+  {
+    "id": "FAM-A320-M05-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.4",
+        "title": "FCU, MCDU, FAC and Autothrust Interfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The FAC is responsible for which voice message in a low-energy situation?",
+    "options": [
+      {
+        "id": "B",
+        "text": "'TERRAIN, TERRAIN', repeated, with a PFD indication"
+      },
+      {
+        "id": "C",
+        "text": "'WINDSHEAR', called out once, with PFD indication"
+      },
+      {
+        "id": "A",
+        "text": "The repeated 'SPEED, SPEED, SPEED' message, with PFD indication"
+      },
+      {
+        "id": "D",
+        "text": "'TRAFFIC, TRAFFIC', repeated, with PFD indication"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The FAC computes envelope protection and issues the low-energy SPEED callout.",
+      "whyOthersAreWrong": {
+        "B": "Terrain warnings are not a FAC function here.",
+        "C": "Windshear comes from the predictive radar function.",
+        "D": "Traffic is TCAS."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fac",
+      "low-energy"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fac",
-   "low-energy"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.4",
-    "title": "FCU, MCDU, FAC and Autothrust Interfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Besides rudder trim, the FAC computes:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Fuel quantity in all of the aircraft's tanks"
-   },
-   {
-    "id": "C",
-    "text": "Bleed pressure in the pneumatic system ducts"
-   },
-   {
-    "id": "D",
-    "text": "Gear sequencing during extension and retraction"
-   },
-   {
-    "id": "B",
-    "text": "Flight envelope protection (the 'law' envelope)"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.4",
-    "locator": "Backbone p. 24",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "FAC: rudder trim command plus envelope protection.",
-   "whyOthersAreWrong": {
-    "A": "Fuel quantity is ATA 28.",
-    "C": "Bleed is BMC territory.",
-    "D": "Gear sequencing is LGCIU work."
-   }
+  {
+    "id": "FAM-A320-M05-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.4",
+        "title": "FCU, MCDU, FAC and Autothrust Interfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Besides rudder trim, the FAC computes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fuel quantity in all of the aircraft's tanks"
+      },
+      {
+        "id": "C",
+        "text": "Bleed pressure in the pneumatic system ducts"
+      },
+      {
+        "id": "D",
+        "text": "Gear sequencing during extension and retraction"
+      },
+      {
+        "id": "B",
+        "text": "Flight envelope protection (the 'law' envelope)"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "FAC: rudder trim command plus envelope protection.",
+      "whyOthersAreWrong": {
+        "A": "Fuel quantity is ATA 28.",
+        "C": "Bleed is BMC territory.",
+        "D": "Gear sequencing is LGCIU work."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fac"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fac"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.4",
-    "title": "FCU, MCDU, FAC and Autothrust Interfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The EIU forms the interface between:",
-  "options": [
-   {
-    "id": "C",
-    "text": "The engines and the flight control / auto flight system"
-   },
-   {
-    "id": "A",
-    "text": "The radios and the speakers, carrying the audio signals"
-   },
-   {
-    "id": "B",
-    "text": "The CFDIU and the printer, for the post flight report"
-   },
-   {
-    "id": "D",
-    "text": "The gear and the brakes, during taxi and landing"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.4",
-    "locator": "Backbone p. 25",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "EIU = Engine Interface Unit, bridging engines and flight controls - where autothrust and engine data cross.",
-   "whyOthersAreWrong": {
-    "A": "That audio path is AMU/ACP.",
-    "B": "Printing is a CFDS ground function.",
-    "D": "Gear/brake interface is BSCU/LGCIU territory."
-   }
+  {
+    "id": "FAM-A320-M05-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "FCU, MCDU, FAC and Autothrust Interfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.4",
+        "title": "FCU, MCDU, FAC and Autothrust Interfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The EIU forms the interface between:",
+    "options": [
+      {
+        "id": "C",
+        "text": "The engines and the flight control / auto flight system"
+      },
+      {
+        "id": "A",
+        "text": "The radios and the speakers, carrying the audio signals"
+      },
+      {
+        "id": "B",
+        "text": "The CFDIU and the printer, for the post flight report"
+      },
+      {
+        "id": "D",
+        "text": "The gear and the brakes, during taxi and landing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "EIU = Engine Interface Unit, bridging engines and flight controls - where autothrust and engine data cross.",
+      "whyOthersAreWrong": {
+        "A": "That audio path is AMU/ACP.",
+        "B": "Printing is a CFDS ground function.",
+        "D": "Gear/brake interface is BSCU/LGCIU territory."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["V05"],
+    "tags": [
+      "eiu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "eiu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.5",
-  "tcTopicTitle": "What Fly-By-Wire Means on the Ramp",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.5",
-    "title": "What Fly-By-Wire Means on the Ramp"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why must ground crew treat flight control surfaces as live during maintenance?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because surfaces move in the wind"
-   },
-   {
-    "id": "D",
-    "text": "Because powered hydraulics and computer tests can move surfaces without cockpit control inputs"
-   },
-   {
-    "id": "B",
-    "text": "Because sidesticks are always active on the ground"
-   },
-   {
-    "id": "C",
-    "text": "They are never live on the ground"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.5",
-    "locator": "Course lesson 5.5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "BITE/CFDS tests and pressurised hydraulics can drive surfaces - announce before pressurising and keep clear.",
-   "whyOthersAreWrong": {
-    "A": "Wind movement is not powered actuation.",
-    "B": "Sidesticks are not the hazard path described.",
-    "C": "Surfaces are live whenever hydraulics are on."
-   }
+  {
+    "id": "FAM-A320-M05-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "What Fly-By-Wire Means on the Ramp",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.5",
+        "title": "What Fly-By-Wire Means on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must ground crew treat flight control surfaces as live during maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because surfaces move in the wind"
+      },
+      {
+        "id": "D",
+        "text": "Because powered hydraulics and computer tests can move surfaces without cockpit control inputs"
+      },
+      {
+        "id": "B",
+        "text": "Because sidesticks are always active on the ground"
+      },
+      {
+        "id": "C",
+        "text": "They are never live on the ground"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.5",
+        "locator": "Course lesson 5.5",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "BITE/CFDS tests and pressurised hydraulics can drive surfaces - announce before pressurising and keep clear.",
+      "whyOthersAreWrong": {
+        "A": "Wind movement is not powered actuation.",
+        "B": "Sidesticks are not the hazard path described.",
+        "C": "Surfaces are live whenever hydraulics are on."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A07"],
+    "tags": [
+      "ramp-safety",
+      "surfaces"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "ramp-safety",
-   "surfaces"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.1",
-    "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The wider flight control hierarchy counts nine computers. The extra two beyond the seven primary-surface computers are best described as:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Two extra ELACs, fitted as additional elevator and aileron computers in the avionics bay"
-   },
-   {
-    "id": "C",
-    "text": "Two spare SECs kept powered off in the bay, ready to replace a failed unit at any time"
-   },
-   {
-    "id": "D",
-    "text": "The two LGCIUs, fitted for the landing gear and counted with the flight controls"
-   },
-   {
-    "id": "A",
-    "text": "The two Flight Control Data Concentrators (FCDCs), which collect data from the ELACs and SECs for the EIS and CFDS"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 27",
-    "topic": "5.1",
-    "locator": "FCOM DSC-27-10 (Flight control computers — ELAC/SEC/FAC/FCDC)",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The seven primary-surface computers are 2 ELACs, 3 SECs and 2 FACs. The wider count of nine adds the two FCDCs — data concentrators, not surface-control computers — which is why the lesson teaches seven by name and nine as the hierarchy total.",
-   "whyOthersAreWrong": {
-    "B": "ELAC count stays at two.",
-    "C": "No powered-off spare SECs are described.",
-    "D": "LGCIUs belong to ATA 32."
-   }
+  {
+    "id": "FAM-A320-M05-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Flight Controls From Zero: Seven Computers for the Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.1",
+        "title": "Flight Controls From Zero: Seven Computers for the Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The wider flight control hierarchy counts nine computers. The extra two beyond the seven primary-surface computers are best described as:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Two extra ELACs, fitted as additional elevator and aileron computers in the avionics bay"
+      },
+      {
+        "id": "C",
+        "text": "Two spare SECs kept powered off in the bay, ready to replace a failed unit at any time"
+      },
+      {
+        "id": "D",
+        "text": "The two LGCIUs, fitted for the landing gear and counted with the flight controls"
+      },
+      {
+        "id": "A",
+        "text": "The two Flight Control Data Concentrators (FCDCs), which collect data from the ELACs and SECs for the EIS and CFDS"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 27",
+        "topic": "5.1",
+        "locator": "FCOM DSC-27-10 (Flight control computers — ELAC/SEC/FAC/FCDC)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The seven primary-surface computers are 2 ELACs, 3 SECs and 2 FACs. The wider count of nine adds the two FCDCs — data concentrators, not surface-control computers — which is why the lesson teaches seven by name and nine as the hierarchy total.",
+      "whyOthersAreWrong": {
+        "B": "ELAC count stays at two.",
+        "C": "No powered-off spare SECs are described.",
+        "D": "LGCIUs belong to ATA 32."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["A07"],
+    "tags": [
+      "efcs",
+      "hierarchy"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "efcs",
-   "hierarchy"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M05-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A320 Familiarization - Flight Controls and Auto Flight"
-   },
-   {
-    "code": "5.3",
-    "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A database disagreement between the two FMGCs would most likely present as which mode?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Independent mode"
-   },
-   {
-    "id": "A",
-    "text": "Dual mode"
-   },
-   {
-    "id": "C",
-    "text": "Single mode"
-   },
-   {
-    "id": "D",
-    "text": "Back-up mode"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 22",
-    "topic": "5.3",
-    "locator": "Backbone p. 23",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Independent mode is defined by loss of inter-FMGC communication, with a database issue given as the source's example cause.",
-   "whyOthersAreWrong": {
-    "A": "Dual requires full communication.",
-    "C": "Single means one computer failed.",
-    "D": "Back-up means both FMS functions lost."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "fmgc",
-   "modes"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A320-M05-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A320 Familiarization - Flight Controls and Auto Flight",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Auto Flight From Zero: Two FMGCs, Four Modes",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A320 Familiarization - Flight Controls and Auto Flight"
+      },
+      {
+        "code": "5.3",
+        "title": "Auto Flight From Zero: Two FMGCs, Four Modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A database disagreement between the two FMGCs would most likely present as which mode?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Independent mode"
+      },
+      {
+        "id": "A",
+        "text": "Dual mode"
+      },
+      {
+        "id": "C",
+        "text": "Single mode"
+      },
+      {
+        "id": "D",
+        "text": "Back-up mode"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 22",
+        "topic": "5.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Independent mode is defined by loss of inter-FMGC communication, with a database issue given as the source's example cause.",
+      "whyOthersAreWrong": {
+        "A": "Dual requires full communication.",
+        "C": "Single means one computer failed.",
+        "D": "Back-up means both FMS functions lost."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["V05"],
+    "tags": [
+      "fmgc",
+      "modes"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

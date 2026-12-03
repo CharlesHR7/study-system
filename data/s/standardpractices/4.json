@@ -1,643 +1,633 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-36 — Bolt Identification",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-001",
-  "stem": "An aircraft bolt head is marked with two raised dashes. What does this marking identify?",
-  "options": [
-   {
-    "id": "A",
-    "text": "A corrosion-resistant steel bolt"
-   },
-   {
-    "id": "B",
-    "text": "An aluminum-alloy AN bolt"
-   },
-   {
-    "id": "C",
-    "text": "A close-tolerance NAS bolt"
-   },
-   {
-    "id": "D",
-    "text": "A low-strength bolt with no material control"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B states that AN aluminum-alloy bolts are marked with two raised dashes on the head.",
-   "whyOthersAreWrong": {
-    "A": "Corrosion-resistant steel is marked by a single dash, not two dashes.",
-    "C": "Close-tolerance NAS bolts are marked with a raised or recessed triangle.",
-    "D": "Bolts with no markings are the low-strength type; this bolt does carry a material marking."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-37 — Grip Length",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-002",
-  "stem": "When a bolt of slightly greater grip length is used and washers are added to compensate, what is the maximum combined height of washers that should be used?",
-  "options": [
-   {
-    "id": "A",
-    "text": "1/4 inch"
-   },
-   {
-    "id": "B",
-    "text": "1/16 inch"
-   },
-   {
-    "id": "D",
-    "text": "There is no limit, provided the nut engages fully"
-   },
-   {
-    "id": "C",
-    "text": "1/8 inch"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The maximum combined height of washers used to compensate for grip is 1/8 inch, which limits compensation up to the next standard grip size.",
-   "whyOthersAreWrong": {
-    "A": "1/4 inch exceeds the stated maximum washer stack height.",
-    "B": "1/16 inch is less than the permitted maximum of 1/8 inch.",
-    "D": "A limit does exist: the combined washer height should not exceed 1/8 inch."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40 — Torques",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-003",
-  "stem": "Before final torquing, a technician runs the nut down to near contact and measures the torque needed just to turn the nut against friction. How is this friction drag torque used?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It is subtracted from the desired torque"
-   },
-   {
-    "id": "D",
-    "text": "It is added to the desired torque to obtain the final torque"
-   },
-   {
-    "id": "B",
-    "text": "It is ignored; only the table value matters"
-   },
-   {
-    "id": "C",
-    "text": "It replaces the desired torque entirely"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "The friction drag torque is added to the desired torque; the sum is the 'final torque' that should register on the torque wrench indicator or setting.",
-   "whyOthersAreWrong": {
-    "A": "The drag torque is added, not subtracted; subtracting it would undertorque the joint.",
-    "B": "Ignoring drag torque means part of the applied torque is consumed by friction and the joint is undertorqued.",
-    "C": "Drag torque alone is only the friction component; the desired clamping torque must still be applied on top of it."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40 — Torques (castle nut alignment)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-004",
-  "stem": "A castle nut is being installed and, at the maximum recommended torque plus friction drag, the castellation still does not align with the cotter pin hole. What is the correct action?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Change the washer or the nut and try again"
-   },
-   {
-    "id": "A",
-    "text": "Increase the torque beyond the maximum until the hole aligns"
-   },
-   {
-    "id": "B",
-    "text": "Back the nut off below minimum torque until the hole aligns"
-   },
-   {
-    "id": "D",
-    "text": "Drill a new hole in the bolt at the aligned position"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "If the hole and castellation do not align within the torque limits, the procedure is to change the washer or nut and try again. Exceeding the maximum recommended torque is not recommended.",
-   "whyOthersAreWrong": {
-    "A": "Torque must never be increased past the maximum recommended value to gain alignment; overtorque can fail the bolt or nut.",
-    "B": "Backing off below the minimum torque leaves the joint undertorqued, which causes wear of the nut, bolt, and parts.",
-    "D": "Drilling a new hole in an installed bolt is not an approved practice and would weaken the bolt."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 4, Paragraph 7-64 — Self-Locking Nuts",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-005",
-  "stem": "Fiber or nylon self-locking nuts must NOT be installed in areas where the temperature exceeds what limit?",
-  "options": [
-   {
-    "id": "B",
-    "text": "450 °F"
-   },
-   {
-    "id": "C",
-    "text": "140 °F"
-   },
-   {
-    "id": "A",
-    "text": "250 °F"
-   },
-   {
-    "id": "D",
-    "text": "1,400 °F"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Fiber or nylon insert locknuts are not installed in areas where temperatures exceed 250 °F; all-metal locknuts are used in high-temperature areas instead.",
-   "whyOthersAreWrong": {
-    "B": "450 °F is the limit given for cadmium-plated nuts, not for fiber or nylon inserts.",
-    "C": "140 °F is below the stated limit for fiber or nylon locknuts.",
-    "D": "1,400 °F is the heat resistance quoted for silver plating, not a limit for nylon inserts."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 5, Paragraph 7-87 — Lockwashers (Caution)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-006",
-  "stem": "Where must lock washers NOT be used, according to the caution in AC 43.13-1B?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Under a plain washer on a bearing surface of a bolted joint"
-   },
-   {
-    "id": "C",
-    "text": "With machine screws in nonstructural panels and fairings"
-   },
-   {
-    "id": "D",
-    "text": "Anywhere a castellated nut is also installed on the bolt"
-   },
-   {
-    "id": "B",
-    "text": "On primary structures, secondary structures, or accessories where failure might endanger the aircraft or personnel"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The caution states lock washers are not to be used on primary structures, secondary structures, or accessories where failure might result in damage or danger to aircraft or personnel.",
-   "whyOthersAreWrong": {
-    "A": "A plain washer is actually used under a lock washer to protect the bearing surface; that combination is not prohibited.",
-    "C": "Lock washers may be used with machine screws or bolts where self-locking or castellated nuts are not applicable.",
-    "D": "The restriction is based on the structural criticality of the location, not on the presence of a castellated nut."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 6, Paragraph 7-103 — Cotter Pins (AN380)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-007",
-  "stem": "Which statement about cotter pins (AN380) is correct?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Cotter pins should not be reused"
-   },
-   {
-    "id": "A",
-    "text": "Cotter pins may be reused if they show no visible damage"
-   },
-   {
-    "id": "B",
-    "text": "Cotter pins are used only on engine controls"
-   },
-   {
-    "id": "C",
-    "text": "Cotter pins should be safety wired after installation"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Cotter pins are used for securing bolts, screws, nuts, and pins, and they should not be reused; the same rule applies to safety wire.",
-   "whyOthersAreWrong": {
-    "A": "Reuse is prohibited even if the pin looks undamaged, because bending work-hardens and weakens it.",
-    "B": "Cotter pins are also used on aircraft controls, landing gear, tailwheel assemblies, and many other points.",
-    "C": "A cotter pin is itself a locking device; it is not safety wired after installation."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 7, Paragraph 7-124 — Safety-Wiring Procedures",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "id": "ST-040-008",
-  "stem": "Which of the following is a basic rule for installing safety wire?",
-  "options": [
-   {
-    "id": "B",
-    "text": "It should be twisted as tightly as possible for maximum strength"
-   },
-   {
-    "id": "A",
-    "text": "It must be installed so that it prevents the tendency of the part to loosen"
-   },
-   {
-    "id": "C",
-    "text": "Used safety wire may be reinstalled if it is not kinked"
-   },
-   {
-    "id": "D",
-    "text": "The ends should be left projecting so they can be gripped for removal"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Safety wire must be installed in a manner that will prevent the tendency of the part to loosen, and it must be tight after installation without being overstressed.",
-   "whyOthersAreWrong": {
-    "B": "Safety wire must never be overstressed; wire twisted too tightly will break under vibration.",
-    "C": "Safety wire is never reused; bolts and nuts are safetied with new wire each time.",
-    "D": "Wire ends must be bent under and inward toward the part to avoid sharp, projecting ends that are a safety hazard."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 9, Paragraph 7-149 — Cable System Inspection",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "ST-040-009",
-  "stem": "During an annual inspection, a control cable is found with one broken wire strand in the section of cable that runs over a pulley. What is the required disposition?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Monitor the cable and re-inspect at the next inspection"
-   },
-   {
-    "id": "C",
-    "text": "Repair the strand by soldering and return it to service"
-   },
-   {
-    "id": "B",
-    "text": "The cable assembly must be replaced"
-   },
-   {
-    "id": "D",
-    "text": "Acceptable if no other wires are broken"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Any cable assembly that has one broken wire strand located in a critical fatigue area must be replaced. The working length of cable that runs over, under, or around a pulley is a critical fatigue area.",
-   "whyOthersAreWrong": {
-    "A": "A broken strand in a critical fatigue area is a mandatory replacement condition, not a monitor item.",
-    "C": "Broken cable strands are not repaired by soldering; the assembly is replaced.",
-    "D": "The location controls the decision: one broken strand in a critical fatigue area alone requires replacement."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-36 — Bolt Identification"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-001",
+    "stem": "An aircraft bolt head is marked with two raised dashes. What does this marking identify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A corrosion-resistant steel bolt"
+      },
+      {
+        "id": "B",
+        "text": "An aluminum-alloy AN bolt"
+      },
+      {
+        "id": "C",
+        "text": "A close-tolerance NAS bolt"
+      },
+      {
+        "id": "D",
+        "text": "A low-strength bolt with no material control"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B states that AN aluminum-alloy bolts are marked with two raised dashes on the head.",
+      "whyOthersAreWrong": {
+        "A": "Corrosion-resistant steel is marked by a single dash, not two dashes.",
+        "C": "Close-tolerance NAS bolts are marked with a raised or recessed triangle.",
+        "D": "Bolts with no markings are the low-strength type; this bolt does carry a material marking."
+      }
+    }
   },
-  "sheetIds": [
-   "A07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "4.0",
-  "tcSectionTitle": "Hardware & Materials",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Hardware & Materials",
-  "topicPath": [
-   {
-    "code": "4.0",
-    "title": "Hardware & Materials"
-   },
-   {
-    "code": "4.1",
-    "title": "Hardware & Materials"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "4.0",
-    "locator": "AC 43.13-1B, Chapter 7, Section 10, Paragraphs 7-166 and 7-179 — Turnbuckle Installation and Safetying",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C04",
-   "A07"
-  ],
-  "id": "ST-040-010",
-  "stem": "After adjusting a turnbuckle to the correct cable tension, a technician finds five threads of the terminal exposed outside the barrel on one side. What must be done?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Correct the installation so that no more than three threads are exposed on either side of the barrel"
-   },
-   {
-    "id": "A",
-    "text": "Accept it, provided the safety wire is installed correctly"
-   },
-   {
-    "id": "B",
-    "text": "Accept it, provided a witness hole check shows thread engagement"
-   },
-   {
-    "id": "D",
-    "text": "Add a second safety wire to compensate for the reduced thread engagement"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Turnbuckle terminals must be screwed into the barrel so that not more than three threads on the terminal are exposed; the turnbuckle is adjusted to correct tension with no more than three threads exposed on either side.",
-   "whyOthersAreWrong": {
-    "A": "Safety wire does not compensate for insufficient thread engagement in the barrel; the exposure limit still applies.",
-    "B": "A witness hole confirms minimum engagement on some barrels, but the three-thread exposure limit is the governing installation requirement here.",
-    "D": "Extra safety wire cannot restore the load-holding thread engagement lost with five threads exposed."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-37 — Grip Length"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-002",
+    "stem": "When a bolt of slightly greater grip length is used and washers are added to compensate, what is the maximum combined height of washers that should be used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/4 inch"
+      },
+      {
+        "id": "B",
+        "text": "1/16 inch"
+      },
+      {
+        "id": "D",
+        "text": "There is no limit, provided the nut engages fully"
+      },
+      {
+        "id": "C",
+        "text": "1/8 inch"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The maximum combined height of washers used to compensate for grip is 1/8 inch, which limits compensation up to the next standard grip size.",
+      "whyOthersAreWrong": {
+        "A": "1/4 inch exceeds the stated maximum washer stack height.",
+        "B": "1/16 inch is less than the permitted maximum of 1/8 inch.",
+        "D": "A limit does exist: the combined washer height should not exceed 1/8 inch."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40 — Torques"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-003",
+    "stem": "Before final torquing, a technician runs the nut down to near contact and measures the torque needed just to turn the nut against friction. How is this friction drag torque used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is subtracted from the desired torque"
+      },
+      {
+        "id": "D",
+        "text": "It is added to the desired torque to obtain the final torque"
+      },
+      {
+        "id": "B",
+        "text": "It is ignored; only the table value matters"
+      },
+      {
+        "id": "C",
+        "text": "It replaces the desired torque entirely"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The friction drag torque is added to the desired torque; the sum is the 'final torque' that should register on the torque wrench indicator or setting.",
+      "whyOthersAreWrong": {
+        "A": "The drag torque is added, not subtracted; subtracting it would undertorque the joint.",
+        "B": "Ignoring drag torque means part of the applied torque is consumed by friction and the joint is undertorqued.",
+        "C": "Drag torque alone is only the friction component; the desired clamping torque must still be applied on top of it."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40 — Torques (castle nut alignment)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-004",
+    "stem": "A castle nut is being installed and, at the maximum recommended torque plus friction drag, the castellation still does not align with the cotter pin hole. What is the correct action?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Change the washer or the nut and try again"
+      },
+      {
+        "id": "A",
+        "text": "Increase the torque beyond the maximum until the hole aligns"
+      },
+      {
+        "id": "B",
+        "text": "Back the nut off below minimum torque until the hole aligns"
+      },
+      {
+        "id": "D",
+        "text": "Drill a new hole in the bolt at the aligned position"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "If the hole and castellation do not align within the torque limits, the procedure is to change the washer or nut and try again. Exceeding the maximum recommended torque is not recommended.",
+      "whyOthersAreWrong": {
+        "A": "Torque must never be increased past the maximum recommended value to gain alignment; overtorque can fail the bolt or nut.",
+        "B": "Backing off below the minimum torque leaves the joint undertorqued, which causes wear of the nut, bolt, and parts.",
+        "D": "Drilling a new hole in an installed bolt is not an approved practice and would weaken the bolt."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 4, Paragraph 7-64 — Self-Locking Nuts"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-005",
+    "stem": "Fiber or nylon self-locking nuts must NOT be installed in areas where the temperature exceeds what limit?",
+    "options": [
+      {
+        "id": "B",
+        "text": "450 °F"
+      },
+      {
+        "id": "C",
+        "text": "140 °F"
+      },
+      {
+        "id": "A",
+        "text": "250 °F"
+      },
+      {
+        "id": "D",
+        "text": "1,400 °F"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Fiber or nylon insert locknuts are not installed in areas where temperatures exceed 250 °F; all-metal locknuts are used in high-temperature areas instead.",
+      "whyOthersAreWrong": {
+        "B": "450 °F is the limit given for cadmium-plated nuts, not for fiber or nylon inserts.",
+        "C": "140 °F is below the stated limit for fiber or nylon locknuts.",
+        "D": "1,400 °F is the heat resistance quoted for silver plating, not a limit for nylon inserts."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 5, Paragraph 7-87 — Lockwashers (Caution)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-006",
+    "stem": "Where must lock washers NOT be used, according to the caution in AC 43.13-1B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Under a plain washer on a bearing surface of a bolted joint"
+      },
+      {
+        "id": "C",
+        "text": "With machine screws in nonstructural panels and fairings"
+      },
+      {
+        "id": "D",
+        "text": "Anywhere a castellated nut is also installed on the bolt"
+      },
+      {
+        "id": "B",
+        "text": "On primary structures, secondary structures, or accessories where failure might endanger the aircraft or personnel"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The caution states lock washers are not to be used on primary structures, secondary structures, or accessories where failure might result in damage or danger to aircraft or personnel.",
+      "whyOthersAreWrong": {
+        "A": "A plain washer is actually used under a lock washer to protect the bearing surface; that combination is not prohibited.",
+        "C": "Lock washers may be used with machine screws or bolts where self-locking or castellated nuts are not applicable.",
+        "D": "The restriction is based on the structural criticality of the location, not on the presence of a castellated nut."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 6, Paragraph 7-103 — Cotter Pins (AN380)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-007",
+    "stem": "Which statement about cotter pins (AN380) is correct?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Cotter pins should not be reused"
+      },
+      {
+        "id": "A",
+        "text": "Cotter pins may be reused if they show no visible damage"
+      },
+      {
+        "id": "B",
+        "text": "Cotter pins are used only on engine controls"
+      },
+      {
+        "id": "C",
+        "text": "Cotter pins should be safety wired after installation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Cotter pins are used for securing bolts, screws, nuts, and pins, and they should not be reused; the same rule applies to safety wire.",
+      "whyOthersAreWrong": {
+        "A": "Reuse is prohibited even if the pin looks undamaged, because bending work-hardens and weakens it.",
+        "B": "Cotter pins are also used on aircraft controls, landing gear, tailwheel assemblies, and many other points.",
+        "C": "A cotter pin is itself a locking device; it is not safety wired after installation."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 7, Paragraph 7-124 — Safety-Wiring Procedures"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "id": "ST-040-008",
+    "stem": "Which of the following is a basic rule for installing safety wire?",
+    "options": [
+      {
+        "id": "B",
+        "text": "It should be twisted as tightly as possible for maximum strength"
+      },
+      {
+        "id": "A",
+        "text": "It must be installed so that it prevents the tendency of the part to loosen"
+      },
+      {
+        "id": "C",
+        "text": "Used safety wire may be reinstalled if it is not kinked"
+      },
+      {
+        "id": "D",
+        "text": "The ends should be left projecting so they can be gripped for removal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Safety wire must be installed in a manner that will prevent the tendency of the part to loosen, and it must be tight after installation without being overstressed.",
+      "whyOthersAreWrong": {
+        "B": "Safety wire must never be overstressed; wire twisted too tightly will break under vibration.",
+        "C": "Safety wire is never reused; bolts and nuts are safetied with new wire each time.",
+        "D": "Wire ends must be bent under and inward toward the part to avoid sharp, projecting ends that are a safety hazard."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 9, Paragraph 7-149 — Cable System Inspection"
+      }
+    ],
+    "difficulty": 3,
+    "id": "ST-040-009",
+    "stem": "During an annual inspection, a control cable is found with one broken wire strand in the section of cable that runs over a pulley. What is the required disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monitor the cable and re-inspect at the next inspection"
+      },
+      {
+        "id": "C",
+        "text": "Repair the strand by soldering and return it to service"
+      },
+      {
+        "id": "B",
+        "text": "The cable assembly must be replaced"
+      },
+      {
+        "id": "D",
+        "text": "Acceptable if no other wires are broken"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Any cable assembly that has one broken wire strand located in a critical fatigue area must be replaced. The working length of cable that runs over, under, or around a pulley is a critical fatigue area.",
+      "whyOthersAreWrong": {
+        "A": "A broken strand in a critical fatigue area is a mandatory replacement condition, not a monitor item.",
+        "C": "Broken cable strands are not repaired by soldering; the assembly is replaced.",
+        "D": "The location controls the decision: one broken strand in a critical fatigue area alone requires replacement."
+      }
+    },
+    "sheetIds": [
+      "A07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "4.0",
+    "tcSectionTitle": "Hardware & Materials",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Hardware & Materials",
+    "topicPath": [
+      {
+        "code": "4.0",
+        "title": "Hardware & Materials"
+      },
+      {
+        "code": "4.1",
+        "title": "Hardware & Materials"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "4.0",
+        "locator": "AC 43.13-1B, Chapter 7, Section 10, Paragraphs 7-166 and 7-179 — Turnbuckle Installation and Safetying"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C04",
+      "A07"
+    ],
+    "id": "ST-040-010",
+    "stem": "After adjusting a turnbuckle to the correct cable tension, a technician finds five threads of the terminal exposed outside the barrel on one side. What must be done?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Correct the installation so that no more than three threads are exposed on either side of the barrel"
+      },
+      {
+        "id": "A",
+        "text": "Accept it, provided the safety wire is installed correctly"
+      },
+      {
+        "id": "B",
+        "text": "Accept it, provided a witness hole check shows thread engagement"
+      },
+      {
+        "id": "D",
+        "text": "Add a second safety wire to compensate for the reduced thread engagement"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Turnbuckle terminals must be screwed into the barrel so that not more than three threads on the terminal are exposed; the turnbuckle is adjusted to correct tension with no more than three threads exposed on either side.",
+      "whyOthersAreWrong": {
+        "A": "Safety wire does not compensate for insufficient thread engagement in the barrel; the exposure limit still applies.",
+        "B": "A witness hole confirms minimum engagement on some barrels, but the three-thread exposure limit is the governing installation requirement here.",
+        "D": "Extra safety wire cannot restore the load-holding thread engagement lost with five threads exposed."
+      }
+    }
   }
- }
 ]

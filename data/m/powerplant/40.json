@@ -1,1276 +1,1273 @@
 [
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The engine-driven tachometer generator produces three-phase AC whose frequency follows engine speed, and that signal drives the indicator.",
-   "whyOthersAreWrong": {
-    "A": "The classic tachometer generator is an AC three-phase unit, not a DC generator.",
-    "C": "A Bourdon tube measures pressure; it sends no speed signal.",
-    "D": "A thermocouple measures temperature, not RPM."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The engine-driven tachometer generator produces three-phase AC whose frequency follows engine speed, and that signal drives the indicator.",
+      "whyOthersAreWrong": {
+        "A": "The classic tachometer generator is an AC three-phase unit, not a DC generator.",
+        "C": "A Bourdon tube measures pressure; it sends no speed signal.",
+        "D": "A thermocouple measures temperature, not RPM."
+      }
+    },
+    "id": "PP-400-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single-phase DC generator driven by the propeller."
+      },
+      {
+        "id": "B",
+        "text": "A three-phase AC generator (tachometer generator) driven by the engine."
+      },
+      {
+        "id": "C",
+        "text": "A Bourdon tube connected to the crankcase."
+      },
+      {
+        "id": "D",
+        "text": "A thermocouple mounted in the exhaust."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Tachometer system - generator",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What unit in a tachometer system sends the speed information to the cockpit indicator?",
+    "tags": [
+      "instrumentation-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-001",
-  "options": [
-   {
-    "id": "A",
-    "text": "A single-phase DC generator driven by the propeller."
-   },
-   {
-    "id": "B",
-    "text": "A three-phase AC generator (tachometer generator) driven by the engine."
-   },
-   {
-    "id": "C",
-    "text": "A Bourdon tube connected to the crankcase."
-   },
-   {
-    "id": "D",
-    "text": "A thermocouple mounted in the exhaust."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Tachometer system - generator",
-    "note": "Fact base: Charles's Powerplant Instrumentation study deck, card 1.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What unit in a tachometer system sends the speed information to the cockpit indicator?",
-  "tags": [
-   "instrumentation-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The indicator contains a synchronous motor that turns at the generator frequency, so the pointer follows engine speed and reads in % RPM.",
-   "whyOthersAreWrong": {
-    "B": "Voltage varies with load and condition; the system is frequency-based, not voltage-based.",
-    "C": "Pulse counting describes some electronic tachometers, not the classic three-phase synchronous system.",
-    "D": "That describes an airspeed-type instrument, not a tachometer."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The indicator contains a synchronous motor that turns at the generator frequency, so the pointer follows engine speed and reads in % RPM.",
+      "whyOthersAreWrong": {
+        "B": "Voltage varies with load and condition; the system is frequency-based, not voltage-based.",
+        "C": "Pulse counting describes some electronic tachometers, not the classic three-phase synchronous system.",
+        "D": "That describes an airspeed-type instrument, not a tachometer."
+      }
+    },
+    "id": "PP-400-002",
+    "options": [
+      {
+        "id": "B",
+        "text": "It measures the generator voltage with a voltmeter movement and pointer."
+      },
+      {
+        "id": "A",
+        "text": "It is a synchronous motor driven by the generator, and it indicates in percent of RPM; it is responsive to the frequency of the generator output."
+      },
+      {
+        "id": "C",
+        "text": "It counts crankshaft pulses with a magnetic counter and pickup."
+      },
+      {
+        "id": "D",
+        "text": "It balances air pressure from a pitot tube against a spring and diaphragm."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Tachometer system - synchronous indicator",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does the indicator of a three-phase AC tachometer system actually respond to engine speed?",
+    "tags": [
+      "instrumentation-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-002",
-  "options": [
-   {
-    "id": "B",
-    "text": "It measures the generator voltage with a voltmeter movement and pointer."
-   },
-   {
-    "id": "A",
-    "text": "It is a synchronous motor driven by the generator, and it indicates in percent of RPM; it is responsive to the frequency of the generator output."
-   },
-   {
-    "id": "C",
-    "text": "It counts crankshaft pulses with a magnetic counter and pickup."
-   },
-   {
-    "id": "D",
-    "text": "It balances air pressure from a pitot tube against a spring and diaphragm."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Tachometer system - synchronous indicator",
-    "note": "Fact base: Charles's Powerplant Instrumentation study deck, card 2, 3 and 5 (merged).",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "How does the indicator of a three-phase AC tachometer system actually respond to engine speed?",
-  "tags": [
-   "instrumentation-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Turbine tachometers show spool speeds as percentages: N1 for the low-pressure spool and N2 for the high-pressure spool.",
-   "whyOthersAreWrong": {
-    "A": "Oil pressure and temperature have their own gauges and units.",
-    "C": "Fuel flow and EGT are separate indications with their own scales.",
-    "D": "Torque is shown as its own value; N1/N2 are spool speeds."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Turbine tachometers show spool speeds as percentages: N1 for the low-pressure spool and N2 for the high-pressure spool.",
+      "whyOthersAreWrong": {
+        "A": "Oil pressure and temperature have their own gauges and units.",
+        "C": "Fuel flow and EGT are separate indications with their own scales.",
+        "D": "Torque is shown as its own value; N1/N2 are spool speeds."
+      }
+    },
+    "id": "PP-400-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "N1 is oil pressure and N2 is oil temperature, shown on the engine gauges."
+      },
+      {
+        "id": "C",
+        "text": "N1 is fuel flow in kilograms per hour and N2 is EGT in degrees."
+      },
+      {
+        "id": "D",
+        "text": "N1 is torque and N2 is propeller RPM, shown on the torquemeter."
+      },
+      {
+        "id": "B",
+        "text": "N1 is the low-pressure spool (fan/LP compressor) speed and N2 is the high-pressure spool speed, both in percent of a reference RPM."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - N1 and N2",
+        "note": "Standard turbine indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a turbine engine, what do the N1 and N2 indications represent?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-003",
-  "options": [
-   {
-    "id": "A",
-    "text": "N1 is oil pressure and N2 is oil temperature, shown on the engine gauges."
-   },
-   {
-    "id": "C",
-    "text": "N1 is fuel flow in kilograms per hour and N2 is EGT in degrees."
-   },
-   {
-    "id": "D",
-    "text": "N1 is torque and N2 is propeller RPM, shown on the torquemeter."
-   },
-   {
-    "id": "B",
-    "text": "N1 is the low-pressure spool (fan/LP compressor) speed and N2 is the high-pressure spool speed, both in percent of a reference RPM."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - N1 and N2",
-    "note": "Standard turbine indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "On a turbine engine, what do the N1 and N2 indications represent?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A thermocouple junction of dissimilar metals generates a millivolt signal by the Seebeck effect; the indicator is essentially a sensitive voltmeter calibrated in degrees.",
-   "whyOthersAreWrong": {
-    "A": "Resistance bulbs are used in some temperature systems, but EGT uses thermocouples.",
-    "C": "Gas-filled Bourdon systems are used for some vapour-pressure temperature gauges, not for EGT.",
-    "D": "Pyrometers exist on some large engines, but the standard EGT system is thermocouple-based."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A thermocouple junction of dissimilar metals generates a millivolt signal by the Seebeck effect; the indicator is essentially a sensitive voltmeter calibrated in degrees.",
+      "whyOthersAreWrong": {
+        "A": "Resistance bulbs are used in some temperature systems, but EGT uses thermocouples.",
+        "C": "Gas-filled Bourdon systems are used for some vapour-pressure temperature gauges, not for EGT.",
+        "D": "Pyrometers exist on some large engines, but the standard EGT system is thermocouple-based."
+      }
+    },
+    "id": "PP-400-004",
+    "options": [
+      {
+        "id": "B",
+        "text": "Two dissimilar metals (for example chromel and alumel) joined at the hot junction, generating a small voltage (millivolts) proportional to temperature, with no external power needed."
+      },
+      {
+        "id": "A",
+        "text": "A resistance change in a bulb, powered by the aircraft bus and sensed by a bridge circuit in the indicator."
+      },
+      {
+        "id": "C",
+        "text": "A Bourdon tube filled with gas that expands with heat and drives the pointer of the gauge."
+      },
+      {
+        "id": "D",
+        "text": "An infrared sensor aimed at the turbine blades, measuring the radiation they give off."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - EGT thermocouples",
+        "note": "Standard temperature indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "An EGT thermocouple system produces its signal by:",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-004",
-  "options": [
-   {
-    "id": "B",
-    "text": "Two dissimilar metals (for example chromel and alumel) joined at the hot junction, generating a small voltage (millivolts) proportional to temperature, with no external power needed."
-   },
-   {
-    "id": "A",
-    "text": "A resistance change in a bulb, powered by the aircraft bus and sensed by a bridge circuit in the indicator."
-   },
-   {
-    "id": "C",
-    "text": "A Bourdon tube filled with gas that expands with heat and drives the pointer of the gauge."
-   },
-   {
-    "id": "D",
-    "text": "An infrared sensor aimed at the turbine blades, measuring the radiation they give off."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - EGT thermocouples",
-    "note": "Standard temperature indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "An EGT thermocouple system produces its signal by:",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P01",
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Manifold pressure is the absolute pressure inside the induction manifold; together with RPM it defines the power the engine is producing.",
-   "whyOthersAreWrong": {
-    "A": "The gauge senses air/mixture pressure, not fuel pressure.",
-    "C": "Magnetos have no pressure indication.",
-    "D": "Turbocharger bearing oil pressure is part of the oil system indication, not the manifold gauge."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P01",
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Manifold pressure is the absolute pressure inside the induction manifold; together with RPM it defines the power the engine is producing.",
+      "whyOthersAreWrong": {
+        "A": "The gauge senses air/mixture pressure, not fuel pressure.",
+        "C": "Magnetos have no pressure indication.",
+        "D": "Turbocharger bearing oil pressure is part of the oil system indication, not the manifold gauge."
+      }
+    },
+    "id": "PP-400-005",
+    "options": [
+      {
+        "id": "B",
+        "text": "The absolute pressure of the air (or fuel-air mixture) in the intake manifold, usually in inches of mercury."
+      },
+      {
+        "id": "A",
+        "text": "The pressure of the fuel in the intake manifold and fuel lines."
+      },
+      {
+        "id": "C",
+        "text": "The pressure difference between the two magnetos on the engine."
+      },
+      {
+        "id": "D",
+        "text": "The oil pressure at the turbocharger bearing housing."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 1 — Manifold Pressure",
+        "note": "Standard pressure indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does a manifold pressure gauge measure on a reciprocating engine?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-005",
-  "options": [
-   {
-    "id": "B",
-    "text": "The absolute pressure of the air (or fuel-air mixture) in the intake manifold, usually in inches of mercury."
-   },
-   {
-    "id": "A",
-    "text": "The pressure of the fuel in the intake manifold and fuel lines."
-   },
-   {
-    "id": "C",
-    "text": "The pressure difference between the two magnetos on the engine."
-   },
-   {
-    "id": "D",
-    "text": "The oil pressure at the turbocharger bearing housing."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 1 — Manifold Pressure",
-    "note": "Standard pressure indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What does a manifold pressure gauge measure on a reciprocating engine?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A direct gauge needs an oil line to the cockpit; a leak there loses oil and creates a fire hazard, so a transmitter at the engine sends an electrical signal instead.",
-   "whyOthersAreWrong": {
-    "A": "Bourdon gauges measure oil pressure well; the issue is the plumbing, not the principle.",
-    "C": "Accuracy is not the main reason; safety and installation are.",
-    "D": "The indicating system must read true pressure; it never artificially raises the reading."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A direct gauge needs an oil line to the cockpit; a leak there loses oil and creates a fire hazard, so a transmitter at the engine sends an electrical signal instead.",
+      "whyOthersAreWrong": {
+        "A": "Bourdon gauges measure oil pressure well; the issue is the plumbing, not the principle.",
+        "C": "Accuracy is not the main reason; safety and installation are.",
+        "D": "The indicating system must read true pressure; it never artificially raises the reading."
+      }
+    },
+    "id": "PP-400-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because a Bourdon tube cannot measure oil pressure at all."
+      },
+      {
+        "id": "C",
+        "text": "Because electric indicators are always more accurate than Bourdon tubes."
+      },
+      {
+        "id": "D",
+        "text": "To make the oil pressure read higher at takeoff."
+      },
+      {
+        "id": "B",
+        "text": "To avoid running a line of hot, high-pressure oil all the way into the cockpit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - remote pressure sensing",
+        "note": "Standard pressure indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why do many aircraft use a remote oil pressure indicating system (transmitter and electric indicator) instead of a direct-reading Bourdon gauge?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-006",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because a Bourdon tube cannot measure oil pressure at all."
-   },
-   {
-    "id": "C",
-    "text": "Because electric indicators are always more accurate than Bourdon tubes."
-   },
-   {
-    "id": "D",
-    "text": "To make the oil pressure read higher at takeoff."
-   },
-   {
-    "id": "B",
-    "text": "To avoid running a line of hot, high-pressure oil all the way into the cockpit."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - remote pressure sensing",
-    "note": "Standard pressure indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why do many aircraft use a remote oil pressure indicating system (transmitter and electric indicator) instead of a direct-reading Bourdon gauge?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Fuel flow is a rate: how fast the engine is burning fuel right now, which the crew uses for power setting and endurance checks.",
-   "whyOthersAreWrong": {
-    "A": "Quantity remaining is the job of the fuel quantity gauges, a different indication.",
-    "C": "Fuel pressure is a separate gauge; flow and pressure are not the same measurement.",
-    "D": "Totalizers exist, but the basic flow indicator shows the rate of consumption."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Fuel flow is a rate: how fast the engine is burning fuel right now, which the crew uses for power setting and endurance checks.",
+      "whyOthersAreWrong": {
+        "A": "Quantity remaining is the job of the fuel quantity gauges, a different indication.",
+        "C": "Fuel pressure is a separate gauge; flow and pressure are not the same measurement.",
+        "D": "Totalizers exist, but the basic flow indicator shows the rate of consumption."
+      }
+    },
+    "id": "PP-400-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total fuel remaining in the tanks."
+      },
+      {
+        "id": "C",
+        "text": "The pressure of the fuel at the carburetor inlet only."
+      },
+      {
+        "id": "B",
+        "text": "The rate at which fuel is being consumed, for example in pounds or gallons per hour."
+      },
+      {
+        "id": "D",
+        "text": "The number of gallons used since the last refuelling only."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - fuel flow",
+        "note": "Standard fuel indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does a fuel flow indicator show the crew?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-007",
-  "options": [
-   {
-    "id": "A",
-    "text": "The total fuel remaining in the tanks."
-   },
-   {
-    "id": "C",
-    "text": "The pressure of the fuel at the carburetor inlet only."
-   },
-   {
-    "id": "B",
-    "text": "The rate at which fuel is being consumed, for example in pounds or gallons per hour."
-   },
-   {
-    "id": "D",
-    "text": "The number of gallons used since the last refuelling only."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - fuel flow",
-    "note": "Standard fuel indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What does a fuel flow indicator show the crew?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.2",
-  "tcTopicTitle": "Fuel and Oil",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.2",
-    "title": "Fuel and Oil"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The gauge and the warning light are independent channels; a faulty switch or wiring can light the warning with healthy pressure, so actual pressure must be verified before drastic action.",
-   "whyOthersAreWrong": {
-    "A": "Engine removal is not the first step for a disagreeing indication; verify the real pressure first.",
-    "C": "Neither channel is automatically right; that is why verification with test equipment is required.",
-    "D": "A low-pressure warning is a serious alert and must be investigated, never simply ignored."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The gauge and the warning light are independent channels; a faulty switch or wiring can light the warning with healthy pressure, so actual pressure must be verified before drastic action.",
+      "whyOthersAreWrong": {
+        "A": "Engine removal is not the first step for a disagreeing indication; verify the real pressure first.",
+        "C": "Neither channel is automatically right; that is why verification with test equipment is required.",
+        "D": "A low-pressure warning is a serious alert and must be investigated, never simply ignored."
+      }
+    },
+    "id": "PP-400-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine must be removed immediately, before any further checks."
+      },
+      {
+        "id": "B",
+        "text": "The two systems use separate senders/switches; check the warning light's pressure switch and wiring, and verify actual oil pressure with a known-good gauge before condemning the engine."
+      },
+      {
+        "id": "C",
+        "text": "The warning light is always right and the gauge is always wrong, so the gauge must be replaced."
+      },
+      {
+        "id": "D",
+        "text": "Warning lights are advisory only and can be ignored when a gauge exists and reads normally."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - oil pressure warning vs gauge",
+        "note": "Scenario built on standard indicating-system practice in FAA-H-8083-32B.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "A pilot reports the oil pressure gauge reading normal but the low oil pressure warning light ON. What should the mechanic consider first?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-008",
-  "options": [
-   {
-    "id": "A",
-    "text": "The engine must be removed immediately, before any further checks."
-   },
-   {
-    "id": "B",
-    "text": "The two systems use separate senders/switches; check the warning light's pressure switch and wiring, and verify actual oil pressure with a known-good gauge before condemning the engine."
-   },
-   {
-    "id": "C",
-    "text": "The warning light is always right and the gauge is always wrong, so the gauge must be replaced."
-   },
-   {
-    "id": "D",
-    "text": "Warning lights are advisory only and can be ignored when a gauge exists and reads normally."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - oil pressure warning vs gauge",
-    "note": "Scenario built on standard indicating-system practice in FAA-H-8083-32B.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "A pilot reports the oil pressure gauge reading normal but the low oil pressure warning light ON. What should the mechanic consider first?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.2",
-  "tcTopicTitle": "Fuel and Oil",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.2",
-    "title": "Fuel and Oil"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Torque is measured from the twist of the shaft transmitting the power: the more torque, the more the shaft deflects, and the system converts that deflection into an indication.",
-   "whyOthersAreWrong": {
-    "A": "Gearbox temperature is monitored separately and does not give torque.",
-    "C": "Tooth counting gives speed (RPM), not torque.",
-    "D": "Fuel flow correlates loosely with power but is not the torque measurement principle."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Torque is measured from the twist of the shaft transmitting the power: the more torque, the more the shaft deflects, and the system converts that deflection into an indication.",
+      "whyOthersAreWrong": {
+        "A": "Gearbox temperature is monitored separately and does not give torque.",
+        "C": "Tooth counting gives speed (RPM), not torque.",
+        "D": "Fuel flow correlates loosely with power but is not the torque measurement principle."
+      }
+    },
+    "id": "PP-400-009",
+    "options": [
+      {
+        "id": "B",
+        "text": "It senses the twisting (deflection) of the power-transmitting shaft or gear under load, which is proportional to torque."
+      },
+      {
+        "id": "A",
+        "text": "It measures the temperature rise across the gearbox under load."
+      },
+      {
+        "id": "C",
+        "text": "It counts the teeth passing a magnetic pickup per minute of rotation."
+      },
+      {
+        "id": "D",
+        "text": "It measures fuel flow and converts it to torque electronically."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - torquemeter principle",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the operating principle of a torque indicating system on a turboprop or turboshaft engine?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-009",
-  "options": [
-   {
-    "id": "B",
-    "text": "It senses the twisting (deflection) of the power-transmitting shaft or gear under load, which is proportional to torque."
-   },
-   {
-    "id": "A",
-    "text": "It measures the temperature rise across the gearbox under load."
-   },
-   {
-    "id": "C",
-    "text": "It counts the teeth passing a magnetic pickup per minute of rotation."
-   },
-   {
-    "id": "D",
-    "text": "It measures fuel flow and converts it to torque electronically."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - torquemeter principle",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 14.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the operating principle of a torque indicating system on a turboprop or turboshaft engine?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.3",
-  "tcTopicTitle": "Ratio/torque/vibration",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.3",
-    "title": "Ratio/torque/vibration"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "EPR compares the pressure of the gas leaving the engine with the pressure of the air entering it; that ratio is a direct measure of the thrust being produced.",
-   "whyOthersAreWrong": {
-    "A": "Oil and fuel pressures are system health indications, not thrust parameters.",
-    "C": "Spool speed ratio is not a defined thrust-setting parameter.",
-    "D": "EGT is a limit/temperature parameter, not a pressure ratio."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "EPR compares the pressure of the gas leaving the engine with the pressure of the air entering it; that ratio is a direct measure of the thrust being produced.",
+      "whyOthersAreWrong": {
+        "A": "Oil and fuel pressures are system health indications, not thrust parameters.",
+        "C": "Spool speed ratio is not a defined thrust-setting parameter.",
+        "D": "EGT is a limit/temperature parameter, not a pressure ratio."
+      }
+    },
+    "id": "PP-400-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ratio of oil pressure to fuel pressure in the engine."
+      },
+      {
+        "id": "C",
+        "text": "The ratio of N1 to N2 spool speeds on the tachometer."
+      },
+      {
+        "id": "B",
+        "text": "The ratio of total pressure at the exhaust (turbine discharge) to total pressure at the engine inlet."
+      },
+      {
+        "id": "D",
+        "text": "The ratio of EGT to outside air temperature in flight."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - EPR",
+        "note": "Standard turbine indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is EPR (engine pressure ratio) as used for setting thrust on many turbojet and turbofan engines?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-010",
-  "options": [
-   {
-    "id": "A",
-    "text": "The ratio of oil pressure to fuel pressure in the engine."
-   },
-   {
-    "id": "C",
-    "text": "The ratio of N1 to N2 spool speeds on the tachometer."
-   },
-   {
-    "id": "B",
-    "text": "The ratio of total pressure at the exhaust (turbine discharge) to total pressure at the engine inlet."
-   },
-   {
-    "id": "D",
-    "text": "The ratio of EGT to outside air temperature in flight."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - EPR",
-    "note": "Standard turbine indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is EPR (engine pressure ratio) as used for setting thrust on many turbojet and turbofan engines?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.3",
-  "tcTopicTitle": "Ratio/torque/vibration",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.3",
-    "title": "Ratio/torque/vibration"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Vibration pickups sense the amplitude of engine vibration; a rising level points to rotor imbalance or mechanical damage and is used both for crew warning and maintenance trending.",
-   "whyOthersAreWrong": {
-    "B": "Airframe turbulence response is not what engine vibration monitoring measures.",
-    "C": "The system monitors and indicates; it does not balance anything automatically.",
-    "D": "Cabin comfort is not the function of the engine vibration system."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Vibration pickups sense the amplitude of engine vibration; a rising level points to rotor imbalance or mechanical damage and is used both for crew warning and maintenance trending.",
+      "whyOthersAreWrong": {
+        "B": "Airframe turbulence response is not what engine vibration monitoring measures.",
+        "C": "The system monitors and indicates; it does not balance anything automatically.",
+        "D": "Cabin comfort is not the function of the engine vibration system."
+      }
+    },
+    "id": "PP-400-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accelerometers (pickups) on the engine detect imbalance or damage, such as a bent fan blade or bearing failure, and warn the crew before secondary damage occurs."
+      },
+      {
+        "id": "B",
+        "text": "It measures how much the airframe shakes during turbulence and cruise flight and records it."
+      },
+      {
+        "id": "C",
+        "text": "It balances the propeller automatically in flight, without crew action, when vibration rises."
+      },
+      {
+        "id": "D",
+        "text": "It records passenger comfort levels in the cabin for the airline's records and reports."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of engine vibration monitoring?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-011",
-  "options": [
-   {
-    "id": "A",
-    "text": "Accelerometers (pickups) on the engine detect imbalance or damage, such as a bent fan blade or bearing failure, and warn the crew before secondary damage occurs."
-   },
-   {
-    "id": "B",
-    "text": "It measures how much the airframe shakes during turbulence and cruise flight and records it."
-   },
-   {
-    "id": "C",
-    "text": "It balances the propeller automatically in flight, without crew action, when vibration rises."
-   },
-   {
-    "id": "D",
-    "text": "It records passenger comfort levels in the cabin for the airline's records and reports."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the purpose of engine vibration monitoring?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.3",
-  "tcTopicTitle": "Ratio/torque/vibration",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.3",
-    "title": "Ratio/torque/vibration"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07",
-   "V04",
-   "V06"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "BITE is the system's self-test capability: it runs checks, detects failures and helps the mechanic identify the faulty LRU without external test gear for the first step.",
-   "whyOthersAreWrong": {
-    "A": "Emergency power for instruments comes from backup buses/batteries, not from BITE.",
-    "C": "Injection timing is a fuel control function, unrelated to BITE.",
-    "D": "BITE is a generic term used across manufacturers, not a thrust-setting product."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07",
+      "V04",
+      "V06"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "BITE is the system's self-test capability: it runs checks, detects failures and helps the mechanic identify the faulty LRU without external test gear for the first step.",
+      "whyOthersAreWrong": {
+        "A": "Emergency power for instruments comes from backup buses/batteries, not from BITE.",
+        "C": "Injection timing is a fuel control function, unrelated to BITE.",
+        "D": "BITE is a generic term used across manufacturers, not a thrust-setting product."
+      }
+    },
+    "id": "PP-400-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Backup Indication Test Equipment; it powers the gauges during a bus failure."
+      },
+      {
+        "id": "C",
+        "text": "Binary Input Timing Encoder; it times the fuel injection."
+      },
+      {
+        "id": "D",
+        "text": "Boeing Integrated Thrust Electronics; it sets takeoff thrust."
+      },
+      {
+        "id": "B",
+        "text": "Built-In Test Equipment; it lets the system test itself and isolate faults to a line-replaceable unit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Fault detection - BITE",
+        "note": "Standard BITE teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does BITE stand for, and what is its purpose in an engine indicating/fault system?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.4",
+    "tcTopicTitle": "Built In Test Equipment (BITE)",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.4",
+        "title": "Built In Test Equipment (BITE)"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-012",
-  "options": [
-   {
-    "id": "A",
-    "text": "Backup Indication Test Equipment; it powers the gauges during a bus failure."
-   },
-   {
-    "id": "C",
-    "text": "Binary Input Timing Encoder; it times the fuel injection."
-   },
-   {
-    "id": "D",
-    "text": "Boeing Integrated Thrust Electronics; it sets takeoff thrust."
-   },
-   {
-    "id": "B",
-    "text": "Built-In Test Equipment; it lets the system test itself and isolate faults to a line-replaceable unit."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Fault detection - BITE",
-    "note": "Standard BITE teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What does BITE stand for, and what is its purpose in an engine indicating/fault system?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.4",
-  "tcTopicTitle": "Built In Test Equipment (BITE)",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.4",
-    "title": "Built In Test Equipment (BITE)"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P07",
-   "V06"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The system stores and correlates fault data so maintenance can go straight to the suspect area, check BITE results and follow the fault isolation manual.",
-   "whyOthersAreWrong": {
-    "A": "Fault detection identifies and reports; it does not repair hardware.",
-    "C": "Data can be transmitted on some fleets, but the system's core job is onboard recording and presentation for the mechanic.",
-    "D": "Faults still occur; the system exists to find them faster."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07",
+      "V06"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The system stores and correlates fault data so maintenance can go straight to the suspect area, check BITE results and follow the fault isolation manual.",
+      "whyOthersAreWrong": {
+        "A": "Fault detection identifies and reports; it does not repair hardware.",
+        "C": "Data can be transmitted on some fleets, but the system's core job is onboard recording and presentation for the mechanic.",
+        "D": "Faults still occur; the system exists to find them faster."
+      }
+    },
+    "id": "PP-400-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "It repairs the fault automatically so no action is needed by the mechanic."
+      },
+      {
+        "id": "C",
+        "text": "It emails the manufacturer, who sends a replacement part to the operator."
+      },
+      {
+        "id": "B",
+        "text": "It records fault messages with the flight phase and time, correlates them, and presents maintenance pages that point to the suspect system or LRU."
+      },
+      {
+        "id": "D",
+        "text": "It prevents the aircraft from ever developing faults, by monitoring itself."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Fault detection - central maintenance systems",
+        "note": "Standard fault-detection teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does a modern centralised fault detection system (such as a CMC with EICAS/ECAM maintenance pages) help the mechanic?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.4",
+    "tcTopicTitle": "Built In Test Equipment (BITE)",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.4",
+        "title": "Built In Test Equipment (BITE)"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-013",
-  "options": [
-   {
-    "id": "A",
-    "text": "It repairs the fault automatically so no action is needed by the mechanic."
-   },
-   {
-    "id": "C",
-    "text": "It emails the manufacturer, who sends a replacement part to the operator."
-   },
-   {
-    "id": "B",
-    "text": "It records fault messages with the flight phase and time, correlates them, and presents maintenance pages that point to the suspect system or LRU."
-   },
-   {
-    "id": "D",
-    "text": "It prevents the aircraft from ever developing faults, by monitoring itself."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Fault detection - central maintenance systems",
-    "note": "Standard fault-detection teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "How does a modern centralised fault detection system (such as a CMC with EICAS/ECAM maintenance pages) help the mechanic?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.4",
-  "tcTopicTitle": "Built In Test Equipment (BITE)",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.4",
-    "title": "Built In Test Equipment (BITE)"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P09"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Trending turns single readings into a picture of engine health: a shrinking EGT margin signals deterioration early enough to plan maintenance.",
-   "whyOthersAreWrong": {
-    "A": "Recorded data never authorises exceeding published limits.",
-    "C": "Trending complements inspections; it does not replace looking inside the engine.",
-    "D": "Flight data recording for investigations is a separate system (FDR); trend monitoring is a daily maintenance tool."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P09"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Trending turns single readings into a picture of engine health: a shrinking EGT margin signals deterioration early enough to plan maintenance.",
+      "whyOthersAreWrong": {
+        "A": "Recorded data never authorises exceeding published limits.",
+        "C": "Trending complements inspections; it does not replace looking inside the engine.",
+        "D": "Flight data recording for investigations is a separate system (FDR); trend monitoring is a daily maintenance tool."
+      }
+    },
+    "id": "PP-400-014",
+    "options": [
+      {
+        "id": "B",
+        "text": "Gradual deterioration shows up as a trend long before a limit is exceeded, so the engine can be serviced or removed on condition instead of failing in service."
+      },
+      {
+        "id": "A",
+        "text": "It lets the crew set higher takeoff power than the manual allows, using the trend data."
+      },
+      {
+        "id": "C",
+        "text": "It replaces the need for borescope inspections and other internal checks."
+      },
+      {
+        "id": "D",
+        "text": "It is only used after an accident, for the investigation of the cause."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
+        "note": "Standard trend monitoring teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the value of engine parameter trend recording (for example EGT margin trending) in a recording system?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.5",
+    "tcTopicTitle": "Fault detection",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.5",
+        "title": "Fault detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-014",
-  "options": [
-   {
-    "id": "B",
-    "text": "Gradual deterioration shows up as a trend long before a limit is exceeded, so the engine can be serviced or removed on condition instead of failing in service."
-   },
-   {
-    "id": "A",
-    "text": "It lets the crew set higher takeoff power than the manual allows, using the trend data."
-   },
-   {
-    "id": "C",
-    "text": "It replaces the need for borescope inspections and other internal checks."
-   },
-   {
-    "id": "D",
-    "text": "It is only used after an accident, for the investigation of the cause."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
-    "note": "Standard trend monitoring teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the value of engine parameter trend recording (for example EGT margin trending) in a recording system?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.5",
-  "tcTopicTitle": "Fault detection",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.5",
-    "title": "Fault detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A running engine with one dead speed indication points at the sensing chain: generator, drive, wiring or indicator. The spool cannot be stopped while the engine runs normally.",
-   "whyOthersAreWrong": {
-    "A": "The LP spool is driven by its turbine; it cannot sit at zero on a running engine.",
-    "C": "The fuel control does not drive the fan directly, and a fuel shutoff would stop the engine, not just the gauge.",
-    "D": "The vibration system does not switch off tachometer indications."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A running engine with one dead speed indication points at the sensing chain: generator, drive, wiring or indicator. The spool cannot be stopped while the engine runs normally.",
+      "whyOthersAreWrong": {
+        "A": "The LP spool is driven by its turbine; it cannot sit at zero on a running engine.",
+        "C": "The fuel control does not drive the fan directly, and a fuel shutoff would stop the engine, not just the gauge.",
+        "D": "The vibration system does not switch off tachometer indications."
+      }
+    },
+    "id": "PP-400-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "The LP spool has stopped while the HP spool keeps running normally."
+      },
+      {
+        "id": "C",
+        "text": "The fuel control has shut off fuel to the fan, stopping the spool."
+      },
+      {
+        "id": "B",
+        "text": "A failure in the tachometer indicating channel, such as the tachometer generator, its drive, wiring or the indicator itself."
+      },
+      {
+        "id": "D",
+        "text": "The vibration system has disabled the tachometer as a precaution."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Tachometer system - troubleshooting",
+        "note": "Scenario built on the tachometer system description in FAA-H-8083-32B.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "A turbine engine is running normally on the ground, but the N1 tachometer reads zero. The engine sounds normal and other indications are normal. What is the most likely cause?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-015",
-  "options": [
-   {
-    "id": "A",
-    "text": "The LP spool has stopped while the HP spool keeps running normally."
-   },
-   {
-    "id": "C",
-    "text": "The fuel control has shut off fuel to the fan, stopping the spool."
-   },
-   {
-    "id": "B",
-    "text": "A failure in the tachometer indicating channel, such as the tachometer generator, its drive, wiring or the indicator itself."
-   },
-   {
-    "id": "D",
-    "text": "The vibration system has disabled the tachometer as a precaution."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Tachometer system - troubleshooting",
-    "note": "Scenario built on the tachometer system description in FAA-H-8083-32B.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "A turbine engine is running normally on the ground, but the N1 tachometer reads zero. The engine sounds normal and other indications are normal. What is the most likely cause?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.1",
-  "tcTopicTitle": "Speed/temperature/pressure indication",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.1",
-    "title": "Speed/temperature/pressure indication"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P09"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A steady loss of EGT margin is the classic signature of gas-path deterioration; trend-based action (wash, inspection, planned removal) is exactly what the recording system is for.",
-   "whyOthersAreWrong": {
-    "A": "Engines do not gain EGT margin with age; a falling margin is wear, not improvement.",
-    "C": "A consistent multi-week trend across flights is real data, not a recording fault to dismiss.",
-    "D": "Using more thrust raises EGT further and accelerates the deterioration."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P09"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A steady loss of EGT margin is the classic signature of gas-path deterioration; trend-based action (wash, inspection, planned removal) is exactly what the recording system is for.",
+      "whyOthersAreWrong": {
+        "A": "Engines do not gain EGT margin with age; a falling margin is wear, not improvement.",
+        "C": "A consistent multi-week trend across flights is real data, not a recording fault to dismiss.",
+        "D": "Using more thrust raises EGT further and accelerates the deterioration."
+      }
+    },
+    "id": "PP-400-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine is improving with use, and the falling margin shows it is running more efficiently."
+      },
+      {
+        "id": "B",
+        "text": "The engine is deteriorating (for example compressor fouling or turbine wear) and should be scheduled for a compressor wash and/or borescope inspection and closer trending before it reaches a limit."
+      },
+      {
+        "id": "C",
+        "text": "The recording system must be faulty, because EGT never changes in service and the trend must be a data error."
+      },
+      {
+        "id": "D",
+        "text": "The crew should simply use more thrust to compensate, and no maintenance action is needed."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
+        "note": "Scenario built on standard trend monitoring practice in FAA-H-8083-32B.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Over several weeks, an engine's recorded EGT margin steadily decreases while vibration stays normal. What is the best interpretation?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.5",
+    "tcTopicTitle": "Fault detection",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.5",
+        "title": "Fault detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-016",
-  "options": [
-   {
-    "id": "A",
-    "text": "The engine is improving with use, and the falling margin shows it is running more efficiently."
-   },
-   {
-    "id": "B",
-    "text": "The engine is deteriorating (for example compressor fouling or turbine wear) and should be scheduled for a compressor wash and/or borescope inspection and closer trending before it reaches a limit."
-   },
-   {
-    "id": "C",
-    "text": "The recording system must be faulty, because EGT never changes in service and the trend must be a data error."
-   },
-   {
-    "id": "D",
-    "text": "The crew should simply use more thrust to compensate, and no maintenance action is needed."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
-    "note": "Scenario built on standard trend monitoring practice in FAA-H-8083-32B.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "Over several weeks, an engine's recorded EGT margin steadily decreases while vibration stays normal. What is the best interpretation?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.5",
-  "tcTopicTitle": "Fault detection",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.5",
-    "title": "Fault detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The hot section lives close to its material limits; overtemperature events creep and weaken blades and vanes, so EGT/TIT limits are hard limits with required maintenance actions after exceedance.",
-   "whyOthersAreWrong": {
-    "A": "Thermocouple life is a minor maintenance item, not the reason for the limits.",
-    "C": "Readability has nothing to do with the importance of the limit.",
-    "D": "Temperature is a monitored limit; fuel scheduling is done by the fuel control using several inputs."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The hot section lives close to its material limits; overtemperature events creep and weaken blades and vanes, so EGT/TIT limits are hard limits with required maintenance actions after exceedance.",
+      "whyOthersAreWrong": {
+        "A": "Thermocouple life is a minor maintenance item, not the reason for the limits.",
+        "C": "Readability has nothing to do with the importance of the limit.",
+        "D": "Temperature is a monitored limit; fuel scheduling is done by the fuel control using several inputs."
+      }
+    },
+    "id": "PP-400-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the thermocouples wear out quickly and must be replaced often."
+      },
+      {
+        "id": "C",
+        "text": "Because the gauge is the hardest to read in the cockpit in flight."
+      },
+      {
+        "id": "D",
+        "text": "Because temperature controls the fuel quantity directly at all times."
+      },
+      {
+        "id": "B",
+        "text": "Because exceeding turbine temperature limits, even briefly, can damage turbine blades and vanes and shorten engine life or cause failure."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - temperature limits",
+        "note": "Standard temperature indication teaching per FAA powerplant handbook.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why are turbine engine temperature indications (EGT/TIT) among the most important limits for the crew to respect?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-017",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because the thermocouples wear out quickly and must be replaced often."
-   },
-   {
-    "id": "C",
-    "text": "Because the gauge is the hardest to read in the cockpit in flight."
-   },
-   {
-    "id": "D",
-    "text": "Because temperature controls the fuel quantity directly at all times."
-   },
-   {
-    "id": "B",
-    "text": "Because exceeding turbine temperature limits, even briefly, can damage turbine blades and vanes and shorten engine life or cause failure."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - temperature limits",
-    "note": "Standard temperature indication teaching per FAA powerplant handbook.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why are turbine engine temperature indications (EGT/TIT) among the most important limits for the crew to respect?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.2",
-  "tcTopicTitle": "Fuel and Oil",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.2",
-    "title": "Fuel and Oil"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Torque does not swing on its own: if power truly fluctuated, RPM, EGT, fuel flow and flight behaviour would follow. One lying indication among steady parameters means the indicating channel is at fault.",
-   "whyOthersAreWrong": {
-    "A": "Surge shows in RPM, EGT and noise/vibration, none of which are present.",
-    "C": "Governor hunting would show as RPM fluctuation first; RPM is steady here.",
-    "D": "A rapidly fluctuating torque gauge is a defect to be investigated, not a normal characteristic."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Torque does not swing on its own: if power truly fluctuated, RPM, EGT, fuel flow and flight behaviour would follow. One lying indication among steady parameters means the indicating channel is at fault.",
+      "whyOthersAreWrong": {
+        "A": "Surge shows in RPM, EGT and noise/vibration, none of which are present.",
+        "C": "Governor hunting would show as RPM fluctuation first; RPM is steady here.",
+        "D": "A rapidly fluctuating torque gauge is a defect to be investigated, not a normal characteristic."
+      }
+    },
+    "id": "PP-400-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine is surging and must be shut down before it is damaged by the surging."
+      },
+      {
+        "id": "C",
+        "text": "The propeller governor is hunting and must be replaced before any other check is made on the engine."
+      },
+      {
+        "id": "B",
+        "text": "The torque indicating channel (sensor, phase-shift pickup or wiring) is faulty, because real torque swings would move the other engine parameters and aircraft performance with it."
+      },
+      {
+        "id": "D",
+        "text": "Fluctuating torque is normal on turboprops and needs no action at any time in service."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Indicating - torquemeter troubleshooting",
+        "note": "Scenario built on standard indicating-system troubleshooting in FAA-H-8083-32B.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "A turboprop shows torque indication fluctuating rapidly in cruise while N1, EGT and fuel flow stay steady and the aircraft flies normally. What is the best first conclusion?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-400-018",
-  "options": [
-   {
-    "id": "A",
-    "text": "The engine is surging and must be shut down before it is damaged by the surging."
-   },
-   {
-    "id": "C",
-    "text": "The propeller governor is hunting and must be replaced before any other check is made on the engine."
-   },
-   {
-    "id": "B",
-    "text": "The torque indicating channel (sensor, phase-shift pickup or wiring) is faulty, because real torque swings would move the other engine parameters and aircraft performance with it."
-   },
-   {
-    "id": "D",
-    "text": "Fluctuating torque is normal on turboprops and needs no action at any time in service."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - torquemeter troubleshooting",
-    "note": "Scenario built on standard indicating-system troubleshooting in FAA-H-8083-32B.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "A turboprop shows torque indication fluctuating rapidly in cruise while N1, EGT and fuel flow stay steady and the aircraft flies normally. What is the best first conclusion?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.3",
-  "tcTopicTitle": "Ratio/torque/vibration",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.3",
-    "title": "Ratio/torque/vibration"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P07",
-   "V06"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "BITE tests the system as it is on the ground; an intermittent harness or junction fault can pass and still have caused real in-flight flags. The recorded history is evidence to work from, not to erase.",
-   "whyOthersAreWrong": {
-    "A": "Deleting history destroys the only record of an intermittent fault and guarantees a repeat.",
-    "C": "Flags are data recorded by the system; they are investigated, not assumed false.",
-    "D": "An exceedance flag triggers the manual's inspection actions for the recorded value and duration, not automatic engine removal."
-   }
-  },
-  "id": "PP-400-019",
-  "options": [
-   {
-    "id": "A",
-    "text": "BITE has cleared the system, so the history can be deleted and forgotten and the aircraft released without further checks."
-   },
-   {
-    "id": "C",
-    "text": "Exceedance flags are always false when BITE passes on the ground, so they can be ignored and the history cleared."
-   },
-   {
-    "id": "D",
-    "text": "The engine must be removed because any exceedance flag means turbine damage has already occurred and is unsafe."
-   },
-   {
-    "id": "B",
-    "text": "The flags are recorded data of real events: intermittent faults often pass a ground BITE, so the EGT sensing circuit (thermocouples, harness, compensating leads) must be inspected and the history kept for troubleshooting."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Fault detection - BITE vs fault history",
-    "note": "Scenario built on standard fault-detection practice in FAA-H-8083-32B.",
-    "topic": "40"
-   }
-  ],
-  "status": "draft",
-  "stem": "A mechanic runs BITE on an engine fault system after a flight with an intermittent EGT indication. BITE reports 'no fault found', but the fault message history shows three EGT exceedance flags that the crew did not see. What is the correct interpretation?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "40.0",
-  "tcSectionTitle": "Power Plant Recording and Indicating Systems",
-  "tcTopicCode": "40.4",
-  "tcTopicTitle": "Built In Test Equipment (BITE)",
-  "topicPath": [
-   {
-    "code": "40.0",
-    "title": "Power Plant Recording and Indicating Systems"
-   },
-   {
-    "code": "40.4",
-    "title": "Built In Test Equipment (BITE)"
-   }
-  ],
-  "version": 1
- }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P07",
+      "V06"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "BITE tests the system as it is on the ground; an intermittent harness or junction fault can pass and still have caused real in-flight flags. The recorded history is evidence to work from, not to erase.",
+      "whyOthersAreWrong": {
+        "A": "Deleting history destroys the only record of an intermittent fault and guarantees a repeat.",
+        "C": "Flags are data recorded by the system; they are investigated, not assumed false.",
+        "D": "An exceedance flag triggers the manual's inspection actions for the recorded value and duration, not automatic engine removal."
+      }
+    },
+    "id": "PP-400-019",
+    "options": [
+      {
+        "id": "A",
+        "text": "BITE has cleared the system, so the history can be deleted and forgotten and the aircraft released without further checks."
+      },
+      {
+        "id": "C",
+        "text": "Exceedance flags are always false when BITE passes on the ground, so they can be ignored and the history cleared."
+      },
+      {
+        "id": "D",
+        "text": "The engine must be removed because any exceedance flag means turbine damage has already occurred and is unsafe."
+      },
+      {
+        "id": "B",
+        "text": "The flags are recorded data of real events: intermittent faults often pass a ground BITE, so the EGT sensing circuit (thermocouples, harness, compensating leads) must be inspected and the history kept for troubleshooting."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Fault detection - BITE vs fault history",
+        "note": "Scenario built on standard fault-detection practice in FAA-H-8083-32B.",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "A mechanic runs BITE on an engine fault system after a flight with an intermittent EGT indication. BITE reports 'no fault found', but the fault message history shows three EGT exceedance flags that the crew did not see. What is the correct interpretation?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.4",
+    "tcTopicTitle": "Built In Test Equipment (BITE)",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.4",
+        "title": "Built In Test Equipment (BITE)"
+      }
+    ],
+    "version": 1
+  }
 ]

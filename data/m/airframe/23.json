@@ -1,977 +1,960 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.1",
-  "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.1",
-    "title": "Landing gear systems — components, adjustment, theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (shock struts)",
-    "note": "Draft for in-app validation."
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear, air-oil struts (par. 9-4 e)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-001",
-  "stem": "In an air-oil (oleo) shock strut, the shock of landing is absorbed by",
-  "options": [
-   {
-    "id": "A",
-    "text": "the tire alone, which flattens under the landing load"
-   },
-   {
-    "id": "B",
-    "text": "a coil spring wound around the outside of the strut barrel"
-   },
-   {
-    "id": "D",
-    "text": "the torque links bending under the load of the landing impact"
-   },
-   {
-    "id": "C",
-    "text": "oil being forced through an orifice as the strut compresses, with compressed air (gas) acting as the spring"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "In an oleo strut, the piston moving into the cylinder forces oil through a small orifice, which absorbs the energy of the impact, while the compressed air charge provides the spring action that extends the strut again.",
-   "whyOthersAreWrong": {
-    "A": "The tire absorbs only a small part of the landing energy; the strut does the main work.",
-    "B": "Spring-oleo struts exist, but in an air-oil strut there is no coil spring doing this job.",
-    "D": "Torque links keep the piston aligned; they must not bend, and they absorb no landing shock."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.1",
+    "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.1",
+        "title": "Landing gear systems — components, adjustment, theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (shock struts)"
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear, air-oil struts (par. 9-4 e)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-001",
+    "stem": "In an air-oil (oleo) shock strut, the shock of landing is absorbed by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the tire alone, which flattens under the landing load"
+      },
+      {
+        "id": "B",
+        "text": "a coil spring wound around the outside of the strut barrel"
+      },
+      {
+        "id": "D",
+        "text": "the torque links bending under the load of the landing impact"
+      },
+      {
+        "id": "C",
+        "text": "oil being forced through an orifice as the strut compresses, with compressed air (gas) acting as the spring"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "In an oleo strut, the piston moving into the cylinder forces oil through a small orifice, which absorbs the energy of the impact, while the compressed air charge provides the spring action that extends the strut again.",
+      "whyOthersAreWrong": {
+        "A": "The tire absorbs only a small part of the landing energy; the strut does the main work.",
+        "B": "Spring-oleo struts exist, but in an air-oil strut there is no coil spring doing this job.",
+        "D": "Torque links keep the piston aligned; they must not bend, and they absorb no landing shock."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.1",
+    "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.1",
+        "title": "Landing gear systems — components, adjustment, theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (torque links)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-002",
+    "stem": "The torque links (scissors) fitted to a shock strut serve to",
+    "options": [
+      {
+        "id": "A",
+        "text": "absorb the landing impact and cushion the strut's compression"
+      },
+      {
+        "id": "C",
+        "text": "steer the nose wheel during taxiing and takeoff"
+      },
+      {
+        "id": "B",
+        "text": "keep the piston and wheel aligned with the cylinder and prevent the piston from rotating"
+      },
+      {
+        "id": "D",
+        "text": "lock the gear in the down position for landing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Torque links join the cylinder and piston so the wheel stays aligned fore and aft and the piston cannot spin in the cylinder, while still allowing the strut to compress and extend.",
+      "whyOthersAreWrong": {
+        "A": "Shock absorption is done by oil and air inside the strut, not by the links.",
+        "C": "On a nose gear the steering actuator turns the strut; the torque links only keep the piston aligned with the part being steered.",
+        "D": "Down-locking is provided by locks and braces, not by the torque links."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.1",
+    "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.1",
+        "title": "Landing gear systems — components, adjustment, theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Inspection of retractable landing gear, anti-retraction system (par. 9-5 c)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-003",
+    "stem": "During a retraction test on jacks, the anti-retraction (squat) switch system must be adjusted so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gear cannot be retracted until the shock strut is fully extended, as it is when the aircraft weight is off the gear"
+      },
+      {
+        "id": "B",
+        "text": "the gear can be selected UP at any time on the ground"
+      },
+      {
+        "id": "C",
+        "text": "the warning horn sounds whenever the gear is down"
+      },
+      {
+        "id": "D",
+        "text": "the gear retracts automatically when the throttles are advanced"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B states the adjustment must be such that the gear control cannot be placed in UP, or the system cannot operate, until the shock strut is at the fully extended position — which only happens once the aircraft is airborne and weight is off the strut.",
+      "whyOthersAreWrong": {
+        "B": "Allowing UP selection on the ground defeats the whole purpose of the safety system.",
+        "C": "The warning horn warns of an unsafe gear condition with power reduced; it must not sound with the gear down and locked.",
+        "D": "Retraction is always a deliberate crew selection, never automatic with throttle movement."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.1",
+    "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.1",
+        "title": "Landing gear systems — components, adjustment, theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear, emergency systems (par. 9-1 b, 9-6)"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-004",
+    "stem": "Which of the following is NOT a method used for emergency landing gear extension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stored nitrogen gas bottles directed into the actuating cylinders"
+      },
+      {
+        "id": "D",
+        "text": "Increasing main hydraulic system pressure above its normal limit"
+      },
+      {
+        "id": "B",
+        "text": "A free-fall (gravity) system with the locks released"
+      },
+      {
+        "id": "C",
+        "text": "A hand-operated mechanical system"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B lists the normal emergency methods: backup hydraulic systems, stored nitrogen bottles blown into the actuators, manual mechanical systems, and free-fall gravity extension. Over-pressurizing a failed main system is not an emergency extension method and would risk further damage.",
+      "whyOthersAreWrong": {
+        "A": "Blow-down bottles are a standard emergency extension method.",
+        "B": "Free-fall extension, with uplocks released so gravity drops the gear, is a standard method.",
+        "C": "Manual cranks and levers are a standard emergency method, especially on smaller aircraft."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.2",
+    "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.2",
+        "title": "Nose wheel steering systems — components, adjustments and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (shimmy dampers)"
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, nose gear and shimmy damper (par. 9-7 b)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-005",
+    "stem": "The purpose of a nose wheel shimmy damper is to",
+    "options": [
+      {
+        "id": "B",
+        "text": "steer the nose wheel during taxi"
+      },
+      {
+        "id": "A",
+        "text": "prevent rapid, uncontrolled oscillation (shimmy) of the nose wheel"
+      },
+      {
+        "id": "C",
+        "text": "absorb the landing shock of the nose gear"
+      },
+      {
+        "id": "D",
+        "text": "centre the wheel after takeoff"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The shimmy damper resists fast side-to-side oscillation of the nose wheel while still allowing slow steering movements. Without it, shimmy can grow violent enough to damage the nose gear.",
+      "whyOthersAreWrong": {
+        "B": "Steering is done by the steering actuator or cables; the damper only resists rapid oscillation.",
+        "C": "Landing shock is absorbed by the nose gear shock strut.",
+        "D": "Centring is done by centring cams/mechanism inside the strut, not by the damper."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.2",
+    "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.2",
+        "title": "Nose wheel steering systems — components, adjustments and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Fixed-gear inspection / landing gear components, torque links and shimmy damper (par. 9-4 h, 9-7 b)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-006",
+    "stem": "A report of nose wheel shimmy during taxi should lead the technician to check, among other items,",
+    "options": [
+      {
+        "id": "A",
+        "text": "the tire pressures of the main wheels only, and their condition"
+      },
+      {
+        "id": "B",
+        "text": "the brake metering valve adjustment and its linkage"
+      },
+      {
+        "id": "D",
+        "text": "the gear warning horn circuit and its switches"
+      },
+      {
+        "id": "C",
+        "text": "the shimmy damper for leakage and proper operation, and the torque link bolts for wear and looseness"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B directs that the nose wheel shimmy damper be checked for proper operation and leakage, and notes that bolts in the torque links and shimmy damper tend to wear and become loose under operational loads — both classic causes of shimmy.",
+      "whyOthersAreWrong": {
+        "A": "Main wheel tire pressure does not cause nose wheel shimmy.",
+        "B": "Brake metering affects braking feel, not nose wheel oscillation.",
+        "D": "The warning horn circuit has no effect on wheel shimmy."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.2",
+    "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.2",
+        "title": "Nose wheel steering systems — components, adjustments and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, nose gear assembly and towing limits (par. 9-7 b)"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-007",
+    "stem": "An aircraft has been towed beyond its nose wheel steering (towing) angle limits. Before further flight, the technician should",
+    "options": [
+      {
+        "id": "A",
+        "text": "do nothing; the limits are only a guide for tug drivers"
+      },
+      {
+        "id": "C",
+        "text": "only check the nose tire for flat spots"
+      },
+      {
+        "id": "B",
+        "text": "closely inspect the entire nose steering assembly, including the steering stops, for damage"
+      },
+      {
+        "id": "D",
+        "text": "re-rig the rudder pedals"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B warns that exceeding the steering or towing stop limits must be followed by a close inspection of the entire nose steering assembly: a broken stop allows turning beyond the design limit and sends excessive loads into the structure and, on some types, the rudder control system.",
+      "whyOthersAreWrong": {
+        "A": "The limits are design limits, not guidance; exceeding them can break stops and overload structure.",
+        "C": "The risk is to stops, linkage, and structure — a tire check alone misses the possible damage.",
+        "D": "Re-rigging pedals does not inspect or repair the damage that over-travel may have caused."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.3",
+    "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.3",
+        "title": "Skids, floats and skis — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Inspection and repair of floats and skis (par. 9-9 a)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A10",
+      "C06"
+    ],
+    "id": "AF-230-008",
+    "stem": "Compared with landplanes, floats require especially frequent inspection mainly because",
+    "options": [
+      {
+        "id": "D",
+        "text": "corrosion of metal parts progresses rapidly, particularly when the aircraft is operated in salt water"
+      },
+      {
+        "id": "A",
+        "text": "floats are made of wood, which rots in the water"
+      },
+      {
+        "id": "B",
+        "text": "floats carry more fuel than wings, so they are opened often"
+      },
+      {
+        "id": "C",
+        "text": "float struts are hydraulically operated and leak fluid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B requires periodic and frequent float inspections because of the rapidity of corrosion on metal parts, particularly in salt water operation; small paint blisters can hide corrosion that must be cleaned and treated before it penetrates the metal.",
+      "whyOthersAreWrong": {
+        "A": "Floats may be metal, wood, or composite; the inspection driver is corrosion, not the material alone.",
+        "B": "Floats do not normally serve as the main fuel tanks.",
+        "C": "Most float struts are fixed structure, not hydraulic units."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.3",
+    "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.3",
+        "title": "Skids, floats and skis — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Floats and skis, types of skis (par. 9-8 a-c)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-009",
+    "stem": "A wheel-ski installation differs from a conventional ski installation in that the wheel-ski",
+    "options": [
+      {
+        "id": "A",
+        "text": "cannot be used on snow at all, and is restricted to paved runways"
+      },
+      {
+        "id": "C",
+        "text": "has a cut-out that lets the tire extend slightly below the ski, so the aircraft can operate from conventional runways as well as snow and ice"
+      },
+      {
+        "id": "B",
+        "text": "replaces the axle with a special ski-only axle, and the wheel is removed for the winter"
+      },
+      {
+        "id": "D",
+        "text": "is made only of wood, since metal skis are not approved for wheels"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B describes the wheel ski as mounted with the tire, with a portion cut out so the tire extends slightly below the ski — allowing operation from hard runways on the wheel and from snow or ice on the ski.",
+      "whyOthersAreWrong": {
+        "A": "Operating on snow and ice is exactly what the ski part is for.",
+        "B": "The conventional ski is the one that replaces the wheel on the axle; the wheel-ski keeps the wheel.",
+        "D": "Skis may be wood, metal, or composite; material does not define the wheel-ski."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.3",
+    "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.3",
+        "title": "Skids, floats and skis — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Inspection and repair of floats and skis, float leak test (par. 9-9 a)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-010",
+    "stem": "After a repair to a sheet-metal float, the float should be leak-tested by",
+    "options": [
+      {
+        "id": "B",
+        "text": "pressurizing it with shop air to maximum pressure"
+      },
+      {
+        "id": "C",
+        "text": "floating the aircraft and watching it for five minutes"
+      },
+      {
+        "id": "D",
+        "text": "spraying the seams with hydraulic fluid"
+      },
+      {
+        "id": "A",
+        "text": "filling it with water and letting it stand for at least 24 hours to see if leaks develop"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B states that a float that has undergone hull repairs should be tested by filling it with water and allowing it to stand for at least 24 hours to see if any leaks develop, with seams waterproofed using suitable fabric and sealing compound.",
+      "whyOthersAreWrong": {
+        "B": "Air pressurization is not the specified test and can distort or damage the float structure.",
+        "C": "Five minutes afloat will not reveal slow seepage through repaired seams.",
+        "D": "Hydraulic fluid is not a leak-test medium for floats and would contaminate the structure."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.3",
+    "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.3",
+        "title": "Skids, floats and skis — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Floats and skis, conventional ski installation (par. 9-8 a)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-011",
+    "stem": "On a conventional ski installation, the check (safety) cable and the shock cord serve to",
+    "options": [
+      {
+        "id": "A",
+        "text": "steer the ski in flight by means of the rudder pedals"
+      },
+      {
+        "id": "C",
+        "text": "retract the ski after takeoff into the wheel well"
+      },
+      {
+        "id": "B",
+        "text": "hold the toe of the ski up and prevent the ski from pivoting through too great an angle in flight"
+      },
+      {
+        "id": "D",
+        "text": "connect the ski to the brake system of the landing gear"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B explains that on a conventional ski the shock cord holds the toe of the ski up when landing, and the safety and check cables prevent the ski from pivoting through too great an angle during flight.",
+      "whyOthersAreWrong": {
+        "A": "The cables do not steer the ski; they only limit and control its attitude.",
+        "C": "A conventional ski is fixed; there is no retraction for the cables to perform.",
+        "D": "Skis have no connection to the wheel brake system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.4",
+    "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.4",
+        "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Tire inspection, surface condition and wear patterns (par. 9-14 g)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-012",
+    "stem": "A tire shows heavy wear in the centre of the tread but little wear at the edges. This wear pattern indicates",
+    "options": [
+      {
+        "id": "A",
+        "text": "over-inflation"
+      },
+      {
+        "id": "B",
+        "text": "under-inflation"
+      },
+      {
+        "id": "C",
+        "text": "a misaligned gear"
+      },
+      {
+        "id": "D",
+        "text": "excessive toe-in"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B: tread worn in the centre but not on the edges indicates the tire is over-inflated, so only the centre band carries the load; wear on the edges but not the centre indicates under-inflation.",
+      "whyOthersAreWrong": {
+        "B": "Under-inflation wears the edges (shoulders) of the tread, not the centre.",
+        "C": "Gear misalignment causes uneven wear from one side to the other, not centre-only wear.",
+        "D": "Toe-in also produces side-to-side uneven wear, not the centre-wear pattern of over-inflation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.4",
+    "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.4",
+        "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, brakes (par. 9-7 f)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-013",
+    "stem": "Brake discs are found to be discoloured during inspection. This is an indication that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the brakes are new and not yet bedded in"
+      },
+      {
+        "id": "D",
+        "text": "the brakes have overheated, and the discoloured discs should be replaced"
+      },
+      {
+        "id": "B",
+        "text": "the wrong hydraulic fluid was used in the reservoir"
+      },
+      {
+        "id": "C",
+        "text": "the discs only need to be cleaned and returned to service"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B directs inspection of brakes for wear, cracks, warpage, and corrosion, and states that discoloured brake discs are an indication of overheated brakes and should be replaced in accordance with the manufacturer's recommendations.",
+      "whyOthersAreWrong": {
+        "A": "New discs are not discoloured by heat; discolouration is a heat-damage sign.",
+        "B": "Fluid type does not discolour brake discs; overheating does.",
+        "C": "Heat-damaged discs are replaced, not simply cleaned and returned."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.4",
+    "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.4",
+        "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, wheel bearings (par. 9-7 e) / wheel installation (par. 9-21)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-014",
+    "stem": "When installing a wheel, the axle (retaining) nut should be tightened so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the wheel cannot rotate at all"
+      },
+      {
+        "id": "B",
+        "text": "the bearing is preloaded as tightly as possible to remove all play"
+      },
+      {
+        "id": "D",
+        "text": "the nut is left loose so the wheel can float on the axle"
+      },
+      {
+        "id": "C",
+        "text": "there is no bearing preload problem — the wheel turns freely with no side play and no drag from an over-tightened bearing"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B warns to avoid pre-loading the wheel bearing when installing the wheel: tighten the axle nut just enough to prevent wheel drag or side play, rotating the wheel while tightening where the manufacturer specifies a two-step torque procedure.",
+      "whyOthersAreWrong": {
+        "A": "A wheel that cannot rotate has been grossly over-tightened and its bearings will be damaged.",
+        "B": "Maximum preload destroys bearings; the requirement is free rotation without side play.",
+        "D": "A loose nut allows side play and damages the axle and bearings."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "23.0",
+    "tcSectionTitle": "Landing Gear Systems",
+    "tcTopicCode": "23.4",
+    "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "23.0",
+        "title": "Landing Gear Systems"
+      },
+      {
+        "code": "23.4",
+        "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "23.0",
+        "locator": "AC 43.13-1B, Chapter 9 — Tire maintenance, personal safety and wheel disassembly (par. 9-16, 9-17)"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A10"
+    ],
+    "id": "AF-230-015",
+    "stem": "Before attempting to disassemble an aircraft wheel (removing wheel bolts or breaking the tire bead), the technician must first",
+    "options": [
+      {
+        "id": "B",
+        "text": "completely deflate the tire"
+      },
+      {
+        "id": "A",
+        "text": "inflate the tire so the bead separates easily"
+      },
+      {
+        "id": "C",
+        "text": "remove the axle nut with the tire still inflated"
+      },
+      {
+        "id": "D",
+        "text": "heat the wheel flange with a torch"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B is explicit: do not attempt to disassemble a wheel until the tire has been completely deflated, otherwise explosive separation of wheel components can cause serious injury. The valve core must also not be removed until pressure has been released, as it can eject at high velocity.",
+      "whyOthersAreWrong": {
+        "A": "Adding pressure makes an explosive separation more likely and more violent.",
+        "C": "Working on the wheel hardware while the tire is inflated risks explosive separation of the wheel halves.",
+        "D": "Heat damages the wheel and tire and does nothing to make disassembly safe."
+      }
+    }
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.1",
-  "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.1",
-    "title": "Landing gear systems — components, adjustment, theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (torque links)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-002",
-  "stem": "The torque links (scissors) fitted to a shock strut serve to",
-  "options": [
-   {
-    "id": "A",
-    "text": "absorb the landing impact and cushion the strut's compression"
-   },
-   {
-    "id": "C",
-    "text": "steer the nose wheel during taxiing and takeoff"
-   },
-   {
-    "id": "B",
-    "text": "keep the piston and wheel aligned with the cylinder and prevent the piston from rotating"
-   },
-   {
-    "id": "D",
-    "text": "lock the gear in the down position for landing"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Torque links join the cylinder and piston so the wheel stays aligned fore and aft and the piston cannot spin in the cylinder, while still allowing the strut to compress and extend.",
-   "whyOthersAreWrong": {
-    "A": "Shock absorption is done by oil and air inside the strut, not by the links.",
-    "C": "On a nose gear the steering actuator turns the strut; the torque links only keep the piston aligned with the part being steered.",
-    "D": "Down-locking is provided by locks and braces, not by the torque links."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.1",
-  "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.1",
-    "title": "Landing gear systems — components, adjustment, theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Inspection of retractable landing gear, anti-retraction system (par. 9-5 c)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-003",
-  "stem": "During a retraction test on jacks, the anti-retraction (squat) switch system must be adjusted so that",
-  "options": [
-   {
-    "id": "A",
-    "text": "the gear cannot be retracted until the shock strut is fully extended, as it is when the aircraft weight is off the gear"
-   },
-   {
-    "id": "B",
-    "text": "the gear can be selected UP at any time on the ground"
-   },
-   {
-    "id": "C",
-    "text": "the warning horn sounds whenever the gear is down"
-   },
-   {
-    "id": "D",
-    "text": "the gear retracts automatically when the throttles are advanced"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B states the adjustment must be such that the gear control cannot be placed in UP, or the system cannot operate, until the shock strut is at the fully extended position — which only happens once the aircraft is airborne and weight is off the strut.",
-   "whyOthersAreWrong": {
-    "B": "Allowing UP selection on the ground defeats the whole purpose of the safety system.",
-    "C": "The warning horn warns of an unsafe gear condition with power reduced; it must not sound with the gear down and locked.",
-    "D": "Retraction is always a deliberate crew selection, never automatic with throttle movement."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.1",
-  "tcTopicTitle": "Landing gear systems — components, adjustment, theory and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.1",
-    "title": "Landing gear systems — components, adjustment, theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear, emergency systems (par. 9-1 b, 9-6)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-004",
-  "stem": "Which of the following is NOT a method used for emergency landing gear extension?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Stored nitrogen gas bottles directed into the actuating cylinders"
-   },
-   {
-    "id": "D",
-    "text": "Increasing main hydraulic system pressure above its normal limit"
-   },
-   {
-    "id": "B",
-    "text": "A free-fall (gravity) system with the locks released"
-   },
-   {
-    "id": "C",
-    "text": "A hand-operated mechanical system"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B lists the normal emergency methods: backup hydraulic systems, stored nitrogen bottles blown into the actuators, manual mechanical systems, and free-fall gravity extension. Over-pressurizing a failed main system is not an emergency extension method and would risk further damage.",
-   "whyOthersAreWrong": {
-    "A": "Blow-down bottles are a standard emergency extension method.",
-    "B": "Free-fall extension, with uplocks released so gravity drops the gear, is a standard method.",
-    "C": "Manual cranks and levers are a standard emergency method, especially on smaller aircraft."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.2",
-  "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.2",
-    "title": "Nose wheel steering systems — components, adjustments and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft landing gear systems (shimmy dampers)",
-    "note": "Draft for in-app validation."
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, nose gear and shimmy damper (par. 9-7 b)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-005",
-  "stem": "The purpose of a nose wheel shimmy damper is to",
-  "options": [
-   {
-    "id": "B",
-    "text": "steer the nose wheel during taxi"
-   },
-   {
-    "id": "A",
-    "text": "prevent rapid, uncontrolled oscillation (shimmy) of the nose wheel"
-   },
-   {
-    "id": "C",
-    "text": "absorb the landing shock of the nose gear"
-   },
-   {
-    "id": "D",
-    "text": "centre the wheel after takeoff"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The shimmy damper resists fast side-to-side oscillation of the nose wheel while still allowing slow steering movements. Without it, shimmy can grow violent enough to damage the nose gear.",
-   "whyOthersAreWrong": {
-    "B": "Steering is done by the steering actuator or cables; the damper only resists rapid oscillation.",
-    "C": "Landing shock is absorbed by the nose gear shock strut.",
-    "D": "Centring is done by centring cams/mechanism inside the strut, not by the damper."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.2",
-  "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.2",
-    "title": "Nose wheel steering systems — components, adjustments and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Fixed-gear inspection / landing gear components, torque links and shimmy damper (par. 9-4 h, 9-7 b)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-006",
-  "stem": "A report of nose wheel shimmy during taxi should lead the technician to check, among other items,",
-  "options": [
-   {
-    "id": "A",
-    "text": "the tire pressures of the main wheels only, and their condition"
-   },
-   {
-    "id": "B",
-    "text": "the brake metering valve adjustment and its linkage"
-   },
-   {
-    "id": "D",
-    "text": "the gear warning horn circuit and its switches"
-   },
-   {
-    "id": "C",
-    "text": "the shimmy damper for leakage and proper operation, and the torque link bolts for wear and looseness"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B directs that the nose wheel shimmy damper be checked for proper operation and leakage, and notes that bolts in the torque links and shimmy damper tend to wear and become loose under operational loads — both classic causes of shimmy.",
-   "whyOthersAreWrong": {
-    "A": "Main wheel tire pressure does not cause nose wheel shimmy.",
-    "B": "Brake metering affects braking feel, not nose wheel oscillation.",
-    "D": "The warning horn circuit has no effect on wheel shimmy."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.2",
-  "tcTopicTitle": "Nose wheel steering systems — components, adjustments and application",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.2",
-    "title": "Nose wheel steering systems — components, adjustments and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, nose gear assembly and towing limits (par. 9-7 b)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-007",
-  "stem": "An aircraft has been towed beyond its nose wheel steering (towing) angle limits. Before further flight, the technician should",
-  "options": [
-   {
-    "id": "A",
-    "text": "do nothing; the limits are only a guide for tug drivers"
-   },
-   {
-    "id": "C",
-    "text": "only check the nose tire for flat spots"
-   },
-   {
-    "id": "B",
-    "text": "closely inspect the entire nose steering assembly, including the steering stops, for damage"
-   },
-   {
-    "id": "D",
-    "text": "re-rig the rudder pedals"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B warns that exceeding the steering or towing stop limits must be followed by a close inspection of the entire nose steering assembly: a broken stop allows turning beyond the design limit and sends excessive loads into the structure and, on some types, the rudder control system.",
-   "whyOthersAreWrong": {
-    "A": "The limits are design limits, not guidance; exceeding them can break stops and overload structure.",
-    "C": "The risk is to stops, linkage, and structure — a tire check alone misses the possible damage.",
-    "D": "Re-rigging pedals does not inspect or repair the damage that over-travel may have caused."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.3",
-  "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.3",
-    "title": "Skids, floats and skis — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Inspection and repair of floats and skis (par. 9-9 a)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A10",
-   "C06"
-  ],
-  "id": "AF-230-008",
-  "stem": "Compared with landplanes, floats require especially frequent inspection mainly because",
-  "options": [
-   {
-    "id": "D",
-    "text": "corrosion of metal parts progresses rapidly, particularly when the aircraft is operated in salt water"
-   },
-   {
-    "id": "A",
-    "text": "floats are made of wood, which rots in the water"
-   },
-   {
-    "id": "B",
-    "text": "floats carry more fuel than wings, so they are opened often"
-   },
-   {
-    "id": "C",
-    "text": "float struts are hydraulically operated and leak fluid"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B requires periodic and frequent float inspections because of the rapidity of corrosion on metal parts, particularly in salt water operation; small paint blisters can hide corrosion that must be cleaned and treated before it penetrates the metal.",
-   "whyOthersAreWrong": {
-    "A": "Floats may be metal, wood, or composite; the inspection driver is corrosion, not the material alone.",
-    "B": "Floats do not normally serve as the main fuel tanks.",
-    "C": "Most float struts are fixed structure, not hydraulic units."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.3",
-  "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.3",
-    "title": "Skids, floats and skis — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Floats and skis, types of skis (par. 9-8 a-c)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-009",
-  "stem": "A wheel-ski installation differs from a conventional ski installation in that the wheel-ski",
-  "options": [
-   {
-    "id": "A",
-    "text": "cannot be used on snow at all, and is restricted to paved runways"
-   },
-   {
-    "id": "C",
-    "text": "has a cut-out that lets the tire extend slightly below the ski, so the aircraft can operate from conventional runways as well as snow and ice"
-   },
-   {
-    "id": "B",
-    "text": "replaces the axle with a special ski-only axle, and the wheel is removed for the winter"
-   },
-   {
-    "id": "D",
-    "text": "is made only of wood, since metal skis are not approved for wheels"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B describes the wheel ski as mounted with the tire, with a portion cut out so the tire extends slightly below the ski — allowing operation from hard runways on the wheel and from snow or ice on the ski.",
-   "whyOthersAreWrong": {
-    "A": "Operating on snow and ice is exactly what the ski part is for.",
-    "B": "The conventional ski is the one that replaces the wheel on the axle; the wheel-ski keeps the wheel.",
-    "D": "Skis may be wood, metal, or composite; material does not define the wheel-ski."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.3",
-  "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.3",
-    "title": "Skids, floats and skis — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Inspection and repair of floats and skis, float leak test (par. 9-9 a)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-010",
-  "stem": "After a repair to a sheet-metal float, the float should be leak-tested by",
-  "options": [
-   {
-    "id": "B",
-    "text": "pressurizing it with shop air to maximum pressure"
-   },
-   {
-    "id": "C",
-    "text": "floating the aircraft and watching it for five minutes"
-   },
-   {
-    "id": "D",
-    "text": "spraying the seams with hydraulic fluid"
-   },
-   {
-    "id": "A",
-    "text": "filling it with water and letting it stand for at least 24 hours to see if leaks develop"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B states that a float that has undergone hull repairs should be tested by filling it with water and allowing it to stand for at least 24 hours to see if any leaks develop, with seams waterproofed using suitable fabric and sealing compound.",
-   "whyOthersAreWrong": {
-    "B": "Air pressurization is not the specified test and can distort or damage the float structure.",
-    "C": "Five minutes afloat will not reveal slow seepage through repaired seams.",
-    "D": "Hydraulic fluid is not a leak-test medium for floats and would contaminate the structure."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.3",
-  "tcTopicTitle": "Skids, floats and skis — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.3",
-    "title": "Skids, floats and skis — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Floats and skis, conventional ski installation (par. 9-8 a)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-011",
-  "stem": "On a conventional ski installation, the check (safety) cable and the shock cord serve to",
-  "options": [
-   {
-    "id": "A",
-    "text": "steer the ski in flight by means of the rudder pedals"
-   },
-   {
-    "id": "C",
-    "text": "retract the ski after takeoff into the wheel well"
-   },
-   {
-    "id": "B",
-    "text": "hold the toe of the ski up and prevent the ski from pivoting through too great an angle in flight"
-   },
-   {
-    "id": "D",
-    "text": "connect the ski to the brake system of the landing gear"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B explains that on a conventional ski the shock cord holds the toe of the ski up when landing, and the safety and check cables prevent the ski from pivoting through too great an angle during flight.",
-   "whyOthersAreWrong": {
-    "A": "The cables do not steer the ski; they only limit and control its attitude.",
-    "C": "A conventional ski is fixed; there is no retraction for the cables to perform.",
-    "D": "Skis have no connection to the wheel brake system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.4",
-  "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.4",
-    "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Tire inspection, surface condition and wear patterns (par. 9-14 g)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-012",
-  "stem": "A tire shows heavy wear in the centre of the tread but little wear at the edges. This wear pattern indicates",
-  "options": [
-   {
-    "id": "A",
-    "text": "over-inflation"
-   },
-   {
-    "id": "B",
-    "text": "under-inflation"
-   },
-   {
-    "id": "C",
-    "text": "a misaligned gear"
-   },
-   {
-    "id": "D",
-    "text": "excessive toe-in"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B: tread worn in the centre but not on the edges indicates the tire is over-inflated, so only the centre band carries the load; wear on the edges but not the centre indicates under-inflation.",
-   "whyOthersAreWrong": {
-    "B": "Under-inflation wears the edges (shoulders) of the tread, not the centre.",
-    "C": "Gear misalignment causes uneven wear from one side to the other, not centre-only wear.",
-    "D": "Toe-in also produces side-to-side uneven wear, not the centre-wear pattern of over-inflation."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.4",
-  "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.4",
-    "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, brakes (par. 9-7 f)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-013",
-  "stem": "Brake discs are found to be discoloured during inspection. This is an indication that",
-  "options": [
-   {
-    "id": "A",
-    "text": "the brakes are new and not yet bedded in"
-   },
-   {
-    "id": "D",
-    "text": "the brakes have overheated, and the discoloured discs should be replaced"
-   },
-   {
-    "id": "B",
-    "text": "the wrong hydraulic fluid was used in the reservoir"
-   },
-   {
-    "id": "C",
-    "text": "the discs only need to be cleaned and returned to service"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B directs inspection of brakes for wear, cracks, warpage, and corrosion, and states that discoloured brake discs are an indication of overheated brakes and should be replaced in accordance with the manufacturer's recommendations.",
-   "whyOthersAreWrong": {
-    "A": "New discs are not discoloured by heat; discolouration is a heat-damage sign.",
-    "B": "Fluid type does not discolour brake discs; overheating does.",
-    "C": "Heat-damaged discs are replaced, not simply cleaned and returned."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.4",
-  "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.4",
-    "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Landing gear components, wheel bearings (par. 9-7 e) / wheel installation (par. 9-21)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-014",
-  "stem": "When installing a wheel, the axle (retaining) nut should be tightened so that",
-  "options": [
-   {
-    "id": "A",
-    "text": "the wheel cannot rotate at all"
-   },
-   {
-    "id": "B",
-    "text": "the bearing is preloaded as tightly as possible to remove all play"
-   },
-   {
-    "id": "D",
-    "text": "the nut is left loose so the wheel can float on the axle"
-   },
-   {
-    "id": "C",
-    "text": "there is no bearing preload problem — the wheel turns freely with no side play and no drag from an over-tightened bearing"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B warns to avoid pre-loading the wheel bearing when installing the wheel: tighten the axle nut just enough to prevent wheel drag or side play, rotating the wheel while tightening where the manufacturer specifies a two-step torque procedure.",
-   "whyOthersAreWrong": {
-    "A": "A wheel that cannot rotate has been grossly over-tightened and its bearings will be damaged.",
-    "B": "Maximum preload destroys bearings; the requirement is free rotation without side play.",
-    "D": "A loose nut allows side play and damages the axle and bearings."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "23.0",
-  "tcSectionTitle": "Landing Gear Systems",
-  "tcTopicCode": "23.4",
-  "tcTopicTitle": "Wheels, tires and brakes — theory, components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "23.0",
-    "title": "Landing Gear Systems"
-   },
-   {
-    "code": "23.4",
-    "title": "Wheels, tires and brakes — theory, components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "23.0",
-    "locator": "AC 43.13-1B, Chapter 9 — Tire maintenance, personal safety and wheel disassembly (par. 9-16, 9-17)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A10"
-  ],
-  "id": "AF-230-015",
-  "stem": "Before attempting to disassemble an aircraft wheel (removing wheel bolts or breaking the tire bead), the technician must first",
-  "options": [
-   {
-    "id": "B",
-    "text": "completely deflate the tire"
-   },
-   {
-    "id": "A",
-    "text": "inflate the tire so the bead separates easily"
-   },
-   {
-    "id": "C",
-    "text": "remove the axle nut with the tire still inflated"
-   },
-   {
-    "id": "D",
-    "text": "heat the wheel flange with a torch"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B is explicit: do not attempt to disassemble a wheel until the tire has been completely deflated, otherwise explosive separation of wheel components can cause serious injury. The valve core must also not be removed until pressure has been released, as it can eject at high velocity.",
-   "whyOthersAreWrong": {
-    "A": "Adding pressure makes an explosive separation more likely and more violent.",
-    "C": "Working on the wheel hardware while the tire is inflated risks explosive separation of the wheel halves.",
-    "D": "Heat damages the wheel and tire and does nothing to make disassembly safe."
-   }
-  }
- }
 ]

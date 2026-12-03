@@ -1,19 +1,13 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUser } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
-async function currentUser() {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  return prisma.user.findUnique({ where: { id: session.userId } });
-}
+// F9 (Missão 4): resolução de sessão partilhada (getSessionUser) — os
+// chamadores usam só id/email. (Antes: currentUser() inline idêntico.)
+const currentUser = getSessionUser;
 
 export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));
@@ -53,9 +47,45 @@ export async function GET() {
   if (!user || !(await isSiteAdmin(user.email))) {
     return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
   }
+  // NF-01: a página /app/admin/feedback consome esta lista — inclui o
+  // autor (email/username da conta, quando o envio foi feito logado)
+  // para o admin saber quem reportou sem cruzar userId à mão.
   const items = await prisma.feedback.findMany({
     orderBy: { createdAt: 'desc' },
     take: 100,
+    include: { user: { select: { email: true, username: true } } },
   });
   return NextResponse.json({ ok: true, items });
+}
+
+// NF-01: marcar um feedback como tratado (NEW → DONE) ou reabri-lo
+// (DONE → NEW). Vive NESTA rota (e não em /api/admin/*) porque é a
+// mesma recurso/colecção do GET admin acima e reutiliza o mesmo gate
+// (sessão-BD + isSiteAdmin); as rotas /api/admin/* são colecções
+// próprias sem GET público irmão. Sem migração: Feedback.status já
+// existe com default "NEW".
+export async function PATCH(req: NextRequest) {
+  const user = await currentUser();
+  if (!user || !(await isSiteAdmin(user.email))) {
+    return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
+  }
+  const body = await req.json().catch(() => ({} as any));
+  const id = String(body?.id ?? '').trim();
+  const status = String(body?.status ?? '');
+  if (!id) {
+    return NextResponse.json({ ok: false, error: 'id is required' }, { status: 400 });
+  }
+  if (status !== 'NEW' && status !== 'DONE') {
+    return NextResponse.json({ ok: false, error: 'status must be NEW or DONE' }, { status: 400 });
+  }
+  const existing = await prisma.feedback.findUnique({ where: { id } });
+  if (!existing) {
+    return NextResponse.json({ ok: false, error: 'Feedback not found' }, { status: 404 });
+  }
+  const item = await prisma.feedback.update({
+    where: { id },
+    data: { status },
+    include: { user: { select: { email: true, username: true } } },
+  });
+  return NextResponse.json({ ok: true, item });
 }

@@ -1,8 +1,7 @@
 import 'server-only';
-import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 import { isAdminEmail } from '@/lib/adminAuth';
 import { hasActiveAdminGrant } from '@/lib/siteAdmin';
 import { hasBlanketReviewerGrant } from '@/lib/grants';
@@ -26,14 +25,16 @@ export function hubDisplayName(u: { email: string; username: string | null }): s
   return u.username?.trim() || u.email.split('@')[0];
 }
 
-/** Usuário logado a partir do cookie de sessão assinado (mesmo padrão do feedback). */
+/**
+ * Usuário logado do Hub. Variante legítima do F9: devolve o PERFIL Hub
+ * ({ id, email, username }), por isso não é getSessionUser — mas a
+ * resolução da sessão (cookie assinado → Session na BD → expiração)
+ * delega no helper partilhado getSessionUserId (serverAuth).
+ */
 export async function getHubUser(): Promise<HubUser | null> {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  const user = await prisma.user.findUnique({ where: { id: session.userId } });
+  const userId = await getSessionUserId();
+  if (!userId) return null;
+  const user = await prisma.user.findUnique({ where: { id: userId } });
   if (!user) return null;
   return { id: user.id, email: user.email, username: user.username };
 }

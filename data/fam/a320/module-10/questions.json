@@ -1,1282 +1,1291 @@
 [
- {
-  "id": "FAM-A320-M10-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.1",
-  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.1",
-    "title": "The Transit Check: Chocks On to Chocks Off"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the correct first information step on arrival, before opening panels?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Read the PFR and the crew report"
-   },
-   {
-    "id": "B",
-    "text": "Open the avionics bay"
-   },
-   {
-    "id": "C",
-    "text": "Start the APU"
-   },
-   {
-    "id": "D",
-    "text": "Top up hydraulics"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
-    "area": "ATA 31 CFDS",
-    "topic": "10.1",
-    "locator": "Capstone lesson 10.1",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Information first: the aircraft's recorded story (PFR) plus the crew's account guides everything after.",
-   "whyOthersAreWrong": {
-    "B": "Panels come after the story is known.",
-    "C": "The APU is a servicing decision, not an information step.",
-    "D": "Quantities are checked later, in configuration."
-   }
+  {
+    "id": "FAM-A320-M10-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.1",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the correct first information step on arrival, before opening panels?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read the PFR and the crew report"
+      },
+      {
+        "id": "B",
+        "text": "Open the avionics bay"
+      },
+      {
+        "id": "C",
+        "text": "Start the APU"
+      },
+      {
+        "id": "D",
+        "text": "Top up hydraulics"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+        "area": "ATA 31 CFDS",
+        "topic": "10.1",
+        "locator": "Capstone lesson 10.1",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Information first: the aircraft's recorded story (PFR) plus the crew's account guides everything after.",
+      "whyOthersAreWrong": {
+        "B": "Panels come after the story is known.",
+        "C": "The APU is a servicing decision, not an information step.",
+        "D": "Quantities are checked later, in configuration."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "capstone",
+      "sequence"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "sequence"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.1",
-  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.1",
-    "title": "The Transit Check: Chocks On to Chocks Off"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "With engines shut down on arrival, ground power priority is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "APU first, then GPU"
-   },
-   {
-    "id": "C",
-    "text": "Batteries first"
-   },
-   {
-    "id": "B",
-    "text": "GPU first, then the APU generator"
-   },
-   {
-    "id": "D",
-    "text": "RAT first"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "10.1",
-    "locator": "Backbone p. 7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Ground priority with engines off: GPU, then APU generator.",
-   "whyOthersAreWrong": {
-    "A": "The order is GPU before APU.",
-    "C": "Batteries are backup, not priority.",
-    "D": "The RAT is an airborne emergency source."
-   }
+  {
+    "id": "FAM-A320-M10-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.1",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With engines shut down on arrival, ground power priority is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "APU first, then GPU"
+      },
+      {
+        "id": "C",
+        "text": "Batteries first"
+      },
+      {
+        "id": "B",
+        "text": "GPU first, then the APU generator"
+      },
+      {
+        "id": "D",
+        "text": "RAT first"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "10.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Ground priority with engines off: GPU, then APU generator.",
+      "whyOthersAreWrong": {
+        "A": "The order is GPU before APU.",
+        "C": "Batteries are backup, not priority.",
+        "D": "The RAT is an airborne emergency source."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["V07"],
+    "tags": [
+      "capstone",
+      "electrical"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "capstone",
-   "electrical"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.1",
-  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.1",
-    "title": "The Transit Check: Chocks On to Chocks Off"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the walk-around you find the crew oxygen overboard discharge indicator (green blow-out disc) missing. This means:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The system is normal and ready for flight"
-   },
-   {
-    "id": "C",
-    "text": "A discharge occurred — a servicing and investigation item"
-   },
-   {
-    "id": "B",
-    "text": "The cylinder is overfull after servicing"
-   },
-   {
-    "id": "D",
-    "text": "The disc needs repainting at the next check"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "10.1",
-    "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Missing green disc = discharge occurred. Green disc present = OK. There is no 'yellow disc' indication: the green overboard discharge indicator is either present or blown out/missing. The missing disc reveals the yellow reflective washer behind it.",
-   "whyOthersAreWrong": {
-    "A": "Normal is the green disc present.",
-    "B": "Overfull is not a disc meaning.",
-    "D": "The disc is an indicator, not paintwork — a missing disc is a discharge indication, not cosmetic damage."
-   }
+  {
+    "id": "FAM-A320-M10-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.1",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the walk-around you find the crew oxygen overboard discharge indicator (green blow-out disc) missing. This means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The system is normal and ready for flight"
+      },
+      {
+        "id": "C",
+        "text": "A discharge occurred — a servicing and investigation item"
+      },
+      {
+        "id": "B",
+        "text": "The cylinder is overfull after servicing"
+      },
+      {
+        "id": "D",
+        "text": "The disc needs repainting at the next check"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "10.1",
+        "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Missing green disc = discharge occurred. Green disc present = OK. There is no 'yellow disc' indication: the green overboard discharge indicator is either present or blown out/missing. The missing disc reveals the yellow reflective washer behind it.",
+      "whyOthersAreWrong": {
+        "A": "Normal is the green disc present.",
+        "B": "Overfull is not a disc meaning.",
+        "D": "The disc is an indicator, not paintwork — a missing disc is a discharge indication, not cosmetic damage."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A12"],
+    "tags": [
+      "capstone",
+      "oxygen"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "oxygen"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.1",
-  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.1",
-    "title": "The Transit Check: Chocks On to Chocks Off"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "You find a popped IDG DPI on the walk-around. Correct action:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Push it back in and say nothing to anyone about it"
-   },
-   {
-    "id": "B",
-    "text": "Shut down the IDG immediately before departure from the gate"
-   },
-   {
-    "id": "D",
-    "text": "Record it and follow the AMM task for the IDG - oil has been bypassing the clogged filter"
-   },
-   {
-    "id": "C",
-    "text": "Ignore it - it is cosmetic and needs no action at all"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "10.1",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The DPI tells you the filter clogged and oil bypassed it. It is a servicing message with a procedure, not a cosmetic detail.",
-   "whyOthersAreWrong": {
-    "A": "Resetting without action hides a real condition.",
-    "B": "Shutdown triggers are overheat/low pressure, not the DPI alone.",
-    "C": "A filter bypass is never cosmetic."
-   }
+  {
+    "id": "FAM-A320-M10-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.1",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "You find a popped IDG DPI on the walk-around. Correct action:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Push it back in and say nothing to anyone about it"
+      },
+      {
+        "id": "B",
+        "text": "Shut down the IDG immediately before departure from the gate"
+      },
+      {
+        "id": "D",
+        "text": "Record it and follow the AMM task for the IDG - oil has been bypassing the clogged filter"
+      },
+      {
+        "id": "C",
+        "text": "Ignore it - it is cosmetic and needs no action at all"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "10.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The DPI tells you the filter clogged and oil bypassed it. It is a servicing message with a procedure, not a cosmetic detail.",
+      "whyOthersAreWrong": {
+        "A": "Resetting without action hides a real condition.",
+        "B": "Shutdown triggers are overheat/low pressure, not the DPI alone.",
+        "C": "A filter bypass is never cosmetic."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["V07"],
+    "tags": [
+      "capstone",
+      "idg"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "idg"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.2",
-  "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.2",
-    "title": "Dispatch Decisions: MEL, Classes and Levels"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A class 1 CFDS failure on a transit means:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Depart and monitor"
-   },
-   {
-    "id": "C",
-    "text": "Repair within 10 days at leisure"
-   },
-   {
-    "id": "D",
-    "text": "Ignore if the crew saw nothing"
-   },
-   {
-    "id": "A",
-    "text": "Stop and apply the MEL - go or no-go by the book"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "10.2",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Class 1 is the critical class: MEL decision before departure.",
-   "whyOthersAreWrong": {
-    "B": "Monitoring is class 3 behaviour.",
-    "C": "10 days is class 2 timing.",
-    "D": "Crew presentation (level) does not erase a class 1 recording."
-   }
+  {
+    "id": "FAM-A320-M10-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.2",
+        "title": "Dispatch Decisions: MEL, Classes and Levels"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A class 1 CFDS failure on a transit means:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Depart and monitor"
+      },
+      {
+        "id": "C",
+        "text": "Repair within 10 days at leisure"
+      },
+      {
+        "id": "D",
+        "text": "Ignore if the crew saw nothing"
+      },
+      {
+        "id": "A",
+        "text": "Stop and apply the MEL - go or no-go by the book"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "10.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class 1 is the critical class: MEL decision before departure.",
+      "whyOthersAreWrong": {
+        "B": "Monitoring is class 3 behaviour.",
+        "C": "10 days is class 2 timing.",
+        "D": "Crew presentation (level) does not erase a class 1 recording."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "capstone",
+      "mel"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "mel"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.2",
-  "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.2",
-    "title": "Dispatch Decisions: MEL, Classes and Levels"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A class 2 failure allows dispatch:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Never"
-   },
-   {
-    "id": "C",
-    "text": "Only if the PFR is not printed"
-   },
-   {
-    "id": "B",
-    "text": "Yes, under the MEL, with repair within 10 days"
-   },
-   {
-    "id": "D",
-    "text": "Only on the captain's authority"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
-    "area": "ATA 31 CFDS",
-    "topic": "10.2",
-    "locator": "CFDS.pdf, Failure Gravity",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Class 2: dispatchable per MEL, 10-day rectification.",
-   "whyOthersAreWrong": {
-    "A": "Class 2 is defined as dispatchable.",
-    "C": "Printing the PFR is normal and required practice.",
-    "D": "Dispatch authority follows the MEL, not personal authority."
-   }
+  {
+    "id": "FAM-A320-M10-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.2",
+        "title": "Dispatch Decisions: MEL, Classes and Levels"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A class 2 failure allows dispatch:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Never"
+      },
+      {
+        "id": "C",
+        "text": "Only if the PFR is not printed"
+      },
+      {
+        "id": "B",
+        "text": "Yes, under the MEL, with repair within 10 days"
+      },
+      {
+        "id": "D",
+        "text": "Only on the captain's authority"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+        "area": "ATA 31 CFDS",
+        "topic": "10.2",
+        "locator": "CFDS.pdf, Failure Gravity",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class 2: dispatchable per MEL, 10-day rectification.",
+      "whyOthersAreWrong": {
+        "A": "Class 2 is defined as dispatchable.",
+        "C": "Printing the PFR is normal and required practice.",
+        "D": "Dispatch authority follows the MEL, not personal authority."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "capstone",
+      "mel"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "mel"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.2",
-  "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.2",
-    "title": "Dispatch Decisions: MEL, Classes and Levels"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A crew reports a Level 2 caution but the CFDS shows only a class 3 recording. You should:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Dispatch on the class 3 alone"
-   },
-   {
-    "id": "B",
-    "text": "Ground the aircraft on the level alone"
-   },
-   {
-    "id": "D",
-    "text": "Clear both records"
-   },
-   {
-    "id": "C",
-    "text": "Investigate the mismatch instead of picking the comfortable answer"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31",
-    "topic": "10.2",
-    "locator": "Capstone lesson 10.2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Level and class are different vocabularies; a mismatch is itself a finding to resolve before deciding.",
-   "whyOthersAreWrong": {
-    "A": "The crew's experience is evidence too.",
-    "B": "Grounding on presentation alone skips the classification work.",
-    "D": "Clearing destroys both evidence trails."
-   }
+  {
+    "id": "FAM-A320-M10-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Dispatch Decisions: MEL, Classes and Levels",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.2",
+        "title": "Dispatch Decisions: MEL, Classes and Levels"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A crew reports a Level 2 caution but the CFDS shows only a class 3 recording. You should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dispatch on the class 3 alone"
+      },
+      {
+        "id": "B",
+        "text": "Ground the aircraft on the level alone"
+      },
+      {
+        "id": "D",
+        "text": "Clear both records"
+      },
+      {
+        "id": "C",
+        "text": "Investigate the mismatch instead of picking the comfortable answer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31",
+        "topic": "10.2",
+        "locator": "Capstone lesson 10.2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Level and class are different vocabularies; a mismatch is itself a finding to resolve before deciding.",
+      "whyOthersAreWrong": {
+        "A": "The crew's experience is evidence too.",
+        "B": "Grounding on presentation alone skips the classification work.",
+        "D": "Clearing destroys both evidence trails."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "capstone",
+      "levels-classes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "levels-classes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.3",
-  "tcTopicTitle": "Five Traps This Aircraft Is Known For",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.3",
-    "title": "Five Traps This Aircraft Is Known For"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which trap is documented to have caused fan cowl losses?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Cowls painted the wrong colour before the flight"
-   },
-   {
-    "id": "B",
-    "text": "Cowls opened in the hangar only, never on the line"
-   },
-   {
-    "id": "C",
-    "text": "Cowls latched twice, secured with a double latching action by the technician"
-   },
-   {
-    "id": "D",
-    "text": "Cowls left closed but unlatched after maintenance, departing on the first flight of the day"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
-    "area": "ATA 71",
-    "topic": "10.3",
-    "locator": "Safety First Issue 14",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The safety magazine's scenario: maintenance opened cowls (e.g. IDG oil check), latching was left incomplete, and the loss happened at take-off.",
-   "whyOthersAreWrong": {
-    "A": "Colour plays no role.",
-    "B": "Hangar opening is safe - incomplete latching afterwards is the trap.",
-    "C": "Double latching is not a failure mode."
-   }
+  {
+    "id": "FAM-A320-M10-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Five Traps This Aircraft Is Known For",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.3",
+        "title": "Five Traps This Aircraft Is Known For"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which trap is documented to have caused fan cowl losses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cowls painted the wrong colour before the flight"
+      },
+      {
+        "id": "B",
+        "text": "Cowls opened in the hangar only, never on the line"
+      },
+      {
+        "id": "C",
+        "text": "Cowls latched twice, secured with a double latching action by the technician"
+      },
+      {
+        "id": "D",
+        "text": "Cowls left closed but unlatched after maintenance, departing on the first flight of the day"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
+        "area": "ATA 71",
+        "topic": "10.3",
+        "locator": "Safety First Issue 14",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The safety magazine's scenario: maintenance opened cowls (e.g. IDG oil check), latching was left incomplete, and the loss happened at take-off.",
+      "whyOthersAreWrong": {
+        "A": "Colour plays no role.",
+        "B": "Hangar opening is safe - incomplete latching afterwards is the trap.",
+        "C": "Double latching is not a failure mode."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "capstone",
+      "fancowl"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "fancowl"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.3",
-  "tcTopicTitle": "Five Traps This Aircraft Is Known For",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.3",
-    "title": "Five Traps This Aircraft Is Known For"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The refuel panel 'dead' on BATT POWER is most often:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Not dead - energising can take up to seven minutes"
-   },
-   {
-    "id": "B",
-    "text": "A failed panel every time"
-   },
-   {
-    "id": "C",
-    "text": "A sign to refuel by gravity"
-   },
-   {
-    "id": "D",
-    "text": "A MODE SEL fault"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 28",
-    "topic": "10.3",
-    "locator": "Backbone p. 35",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The seven-minute energising time on battery power is the classic false snag.",
-   "whyOthersAreWrong": {
-    "B": "Time must pass before condemning the panel.",
-    "C": "Gravity refuelling is not the response to a slow panel.",
-    "D": "MODE SEL affects transfer, not panel power-up time."
-   }
+  {
+    "id": "FAM-A320-M10-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Five Traps This Aircraft Is Known For",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.3",
+        "title": "Five Traps This Aircraft Is Known For"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The refuel panel 'dead' on BATT POWER is most often:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not dead - energising can take up to seven minutes"
+      },
+      {
+        "id": "B",
+        "text": "A failed panel every time"
+      },
+      {
+        "id": "C",
+        "text": "A sign to refuel by gravity"
+      },
+      {
+        "id": "D",
+        "text": "A MODE SEL fault"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 28",
+        "topic": "10.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The seven-minute energising time on battery power is the classic false snag.",
+      "whyOthersAreWrong": {
+        "B": "Time must pass before condemning the panel.",
+        "C": "Gravity refuelling is not the response to a slow panel.",
+        "D": "MODE SEL affects transfer, not panel power-up time."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A11"],
+    "tags": [
+      "capstone",
+      "refuel"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "refuel"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.3",
-  "tcTopicTitle": "Five Traps This Aircraft Is Known For",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.3",
-    "title": "Five Traps This Aircraft Is Known For"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Topping up hydraulics in a random aircraft configuration risks:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Nothing - quantity is quantity in any configuration"
-   },
-   {
-    "id": "C",
-    "text": "Damaging the PTU between the hydraulic systems"
-   },
-   {
-    "id": "B",
-    "text": "Creating a false quantity, because fluid sits in actuators and accumulators"
-   },
-   {
-    "id": "D",
-    "text": "Emptying the Blue system reservoir completely"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 29",
-    "topic": "10.3",
-    "locator": "Backbone p. 18",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Quantity is only valid in the specified configuration - that is the trap.",
-   "whyOthersAreWrong": {
-    "A": "Configuration changes the reading materially.",
-    "C": "The PTU is not involved in a static top-up.",
-    "D": "A top-up does not empty another system."
-   }
+  {
+    "id": "FAM-A320-M10-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Five Traps This Aircraft Is Known For",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.3",
+        "title": "Five Traps This Aircraft Is Known For"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Topping up hydraulics in a random aircraft configuration risks:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing - quantity is quantity in any configuration"
+      },
+      {
+        "id": "C",
+        "text": "Damaging the PTU between the hydraulic systems"
+      },
+      {
+        "id": "B",
+        "text": "Creating a false quantity, because fluid sits in actuators and accumulators"
+      },
+      {
+        "id": "D",
+        "text": "Emptying the Blue system reservoir completely"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 29",
+        "topic": "10.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Quantity is only valid in the specified configuration - that is the trap.",
+      "whyOthersAreWrong": {
+        "A": "Configuration changes the reading materially.",
+        "C": "The PTU is not involved in a static top-up.",
+        "D": "A top-up does not empty another system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A09"],
+    "tags": [
+      "capstone",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "hydraulics"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.3",
-  "tcTopicTitle": "Five Traps This Aircraft Is Known For",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.3",
-    "title": "Five Traps This Aircraft Is Known For"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which two tests must be briefed as 'the test does the real thing'?",
-  "options": [
-   {
-    "id": "C",
-    "text": "The APU auto-extinguishing test (shuts the APU down) and the wing anti-ice ground test (30-second limit)"
-   },
-   {
-    "id": "A",
-    "text": "The TCAS BITE and the ADR test, both run electronically through the MCDU menu pages"
-   },
-   {
-    "id": "B",
-    "text": "The EIS test and the BCL test, both carried out from the flight deck panels"
-   },
-   {
-    "id": "D",
-    "text": "The VOR BITE and the radar BITE, both interrogated electronically in the avionics bay"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 26/30",
-    "topic": "10.3",
-    "locator": "Backbone pp. 33, 42",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "APU auto-extinguish test = real shutdown. WAI ground test = real heat, 30 s maximum. Both punish casual running.",
-   "whyOthersAreWrong": {
-    "A": "Those BITE tests are electronic interrogations.",
-    "B": "EIS/BCL tests do not fire or heat anything.",
-    "D": "VOR/radar BITEs are likewise electronic."
-   }
+  {
+    "id": "FAM-A320-M10-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Five Traps This Aircraft Is Known For",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.3",
+        "title": "Five Traps This Aircraft Is Known For"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which two tests must be briefed as 'the test does the real thing'?",
+    "options": [
+      {
+        "id": "C",
+        "text": "The APU auto-extinguishing test (shuts the APU down) and the wing anti-ice ground test (30-second limit)"
+      },
+      {
+        "id": "A",
+        "text": "The TCAS BITE and the ADR test, both run electronically through the MCDU menu pages"
+      },
+      {
+        "id": "B",
+        "text": "The EIS test and the BCL test, both carried out from the flight deck panels"
+      },
+      {
+        "id": "D",
+        "text": "The VOR BITE and the radar BITE, both interrogated electronically in the avionics bay"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 26/30",
+        "topic": "10.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "APU auto-extinguish test = real shutdown. WAI ground test = real heat, 30 s maximum. Both punish casual running.",
+      "whyOthersAreWrong": {
+        "A": "Those BITE tests are electronic interrogations.",
+        "B": "EIS/BCL tests do not fire or heat anything.",
+        "D": "VOR/radar BITEs are likewise electronic."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A13"],
+    "tags": [
+      "capstone",
+      "tests"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "tests"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.4",
-  "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.4",
-    "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the worked scenario, a BMC 2 bleed message tells you to inspect first:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The left side and APU"
-   },
-   {
-    "id": "B",
-    "text": "The centre tank"
-   },
-   {
-    "id": "C",
-    "text": "The nose gear"
-   },
-   {
-    "id": "D",
-    "text": "The right side of the aircraft"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "10.4",
-    "locator": "Backbone p. 27",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "BMC 2 monitors the right side. BMC 1 monitors left + APU.",
-   "whyOthersAreWrong": {
-    "A": "That is BMC 1's territory.",
-    "B": "Bleed monitoring has nothing to do with the centre tank.",
-    "C": "The gear is not a bleed zone."
-   }
+  {
+    "id": "FAM-A320-M10-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.4",
+        "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the worked scenario, a BMC 2 bleed message tells you to inspect first:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The left side and APU"
+      },
+      {
+        "id": "B",
+        "text": "The centre tank"
+      },
+      {
+        "id": "C",
+        "text": "The nose gear"
+      },
+      {
+        "id": "D",
+        "text": "The right side of the aircraft"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "10.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "BMC 2 monitors the right side. BMC 1 monitors left + APU.",
+      "whyOthersAreWrong": {
+        "A": "That is BMC 1's territory.",
+        "B": "Bleed monitoring has nothing to do with the centre tank.",
+        "C": "The gear is not a bleed zone."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A09"],
+    "tags": [
+      "capstone",
+      "scenario"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "scenario"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.4",
-  "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.4",
-    "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the scenario, one static discharger missing on a wing is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Within the MEL allowance of up to two missing per wing"
-   },
-   {
-    "id": "B",
-    "text": "A no-go item, with no dispatch permitted"
-   },
-   {
-    "id": "C",
-    "text": "Grounding until replaced at the maintenance base"
-   },
-   {
-    "id": "D",
-    "text": "Not worth recording in the tech log"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 23-60",
-    "topic": "10.4",
-    "locator": "Backbone p. 16",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Nine fitted per wing, up to two missing allowed - and it is still recorded.",
-   "whyOthersAreWrong": {
-    "B": "The allowance exists precisely for this.",
-    "C": "Replacement is planned, not grounding.",
-    "D": "Everything MEL-related is recorded."
-   }
+  {
+    "id": "FAM-A320-M10-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.4",
+        "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the scenario, one static discharger missing on a wing is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within the MEL allowance of up to two missing per wing"
+      },
+      {
+        "id": "B",
+        "text": "A no-go item, with no dispatch permitted"
+      },
+      {
+        "id": "C",
+        "text": "Grounding until replaced at the maintenance base"
+      },
+      {
+        "id": "D",
+        "text": "Not worth recording in the tech log"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 23-60",
+        "topic": "10.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Nine fitted per wing, up to two missing allowed - and it is still recorded.",
+      "whyOthersAreWrong": {
+        "B": "The allowance exists precisely for this.",
+        "C": "Replacement is planned, not grounding.",
+        "D": "Everything MEL-related is recorded."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["V02"],
+    "tags": [
+      "capstone",
+      "scenario"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "scenario"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.4",
-  "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.4",
-    "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the scenario, refuelling is done with MODE SEL confirmed in AUTO because:",
-  "options": [
-   {
-    "id": "A",
-    "text": "AUTO makes the fuel truck pump faster"
-   },
-   {
-    "id": "B",
-    "text": "MAN would stop automatic inter-tank transfer and could overfill a tank"
-   },
-   {
-    "id": "C",
-    "text": "MAN is only for the A321"
-   },
-   {
-    "id": "D",
-    "text": "AUTO is required to power the panel"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 28 (neo)",
-    "topic": "10.4",
-    "locator": "Backbone p. 45",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "AUTO enables automatic transfer during the uplift - the overflow protection logic.",
-   "whyOthersAreWrong": {
-    "A": "Truck pump speed is unrelated.",
-    "C": "MAN/AUTO applies to this aircraft's panel logic.",
-    "D": "Panel power is AC/BATT POWER, not MODE SEL."
-   }
+  {
+    "id": "FAM-A320-M10-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.4",
+        "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the scenario, refuelling is done with MODE SEL confirmed in AUTO because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "AUTO makes the fuel truck pump faster"
+      },
+      {
+        "id": "B",
+        "text": "MAN would stop automatic inter-tank transfer and could overfill a tank"
+      },
+      {
+        "id": "C",
+        "text": "MAN is only for the A321"
+      },
+      {
+        "id": "D",
+        "text": "AUTO is required to power the panel"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 28 (neo)",
+        "topic": "10.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "AUTO enables automatic transfer during the uplift - the overflow protection logic.",
+      "whyOthersAreWrong": {
+        "A": "Truck pump speed is unrelated.",
+        "C": "MAN/AUTO applies to this aircraft's panel logic.",
+        "D": "Panel power is AC/BATT POWER, not MODE SEL."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A11"],
+    "tags": [
+      "capstone",
+      "scenario"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "scenario"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.4",
-  "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.4",
-    "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "APU oil checked on the MCDU disagrees with the sight glass. You should:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Always trust the MCDU over the sight glass"
-   },
-   {
-    "id": "C",
-    "text": "Believe the discrepancy and investigate - not pick the reading you prefer"
-   },
-   {
-    "id": "B",
-    "text": "Always trust the glass rather than the MCDU reading"
-   },
-   {
-    "id": "D",
-    "text": "Average the two readings and use that figure"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 49",
-    "topic": "10.4",
-    "locator": "Backbone p. 31",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two independent indications that disagree are a finding. Investigation, not preference, resolves it.",
-   "whyOthersAreWrong": {
-    "A": "Electronics can be wrong.",
-    "B": "Glass readings can be misread or genuinely low.",
-    "D": "Averaging invents a third, false value."
-   }
+  {
+    "id": "FAM-A320-M10-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Applied Scenario: A Busy Turnaround, Worked End to End",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.4",
+        "title": "Applied Scenario: A Busy Turnaround, Worked End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU oil checked on the MCDU disagrees with the sight glass. You should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always trust the MCDU over the sight glass"
+      },
+      {
+        "id": "C",
+        "text": "Believe the discrepancy and investigate - not pick the reading you prefer"
+      },
+      {
+        "id": "B",
+        "text": "Always trust the glass rather than the MCDU reading"
+      },
+      {
+        "id": "D",
+        "text": "Average the two readings and use that figure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 49",
+        "topic": "10.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two independent indications that disagree are a finding. Investigation, not preference, resolves it.",
+      "whyOthersAreWrong": {
+        "A": "Electronics can be wrong.",
+        "B": "Glass readings can be misread or genuinely low.",
+        "D": "Averaging invents a third, false value."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "capstone",
+      "apu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "capstone",
-   "apu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.5",
-  "tcTopicTitle": "Course Complete: What You Now Own",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.5",
-    "title": "Course Complete: What You Now Own"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does this course NOT give you?",
-  "options": [
-   {
-    "id": "A",
-    "text": "English terminology for the A320 systems"
-   },
-   {
-    "id": "D",
-    "text": "Certification or authorisation on the A320 - it is familiarization only"
-   },
-   {
-    "id": "B",
-    "text": "Transit awareness during turnarounds at outstations"
-   },
-   {
-    "id": "C",
-    "text": "System orientation across the aircraft"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "Course front matter",
-    "topic": "10.5",
-    "locator": "Blueprint scope",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The scope statement: refreshment/familiarization, never a type course or an approval.",
-   "whyOthersAreWrong": {
-    "A": "Terminology is exactly what it does give.",
-    "B": "Transit awareness is its core purpose.",
-    "C": "Orientation is its stated level."
-   }
+  {
+    "id": "FAM-A320-M10-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Course Complete: What You Now Own",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.5",
+        "title": "Course Complete: What You Now Own"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does this course NOT give you?",
+    "options": [
+      {
+        "id": "A",
+        "text": "English terminology for the A320 systems"
+      },
+      {
+        "id": "D",
+        "text": "Certification or authorisation on the A320 - it is familiarization only"
+      },
+      {
+        "id": "B",
+        "text": "Transit awareness during turnarounds at outstations"
+      },
+      {
+        "id": "C",
+        "text": "System orientation across the aircraft"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "Course front matter",
+        "topic": "10.5",
+        "locator": "Blueprint scope",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The scope statement: refreshment/familiarization, never a type course or an approval.",
+      "whyOthersAreWrong": {
+        "A": "Terminology is exactly what it does give.",
+        "B": "Transit awareness is its core purpose.",
+        "C": "Orientation is its stated level."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "capstone",
+      "scope"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "scope"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.5",
-  "tcTopicTitle": "Course Complete: What You Now Own",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.5",
-    "title": "Course Complete: What You Now Own"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which source in this package was image-only and therefore NOT used for taught facts?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The Ramp and Transit backbone PDF"
-   },
-   {
-    "id": "C",
-    "text": "The CFDS training manual PDF"
-   },
-   {
-    "id": "A",
-    "text": "The ETOPS docx (scanned images, no extractable text)"
-   },
-   {
-    "id": "D",
-    "text": "The FTIS PDF"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Etops.docx (Charles's Drive)",
-    "area": "Sources report",
-    "topic": "10.5",
-    "locator": "File inspection, word/media images only",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Etops.docx contained only scanned page images; no text could be extracted, so no lesson or question is built on it.",
-   "whyOthersAreWrong": {
-    "B": "The backbone was the primary source throughout.",
-    "C": "The CFDS manual supplied Module 9.",
-    "D": "FTIS supplied the inerting detail in Module 7."
-   }
+  {
+    "id": "FAM-A320-M10-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Course Complete: What You Now Own",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.5",
+        "title": "Course Complete: What You Now Own"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which source in this package was image-only and therefore NOT used for taught facts?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The Ramp and Transit backbone PDF"
+      },
+      {
+        "id": "C",
+        "text": "The CFDS training manual PDF"
+      },
+      {
+        "id": "A",
+        "text": "The ETOPS docx (scanned images, no extractable text)"
+      },
+      {
+        "id": "D",
+        "text": "The FTIS PDF"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Etops.docx (Charles's Drive)",
+        "area": "Sources report",
+        "topic": "10.5",
+        "locator": "File inspection, word/media images only",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Etops.docx contained only scanned page images; no text could be extracted, so no lesson or question is built on it.",
+      "whyOthersAreWrong": {
+        "B": "The backbone was the primary source throughout.",
+        "C": "The CFDS manual supplied Module 9.",
+        "D": "FTIS supplied the inerting detail in Module 7."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "capstone",
+      "sources"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "capstone",
-   "sources"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.1",
-  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.1",
-    "title": "The Transit Check: Chocks On to Chocks Off"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A transit ends with servicing complete but the tech log entry omits the failure class and MEL reference. Why is that a defect in itself?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It is not a defect if the aircraft departed, on time and with the servicing complete in full"
-   },
-   {
-    "id": "C",
-    "text": "Because classes are secret, known only to the certifying staff at the main maintenance base"
-   },
-   {
-    "id": "D",
-    "text": "Because the PFR is not printed at outstations, so no paper record exists away from base"
-   },
-   {
-    "id": "B",
-    "text": "Because the next station inherits your paperwork, not your memory - class and MEL reference are the decision trail"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
-    "area": "ATA 31 CFDS",
-    "topic": "10.1",
-    "locator": "Capstone lesson 10.2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The record is the handover. Without class + MEL reference, the next crew must redo the whole classification.",
-   "whyOthersAreWrong": {
-    "A": "Departure does not cure a missing decision trail.",
-    "C": "Classes are standard maintenance vocabulary.",
-    "D": "The PFR prints on the ground wherever the aircraft is."
-   }
+  {
+    "id": "FAM-A320-M10-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.1",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transit ends with servicing complete but the tech log entry omits the failure class and MEL reference. Why is that a defect in itself?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not a defect if the aircraft departed, on time and with the servicing complete in full"
+      },
+      {
+        "id": "C",
+        "text": "Because classes are secret, known only to the certifying staff at the main maintenance base"
+      },
+      {
+        "id": "D",
+        "text": "Because the PFR is not printed at outstations, so no paper record exists away from base"
+      },
+      {
+        "id": "B",
+        "text": "Because the next station inherits your paperwork, not your memory - class and MEL reference are the decision trail"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+        "area": "ATA 31 CFDS",
+        "topic": "10.1",
+        "locator": "Capstone lesson 10.2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The record is the handover. Without class + MEL reference, the next crew must redo the whole classification.",
+      "whyOthersAreWrong": {
+        "A": "Departure does not cure a missing decision trail.",
+        "C": "Classes are standard maintenance vocabulary.",
+        "D": "The PFR prints on the ground wherever the aircraft is."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "capstone",
+      "records"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "capstone",
-   "records"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-019",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.3",
-  "tcTopicTitle": "Five Traps This Aircraft Is Known For",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.3",
-    "title": "Five Traps This Aircraft Is Known For"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Time pressure, bad weather, an aircraft change and the first flight of the day combine in the cowl-loss reports. The course's countermeasure is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Work faster to beat the weather, hurrying the cowl work to finish before conditions worsen"
-   },
-   {
-    "id": "C",
-    "text": "Sequence and verification - latch in one visit or leave the cowl obviously open, regardless of pressure"
-   },
-   {
-    "id": "B",
-    "text": "Skip the walk-around in bad weather, omitting the exterior inspection when conditions are poor"
-   },
-   {
-    "id": "D",
-    "text": "Latch cowls at the gate after boarding, finishing the job at the last moment before pushback"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
-    "area": "ATA 71",
-    "topic": "10.3",
-    "locator": "Safety First Issue 14, pp. 17-18",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Every factor in the loss chain is answered by keeping unfinished work visible and verified, not by speed.",
-   "whyOthersAreWrong": {
-    "A": "Speed is a factor IN the accidents.",
-    "B": "The walk-around is the last barrier, especially in bad weather.",
-    "D": "Gate latching after boarding is the rushed pattern itself."
-   }
+  {
+    "id": "FAM-A320-M10-019",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Five Traps This Aircraft Is Known For",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.3",
+        "title": "Five Traps This Aircraft Is Known For"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Time pressure, bad weather, an aircraft change and the first flight of the day combine in the cowl-loss reports. The course's countermeasure is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Work faster to beat the weather, hurrying the cowl work to finish before conditions worsen"
+      },
+      {
+        "id": "C",
+        "text": "Sequence and verification - latch in one visit or leave the cowl obviously open, regardless of pressure"
+      },
+      {
+        "id": "B",
+        "text": "Skip the walk-around in bad weather, omitting the exterior inspection when conditions are poor"
+      },
+      {
+        "id": "D",
+        "text": "Latch cowls at the gate after boarding, finishing the job at the last moment before pushback"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
+        "area": "ATA 71",
+        "topic": "10.3",
+        "locator": "Safety First Issue 14",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Every factor in the loss chain is answered by keeping unfinished work visible and verified, not by speed.",
+      "whyOthersAreWrong": {
+        "A": "Speed is a factor IN the accidents.",
+        "B": "The walk-around is the last barrier, especially in bad weather.",
+        "D": "Gate latching after boarding is the rushed pattern itself."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "capstone",
+      "fancowl"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "capstone",
-   "fancowl"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M10-020",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "10",
-  "tcSectionTitle": "A320 Familiarization - Transit Capstone",
-  "tcTopicCode": "10.5",
-  "tcTopicTitle": "Course Complete: What You Now Own",
-  "topicPath": [
-   {
-    "code": "10",
-    "title": "A320 Familiarization - Transit Capstone"
-   },
-   {
-    "code": "10.5",
-    "title": "Course Complete: What You Now Own"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The five verbs the capstone says are 'the whole job' are:",
-  "options": [
-   {
-    "id": "D",
-    "text": "Classify, inspect, service in configuration, decide by the MEL, and record"
-   },
-   {
-    "id": "A",
-    "text": "Open, swap, clear, sign, forget"
-   },
-   {
-    "id": "B",
-    "text": "Read, guess, hope, depart, sleep"
-   },
-   {
-    "id": "C",
-    "text": "Test, break, hide, blame, repeat"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "Course capstone",
-    "topic": "10.5",
-    "locator": "Capstone lesson 10.5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The capstone's closing discipline: classify - inspect - service in configuration - decide by MEL - record.",
-   "whyOthersAreWrong": {
-    "A": "That list is the NFF-generating anti-pattern.",
-    "B": "Guessing and hoping are what the course exists to remove.",
-    "C": "That list describes everything the course teaches against."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "capstone",
-   "method"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A320-M10-020",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "A320 Familiarization - Transit Capstone",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Course Complete: What You Now Own",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "A320 Familiarization - Transit Capstone"
+      },
+      {
+        "code": "10.5",
+        "title": "Course Complete: What You Now Own"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The five verbs the capstone says are 'the whole job' are:",
+    "options": [
+      {
+        "id": "D",
+        "text": "Classify, inspect, service in configuration, decide by the MEL, and record"
+      },
+      {
+        "id": "A",
+        "text": "Open, swap, clear, sign, forget"
+      },
+      {
+        "id": "B",
+        "text": "Read, guess, hope, depart, sleep"
+      },
+      {
+        "id": "C",
+        "text": "Test, break, hide, blame, repeat"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "Course capstone",
+        "topic": "10.5",
+        "locator": "Capstone lesson 10.5",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The capstone's closing discipline: classify - inspect - service in configuration - decide by MEL - record.",
+      "whyOthersAreWrong": {
+        "A": "That list is the NFF-generating anti-pattern.",
+        "B": "Guessing and hoping are what the course exists to remove.",
+        "C": "That list describes everything the course teaches against."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "capstone",
+      "method"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

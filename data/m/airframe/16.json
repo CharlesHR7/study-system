@@ -1,968 +1,953 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.1",
-  "tcTopicTitle": "Sheet metal structures — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.1",
-    "title": "Sheet metal structures — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Chapter 1 — Aircraft Structures: monocoque and semi-monocoque construction",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "AF-160-001",
-  "stem": "In a semi-monocoque fuselage, the skin",
-  "options": [
-   {
-    "id": "A",
-    "text": "works together with the frames, longerons and stringers to carry part of the structural loads"
-   },
-   {
-    "id": "B",
-    "text": "carries no structural load and serves only as an aerodynamic fairing"
-   },
-   {
-    "id": "C",
-    "text": "carries all of the loads alone, with no internal supporting structure"
-   },
-   {
-    "id": "D",
-    "text": "is attached only to prevent corrosion of the internal structure"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "A semi-monocoque structure uses a stressed skin supported by frames, longerons and stringers. The skin carries part of the loads and the internal members carry the rest, so the structure keeps working even if one element is damaged.",
-   "whyOthersAreWrong": {
-    "B": "A skin that carries no load describes a pure truss or fabric covering, not semi-monocoque construction.",
-    "C": "Skin carrying all loads alone, with no internal structure, describes monocoque construction.",
-    "D": "Corrosion protection is a benefit of the skin, but its structural role is to share the loads."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 1 — Aircraft Structures: monocoque and semi-monocoque construction"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "AF-160-001",
+    "stem": "In a semi-monocoque fuselage, the skin",
+    "options": [
+      {
+        "id": "A",
+        "text": "works together with the frames, longerons and stringers to carry part of the structural loads"
+      },
+      {
+        "id": "B",
+        "text": "carries no structural load and serves only as an aerodynamic fairing"
+      },
+      {
+        "id": "C",
+        "text": "carries all of the loads alone, with no internal supporting structure"
+      },
+      {
+        "id": "D",
+        "text": "is attached only to prevent corrosion of the internal structure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "A semi-monocoque structure uses a stressed skin supported by frames, longerons and stringers. The skin carries part of the loads and the internal members carry the rest, so the structure keeps working even if one element is damaged.",
+      "whyOthersAreWrong": {
+        "B": "A skin that carries no load describes a pure truss or fabric covering, not semi-monocoque construction.",
+        "C": "Skin carrying all loads alone, with no internal structure, describes monocoque construction.",
+        "D": "Corrosion protection is a benefit of the skin, but its structural role is to share the loads."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — sheet metal layout: bend allowance and the neutral axis"
+      }
+    ],
+    "difficulty": 1,
+    "id": "AF-160-002",
+    "stem": "When sheet metal is bent, the bend allowance is the length of material",
+    "options": [
+      {
+        "id": "C",
+        "text": "in the bend itself, measured along the neutral axis of the bend"
+      },
+      {
+        "id": "A",
+        "text": "added to the flat pattern for each rivet hole in the flange"
+      },
+      {
+        "id": "B",
+        "text": "removed from the flange to allow for springback"
+      },
+      {
+        "id": "D",
+        "text": "of the straight flange between the bend tangent line and the edge"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The bend allowance is the amount of material used up in making the bend. It is measured along the neutral axis — the part of the metal inside the bend that is neither stretched nor compressed — and it is added to the flat lengths when laying out the flat pattern.",
+      "whyOthersAreWrong": {
+        "A": "Rivet holes do not change the bend allowance; it depends on the bend angle, radius and material thickness.",
+        "B": "Material is not removed for springback; springback is handled by overbending, not by shortening the pattern.",
+        "D": "The straight flange length is a leg length, not the bend allowance."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4, para. 4-56 — Setback"
+      }
+    ],
+    "difficulty": 2,
+    "id": "AF-160-003",
+    "stem": "The setback for a 90-degree bend is the distance from the",
+    "options": [
+      {
+        "id": "A",
+        "text": "edge of the sheet to the first rivet line"
+      },
+      {
+        "id": "D",
+        "text": "mold line to the bend tangent line"
+      },
+      {
+        "id": "B",
+        "text": "bend tangent line to the centre of the bend radius"
+      },
+      {
+        "id": "C",
+        "text": "mold point to the outside surface of the flange"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Setback is the distance the brake must be set back from the mold line to the bend tangent line, where the bend actually starts. For a 90-degree bend it equals the bend radius plus the material thickness.",
+      "whyOthersAreWrong": {
+        "A": "The rivet line position is an edge-distance/layout matter, not the setback.",
+        "B": "That distance describes part of the bend radius geometry, not the setback used to position the sheet in the brake.",
+        "C": "The mold point is the intersection of the mold lines; setback is measured from the mold line to the tangent line."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — sheet metal structures: lightening holes and flanging"
+      }
+    ],
+    "difficulty": 2,
+    "id": "AF-160-004",
+    "stem": "Lightening holes in a sheet metal web are normally flanged in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "allow cables and tubing to pass through the web"
+      },
+      {
+        "id": "B",
+        "text": "increase the stiffness of the web around the hole and remove the sharp edge"
+      },
+      {
+        "id": "C",
+        "text": "make the hole larger without removing more material"
+      },
+      {
+        "id": "D",
+        "text": "provide a place to attach inspection panels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Cutting a hole removes material and weakens the web. Bending a flange around the hole puts material back at the edge, which restores much of the stiffness and strength lost by the cutout and removes the sharp edge.",
+      "whyOthersAreWrong": {
+        "A": "Passing cables through is a use of plain holes with grommets; it is not why lightening holes are flanged.",
+        "C": "Flanging does not enlarge the hole; the flange is formed from the material at the edge of the cutout.",
+        "D": "Inspection panels are separate removable panels, not flanged lightening holes."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aluminum alloys: clad (Alclad) sheet and corrosion protection"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C03",
+      "C06",
+      "A02"
+    ],
+    "id": "AF-160-005",
+    "stem": "Alclad sheet is aluminum alloy sheet that has",
+    "options": [
+      {
+        "id": "B",
+        "text": "been anodized on both surfaces after forming"
+      },
+      {
+        "id": "C",
+        "text": "been heat-treated to a harder temper than the core alloy"
+      },
+      {
+        "id": "A",
+        "text": "a coating of pure aluminum rolled onto its surfaces for corrosion protection"
+      },
+      {
+        "id": "D",
+        "text": "a steel mesh embedded between its layers for strength"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Alclad is made by rolling a thin layer of pure aluminum onto each surface of the alloy sheet. Pure aluminum resists corrosion well, so the coating protects the stronger but less corrosion-resistant alloy core.",
+      "whyOthersAreWrong": {
+        "B": "Anodizing is a separate chemical/electrical surface treatment; it is not the rolled pure-aluminum coating of Alclad.",
+        "C": "The coating is not a harder temper; it is a different, purer metal chosen for corrosion resistance.",
+        "D": "Alclad contains no steel mesh; it is alloy sheet with pure aluminum surfaces."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: tension"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "AF-160-006",
+    "stem": "A structural member that is being pulled apart at its ends is subjected to",
+    "options": [
+      {
+        "id": "A",
+        "text": "compressive stress"
+      },
+      {
+        "id": "B",
+        "text": "shear stress"
+      },
+      {
+        "id": "D",
+        "text": "torsional stress"
+      },
+      {
+        "id": "C",
+        "text": "tension (tensile stress)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Tension is the stress that tries to pull a member apart. It acts along the length of the member, away from the cross-section, as in a cable in use or the lower spar cap of a wing in flight.",
+      "whyOthersAreWrong": {
+        "A": "Compression pushes the ends of a member together; it is the opposite of tension.",
+        "B": "Shear tries to slide one part of a member past another, across the cross-section.",
+        "D": "Torsion twists a member about its own axis."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: compression and buckling"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "AF-160-007",
+    "stem": "A short, slender strut loaded in compression will most likely fail by",
+    "options": [
+      {
+        "id": "A",
+        "text": "necking down in the middle, as in a tension test"
+      },
+      {
+        "id": "B",
+        "text": "twisting about its own axis"
+      },
+      {
+        "id": "D",
+        "text": "buckling (bending sideways) before the material itself is crushed"
+      },
+      {
+        "id": "C",
+        "text": "corrosion along its surface"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Slender members under compressive load usually fail by buckling — they bow sideways and collapse — at a load lower than the crushing strength of the material. This is why compression members are made short, thick, or braced.",
+      "whyOthersAreWrong": {
+        "A": "Necking is a tension failure behaviour, seen just before a ductile member breaks in tension.",
+        "B": "Twisting failure belongs to torsion, not to a straight compressive load.",
+        "C": "Corrosion is deterioration over time, not the mechanical failure mode of a loaded strut."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: torsion"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "AF-160-008",
+    "stem": "The stress produced in a fuselage skin when the nose of the aircraft is twisted in one direction and the tail in the opposite direction is",
+    "options": [
+      {
+        "id": "A",
+        "text": "bending stress"
+      },
+      {
+        "id": "C",
+        "text": "bearing stress"
+      },
+      {
+        "id": "B",
+        "text": "torsion"
+      },
+      {
+        "id": "D",
+        "text": "hoop stress only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Torsion is the twisting stress produced by two opposite turning forces acting on a structure. A fuselage in flight is subjected to torsion from control surface and fin loads twisting it about its longitudinal axis.",
+      "whyOthersAreWrong": {
+        "A": "Bending stress bends a member like a beam; it does not twist it about its axis.",
+        "C": "Bearing stress is the local pressure where a fastener bears against the hole.",
+        "D": "Hoop stress is the circumferential stress in a pressure vessel or tube, not a twisting load."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: shear in riveted joints"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "A02"
+    ],
+    "id": "AF-160-009",
+    "stem": "A single rivet joining two overlapping sheets will fail in shear if the load",
+    "options": [
+      {
+        "id": "B",
+        "text": "pulls the rivet straight out of its hole under load"
+      },
+      {
+        "id": "C",
+        "text": "bends the sheets around the rivet head under the load"
+      },
+      {
+        "id": "D",
+        "text": "crushes the sheet in front of the rivet hole edge"
+      },
+      {
+        "id": "A",
+        "text": "tries to slide the two sheets past each other, cutting the rivet across its cross-section"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "In a lap joint, the sheets try to slide in opposite directions. The rivet resists across its cross-section, and if the load is too high the rivet is cut in two across that section — a single-shear failure.",
+      "whyOthersAreWrong": {
+        "B": "Pulling a fastener straight out is a tension/pull-through failure, not shear.",
+        "C": "Bending of the sheets is a secondary effect; it is not the shear failure of the rivet.",
+        "D": "Crushing of the sheet at the hole is a bearing failure of the sheet, not shear failure of the rivet."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: bending as combined tension and compression"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "AF-160-010",
+    "stem": "When a wing spar bends upward under lift, the stresses in the spar caps are",
+    "options": [
+      {
+        "id": "C",
+        "text": "compression in the upper cap and tension in the lower cap"
+      },
+      {
+        "id": "A",
+        "text": "tension in both the upper and the lower cap"
+      },
+      {
+        "id": "B",
+        "text": "compression in both the upper and the lower cap"
+      },
+      {
+        "id": "D",
+        "text": "torsion in the upper cap and shear in the lower cap"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Bending always combines tension and compression. When the spar bends upward, the top of the beam is shortened, so the upper cap is in compression, and the bottom is stretched, so the lower cap is in tension. The web between them mainly carries shear.",
+      "whyOthersAreWrong": {
+        "A": "If both caps were in tension there would be no bending couple; one side must shorten.",
+        "B": "If both caps were in compression the spar would only be squashed, not bent.",
+        "D": "The caps carry the bending as tension and compression; torsion is a twisting load about the spar's axis."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — Basic temper designations for aluminum alloys"
+      }
+    ],
+    "difficulty": 1,
+    "id": "AF-160-011",
+    "stem": "In the aluminum alloy temper designation system, the suffix \"-O\" (for example, 2024-O) indicates that the material is",
+    "options": [
+      {
+        "id": "A",
+        "text": "solution heat-treated and artificially aged"
+      },
+      {
+        "id": "B",
+        "text": "strain-hardened to full hardness"
+      },
+      {
+        "id": "D",
+        "text": "annealed — in its softest condition"
+      },
+      {
+        "id": "C",
+        "text": "as-fabricated, with no temper control"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The -O temper means the alloy has been annealed and recrystallized. It is the softest, most formable condition of the alloy, and also the weakest, so annealed material must not be substituted for heat-treated material in a structural part.",
+      "whyOthersAreWrong": {
+        "A": "Solution heat-treated and artificially aged is the -T6 temper.",
+        "B": "Strain-hardened tempers use the -H series, for example -H18 for full-hard.",
+        "C": "As-fabricated is the -F temper, not -O."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — Basic temper designations for aluminum alloys"
+      }
+    ],
+    "difficulty": 2,
+    "id": "AF-160-012",
+    "stem": "The temper designation \"-T6\" (for example, 7075-T6) means the alloy has been",
+    "options": [
+      {
+        "id": "A",
+        "text": "annealed only, with no further treatment"
+      },
+      {
+        "id": "C",
+        "text": "cold-worked only, with no heat treatment"
+      },
+      {
+        "id": "D",
+        "text": "solution heat-treated and then naturally aged at room temperature"
+      },
+      {
+        "id": "B",
+        "text": "solution heat-treated and then artificially aged"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "In -T6, the alloy is solution heat-treated — heated and quenched so the alloying elements stay in solution — and then artificially aged by reheating at a controlled temperature to develop full strength.",
+      "whyOthersAreWrong": {
+        "A": "Annealed only is the -O temper.",
+        "C": "Cold-worked (strain-hardened) tempers are the -H series, not -T6.",
+        "D": "Solution heat-treated and naturally aged at room temperature is the -T4 temper, not -T6."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4 — reheating of 2017 and 2024 alloys above 212 °F"
+      }
+    ],
+    "difficulty": 3,
+    "id": "AF-160-013",
+    "stem": "Why must 2017 and 2024 alloy parts not be reheated above 212 °F during repair operations such as paint stripping or drying?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reheating above that temperature impairs the original heat treatment and reduces the strength of the part"
+      },
+      {
+        "id": "B",
+        "text": "The cladding will melt at that temperature"
+      },
+      {
+        "id": "C",
+        "text": "The alloy becomes magnetic and cannot be inspected"
+      },
+      {
+        "id": "D",
+        "text": "The paint will not adhere to metal heated above that temperature"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B warns that reheating 2017 and 2024 alloys above 212 °F tends to impair the original heat treatment. The part loses strength, and reheating is not acceptable without a subsequent complete re-heat treatment.",
+      "whyOthersAreWrong": {
+        "B": "212 °F is far below the melting point of aluminum or its cladding; nothing melts.",
+        "C": "Aluminum alloys do not become magnetic when heated; this is not the concern.",
+        "D": "The limit protects the metal's heat-treated strength, not paint adhesion."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — heat treatment of aluminum alloys: annealing"
+      }
+    ],
+    "difficulty": 1,
+    "id": "AF-160-014",
+    "stem": "The purpose of annealing aluminum alloy sheet before a severe forming operation is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase its hardness so the part holds its shape after forming"
+      },
+      {
+        "id": "C",
+        "text": "soften the metal and remove the effects of previous cold working, so it can be formed without cracking"
+      },
+      {
+        "id": "B",
+        "text": "add a protective oxide coating to the surface of the sheet"
+      },
+      {
+        "id": "D",
+        "text": "change the alloy into a different alloy series entirely"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Annealing heats the metal so it recrystallizes. This removes the hardening caused by earlier cold work and restores ductility, so the sheet can be bent or formed severely without cracking. Strength is recovered afterwards by heat treatment where required.",
+      "whyOthersAreWrong": {
+        "A": "Annealing does the opposite — it softens the metal and lowers hardness.",
+        "B": "A protective oxide film is produced by anodizing or cladding, not by annealing.",
+        "D": "Annealing changes the condition (temper) of the metal, never its alloy composition or series."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4 — forming and heat treatment of aluminum alloys; use of annealed alloys for structural parts"
+      }
+    ],
+    "difficulty": 3,
+    "id": "AF-160-015",
+    "stem": "A mechanic must form a part from 2024 sheet in the -T3 temper, but the required bend is too sharp for that temper. The correct approach is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "bend the -T3 sheet anyway, using a heavier hammer to force it"
+      },
+      {
+        "id": "B",
+        "text": "heat the -T3 sheet with a torch at the bend line and bend it while hot, with no further treatment"
+      },
+      {
+        "id": "C",
+        "text": "substitute annealed sheet for the finished part, since temper does not affect strength"
+      },
+      {
+        "id": "D",
+        "text": "form the part from annealed (2024-O) material and then heat-treat it to the required temper, or obtain material and data approved for the part"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Hard tempers crack on sharp bends. The accepted method is to form the part in the soft annealed condition and then apply the full heat treatment to bring it to the required temper, following the manufacturer's data. The finished part must end up in the specified material and temper.",
+      "whyOthersAreWrong": {
+        "A": "Forcing a sharp bend in -T3 will crack the material at the bend.",
+        "B": "Local torch heating destroys the temper in that area and leaves the part in an unknown, weaker condition without complete re-heat treatment.",
+        "C": "Temper has a major effect on strength; annealed sheet is much weaker and is not an acceptable substitute for a -T3 part."
+      }
+    },
+    "sheetIds": [
+      "C03",
+      "A02"
+    ]
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.1",
-  "tcTopicTitle": "Sheet metal structures — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.1",
-    "title": "Sheet metal structures — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — sheet metal layout: bend allowance and the neutral axis",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "AF-160-002",
-  "stem": "When sheet metal is bent, the bend allowance is the length of material",
-  "options": [
-   {
-    "id": "C",
-    "text": "in the bend itself, measured along the neutral axis of the bend"
-   },
-   {
-    "id": "A",
-    "text": "added to the flat pattern for each rivet hole in the flange"
-   },
-   {
-    "id": "B",
-    "text": "removed from the flange to allow for springback"
-   },
-   {
-    "id": "D",
-    "text": "of the straight flange between the bend tangent line and the edge"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The bend allowance is the amount of material used up in making the bend. It is measured along the neutral axis — the part of the metal inside the bend that is neither stretched nor compressed — and it is added to the flat lengths when laying out the flat pattern.",
-   "whyOthersAreWrong": {
-    "A": "Rivet holes do not change the bend allowance; it depends on the bend angle, radius and material thickness.",
-    "B": "Material is not removed for springback; springback is handled by overbending, not by shortening the pattern.",
-    "D": "The straight flange length is a leg length, not the bend allowance."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.1",
-  "tcTopicTitle": "Sheet metal structures — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.1",
-    "title": "Sheet metal structures — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "AC 43.13-1B, Chapter 4, para. 4-56 — Setback",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "AF-160-003",
-  "stem": "The setback for a 90-degree bend is the distance from the",
-  "options": [
-   {
-    "id": "A",
-    "text": "edge of the sheet to the first rivet line"
-   },
-   {
-    "id": "D",
-    "text": "mold line to the bend tangent line"
-   },
-   {
-    "id": "B",
-    "text": "bend tangent line to the centre of the bend radius"
-   },
-   {
-    "id": "C",
-    "text": "mold point to the outside surface of the flange"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Setback is the distance the brake must be set back from the mold line to the bend tangent line, where the bend actually starts. For a 90-degree bend it equals the bend radius plus the material thickness.",
-   "whyOthersAreWrong": {
-    "A": "The rivet line position is an edge-distance/layout matter, not the setback.",
-    "B": "That distance describes part of the bend radius geometry, not the setback used to position the sheet in the brake.",
-    "C": "The mold point is the intersection of the mold lines; setback is measured from the mold line to the tangent line."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.1",
-  "tcTopicTitle": "Sheet metal structures — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.1",
-    "title": "Sheet metal structures — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — sheet metal structures: lightening holes and flanging",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "AF-160-004",
-  "stem": "Lightening holes in a sheet metal web are normally flanged in order to",
-  "options": [
-   {
-    "id": "A",
-    "text": "allow cables and tubing to pass through the web"
-   },
-   {
-    "id": "B",
-    "text": "increase the stiffness of the web around the hole and remove the sharp edge"
-   },
-   {
-    "id": "C",
-    "text": "make the hole larger without removing more material"
-   },
-   {
-    "id": "D",
-    "text": "provide a place to attach inspection panels"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Cutting a hole removes material and weakens the web. Bending a flange around the hole puts material back at the edge, which restores much of the stiffness and strength lost by the cutout and removes the sharp edge.",
-   "whyOthersAreWrong": {
-    "A": "Passing cables through is a use of plain holes with grommets; it is not why lightening holes are flanged.",
-    "C": "Flanging does not enlarge the hole; the flange is formed from the material at the edge of the cutout.",
-    "D": "Inspection panels are separate removable panels, not flanged lightening holes."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.1",
-  "tcTopicTitle": "Sheet metal structures — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.1",
-    "title": "Sheet metal structures — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aluminum alloys: clad (Alclad) sheet and corrosion protection",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C03",
-   "C06",
-   "A02"
-  ],
-  "id": "AF-160-005",
-  "stem": "Alclad sheet is aluminum alloy sheet that has",
-  "options": [
-   {
-    "id": "B",
-    "text": "been anodized on both surfaces after forming"
-   },
-   {
-    "id": "C",
-    "text": "been heat-treated to a harder temper than the core alloy"
-   },
-   {
-    "id": "A",
-    "text": "a coating of pure aluminum rolled onto its surfaces for corrosion protection"
-   },
-   {
-    "id": "D",
-    "text": "a steel mesh embedded between its layers for strength"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Alclad is made by rolling a thin layer of pure aluminum onto each surface of the alloy sheet. Pure aluminum resists corrosion well, so the coating protects the stronger but less corrosion-resistant alloy core.",
-   "whyOthersAreWrong": {
-    "B": "Anodizing is a separate chemical/electrical surface treatment; it is not the rolled pure-aluminum coating of Alclad.",
-    "C": "The coating is not a harder temper; it is a different, purer metal chosen for corrosion resistance.",
-    "D": "Alclad contains no steel mesh; it is alloy sheet with pure aluminum surfaces."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.2",
-  "tcTopicTitle": "Types of structural stress — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.2",
-    "title": "Types of structural stress — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: tension",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01"
-  ],
-  "id": "AF-160-006",
-  "stem": "A structural member that is being pulled apart at its ends is subjected to",
-  "options": [
-   {
-    "id": "A",
-    "text": "compressive stress"
-   },
-   {
-    "id": "B",
-    "text": "shear stress"
-   },
-   {
-    "id": "D",
-    "text": "torsional stress"
-   },
-   {
-    "id": "C",
-    "text": "tension (tensile stress)"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Tension is the stress that tries to pull a member apart. It acts along the length of the member, away from the cross-section, as in a cable in use or the lower spar cap of a wing in flight.",
-   "whyOthersAreWrong": {
-    "A": "Compression pushes the ends of a member together; it is the opposite of tension.",
-    "B": "Shear tries to slide one part of a member past another, across the cross-section.",
-    "D": "Torsion twists a member about its own axis."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.2",
-  "tcTopicTitle": "Types of structural stress — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.2",
-    "title": "Types of structural stress — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: compression and buckling",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "AF-160-007",
-  "stem": "A short, slender strut loaded in compression will most likely fail by",
-  "options": [
-   {
-    "id": "A",
-    "text": "necking down in the middle, as in a tension test"
-   },
-   {
-    "id": "B",
-    "text": "twisting about its own axis"
-   },
-   {
-    "id": "D",
-    "text": "buckling (bending sideways) before the material itself is crushed"
-   },
-   {
-    "id": "C",
-    "text": "corrosion along its surface"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Slender members under compressive load usually fail by buckling — they bow sideways and collapse — at a load lower than the crushing strength of the material. This is why compression members are made short, thick, or braced.",
-   "whyOthersAreWrong": {
-    "A": "Necking is a tension failure behaviour, seen just before a ductile member breaks in tension.",
-    "B": "Twisting failure belongs to torsion, not to a straight compressive load.",
-    "C": "Corrosion is deterioration over time, not the mechanical failure mode of a loaded strut."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.2",
-  "tcTopicTitle": "Types of structural stress — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.2",
-    "title": "Types of structural stress — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: torsion",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01"
-  ],
-  "id": "AF-160-008",
-  "stem": "The stress produced in a fuselage skin when the nose of the aircraft is twisted in one direction and the tail in the opposite direction is",
-  "options": [
-   {
-    "id": "A",
-    "text": "bending stress"
-   },
-   {
-    "id": "C",
-    "text": "bearing stress"
-   },
-   {
-    "id": "B",
-    "text": "torsion"
-   },
-   {
-    "id": "D",
-    "text": "hoop stress only"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Torsion is the twisting stress produced by two opposite turning forces acting on a structure. A fuselage in flight is subjected to torsion from control surface and fin loads twisting it about its longitudinal axis.",
-   "whyOthersAreWrong": {
-    "A": "Bending stress bends a member like a beam; it does not twist it about its axis.",
-    "C": "Bearing stress is the local pressure where a fastener bears against the hole.",
-    "D": "Hoop stress is the circumferential stress in a pressure vessel or tube, not a twisting load."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.2",
-  "tcTopicTitle": "Types of structural stress — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.2",
-    "title": "Types of structural stress — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: shear in riveted joints",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01",
-   "A02"
-  ],
-  "id": "AF-160-009",
-  "stem": "A single rivet joining two overlapping sheets will fail in shear if the load",
-  "options": [
-   {
-    "id": "B",
-    "text": "pulls the rivet straight out of its hole under load"
-   },
-   {
-    "id": "C",
-    "text": "bends the sheets around the rivet head under the load"
-   },
-   {
-    "id": "D",
-    "text": "crushes the sheet in front of the rivet hole edge"
-   },
-   {
-    "id": "A",
-    "text": "tries to slide the two sheets past each other, cutting the rivet across its cross-section"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "In a lap joint, the sheets try to slide in opposite directions. The rivet resists across its cross-section, and if the load is too high the rivet is cut in two across that section — a single-shear failure.",
-   "whyOthersAreWrong": {
-    "B": "Pulling a fastener straight out is a tension/pull-through failure, not shear.",
-    "C": "Bending of the sheets is a secondary effect; it is not the shear failure of the rivet.",
-    "D": "Crushing of the sheet at the hole is a bearing failure of the sheet, not shear failure of the rivet."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.2",
-  "tcTopicTitle": "Types of structural stress — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.2",
-    "title": "Types of structural stress — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — aircraft structural stresses: bending as combined tension and compression",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A01"
-  ],
-  "id": "AF-160-010",
-  "stem": "When a wing spar bends upward under lift, the stresses in the spar caps are",
-  "options": [
-   {
-    "id": "C",
-    "text": "compression in the upper cap and tension in the lower cap"
-   },
-   {
-    "id": "A",
-    "text": "tension in both the upper and the lower cap"
-   },
-   {
-    "id": "B",
-    "text": "compression in both the upper and the lower cap"
-   },
-   {
-    "id": "D",
-    "text": "torsion in the upper cap and shear in the lower cap"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Bending always combines tension and compression. When the spar bends upward, the top of the beam is shortened, so the upper cap is in compression, and the bottom is stretched, so the lower cap is in tension. The web between them mainly carries shear.",
-   "whyOthersAreWrong": {
-    "A": "If both caps were in tension there would be no bending couple; one side must shorten.",
-    "B": "If both caps were in compression the spar would only be squashed, not bent.",
-    "D": "The caps carry the bending as tension and compression; torsion is a twisting load about the spar's axis."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.3",
-  "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.3",
-    "title": "Heat treatment, annealing and temper designation — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — Basic temper designations for aluminum alloys",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "AF-160-011",
-  "stem": "In the aluminum alloy temper designation system, the suffix \"-O\" (for example, 2024-O) indicates that the material is",
-  "options": [
-   {
-    "id": "A",
-    "text": "solution heat-treated and artificially aged"
-   },
-   {
-    "id": "B",
-    "text": "strain-hardened to full hardness"
-   },
-   {
-    "id": "D",
-    "text": "annealed — in its softest condition"
-   },
-   {
-    "id": "C",
-    "text": "as-fabricated, with no temper control"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "The -O temper means the alloy has been annealed and recrystallized. It is the softest, most formable condition of the alloy, and also the weakest, so annealed material must not be substituted for heat-treated material in a structural part.",
-   "whyOthersAreWrong": {
-    "A": "Solution heat-treated and artificially aged is the -T6 temper.",
-    "B": "Strain-hardened tempers use the -H series, for example -H18 for full-hard.",
-    "C": "As-fabricated is the -F temper, not -O."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.3",
-  "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.3",
-    "title": "Heat treatment, annealing and temper designation — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — Basic temper designations for aluminum alloys",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "AF-160-012",
-  "stem": "The temper designation \"-T6\" (for example, 7075-T6) means the alloy has been",
-  "options": [
-   {
-    "id": "A",
-    "text": "annealed only, with no further treatment"
-   },
-   {
-    "id": "C",
-    "text": "cold-worked only, with no heat treatment"
-   },
-   {
-    "id": "D",
-    "text": "solution heat-treated and then naturally aged at room temperature"
-   },
-   {
-    "id": "B",
-    "text": "solution heat-treated and then artificially aged"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "In -T6, the alloy is solution heat-treated — heated and quenched so the alloying elements stay in solution — and then artificially aged by reheating at a controlled temperature to develop full strength.",
-   "whyOthersAreWrong": {
-    "A": "Annealed only is the -O temper.",
-    "C": "Cold-worked (strain-hardened) tempers are the -H series, not -T6.",
-    "D": "Solution heat-treated and naturally aged at room temperature is the -T4 temper, not -T6."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.3",
-  "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.3",
-    "title": "Heat treatment, annealing and temper designation — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "AC 43.13-1B, Chapter 4 — reheating of 2017 and 2024 alloys above 212 °F",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "AF-160-013",
-  "stem": "Why must 2017 and 2024 alloy parts not be reheated above 212 °F during repair operations such as paint stripping or drying?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Reheating above that temperature impairs the original heat treatment and reduces the strength of the part"
-   },
-   {
-    "id": "B",
-    "text": "The cladding will melt at that temperature"
-   },
-   {
-    "id": "C",
-    "text": "The alloy becomes magnetic and cannot be inspected"
-   },
-   {
-    "id": "D",
-    "text": "The paint will not adhere to metal heated above that temperature"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B warns that reheating 2017 and 2024 alloys above 212 °F tends to impair the original heat treatment. The part loses strength, and reheating is not acceptable without a subsequent complete re-heat treatment.",
-   "whyOthersAreWrong": {
-    "B": "212 °F is far below the melting point of aluminum or its cladding; nothing melts.",
-    "C": "Aluminum alloys do not become magnetic when heated; this is not the concern.",
-    "D": "The limit protects the metal's heat-treated strength, not paint adhesion."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.3",
-  "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.3",
-    "title": "Heat treatment, annealing and temper designation — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — heat treatment of aluminum alloys: annealing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "AF-160-014",
-  "stem": "The purpose of annealing aluminum alloy sheet before a severe forming operation is to",
-  "options": [
-   {
-    "id": "A",
-    "text": "increase its hardness so the part holds its shape after forming"
-   },
-   {
-    "id": "C",
-    "text": "soften the metal and remove the effects of previous cold working, so it can be formed without cracking"
-   },
-   {
-    "id": "B",
-    "text": "add a protective oxide coating to the surface of the sheet"
-   },
-   {
-    "id": "D",
-    "text": "change the alloy into a different alloy series entirely"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Annealing heats the metal so it recrystallizes. This removes the hardening caused by earlier cold work and restores ductility, so the sheet can be bent or formed severely without cracking. Strength is recovered afterwards by heat treatment where required.",
-   "whyOthersAreWrong": {
-    "A": "Annealing does the opposite — it softens the metal and lowers hardness.",
-    "B": "A protective oxide film is produced by anodizing or cladding, not by annealing.",
-    "D": "Annealing changes the condition (temper) of the metal, never its alloy composition or series."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "16.0",
-  "tcSectionTitle": "Metal Structural",
-  "tcTopicCode": "16.3",
-  "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
-  "topicPath": [
-   {
-    "code": "16.0",
-    "title": "Metal Structural"
-   },
-   {
-    "code": "16.3",
-    "title": "Heat treatment, annealing and temper designation — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "16.0",
-    "locator": "AC 43.13-1B, Chapter 4 — forming and heat treatment of aluminum alloys; use of annealed alloys for structural parts",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "AF-160-015",
-  "stem": "A mechanic must form a part from 2024 sheet in the -T3 temper, but the required bend is too sharp for that temper. The correct approach is to",
-  "options": [
-   {
-    "id": "A",
-    "text": "bend the -T3 sheet anyway, using a heavier hammer to force it"
-   },
-   {
-    "id": "B",
-    "text": "heat the -T3 sheet with a torch at the bend line and bend it while hot, with no further treatment"
-   },
-   {
-    "id": "C",
-    "text": "substitute annealed sheet for the finished part, since temper does not affect strength"
-   },
-   {
-    "id": "D",
-    "text": "form the part from annealed (2024-O) material and then heat-treat it to the required temper, or obtain material and data approved for the part"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Hard tempers crack on sharp bends. The accepted method is to form the part in the soft annealed condition and then apply the full heat treatment to bring it to the required temper, following the manufacturer's data. The finished part must end up in the specified material and temper.",
-   "whyOthersAreWrong": {
-    "A": "Forcing a sharp bend in -T3 will crack the material at the bend.",
-    "B": "Local torch heating destroys the temper in that area and leaves the part in an unknown, weaker condition without complete re-heat treatment.",
-    "C": "Temper has a major effect on strength; annealed sheet is much weaker and is not an acceptable substitute for a -T3 part."
-   }
-  },
-  "sheetIds": [
-   "C03",
-   "A02"
-  ]
- }
 ]

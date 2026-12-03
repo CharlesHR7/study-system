@@ -1,962 +1,947 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-001",
-  "stem": "The vertical flight of a helicopter (climb and descent in the hover) is controlled by",
-  "options": [
-   {
-    "id": "A",
-    "text": "increasing or decreasing the collective pitch"
-   },
-   {
-    "id": "B",
-    "text": "the cyclic control only"
-   },
-   {
-    "id": "C",
-    "text": "the anti-torque pedals"
-   },
-   {
-    "id": "D",
-    "text": "the throttle alone"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The collective changes the pitch of all blades simultaneously and equally, increasing or decreasing total lift — which is what makes the helicopter climb or descend vertically.",
-   "whyOthersAreWrong": {
-    "B": "The cyclic tilts the disc for horizontal movement; it does not control vertical flight.",
-    "C": "Pedals control heading through tail rotor pitch.",
-    "D": "The throttle/grip manages engine power; the lift change itself comes from collective pitch."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-001",
+    "stem": "The vertical flight of a helicopter (climb and descent in the hover) is controlled by",
+    "options": [
+      {
+        "id": "A",
+        "text": "increasing or decreasing the collective pitch"
+      },
+      {
+        "id": "B",
+        "text": "the cyclic control only"
+      },
+      {
+        "id": "C",
+        "text": "the anti-torque pedals"
+      },
+      {
+        "id": "D",
+        "text": "the throttle alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The collective changes the pitch of all blades simultaneously and equally, increasing or decreasing total lift — which is what makes the helicopter climb or descend vertically.",
+      "whyOthersAreWrong": {
+        "B": "The cyclic tilts the disc for horizontal movement; it does not control vertical flight.",
+        "C": "Pedals control heading through tail rotor pitch.",
+        "D": "The throttle/grip manages engine power; the lift change itself comes from collective pitch."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-002",
+    "stem": "A helicopter changes direction in forward flight by",
+    "options": [
+      {
+        "id": "A",
+        "text": "yawing the fuselage with the pedals"
+      },
+      {
+        "id": "B",
+        "text": "increasing collective pitch only"
+      },
+      {
+        "id": "C",
+        "text": "tilting the main rotor disc in the desired direction with the cyclic"
+      },
+      {
+        "id": "D",
+        "text": "changing the tail rotor RPM"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Direction changes are made by tilting the tip-path plane with the cyclic: the lift vector tilts with the disc and pulls the helicopter toward the new direction.",
+      "whyOthersAreWrong": {
+        "A": "Pedals control heading/yaw at low speed; sustained direction change in forward flight comes from disc tilt.",
+        "B": "Collective changes lift magnitude (climb/descent), not direction.",
+        "D": "Tail rotor RPM is geared to the main rotor and is not varied for direction control."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter IV — Helicopter Fundamentals, Bearings, 3. Spherical bearings (rod ends); owner's study document"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-003",
+    "stem": "Pitch link rod ends are usually fitted with",
+    "options": [
+      {
+        "id": "B",
+        "text": "spherical bearings"
+      },
+      {
+        "id": "A",
+        "text": "plain bushings"
+      },
+      {
+        "id": "C",
+        "text": "needle roller bearings"
+      },
+      {
+        "id": "D",
+        "text": "clevis pins only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Pitch links use spherical rod-end bearings, which allow the angular movement of the link as the swashplate tilts and rises while transmitting the pitch-change loads.",
+      "whyOthersAreWrong": {
+        "A": "Plain bushings cannot accommodate the multi-axis angular movement at the pitch link ends.",
+        "C": "Needle bearings are for rotating shafts under radial load, not oscillating control linkages.",
+        "D": "A clevis pin alone provides no bearing surface for the continuous angular movement."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-004",
+    "stem": "The rotating part of the swashplate is driven by a drive link attached to",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuselage structure"
+      },
+      {
+        "id": "B",
+        "text": "the stationary swashplate"
+      },
+      {
+        "id": "C",
+        "text": "the tail rotor gearbox"
+      },
+      {
+        "id": "D",
+        "text": "the mast"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "A drive link (scissor link) connects the rotating swashplate to the mast, so the rotating ring, pitch links and blade grips all turn with the rotor.",
+      "whyOthersAreWrong": {
+        "A": "The fuselage does not rotate; the drive link must connect to a rotating part — the mast.",
+        "B": "The stationary swashplate is what the rotating ring rides on; it cannot drive it.",
+        "C": "The tail rotor gearbox is at the other end of the airframe and plays no part in swashplate drive."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter VI — Mast and Flight Controls, §7 Gradient unit"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-005",
+    "stem": "On a helicopter with hydraulically boosted flight controls, artificial feel is usually provided by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a gradient unit"
+      },
+      {
+        "id": "B",
+        "text": "an electric trim motor"
+      },
+      {
+        "id": "C",
+        "text": "the stabilizer bar"
+      },
+      {
+        "id": "D",
+        "text": "pedal bungee springs"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Hydraulic boost removes natural control forces, so a gradient (feel spring) unit builds in a resistance proportional to control displacement, giving the pilot artificial feel.",
+      "whyOthersAreWrong": {
+        "B": "Trim motors reposition the control neutral point; they do not create the feel gradient.",
+        "C": "The stabilizer bar is a stability device on the rotor head, not a control-feel device.",
+        "D": "Feel for the boosted cyclic/collective circuit comes from the gradient unit, not pedal bungees."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Rotor tracking/balancing — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.2",
+        "title": "Rotor tracking/balancing — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-006",
+    "stem": "Rotor blade tracking is carried out to ensure that all blade tips",
+    "options": [
+      {
+        "id": "A",
+        "text": "produce exactly equal lift"
+      },
+      {
+        "id": "C",
+        "text": "have exactly equal weight"
+      },
+      {
+        "id": "B",
+        "text": "follow the same tip-path plane throughout the cycle of rotation"
+      },
+      {
+        "id": "D",
+        "text": "cone at exactly the same angle on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Tracking adjusts each blade's pitch so every tip flies in the same tip-path plane; blades out of that plane produce the classic 1:1 vertical vibration.",
+      "whyOthersAreWrong": {
+        "A": "Equal lift is a result of correct track and balance, but the direct purpose of tracking is the common tip-path plane.",
+        "C": "Equal weight is a matter of static/dynamic balance, not tracking.",
+        "D": "Ground coning is not the tracking criterion; tracking is checked with the rotor turning."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Rotor tracking/balancing — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.2",
+        "title": "Rotor tracking/balancing — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter V — Main Rotor System, Rotor head maintenance, 1. Blade alignment"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-007",
+    "stem": "Blade alignment establishes the correct chordwise relationship between the blade centre of gravity and",
+    "options": [
+      {
+        "id": "A",
+        "text": "the mast axis"
+      },
+      {
+        "id": "B",
+        "text": "the tip-path plane"
+      },
+      {
+        "id": "C",
+        "text": "the drag hinge pin"
+      },
+      {
+        "id": "D",
+        "text": "the centre of pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Alignment (chordwise balance) positions the blade CG correctly in relation to the centre of pressure, so chordwise moments stay balanced and the blade flies without in-plane imbalance.",
+      "whyOthersAreWrong": {
+        "A": "The mast axis is the reference for spanwise/radial position, not for the chordwise CG relationship.",
+        "B": "The tip-path plane is the tracking reference, a vertical-plane check, not the chordwise CG reference.",
+        "C": "The drag hinge is a pivot; alignment is about CG versus centre of pressure along the chord."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Rotor tracking/balancing — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.2",
+        "title": "Rotor tracking/balancing — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-008",
+    "stem": "Dynamic balancing of a tail rotor may be accomplished using",
+    "options": [
+      {
+        "id": "A",
+        "text": "a strobe light and chalk marks only"
+      },
+      {
+        "id": "C",
+        "text": "the Chadwick-Helmuth Vibrex system"
+      },
+      {
+        "id": "B",
+        "text": "a cable tensiometer"
+      },
+      {
+        "id": "D",
+        "text": "a bubble balancer"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The Chadwick-Helmuth Vibrex is the standard vibration analysis/balancing equipment used to dynamically balance tail rotors (and main rotors) by measuring vibration phase and amplitude.",
+      "whyOthersAreWrong": {
+        "A": "Chalk/strobe methods are for tracking observation, not for dynamic balance measurement.",
+        "B": "A tensiometer measures cable tension in control runs.",
+        "D": "A bubble balancer is a static prop balancer for light aircraft propellers, not a dynamic tail rotor system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-009",
+    "stem": "The swashplate assembly transmits the pilot's cyclic and collective inputs to the rotating rotor blades by",
+    "options": [
+      {
+        "id": "B",
+        "text": "tilting and sliding on the mast: the stationary star is moved by the controls, and the rotating star carries that movement to the pitch links"
+      },
+      {
+        "id": "A",
+        "text": "rotating with the fuselage and driving the blades through the tail rotor shaft"
+      },
+      {
+        "id": "C",
+        "text": "changing the speed of the main gearbox output"
+      },
+      {
+        "id": "D",
+        "text": "twisting the rotor blades directly through torque tubes in the mast"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The lower (stationary) swashplate is tilted and raised/lowered by the cyclic and collective linkages. The upper (rotating) swashplate rides on it, turns with the mast, and passes the same tilt and height to the pitch links, which change each blade's pitch.",
+      "whyOthersAreWrong": {
+        "A": "The swashplate is on the main mast and has nothing to do with the tail rotor shaft; only its upper star rotates, with the rotor.",
+        "C": "Rotor speed is set by the engine/gearbox; the swashplate changes blade pitch, not RPM.",
+        "D": "Blade pitch is changed by pitch links acting on the blade grips, not by torque tubes inside the mast."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-010",
+    "stem": "During rigging of the collective control, the key check is that moving the collective lever through its full travel",
+    "options": [
+      {
+        "id": "A",
+        "text": "tilts the swashplate fore and aft"
+      },
+      {
+        "id": "B",
+        "text": "changes the tail rotor pitch in the same direction by the same number of degrees"
+      },
+      {
+        "id": "C",
+        "text": "changes the pitch of all blades by an equal amount, within the pitch range specified in the maintenance manual"
+      },
+      {
+        "id": "D",
+        "text": "changes the pitch of one blade only, as the reference blade"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Collective rigging sets the blade pitch range: at any collective position every blade must have the same pitch, and the minimum and maximum pitch angles must fall within the limits given in the maintenance manual.",
+      "whyOthersAreWrong": {
+        "A": "Fore-and-aft tilting of the swashplate is the cyclic function, not collective.",
+        "B": "Collective does feed a compensating input to the tail rotor on many types, but it is not an equal number of degrees, and it is not the key collective rigging check.",
+        "D": "Collective pitch, by definition, acts on all blades equally and simultaneously; changing one blade only would put the rotor out of track."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "Flight control system rigging — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.1",
+        "title": "Flight control system rigging — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-011",
+    "stem": "When rigging the anti-torque (tail rotor) pedal circuit, the travel stops must be set so that",
+    "options": [
+      {
+        "id": "B",
+        "text": "the tail rotor pitch mechanism reaches its limit first and the pedals still have travel remaining"
+      },
+      {
+        "id": "A",
+        "text": "the pedals reach their stops before the tail rotor pitch change mechanism reaches its own limits"
+      },
+      {
+        "id": "C",
+        "text": "no stops are needed because the cables will stretch to absorb extra travel"
+      },
+      {
+        "id": "D",
+        "text": "both pedals can be pushed fully forward at the same time"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "System stops are rigged so the cockpit control reaches its stop just before the driven component reaches its mechanical limit. This protects the pitch-change mechanism from being forced against its own stops by pedal loads.",
+      "whyOthersAreWrong": {
+        "B": "If the mechanism bottoms out first, continued pedal force would strain or damage the pitch-change links and bearings.",
+        "C": "Stops are always required; relying on cable stretch would give spongy, inaccurate control and risk over-travel damage.",
+        "D": "The pedals are interconnected in opposition — pushing one forward moves the other aft; both cannot go forward together."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Rotor tracking/balancing — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.2",
+        "title": "Rotor tracking/balancing — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-012",
+    "stem": "One main rotor blade is flying low (below the tip-path plane of the others). To bring it into track, the pitch link of that blade is adjusted to",
+    "options": [
+      {
+        "id": "A",
+        "text": "decrease the blade pitch, so the blade flies lower still and settles"
+      },
+      {
+        "id": "C",
+        "text": "shorten the blade's trim tab instead"
+      },
+      {
+        "id": "D",
+        "text": "add balance weight to the blade tip"
+      },
+      {
+        "id": "B",
+        "text": "increase the blade pitch, increasing its lift so it rises into the common tip-path plane"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Track is corrected with pitch: lengthening the pitch link (per the manual's rigging direction) increases that blade's pitch angle, it produces more lift and climbs into the plane of the other blades.",
+      "whyOthersAreWrong": {
+        "A": "Decreasing the pitch of a low blade would reduce its lift and drive it further out of track.",
+        "C": "Blade trim tabs are used for track corrections in forward flight on some types, not by shortening them, and the basic correction is pitch link adjustment.",
+        "D": "Balance weights correct mass balance (lateral vibration), not the aerodynamic tip-path plane."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Rotor tracking/balancing — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.2",
+        "title": "Rotor tracking/balancing — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-013",
+    "stem": "A helicopter has a lateral (side-to-side) 1-per-rev vibration but the rotor is in perfect track. The most likely cause and correction are",
+    "options": [
+      {
+        "id": "A",
+        "text": "an out-of-track blade — adjust a pitch link to correct it"
+      },
+      {
+        "id": "B",
+        "text": "a spanwise mass imbalance between blades — correct with blade balance weights at the hub or blade root"
+      },
+      {
+        "id": "C",
+        "text": "low gearbox oil pressure — change the oil pump and filter"
+      },
+      {
+        "id": "D",
+        "text": "excessive coning — reduce collective pitch range at once"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Track errors cause vertical vibration. A lateral 1-per-rev vibration with good track points to dynamic (mass) imbalance: the blades' centres of gravity are not at the same radius. It is corrected by adding or removing balance weights as directed by the balancing equipment and the manual.",
+      "whyOthersAreWrong": {
+        "A": "Out-of-track blades produce vertical, not lateral, vibration — and the question states the track is already correct.",
+        "C": "Oil pressure faults do not produce a 1-per-rev lateral vibration locked to rotor speed.",
+        "D": "Coning angle is set by lift and centrifugal force in flight; it is not a rigging adjustment for lateral vibration."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.3",
+    "tcTopicTitle": "Gearboxes and drive shaft system — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.3",
+        "title": "Gearboxes and drive shaft system — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-014",
+    "stem": "Magnetic chip detectors are fitted in helicopter gearboxes primarily to",
+    "options": [
+      {
+        "id": "A",
+        "text": "measure the gearbox oil temperature and display it on a cockpit gauge"
+      },
+      {
+        "id": "B",
+        "text": "drive the oil pressure gauge and the oil temperature gauge"
+      },
+      {
+        "id": "D",
+        "text": "attract ferrous wear particles so that internal gear or bearing failure can be detected early, often with a cockpit warning"
+      },
+      {
+        "id": "C",
+        "text": "filter the gearbox oil continuously as it circulates through the system"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "A chip detector's magnet collects ferrous debris from the oil. Metal on the detector — or a warning light when the particles bridge its contacts — is an early sign of gear or bearing failure inside the gearbox, allowing action before complete failure.",
+      "whyOthersAreWrong": {
+        "A": "Oil temperature is measured by a temperature bulb/sensor, not by the chip detector.",
+        "B": "Oil pressure indication comes from a pressure transmitter in the oil system, unrelated to the chip detector.",
+        "C": "Filtering is the job of the oil filter; the chip detector is a warning/inspection device, not a filter."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "15.0",
+    "tcSectionTitle": "Rotary Wing Controls & Rigging",
+    "tcTopicCode": "15.3",
+    "tcTopicTitle": "Gearboxes and drive shaft system — theory and application",
+    "topicPath": [
+      {
+        "code": "15.0",
+        "title": "Rotary Wing Controls & Rigging"
+      },
+      {
+        "code": "15.3",
+        "title": "Gearboxes and drive shaft system — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "15.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter IX — Tail Rotors, §C Bell 47 Tail Rotor System (tail rotor driveshaft)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-150-015",
+    "stem": "The tail rotor driveshaft is supported along the tail boom by hanger bearings and connected through flexible couplings mainly to",
+    "options": [
+      {
+        "id": "A",
+        "text": "disconnect the tail rotor whenever the pedals are neutral"
+      },
+      {
+        "id": "B",
+        "text": "cool the shaft in the airflow"
+      },
+      {
+        "id": "D",
+        "text": "increase the shaft speed above main rotor speed"
+      },
+      {
+        "id": "C",
+        "text": "allow for tail boom flexing and small misalignment while transmitting torque to the tail rotor gearbox"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The long tail boom flexes in flight, so the driveshaft runs in a series of hanger bearings and uses flexible couplings that absorb small angular and axial misalignment while still transmitting drive to the tail rotor gearbox.",
+      "whyOthersAreWrong": {
+        "A": "The tail rotor is driven continuously whenever the main rotor turns; pedal position changes its pitch, not its drive connection.",
+        "B": "Cooling is not a function of the hanger bearings or couplings.",
+        "D": "Shaft speed is set by the gear ratios in the main and tail gearboxes, not by the bearings or couplings."
+      }
+    }
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-002",
-  "stem": "A helicopter changes direction in forward flight by",
-  "options": [
-   {
-    "id": "A",
-    "text": "yawing the fuselage with the pedals"
-   },
-   {
-    "id": "B",
-    "text": "increasing collective pitch only"
-   },
-   {
-    "id": "C",
-    "text": "tilting the main rotor disc in the desired direction with the cyclic"
-   },
-   {
-    "id": "D",
-    "text": "changing the tail rotor RPM"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Direction changes are made by tilting the tip-path plane with the cyclic: the lift vector tilts with the disc and pulls the helicopter toward the new direction.",
-   "whyOthersAreWrong": {
-    "A": "Pedals control heading/yaw at low speed; sustained direction change in forward flight comes from disc tilt.",
-    "B": "Collective changes lift magnitude (climb/descent), not direction.",
-    "D": "Tail rotor RPM is geared to the main rotor and is not varied for direction control."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "Jeppesen — Helicopter Maintenance",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "Jeppesen — Helicopter Maintenance, Chapter IV — Helicopter Fundamentals, Bearings, 3. Spherical bearings (rod ends); owner's study document",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-003",
-  "stem": "Pitch link rod ends are usually fitted with",
-  "options": [
-   {
-    "id": "B",
-    "text": "spherical bearings"
-   },
-   {
-    "id": "A",
-    "text": "plain bushings"
-   },
-   {
-    "id": "C",
-    "text": "needle roller bearings"
-   },
-   {
-    "id": "D",
-    "text": "clevis pins only"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Pitch links use spherical rod-end bearings, which allow the angular movement of the link as the swashplate tilts and rises while transmitting the pitch-change loads.",
-   "whyOthersAreWrong": {
-    "A": "Plain bushings cannot accommodate the multi-axis angular movement at the pitch link ends.",
-    "C": "Needle bearings are for rotating shafts under radial load, not oscillating control linkages.",
-    "D": "A clevis pin alone provides no bearing surface for the continuous angular movement."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-004",
-  "stem": "The rotating part of the swashplate is driven by a drive link attached to",
-  "options": [
-   {
-    "id": "A",
-    "text": "the fuselage structure"
-   },
-   {
-    "id": "B",
-    "text": "the stationary swashplate"
-   },
-   {
-    "id": "C",
-    "text": "the tail rotor gearbox"
-   },
-   {
-    "id": "D",
-    "text": "the mast"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "A drive link (scissor link) connects the rotating swashplate to the mast, so the rotating ring, pitch links and blade grips all turn with the rotor.",
-   "whyOthersAreWrong": {
-    "A": "The fuselage does not rotate; the drive link must connect to a rotating part — the mast.",
-    "B": "The stationary swashplate is what the rotating ring rides on; it cannot drive it.",
-    "C": "The tail rotor gearbox is at the other end of the airframe and plays no part in swashplate drive."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "Jeppesen — Helicopter Maintenance",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "Jeppesen — Helicopter Maintenance, Chapter VI — Mast and Flight Controls, §7 Gradient unit",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-005",
-  "stem": "On a helicopter with hydraulically boosted flight controls, artificial feel is usually provided by",
-  "options": [
-   {
-    "id": "A",
-    "text": "a gradient unit"
-   },
-   {
-    "id": "B",
-    "text": "an electric trim motor"
-   },
-   {
-    "id": "C",
-    "text": "the stabilizer bar"
-   },
-   {
-    "id": "D",
-    "text": "pedal bungee springs"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Hydraulic boost removes natural control forces, so a gradient (feel spring) unit builds in a resistance proportional to control displacement, giving the pilot artificial feel.",
-   "whyOthersAreWrong": {
-    "B": "Trim motors reposition the control neutral point; they do not create the feel gradient.",
-    "C": "The stabilizer bar is a stability device on the rotor head, not a control-feel device.",
-    "D": "Feel for the boosted cyclic/collective circuit comes from the gradient unit, not pedal bungees."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.2",
-  "tcTopicTitle": "Rotor tracking/balancing — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.2",
-    "title": "Rotor tracking/balancing — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-006",
-  "stem": "Rotor blade tracking is carried out to ensure that all blade tips",
-  "options": [
-   {
-    "id": "A",
-    "text": "produce exactly equal lift"
-   },
-   {
-    "id": "C",
-    "text": "have exactly equal weight"
-   },
-   {
-    "id": "B",
-    "text": "follow the same tip-path plane throughout the cycle of rotation"
-   },
-   {
-    "id": "D",
-    "text": "cone at exactly the same angle on the ground"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Tracking adjusts each blade's pitch so every tip flies in the same tip-path plane; blades out of that plane produce the classic 1:1 vertical vibration.",
-   "whyOthersAreWrong": {
-    "A": "Equal lift is a result of correct track and balance, but the direct purpose of tracking is the common tip-path plane.",
-    "C": "Equal weight is a matter of static/dynamic balance, not tracking.",
-    "D": "Ground coning is not the tracking criterion; tracking is checked with the rotor turning."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.2",
-  "tcTopicTitle": "Rotor tracking/balancing — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.2",
-    "title": "Rotor tracking/balancing — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "Jeppesen — Helicopter Maintenance",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "Jeppesen — Helicopter Maintenance, Chapter V — Main Rotor System, Rotor head maintenance, 1. Blade alignment",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-007",
-  "stem": "Blade alignment establishes the correct chordwise relationship between the blade centre of gravity and",
-  "options": [
-   {
-    "id": "A",
-    "text": "the mast axis"
-   },
-   {
-    "id": "B",
-    "text": "the tip-path plane"
-   },
-   {
-    "id": "C",
-    "text": "the drag hinge pin"
-   },
-   {
-    "id": "D",
-    "text": "the centre of pressure"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Alignment (chordwise balance) positions the blade CG correctly in relation to the centre of pressure, so chordwise moments stay balanced and the blade flies without in-plane imbalance.",
-   "whyOthersAreWrong": {
-    "A": "The mast axis is the reference for spanwise/radial position, not for the chordwise CG relationship.",
-    "B": "The tip-path plane is the tracking reference, a vertical-plane check, not the chordwise CG reference.",
-    "C": "The drag hinge is a pivot; alignment is about CG versus centre of pressure along the chord."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.2",
-  "tcTopicTitle": "Rotor tracking/balancing — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.2",
-    "title": "Rotor tracking/balancing — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe II — Helicopters). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-008",
-  "stem": "Dynamic balancing of a tail rotor may be accomplished using",
-  "options": [
-   {
-    "id": "A",
-    "text": "a strobe light and chalk marks only"
-   },
-   {
-    "id": "C",
-    "text": "the Chadwick-Helmuth Vibrex system"
-   },
-   {
-    "id": "B",
-    "text": "a cable tensiometer"
-   },
-   {
-    "id": "D",
-    "text": "a bubble balancer"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The Chadwick-Helmuth Vibrex is the standard vibration analysis/balancing equipment used to dynamically balance tail rotors (and main rotors) by measuring vibration phase and amplitude.",
-   "whyOthersAreWrong": {
-    "A": "Chalk/strobe methods are for tracking observation, not for dynamic balance measurement.",
-    "B": "A tensiometer measures cable tension in control runs.",
-    "D": "A bubble balancer is a static prop balancer for light aircraft propellers, not a dynamic tail rotor system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-009",
-  "stem": "The swashplate assembly transmits the pilot's cyclic and collective inputs to the rotating rotor blades by",
-  "options": [
-   {
-    "id": "B",
-    "text": "tilting and sliding on the mast: the stationary star is moved by the controls, and the rotating star carries that movement to the pitch links"
-   },
-   {
-    "id": "A",
-    "text": "rotating with the fuselage and driving the blades through the tail rotor shaft"
-   },
-   {
-    "id": "C",
-    "text": "changing the speed of the main gearbox output"
-   },
-   {
-    "id": "D",
-    "text": "twisting the rotor blades directly through torque tubes in the mast"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The lower (stationary) swashplate is tilted and raised/lowered by the cyclic and collective linkages. The upper (rotating) swashplate rides on it, turns with the mast, and passes the same tilt and height to the pitch links, which change each blade's pitch.",
-   "whyOthersAreWrong": {
-    "A": "The swashplate is on the main mast and has nothing to do with the tail rotor shaft; only its upper star rotates, with the rotor.",
-    "C": "Rotor speed is set by the engine/gearbox; the swashplate changes blade pitch, not RPM.",
-    "D": "Blade pitch is changed by pitch links acting on the blade grips, not by torque tubes inside the mast."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-010",
-  "stem": "During rigging of the collective control, the key check is that moving the collective lever through its full travel",
-  "options": [
-   {
-    "id": "A",
-    "text": "tilts the swashplate fore and aft"
-   },
-   {
-    "id": "B",
-    "text": "changes the tail rotor pitch in the same direction by the same number of degrees"
-   },
-   {
-    "id": "C",
-    "text": "changes the pitch of all blades by an equal amount, within the pitch range specified in the maintenance manual"
-   },
-   {
-    "id": "D",
-    "text": "changes the pitch of one blade only, as the reference blade"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Collective rigging sets the blade pitch range: at any collective position every blade must have the same pitch, and the minimum and maximum pitch angles must fall within the limits given in the maintenance manual.",
-   "whyOthersAreWrong": {
-    "A": "Fore-and-aft tilting of the swashplate is the cyclic function, not collective.",
-    "B": "Collective does feed a compensating input to the tail rotor on many types, but it is not an equal number of degrees, and it is not the key collective rigging check.",
-    "D": "Collective pitch, by definition, acts on all blades equally and simultaneously; changing one blade only would put the rotor out of track."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.1",
-  "tcTopicTitle": "Flight control system rigging — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.1",
-    "title": "Flight control system rigging — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-011",
-  "stem": "When rigging the anti-torque (tail rotor) pedal circuit, the travel stops must be set so that",
-  "options": [
-   {
-    "id": "B",
-    "text": "the tail rotor pitch mechanism reaches its limit first and the pedals still have travel remaining"
-   },
-   {
-    "id": "A",
-    "text": "the pedals reach their stops before the tail rotor pitch change mechanism reaches its own limits"
-   },
-   {
-    "id": "C",
-    "text": "no stops are needed because the cables will stretch to absorb extra travel"
-   },
-   {
-    "id": "D",
-    "text": "both pedals can be pushed fully forward at the same time"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "System stops are rigged so the cockpit control reaches its stop just before the driven component reaches its mechanical limit. This protects the pitch-change mechanism from being forced against its own stops by pedal loads.",
-   "whyOthersAreWrong": {
-    "B": "If the mechanism bottoms out first, continued pedal force would strain or damage the pitch-change links and bearings.",
-    "C": "Stops are always required; relying on cable stretch would give spongy, inaccurate control and risk over-travel damage.",
-    "D": "The pedals are interconnected in opposition — pushing one forward moves the other aft; both cannot go forward together."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.2",
-  "tcTopicTitle": "Rotor tracking/balancing — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.2",
-    "title": "Rotor tracking/balancing — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-012",
-  "stem": "One main rotor blade is flying low (below the tip-path plane of the others). To bring it into track, the pitch link of that blade is adjusted to",
-  "options": [
-   {
-    "id": "A",
-    "text": "decrease the blade pitch, so the blade flies lower still and settles"
-   },
-   {
-    "id": "C",
-    "text": "shorten the blade's trim tab instead"
-   },
-   {
-    "id": "D",
-    "text": "add balance weight to the blade tip"
-   },
-   {
-    "id": "B",
-    "text": "increase the blade pitch, increasing its lift so it rises into the common tip-path plane"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Track is corrected with pitch: lengthening the pitch link (per the manual's rigging direction) increases that blade's pitch angle, it produces more lift and climbs into the plane of the other blades.",
-   "whyOthersAreWrong": {
-    "A": "Decreasing the pitch of a low blade would reduce its lift and drive it further out of track.",
-    "C": "Blade trim tabs are used for track corrections in forward flight on some types, not by shortening them, and the basic correction is pitch link adjustment.",
-    "D": "Balance weights correct mass balance (lateral vibration), not the aerodynamic tip-path plane."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.2",
-  "tcTopicTitle": "Rotor tracking/balancing — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.2",
-    "title": "Rotor tracking/balancing — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-013",
-  "stem": "A helicopter has a lateral (side-to-side) 1-per-rev vibration but the rotor is in perfect track. The most likely cause and correction are",
-  "options": [
-   {
-    "id": "A",
-    "text": "an out-of-track blade — adjust a pitch link to correct it"
-   },
-   {
-    "id": "B",
-    "text": "a spanwise mass imbalance between blades — correct with blade balance weights at the hub or blade root"
-   },
-   {
-    "id": "C",
-    "text": "low gearbox oil pressure — change the oil pump and filter"
-   },
-   {
-    "id": "D",
-    "text": "excessive coning — reduce collective pitch range at once"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Track errors cause vertical vibration. A lateral 1-per-rev vibration with good track points to dynamic (mass) imbalance: the blades' centres of gravity are not at the same radius. It is corrected by adding or removing balance weights as directed by the balancing equipment and the manual.",
-   "whyOthersAreWrong": {
-    "A": "Out-of-track blades produce vertical, not lateral, vibration — and the question states the track is already correct.",
-    "C": "Oil pressure faults do not produce a 1-per-rev lateral vibration locked to rotor speed.",
-    "D": "Coning angle is set by lift and centrifugal force in flight; it is not a rigging adjustment for lateral vibration."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.3",
-  "tcTopicTitle": "Gearboxes and drive shaft system — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.3",
-    "title": "Gearboxes and drive shaft system — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-014",
-  "stem": "Magnetic chip detectors are fitted in helicopter gearboxes primarily to",
-  "options": [
-   {
-    "id": "A",
-    "text": "measure the gearbox oil temperature and display it on a cockpit gauge"
-   },
-   {
-    "id": "B",
-    "text": "drive the oil pressure gauge and the oil temperature gauge"
-   },
-   {
-    "id": "D",
-    "text": "attract ferrous wear particles so that internal gear or bearing failure can be detected early, often with a cockpit warning"
-   },
-   {
-    "id": "C",
-    "text": "filter the gearbox oil continuously as it circulates through the system"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "A chip detector's magnet collects ferrous debris from the oil. Metal on the detector — or a warning light when the particles bridge its contacts — is an early sign of gear or bearing failure inside the gearbox, allowing action before complete failure.",
-   "whyOthersAreWrong": {
-    "A": "Oil temperature is measured by a temperature bulb/sensor, not by the chip detector.",
-    "B": "Oil pressure indication comes from a pressure transmitter in the oil system, unrelated to the chip detector.",
-    "C": "Filtering is the job of the oil filter; the chip detector is a warning/inspection device, not a filter."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "15.0",
-  "tcSectionTitle": "Rotary Wing Controls & Rigging",
-  "tcTopicCode": "15.3",
-  "tcTopicTitle": "Gearboxes and drive shaft system — theory and application",
-  "topicPath": [
-   {
-    "code": "15.0",
-    "title": "Rotary Wing Controls & Rigging"
-   },
-   {
-    "code": "15.3",
-    "title": "Gearboxes and drive shaft system — theory and application"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "Jeppesen — Helicopter Maintenance",
-    "area": "Airframe",
-    "topic": "15.0",
-    "locator": "Jeppesen — Helicopter Maintenance, Chapter IX — Tail Rotors, §C Bell 47 Tail Rotor System (tail rotor driveshaft)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A08"
-  ],
-  "id": "AF-150-015",
-  "stem": "The tail rotor driveshaft is supported along the tail boom by hanger bearings and connected through flexible couplings mainly to",
-  "options": [
-   {
-    "id": "A",
-    "text": "disconnect the tail rotor whenever the pedals are neutral"
-   },
-   {
-    "id": "B",
-    "text": "cool the shaft in the airflow"
-   },
-   {
-    "id": "D",
-    "text": "increase the shaft speed above main rotor speed"
-   },
-   {
-    "id": "C",
-    "text": "allow for tail boom flexing and small misalignment while transmitting torque to the tail rotor gearbox"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The long tail boom flexes in flight, so the driveshaft runs in a series of hanger bearings and uses flexible couplings that absorb small angular and axial misalignment while still transmitting drive to the tail rotor gearbox.",
-   "whyOthersAreWrong": {
-    "A": "The tail rotor is driven continuously whenever the main rotor turns; pedal position changes its pitch, not its drive connection.",
-    "B": "Cooling is not a function of the hanger bearings or couplings.",
-    "D": "Shaft speed is set by the gear ratios in the main and tail gearboxes, not by the bearings or couplings."
-   }
-  }
- }
 ]

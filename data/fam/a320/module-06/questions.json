@@ -1,1153 +1,1167 @@
 [
- {
-  "id": "FAM-A320-M06-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.1",
-  "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.1",
-    "title": "Pneumatics From Zero: Four Sources of Bleed Air"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many pneumatic (bleed) sources does the aircraft have, including the external one?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Two"
-   },
-   {
-    "id": "C",
-    "text": "Three"
-   },
-   {
-    "id": "A",
-    "text": "Four: two engines, the APU, and one external ground source"
-   },
-   {
-    "id": "D",
-    "text": "Five"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.1",
-    "locator": "Backbone p. 26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Three sources on the aircraft (2 engines + APU) plus one external connection = four.",
-   "whyOthersAreWrong": {
-    "B": "Two counts only the engines.",
-    "C": "Three omits the external source.",
-    "D": "Five overcounts."
-   }
+  {
+    "id": "FAM-A320-M06-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.1",
+        "title": "Pneumatics From Zero: Four Sources of Bleed Air"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many pneumatic (bleed) sources does the aircraft have, including the external one?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Two"
+      },
+      {
+        "id": "C",
+        "text": "Three"
+      },
+      {
+        "id": "A",
+        "text": "Four: two engines, the APU, and one external ground source"
+      },
+      {
+        "id": "D",
+        "text": "Five"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Three sources on the aircraft (2 engines + APU) plus one external connection = four.",
+      "whyOthersAreWrong": {
+        "B": "Two counts only the engines.",
+        "C": "Three omits the external source.",
+        "D": "Five overcounts."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["A09"],
+    "tags": [
+      "pneumatics",
+      "sources"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "pneumatics",
-   "sources"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.1",
-  "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.1",
-    "title": "Pneumatics From Zero: Four Sources of Bleed Air"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Engine bleed pressure in the source (LEAP-1A) is approximately:",
-  "options": [
-   {
-    "id": "A",
-    "text": "500 psi"
-   },
-   {
-    "id": "C",
-    "text": "185 psi"
-   },
-   {
-    "id": "D",
-    "text": "90 psi"
-   },
-   {
-    "id": "B",
-    "text": "45 psi"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.1",
-    "locator": "Backbone p. 26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Bleed between HP stages at roughly 45 psi in the source's neo description.",
-   "whyOthersAreWrong": {
-    "A": "500 psi is the PTU differential.",
-    "C": "185 C is the IDG temperature limit (different unit).",
-    "D": "90 kVA is IDG rating."
-   }
+  {
+    "id": "FAM-A320-M06-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.1",
+        "title": "Pneumatics From Zero: Four Sources of Bleed Air"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine bleed pressure in the source (LEAP-1A) is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "500 psi"
+      },
+      {
+        "id": "C",
+        "text": "185 psi"
+      },
+      {
+        "id": "D",
+        "text": "90 psi"
+      },
+      {
+        "id": "B",
+        "text": "45 psi"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed between HP stages at roughly 45 psi in the source's neo description.",
+      "whyOthersAreWrong": {
+        "A": "500 psi is the PTU differential.",
+        "C": "185 C is the IDG temperature limit (different unit).",
+        "D": "90 kVA is IDG rating."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A09"],
+    "tags": [
+      "bleed",
+      "pressure"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "bleed",
-   "pressure"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.1",
-  "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.1",
-    "title": "Pneumatics From Zero: Four Sources of Bleed Air"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The hydraulic reservoir pressurisation point is located at:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Engine 2"
-   },
-   {
-    "id": "B",
-    "text": "The APU"
-   },
-   {
-    "id": "D",
-    "text": "The RAT"
-   },
-   {
-    "id": "C",
-    "text": "Engine 1"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.1",
-    "locator": "Backbone p. 26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Per the source, the hydraulic system pressurisation point is at engine 1 - linking bleed and hydraulic servicing.",
-   "whyOthersAreWrong": {
-    "A": "Engine 2 is not the point named.",
-    "B": "The APU supplies bleed but is not this point.",
-    "D": "The RAT is a hydraulic pump source, not a pressurisation point."
-   }
+  {
+    "id": "FAM-A320-M06-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.1",
+        "title": "Pneumatics From Zero: Four Sources of Bleed Air"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The hydraulic reservoir pressurisation point is located at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine 2"
+      },
+      {
+        "id": "B",
+        "text": "The APU"
+      },
+      {
+        "id": "D",
+        "text": "The RAT"
+      },
+      {
+        "id": "C",
+        "text": "Engine 1"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Per the source, the hydraulic system pressurisation point is at engine 1 - linking bleed and hydraulic servicing.",
+      "whyOthersAreWrong": {
+        "A": "Engine 2 is not the point named.",
+        "B": "The APU supplies bleed but is not this point.",
+        "D": "The RAT is a hydraulic pump source, not a pressurisation point."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["A09"],
+    "tags": [
+      "pneumatics",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "pneumatics",
-   "hydraulics"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.1",
-  "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.1",
-    "title": "Pneumatics From Zero: Four Sources of Bleed Air"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Does a BMC directly control the HP bleed valve?",
-  "options": [
-   {
-    "id": "D",
-    "text": "No - the BMC monitors; it does not directly control the HP valve"
-   },
-   {
-    "id": "A",
-    "text": "Yes, fully, at all times and in every phase of flight"
-   },
-   {
-    "id": "B",
-    "text": "Only on the ground, while the aircraft is being serviced"
-   },
-   {
-    "id": "C",
-    "text": "Only for the APU, when its bleed air is being used"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.1",
-    "locator": "Backbone p. 26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The source states the BMC does not directly control the HP valve.",
-   "whyOthersAreWrong": {
-    "A": "Monitoring and direct control are different functions.",
-    "B": "No ground-only exception is stated.",
-    "C": "No APU exception is stated."
-   }
+  {
+    "id": "FAM-A320-M06-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Pneumatics From Zero: Four Sources of Bleed Air",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.1",
+        "title": "Pneumatics From Zero: Four Sources of Bleed Air"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Does a BMC directly control the HP bleed valve?",
+    "options": [
+      {
+        "id": "D",
+        "text": "No - the BMC monitors; it does not directly control the HP valve"
+      },
+      {
+        "id": "A",
+        "text": "Yes, fully, at all times and in every phase of flight"
+      },
+      {
+        "id": "B",
+        "text": "Only on the ground, while the aircraft is being serviced"
+      },
+      {
+        "id": "C",
+        "text": "Only for the APU, when its bleed air is being used"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The source states the BMC does not directly control the HP valve.",
+      "whyOthersAreWrong": {
+        "A": "Monitoring and direct control are different functions.",
+        "B": "No ground-only exception is stated.",
+        "C": "No APU exception is stated."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A09"],
+    "tags": [
+      "bmc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "bmc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.2",
-  "tcTopicTitle": "Bleed Leak Detection and BMC Access",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.2",
-    "title": "Bleed Leak Detection and BMC Access"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "BMC 1 monitors which part of the pneumatic system?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The right side only, with the APU included in its loops"
-   },
-   {
-    "id": "A",
-    "text": "The left side of the aircraft and the APU (APU with a single loop)"
-   },
-   {
-    "id": "C",
-    "text": "Both sides equally, sharing the work with the other BMC"
-   },
-   {
-    "id": "D",
-    "text": "The external source, connected at the ground connector"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.2",
-    "locator": "Backbone p. 27",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "BMC 1: left + APU (single loop). BMC 2: right side.",
-   "whyOthersAreWrong": {
-    "B": "Right side is BMC 2.",
-    "C": "Sides are split between the BMCs.",
-    "D": "The external source is not the monitored side split."
-   }
+  {
+    "id": "FAM-A320-M06-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Bleed Leak Detection and BMC Access",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.2",
+        "title": "Bleed Leak Detection and BMC Access"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "BMC 1 monitors which part of the pneumatic system?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The right side only, with the APU included in its loops"
+      },
+      {
+        "id": "A",
+        "text": "The left side of the aircraft and the APU (APU with a single loop)"
+      },
+      {
+        "id": "C",
+        "text": "Both sides equally, sharing the work with the other BMC"
+      },
+      {
+        "id": "D",
+        "text": "The external source, connected at the ground connector"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "BMC 1: left + APU (single loop). BMC 2: right side.",
+      "whyOthersAreWrong": {
+        "B": "Right side is BMC 2.",
+        "C": "Sides are split between the BMCs.",
+        "D": "The external source is not the monitored side split."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A09"],
+    "tags": [
+      "bmc",
+      "leak-detection"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "bmc",
-   "leak-detection"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.2",
-  "tcTopicTitle": "Bleed Leak Detection and BMC Access",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.2",
-    "title": "Bleed Leak Detection and BMC Access"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Bleed system information and tests are accessed via:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The refuel panel on the fuselage"
-   },
-   {
-    "id": "B",
-    "text": "MCDU menu - CFDS - System Report / Test"
-   },
-   {
-    "id": "C",
-    "text": "The FCU on the glareshield panel"
-   },
-   {
-    "id": "D",
-    "text": "The ACP in the flight deck"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 36",
-    "topic": "6.2",
-    "locator": "Backbone p. 27",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The source gives the path MCDU > CFDS > System Report/Test for the BMCs.",
-   "whyOthersAreWrong": {
-    "A": "The refuel panel is fuel.",
-    "C": "The FCU selects guidance targets.",
-    "D": "The ACP is audio."
-   }
+  {
+    "id": "FAM-A320-M06-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Bleed Leak Detection and BMC Access",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.2",
+        "title": "Bleed Leak Detection and BMC Access"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bleed system information and tests are accessed via:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The refuel panel on the fuselage"
+      },
+      {
+        "id": "B",
+        "text": "MCDU menu - CFDS - System Report / Test"
+      },
+      {
+        "id": "C",
+        "text": "The FCU on the glareshield panel"
+      },
+      {
+        "id": "D",
+        "text": "The ACP in the flight deck"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 36",
+        "topic": "6.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The source gives the path MCDU > CFDS > System Report/Test for the BMCs.",
+      "whyOthersAreWrong": {
+        "A": "The refuel panel is fuel.",
+        "C": "The FCU selects guidance targets.",
+        "D": "The ACP is audio."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A09"],
+    "tags": [
+      "bmc",
+      "access"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "bmc",
-   "access"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.3",
-  "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.3",
-    "title": "Oxygen From Zero: Three Systems, One Job"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The oxygen system has which three parts?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Crew, cargo, and lavatory oxygen"
-   },
-   {
-    "id": "B",
-    "text": "Demand, continuous, and chemical crew oxygen"
-   },
-   {
-    "id": "C",
-    "text": "Flight crew oxygen, passenger oxygen, and portable oxygen"
-   },
-   {
-    "id": "D",
-    "text": "Cockpit, cabin, and APU oxygen"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.3",
-    "locator": "Backbone p. 28",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Three systems: crew, passenger, portable.",
-   "whyOthersAreWrong": {
-    "A": "Cargo/lavatory are fire protection zones, not oxygen parts.",
-    "B": "Those are delivery methods mixed across systems.",
-    "D": "There is no APU oxygen system."
-   }
+  {
+    "id": "FAM-A320-M06-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.3",
+        "title": "Oxygen From Zero: Three Systems, One Job"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The oxygen system has which three parts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crew, cargo, and lavatory oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Demand, continuous, and chemical crew oxygen"
+      },
+      {
+        "id": "C",
+        "text": "Flight crew oxygen, passenger oxygen, and portable oxygen"
+      },
+      {
+        "id": "D",
+        "text": "Cockpit, cabin, and APU oxygen"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Three systems: crew, passenger, portable.",
+      "whyOthersAreWrong": {
+        "A": "Cargo/lavatory are fire protection zones, not oxygen parts.",
+        "B": "Those are delivery methods mixed across systems.",
+        "D": "There is no APU oxygen system."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "systems"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "oxygen",
-   "systems"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.3",
-  "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.3",
-    "title": "Oxygen From Zero: Three Systems, One Job"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The crew oxygen cylinder nominal pressure is about:",
-  "options": [
-   {
-    "id": "D",
-    "text": "1,850 psi"
-   },
-   {
-    "id": "A",
-    "text": "500 psi"
-   },
-   {
-    "id": "B",
-    "text": "140 psi"
-   },
-   {
-    "id": "C",
-    "text": "45 psi"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.3",
-    "locator": "Backbone p. 28",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Nominal crew cylinder pressure about 1,850 psi - the same nominal figure given for the portable cylinders.",
-   "whyOthersAreWrong": {
-    "A": "500 psi is the PTU differential.",
-    "B": "140 psi is the IDG low-pressure limit.",
-    "C": "45 psi is bleed pressure."
-   }
+  {
+    "id": "FAM-A320-M06-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.3",
+        "title": "Oxygen From Zero: Three Systems, One Job"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The crew oxygen cylinder nominal pressure is about:",
+    "options": [
+      {
+        "id": "D",
+        "text": "1,850 psi"
+      },
+      {
+        "id": "A",
+        "text": "500 psi"
+      },
+      {
+        "id": "B",
+        "text": "140 psi"
+      },
+      {
+        "id": "C",
+        "text": "45 psi"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Nominal crew cylinder pressure about 1,850 psi - the same nominal figure given for the portable cylinders.",
+      "whyOthersAreWrong": {
+        "A": "500 psi is the PTU differential.",
+        "B": "140 psi is the IDG low-pressure limit.",
+        "C": "45 psi is bleed pressure."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "pressure"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "oxygen",
-   "pressure"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.3",
-  "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.3",
-    "title": "Oxygen From Zero: Three Systems, One Job"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "If crew oxygen cylinder pressure falls below about 1,500 psi:",
-  "options": [
-   {
-    "id": "A",
-    "text": "An advisory appears on the lower ECAM"
-   },
-   {
-    "id": "B",
-    "text": "The masks drop automatically"
-   },
-   {
-    "id": "C",
-    "text": "The cylinder discharges"
-   },
-   {
-    "id": "D",
-    "text": "Nothing is indicated"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.3",
-    "locator": "Backbone p. 29",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Below about 1,500 psi the system raises a lower ECAM advisory.",
-   "whyOthersAreWrong": {
-    "B": "Mask drop is a cabin altitude event (~14,000 ft).",
-    "C": "Discharge is shown by the yellow disc.",
-    "D": "An advisory is precisely the indication described."
-   }
+  {
+    "id": "FAM-A320-M06-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.3",
+        "title": "Oxygen From Zero: Three Systems, One Job"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If crew oxygen cylinder pressure falls below about 1,500 psi:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An advisory appears on the lower ECAM"
+      },
+      {
+        "id": "B",
+        "text": "The masks drop automatically"
+      },
+      {
+        "id": "C",
+        "text": "The cylinder discharges"
+      },
+      {
+        "id": "D",
+        "text": "Nothing is indicated"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Below about 1,500 psi the system raises a lower ECAM advisory.",
+      "whyOthersAreWrong": {
+        "B": "Mask drop is a cabin altitude event (~14,000 ft).",
+        "C": "Discharge is shown by the yellow disc.",
+        "D": "An advisory is precisely the indication described."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "advisory"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "oxygen",
-   "advisory"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.3",
-  "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.3",
-    "title": "Oxygen From Zero: Three Systems, One Job"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the walk-around, the crew oxygen overboard discharge indicator (green blow-out disc) is missing. This means:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The system is normal — the disc changes colour when discharged"
-   },
-   {
-    "id": "C",
-    "text": "The cylinder is full"
-   },
-   {
-    "id": "D",
-    "text": "The system is in test"
-   },
-   {
-    "id": "B",
-    "text": "A thermal/overpressure discharge of the crew oxygen cylinder has occurred"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.3",
-    "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The discharge signal is the ABSENCE of the green disc, not a yellow disc: if the green overboard discharge indicator on the lower left forward fuselage is missing, the crew oxygen cylinder has discharged overboard (thermal discharge). A green disc present = no discharge. The missing disc reveals the yellow reflective washer behind it.",
-   "whyOthersAreWrong": {
-    "A": "Normal is a green disc present; the disc does not change colour — it is blown out / missing after a discharge.",
-    "C": "Full is a pressure reading, not the disc indication.",
-    "D": "Test is not a disc state."
-   }
+  {
+    "id": "FAM-A320-M06-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.3",
+        "title": "Oxygen From Zero: Three Systems, One Job"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the walk-around, the crew oxygen overboard discharge indicator (green blow-out disc) is missing. This means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The system is normal — the disc changes colour when discharged"
+      },
+      {
+        "id": "C",
+        "text": "The cylinder is full"
+      },
+      {
+        "id": "D",
+        "text": "The system is in test"
+      },
+      {
+        "id": "B",
+        "text": "A thermal/overpressure discharge of the crew oxygen cylinder has occurred"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.3",
+        "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The discharge signal is the ABSENCE of the green disc, not a yellow disc: if the green overboard discharge indicator on the lower left forward fuselage is missing, the crew oxygen cylinder has discharged overboard (thermal discharge). A green disc present = no discharge. The missing disc reveals the yellow reflective washer behind it.",
+      "whyOthersAreWrong": {
+        "A": "Normal is a green disc present; the disc does not change colour — it is blown out / missing after a discharge.",
+        "C": "Full is a pressure reading, not the disc indication.",
+        "D": "Test is not a disc state."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "disc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "oxygen",
-   "disc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.3",
-  "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.3",
-    "title": "Oxygen From Zero: Three Systems, One Job"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The crew oxygen system delivers oxygen:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Continuously at 1,850 psi, the full cylinder storage pressure, delivered without any reduction"
-   },
-   {
-    "id": "B",
-    "text": "Only when the masks drop automatically from their stowage boxes in the event of a decompression"
-   },
-   {
-    "id": "D",
-    "text": "To the whole cabin, supplying every passenger seat position continuously throughout the flight"
-   },
-   {
-    "id": "C",
-    "text": "On demand, at a flow pressure of roughly 65 to 94 psi, serving three people in the flight deck"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.3",
-    "locator": "Backbone p. 28",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Crew system: demand delivery, 65-94 psi flow pressure, three flight deck occupants.",
-   "whyOthersAreWrong": {
-    "A": "1,850 psi is storage pressure, not delivery pressure.",
-    "B": "Mask drop is the passenger system.",
-    "D": "Cabin supply is the passenger system."
-   }
+  {
+    "id": "FAM-A320-M06-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Oxygen From Zero: Three Systems, One Job",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.3",
+        "title": "Oxygen From Zero: Three Systems, One Job"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The crew oxygen system delivers oxygen:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuously at 1,850 psi, the full cylinder storage pressure, delivered without any reduction"
+      },
+      {
+        "id": "B",
+        "text": "Only when the masks drop automatically from their stowage boxes in the event of a decompression"
+      },
+      {
+        "id": "D",
+        "text": "To the whole cabin, supplying every passenger seat position continuously throughout the flight"
+      },
+      {
+        "id": "C",
+        "text": "On demand, at a flow pressure of roughly 65 to 94 psi, serving three people in the flight deck"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Crew system: demand delivery, 65-94 psi flow pressure, three flight deck occupants.",
+      "whyOthersAreWrong": {
+        "A": "1,850 psi is storage pressure, not delivery pressure.",
+        "B": "Mask drop is the passenger system.",
+        "D": "Cabin supply is the passenger system."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "crew"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "oxygen",
-   "crew"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.4",
-  "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.4",
-    "title": "Passenger Oxygen and Portable Bottles"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Passenger oxygen masks drop automatically when cabin altitude exceeds about:",
-  "options": [
-   {
-    "id": "A",
-    "text": "8,000 feet"
-   },
-   {
-    "id": "D",
-    "text": "14,000 feet"
-   },
-   {
-    "id": "B",
-    "text": "25,000 feet"
-   },
-   {
-    "id": "C",
-    "text": "35,000 feet"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.4",
-    "locator": "Backbone p. 29",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Mask deployment at cabin altitude above about 14,000 ft.",
-   "whyOthersAreWrong": {
-    "A": "8,000 ft is a normal cabin altitude region.",
-    "B": "25,000 ft is far above the deployment threshold.",
-    "C": "35,000 ft is a cruise altitude, not a cabin threshold."
-   }
+  {
+    "id": "FAM-A320-M06-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.4",
+        "title": "Passenger Oxygen and Portable Bottles"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Passenger oxygen masks drop automatically when cabin altitude exceeds about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "8,000 feet"
+      },
+      {
+        "id": "D",
+        "text": "14,000 feet"
+      },
+      {
+        "id": "B",
+        "text": "25,000 feet"
+      },
+      {
+        "id": "C",
+        "text": "35,000 feet"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Mask deployment at cabin altitude above about 14,000 ft.",
+      "whyOthersAreWrong": {
+        "A": "8,000 ft is a normal cabin altitude region.",
+        "B": "25,000 ft is far above the deployment threshold.",
+        "C": "35,000 ft is a cruise altitude, not a cabin threshold."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "passenger"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "oxygen",
-   "passenger"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.4",
-  "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.4",
-    "title": "Passenger Oxygen and Portable Bottles"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Passenger chemical oxygen generators last approximately:",
-  "options": [
-   {
-    "id": "A",
-    "text": "15 minutes"
-   },
-   {
-    "id": "B",
-    "text": "2 minutes"
-   },
-   {
-    "id": "C",
-    "text": "60 minutes"
-   },
-   {
-    "id": "D",
-    "text": "5 hours"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35",
-    "topic": "6.4",
-    "locator": "FCOM DSC-35 (Cabin oxygen — chemical generators, approx. 15 min)",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Chemical generators give roughly 15 minutes — sized for an emergency descent to a breathable altitude.",
-   "whyOthersAreWrong": {
-    "B": "Two minutes would not cover a descent.",
-    "C": "An hour exceeds the chemical capacity described.",
-    "D": "Five hours is not a chemical generator figure."
-   }
+  {
+    "id": "FAM-A320-M06-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.4",
+        "title": "Passenger Oxygen and Portable Bottles"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Passenger chemical oxygen generators last approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 minutes"
+      },
+      {
+        "id": "B",
+        "text": "2 minutes"
+      },
+      {
+        "id": "C",
+        "text": "60 minutes"
+      },
+      {
+        "id": "D",
+        "text": "5 hours"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35",
+        "topic": "6.4",
+        "locator": "FCOM DSC-35 (Cabin oxygen — chemical generators, approx. 15 min)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Chemical generators give roughly 15 minutes — sized for an emergency descent to a breathable altitude.",
+      "whyOthersAreWrong": {
+        "B": "Two minutes would not cover a descent.",
+        "C": "An hour exceeds the chemical capacity described.",
+        "D": "Five hours is not a chemical generator figure."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "passenger"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "oxygen",
-   "passenger"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.4",
-  "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.4",
-    "title": "Passenger Oxygen and Portable Bottles"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Portable oxygen cylinders are installed, per the source:",
-  "options": [
-   {
-    "id": "B",
-    "text": "One forward and two aft, at about 1,850 psi nominal"
-   },
-   {
-    "id": "A",
-    "text": "Two forward and none aft anywhere in the cabin"
-   },
-   {
-    "id": "C",
-    "text": "Only in the cargo hold, stowed with the baggage"
-   },
-   {
-    "id": "D",
-    "text": "At 140 psi nominal, like a regulated line pressure"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 35-10",
-    "topic": "6.4",
-    "locator": "Backbone p. 29",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "One portable cylinder forward, two aft, nominal 1,850 psi.",
-   "whyOthersAreWrong": {
-    "A": "The split is 1 fwd / 2 aft.",
-    "C": "Portables are in the cabin/flight deck areas, not the hold.",
-    "D": "1,850 psi is the nominal pressure."
-   }
+  {
+    "id": "FAM-A320-M06-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Passenger Oxygen and Portable Bottles",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.4",
+        "title": "Passenger Oxygen and Portable Bottles"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Portable oxygen cylinders are installed, per the source:",
+    "options": [
+      {
+        "id": "B",
+        "text": "One forward and two aft, at about 1,850 psi nominal"
+      },
+      {
+        "id": "A",
+        "text": "Two forward and none aft anywhere in the cabin"
+      },
+      {
+        "id": "C",
+        "text": "Only in the cargo hold, stowed with the baggage"
+      },
+      {
+        "id": "D",
+        "text": "At 140 psi nominal, like a regulated line pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 35-10",
+        "topic": "6.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "One portable cylinder forward, two aft, nominal 1,850 psi.",
+      "whyOthersAreWrong": {
+        "A": "The split is 1 fwd / 2 aft.",
+        "C": "Portables are in the cabin/flight deck areas, not the hold.",
+        "D": "1,850 psi is the nominal pressure."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": ["A12"],
+    "tags": [
+      "oxygen",
+      "portable"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "oxygen",
-   "portable"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.5",
-  "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.5",
-    "title": "The APU: APS 3200, ECB and Its Own Systems"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The APU in the source operator's fleet is the:",
-  "options": [
-   {
-    "id": "A",
-    "text": "APS 2300"
-   },
-   {
-    "id": "C",
-    "text": "APIC APS 3200"
-   },
-   {
-    "id": "B",
-    "text": "A generic gas turbine with no model"
-   },
-   {
-    "id": "D",
-    "text": "CFM LEAP-1A"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 49",
-    "topic": "6.5",
-    "locator": "Backbone p. 30",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The backbone names the APIC APS 3200 for the operator (Azul) fleet.",
-   "whyOthersAreWrong": {
-    "A": "That model is not the one named.",
-    "B": "The source does name a model.",
-    "D": "The LEAP-1A is a main engine, not the APU."
-   }
+  {
+    "id": "FAM-A320-M06-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.5",
+        "title": "The APU: APS 3200, ECB and Its Own Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APU in the source operator's fleet is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "APS 2300"
+      },
+      {
+        "id": "C",
+        "text": "APIC APS 3200"
+      },
+      {
+        "id": "B",
+        "text": "A generic gas turbine with no model"
+      },
+      {
+        "id": "D",
+        "text": "CFM LEAP-1A"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 49",
+        "topic": "6.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The backbone names the APIC APS 3200 for the operator (Azul) fleet.",
+      "whyOthersAreWrong": {
+        "A": "That model is not the one named.",
+        "B": "The source does name a model.",
+        "D": "The LEAP-1A is a main engine, not the APU."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "apu",
+      "model"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "apu",
-   "model"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.5",
-  "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.5",
-    "title": "The APU: APS 3200, ECB and Its Own Systems"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The APU's control unit is the:",
-  "options": [
-   {
-    "id": "A",
-    "text": "BMC"
-   },
-   {
-    "id": "B",
-    "text": "FCDC"
-   },
-   {
-    "id": "D",
-    "text": "ECB - Electronic Control Box"
-   },
-   {
-    "id": "C",
-    "text": "GAPCU"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 49",
-    "topic": "6.5",
-    "locator": "Backbone p. 30",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The ECB commands and controls the whole APU and interfaces with the BMCs.",
-   "whyOthersAreWrong": {
-    "A": "BMCs monitor bleed; the ECB controls the APU.",
-    "B": "FCDC is flight controls.",
-    "C": "GAPCU controls GPU/APU electrical sources, not the APU itself."
-   }
+  {
+    "id": "FAM-A320-M06-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.5",
+        "title": "The APU: APS 3200, ECB and Its Own Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APU's control unit is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "BMC"
+      },
+      {
+        "id": "B",
+        "text": "FCDC"
+      },
+      {
+        "id": "D",
+        "text": "ECB - Electronic Control Box"
+      },
+      {
+        "id": "C",
+        "text": "GAPCU"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 49",
+        "topic": "6.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ECB commands and controls the whole APU and interfaces with the BMCs.",
+      "whyOthersAreWrong": {
+        "A": "BMCs monitor bleed; the ECB controls the APU.",
+        "B": "FCDC is flight controls.",
+        "C": "GAPCU controls GPU/APU electrical sources, not the APU itself."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "apu",
+      "ecb"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "apu",
-   "ecb"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.5",
-  "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.5",
-    "title": "The APU: APS 3200, ECB and Its Own Systems"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "APU oil level can be checked:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Only by draining the oil"
-   },
-   {
-    "id": "C",
-    "text": "Only on the refuel panel"
-   },
-   {
-    "id": "A",
-    "text": "Via the MCDU or directly on the sight glass at the APU"
-   },
-   {
-    "id": "D",
-    "text": "It cannot be checked on the line"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 49",
-    "topic": "6.5",
-    "locator": "Backbone p. 31",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two checks are given: MCDU indication or the APU sight glass - and they should agree.",
-   "whyOthersAreWrong": {
-    "B": "Draining is a shop task, not a level check.",
-    "C": "The refuel panel is fuel.",
-    "D": "Line checking is exactly what these two means provide."
-   }
+  {
+    "id": "FAM-A320-M06-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.5",
+        "title": "The APU: APS 3200, ECB and Its Own Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU oil level can be checked:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Only by draining the oil"
+      },
+      {
+        "id": "C",
+        "text": "Only on the refuel panel"
+      },
+      {
+        "id": "A",
+        "text": "Via the MCDU or directly on the sight glass at the APU"
+      },
+      {
+        "id": "D",
+        "text": "It cannot be checked on the line"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 49",
+        "topic": "6.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two checks are given: MCDU indication or the APU sight glass - and they should agree.",
+      "whyOthersAreWrong": {
+        "B": "Draining is a shop task, not a level check.",
+        "C": "The refuel panel is fuel.",
+        "D": "Line checking is exactly what these two means provide."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "apu",
+      "oil"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "apu",
-   "oil"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M06-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "06",
-  "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
-  "tcTopicCode": "6.5",
-  "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
-  "topicPath": [
-   {
-    "code": "06",
-    "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
-   },
-   {
-    "code": "6.5",
-    "title": "The APU: APS 3200, ECB and Its Own Systems"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The APS 3200 architecture described is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Two shafts and three turbines, in a twin-spool arrangement driving the compressors separately"
-   },
-   {
-    "id": "B",
-    "text": "A single shaft with two centrifugal compressors (one load, one for the APU itself) and a two-stage turbine"
-   },
-   {
-    "id": "C",
-    "text": "A free-turbine design with no load compressor, the turbine driving only the APU's own accessories"
-   },
-   {
-    "id": "D",
-    "text": "An electric motor, driven from the aircraft batteries and the ground power supply network"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 49",
-    "topic": "6.5",
-    "locator": "Backbone p. 30",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Single shaft, 2 centrifugal compressors, 2-stage turbine, per the source.",
-   "whyOthersAreWrong": {
-    "A": "The stage/shaft counts do not match.",
-    "C": "A load compressor is explicitly part of the design.",
-    "D": "The APU is a gas turbine, not an electric motor."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "apu",
-   "architecture"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A320-M06-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "A320 Familiarization - Pneumatics, Oxygen and APU",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "The APU: APS 3200, ECB and Its Own Systems",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "A320 Familiarization - Pneumatics, Oxygen and APU"
+      },
+      {
+        "code": "6.5",
+        "title": "The APU: APS 3200, ECB and Its Own Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APS 3200 architecture described is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two shafts and three turbines, in a twin-spool arrangement driving the compressors separately"
+      },
+      {
+        "id": "B",
+        "text": "A single shaft with two centrifugal compressors (one load, one for the APU itself) and a two-stage turbine"
+      },
+      {
+        "id": "C",
+        "text": "A free-turbine design with no load compressor, the turbine driving only the APU's own accessories"
+      },
+      {
+        "id": "D",
+        "text": "An electric motor, driven from the aircraft batteries and the ground power supply network"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 49",
+        "topic": "6.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Single shaft, 2 centrifugal compressors, 2-stage turbine, per the source.",
+      "whyOthersAreWrong": {
+        "A": "The stage/shaft counts do not match.",
+        "C": "A load compressor is explicitly part of the design.",
+        "D": "The APU is a gas turbine, not an electric motor."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "apu",
+      "architecture"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

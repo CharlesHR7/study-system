@@ -13,6 +13,8 @@ import {
   CheckCircle2,
   Mail,
   MessagesSquare,
+  Users,
+  Newspaper,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -220,6 +222,16 @@ export default async function InstructionsPage() {
               <Bullet>
                 <T k="insCompass4" />
               </Bullet>
+              {/* AV-12 (Missão 4): declaração honesta da fase EN-only das
+                  fichas — o mesmo texto exacto (cpSheetsNote) das páginas
+                  do Compass, nas 3 línguas da interface. NOTA (regra da
+                  casa, 2/dez/2026): esta frase nova na página /instructions
+                  reflecte comportamento que JÁ existia (fichas EN-only
+                  desde 1/dez/2026); o texto foi proposto/aprovado no âmbito
+                  da Missão 4 — ver registo. */}
+              <Bullet>
+                <T k="cpSheetsNote" />
+              </Bullet>
             </ul>
           </CardContent>
         </Card>
@@ -248,6 +260,63 @@ export default async function InstructionsPage() {
               </Bullet>
               <Bullet>
                 <T k="insForum4" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* HUB ONE — AD-05 (Missão 4): secção própria que faltava;
+            o Hub só era mencionado de passagem no Overview e por
+            contraste na secção do Fórum. Texto conferido contra o
+            comportamento actual (pontos/vouches, pins, fila). */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Users className="h-5 w-5" />
+              <T k="insHubT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insHubD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insHub1" />
+              </Bullet>
+              <Bullet>
+                <T k="insHub2" />
+              </Bullet>
+              <Bullet>
+                <T k="insHub3" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* NEWS / HISTORY / LIBRARY — AD-05 (Missão 4): a faixa
+            editorial do Lobby não tinha secção nem menção
+            navegacional nesta página. */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Newspaper className="h-5 w-5" />
+              <T k="insEdT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insEdD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insEd1" />
+              </Bullet>
+              <Bullet>
+                <T k="insEd2" />
+              </Bullet>
+              <Bullet>
+                <T k="insEd3" />
               </Bullet>
             </ul>
           </CardContent>

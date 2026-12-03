@@ -351,7 +351,12 @@ export async function searchForum(query: string, limit = 30): Promise<ForumSearc
       }
     }
     hits.sort((a, b) => b.s - a.s || b.at.getTime() - a.at.getTime());
-    return hits.slice(0, limit).map(({ s: _s, ...h }) => h);
+    return hits.slice(0, limit).map((h) => {
+      // Strip the internal score before returning the public hit shape.
+      const rest: ForumSearchHit & { s?: number } = { ...h };
+      delete rest.s;
+      return rest;
+    });
   } catch {
     return [];
   }

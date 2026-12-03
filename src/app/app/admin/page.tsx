@@ -6,6 +6,7 @@ import { ArrowLeft } from 'lucide-react';
 import { getHubUser } from '@/lib/hub/server';
 import { isAdminEmail } from '@/lib/adminAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
+import { prisma } from '@/lib/prisma';
 import { ROUTES } from '@/lib/routes';
 
 export const dynamic = 'force-dynamic';
@@ -30,7 +31,17 @@ export default async function AdminPanelPage() {
   }
   const isOwner = isAdminEmail(user.email);
 
-  const cards: { href: string; title: string; body: string; ownerOnly?: boolean }[] = [
+  // NF-01: contagem de feedback novo no cartão — leitura barata
+  // (count indexado por status não é; mas a tabela é pequena) e
+  // tolerante a falha: sem contagem, o cartão aparece na mesma.
+  let feedbackNew = 0;
+  try {
+    feedbackNew = await prisma.feedback.count({ where: { status: 'NEW' } });
+  } catch {
+    feedbackNew = 0;
+  }
+
+  const cards: { href: string; title: string; body: string; ownerOnly?: boolean; badge?: string }[] = [
     {
       href: '/app/admin/reviewers',
       title: 'Access grants',
@@ -40,6 +51,12 @@ export default async function AdminPanelPage() {
       href: '/app/admin/merit',
       title: 'Merit grants',
       body: 'Record licence-ranking merit for the two manual paths: a contributed question accepted into the bank, or a real exam result shared and accepted. The member is notified in-app, with his ranking position when he makes the board. Exam merit (above 90% in the app) is automatic and never granted here.',
+    },
+    {
+      href: '/app/admin/feedback',
+      title: 'Feedback',
+      body: 'The inbox for everything members send: question reports from the study engine, real exam reports and general messages. Read them, follow the link to the reported question, and mark each one handled.',
+      badge: feedbackNew > 0 ? `${feedbackNew} new` : undefined,
     },
     {
       href: '/app/admin/specialists',
@@ -119,7 +136,14 @@ export default async function AdminPanelPage() {
               href={c.href}
               className="block rounded-[30px] border border-[#d7dee8] bg-white p-5 shadow-sm transition hover:border-[#0d213f]/40 hover:shadow"
             >
-              <div className="text-base font-bold text-[#0d213f]">{c.title}</div>
+              <div className="flex items-center gap-2">
+                <div className="text-base font-bold text-[#0d213f]">{c.title}</div>
+                {c.badge ? (
+                  <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
+                    {c.badge}
+                  </span>
+                ) : null}
+              </div>
               <p className="mt-1 text-sm text-[#64748b]">{c.body}</p>
             </Link>
           ))}

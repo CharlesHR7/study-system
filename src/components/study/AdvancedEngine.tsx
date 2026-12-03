@@ -8,7 +8,7 @@ import { Plural, useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
-import { progressContextFor } from '@/lib/progress';
+import { progressContextFor, progressModule } from '@/lib/progress';
 import {
   fetchServerScoreMap,
   flushProgressOutbox,
@@ -83,6 +83,11 @@ export interface RawQuestion {
     locator?: string;
     note?: string;
   }[];
+
+  // AV-13 (Mission 4): FAA Mechanic ACS area/task code (e.g. "AMA.I.A"),
+  // formerly listed inside `references` next to the factual source. It is
+  // a programme-scope anchor, not a source; nothing renders it yet.
+  acsCode?: string;
 
   explanation?: {
     correct?: string;
@@ -742,61 +747,90 @@ function AdvancedEngine({
     return () => { alive = false; };
   }, [licenseId]);
 
-  function storageKey(kind: 'flashcards' | 'practice' | 'test') {
-    return `ameone_usage:${licenseId ?? 'unknown'}:${moduleId}:${kind}`;
-  }
+  // ----------------------------------------------------
+  // Uso do free tier — Missão 4 · F1: a contagem vive NO SERVIDOR
+  // (StudyUsage; GET /api/study/usage devolve o usado e
+  // POST /api/study/start autoriza + consome cada arranque de forma
+  // atómica). O localStorage deixou de contar: limpar o browser não
+  // repõe saldo e outro aparelho vê a mesma conta. O estado `usage`
+  // é só o ESPELHO do que o servidor reporta, pra UX do saldo
+  // (contador sob cada modo + pílula no cabeçalho, como o dono
+  // desenhou a 3/dez/2026) — a imposição é sempre do servidor.
+  // ----------------------------------------------------
+  // Chave do deck no servidor (licença/módulo de /api/study/deck):
+  // nem sempre coincide com (licenseId, moduleId) do motor — o
+  // registro de progresso faz o mapa (ex.: balloons/balloons →
+  // balloons/bregs; e/standard-practices-avionics → e/standard-practices).
+  const deckKey = useMemo(() => {
+    if (!licenseId) return null;
+    const pm = progressModule(licenseId, moduleId);
+    return pm
+      ? { license: pm.deckLicense, module: pm.deckModule }
+      : { license: licenseId, module: moduleId };
+  }, [licenseId, moduleId]);
 
-  function todayKey() {
-    const d = new Date();
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  }
-
-  function weekKey() {
-    const d = new Date();
-    const date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-    const dayNum = date.getUTCDay() || 7;
-    date.setUTCDate(date.getUTCDate() + 4 - dayNum);
-    const yearStart = new Date(Date.UTC(date.getUTCFullYear(), 0, 1));
-    const weekNo = Math.ceil((((date.getTime() - yearStart.getTime()) / 86400000) + 1) / 7);
-    return `${date.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
-  }
-
-  function readUsage(kind: 'flashcards' | 'practice' | 'test') {
-    if (typeof window === 'undefined') return 0;
-    try {
-      const raw = window.localStorage.getItem(storageKey(kind));
-      if (!raw) return 0;
-      const data = JSON.parse(raw);
-      const key = kind === 'test' ? weekKey() : todayKey();
-      if (data?.key !== key) return 0;
-      const n = Number(data?.count ?? 0);
-      return Number.isFinite(n) ? n : 0;
-    } catch { return 0; }
-  }
-
-  function writeUsage(kind: 'flashcards' | 'practice' | 'test', next: number) {
-    if (typeof window === 'undefined') return;
-    try {
-      const key = kind === 'test' ? weekKey() : todayKey();
-      window.localStorage.setItem(storageKey(kind), JSON.stringify({ key, count: next }));
-    } catch { /* ignore */ }
-  }
-
-  // Contador de saldo do nível gratuito (dono, 3/dez/2026): lê dos
-  // mesmos contadores readUsage/writeUsage; saldo = teto − usado.
-  // Actualiza ao montar, ao trocar de ecrã (voltar à home) e logo após
-  // cada arranque de sessão — o saldo desce na hora.
   const [usage, setUsage] = useState({ flashcards: 0, practice: 0, test: 0 });
-  const refreshUsage = () =>
-    setUsage({
-      flashcards: readUsage('flashcards'),
-      practice: readUsage('practice'),
-      test: readUsage('test'),
-    });
+  const refreshUsage = useCallback(async () => {
+    if (!deckKey) return;
+    try {
+      const qs = new URLSearchParams({ license: deckKey.license, module: deckKey.module });
+      const res = await fetch(`/api/study/usage?${qs.toString()}`, { cache: 'no-store' });
+      const j = await res.json().catch(() => null);
+      if (res.ok && j?.ok && j.usage) {
+        setUsage({
+          flashcards: Number(j.usage.flashcards ?? 0),
+          practice: Number(j.usage.practice ?? 0),
+          test: Number(j.usage.test ?? 0),
+        });
+      }
+    } catch {
+      /* saldo é UX — a imposição acontece no arranque (start) */
+    }
+  }, [deckKey]);
   useEffect(() => {
-    refreshUsage();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [licenseId, moduleId, screenMode]);
+    void refreshUsage();
+  }, [refreshUsage, screenMode]);
+
+  // Autorização de arranque no servidor. Devolve true se a sessão
+  // pode começar (uso consumido, ou modo ilimitado). Em 429 mostra a
+  // linha de limite e devolve false. Se o servidor não responder ou a
+  // contagem estiver indisponível (503), um modo COM teto não arranca
+  // às cegas — o cliente nunca é a única barreira; modo ilimitado
+  // (premium/standard nos modos ∞) segue sem depender da contagem.
+  const authorizeStart = async (
+    modeToUse: 'flashcard' | 'practice' | 'test',
+  ): Promise<boolean> => {
+    if (!deckKey) return true; // FAM/sem licença: sem planCaps (gate próprio do FAM)
+    const kind =
+      modeToUse === 'flashcard' ? 'flashcards' : modeToUse === 'practice' ? 'practice' : 'test';
+    const cap = !caps
+      ? Infinity
+      : kind === 'flashcards'
+        ? caps.flashcardsPerDay
+        : kind === 'practice'
+          ? caps.practicePerDay
+          : caps.testsPerWeek;
+    try {
+      const res = await fetch('/api/study/start', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ license: deckKey.license, module: deckKey.module, mode: kind }),
+      });
+      const j = await res.json().catch(() => null);
+      if (res.ok && j?.ok) {
+        if (j.usage) setUsage(j.usage);
+        return true;
+      }
+      if (res.status === 429) {
+        if (j?.usage) setUsage(j.usage);
+        setLimitNotice(kind);
+        return false;
+      }
+      return !Number.isFinite(cap);
+    } catch {
+      return !Number.isFinite(cap);
+    }
+  };
 
   const [lockedQuestions, setLockedQuestions] = useState<
     Record<QuestionId, boolean>
@@ -1150,7 +1184,7 @@ function AdvancedEngine({
   // página da licença (renderizada no screenMode 'home', abaixo) —
   // nunca um modal de venda, nunca um segundo botão de compra.
 
-  const handleStartQuiz = (modeToUse: 'flashcard' | 'practice' | 'test') => {
+  const handleStartQuiz = async (modeToUse: 'flashcard' | 'practice' | 'test') => {
     if (sections.length === 0) {
       alert(t('stAlertNoSections'));
       return;
@@ -1173,42 +1207,19 @@ function AdvancedEngine({
       modeToUse === 'test' && selectionIsFullDeck(selectedSections);
 
     // ----------------------------------------------------
-    // Experience gating (MVP) — based on license plan
+    // Experience gating — Missão 4 · F1: quem autoriza e CONTA é o
+    // servidor (POST /api/study/start, consumo atómico por uso —
+    // decisão do dono, 3/dez/2026: cada sessão soma +1, o teto conta
+    // sessões, não o tamanho do deck). Teto atingido → a linha de
+    // limite mostra-se e a sessão não começa.
     // ----------------------------------------------------
-    if (caps) {
-      if (modeToUse === 'flashcard') {
-        const used = readUsage('flashcards');
-        if (used >= caps.flashcardsPerDay) {
-          setLimitNotice('flashcards');
-          return;
-        }
-        // Consome por uso (decisão do dono, 3/dez/2026): cada sessão de
-        // Flashcards soma +1, como Prática e Prova — o teto diário conta
-        // sessões, não o tamanho do deck.
-        writeUsage('flashcards', used + 1);
-      }
-      if (modeToUse === 'practice') {
-        const used = readUsage('practice');
-        if (used >= caps.practicePerDay) {
-          setLimitNotice('practice');
-          return;
-        }
-        writeUsage('practice', used + 1);
-      }
-      if (modeToUse === 'test') {
-        const used = readUsage('test');
-        if (used >= caps.testsPerWeek) {
-          setLimitNotice('test');
-          return;
-        }
-        writeUsage('test', used + 1);
-      }
-    }
+    const allowed = await authorizeStart(modeToUse);
+    if (!allowed) return;
 
     // Passou pelo teto: a sessão vai começar — o aviso de limite sai.
     setLimitNotice(null);
-    // O uso acabou de ser consumido: o contador de saldo desce na hora.
-    refreshUsage();
+    // O uso acabou de ser consumido no servidor: o saldo desce na hora.
+    void refreshUsage();
 
     if (modeToUse === 'test') {
       const testQuestions = buildTestExamQuestions(
@@ -1381,8 +1392,18 @@ function AdvancedEngine({
     }
   };
 
-  const handleRestartCurrentMode = () => {
+  const handleRestartCurrentMode = async () => {
     if (questions.length === 0) return;
+
+    // Repetir é uma NOVA sessão: também passa pela autorização e
+    // contagem do servidor (Missão 4 · F1) — sem isto, o "repeat"
+    // furava o teto com o deck já carregado. Teto atingido → volta
+    // à home, onde a linha de limite está visível.
+    const allowed = await authorizeStart(studyMode);
+    if (!allowed) {
+      handleGoHome();
+      return;
+    }
 
     savedResultRef.current = false;
     autoFinishRef.current = false;
@@ -1585,8 +1606,11 @@ function AdvancedEngine({
     // Progresso no servidor (30/nov/2026): o teste fechado vira uma
     // sessão DATADA no servidor (fila local com sessionKey — sobe
     // agora ou numa próxima abertura; ver lib/progressClient.ts).
+    // A sessionKey fica guardada: é ELA que o reporte de mérito
+    // apresenta ao servidor (Missão 4 · F3).
+    let testSessionKey: string | null = null;
     if (progressCtx) {
-      queueProgressSession({
+      testSessionKey = queueProgressSession({
         ctx: progressCtx,
         moduleId,
         mode: 'test',
@@ -1595,21 +1619,26 @@ function AdvancedEngine({
       });
     }
 
-    // Ranking de mérito (30/nov/2026): teste de LICENÇA acima de 90%
-    // vira evento de mérito no servidor, deduplicado por exame (cada
-    // exame conta uma vez). O aviso na tela só monta se o evento for
-    // NOVO — repetir o mesmo exame acima de 90% não anuncia de novo.
-    // FAM não tem licenseId → não reporta (FAM tem as próprias asas).
+    // Ranking de mérito (30/nov/2026; Missão 4 · F3): teste de
+    // LICENÇA acima de 90% vira evento de mérito no servidor,
+    // deduplicado por exame (cada exame conta uma vez). O aviso na
+    // tela só monta se o evento for NOVO — repetir o mesmo exame
+    // acima de 90% não anuncia de novo. FAM não tem licenseId → não
+    // reporta (FAM tem as próprias asas).
     // Ajuste do dono (2/dez/2026): a volta precisa ser de DECK
     // INTEIRO (seleção em Full = todas as seções do módulo) — volta
     // por tópico ou recorte parcial conta pro estudo, mas NÃO gera
     // medalha nem posição. E só em MODO PROVA: este efeito inteiro
     // só corre com studyMode === 'test' e a flag só é capturada em
-    // início de teste — practice e flashcard nunca chegam aqui,
-    // mesmo com deck completo e >90%. O servidor confere a flag
-    // também (régua dupla).
+    // início de teste — practice e flashcard nunca chegam aqui.
+    // Missão 4 · F3: o cliente já NÃO declara score nem fullDeck —
+    // apresenta a sessionKey da sessão que acabou de gravar e o
+    // SERVIDOR recomputa score e completude a partir da StudySession
+    // (sem sessão verificável, sem medalha). A fila de progresso é
+    // escoada antes do reporte pra sessão já existir no servidor.
     if (
       licenseId &&
+      testSessionKey &&
       percentage > 90 &&
       meritFullDeckRef.current &&
       !meritReportedRef.current
@@ -1617,14 +1646,14 @@ function AdvancedEngine({
       meritReportedRef.current = true;
       (async () => {
         try {
+          await flushProgressOutbox();
           const res = await fetch('/api/merit/report', {
             method: 'POST',
             headers: { 'content-type': 'application/json' },
             body: JSON.stringify({
               world: licenseId,
               examKey: moduleId,
-              score: percentage,
-              fullDeck: true,
+              sessionKey: testSessionKey,
             }),
           });
           const j = await res.json().catch(() => null);

@@ -27,6 +27,10 @@ export const runtime = 'nodejs';
 // sessão válida sem privilégio de admin continua 403.
 type AdminCheck = { kind: 'ok' } | { kind: 'session' } | { kind: 'forbidden' };
 
+// F9 (Missão 4): variante LEGÍTIMA, mantida de propósito — distingue
+// sessão inválida/expirada (401 accionável) de falta de privilégio
+// (403); getAdminUser devolveria null para os dois casos e perderia
+// essa distinção, que é a semântica desta rota.
 async function adminCheck(): Promise<AdminCheck> {
   const raw = (await cookies()).get('ameone_session')?.value;
   const sessionId = verifySignedSession(raw);
@@ -108,7 +112,11 @@ export async function POST(req: NextRequest) {
   }
   try {
     const result = await broadcastReleaseNotice({ slug, title, body: text, target });
-    return NextResponse.json({ ok: true, slug, target: target ?? null, ...result });
+    // NB: result.target is the recipient COUNT (ReleaseBroadcastResult),
+    // not the destination path — the explicit path prop used to be
+    // silently overwritten by this spread; keep the spread last so the
+    // response shape is unchanged.
+    return NextResponse.json({ ok: true, slug, ...result });
   } catch {
     return pendingSql();
   }

@@ -40,6 +40,16 @@ export type ProgressModule = {
   deckModule: string;
   /** Chave i18n do nome da matéria. */
   nameKey: DictKey;
+  /**
+   * Nº de questões de uma PROVA (modo test) com o deck inteiro neste
+   * módulo — o formato da prova do regulador, igual ao
+   * defaultTestQuestionCount que a página do módulo passa ao motor
+   * (AME 90, REGS/Balloons 50, FAA 100, ANAC 20). Missão 4 · F3: é a
+   * régua de COMPLETUDE do mérito no servidor — uma sessão de teste
+   * só pode gerar medalha se tiver min(testQuestions, total do deck)
+   * questões, ou seja, se nasceu da seleção do deck inteiro.
+   */
+  testQuestions: number;
 };
 
 export type ProgressWorld = {
@@ -70,9 +80,9 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'ame',
     nameKey: 'rkWorldM',
     modules: [
-      { moduleId: 'standard-practices', deckLicense: 'm', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
-      { moduleId: 'airframe', deckLicense: 'm', deckModule: 'airframe', nameKey: 'cpSubjAirframe' },
-      { moduleId: 'powerplant', deckLicense: 'm', deckModule: 'powerplant', nameKey: 'cpSubjPowerplant' },
+      { moduleId: 'standard-practices', deckLicense: 'm', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices', testQuestions: 90 },
+      { moduleId: 'airframe', deckLicense: 'm', deckModule: 'airframe', nameKey: 'cpSubjAirframe', testQuestions: 90 },
+      { moduleId: 'powerplant', deckLicense: 'm', deckModule: 'powerplant', nameKey: 'cpSubjPowerplant', testQuestions: 90 },
     ],
   },
   {
@@ -80,8 +90,8 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'ame',
     nameKey: 'rkWorldE',
     modules: [
-      { moduleId: 'standard-practices-avionics', deckLicense: 'e', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
-      { moduleId: 'rating-avionics', deckLicense: 'e', deckModule: 'rating-avionics', nameKey: 'cpSubjAvionics' },
+      { moduleId: 'standard-practices-avionics', deckLicense: 'e', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices', testQuestions: 90 },
+      { moduleId: 'rating-avionics', deckLicense: 'e', deckModule: 'rating-avionics', nameKey: 'cpSubjAvionics', testQuestions: 90 },
     ],
   },
   {
@@ -89,8 +99,8 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'ame',
     nameKey: 'rkWorldS',
     modules: [
-      { moduleId: 'standard-practices-structures', deckLicense: 's', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
-      { moduleId: 'rating-structures', deckLicense: 's', deckModule: 'rating-structures', nameKey: 'cpSubjStructures' },
+      { moduleId: 'standard-practices-structures', deckLicense: 's', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices', testQuestions: 90 },
+      { moduleId: 'rating-structures', deckLicense: 's', deckModule: 'rating-structures', nameKey: 'cpSubjStructures', testQuestions: 90 },
     ],
   },
   {
@@ -98,7 +108,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'ame',
     nameKey: 'rkWorldBalloons',
     modules: [
-      { moduleId: 'balloons', deckLicense: 'balloons', deckModule: 'bregs', nameKey: 'cpSubjBregs' },
+      { moduleId: 'balloons', deckLicense: 'balloons', deckModule: 'bregs', nameKey: 'cpSubjBregs', testQuestions: 50 },
     ],
   },
   {
@@ -106,7 +116,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'ame',
     nameKey: 'rkWorldRegs',
     modules: [
-      { moduleId: 'regs', deckLicense: 'regs', deckModule: 'core', nameKey: 'pgModRegs' },
+      { moduleId: 'regs', deckLicense: 'regs', deckModule: 'core', nameKey: 'pgModRegs', testQuestions: 50 },
     ],
   },
   // FAA One (30/nov/2026): cada prova é um mundo de UM módulo (o deck da
@@ -117,7 +127,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'faa',
     nameKey: 'rkWorldFaaGeneral',
     modules: [
-      { moduleId: 'general', deckLicense: 'faa-general', deckModule: 'general', nameKey: 'pgModFaaGeneral' },
+      { moduleId: 'general', deckLicense: 'faa-general', deckModule: 'general', nameKey: 'pgModFaaGeneral', testQuestions: 100 },
     ],
   },
   {
@@ -125,7 +135,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'faa',
     nameKey: 'rkWorldFaaAirframe',
     modules: [
-      { moduleId: 'airframe', deckLicense: 'faa-airframe', deckModule: 'airframe', nameKey: 'pgModFaaAirframe' },
+      { moduleId: 'airframe', deckLicense: 'faa-airframe', deckModule: 'airframe', nameKey: 'pgModFaaAirframe', testQuestions: 100 },
     ],
   },
   {
@@ -133,7 +143,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'faa',
     nameKey: 'rkWorldFaaPowerplant',
     modules: [
-      { moduleId: 'powerplant', deckLicense: 'faa-powerplant', deckModule: 'powerplant', nameKey: 'pgModFaaPowerplant' },
+      { moduleId: 'powerplant', deckLicense: 'faa-powerplant', deckModule: 'powerplant', nameKey: 'pgModFaaPowerplant', testQuestions: 100 },
     ],
   },
   // ANAC One (30/nov/2026): cada módulo do MMA é um mundo de UM deck
@@ -143,7 +153,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'anac',
     nameKey: 'rkWorldAnacBasico',
     modules: [
-      { moduleId: 'basico', deckLicense: 'anac-basico', deckModule: 'basico', nameKey: 'pgModAnacBasico' },
+      { moduleId: 'basico', deckLicense: 'anac-basico', deckModule: 'basico', nameKey: 'pgModAnacBasico', testQuestions: 20 },
     ],
   },
   {
@@ -151,7 +161,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'anac',
     nameKey: 'rkWorldAnacCel',
     modules: [
-      { moduleId: 'cel', deckLicense: 'anac-cel', deckModule: 'cel', nameKey: 'pgModAnacCel' },
+      { moduleId: 'cel', deckLicense: 'anac-cel', deckModule: 'cel', nameKey: 'pgModAnacCel', testQuestions: 20 },
     ],
   },
   {
@@ -159,7 +169,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'anac',
     nameKey: 'rkWorldAnacGmp',
     modules: [
-      { moduleId: 'gmp', deckLicense: 'anac-gmp', deckModule: 'gmp', nameKey: 'pgModAnacGmp' },
+      { moduleId: 'gmp', deckLicense: 'anac-gmp', deckModule: 'gmp', nameKey: 'pgModAnacGmp', testQuestions: 20 },
     ],
   },
   {
@@ -167,7 +177,7 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     agency: 'anac',
     nameKey: 'rkWorldAnacAvi',
     modules: [
-      { moduleId: 'avi', deckLicense: 'anac-avi', deckModule: 'avi', nameKey: 'pgModAnacAvi' },
+      { moduleId: 'avi', deckLicense: 'anac-avi', deckModule: 'avi', nameKey: 'pgModAnacAvi', testQuestions: 20 },
     ],
   },
 ];

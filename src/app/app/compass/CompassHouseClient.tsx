@@ -106,6 +106,12 @@ export default function CompassHouseClient() {
                 <span className="block text-xs leading-relaxed text-[#64748b]">
                   {t('cpSheetsCardText')}
                 </span>
+                {/* AV-12 (Missão 4): a fase EN-only das fichas declara-se
+                    também aqui, na porta principal — o mesmo texto exacto
+                    (cpSheetsNote) que o índice das fichas já mostra. */}
+                <span className="block text-xs leading-relaxed text-[#64748b]">
+                  {t('cpSheetsNote')}
+                </span>
               </span>
             </CardContent>
           </Card>

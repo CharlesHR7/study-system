@@ -30,7 +30,6 @@ export async function POST(req: Request) {
       where: { id: vr.signatoryId },
       data: {
         signatureSvg,
-        signatureUpdatedAt: new Date(),
         status: 'VERIFIED',
       },
     });

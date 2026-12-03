@@ -1,962 +1,947 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.1",
-  "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.1",
-    "title": "Radio transceivers — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-10, communication systems ground checks",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-001",
-  "stem": "During a ground operational check of a VHF communication system, the system should be checked for",
-  "options": [
-   {
-    "id": "D",
-    "text": "sidetone and clarity of transmission and reception"
-   },
-   {
-    "id": "A",
-    "text": "radome transmissivity"
-   },
-   {
-    "id": "B",
-    "text": "correct compass deviation on all headings"
-   },
-   {
-    "id": "C",
-    "text": "static system leakage rate"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B directs that communication systems be ground-checked following the airport procedures and the manufacturer's manuals, checking the system for sidetone — hearing your own voice in the headset when transmitting — and for clarity of the transmissions.",
-   "whyOthersAreWrong": {
-    "B": "Compass deviation is checked by a compass swing, not by a radio check.",
-    "C": "Static system leakage is a pitot-static test with its own equipment and procedure.",
-    "A": "Radome transmissivity concerns the weather radar installation, not the VHF voice radio."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.1",
+    "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.1",
+        "title": "Radio transceivers — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-10, communication systems ground checks"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-001",
+    "stem": "During a ground operational check of a VHF communication system, the system should be checked for",
+    "options": [
+      {
+        "id": "D",
+        "text": "sidetone and clarity of transmission and reception"
+      },
+      {
+        "id": "A",
+        "text": "radome transmissivity"
+      },
+      {
+        "id": "B",
+        "text": "correct compass deviation on all headings"
+      },
+      {
+        "id": "C",
+        "text": "static system leakage rate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B directs that communication systems be ground-checked following the airport procedures and the manufacturer's manuals, checking the system for sidetone — hearing your own voice in the headset when transmitting — and for clarity of the transmissions.",
+      "whyOthersAreWrong": {
+        "B": "Compass deviation is checked by a compass swing, not by a radio check.",
+        "C": "Static system leakage is a pitot-static test with its own equipment and procedure.",
+        "A": "Radome transmissivity concerns the weather radar installation, not the VHF voice radio."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.1",
+    "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.1",
+        "title": "Radio transceivers — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Transceivers"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-002",
+    "stem": "A VHF communication transceiver is called a transceiver because it",
+    "options": [
+      {
+        "id": "B",
+        "text": "transmits on one frequency and always receives on a different, paired frequency"
+      },
+      {
+        "id": "C",
+        "text": "converts received voice signals into navigation guidance"
+      },
+      {
+        "id": "A",
+        "text": "combines a transmitter and a receiver in one unit, normally transmitting and receiving on the same selected frequency"
+      },
+      {
+        "id": "D",
+        "text": "transmits the aircraft's altitude to ground stations automatically"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "A transceiver combines transmitter and receiver in a single unit sharing one frequency selection. In normal VHF airband voice operation the pilot transmits and receives on the same selected frequency, pressing the microphone switch to transmit and releasing it to receive.",
+      "whyOthersAreWrong": {
+        "B": "Standard VHF voice operation is simplex on one frequency, not a fixed transmit/receive frequency pair.",
+        "C": "Voice radios carry speech. Navigation guidance comes from navigation receivers such as VOR and ILS.",
+        "D": "Automatic altitude reporting is a transponder/encoding altimeter function, not a voice transceiver function."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.2",
+    "tcTopicTitle": "Antennas — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.2",
+        "title": "Antennas — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 11-194 (lightning protection for antennas) and Ch. 12 antenna inspection practice"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-003",
+    "stem": "Why must an externally mounted antenna be securely bonded to the airframe, with its mounting bolts in good condition?",
+    "options": [
+      {
+        "id": "C",
+        "text": "So lightning currents striking the antenna have a safe path into the airframe structure"
+      },
+      {
+        "id": "A",
+        "text": "So the antenna can act as a fuel vent in an emergency"
+      },
+      {
+        "id": "B",
+        "text": "So the antenna can be used as a lifting point on the ground"
+      },
+      {
+        "id": "D",
+        "text": "So the static ports drain through the antenna mount"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B states that antennas in lightning strike zones must have a means to transfer lightning current safely to the airframe, and that the antenna mounting bolts usually provide that path. Poor bonding or corroded mountings defeat this protection and can let hazardous surges enter through the antenna cable.",
+      "whyOthersAreWrong": {
+        "A": "Antennas have no fuel system function.",
+        "B": "An antenna is never a lifting or jacking point; it is a light structure made to sense radio signals.",
+        "D": "Static system drains are part of the pitot-static plumbing, not the antenna installation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.2",
+    "tcTopicTitle": "Antennas — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.2",
+        "title": "Antennas — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Antennas; Transmission Lines"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-004",
+    "stem": "A VHF communication antenna is found with a cracked base and a damaged coaxial cable. The most likely operational effect is",
+    "options": [
+      {
+        "id": "A",
+        "text": "an increase in transmitter power output"
+      },
+      {
+        "id": "B",
+        "text": "reduced radio range and weak or distorted transmissions, because the antenna system is no longer properly matched to the transmitter"
+      },
+      {
+        "id": "C",
+        "text": "no effect, because the coaxial cable carries no radio-frequency energy"
+      },
+      {
+        "id": "D",
+        "text": "a change in the aircraft's compass deviation only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The antenna and its coaxial cable must transfer radio-frequency energy efficiently between the transceiver and the air. Cracks, poor bonding and damaged coax cause losses and mismatch, which show up as reduced range and poor transmission quality.",
+      "whyOthersAreWrong": {
+        "A": "Damage cannot increase transmitter power; it wastes or reflects the power the transmitter produces.",
+        "C": "The coaxial cable carries all of the radio-frequency energy between the radio and the antenna; its condition is critical.",
+        "D": "Antenna damage affects radio performance directly; it is not limited to a compass effect."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.3",
+    "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.3",
+        "title": "Weather radar — theory, installation, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-25, weather radar ground operation caution"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-005",
+    "stem": "Which safety rule applies when operating airborne weather radar on the ground?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Radar must never be operated during refuelling, and must not be turned on within 15 feet of ground personnel or containers of flammable or explosive material"
+      },
+      {
+        "id": "A",
+        "text": "Radar may be operated during refuelling if the antenna is tilted fully up and away"
+      },
+      {
+        "id": "C",
+        "text": "Radar may be operated freely, because its energy is harmless at any distance from people"
+      },
+      {
+        "id": "D",
+        "text": "Radar must be operated only with the radome removed for the test"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B cautions: do not turn the radar on within 15 feet of ground personnel or containers holding flammable or explosive materials, and never operate the radar during fuelling operations. Radar radiates concentrated microwave energy that can injure people and ignite fuel vapours.",
+      "whyOthersAreWrong": {
+        "A": "Tilting the antenna does not make operation during refuelling acceptable; it is prohibited.",
+        "C": "Radar energy is not harmless at close range — that is exactly why distance and fuelling restrictions exist.",
+        "D": "The radar is operated and tested with the radome installed; the radome is part of the working installation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.3",
+    "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.3",
+        "title": "Weather radar — theory, installation, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-26, radome inspection"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-006",
+    "stem": "During inspection of a weather radar installation, the radome surface is found with holes, cracks and peeling paint. Why must this damage be repaired correctly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because radome damage lets static pressure leak into the pitot system"
+      },
+      {
+        "id": "B",
+        "text": "Because peeling paint changes the magnetic signature of the standby compass"
+      },
+      {
+        "id": "D",
+        "text": "Because the radome must pass the radar's radio energy with minimum loss or distortion, and surface damage degrades radar performance"
+      },
+      {
+        "id": "C",
+        "text": "Because the radome is a primary structural member carrying wing bending loads"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B requires inspection of the radome for surface damage, holes, cracks, chipping and peeling paint. The radome is a radio-transparent window in front of the radar antenna; damage and incorrect repairs absorb or distort the radar beam and reduce weather detection performance.",
+      "whyOthersAreWrong": {
+        "A": "The radome has no connection to the pitot-static system.",
+        "C": "The radome is a non-structural fairing; it does not carry wing bending loads.",
+        "B": "Radome paint condition does not affect the standby compass."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.4",
+    "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.4",
+        "title": "Navigation systems — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-11, VOR operation and display"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-007",
+    "stem": "The display of a VOR navigation receiver normally gives the pilot",
+    "options": [
+      {
+        "id": "A",
+        "text": "a course deviation indication and a TO/FROM indication relative to the selected course"
+      },
+      {
+        "id": "B",
+        "text": "distance to the station and groundspeed"
+      },
+      {
+        "id": "C",
+        "text": "altitude above the station and rate of descent"
+      },
+      {
+        "id": "D",
+        "text": "traffic advisories for nearby aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B describes the VOR display as usually consisting of a deviation indicator, which shows how far the aircraft is from the selected course, and a TO/FROM indicator, which shows whether the selected course takes the aircraft to or from the station.",
+      "whyOthersAreWrong": {
+        "B": "Distance measurement is the job of DME, not the basic VOR display.",
+        "C": "VOR gives bearing information only; it provides no altitude or descent data.",
+        "D": "Traffic advisories come from TCAS, not from a VOR receiver."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.4",
+    "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.4",
+        "title": "Navigation systems — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-12, DME operation"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-008",
+    "stem": "Distance measuring equipment (DME) determines the distance to a ground station by",
+    "options": [
+      {
+        "id": "A",
+        "text": "measuring the strength of the station's VOR signal"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft interrogating the ground station with paired pulses and timing the station's paired-pulse replies"
+      },
+      {
+        "id": "B",
+        "text": "comparing the phase of two audio tones from a nondirectional beacon"
+      },
+      {
+        "id": "D",
+        "text": "triangulating signals from navigation satellites"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B explains that DME works by interrogation: the aircraft sends paired pulses at a specific spacing, the ground station replies with paired pulses, and the airborne equipment converts the elapsed time into distance to the station.",
+      "whyOthersAreWrong": {
+        "A": "Signal strength varies with many factors and is not a reliable measure of distance; DME uses pulse timing.",
+        "B": "Phase comparison of beacon tones describes older direction-finding methods, not DME ranging.",
+        "D": "Satellite triangulation describes GPS, a different navigation system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.5",
+    "tcTopicTitle": "TCAS — theory",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.5",
+        "title": "TCAS — theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-20, transponder modes and TCAS"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-009",
+    "stem": "The traffic alert and collision avoidance system (TCAS) protects the aircraft by",
+    "options": [
+      {
+        "id": "B",
+        "text": "steering the aircraft automatically around weather cells and turbulence, without crew input"
+      },
+      {
+        "id": "C",
+        "text": "broadcasting the aircraft's position to passengers' personal devices in the cabin during flight"
+      },
+      {
+        "id": "A",
+        "text": "interrogating the transponders of nearby aircraft and giving the crew traffic advisories and, when a collision risk exists, resolution advisories with vertical manoeuvre commands"
+      },
+      {
+        "id": "D",
+        "text": "replacing air traffic control separation in all airspace and at all flight levels permanently"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "TCAS works independently of ground control by interrogating nearby aircraft transponders — Mode S transponders respond to TCAS-equipped aircraft, as noted in AC 43.13-1B. It first issues a traffic advisory, and if the threat develops, a resolution advisory telling the crew to climb or descend.",
+      "whyOthersAreWrong": {
+        "B": "Avoiding weather is the role of weather radar and crew planning, not TCAS.",
+        "C": "TCAS is a cockpit safety system for the flight crew; it has no passenger-device function.",
+        "D": "TCAS is a last-resort safety net. It does not replace ATC separation services."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.5",
+    "tcTopicTitle": "TCAS — theory",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.5",
+        "title": "TCAS — theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Traffic Collision Avoidance Systems (TCAS)"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-010",
+    "stem": "A nearby aircraft is not equipped with an operating transponder. What is the correct statement about TCAS protection against that aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCAS will still detect it by radar reflections from its skin"
+      },
+      {
+        "id": "B",
+        "text": "TCAS will issue a resolution advisory but no traffic advisory"
+      },
+      {
+        "id": "D",
+        "text": "TCAS will detect it only below 5,000 feet AGL"
+      },
+      {
+        "id": "C",
+        "text": "TCAS cannot detect or display it, because TCAS depends on replies from the other aircraft's transponder"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "TCAS has no primary radar of its own. It finds traffic by interrogating transponders and processing their replies, so an aircraft with no operating transponder is invisible to TCAS. This is a known limitation, and it is why transponder carriage and operation are required in much controlled airspace.",
+      "whyOthersAreWrong": {
+        "A": "TCAS does not transmit a radar beam to detect skin reflections; that is primary radar, which TCAS does not have.",
+        "B": "Advisories are built from transponder replies. With no replies, TCAS can issue neither a traffic nor a resolution advisory for that aircraft.",
+        "D": "Altitude does not change the principle: no transponder reply means no TCAS detection at any altitude."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.6",
+    "tcTopicTitle": "Emergency frequencies and safety procedures — application and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.6",
+        "title": "Emergency frequencies and safety procedures — application and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — emergency frequencies, VHF guard (ELT block)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-011",
+    "stem": "The international VHF emergency (guard) frequency used for distress and urgency voice communication is",
+    "options": [
+      {
+        "id": "A",
+        "text": "118.1 MHz"
+      },
+      {
+        "id": "C",
+        "text": "243.0 MHz"
+      },
+      {
+        "id": "D",
+        "text": "75 MHz"
+      },
+      {
+        "id": "B",
+        "text": "121.5 MHz"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "121.5 MHz is the VHF emergency frequency, monitored by control towers, flight service stations and many aircraft, and used for distress and urgency calls and by emergency locator transmitters of the older type.",
+      "whyOthersAreWrong": {
+        "A": "118.1 MHz is in the normal VHF communication band used for regular ATC frequencies, not the emergency frequency.",
+        "C": "243.0 MHz is the UHF (military) emergency frequency — the counterpart of 121.5 MHz, but not the VHF one asked for.",
+        "D": "75 MHz is the marker beacon frequency used in the instrument landing system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.6",
+    "tcTopicTitle": "Emergency frequencies and safety procedures — application and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.6",
+        "title": "Emergency frequencies and safety procedures — application and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — emergency frequencies, UHF guard and ELT"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-012",
+    "stem": "The UHF emergency frequency, monitored mainly by military aircraft and facilities, is",
+    "options": [
+      {
+        "id": "A",
+        "text": "121.5 MHz"
+      },
+      {
+        "id": "D",
+        "text": "243.0 MHz"
+      },
+      {
+        "id": "B",
+        "text": "123.45 MHz"
+      },
+      {
+        "id": "C",
+        "text": "406 MHz"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "243.0 MHz is the UHF guard frequency — exactly twice 121.5 MHz — used for military distress and urgency communication and monitored alongside the VHF emergency frequency.",
+      "whyOthersAreWrong": {
+        "A": "121.5 MHz is the VHF emergency frequency, not the UHF one.",
+        "B": "123.45 MHz is an air-to-air communication frequency in some regions, not an emergency frequency.",
+        "C": "406 MHz is the digital emergency beacon frequency used by modern ELTs to transmit a coded distress signal to satellites; it is not the UHF voice guard frequency."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.7",
+    "tcTopicTitle": "FDR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.7",
+        "title": "FDR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-23, flight data recorder"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-013",
+    "stem": "Where is the flight data recorder (FDR) normally installed, and how is it protected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the nose avionics bay, in a standard equipment rack"
+      },
+      {
+        "id": "B",
+        "text": "Under the pilot's seat, for quick removal after each flight"
+      },
+      {
+        "id": "C",
+        "text": "Near the tail section of the aircraft, in a crush-proof, fire-resistant container"
+      },
+      {
+        "id": "D",
+        "text": "Inside the radome, next to the radar antenna"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B states that the flight data recorder is housed in a crush-proof container located near the tail section of the aircraft, and that the unit is fire resistant. The tail location and the protected container give the recorded data the best chance of surviving an accident.",
+      "whyOthersAreWrong": {
+        "A": "The nose bay is one of the first areas damaged in an impact; recorders are placed aft for survivability.",
+        "B": "The recorder is a fixed, protected installation, not a unit removed after each flight from under a seat.",
+        "D": "The radome contains the weather radar antenna; it offers no crash protection for a recorder."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.7",
+    "tcTopicTitle": "FDR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.7",
+        "title": "FDR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-23, FDR inspection and underwater location"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-014",
+    "stem": "Which items belong to a correct inspection/operational check of a flight data recorder installation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erase the recorded data after every flight so the media stays clean and ready for the next flight's recording"
+      },
+      {
+        "id": "C",
+        "text": "Remove the recorder and test it in a water tank at every line check to prove it is watertight and floats"
+      },
+      {
+        "id": "D",
+        "text": "Check only the colour of the recorder container and the tightness of its mounting tray screws"
+      },
+      {
+        "id": "B",
+        "text": "Check the date of the next tape (media) replacement on the recorder's sticker, inspect the recording media, and confirm the locator device that helps investigators find the unit under water is serviceable"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B lists FDR checks that include reading the sticker showing the next tape replacement date and removing and inspecting the recording media. The recorder also carries a locator transmitter/beacon so investigators can find it under water after an accident — its serviceability is part of keeping the installation airworthy.",
+      "whyOthersAreWrong": {
+        "A": "Recorded flight data must be preserved, not erased after each flight; erasing would destroy the accident-investigation value of the recorder.",
+        "C": "Immersion testing in a tank is not a line maintenance task; the locator device is checked by its approved test and expiry procedures.",
+        "D": "Container colour alone proves nothing about whether the recorder works or its media and locator are serviceable."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.8",
+    "tcTopicTitle": "CVR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.8",
+        "title": "CVR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-24, cockpit voice recorder"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-015",
+    "stem": "Which statement about the cockpit voice recorder (CVR) is correct?",
+    "options": [
+      {
+        "id": "B",
+        "text": "It records engine parameters for maintenance trend monitoring and fault history over the last flights"
+      },
+      {
+        "id": "A",
+        "text": "It records flight deck conversations and radio communications on a continuous loop, and its control panel on the flight deck is used to test the system and to erase (bulk erase) the recording when required by procedure"
+      },
+      {
+        "id": "C",
+        "text": "It must be erased by the crew immediately after any incident, before investigators arrive to examine it or download it"
+      },
+      {
+        "id": "D",
+        "text": "It records only when the landing gear is down and the aircraft is on the ground or in the circuit"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B explains that the CVR records flight deck conversations and radio communications, picked up through the microphone monitor panel on the flight deck. That same panel is used to test the system and to erase the tape when erasure is permitted — the bulk erase function, normally used after a routine flight, not after an accident.",
+      "whyOthersAreWrong": {
+        "B": "Recording flight parameters is the job of the flight data recorder, not the CVR.",
+        "C": "The opposite is true: after an incident the recording must be preserved for investigators; erasing it would be a serious violation.",
+        "D": "The CVR records during flight operations generally, not only with the gear down."
+      }
+    }
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.1",
-  "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.1",
-    "title": "Radio transceivers — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Transceivers",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-002",
-  "stem": "A VHF communication transceiver is called a transceiver because it",
-  "options": [
-   {
-    "id": "B",
-    "text": "transmits on one frequency and always receives on a different, paired frequency"
-   },
-   {
-    "id": "C",
-    "text": "converts received voice signals into navigation guidance"
-   },
-   {
-    "id": "A",
-    "text": "combines a transmitter and a receiver in one unit, normally transmitting and receiving on the same selected frequency"
-   },
-   {
-    "id": "D",
-    "text": "transmits the aircraft's altitude to ground stations automatically"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "A transceiver combines transmitter and receiver in a single unit sharing one frequency selection. In normal VHF airband voice operation the pilot transmits and receives on the same selected frequency, pressing the microphone switch to transmit and releasing it to receive.",
-   "whyOthersAreWrong": {
-    "B": "Standard VHF voice operation is simplex on one frequency, not a fixed transmit/receive frequency pair.",
-    "C": "Voice radios carry speech. Navigation guidance comes from navigation receivers such as VOR and ILS.",
-    "D": "Automatic altitude reporting is a transponder/encoding altimeter function, not a voice transceiver function."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.2",
-  "tcTopicTitle": "Antennas — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.2",
-    "title": "Antennas — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 11-194 (lightning protection for antennas) and Ch. 12 antenna inspection practice",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-003",
-  "stem": "Why must an externally mounted antenna be securely bonded to the airframe, with its mounting bolts in good condition?",
-  "options": [
-   {
-    "id": "C",
-    "text": "So lightning currents striking the antenna have a safe path into the airframe structure"
-   },
-   {
-    "id": "A",
-    "text": "So the antenna can act as a fuel vent in an emergency"
-   },
-   {
-    "id": "B",
-    "text": "So the antenna can be used as a lifting point on the ground"
-   },
-   {
-    "id": "D",
-    "text": "So the static ports drain through the antenna mount"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B states that antennas in lightning strike zones must have a means to transfer lightning current safely to the airframe, and that the antenna mounting bolts usually provide that path. Poor bonding or corroded mountings defeat this protection and can let hazardous surges enter through the antenna cable.",
-   "whyOthersAreWrong": {
-    "A": "Antennas have no fuel system function.",
-    "B": "An antenna is never a lifting or jacking point; it is a light structure made to sense radio signals.",
-    "D": "Static system drains are part of the pitot-static plumbing, not the antenna installation."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.2",
-  "tcTopicTitle": "Antennas — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.2",
-    "title": "Antennas — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Antennas; Transmission Lines",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-004",
-  "stem": "A VHF communication antenna is found with a cracked base and a damaged coaxial cable. The most likely operational effect is",
-  "options": [
-   {
-    "id": "A",
-    "text": "an increase in transmitter power output"
-   },
-   {
-    "id": "B",
-    "text": "reduced radio range and weak or distorted transmissions, because the antenna system is no longer properly matched to the transmitter"
-   },
-   {
-    "id": "C",
-    "text": "no effect, because the coaxial cable carries no radio-frequency energy"
-   },
-   {
-    "id": "D",
-    "text": "a change in the aircraft's compass deviation only"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The antenna and its coaxial cable must transfer radio-frequency energy efficiently between the transceiver and the air. Cracks, poor bonding and damaged coax cause losses and mismatch, which show up as reduced range and poor transmission quality.",
-   "whyOthersAreWrong": {
-    "A": "Damage cannot increase transmitter power; it wastes or reflects the power the transmitter produces.",
-    "C": "The coaxial cable carries all of the radio-frequency energy between the radio and the antenna; its condition is critical.",
-    "D": "Antenna damage affects radio performance directly; it is not limited to a compass effect."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.3",
-  "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.3",
-    "title": "Weather radar — theory, installation, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-25, weather radar ground operation caution",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V03"
-  ],
-  "id": "AF-290-005",
-  "stem": "Which safety rule applies when operating airborne weather radar on the ground?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Radar must never be operated during refuelling, and must not be turned on within 15 feet of ground personnel or containers of flammable or explosive material"
-   },
-   {
-    "id": "A",
-    "text": "Radar may be operated during refuelling if the antenna is tilted fully up and away"
-   },
-   {
-    "id": "C",
-    "text": "Radar may be operated freely, because its energy is harmless at any distance from people"
-   },
-   {
-    "id": "D",
-    "text": "Radar must be operated only with the radome removed for the test"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B cautions: do not turn the radar on within 15 feet of ground personnel or containers holding flammable or explosive materials, and never operate the radar during fuelling operations. Radar radiates concentrated microwave energy that can injure people and ignite fuel vapours.",
-   "whyOthersAreWrong": {
-    "A": "Tilting the antenna does not make operation during refuelling acceptable; it is prohibited.",
-    "C": "Radar energy is not harmless at close range — that is exactly why distance and fuelling restrictions exist.",
-    "D": "The radar is operated and tested with the radome installed; the radome is part of the working installation."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.3",
-  "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.3",
-    "title": "Weather radar — theory, installation, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-26, radome inspection",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V03"
-  ],
-  "id": "AF-290-006",
-  "stem": "During inspection of a weather radar installation, the radome surface is found with holes, cracks and peeling paint. Why must this damage be repaired correctly?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because radome damage lets static pressure leak into the pitot system"
-   },
-   {
-    "id": "B",
-    "text": "Because peeling paint changes the magnetic signature of the standby compass"
-   },
-   {
-    "id": "D",
-    "text": "Because the radome must pass the radar's radio energy with minimum loss or distortion, and surface damage degrades radar performance"
-   },
-   {
-    "id": "C",
-    "text": "Because the radome is a primary structural member carrying wing bending loads"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B requires inspection of the radome for surface damage, holes, cracks, chipping and peeling paint. The radome is a radio-transparent window in front of the radar antenna; damage and incorrect repairs absorb or distort the radar beam and reduce weather detection performance.",
-   "whyOthersAreWrong": {
-    "A": "The radome has no connection to the pitot-static system.",
-    "C": "The radome is a non-structural fairing; it does not carry wing bending loads.",
-    "B": "Radome paint condition does not affect the standby compass."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.4",
-  "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.4",
-    "title": "Navigation systems — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-11, VOR operation and display",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-007",
-  "stem": "The display of a VOR navigation receiver normally gives the pilot",
-  "options": [
-   {
-    "id": "A",
-    "text": "a course deviation indication and a TO/FROM indication relative to the selected course"
-   },
-   {
-    "id": "B",
-    "text": "distance to the station and groundspeed"
-   },
-   {
-    "id": "C",
-    "text": "altitude above the station and rate of descent"
-   },
-   {
-    "id": "D",
-    "text": "traffic advisories for nearby aircraft"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B describes the VOR display as usually consisting of a deviation indicator, which shows how far the aircraft is from the selected course, and a TO/FROM indicator, which shows whether the selected course takes the aircraft to or from the station.",
-   "whyOthersAreWrong": {
-    "B": "Distance measurement is the job of DME, not the basic VOR display.",
-    "C": "VOR gives bearing information only; it provides no altitude or descent data.",
-    "D": "Traffic advisories come from TCAS, not from a VOR receiver."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.4",
-  "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.4",
-    "title": "Navigation systems — theory, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-12, DME operation",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-008",
-  "stem": "Distance measuring equipment (DME) determines the distance to a ground station by",
-  "options": [
-   {
-    "id": "A",
-    "text": "measuring the strength of the station's VOR signal"
-   },
-   {
-    "id": "C",
-    "text": "the aircraft interrogating the ground station with paired pulses and timing the station's paired-pulse replies"
-   },
-   {
-    "id": "B",
-    "text": "comparing the phase of two audio tones from a nondirectional beacon"
-   },
-   {
-    "id": "D",
-    "text": "triangulating signals from navigation satellites"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B explains that DME works by interrogation: the aircraft sends paired pulses at a specific spacing, the ground station replies with paired pulses, and the airborne equipment converts the elapsed time into distance to the station.",
-   "whyOthersAreWrong": {
-    "A": "Signal strength varies with many factors and is not a reliable measure of distance; DME uses pulse timing.",
-    "B": "Phase comparison of beacon tones describes older direction-finding methods, not DME ranging.",
-    "D": "Satellite triangulation describes GPS, a different navigation system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.5",
-  "tcTopicTitle": "TCAS — theory",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.5",
-    "title": "TCAS — theory"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-20, transponder modes and TCAS",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V03"
-  ],
-  "id": "AF-290-009",
-  "stem": "The traffic alert and collision avoidance system (TCAS) protects the aircraft by",
-  "options": [
-   {
-    "id": "B",
-    "text": "steering the aircraft automatically around weather cells and turbulence, without crew input"
-   },
-   {
-    "id": "C",
-    "text": "broadcasting the aircraft's position to passengers' personal devices in the cabin during flight"
-   },
-   {
-    "id": "A",
-    "text": "interrogating the transponders of nearby aircraft and giving the crew traffic advisories and, when a collision risk exists, resolution advisories with vertical manoeuvre commands"
-   },
-   {
-    "id": "D",
-    "text": "replacing air traffic control separation in all airspace and at all flight levels permanently"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "TCAS works independently of ground control by interrogating nearby aircraft transponders — Mode S transponders respond to TCAS-equipped aircraft, as noted in AC 43.13-1B. It first issues a traffic advisory, and if the threat develops, a resolution advisory telling the crew to climb or descend.",
-   "whyOthersAreWrong": {
-    "B": "Avoiding weather is the role of weather radar and crew planning, not TCAS.",
-    "C": "TCAS is a cockpit safety system for the flight crew; it has no passenger-device function.",
-    "D": "TCAS is a last-resort safety net. It does not replace ATC separation services."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.5",
-  "tcTopicTitle": "TCAS — theory",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.5",
-    "title": "TCAS — theory"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — Traffic Collision Avoidance Systems (TCAS)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "V03"
-  ],
-  "id": "AF-290-010",
-  "stem": "A nearby aircraft is not equipped with an operating transponder. What is the correct statement about TCAS protection against that aircraft?",
-  "options": [
-   {
-    "id": "A",
-    "text": "TCAS will still detect it by radar reflections from its skin"
-   },
-   {
-    "id": "B",
-    "text": "TCAS will issue a resolution advisory but no traffic advisory"
-   },
-   {
-    "id": "D",
-    "text": "TCAS will detect it only below 5,000 feet AGL"
-   },
-   {
-    "id": "C",
-    "text": "TCAS cannot detect or display it, because TCAS depends on replies from the other aircraft's transponder"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "TCAS has no primary radar of its own. It finds traffic by interrogating transponders and processing their replies, so an aircraft with no operating transponder is invisible to TCAS. This is a known limitation, and it is why transponder carriage and operation are required in much controlled airspace.",
-   "whyOthersAreWrong": {
-    "A": "TCAS does not transmit a radar beam to detect skin reflections; that is primary radar, which TCAS does not have.",
-    "B": "Advisories are built from transponder replies. With no replies, TCAS can issue neither a traffic nor a resolution advisory for that aircraft.",
-    "D": "Altitude does not change the principle: no transponder reply means no TCAS detection at any altitude."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.6",
-  "tcTopicTitle": "Emergency frequencies and safety procedures — application and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.6",
-    "title": "Emergency frequencies and safety procedures — application and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — emergency frequencies, VHF guard (ELT block)",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-011",
-  "stem": "The international VHF emergency (guard) frequency used for distress and urgency voice communication is",
-  "options": [
-   {
-    "id": "A",
-    "text": "118.1 MHz"
-   },
-   {
-    "id": "C",
-    "text": "243.0 MHz"
-   },
-   {
-    "id": "D",
-    "text": "75 MHz"
-   },
-   {
-    "id": "B",
-    "text": "121.5 MHz"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "121.5 MHz is the VHF emergency frequency, monitored by control towers, flight service stations and many aircraft, and used for distress and urgency calls and by emergency locator transmitters of the older type.",
-   "whyOthersAreWrong": {
-    "A": "118.1 MHz is in the normal VHF communication band used for regular ATC frequencies, not the emergency frequency.",
-    "C": "243.0 MHz is the UHF (military) emergency frequency — the counterpart of 121.5 MHz, but not the VHF one asked for.",
-    "D": "75 MHz is the marker beacon frequency used in the instrument landing system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.6",
-  "tcTopicTitle": "Emergency frequencies and safety procedures — application and operating principles",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.6",
-    "title": "Emergency frequencies and safety procedures — application and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Aircraft Communication and Navigation Systems — emergency frequencies, UHF guard and ELT",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V02"
-  ],
-  "id": "AF-290-012",
-  "stem": "The UHF emergency frequency, monitored mainly by military aircraft and facilities, is",
-  "options": [
-   {
-    "id": "A",
-    "text": "121.5 MHz"
-   },
-   {
-    "id": "D",
-    "text": "243.0 MHz"
-   },
-   {
-    "id": "B",
-    "text": "123.45 MHz"
-   },
-   {
-    "id": "C",
-    "text": "406 MHz"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "243.0 MHz is the UHF guard frequency — exactly twice 121.5 MHz — used for military distress and urgency communication and monitored alongside the VHF emergency frequency.",
-   "whyOthersAreWrong": {
-    "A": "121.5 MHz is the VHF emergency frequency, not the UHF one.",
-    "B": "123.45 MHz is an air-to-air communication frequency in some regions, not an emergency frequency.",
-    "C": "406 MHz is the digital emergency beacon frequency used by modern ELTs to transmit a coded distress signal to satellites; it is not the UHF voice guard frequency."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.7",
-  "tcTopicTitle": "FDR — theory, components and inspection/test",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.7",
-    "title": "FDR — theory, components and inspection/test"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-23, flight data recorder",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "V06"
-  ],
-  "id": "AF-290-013",
-  "stem": "Where is the flight data recorder (FDR) normally installed, and how is it protected?",
-  "options": [
-   {
-    "id": "A",
-    "text": "In the nose avionics bay, in a standard equipment rack"
-   },
-   {
-    "id": "B",
-    "text": "Under the pilot's seat, for quick removal after each flight"
-   },
-   {
-    "id": "C",
-    "text": "Near the tail section of the aircraft, in a crush-proof, fire-resistant container"
-   },
-   {
-    "id": "D",
-    "text": "Inside the radome, next to the radar antenna"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B states that the flight data recorder is housed in a crush-proof container located near the tail section of the aircraft, and that the unit is fire resistant. The tail location and the protected container give the recorded data the best chance of surviving an accident.",
-   "whyOthersAreWrong": {
-    "A": "The nose bay is one of the first areas damaged in an impact; recorders are placed aft for survivability.",
-    "B": "The recorder is a fixed, protected installation, not a unit removed after each flight from under a seat.",
-    "D": "The radome contains the weather radar antenna; it offers no crash protection for a recorder."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.7",
-  "tcTopicTitle": "FDR — theory, components and inspection/test",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.7",
-    "title": "FDR — theory, components and inspection/test"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-23, FDR inspection and underwater location",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "V06"
-  ],
-  "id": "AF-290-014",
-  "stem": "Which items belong to a correct inspection/operational check of a flight data recorder installation?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Erase the recorded data after every flight so the media stays clean and ready for the next flight's recording"
-   },
-   {
-    "id": "C",
-    "text": "Remove the recorder and test it in a water tank at every line check to prove it is watertight and floats"
-   },
-   {
-    "id": "D",
-    "text": "Check only the colour of the recorder container and the tightness of its mounting tray screws"
-   },
-   {
-    "id": "B",
-    "text": "Check the date of the next tape (media) replacement on the recorder's sticker, inspect the recording media, and confirm the locator device that helps investigators find the unit under water is serviceable"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B lists FDR checks that include reading the sticker showing the next tape replacement date and removing and inspecting the recording media. The recorder also carries a locator transmitter/beacon so investigators can find it under water after an accident — its serviceability is part of keeping the installation airworthy.",
-   "whyOthersAreWrong": {
-    "A": "Recorded flight data must be preserved, not erased after each flight; erasing would destroy the accident-investigation value of the recorder.",
-    "C": "Immersion testing in a tank is not a line maintenance task; the locator device is checked by its approved test and expiry procedures.",
-    "D": "Container colour alone proves nothing about whether the recorder works or its media and locator are serviceable."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "29.0",
-  "tcSectionTitle": "Communication, Navigation & Recording Systems",
-  "tcTopicCode": "29.8",
-  "tcTopicTitle": "CVR — theory, components and inspection/test",
-  "topicPath": [
-   {
-    "code": "29.0",
-    "title": "Communication, Navigation & Recording Systems"
-   },
-   {
-    "code": "29.8",
-    "title": "CVR — theory, components and inspection/test"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Airframe",
-    "topic": "29.0",
-    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-24, cockpit voice recorder",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "V06"
-  ],
-  "id": "AF-290-015",
-  "stem": "Which statement about the cockpit voice recorder (CVR) is correct?",
-  "options": [
-   {
-    "id": "B",
-    "text": "It records engine parameters for maintenance trend monitoring and fault history over the last flights"
-   },
-   {
-    "id": "A",
-    "text": "It records flight deck conversations and radio communications on a continuous loop, and its control panel on the flight deck is used to test the system and to erase (bulk erase) the recording when required by procedure"
-   },
-   {
-    "id": "C",
-    "text": "It must be erased by the crew immediately after any incident, before investigators arrive to examine it or download it"
-   },
-   {
-    "id": "D",
-    "text": "It records only when the landing gear is down and the aircraft is on the ground or in the circuit"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B explains that the CVR records flight deck conversations and radio communications, picked up through the microphone monitor panel on the flight deck. That same panel is used to test the system and to erase the tape when erasure is permitted — the bulk erase function, normally used after a routine flight, not after an accident.",
-   "whyOthersAreWrong": {
-    "B": "Recording flight parameters is the job of the flight data recorder, not the CVR.",
-    "C": "The opposite is true: after an incident the recording must be preserved for investigators; erasing it would be a serious violation.",
-    "D": "The CVR records during flight operations generally, not only with the gear down."
-   }
-  }
- }
 ]

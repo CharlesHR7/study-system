@@ -6,9 +6,11 @@ import { T } from '@/lib/i18n';
 import { getHubLobbyActivity, getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
 import { getForumDoorStats, getForumLobbyActivity } from '@/lib/forum/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
-import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
+import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews, getNewsLobbyActivity } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
+import CommunityStats from '@/components/community/CommunityStats';
 import HistoryCardSignal from '@/components/history/HistoryCardSignal';
+import NewsCardSignal from '@/components/news/NewsCardSignal';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -33,7 +35,7 @@ export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity] = await Promise.all([
+  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity, newsActivity] = await Promise.all([
     getHubProfile(user),
     getLatestNews(3),
     getHistoryTimeline(),
@@ -41,6 +43,7 @@ export default async function AppHomePage() {
     getForumDoorStats(),
     getForumLobbyActivity(user.id),
     getHistoryLobbyActivity(),
+    getNewsLobbyActivity(),
   ]);
   const hubPins = hubPinDescriptors(profile);
   // Trabalho esperando o especialista/moderador: a porta do Hub mostra
@@ -58,7 +61,14 @@ export default async function AppHomePage() {
 
   return (
     <div className="py-2">
-      <div className="mx-auto max-w-6xl space-y-8">
+      {/* AD-02 (Missão 4): largura ÚNICA da casa dentro do app =
+          os 1280px (max-w-7xl) do layout — cabeçalho e conteúdo
+          alinhados. O wrapper max-w-6xl aninhado que aqui vivia foi
+          removido; esta página herda a largura do <main> do layout.
+          (A landing é superfície própria e auto-consistente a
+          1152px — cabeçalho, herói, corpo e rodapé todos a
+          max-w-6xl; não foi unificada, ver registo da Missão 4.) */}
+      <div className="space-y-8">
         {/* Cabeçalho do saguão — o suricato recebe; os emblemas marcam os mundos. */}
         <div className="flex items-center gap-4">
           <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
@@ -74,8 +84,24 @@ export default async function AppHomePage() {
             <div className="text-base font-semibold text-[#0d213f]">
               <T k="chChoose" />
             </div>
+            {/* AD-13 (Missão 4): orientação de primeira vez — UMA
+                linha discreta no cabeçalho, no padrão de pílulas que
+                a casa já usa no rodapé do saguão (btn-amber), a
+                apontar para /instructions. Nada de tutorial novo. */}
+            <div className="pt-1">
+              <Button asChild size="sm" className="btn-amber h-10">
+                <Link href={ROUTES.instructions}>
+                  <T k="chNewHere" />
+                </Link>
+              </Button>
+            </div>
           </div>
         </div>
+
+        {/* NF-02 (dono, 3/dez): contadores públicos da comunidade —
+            os mesmos números reais da landing, de /api/community/stats;
+            o componente esconde-se em caso de erro. */}
+        <CommunityStats variant="light" />
 
         {/* As portas — um controle por destino. */}
         <ChooserDoors
@@ -88,10 +114,19 @@ export default async function AppHomePage() {
           forumActivity={forumActivity}
         />
 
-        {/* Vida editorial — inglês fixo, nível Hangar 101. */}
+        {/* Vida editorial — inglês fixo, nível Hangar 101.
+            AD-01 (Missão 4): a faixa ganha o mesmo rótulo de grupo
+            das portas (eyebrow mono; chave hmEditorialLabel já usada
+            na landing) — o rótulo é cromagem da interface (traduzida,
+            como o cartão da Library); o CONTEÚDO editorial continua
+            em inglês fixo, regra do dono (ver AD-16). */}
+        <section aria-label="Editorial" className="space-y-4">
+          <div className="eyebrow">
+            <T k="hmEditorialLabel" />
+          </div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
-            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+          <Link href={ROUTES.news} className="card-link-focus block transition hover:-translate-y-0.5">
+            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
                   src="/emblems/news.png"
@@ -121,11 +156,18 @@ export default async function AppHomePage() {
                   ))}
                 </ul>
               )}
+              {/* Sinal de novidade (AD-14, Missão 4): a mesma pílula
+                  verde do Hub/fórum/History — notícias novas desde a
+                  última visita à secção (NewsCardSignal). */}
+              {/* AD-03: sinal ancorado ao fundo do cartão. */}
+              <div className="mt-auto">
+                <NewsCardSignal activity={newsActivity} />
+              </div>
             </div>
           </Link>
 
-          <Link href={ROUTES.history} className="block transition hover:-translate-y-0.5">
-            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+          <Link href={ROUTES.history} className="card-link-focus block transition hover:-translate-y-0.5">
+            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
                   src="/emblems/history.png"
@@ -146,7 +188,10 @@ export default async function AppHomePage() {
               {/* Sinal de novidade (Charles, 2026-12-03): o mesmo selo
                   verde + aperitivo dos cartões do Hub e do fórum —
                   histórias novas desde a última visita à secção. */}
-              <HistoryCardSignal activity={historyActivity} />
+              {/* AD-03: sinal ancorado ao fundo do cartão. */}
+              <div className="mt-auto">
+                <HistoryCardSignal activity={historyActivity} />
+              </div>
             </div>
           </Link>
         </div>
@@ -156,7 +201,7 @@ export default async function AppHomePage() {
             o Library & Support abaixo do History com o mesmo layout").
             Saiu da grade de portas: na ante-sala ela aparece UMA vez,
             aqui. Documentos públicos hospedados pra download. */}
-        <Link href={ROUTES.library} className="block transition hover:-translate-y-0.5">
+        <Link href={ROUTES.library} className="card-link-focus block transition hover:-translate-y-0.5">
           <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
             <div className="flex items-center gap-2.5">
               <Image
@@ -179,7 +224,12 @@ export default async function AppHomePage() {
             </p>
           </div>
         </Link>
+        </section>
 
+        {/* AD-12 (Missão 4): todas as pílulas desta página (cabeçalho
+            do saguão + recursos) têm h-10 = alvo de toque de 40px;
+            o `sm` global (32px) fica reservado a superfícies de
+            rato/admin e não foi alterado. */}
         {/* Recursos — guias e utilidades em botões visíveis no rodapé
             do saguão (Charles, 2026-12-01: a lista de links em texto
             era praticamente invisível — "se o usuário não sabe, nunca
@@ -192,49 +242,49 @@ export default async function AppHomePage() {
             <T k="chResources" />
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeAme}>
                 <T k="pgHowToBecome" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeAp}>
                 <T k="pgHowToBecomeAp" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeMma}>
                 <T k="pgHowToBecomeMma" />
               </Link>
             </Button>
           </div>
           <div className="mt-2 flex flex-wrap gap-2">
-            <Button asChild size="sm" className="btn-amber">
+            <Button asChild size="sm" className="btn-amber h-10">
               <Link href={ROUTES.instructions}>
                 <T k="pgAppInstructions" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.help}>
                 <T k="pgSupportHelp" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.feedback}>
                 <T k="chSendFeedback" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.about}>
                 <T k="hmAbout" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.terms}>
                 <T k="prTerms" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.privacy}>
                 <T k="prPrivacy" />
               </Link>

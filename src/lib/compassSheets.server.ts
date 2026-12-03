@@ -18,8 +18,14 @@
 //       * native <details><summary>…</summary> units (most sheets),
 //       * "### Unit …" headings in the Summary section,
 //       * bold-led unit groups ("**5.1 …**") in the Summary section.
-//   - nothing is rewritten: block bodies are the produced markdown, rendered
-//     with `marked` (the same renderer as the FAM lessons).
+//   - block bodies are the produced markdown, rendered with `marked` (the
+//     same renderer as the FAM lessons). ONE presentation-only exception
+//     (Mission 4, AV-03): internal editorial markers — `[VERIFY]` and its
+//     extended forms — are stripped by stripInternalMarkers() before
+//     rendering, so production scaffolding never reaches the student. The
+//     source files on disk are NOT altered by this: the markers stay in
+//     data/compass-sheets/ until each claim is resolved item-by-item in the
+//     AV-03 register; only the rendered view hides them.
 
 import 'server-only';
 
@@ -71,8 +77,24 @@ function hasContent(md: string): boolean {
   return md.replace(/<[^>]+>/g, '').replace(/[#>*\-\s]/g, '').length > 0;
 }
 
+/**
+ * Presentation-layer filter (Mission 4, AV-03): removes internal editorial
+ * `[VERIFY]` markers (plain, bold-wrapped and extended `[VERIFY — …]` forms)
+ * from markdown about to be rendered for students. Source files keep the
+ * markers; this function changes nothing on disk and rewrites no claim —
+ * it only deletes the marker tokens and tidies the whitespace/punctuation
+ * spacing they leave behind.
+ */
+export function stripInternalMarkers(md: string): string {
+  return md
+    .replace(/\*\*\[VERIFY[^\]]*\]\*\*/g, '')
+    .replace(/\[VERIFY[^\]]*\]/g, '')
+    .replace(/[ \t]+([.,;:)\]])/g, '$1')
+    .replace(/[ \t]{2,}/g, ' ');
+}
+
 async function render(md: string): Promise<string> {
-  return marked.parse(md, { async: true });
+  return marked.parse(stripInternalMarkers(md), { async: true });
 }
 
 /** Split one section body into blocks (lead + units, or the whole section). */

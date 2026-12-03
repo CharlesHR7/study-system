@@ -1,28 +1,16 @@
 import { NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 
-export async function GET(req: Request) {
-  const cookieHeader = req.headers.get('cookie') || '';
-  const match = cookieHeader.match(/ameone_session=([^;]+)/);
-  const raw = match?.[1] ? decodeURIComponent(match[1]) : undefined;
-
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) {
+// F9 (Missão 4): resolução de sessão partilhada. A versão anterior fazia
+// parsing manual do header Cookie (+ decodeURIComponent — neutro: o valor
+// assinado é `<cuid>.<hex>`, sem caracteres escapados) e repetia a
+// sequência Session→expiração inline; o resultado é o mesmo: 401 sem
+// sessão válida, { ok: true, userId } com ela.
+export async function GET() {
+  const userId = await getSessionUserId();
+  if (!userId) {
     return NextResponse.json({ ok: false }, { status: 401 });
   }
 
-  const session = await prisma.session.findUnique({
-    where: { id: sessionId },
-  });
-
-  if (!session) {
-    return NextResponse.json({ ok: false }, { status: 401 });
-  }
-
-  if (session.expiresAt.getTime() < Date.now()) {
-    return NextResponse.json({ ok: false }, { status: 401 });
-  }
-
-  return NextResponse.json({ ok: true, userId: session.userId });
+  return NextResponse.json({ ok: true, userId });
 }

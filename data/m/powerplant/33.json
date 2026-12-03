@@ -1,2265 +1,2235 @@
 [
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The E-gap is the magneto rotor position, a few degrees past the neutral position, at which the breaker points have just opened. At that instant the collapse of the primary magnetic field is greatest, producing the strongest secondary spark.",
-   "whyOthersAreWrong": {
-    "A": "If the points have just closed, the primary circuit is building up flux, not collapsing it; no spark is produced at that moment.",
-    "C": "The points do not need to be at maximum opening; the critical instant is when they just begin to open.",
-    "D": "Mid-travel of the cam follower has no timing significance for the E-gap setting."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The E-gap is the magneto rotor position, a few degrees past the neutral position, at which the breaker points have just opened. At that instant the collapse of the primary magnetic field is greatest, producing the strongest secondary spark.",
+      "whyOthersAreWrong": {
+        "A": "If the points have just closed, the primary circuit is building up flux, not collapsing it; no spark is produced at that moment.",
+        "C": "The points do not need to be at maximum opening; the critical instant is when they just begin to open.",
+        "D": "Mid-travel of the cam follower has no timing significance for the E-gap setting."
+      }
+    },
+    "id": "PP-330-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "Have just closed."
+      },
+      {
+        "id": "C",
+        "text": "Are at their maximum opening."
+      },
+      {
+        "id": "B",
+        "text": "Have just opened."
+      },
+      {
+        "id": "D",
+        "text": "Are at mid-travel on the cam."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - magneto internal timing (E-gap)",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a magneto, the E-gap position is the point at which the breaker points:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-001",
-  "options": [
-   {
-    "id": "A",
-    "text": "Have just closed."
-   },
-   {
-    "id": "C",
-    "text": "Are at their maximum opening."
-   },
-   {
-    "id": "B",
-    "text": "Have just opened."
-   },
-   {
-    "id": "D",
-    "text": "Are at mid-travel on the cam."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - magneto internal timing (E-gap)",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 1.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "In a magneto, the E-gap position is the point at which the breaker points:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "If the E-gap (internal timing) is off, the points open at a point of weaker flux change, so the magneto produces a low secondary voltage and a weak spark, even if the magneto-to-engine timing is correct.",
-   "whyOthersAreWrong": {
-    "B": "Incorrect internal timing reduces, never increases, the energy available at the points opening.",
-    "C": "Firing the wrong cylinder is a distributor or external timing problem, not an E-gap problem.",
-    "D": "External timing cannot compensate for a magneto that is internally mistimed; the spark will still be weak."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "If the E-gap (internal timing) is off, the points open at a point of weaker flux change, so the magneto produces a low secondary voltage and a weak spark, even if the magneto-to-engine timing is correct.",
+      "whyOthersAreWrong": {
+        "B": "Incorrect internal timing reduces, never increases, the energy available at the points opening.",
+        "C": "Firing the wrong cylinder is a distributor or external timing problem, not an E-gap problem.",
+        "D": "External timing cannot compensate for a magneto that is internally mistimed; the spark will still be weak."
+      }
+    },
+    "id": "PP-330-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low secondary voltage and a weak spark."
+      },
+      {
+        "id": "B",
+        "text": "Excessively high secondary voltage."
+      },
+      {
+        "id": "C",
+        "text": "Spark delivered to the wrong cylinder."
+      },
+      {
+        "id": "D",
+        "text": "No effect, provided the external timing is correct."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - magneto internal timing (E-gap)",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "If a magneto's E-gap (internal timing) is not set correctly, the most likely result is:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-002",
-  "options": [
-   {
-    "id": "A",
-    "text": "Low secondary voltage and a weak spark."
-   },
-   {
-    "id": "B",
-    "text": "Excessively high secondary voltage."
-   },
-   {
-    "id": "C",
-    "text": "Spark delivered to the wrong cylinder."
-   },
-   {
-    "id": "D",
-    "text": "No effect, provided the external timing is correct."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - magneto internal timing (E-gap)",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 58.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "If a magneto's E-gap (internal timing) is not set correctly, the most likely result is:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The P-lead connects the ignition switch to the magneto primary circuit. With the switch OFF, the P-lead grounds the primary circuit so the magneto cannot produce a spark; this is what prevents an inadvertent spark (and an unexpected engine start) when the propeller is moved.",
-   "whyOthersAreWrong": {
-    "A": "High-tension current is carried to the spark plugs by the secondary (high-tension) leads, not the P-lead.",
-    "B": "A magneto is self-powered and needs no battery supply.",
-    "C": "Spark timing is set by the breaker points and cam, not by the P-lead."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The P-lead connects the ignition switch to the magneto primary circuit. With the switch OFF, the P-lead grounds the primary circuit so the magneto cannot produce a spark; this is what prevents an inadvertent spark (and an unexpected engine start) when the propeller is moved.",
+      "whyOthersAreWrong": {
+        "A": "High-tension current is carried to the spark plugs by the secondary (high-tension) leads, not the P-lead.",
+        "B": "A magneto is self-powered and needs no battery supply.",
+        "C": "Spark timing is set by the breaker points and cam, not by the P-lead."
+      }
+    },
+    "id": "PP-330-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "It carries the high-tension current to the spark plugs."
+      },
+      {
+        "id": "B",
+        "text": "It supplies battery power to the magneto."
+      },
+      {
+        "id": "C",
+        "text": "It advances the spark for starting."
+      },
+      {
+        "id": "D",
+        "text": "It grounds the magneto primary circuit, preventing the magneto from producing a spark when the switch is off."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - P-lead and ignition switch",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the function of the P-lead in a magneto ignition system?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-003",
-  "options": [
-   {
-    "id": "A",
-    "text": "It carries the high-tension current to the spark plugs."
-   },
-   {
-    "id": "B",
-    "text": "It supplies battery power to the magneto."
-   },
-   {
-    "id": "C",
-    "text": "It advances the spark for starting."
-   },
-   {
-    "id": "D",
-    "text": "It grounds the magneto primary circuit, preventing the magneto from producing a spark when the switch is off."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - P-lead and ignition switch",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 16.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the function of the P-lead in a magneto ignition system?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Running on one magneto only, each cylinder fires from a single plug, combustion is slightly less efficient, and a slight drop in RPM is the normal indication that both magnetos were working.",
-   "whyOthersAreWrong": {
-    "A": "A single magneto cannot produce more power than two firing together; RPM does not rise.",
-    "B": "The engine continues to run on the remaining magneto; it does not stop unless that magneto is also off or failed.",
-    "D": "Manifold pressure is set by the throttle and does not rise when one magneto is switched off."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Running on one magneto only, each cylinder fires from a single plug, combustion is slightly less efficient, and a slight drop in RPM is the normal indication that both magnetos were working.",
+      "whyOthersAreWrong": {
+        "A": "A single magneto cannot produce more power than two firing together; RPM does not rise.",
+        "B": "The engine continues to run on the remaining magneto; it does not stop unless that magneto is also off or failed.",
+        "D": "Manifold pressure is set by the throttle and does not rise when one magneto is switched off."
+      }
+    },
+    "id": "PP-330-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "A slight increase in RPM."
+      },
+      {
+        "id": "B",
+        "text": "The engine stops."
+      },
+      {
+        "id": "D",
+        "text": "A rise in manifold pressure."
+      },
+      {
+        "id": "C",
+        "text": "A slight drop in RPM."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - magneto check",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "During an engine ground check, the ignition switch is moved from BOTH to either LEFT or RIGHT. Normal operation is usually indicated by:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-004",
-  "options": [
-   {
-    "id": "A",
-    "text": "A slight increase in RPM."
-   },
-   {
-    "id": "B",
-    "text": "The engine stops."
-   },
-   {
-    "id": "D",
-    "text": "A rise in manifold pressure."
-   },
-   {
-    "id": "C",
-    "text": "A slight drop in RPM."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - magneto check",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 6.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "During an engine ground check, the ignition switch is moved from BOTH to either LEFT or RIGHT. Normal operation is usually indicated by:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P01",
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Because combustion takes time, the spark is timed to occur shortly before the piston reaches top dead center on the compression stroke, so that maximum pressure is developed just after the piston passes TDC.",
-   "whyOthersAreWrong": {
-    "A": "Firing exactly at TDC would waste part of the burning time and reduce power.",
-    "C": "Firing after TDC is too late; much of the expansion stroke would be wasted.",
-    "D": "At the bottom of the compression stroke the charge is not yet compressed and ignition there would be useless and damaging."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P01",
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Because combustion takes time, the spark is timed to occur shortly before the piston reaches top dead center on the compression stroke, so that maximum pressure is developed just after the piston passes TDC.",
+      "whyOthersAreWrong": {
+        "A": "Firing exactly at TDC would waste part of the burning time and reduce power.",
+        "C": "Firing after TDC is too late; much of the expansion stroke would be wasted.",
+        "D": "At the bottom of the compression stroke the charge is not yet compressed and ignition there would be useless and damaging."
+      }
+    },
+    "id": "PP-330-005",
+    "options": [
+      {
+        "id": "B",
+        "text": "Shortly before the piston reaches top dead center on the compression stroke."
+      },
+      {
+        "id": "A",
+        "text": "Exactly at top dead center of the compression stroke."
+      },
+      {
+        "id": "C",
+        "text": "Shortly after the piston passes top dead center on the power stroke."
+      },
+      {
+        "id": "D",
+        "text": "At bottom dead center of the compression stroke."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 1 — Compression Stroke",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a conventional reciprocating engine, the fuel/air mixture is normally ignited:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-005",
-  "options": [
-   {
-    "id": "B",
-    "text": "Shortly before the piston reaches top dead center on the compression stroke."
-   },
-   {
-    "id": "A",
-    "text": "Exactly at top dead center of the compression stroke."
-   },
-   {
-    "id": "C",
-    "text": "Shortly after the piston passes top dead center on the power stroke."
-   },
-   {
-    "id": "D",
-    "text": "At bottom dead center of the compression stroke."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 1 — Compression Stroke",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 19.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "In a conventional reciprocating engine, the fuel/air mixture is normally ignited:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The primary capacitor (condenser) absorbs the surge of primary current when the points open, preventing arcing across them. A defective capacitor allows arcing, which burns and pits the breaker point surfaces.",
-   "whyOthersAreWrong": {
-    "B": "A worn cam changes point opening and timing but does not cause arcing damage to the point faces.",
-    "C": "An excessive point gap affects timing and dwell, not the burning of the contact surfaces.",
-    "D": "A weak coil reduces spark energy; it does not pit the breaker points."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The primary capacitor (condenser) absorbs the surge of primary current when the points open, preventing arcing across them. A defective capacitor allows arcing, which burns and pits the breaker point surfaces.",
+      "whyOthersAreWrong": {
+        "B": "A worn cam changes point opening and timing but does not cause arcing damage to the point faces.",
+        "C": "An excessive point gap affects timing and dwell, not the burning of the contact surfaces.",
+        "D": "A weak coil reduces spark energy; it does not pit the breaker points."
+      }
+    },
+    "id": "PP-330-006",
+    "options": [
+      {
+        "id": "B",
+        "text": "A worn breaker cam."
+      },
+      {
+        "id": "C",
+        "text": "An excessive breaker point gap."
+      },
+      {
+        "id": "A",
+        "text": "A defective primary capacitor (condenser)."
+      },
+      {
+        "id": "D",
+        "text": "A weak secondary coil."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - breaker points and capacitor",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Burned and pitted magneto breaker points are most commonly an indication of:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-006",
-  "options": [
-   {
-    "id": "B",
-    "text": "A worn breaker cam."
-   },
-   {
-    "id": "C",
-    "text": "An excessive breaker point gap."
-   },
-   {
-    "id": "A",
-    "text": "A defective primary capacitor (condenser)."
-   },
-   {
-    "id": "D",
-    "text": "A weak secondary coil."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - breaker points and capacitor",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 54.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Burned and pitted magneto breaker points are most commonly an indication of:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Flashover is the high-tension current arcing across the distributor block to the wrong terminal or to ground. A cracked distributor insulator is a common cause, because the crack gives the current a low-resistance path.",
-   "whyOthersAreWrong": {
-    "A": "Worn breaker points affect the primary circuit and spark strength, not the path of the high-tension current in the distributor.",
-    "B": "Incorrect E-gap timing weakens the spark but does not redirect it inside the distributor.",
-    "D": "A fouled spark plug misfires in its own cylinder; it does not cause flashover in the distributor."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Flashover is the high-tension current arcing across the distributor block to the wrong terminal or to ground. A cracked distributor insulator is a common cause, because the crack gives the current a low-resistance path.",
+      "whyOthersAreWrong": {
+        "A": "Worn breaker points affect the primary circuit and spark strength, not the path of the high-tension current in the distributor.",
+        "B": "Incorrect E-gap timing weakens the spark but does not redirect it inside the distributor.",
+        "D": "A fouled spark plug misfires in its own cylinder; it does not cause flashover in the distributor."
+      }
+    },
+    "id": "PP-330-007",
+    "options": [
+      {
+        "id": "C",
+        "text": "A cracked distributor insulator (block)."
+      },
+      {
+        "id": "A",
+        "text": "Worn breaker points."
+      },
+      {
+        "id": "B",
+        "text": "Incorrect E-gap timing."
+      },
+      {
+        "id": "D",
+        "text": "A fouled spark plug."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - distributor flashover",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "A common cause of distributor flashover in a magneto is:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-007",
-  "options": [
-   {
-    "id": "C",
-    "text": "A cracked distributor insulator (block)."
-   },
-   {
-    "id": "A",
-    "text": "Worn breaker points."
-   },
-   {
-    "id": "B",
-    "text": "Incorrect E-gap timing."
-   },
-   {
-    "id": "D",
-    "text": "A fouled spark plug."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - distributor flashover",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 44.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "A common cause of distributor flashover in a magneto is:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "With an excessively rich mixture, unburned fuel remains in the exhaust system and ignites there, producing afterfiring (popping or firing in the exhaust).",
-   "whyOthersAreWrong": {
-    "A": "An excessively lean mixture burns slowly and is associated with backfiring into the induction system, not afterfiring in the exhaust.",
-    "B": "Advanced timing causes combustion problems inside the cylinder (roughness, detonation tendency), not ignition of fuel in the exhaust.",
-    "C": "Fouled plugs cause misfiring of individual cylinders, not the characteristic exhaust afterfire of a rich mixture."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "With an excessively rich mixture, unburned fuel remains in the exhaust system and ignites there, producing afterfiring (popping or firing in the exhaust).",
+      "whyOthersAreWrong": {
+        "A": "An excessively lean mixture burns slowly and is associated with backfiring into the induction system, not afterfiring in the exhaust.",
+        "B": "Advanced timing causes combustion problems inside the cylinder (roughness, detonation tendency), not ignition of fuel in the exhaust.",
+        "C": "Fouled plugs cause misfiring of individual cylinders, not the characteristic exhaust afterfire of a rich mixture."
+      }
+    },
+    "id": "PP-330-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "An excessively lean mixture."
+      },
+      {
+        "id": "B",
+        "text": "Ignition timing that is too far advanced."
+      },
+      {
+        "id": "C",
+        "text": "Fouled spark plugs."
+      },
+      {
+        "id": "D",
+        "text": "An excessively rich mixture."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 2 — Air-Fuel Mixtures",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Afterfiring (firing in the exhaust system) is most commonly caused by:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-008",
-  "options": [
-   {
-    "id": "A",
-    "text": "An excessively lean mixture."
-   },
-   {
-    "id": "B",
-    "text": "Ignition timing that is too far advanced."
-   },
-   {
-    "id": "C",
-    "text": "Fouled spark plugs."
-   },
-   {
-    "id": "D",
-    "text": "An excessively rich mixture."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 2 — Air-Fuel Mixtures",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 55.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Afterfiring (firing in the exhaust system) is most commonly caused by:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P01"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Preignition is the ignition of the fuel/air charge before the normal timed spark, caused by an incandescent (glowing) hot spot in the combustion chamber, such as an overheated spark plug electrode or carbon deposit. It is not caused by ignition timing, since it occurs independently of the spark.",
-   "whyOthersAreWrong": {
-    "A": "That describes detonation: the explosive, uncontrolled burning of the remaining charge after normal ignition has begun.",
-    "C": "Preignition occurs before the spark regardless of timing; improper timing does not cause it, although the two are often confused.",
-    "D": "Simultaneous firing of both plugs is normal in a dual-ignition engine and is not preignition."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P01"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Preignition is the ignition of the fuel/air charge before the normal timed spark, caused by an incandescent (glowing) hot spot in the combustion chamber, such as an overheated spark plug electrode or carbon deposit. It is not caused by ignition timing, since it occurs independently of the spark.",
+      "whyOthersAreWrong": {
+        "A": "That describes detonation: the explosive, uncontrolled burning of the remaining charge after normal ignition has begun.",
+        "C": "Preignition occurs before the spark regardless of timing; improper timing does not cause it, although the two are often confused.",
+        "D": "Simultaneous firing of both plugs is normal in a dual-ignition engine and is not preignition."
+      }
+    },
+    "id": "PP-330-009",
+    "options": [
+      {
+        "id": "B",
+        "text": "Ignition of the fuel/air charge before the normal timed spark, caused by an incandescent hot spot in the combustion chamber."
+      },
+      {
+        "id": "A",
+        "text": "The explosive burning of the remaining charge after normal ignition, caused by excessive pressure and temperature."
+      },
+      {
+        "id": "C",
+        "text": "Ignition of the charge caused by improper ignition timing."
+      },
+      {
+        "id": "D",
+        "text": "The firing of both spark plugs at exactly the same instant."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 1 — Pre-ignition and Detonation",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Preignition is best described as:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-009",
-  "options": [
-   {
-    "id": "B",
-    "text": "Ignition of the fuel/air charge before the normal timed spark, caused by an incandescent hot spot in the combustion chamber."
-   },
-   {
-    "id": "A",
-    "text": "The explosive burning of the remaining charge after normal ignition, caused by excessive pressure and temperature."
-   },
-   {
-    "id": "C",
-    "text": "Ignition of the charge caused by improper ignition timing."
-   },
-   {
-    "id": "D",
-    "text": "The firing of both spark plugs at exactly the same instant."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 1 — Pre-ignition and Detonation",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 47.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Preignition is best described as:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Gas turbine engines use a high-intensity (high-energy) capacitor-discharge ignition system, which stores electrical energy in capacitors and releases it as a very powerful spark at the igniter plugs, in the order of joules per spark.",
-   "whyOthersAreWrong": {
-    "B": "Magnetos are used on reciprocating engines; they do not deliver enough spark energy for reliable turbine light-up.",
-    "C": "Breaker-point battery ignition is a reciprocating-engine system and is far too weak for turbine use.",
-    "D": "Glow plugs assist some diesel and APU applications but are not the ignition system of a gas turbine engine."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Gas turbine engines use a high-intensity (high-energy) capacitor-discharge ignition system, which stores electrical energy in capacitors and releases it as a very powerful spark at the igniter plugs, in the order of joules per spark.",
+      "whyOthersAreWrong": {
+        "B": "Magnetos are used on reciprocating engines; they do not deliver enough spark energy for reliable turbine light-up.",
+        "C": "Breaker-point battery ignition is a reciprocating-engine system and is far too weak for turbine use.",
+        "D": "Glow plugs assist some diesel and APU applications but are not the ignition system of a gas turbine engine."
+      }
+    },
+    "id": "PP-330-010",
+    "options": [
+      {
+        "id": "B",
+        "text": "A dual magneto system."
+      },
+      {
+        "id": "C",
+        "text": "A battery and breaker-point coil system."
+      },
+      {
+        "id": "A",
+        "text": "A high-intensity capacitor-discharge system."
+      },
+      {
+        "id": "D",
+        "text": "A glow plug system."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - turbine engine ignition",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What type of ignition system is generally used on gas turbine engines?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-010",
-  "options": [
-   {
-    "id": "B",
-    "text": "A dual magneto system."
-   },
-   {
-    "id": "C",
-    "text": "A battery and breaker-point coil system."
-   },
-   {
-    "id": "A",
-    "text": "A high-intensity capacitor-discharge system."
-   },
-   {
-    "id": "D",
-    "text": "A glow plug system."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - turbine engine ignition",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 22 and 24.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What type of ignition system is generally used on gas turbine engines?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Turbine ignition systems are intermittent-duty, high-intensity capacitor-discharge systems, classified by their input power source as high-voltage AC types and low-voltage DC types.",
-   "whyOthersAreWrong": {
-    "A": "High-tension and low-tension describe magneto system layouts on reciprocating engines, not the classification of turbine ignition systems.",
-    "B": "Single and dual refer to the number of magnetos on a reciprocating engine.",
-    "D": "Turbine ignition exciters are powered from the aircraft AC or DC bus; the engine-driven generator is not a type classification."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Turbine ignition systems are intermittent-duty, high-intensity capacitor-discharge systems, classified by their input power source as high-voltage AC types and low-voltage DC types.",
+      "whyOthersAreWrong": {
+        "A": "High-tension and low-tension describe magneto system layouts on reciprocating engines, not the classification of turbine ignition systems.",
+        "B": "Single and dual refer to the number of magnetos on a reciprocating engine.",
+        "D": "Turbine ignition exciters are powered from the aircraft AC or DC bus; the engine-driven generator is not a type classification."
+      }
+    },
+    "id": "PP-330-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-tension and low-tension magneto types."
+      },
+      {
+        "id": "C",
+        "text": "High-voltage AC and low-voltage DC types."
+      },
+      {
+        "id": "B",
+        "text": "Single and dual magneto types."
+      },
+      {
+        "id": "D",
+        "text": "Battery-powered and engine-generator-powered types."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "The two types of ignition systems used on gas turbine engines are classified as:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-011",
-  "options": [
-   {
-    "id": "A",
-    "text": "High-tension and low-tension magneto types."
-   },
-   {
-    "id": "C",
-    "text": "High-voltage AC and low-voltage DC types."
-   },
-   {
-    "id": "B",
-    "text": "Single and dual magneto types."
-   },
-   {
-    "id": "D",
-    "text": "Battery-powered and engine-generator-powered types."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "The two types of ignition systems used on gas turbine engines are classified as:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Turbine ignition output is rated by the energy delivered in each spark, measured in joules. Typical high-energy systems deliver several joules per spark, which is why the spark is so much more powerful than a reciprocating-engine spark.",
-   "whyOthersAreWrong": {
-    "A": "Volts describe electrical potential, not the energy content of the spark.",
-    "B": "Amperes describe current flow, not spark energy.",
-    "C": "Watts describe a rate of energy delivery (power), not the energy stored and released in each spark."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Turbine ignition output is rated by the energy delivered in each spark, measured in joules. Typical high-energy systems deliver several joules per spark, which is why the spark is so much more powerful than a reciprocating-engine spark.",
+      "whyOthersAreWrong": {
+        "A": "Volts describe electrical potential, not the energy content of the spark.",
+        "B": "Amperes describe current flow, not spark energy.",
+        "C": "Watts describe a rate of energy delivery (power), not the energy stored and released in each spark."
+      }
+    },
+    "id": "PP-330-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volts."
+      },
+      {
+        "id": "D",
+        "text": "Joules."
+      },
+      {
+        "id": "B",
+        "text": "Amperes."
+      },
+      {
+        "id": "C",
+        "text": "Watts."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - turbine ignition energy",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "The energy output of a turbine engine ignition system is measured in:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-012",
-  "options": [
-   {
-    "id": "A",
-    "text": "Volts."
-   },
-   {
-    "id": "D",
-    "text": "Joules."
-   },
-   {
-    "id": "B",
-    "text": "Amperes."
-   },
-   {
-    "id": "C",
-    "text": "Watts."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - turbine ignition energy",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 38 and 43.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "The energy output of a turbine engine ignition system is measured in:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In a DC capacitor-discharge ignition system, the storage capacitor charges and then discharges through the primary of the triggering transformer; the high-voltage pulses that fire the igniter plug are formed in that triggering transformer.",
-   "whyOthersAreWrong": {
-    "A": "The storage capacitor stores the energy but does not itself form the high-voltage pulse.",
-    "C": "The igniter plug gap is where the pulse is discharged as a spark, not where it is formed.",
-    "D": "The rectifier only converts the input power for charging the capacitor; it forms no high-voltage pulse."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In a DC capacitor-discharge ignition system, the storage capacitor charges and then discharges through the primary of the triggering transformer; the high-voltage pulses that fire the igniter plug are formed in that triggering transformer.",
+      "whyOthersAreWrong": {
+        "A": "The storage capacitor stores the energy but does not itself form the high-voltage pulse.",
+        "C": "The igniter plug gap is where the pulse is discharged as a spark, not where it is formed.",
+        "D": "The rectifier only converts the input power for charging the capacitor; it forms no high-voltage pulse."
+      }
+    },
+    "id": "PP-330-013",
+    "options": [
+      {
+        "id": "B",
+        "text": "At the triggering transformer."
+      },
+      {
+        "id": "A",
+        "text": "At the storage capacitor."
+      },
+      {
+        "id": "C",
+        "text": "At the igniter plug gap."
+      },
+      {
+        "id": "D",
+        "text": "At the input rectifier."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - DC capacitor-discharge exciter",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a turbojet engine DC capacitor-discharge ignition system, where are the high-voltage pulses formed?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-013",
-  "options": [
-   {
-    "id": "B",
-    "text": "At the triggering transformer."
-   },
-   {
-    "id": "A",
-    "text": "At the storage capacitor."
-   },
-   {
-    "id": "C",
-    "text": "At the igniter plug gap."
-   },
-   {
-    "id": "D",
-    "text": "At the input rectifier."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - DC capacitor-discharge exciter",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 31 and 34.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "In a turbojet engine DC capacitor-discharge ignition system, where are the high-voltage pulses formed?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The turbine igniter produces a very high-energy spark. The heat of that spark burns off fuel and carbon deposits around the plug, so turbine igniters are far less susceptible to fouling than reciprocating-engine spark plugs.",
-   "whyOthersAreWrong": {
-    "B": "Igniter plugs operate in the combustor, one of the hottest areas of the engine; cool operation is not the reason.",
-    "C": "Although turbine fuel differs from avgas, deposit removal by the high-energy spark is the reason given for the low fouling tendency.",
-    "D": "The larger gap is related to spark intensity and gas pressure; fouling resistance comes from the energy (heat) of the spark itself."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The turbine igniter produces a very high-energy spark. The heat of that spark burns off fuel and carbon deposits around the plug, so turbine igniters are far less susceptible to fouling than reciprocating-engine spark plugs.",
+      "whyOthersAreWrong": {
+        "B": "Igniter plugs operate in the combustor, one of the hottest areas of the engine; cool operation is not the reason.",
+        "C": "Although turbine fuel differs from avgas, deposit removal by the high-energy spark is the reason given for the low fouling tendency.",
+        "D": "The larger gap is related to spark intensity and gas pressure; fouling resistance comes from the energy (heat) of the spark itself."
+      }
+    },
+    "id": "PP-330-014",
+    "options": [
+      {
+        "id": "B",
+        "text": "Igniter plugs operate at much lower temperatures than spark plugs."
+      },
+      {
+        "id": "C",
+        "text": "Turbine fuel contains no substances that can form deposits."
+      },
+      {
+        "id": "D",
+        "text": "Igniter plugs are cleaned by compressor bleed air."
+      },
+      {
+        "id": "A",
+        "text": "The high-energy spark produces heat that burns deposits off the plug."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - turbine igniter plugs",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Turbine engine igniter plugs are less susceptible to fouling than reciprocating-engine spark plugs because:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-014",
-  "options": [
-   {
-    "id": "B",
-    "text": "Igniter plugs operate at much lower temperatures than spark plugs."
-   },
-   {
-    "id": "C",
-    "text": "Turbine fuel contains no substances that can form deposits."
-   },
-   {
-    "id": "D",
-    "text": "Igniter plugs are cleaned by compressor bleed air."
-   },
-   {
-    "id": "A",
-    "text": "The high-energy spark produces heat that burns deposits off the plug."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - turbine igniter plugs",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 27 and 56.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Turbine engine igniter plugs are less susceptible to fouling than reciprocating-engine spark plugs because:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The igniter plug's gap is much larger than a spark plug's because turbine operating pressures are much lower, so the spark can arc more easily across the wider gap (FAA-H-8083-32B, Ch. 4). Withstanding the high-energy current is the electrode's duty, not the gap's purpose.",
-   "whyOthersAreWrong": {
-    "A": "A greater gap requires more, not less, voltage to fire; reducing the voltage requirement is not its purpose.",
-    "B": "Fouling resistance comes from the heat of the high-energy spark, not from the gap dimension itself.",
-    "D": "Gap size is not selected to extend plug life; electrode erosion is actually greater with high-energy systems."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The igniter plug's gap is much larger than a spark plug's because turbine operating pressures are much lower, so the spark can arc more easily across the wider gap (FAA-H-8083-32B, Ch. 4). Withstanding the high-energy current is the electrode's duty, not the gap's purpose.",
+      "whyOthersAreWrong": {
+        "A": "A greater gap requires more, not less, voltage to fire; reducing the voltage requirement is not its purpose.",
+        "B": "Fouling resistance comes from the heat of the high-energy spark, not from the gap dimension itself.",
+        "D": "Gap size is not selected to extend plug life; electrode erosion is actually greater with high-energy systems."
+      }
+    },
+    "id": "PP-330-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "To reduce the voltage required to produce a spark at the plug."
+      },
+      {
+        "id": "B",
+        "text": "To prevent carbon fouling of the electrodes during operation."
+      },
+      {
+        "id": "D",
+        "text": "To increase the service life of the plug electrodes in service."
+      },
+      {
+        "id": "C",
+        "text": "Because the much lower operating pressures in the combustor allow the spark to arc easily across a wider gap."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - turbine igniter plug gap",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why do igniter plugs on a turbine engine have a greater spark gap than spark plugs on a reciprocating engine?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-015",
-  "options": [
-   {
-    "id": "A",
-    "text": "To reduce the voltage required to produce a spark at the plug."
-   },
-   {
-    "id": "B",
-    "text": "To prevent carbon fouling of the electrodes during operation."
-   },
-   {
-    "id": "D",
-    "text": "To increase the service life of the plug electrodes in service."
-   },
-   {
-    "id": "C",
-    "text": "Because the much lower operating pressures in the combustor allow the spark to arc easily across a wider gap."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - turbine igniter plug gap",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 41 and 42.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why do igniter plugs on a turbine engine have a greater spark gap than spark plugs on a reciprocating engine?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Direct-cranking starters use a DC series-wound motor because a series-wound motor develops very high torque at low speed, exactly what is needed to crank an engine from rest.",
-   "whyOthersAreWrong": {
-    "A": "A shunt-wound motor runs at nearly constant speed and develops poor starting torque for cranking.",
-    "B": "Compound-wound motors are a compromise design not generally used for direct-cranking starters.",
-    "C": "Aircraft starters operate from the DC electrical system; AC induction motors are not used for direct cranking."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Direct-cranking starters use a DC series-wound motor because a series-wound motor develops very high torque at low speed, exactly what is needed to crank an engine from rest.",
+      "whyOthersAreWrong": {
+        "A": "A shunt-wound motor runs at nearly constant speed and develops poor starting torque for cranking.",
+        "B": "Compound-wound motors are a compromise design not generally used for direct-cranking starters.",
+        "C": "Aircraft starters operate from the DC electrical system; AC induction motors are not used for direct cranking."
+      }
+    },
+    "id": "PP-330-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "A DC shunt-wound motor."
+      },
+      {
+        "id": "B",
+        "text": "A DC compound-wound motor."
+      },
+      {
+        "id": "D",
+        "text": "A DC series-wound motor."
+      },
+      {
+        "id": "C",
+        "text": "An AC induction motor."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - direct-cranking electric starters",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What type of electric motor is generally used with a direct-cranking engine starter?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-016",
-  "options": [
-   {
-    "id": "A",
-    "text": "A DC shunt-wound motor."
-   },
-   {
-    "id": "B",
-    "text": "A DC compound-wound motor."
-   },
-   {
-    "id": "D",
-    "text": "A DC series-wound motor."
-   },
-   {
-    "id": "C",
-    "text": "An AC induction motor."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - direct-cranking electric starters",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 2, 5, 11 and 12.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What type of electric motor is generally used with a direct-cranking engine starter?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Starter circuits draw extremely high current for a short time, so they are normally left unprotected: there is no circuit breaker or fuse in the starter circuit.",
-   "whyOthersAreWrong": {
-    "A": "A circuit breaker sized for cranking current would be impractically large, and breakers are not fitted in the starter circuit.",
-    "C": "Fuses are not used to protect the starter circuit.",
-    "D": "Current limiters are used in some generator/bus circuits, not in the engine starter circuit."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Starter circuits draw extremely high current for a short time, so they are normally left unprotected: there is no circuit breaker or fuse in the starter circuit.",
+      "whyOthersAreWrong": {
+        "A": "A circuit breaker sized for cranking current would be impractically large, and breakers are not fitted in the starter circuit.",
+        "C": "Fuses are not used to protect the starter circuit.",
+        "D": "Current limiters are used in some generator/bus circuits, not in the engine starter circuit."
+      }
+    },
+    "id": "PP-330-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "A circuit breaker in the cockpit."
+      },
+      {
+        "id": "B",
+        "text": "No protection; the starter circuit is unprotected."
+      },
+      {
+        "id": "C",
+        "text": "A slow-blow fuse at the battery."
+      },
+      {
+        "id": "D",
+        "text": "A current limiter in the starter relay."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "How is an aircraft engine starter circuit normally protected?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-017",
-  "options": [
-   {
-    "id": "A",
-    "text": "A circuit breaker in the cockpit."
-   },
-   {
-    "id": "B",
-    "text": "No protection; the starter circuit is unprotected."
-   },
-   {
-    "id": "C",
-    "text": "A slow-blow fuse at the battery."
-   },
-   {
-    "id": "D",
-    "text": "A current limiter in the starter relay."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "How is an aircraft engine starter circuit normally protected?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The starter is kept engaged until the engine reaches its self-sustaining (self-accelerating) speed, at which the engine can accelerate to idle on its own. Only then is the starter disengaged (automatically or by the operator, depending on the installation).",
-   "whyOthersAreWrong": {
-    "B": "At light-up the engine cannot yet accelerate on its own; disengaging there would cause a hung start.",
-    "C": "EGT behaviour confirms the start is progressing, but the disengagement point is defined by engine speed, not by the EGT peak.",
-    "D": "There is no fixed time limit for disengagement; it is based on the engine reaching self-sustaining speed."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The starter is kept engaged until the engine reaches its self-sustaining (self-accelerating) speed, at which the engine can accelerate to idle on its own. Only then is the starter disengaged (automatically or by the operator, depending on the installation).",
+      "whyOthersAreWrong": {
+        "B": "At light-up the engine cannot yet accelerate on its own; disengaging there would cause a hung start.",
+        "C": "EGT behaviour confirms the start is progressing, but the disengagement point is defined by engine speed, not by the EGT peak.",
+        "D": "There is no fixed time limit for disengagement; it is based on the engine reaching self-sustaining speed."
+      }
+    },
+    "id": "PP-330-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the engine reaches its self-sustaining (self-accelerating) speed."
+      },
+      {
+        "id": "B",
+        "text": "Immediately when the engine lights up."
+      },
+      {
+        "id": "C",
+        "text": "When the EGT reaches its peak value."
+      },
+      {
+        "id": "D",
+        "text": "After a fixed cranking time of 30 seconds."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter disengagement",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "During an engine start, the starter should normally be disengaged:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-018",
-  "options": [
-   {
-    "id": "A",
-    "text": "When the engine reaches its self-sustaining (self-accelerating) speed."
-   },
-   {
-    "id": "B",
-    "text": "Immediately when the engine lights up."
-   },
-   {
-    "id": "C",
-    "text": "When the EGT reaches its peak value."
-   },
-   {
-    "id": "D",
-    "text": "After a fixed cranking time of 30 seconds."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter disengagement",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 4, 10, 25 and 39.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "During an engine start, the starter should normally be disengaged:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Light-up alone does not mean the engine can accelerate by itself. The starter must continue to assist after ignition to help the engine accelerate up to a predetermined RPM (self-sustaining speed); cutting the starter at light-up risks a hung start.",
-   "whyOthersAreWrong": {
-    "A": "Ignition is controlled by its own switch/exciter logic; starter engagement is not what keeps it energized.",
-    "B": "Continued cranking does not suppress EGT; EGT rises as a normal result of combustion during the start.",
-    "D": "Accessory drive is a side benefit of rotation, not the reason the starter stays engaged after light-up."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Light-up alone does not mean the engine can accelerate by itself. The starter must continue to assist after ignition to help the engine accelerate up to a predetermined RPM (self-sustaining speed); cutting the starter at light-up risks a hung start.",
+      "whyOthersAreWrong": {
+        "A": "Ignition is controlled by its own switch/exciter logic; starter engagement is not what keeps it energized.",
+        "B": "Continued cranking does not suppress EGT; EGT rises as a normal result of combustion during the start.",
+        "D": "Accessory drive is a side benefit of rotation, not the reason the starter stays engaged after light-up."
+      }
+    },
+    "id": "PP-330-019",
+    "options": [
+      {
+        "id": "A",
+        "text": "To keep the ignition system energized."
+      },
+      {
+        "id": "C",
+        "text": "To help the engine accelerate up to a predetermined RPM."
+      },
+      {
+        "id": "B",
+        "text": "To prevent the EGT from rising."
+      },
+      {
+        "id": "D",
+        "text": "To drive the engine accessories until oil pressure rises."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter assistance after light-up",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must the starting system continue to assist the engine after ignition during a turbine engine start?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-019",
-  "options": [
-   {
-    "id": "A",
-    "text": "To keep the ignition system energized."
-   },
-   {
-    "id": "C",
-    "text": "To help the engine accelerate up to a predetermined RPM."
-   },
-   {
-    "id": "B",
-    "text": "To prevent the EGT from rising."
-   },
-   {
-    "id": "D",
-    "text": "To drive the engine accessories until oil pressure rises."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter assistance after light-up",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 7.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why must the starting system continue to assist the engine after ignition during a turbine engine start?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Air turbine starters are protected against overspeed by a flyweight cutout switch: at the cutout speed the flyweights move out and open the switch, shutting off the air supply valve and stopping the starter.",
-   "whyOthersAreWrong": {
-    "A": "A relief valve protects against excessive air pressure, not against starter overspeed.",
-    "B": "A shear section protects the drive if the starter jams; it does not sense or prevent overspeed.",
-    "C": "The engine governor controls engine speed after start; it plays no part in protecting the starter during cranking."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Air turbine starters are protected against overspeed by a flyweight cutout switch: at the cutout speed the flyweights move out and open the switch, shutting off the air supply valve and stopping the starter.",
+      "whyOthersAreWrong": {
+        "A": "A relief valve protects against excessive air pressure, not against starter overspeed.",
+        "B": "A shear section protects the drive if the starter jams; it does not sense or prevent overspeed.",
+        "C": "The engine governor controls engine speed after start; it plays no part in protecting the starter during cranking."
+      }
+    },
+    "id": "PP-330-020",
+    "options": [
+      {
+        "id": "D",
+        "text": "By activation of a flyweight cutout switch."
+      },
+      {
+        "id": "A",
+        "text": "By a pressure relief valve in the air supply line."
+      },
+      {
+        "id": "B",
+        "text": "By a shear pin in the starter drive."
+      },
+      {
+        "id": "C",
+        "text": "By the engine overspeed governor."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - air turbine starter cutout",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is overspeed of an air turbine starter normally prevented?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-020",
-  "options": [
-   {
-    "id": "D",
-    "text": "By activation of a flyweight cutout switch."
-   },
-   {
-    "id": "A",
-    "text": "By a pressure relief valve in the air supply line."
-   },
-   {
-    "id": "B",
-    "text": "By a shear pin in the starter drive."
-   },
-   {
-    "id": "C",
-    "text": "By the engine overspeed governor."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - air turbine starter cutout",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 13.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "How is overspeed of an air turbine starter normally prevented?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Pneumatic (air turbine) starters are turned by a large volume of air at low pressure and high velocity, supplied from a ground source, the APU, or a cross-bleed from a running engine.",
-   "whyOthersAreWrong": {
-    "A": "High-pressure, low-velocity air describes a stored-charge (cartridge or bottle) supply, not the normal pneumatic starter supply.",
-    "C": "High temperature air is not used; starter supply air is bleed air at moderate temperature and its key feature is high flow.",
-    "D": "Low-pressure, low-velocity air would not produce the torque needed to crank the engine."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Pneumatic (air turbine) starters are turned by a large volume of air at low pressure and high velocity, supplied from a ground source, the APU, or a cross-bleed from a running engine.",
+      "whyOthersAreWrong": {
+        "A": "High-pressure, low-velocity air describes a stored-charge (cartridge or bottle) supply, not the normal pneumatic starter supply.",
+        "C": "High temperature air is not used; starter supply air is bleed air at moderate temperature and its key feature is high flow.",
+        "D": "Low-pressure, low-velocity air would not produce the torque needed to crank the engine."
+      }
+    },
+    "id": "PP-330-021",
+    "options": [
+      {
+        "id": "B",
+        "text": "Low pressure and high velocity (high flow)."
+      },
+      {
+        "id": "A",
+        "text": "High pressure and low velocity."
+      },
+      {
+        "id": "C",
+        "text": "High pressure and high temperature."
+      },
+      {
+        "id": "D",
+        "text": "Low pressure and low velocity."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - pneumatic starter air supply",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What kind of air is used to turn a pneumatic (air turbine) starter?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-021",
-  "options": [
-   {
-    "id": "B",
-    "text": "Low pressure and high velocity (high flow)."
-   },
-   {
-    "id": "A",
-    "text": "High pressure and low velocity."
-   },
-   {
-    "id": "C",
-    "text": "High pressure and high temperature."
-   },
-   {
-    "id": "D",
-    "text": "Low pressure and low velocity."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - pneumatic starter air supply",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 17 and 30.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What kind of air is used to turn a pneumatic (air turbine) starter?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Pneumatic starters are built around either a radial inward-flow turbine or an axial-flow turbine; both designs convert the energy of the high-velocity air into shaft torque to crank the engine.",
-   "whyOthersAreWrong": {
-    "B": "Centrifugal and mixed-flow are compressor airflow classifications, not starter turbine designs.",
-    "C": "Impulse and reaction describe turbine blade principles in the engine's own turbine section, not the two starter turbine arrangements.",
-    "D": "Radial outward-flow is the pattern of a centrifugal compressor, not of an air starter turbine."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Pneumatic starters are built around either a radial inward-flow turbine or an axial-flow turbine; both designs convert the energy of the high-velocity air into shaft torque to crank the engine.",
+      "whyOthersAreWrong": {
+        "B": "Centrifugal and mixed-flow are compressor airflow classifications, not starter turbine designs.",
+        "C": "Impulse and reaction describe turbine blade principles in the engine's own turbine section, not the two starter turbine arrangements.",
+        "D": "Radial outward-flow is the pattern of a centrifugal compressor, not of an air starter turbine."
+      }
+    },
+    "id": "PP-330-022",
+    "options": [
+      {
+        "id": "B",
+        "text": "Centrifugal and mixed-flow turbines."
+      },
+      {
+        "id": "A",
+        "text": "Radial inward-flow and axial-flow turbines."
+      },
+      {
+        "id": "C",
+        "text": "Impulse and reaction turbines."
+      },
+      {
+        "id": "D",
+        "text": "Radial outward-flow and centrifugal turbines."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "Pneumatic starters are usually designed with which types of turbine airflow arrangement?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-022",
-  "options": [
-   {
-    "id": "B",
-    "text": "Centrifugal and mixed-flow turbines."
-   },
-   {
-    "id": "A",
-    "text": "Radial inward-flow and axial-flow turbines."
-   },
-   {
-    "id": "C",
-    "text": "Impulse and reaction turbines."
-   },
-   {
-    "id": "D",
-    "text": "Radial outward-flow and centrifugal turbines."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "Pneumatic starters are usually designed with which types of turbine airflow arrangement?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "On a twin-spool engine the starter drives the high-pressure (HP) compressor shaft, through the accessory gearbox. The HP spool is the one that must be rotated to establish airflow and light up the engine; the LP spool is turned by the resulting gas flow.",
-   "whyOthersAreWrong": {
-    "A": "The low-pressure compressor is not directly driven by the starter; it rotates as gas flow builds up.",
-    "B": "On a free-turbine engine the power turbine is independent of the gas generator and is never cranked by the starter.",
-    "D": "The fuel control is driven by the accessory gearbox once the engine turns; it is not what the starter drives."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "On a twin-spool engine the starter drives the high-pressure (HP) compressor shaft, through the accessory gearbox. The HP spool is the one that must be rotated to establish airflow and light up the engine; the LP spool is turned by the resulting gas flow.",
+      "whyOthersAreWrong": {
+        "A": "The low-pressure compressor is not directly driven by the starter; it rotates as gas flow builds up.",
+        "B": "On a free-turbine engine the power turbine is independent of the gas generator and is never cranked by the starter.",
+        "D": "The fuel control is driven by the accessory gearbox once the engine turns; it is not what the starter drives."
+      }
+    },
+    "id": "PP-330-023",
+    "options": [
+      {
+        "id": "A",
+        "text": "The low-pressure compressor shaft."
+      },
+      {
+        "id": "B",
+        "text": "The free power turbine shaft."
+      },
+      {
+        "id": "C",
+        "text": "The high-pressure compressor shaft."
+      },
+      {
+        "id": "D",
+        "text": "The fuel control unit shaft."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - twin-spool engine starting",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a twin-spool gas turbine engine, the starter normally drives:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-023",
-  "options": [
-   {
-    "id": "A",
-    "text": "The low-pressure compressor shaft."
-   },
-   {
-    "id": "B",
-    "text": "The free power turbine shaft."
-   },
-   {
-    "id": "C",
-    "text": "The high-pressure compressor shaft."
-   },
-   {
-    "id": "D",
-    "text": "The fuel control unit shaft."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - twin-spool engine starting",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 20.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "On a twin-spool gas turbine engine, the starter normally drives:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A starter-generator has a drive spline that stays permanently engaged with the engine shaft. It cranks the engine for starting and, once the engine is running, the same machine is driven by the engine and works as a generator.",
-   "whyOthersAreWrong": {
-    "A": "A sprag (overrunning) clutch belongs to conventional starter drives, and it does disengage; the starter-generator's spline drive stays engaged.",
-    "B": "Starter-generators are gear/spline driven from the accessory gearbox, not belt driven.",
-    "C": "The unit is engaged at all times, including below idle, because it must crank the engine from rest."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A starter-generator has a drive spline that stays permanently engaged with the engine shaft. It cranks the engine for starting and, once the engine is running, the same machine is driven by the engine and works as a generator.",
+      "whyOthersAreWrong": {
+        "A": "A sprag (overrunning) clutch belongs to conventional starter drives, and it does disengage; the starter-generator's spline drive stays engaged.",
+        "B": "Starter-generators are gear/spline driven from the accessory gearbox, not belt driven.",
+        "C": "The unit is engaged at all times, including below idle, because it must crank the engine from rest."
+      }
+    },
+    "id": "PP-330-024",
+    "options": [
+      {
+        "id": "A",
+        "text": "It uses an overrunning clutch that never releases."
+      },
+      {
+        "id": "D",
+        "text": "It has a drive spline that stays permanently engaged with the engine."
+      },
+      {
+        "id": "B",
+        "text": "It is belt-driven from the crankshaft."
+      },
+      {
+        "id": "C",
+        "text": "It engages only when the engine is above idle."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter-generator",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "A starter-generator is always engaged to the engine because:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-024",
-  "options": [
-   {
-    "id": "A",
-    "text": "It uses an overrunning clutch that never releases."
-   },
-   {
-    "id": "D",
-    "text": "It has a drive spline that stays permanently engaged with the engine."
-   },
-   {
-    "id": "B",
-    "text": "It is belt-driven from the crankshaft."
-   },
-   {
-    "id": "C",
-    "text": "It engages only when the engine is above idle."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter-generator",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 21 and 28.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "A starter-generator is always engaged to the engine because:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A starter-generator is a single unit that works as a starter motor to crank the engine and then, driven by the running engine, as a generator supplying the aircraft DC electrical system.",
-   "whyOthersAreWrong": {
-    "A": "The unit still works with the aircraft battery for starting; it does not eliminate it.",
-    "C": "A starter-generator produces DC power; AC power comes from separate engine-driven generators/alternators.",
-    "D": "As a generator it still requires voltage regulation to control its output."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A starter-generator is a single unit that works as a starter motor to crank the engine and then, driven by the running engine, as a generator supplying the aircraft DC electrical system.",
+      "whyOthersAreWrong": {
+        "A": "The unit still works with the aircraft battery for starting; it does not eliminate it.",
+        "C": "A starter-generator produces DC power; AC power comes from separate engine-driven generators/alternators.",
+        "D": "As a generator it still requires voltage regulation to control its output."
+      }
+    },
+    "id": "PP-330-025",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need for an aircraft battery."
+      },
+      {
+        "id": "C",
+        "text": "It supplies AC power to the aircraft buses."
+      },
+      {
+        "id": "B",
+        "text": "It can be used as a starter and as a generator."
+      },
+      {
+        "id": "D",
+        "text": "It requires no voltage regulator when generating."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter-generator operation",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the operational advantage of a starter-generator unit?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-025",
-  "options": [
-   {
-    "id": "A",
-    "text": "It eliminates the need for an aircraft battery."
-   },
-   {
-    "id": "C",
-    "text": "It supplies AC power to the aircraft buses."
-   },
-   {
-    "id": "B",
-    "text": "It can be used as a starter and as a generator."
-   },
-   {
-    "id": "D",
-    "text": "It requires no voltage regulator when generating."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter-generator operation",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 29 and 36.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the operational advantage of a starter-generator unit?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The turbojet starting sequence is: starter first, to establish airflow through the engine; then ignition; then fuel, so the fuel is introduced into a moving airstream with the igniters already sparking.",
-   "whyOthersAreWrong": {
-    "B": "Fuel before ignition would flood the combustor with unburned fuel and risk a violent light-up when ignition finally occurs.",
-    "C": "Ignition before the starter gives no airflow to carry the flame and establish the start.",
-    "D": "Fuel is never introduced before cranking; the engine must be rotating with airflow first."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The turbojet starting sequence is: starter first, to establish airflow through the engine; then ignition; then fuel, so the fuel is introduced into a moving airstream with the igniters already sparking.",
+      "whyOthersAreWrong": {
+        "B": "Fuel before ignition would flood the combustor with unburned fuel and risk a violent light-up when ignition finally occurs.",
+        "C": "Ignition before the starter gives no airflow to carry the flame and establish the start.",
+        "D": "Fuel is never introduced before cranking; the engine must be rotating with airflow first."
+      }
+    },
+    "id": "PP-330-026",
+    "options": [
+      {
+        "id": "B",
+        "text": "Starter (airflow), then fuel, then ignition."
+      },
+      {
+        "id": "C",
+        "text": "Ignition, then starter (airflow), then fuel."
+      },
+      {
+        "id": "A",
+        "text": "Starter (airflow), then ignition, then fuel."
+      },
+      {
+        "id": "D",
+        "text": "Fuel, then starter (airflow), then ignition."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - turbine starting sequence",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the proper starting sequence for a turbojet engine?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-026",
-  "options": [
-   {
-    "id": "B",
-    "text": "Starter (airflow), then fuel, then ignition."
-   },
-   {
-    "id": "C",
-    "text": "Ignition, then starter (airflow), then fuel."
-   },
-   {
-    "id": "A",
-    "text": "Starter (airflow), then ignition, then fuel."
-   },
-   {
-    "id": "D",
-    "text": "Fuel, then starter (airflow), then ignition."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - turbine starting sequence",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 37.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the proper starting sequence for a turbojet engine?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "After light-up, a rising EGT confirms that combustion has started and the start is progressing normally; the EGT then levels off as the engine stabilizes at idle.",
-   "whyOthersAreWrong": {
-    "A": "Falling EGT after fuel is introduced would indicate the engine did not light up or has flamed out.",
-    "B": "EGT cannot remain at ambient once combustion begins; no rise means no light-up.",
-    "D": "Oil pressure rises with engine rotation regardless of combustion, so it does not confirm a successful (lit) start."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "After light-up, a rising EGT confirms that combustion has started and the start is progressing normally; the EGT then levels off as the engine stabilizes at idle.",
+      "whyOthersAreWrong": {
+        "A": "Falling EGT after fuel is introduced would indicate the engine did not light up or has flamed out.",
+        "B": "EGT cannot remain at ambient once combustion begins; no rise means no light-up.",
+        "D": "Oil pressure rises with engine rotation regardless of combustion, so it does not confirm a successful (lit) start."
+      }
+    },
+    "id": "PP-330-027",
+    "options": [
+      {
+        "id": "A",
+        "text": "The EGT falls steadily after fuel is introduced."
+      },
+      {
+        "id": "B",
+        "text": "The EGT remains at the ambient value."
+      },
+      {
+        "id": "C",
+        "text": "The EGT rises after light-up."
+      },
+      {
+        "id": "D",
+        "text": "Oil pressure rises before light-up."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - start indications",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What indication confirms that a turbine engine start is progressing successfully?",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-027",
-  "options": [
-   {
-    "id": "A",
-    "text": "The EGT falls steadily after fuel is introduced."
-   },
-   {
-    "id": "B",
-    "text": "The EGT remains at the ambient value."
-   },
-   {
-    "id": "C",
-    "text": "The EGT rises after light-up."
-   },
-   {
-    "id": "D",
-    "text": "Oil pressure rises before light-up."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - start indications",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 23 and 53.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What indication confirms that a turbine engine start is progressing successfully?",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A hot start is a start during which the EGT (or TIT) exceeds its allowable limit, usually because too much fuel is scheduled for the airflow available. The start must be aborted to prevent turbine damage.",
-   "whyOthersAreWrong": {
-    "A": "Light-up without RPM increase describes a false (hung-type) start indication, not a hot start.",
-    "B": "Failure to light up within the prescribed time is a false start (no light-up), with no temperature exceedance.",
-    "C": "An EGT within limits that stabilizes at idle is a normal start, by definition not a hot start."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A hot start is a start during which the EGT (or TIT) exceeds its allowable limit, usually because too much fuel is scheduled for the airflow available. The start must be aborted to prevent turbine damage.",
+      "whyOthersAreWrong": {
+        "A": "Light-up without RPM increase describes a false (hung-type) start indication, not a hot start.",
+        "B": "Failure to light up within the prescribed time is a false start (no light-up), with no temperature exceedance.",
+        "C": "An EGT within limits that stabilizes at idle is a normal start, by definition not a hot start."
+      }
+    },
+    "id": "PP-330-028",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine lights up but RPM does not increase."
+      },
+      {
+        "id": "D",
+        "text": "The EGT exceeds its allowable limit during the start."
+      },
+      {
+        "id": "B",
+        "text": "The engine fails to light up within the time limit."
+      },
+      {
+        "id": "C",
+        "text": "The EGT rises quickly but stays within limits."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - hot start",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "A hot start is a start in which:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-028",
-  "options": [
-   {
-    "id": "A",
-    "text": "The engine lights up but RPM does not increase."
-   },
-   {
-    "id": "D",
-    "text": "The EGT exceeds its allowable limit during the start."
-   },
-   {
-    "id": "B",
-    "text": "The engine fails to light up within the time limit."
-   },
-   {
-    "id": "C",
-    "text": "The EGT rises quickly but stays within limits."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - hot start",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 45 and 49.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "A hot start is a start in which:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In a false start, the engine lights up (EGT rises, showing combustion) but the RPM does not increase: the engine fails to accelerate toward idle and the start must be aborted and the engine motored to clear unburned fuel.",
-   "whyOthersAreWrong": {
-    "A": "An EGT above the limit defines a hot start, not a false start.",
-    "C": "RPM increasing normally with a stable EGT is a successful start.",
-    "D": "Failure of the starter to crank at all is a starting-system fault before any start has begun, not a false start."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In a false start, the engine lights up (EGT rises, showing combustion) but the RPM does not increase: the engine fails to accelerate toward idle and the start must be aborted and the engine motored to clear unburned fuel.",
+      "whyOthersAreWrong": {
+        "A": "An EGT above the limit defines a hot start, not a false start.",
+        "C": "RPM increasing normally with a stable EGT is a successful start.",
+        "D": "Failure of the starter to crank at all is a starting-system fault before any start has begun, not a false start."
+      }
+    },
+    "id": "PP-330-029",
+    "options": [
+      {
+        "id": "A",
+        "text": "The EGT exceeds the allowable limit."
+      },
+      {
+        "id": "C",
+        "text": "The RPM increases but the EGT remains stable."
+      },
+      {
+        "id": "D",
+        "text": "The starter fails to crank the engine."
+      },
+      {
+        "id": "B",
+        "text": "The engine lights up but RPM does not increase."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "A false start is indicated when the engine:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-029",
-  "options": [
-   {
-    "id": "A",
-    "text": "The EGT exceeds the allowable limit."
-   },
-   {
-    "id": "C",
-    "text": "The RPM increases but the EGT remains stable."
-   },
-   {
-    "id": "D",
-    "text": "The starter fails to crank the engine."
-   },
-   {
-    "id": "B",
-    "text": "The engine lights up but RPM does not increase."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "A false start is indicated when the engine:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "If the start circuit is selected but no cranking occurs at all, the fault is in the electrical supply path to the starter. A defective starter relay is a probable cause: the relay fails to close the main contacts, so no current reaches the starter-generator.",
-   "whyOthersAreWrong": {
-    "B": "A faulty EGT thermocouple affects temperature indication only; it cannot prevent cranking.",
-    "C": "An open ignition exciter would prevent light-up, but the engine would still crank normally.",
-    "D": "A sticking fuel nozzle affects fuel delivery after cranking begins; it cannot stop the starter from turning the engine."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "If the start circuit is selected but no cranking occurs at all, the fault is in the electrical supply path to the starter. A defective starter relay is a probable cause: the relay fails to close the main contacts, so no current reaches the starter-generator.",
+      "whyOthersAreWrong": {
+        "B": "A faulty EGT thermocouple affects temperature indication only; it cannot prevent cranking.",
+        "C": "An open ignition exciter would prevent light-up, but the engine would still crank normally.",
+        "D": "A sticking fuel nozzle affects fuel delivery after cranking begins; it cannot stop the starter from turning the engine."
+      }
+    },
+    "id": "PP-330-030",
+    "options": [
+      {
+        "id": "B",
+        "text": "A faulty EGT thermocouple."
+      },
+      {
+        "id": "C",
+        "text": "An open ignition exciter."
+      },
+      {
+        "id": "D",
+        "text": "A sticking fuel nozzle."
+      },
+      {
+        "id": "A",
+        "text": "A defective starter relay."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter troubleshooting",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a turbine engine, the starter-generator circuit is activated but the engine does not crank. A probable cause is:",
+    "tags": [
+      "ignition-starting",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-030",
-  "options": [
-   {
-    "id": "B",
-    "text": "A faulty EGT thermocouple."
-   },
-   {
-    "id": "C",
-    "text": "An open ignition exciter."
-   },
-   {
-    "id": "D",
-    "text": "A sticking fuel nozzle."
-   },
-   {
-    "id": "A",
-    "text": "A defective starter relay."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter troubleshooting",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 32.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "On a turbine engine, the starter-generator circuit is activated but the engine does not crank. A probable cause is:",
-  "tags": [
-   "ignition-starting",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The distributor (like the camshaft in a four-stroke) turns at half crankshaft speed, so each cylinder is fired once per two crankshaft revolutions.",
-   "whyOthersAreWrong": {
-    "A": "Crankshaft speed would fire each plug twice per cycle.",
-    "C": "Twice crankshaft speed belongs to no part of a standard four-stroke ignition drive.",
-    "D": "Camshaft speed IS half crankshaft speed in a four-stroke; 'times two' makes it wrong."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The distributor (like the camshaft in a four-stroke) turns at half crankshaft speed, so each cylinder is fired once per two crankshaft revolutions.",
+      "whyOthersAreWrong": {
+        "A": "Crankshaft speed would fire each plug twice per cycle.",
+        "C": "Twice crankshaft speed belongs to no part of a standard four-stroke ignition drive.",
+        "D": "Camshaft speed IS half crankshaft speed in a four-stroke; 'times two' makes it wrong."
+      }
+    },
+    "id": "PP-330-031",
+    "options": [
+      {
+        "id": "A",
+        "text": "At crankshaft speed."
+      },
+      {
+        "id": "C",
+        "text": "At twice crankshaft speed."
+      },
+      {
+        "id": "B",
+        "text": "At one-half crankshaft speed."
+      },
+      {
+        "id": "D",
+        "text": "At camshaft speed times two."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Ignition - distributor drive speed",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "At what speed does the magneto distributor rotate, relative to the crankshaft?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-031",
-  "options": [
-   {
-    "id": "A",
-    "text": "At crankshaft speed."
-   },
-   {
-    "id": "C",
-    "text": "At twice crankshaft speed."
-   },
-   {
-    "id": "B",
-    "text": "At one-half crankshaft speed."
-   },
-   {
-    "id": "D",
-    "text": "At camshaft speed times two."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Ignition - distributor drive speed",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 4.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "At what speed does the magneto distributor rotate, relative to the crankshaft?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In a low-tension system the magneto delivers low voltage around the engine, and a transformer coil at each plug steps it up to sparking voltage locally.",
-   "whyOthersAreWrong": {
-    "A": "DC-to-AC conversion is the inverter's job in the electrical system, not the ignition transformer's.",
-    "C": "Ignition energy is never used to charge the battery.",
-    "D": "The starter is a separate electric motor; ignition coils play no part in cranking."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In a low-tension system the magneto delivers low voltage around the engine, and a transformer coil at each plug steps it up to sparking voltage locally.",
+      "whyOthersAreWrong": {
+        "A": "DC-to-AC conversion is the inverter's job in the electrical system, not the ignition transformer's.",
+        "C": "Ignition energy is never used to charge the battery.",
+        "D": "The starter is a separate electric motor; ignition coils play no part in cranking."
+      }
+    },
+    "id": "PP-330-032",
+    "options": [
+      {
+        "id": "A",
+        "text": "They convert DC to AC for the aircraft bus and its equipment."
+      },
+      {
+        "id": "B",
+        "text": "They step up the low voltage at each spark plug, so the long high-tension leads of a conventional system are not needed."
+      },
+      {
+        "id": "C",
+        "text": "They reduce the magneto output to charge the battery in flight."
+      },
+      {
+        "id": "D",
+        "text": "They act as the engine starter motor windings during cranking."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Ignition - low-tension system transformers",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of the transformer coils in a low-tension ignition system?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-032",
-  "options": [
-   {
-    "id": "A",
-    "text": "They convert DC to AC for the aircraft bus and its equipment."
-   },
-   {
-    "id": "B",
-    "text": "They step up the low voltage at each spark plug, so the long high-tension leads of a conventional system are not needed."
-   },
-   {
-    "id": "C",
-    "text": "They reduce the magneto output to charge the battery in flight."
-   },
-   {
-    "id": "D",
-    "text": "They act as the engine starter motor windings during cranking."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Ignition - low-tension system transformers",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 24.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the purpose of the transformer coils in a low-tension ignition system?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.1",
-  "tcTopicTitle": "Ignition systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.1",
-    "title": "Ignition systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A timing disk graduated in degrees, read against a fixed pointer, shows crankshaft position precisely for magneto timing.",
-   "whyOthersAreWrong": {
-    "A": "A dial indicator measures linear movement (for example piston position), not degrees of rotation directly.",
-    "C": "A timing light can check running timing on some systems, but the standard bench tool for degrees is the timing disk.",
-    "D": "A compression gauge measures cylinder pressure, not shaft angle."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A timing disk graduated in degrees, read against a fixed pointer, shows crankshaft position precisely for magneto timing.",
+      "whyOthersAreWrong": {
+        "A": "A dial indicator measures linear movement (for example piston position), not degrees of rotation directly.",
+        "C": "A timing light can check running timing on some systems, but the standard bench tool for degrees is the timing disk.",
+        "D": "A compression gauge measures cylinder pressure, not shaft angle."
+      }
+    },
+    "id": "PP-330-033",
+    "options": [
+      {
+        "id": "A",
+        "text": "A dial indicator mounted on a cylinder."
+      },
+      {
+        "id": "B",
+        "text": "A timing disk (degree disk) mounted on the crankshaft or propeller shaft."
+      },
+      {
+        "id": "C",
+        "text": "A strobe light shone on the propeller hub."
+      },
+      {
+        "id": "D",
+        "text": "A compression gauge screwed into a spark plug hole."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Ignition timing - timing disk",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What tool is generally used to measure crankshaft rotation in degrees when timing an engine?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-330-033",
-  "options": [
-   {
-    "id": "A",
-    "text": "A dial indicator mounted on a cylinder."
-   },
-   {
-    "id": "B",
-    "text": "A timing disk (degree disk) mounted on the crankshaft or propeller shaft."
-   },
-   {
-    "id": "C",
-    "text": "A strobe light shone on the propeller hub."
-   },
-   {
-    "id": "D",
-    "text": "A compression gauge screwed into a spark plug hole."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Ignition timing - timing disk",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 39.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "What tool is generally used to measure crankshaft rotation in degrees when timing an engine?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The starter assists until self-sustaining speed; below it the turbine cannot yet accelerate the compressor by itself, and the engine would hang or stall without starter help.",
-   "whyOthersAreWrong": {
-    "A": "Ignition alone does not make the engine self-sustaining; light-off is only the beginning of the start.",
-    "C": "Starter cutout happens well before idle, once the engine is self-sustaining.",
-    "D": "Starters cut out on speed (or torque), not on a fixed timer."
-   }
-  },
-  "id": "PP-330-034",
-  "options": [
-   {
-    "id": "A",
-    "text": "Only until the first igniter fires and combustion is established in the chamber."
-   },
-   {
-    "id": "C",
-    "text": "Until the engine reaches idle RPM and the start valve closes automatically."
-   },
-   {
-    "id": "D",
-    "text": "For a fixed 10 seconds on every start, controlled by a timer in the start panel."
-   },
-   {
-    "id": "B",
-    "text": "Until the engine reaches its self-sustaining speed, where the turbine produces enough power to accelerate the engine on its own."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Starting - self-sustaining speed",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 20.",
-    "topic": "33"
-   }
-  ],
-  "status": "draft",
-  "stem": "During a turbine engine start, until when must the starting system continue to supply torque?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "33.0",
-  "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
-  "tcTopicCode": "33.2",
-  "tcTopicTitle": "Starting systems",
-  "topicPath": [
-   {
-    "code": "33.0",
-    "title": "Reciprocating Engine Ignition and Starting Systems"
-   },
-   {
-    "code": "33.2",
-    "title": "Starting systems"
-   }
-  ],
-  "version": 1
- }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The starter assists until self-sustaining speed; below it the turbine cannot yet accelerate the compressor by itself, and the engine would hang or stall without starter help.",
+      "whyOthersAreWrong": {
+        "A": "Ignition alone does not make the engine self-sustaining; light-off is only the beginning of the start.",
+        "C": "Starter cutout happens well before idle, once the engine is self-sustaining.",
+        "D": "Starters cut out on speed (or torque), not on a fixed timer."
+      }
+    },
+    "id": "PP-330-034",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only until the first igniter fires and combustion is established in the chamber."
+      },
+      {
+        "id": "C",
+        "text": "Until the engine reaches idle RPM and the start valve closes automatically."
+      },
+      {
+        "id": "D",
+        "text": "For a fixed 10 seconds on every start, controlled by a timer in the start panel."
+      },
+      {
+        "id": "B",
+        "text": "Until the engine reaches its self-sustaining speed, where the turbine produces enough power to accelerate the engine on its own."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Starting - self-sustaining speed",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "During a turbine engine start, until when must the starting system continue to supply torque?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  }
 ]

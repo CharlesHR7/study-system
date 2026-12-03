@@ -1,642 +1,632 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-15 — Visual Inspection, General",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-080-001",
-  "stem": "Approximately what percentage of all NDI procedures on aircraft are accomplished by direct visual methods?",
-  "options": [
-   {
-    "id": "B",
-    "text": "About 20 percent"
-   },
-   {
-    "id": "C",
-    "text": "About 50 percent"
-   },
-   {
-    "id": "A",
-    "text": "About 80 percent"
-   },
-   {
-    "id": "D",
-    "text": "About 5 percent"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Visual inspection is the oldest and most common form of NDI for aircraft, and approximately 80 percent of all NDI procedures are accomplished by the direct visual methods. It detects surface discontinuities such as cracks, corrosion, contamination, and adhesive disbonds.",
-   "whyOthersAreWrong": {
-    "B": "20 percent is far too low; visual methods account for the large majority of NDI procedures.",
-    "C": "50 percent understates it; the figure given in the AC is approximately 80 percent.",
-    "D": "5 percent would make visual inspection a minor method, but it is the most common form of NDI."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-15 — Visual Inspection, General"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-080-001",
+    "stem": "Approximately what percentage of all NDI procedures on aircraft are accomplished by direct visual methods?",
+    "options": [
+      {
+        "id": "B",
+        "text": "About 20 percent"
+      },
+      {
+        "id": "C",
+        "text": "About 50 percent"
+      },
+      {
+        "id": "A",
+        "text": "About 80 percent"
+      },
+      {
+        "id": "D",
+        "text": "About 5 percent"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Visual inspection is the oldest and most common form of NDI for aircraft, and approximately 80 percent of all NDI procedures are accomplished by the direct visual methods. It detects surface discontinuities such as cracks, corrosion, contamination, and adhesive disbonds.",
+      "whyOthersAreWrong": {
+        "B": "20 percent is far too low; visual methods account for the large majority of NDI procedures.",
+        "C": "50 percent understates it; the figure given in the AC is approximately 80 percent.",
+        "D": "5 percent would make visual inspection a minor method, but it is the most common form of NDI."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 4, Paragraph 5-40 — Magnetic Particle Inspection, General",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-080-002",
-  "stem": "Magnetic particle inspection can be used only on:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Nonporous nonmetal components"
-   },
-   {
-    "id": "B",
-    "text": "Any electrically conductive material"
-   },
-   {
-    "id": "C",
-    "text": "Aluminum and magnesium alloys"
-   },
-   {
-    "id": "D",
-    "text": "Ferromagnetic materials (iron and steel)"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Magnetic particle inspection works by magnetizing the part and applying fine magnetic particles; a defect at or near the surface distorts the magnetic flux and attracts the particles. This is only possible on ferromagnetic materials — iron and steel.",
-   "whyOthersAreWrong": {
-    "A": "Nonporous nonmetals cannot be magnetized; penetrant inspection is the method used on nonporous metal and nonmetal components.",
-    "B": "Electrical conductivity is the requirement for eddy current inspection, not magnetic particle.",
-    "C": "Aluminum and magnesium are not ferromagnetic, so magnetic particle inspection cannot be used on them."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 4, Paragraph 5-40 — Magnetic Particle Inspection, General"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-080-002",
+    "stem": "Magnetic particle inspection can be used only on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nonporous nonmetal components"
+      },
+      {
+        "id": "B",
+        "text": "Any electrically conductive material"
+      },
+      {
+        "id": "C",
+        "text": "Aluminum and magnesium alloys"
+      },
+      {
+        "id": "D",
+        "text": "Ferromagnetic materials (iron and steel)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Magnetic particle inspection works by magnetizing the part and applying fine magnetic particles; a defect at or near the surface distorts the magnetic flux and attracts the particles. This is only possible on ferromagnetic materials — iron and steel.",
+      "whyOthersAreWrong": {
+        "A": "Nonporous nonmetals cannot be magnetized; penetrant inspection is the method used on nonporous metal and nonmetal components.",
+        "B": "Electrical conductivity is the requirement for eddy current inspection, not magnetic particle.",
+        "C": "Aluminum and magnesium are not ferromagnetic, so magnetic particle inspection cannot be used on them."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 5, Paragraph 5-60 — Penetrant Inspection, General",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-080-003",
-  "stem": "The major limitation of penetrant inspection is that it can detect only:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Discontinuities in ferromagnetic materials"
-   },
-   {
-    "id": "C",
-    "text": "Flaws that are completely internal"
-   },
-   {
-    "id": "B",
-    "text": "Discontinuities that are open to the surface"
-   },
-   {
-    "id": "D",
-    "text": "Flaws with measurable thickness along a radiation beam"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Penetrant works by a liquid entering the surface opening of a discontinuity and later being drawn out by a developer. Because the liquid must enter from the surface, the method can only detect discontinuities that are open to the surface; another method must be used for subsurface defects.",
-   "whyOthersAreWrong": {
-    "A": "Penetrant does not depend on ferromagnetism at all; that dependence belongs to magnetic particle inspection.",
-    "C": "Completely internal flaws cannot be reached by the penetrant, so they cannot be detected by this method.",
-    "D": "Thickness along a radiation beam describes what radiography can detect, not a penetrant capability."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 5, Paragraph 5-60 — Penetrant Inspection, General"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-080-003",
+    "stem": "The major limitation of penetrant inspection is that it can detect only:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinuities in ferromagnetic materials"
+      },
+      {
+        "id": "C",
+        "text": "Flaws that are completely internal"
+      },
+      {
+        "id": "B",
+        "text": "Discontinuities that are open to the surface"
+      },
+      {
+        "id": "D",
+        "text": "Flaws with measurable thickness along a radiation beam"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Penetrant works by a liquid entering the surface opening of a discontinuity and later being drawn out by a developer. Because the liquid must enter from the surface, the method can only detect discontinuities that are open to the surface; another method must be used for subsurface defects.",
+      "whyOthersAreWrong": {
+        "A": "Penetrant does not depend on ferromagnetism at all; that dependence belongs to magnetic particle inspection.",
+        "C": "Completely internal flaws cannot be reached by the penetrant, so they cannot be detected by this method.",
+        "D": "Thickness along a radiation beam describes what radiography can detect, not a penetrant capability."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 8, Paragraph 5-105 — Tap Testing, General",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-080-004",
-  "stem": "Tap testing is a quick method used to detect:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Delamination or debonding in an accessible surface"
-   },
-   {
-    "id": "A",
-    "text": "Subsurface cracks in thick steel forgings"
-   },
-   {
-    "id": "B",
-    "text": "Loss of metal from corrosion on inner surfaces"
-   },
-   {
-    "id": "D",
-    "text": "Changes in alloy and heat-treat condition"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Tap testing is widely used for a quick evaluation of any accessible aircraft surface to detect delamination or debonding. The surface is tapped lightly and the acoustic response is compared with a known good area; a \"flat\" or \"dead\" response is unacceptable.",
-   "whyOthersAreWrong": {
-    "A": "Tap testing is limited to relatively shallow defects in thin skins; it is not a method for cracks in thick forgings.",
-    "B": "Detecting corrosion loss on inner surfaces is an eddy current application.",
-    "D": "Determining alloy and heat-treat condition is an eddy current application, not a tap test function."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 8, Paragraph 5-105 — Tap Testing, General"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-080-004",
+    "stem": "Tap testing is a quick method used to detect:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Delamination or debonding in an accessible surface"
+      },
+      {
+        "id": "A",
+        "text": "Subsurface cracks in thick steel forgings"
+      },
+      {
+        "id": "B",
+        "text": "Loss of metal from corrosion on inner surfaces"
+      },
+      {
+        "id": "D",
+        "text": "Changes in alloy and heat-treat condition"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Tap testing is widely used for a quick evaluation of any accessible aircraft surface to detect delamination or debonding. The surface is tapped lightly and the acoustic response is compared with a known good area; a \"flat\" or \"dead\" response is unacceptable.",
+      "whyOthersAreWrong": {
+        "A": "Tap testing is limited to relatively shallow defects in thin skins; it is not a method for cracks in thick forgings.",
+        "B": "Detecting corrosion loss on inner surfaces is an eddy current application.",
+        "D": "Determining alloy and heat-treat condition is an eddy current application, not a tap test function."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 3, Paragraph 5-25 — Eddy Current Inspection, Principles of Operation",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-080-005",
-  "stem": "During an eddy current inspection, a crack in the test piece is detected because the flaw:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Attracts magnetic particles to the leakage field at the surface"
-   },
-   {
-    "id": "A",
-    "text": "Influences the flow of the eddy currents and changes the impedance of the test coil"
-   },
-   {
-    "id": "C",
-    "text": "Absorbs more radiation than the surrounding material"
-   },
-   {
-    "id": "D",
-    "text": "Reflects the sound wave back to the transducer"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Eddy currents are induced in the test article by an alternating current in the test coil. Flaws, or changes in thickness, influence the flow of the eddy currents and change the impedance of the coil, and the instrument displays these impedance changes as an impedance plane plot or needle deflection.",
-   "whyOthersAreWrong": {
-    "B": "Magnetic particles gathering at a leakage field describes magnetic particle inspection.",
-    "C": "Differential absorption of radiation is the principle of radiography.",
-    "D": "Reflected sound waves are the principle of ultrasonic inspection."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 3, Paragraph 5-25 — Eddy Current Inspection, Principles of Operation"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-080-005",
+    "stem": "During an eddy current inspection, a crack in the test piece is detected because the flaw:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Attracts magnetic particles to the leakage field at the surface"
+      },
+      {
+        "id": "A",
+        "text": "Influences the flow of the eddy currents and changes the impedance of the test coil"
+      },
+      {
+        "id": "C",
+        "text": "Absorbs more radiation than the surrounding material"
+      },
+      {
+        "id": "D",
+        "text": "Reflects the sound wave back to the transducer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Eddy currents are induced in the test article by an alternating current in the test coil. Flaws, or changes in thickness, influence the flow of the eddy currents and change the impedance of the coil, and the instrument displays these impedance changes as an impedance plane plot or needle deflection.",
+      "whyOthersAreWrong": {
+        "B": "Magnetic particles gathering at a leakage field describes magnetic particle inspection.",
+        "C": "Differential absorption of radiation is the principle of radiography.",
+        "D": "Reflected sound waves are the principle of ultrasonic inspection."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 6, Paragraph 5-80 — Comparison With Other NDI Methods",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-080-006",
-  "stem": "Comparing radiography and ultrasonic inspection for internal flaws, which statement is correct?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Ultrasonic is more effective when flaws are not planar, and radiography when flaws are planar"
-   },
-   {
-    "id": "D",
-    "text": "Radiography is more effective when the flaws are not planar, while ultrasonic is more effective when flaws are planar"
-   },
-   {
-    "id": "B",
-    "text": "Neither method can detect flaws located well below the surface"
-   },
-   {
-    "id": "C",
-    "text": "Radiography is limited to ferromagnetic materials, while ultrasonic is not"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Radiography and ultrasonic are the two generally used NDI methods that can detect flaws that are completely internal and well below the surface. Radiography is more effective when the flaws are not planar (volumetric, like voids and inclusions), while ultrasonic is more effective when the flaws are planar.",
-   "whyOthersAreWrong": {
-    "A": "This reverses the comparison: radiography suits non-planar flaws and ultrasonic suits planar flaws.",
-    "B": "Both methods can detect completely internal flaws well below the surface; that is exactly what they are used for.",
-    "C": "Radiography is not limited to ferromagnetic materials; the ferromagnetic limitation belongs to magnetic particle inspection."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 6, Paragraph 5-80 — Comparison With Other NDI Methods"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-080-006",
+    "stem": "Comparing radiography and ultrasonic inspection for internal flaws, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ultrasonic is more effective when flaws are not planar, and radiography when flaws are planar"
+      },
+      {
+        "id": "D",
+        "text": "Radiography is more effective when the flaws are not planar, while ultrasonic is more effective when flaws are planar"
+      },
+      {
+        "id": "B",
+        "text": "Neither method can detect flaws located well below the surface"
+      },
+      {
+        "id": "C",
+        "text": "Radiography is limited to ferromagnetic materials, while ultrasonic is not"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Radiography and ultrasonic are the two generally used NDI methods that can detect flaws that are completely internal and well below the surface. Radiography is more effective when the flaws are not planar (volumetric, like voids and inclusions), while ultrasonic is more effective when the flaws are planar.",
+      "whyOthersAreWrong": {
+        "A": "This reverses the comparison: radiography suits non-planar flaws and ultrasonic suits planar flaws.",
+        "B": "Both methods can detect completely internal flaws well below the surface; that is exactly what they are used for.",
+        "C": "Radiography is not limited to ferromagnetic materials; the ferromagnetic limitation belongs to magnetic particle inspection."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 7, Paragraph 5-91 — Ultrasonic Inspection Techniques",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-080-007",
-  "stem": "In ultrasonic through-transmission inspection, compared with pulse-echo inspection:",
-  "options": [
-   {
-    "id": "A",
-    "text": "One transducer both sends and receives the sound in this method"
-   },
-   {
-    "id": "C",
-    "text": "No couplant is required because the sound travels through the air gap"
-   },
-   {
-    "id": "B",
-    "text": "Two transducers are used — one to generate and one to receive — and the method is less sensitive to small defects than pulse-echo"
-   },
-   {
-    "id": "D",
-    "text": "The method can only be used to measure the thickness of the material"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Through-transmission uses two transducers, one to generate and a second to receive the ultrasound; a defect in the sound path interrupts the transmission. It is less sensitive to small defects than pulse-echo inspection, in which a single transducer both transmits and receives.",
-   "whyOthersAreWrong": {
-    "A": "A single transducer that both transmits and receives describes pulse-echo inspection.",
-    "C": "Ultrasonic energy will not travel through air; a couplant layer is required to couple the transducer to the test piece.",
-    "D": "Ultrasonic inspection is also used for flaw detection in bonded structure and many other applications, not only thickness measurement."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 7, Paragraph 5-91 — Ultrasonic Inspection Techniques"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-080-007",
+    "stem": "In ultrasonic through-transmission inspection, compared with pulse-echo inspection:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One transducer both sends and receives the sound in this method"
+      },
+      {
+        "id": "C",
+        "text": "No couplant is required because the sound travels through the air gap"
+      },
+      {
+        "id": "B",
+        "text": "Two transducers are used — one to generate and one to receive — and the method is less sensitive to small defects than pulse-echo"
+      },
+      {
+        "id": "D",
+        "text": "The method can only be used to measure the thickness of the material"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Through-transmission uses two transducers, one to generate and a second to receive the ultrasound; a defect in the sound path interrupts the transmission. It is less sensitive to small defects than pulse-echo inspection, in which a single transducer both transmits and receives.",
+      "whyOthersAreWrong": {
+        "A": "A single transducer that both transmits and receives describes pulse-echo inspection.",
+        "C": "Ultrasonic energy will not travel through air; a couplant layer is required to couple the transducer to the test piece.",
+        "D": "Ultrasonic inspection is also used for flaw detection in bonded structure and many other applications, not only thickness measurement."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 1, Paragraph 5-3 — NDT Levels",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-080-008",
-  "stem": "Under ATA Specification 105, one route to NDT Level III certification is:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Graduation from a 4-year college or university with a degree in engineering or science, plus 1 year of NDT experience in an assignment comparable to Level II"
-   },
-   {
-    "id": "A",
-    "text": "A vision and color perception examination only"
-   },
-   {
-    "id": "B",
-    "text": "An FAA Airframe and Powerplant certificate with no further examination"
-   },
-   {
-    "id": "D",
-    "text": "Completion of a single specific-task practical exam given by a Level I inspector"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Level III can be reached by graduating from a 4-year college or university with a degree in engineering or science, plus a minimum of 1 year of experience in NDT in an assignment comparable to that of a Level II in the applicable methods. Other routes use 2 years of engineering or science study plus 2 years as Level II, or 4 years of experience as Level II plus an examination.",
-   "whyOthersAreWrong": {
-    "A": "Vision and color perception examinations are part of Level I Special qualification, not a Level III route.",
-    "B": "The A&P certificate with classroom hours and an examination describes the Level I/Level II route, not Level III.",
-    "D": "A specific-task practical exam conducted by a Level II or Level III person belongs to Level I Special qualification, not Level III."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 1, Paragraph 5-3 — NDT Levels"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-080-008",
+    "stem": "Under ATA Specification 105, one route to NDT Level III certification is:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Graduation from a 4-year college or university with a degree in engineering or science, plus 1 year of NDT experience in an assignment comparable to Level II"
+      },
+      {
+        "id": "A",
+        "text": "A vision and color perception examination only"
+      },
+      {
+        "id": "B",
+        "text": "An FAA Airframe and Powerplant certificate with no further examination"
+      },
+      {
+        "id": "D",
+        "text": "Completion of a single specific-task practical exam given by a Level I inspector"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Level III can be reached by graduating from a 4-year college or university with a degree in engineering or science, plus a minimum of 1 year of experience in NDT in an assignment comparable to that of a Level II in the applicable methods. Other routes use 2 years of engineering or science study plus 2 years as Level II, or 4 years of experience as Level II plus an examination.",
+      "whyOthersAreWrong": {
+        "A": "Vision and color perception examinations are part of Level I Special qualification, not a Level III route.",
+        "B": "The A&P certificate with classroom hours and an examination describes the Level I/Level II route, not Level III.",
+        "D": "A specific-task practical exam conducted by a Level II or Level III person belongs to Level I Special qualification, not Level III."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 3, Paragraphs 5-27 and 5-29 — Field Application and Subsurface Eddy Current Inspection",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "ST-080-009",
-  "stem": "A fatigue crack is suspected in a subsurface (second) layer of structure. The surface is painted, and stripping the coating and refinishing would be costly. Which method and setup is best suited to find it?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Penetrant inspection, because it is more sensitive than magnetic particle"
-   },
-   {
-    "id": "D",
-    "text": "Low-frequency eddy current inspection, which can usually be performed without removing surface coatings such as primer, paint, and anodic films"
-   },
-   {
-    "id": "B",
-    "text": "Tap testing with a 2-ounce hammer"
-   },
-   {
-    "id": "C",
-    "text": "Magnetic particle inspection through the paint film"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Eddy current can usually be performed without removing coatings such as primer, paint, and anodic films. For a less accessible surface, such as a subsurface layer of structure, low-frequency eddy current inspection can usually be performed, using a low-frequency spot, ring, or sliding probe and a suitable reference standard.",
-   "whyOthersAreWrong": {
-    "A": "Penetrant can only detect discontinuities open to the surface being tested, and it also requires a clean, coating-free surface; it cannot reach a crack in a second layer.",
-    "B": "Tap testing only finds relatively shallow delamination or debonding in thin skins, not fatigue cracks in a subsurface layer.",
-    "C": "Magnetic particle works only on ferromagnetic materials and should not be performed with coatings in place that could prevent detection of surface defects; it is not the method for a hidden second-layer crack under paint."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 3, Paragraphs 5-27 and 5-29 — Field Application and Subsurface Eddy Current Inspection"
+      }
+    ],
+    "difficulty": 3,
+    "id": "ST-080-009",
+    "stem": "A fatigue crack is suspected in a subsurface (second) layer of structure. The surface is painted, and stripping the coating and refinishing would be costly. Which method and setup is best suited to find it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penetrant inspection, because it is more sensitive than magnetic particle"
+      },
+      {
+        "id": "D",
+        "text": "Low-frequency eddy current inspection, which can usually be performed without removing surface coatings such as primer, paint, and anodic films"
+      },
+      {
+        "id": "B",
+        "text": "Tap testing with a 2-ounce hammer"
+      },
+      {
+        "id": "C",
+        "text": "Magnetic particle inspection through the paint film"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Eddy current can usually be performed without removing coatings such as primer, paint, and anodic films. For a less accessible surface, such as a subsurface layer of structure, low-frequency eddy current inspection can usually be performed, using a low-frequency spot, ring, or sliding probe and a suitable reference standard.",
+      "whyOthersAreWrong": {
+        "A": "Penetrant can only detect discontinuities open to the surface being tested, and it also requires a clean, coating-free surface; it cannot reach a crack in a second layer.",
+        "B": "Tap testing only finds relatively shallow delamination or debonding in thin skins, not fatigue cracks in a subsurface layer.",
+        "C": "Magnetic particle works only on ferromagnetic materials and should not be performed with coatings in place that could prevent detection of surface defects; it is not the method for a hidden second-layer crack under paint."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
   },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "8.0",
-  "tcSectionTitle": "NDT (Standard Practices)",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "NDT (Standard Practices)",
-  "topicPath": [
-   {
-    "code": "8.0",
-    "title": "NDT (Standard Practices)"
-   },
-   {
-    "code": "8.1",
-    "title": "NDT (Standard Practices)"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "8.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 6, Paragraphs 5-79 and 5-81 — Uses of Radiography and Flaws",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "ST-080-010",
-  "stem": "A tight crack is suspected inside a thick section. A single radiograph is taken with the radiation beam perpendicular to the crack plane and shows no indication. What is the correct conclusion?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The part is serviceable, because radiography detects all internal flaws"
-   },
-   {
-    "id": "C",
-    "text": "The film was underexposed, because cracks always appear on radiographs"
-   },
-   {
-    "id": "D",
-    "text": "The crack must be a delamination, because delaminations are the easiest flaw for radiography to detect"
-   },
-   {
-    "id": "A",
-    "text": "No conclusion can be drawn from that exposure: radiography can detect a crack only when it is essentially along the axis of the radiation beam, so the part must be re-oriented (or another method used)"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Radiography detects features that have appreciable thickness in the direction of the radiation beam. Cracks cannot be detected unless they are essentially along the axis of the beam, and tight cracks in thick sections may not be detected at all, even when properly oriented. A blank film with the wrong orientation proves nothing; the exposure must be repeated with correct orientation or another NDI method used.",
-   "whyOthersAreWrong": {
-    "B": "Radiography has real limits: minute discontinuities such as microfissures and unfavorably oriented cracks may not be detected, so a clear film does not by itself prove the part is serviceable.",
-    "C": "The problem is geometry, not exposure: a crack across the beam direction presents almost no thickness change to the radiation.",
-    "D": "Delaminations are nearly impossible to detect with radiography because of their unfavorable orientation, not the easiest flaw to detect."
-   }
-  },
-  "sheetIds": [
-   "C07"
-  ]
- }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "8.0",
+    "tcSectionTitle": "NDT (Standard Practices)",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "NDT (Standard Practices)",
+    "topicPath": [
+      {
+        "code": "8.0",
+        "title": "NDT (Standard Practices)"
+      },
+      {
+        "code": "8.1",
+        "title": "NDT (Standard Practices)"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "8.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 6, Paragraphs 5-79 and 5-81 — Uses of Radiography and Flaws"
+      }
+    ],
+    "difficulty": 3,
+    "id": "ST-080-010",
+    "stem": "A tight crack is suspected inside a thick section. A single radiograph is taken with the radiation beam perpendicular to the crack plane and shows no indication. What is the correct conclusion?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The part is serviceable, because radiography detects all internal flaws"
+      },
+      {
+        "id": "C",
+        "text": "The film was underexposed, because cracks always appear on radiographs"
+      },
+      {
+        "id": "D",
+        "text": "The crack must be a delamination, because delaminations are the easiest flaw for radiography to detect"
+      },
+      {
+        "id": "A",
+        "text": "No conclusion can be drawn from that exposure: radiography can detect a crack only when it is essentially along the axis of the radiation beam, so the part must be re-oriented (or another method used)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Radiography detects features that have appreciable thickness in the direction of the radiation beam. Cracks cannot be detected unless they are essentially along the axis of the beam, and tight cracks in thick sections may not be detected at all, even when properly oriented. A blank film with the wrong orientation proves nothing; the exposure must be repeated with correct orientation or another NDI method used.",
+      "whyOthersAreWrong": {
+        "B": "Radiography has real limits: minute discontinuities such as microfissures and unfavorably oriented cracks may not be detected, so a clear film does not by itself prove the part is serviceable.",
+        "C": "The problem is geometry, not exposure: a crack across the beam direction presents almost no thickness change to the radiation.",
+        "D": "Delaminations are nearly impossible to detect with radiography because of their unfavorable orientation, not the easiest flaw to detect."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
+  }
 ]

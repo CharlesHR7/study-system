@@ -20,6 +20,17 @@ import { useLang } from '@/lib/i18n';
  * aro dourado, extraídas da arte de referência dele — substituem os
  * emblemas de linha SVG, que ele reprovou como amadores. Um
  * medalhão por mundo, no slot de 48px do cartão.
+ *
+ * AD-07 (Missão 4) — PRIMEIRA superfície migrada para os tokens:
+ * nesta família (DoorCard + ChooserDoors) os hex que têm token
+ * --h101-* EXACTO em globals.css passaram a var(--h101-*), com o
+ * mesmo valor computado (substituição mecânica, verificada por
+ * scripts/test-design-tokens.mjs). Ficam de fora, de propósito:
+ * #64748b (×19 — NÃO é o --h101-muted actual, que o AD-06 escureceu
+ * um passo; migrá-lo mudaria a cor), a pílula verde de novidade
+ * (#16a34a/#dcfce7/#166534 — sem token da casa), #c3cedd (borda
+ * tracejada) e #eef4ff (fundo do ícone do Fórum) — sem token
+ * equivalente, ficam registados no registo da Missão 4.
  */
 export function Medallion({
   src,
@@ -42,6 +53,10 @@ export function Medallion({
   );
 }
 
+// AD-03 (Missão 4): a casca é uma COLUNA flex — o bloco de
+// estado/indicadores de cada cartão ancora ao fundo com `mt-auto`
+// (ver ChooserDoors), para o sinal accionável ter sítio fixo em
+// todos os cartões da grelha, tenham eles estado ou não.
 export function DoorShell({
   children,
   muted,
@@ -53,8 +68,8 @@ export function DoorShell({
 }) {
   return (
     <div
-      className={`h-full rounded-[26px] border bg-white p-5 shadow-sm ${
-        dashed ? 'border-dashed border-[#c3cedd]' : 'border-[#d7dee8]'
+      className={`flex h-full flex-col rounded-[var(--h101-radius-door)] border bg-white p-5 shadow-sm ${
+        dashed ? 'border-dashed border-[#c3cedd]' : 'border-[var(--h101-line)]'
       } ${muted ? 'opacity-75' : ''}`}
     >
       {children}
@@ -80,7 +95,7 @@ export function DoorHead({
     <div className="flex items-start justify-between gap-3">
       <div className="flex items-center gap-3">
         {emblem}
-        <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+        <div className="font-display text-lg font-extrabold tracking-tight text-[var(--h101-ink)]">
           {name}
         </div>
       </div>
@@ -88,13 +103,13 @@ export function DoorHead({
         <span
           className={
             badgeClassName ??
-            'rounded-full bg-[#eef1f5] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#64748b]'
+            'rounded-full bg-[var(--h101-bg)] px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-[#64748b]'
           }
         >
           {badge}
         </span>
       ) : plain ? null : (
-        <ChevronRight className="mt-1 h-5 w-5 shrink-0 text-[#94a3b8]" />
+        <ChevronRight className="mt-1 h-5 w-5 shrink-0 text-[var(--h101-faint)]" />
       )}
     </div>
   );
@@ -131,7 +146,7 @@ export function DoorCard({
           emblem={<Medallion src={emblem} alt={name} dimmed />}
           name={name}
           badge={t('hmComingSoon')}
-          badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]"
+          badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]"
         />
         <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{line}</p>
       </DoorShell>
@@ -141,7 +156,7 @@ export function DoorCard({
           emblem={<Medallion src={emblem} alt={name} />}
           name={name}
           badge={status === 'live' ? t('pvLive') : undefined}
-          badgeClassName="rounded-full bg-emerald-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-800"
+          badgeClassName="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800"
           plain={status === 'none'}
         />
         <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{line}</p>
@@ -153,7 +168,7 @@ export function DoorCard({
   }
   if (href) {
     return (
-      <Link href={href} className="block transition hover:-translate-y-0.5">
+      <Link href={href} className="card-link-focus block transition hover:-translate-y-0.5">
         {inner}
       </Link>
     );

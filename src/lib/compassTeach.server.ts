@@ -27,6 +27,7 @@ import path from 'path';
 import { marked } from 'marked';
 
 import { compassSheetMeta } from '@/lib/compassSheetsIndex';
+import { stripInternalMarkers } from '@/lib/compassSheets.server';
 
 export type CompassTeach = {
   id: string;
@@ -232,7 +233,9 @@ export async function loadCompassTeach(
         id: meta.id,
         slug: meta.slug,
         title: meta.title,
-        html: await marked.parse(excerpt, { async: true }),
+        // AV-03: same presentation filter as the sheet reader — internal
+        // [VERIFY] markers never reach the student (source files unchanged).
+        html: await marked.parse(stripInternalMarkers(excerpt), { async: true }),
       };
     }
   } catch {

@@ -50,7 +50,7 @@ function NotificationMailbox() {
       variant="ghost"
       size="sm"
       asChild
-      className="relative text-white/80 hover:text-white hover:bg-white/10"
+      className="relative h-10 text-white/80 hover:text-white hover:bg-white/10"
     >
       <Link href="/app/notifications" aria-label={t('ntTitle')}>
         <Mail className="h-4 w-4" />
@@ -67,17 +67,19 @@ function NotificationMailbox() {
 // Menu dos MUNDOS do Hangar 101 (Charles, 2026-11-29): o Hub One saiu
 // da barra como botão solto e "Meus Planos" foi pra dentro de Minha
 // Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
-// (a ante-sala /app continua sendo a casa/porteiro). Ordem dele: Hub,
-// FAM, AME no ar; FAA One e ANAC One entraram no ar em 30/nov/2026;
-// EASA visível como "em breve", sem entrar (espelha a ante-sala).
+// (a ante-sala /app continua sendo a casa/porteiro). FAA One e ANAC
+// One entraram no ar em 30/nov/2026; EASA visível como "em breve",
+// sem entrar (espelha a ante-sala). AD-11 (Missão 4): a ordem do
+// menu é a ordem canónica do Lobby — licenças primeiro (AME, FAA,
+// ANAC, FAM), Hub depois; uma só ordem nas duas navegações oficiais.
 function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' }) {
   const { t } = useLang();
   const live: { name: string; href: string; active: boolean }[] = [
-    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
-    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
     { name: 'AME One', href: ROUTES.appHub, active: area === 'ame' },
     { name: 'FAA One', href: ROUTES.faa, active: area === 'faa' },
     { name: 'ANAC One', href: ROUTES.anac, active: area === 'anac' },
+    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
+    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
   ];
   const soon = ['EASA One'];
   return (
@@ -86,7 +88,7 @@ function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' |
         <Button
           variant="ghost"
           size="sm"
-          className="text-white/80 hover:text-white hover:bg-white/10"
+          className="h-10 text-white/80 hover:text-white hover:bg-white/10"
           aria-label={t('navWorlds')}
         >
           <LayoutGrid className="h-4 w-4 sm:mr-1" />
@@ -113,7 +115,10 @@ function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' |
         {soon.map((name) => (
           <DropdownMenuItem key={name} disabled>
             {name}
-            <span className="ml-auto pl-4 text-[10px] font-bold uppercase tracking-wide text-[#64748b]">
+            {/* AD-04 (Missão 4): o selo "em breve" do menu usa o
+                MESMO tratamento do padrão único (tracejado, como o
+                ramo `coming` de DoorCard) — sem redesenhar o menu. */}
+            <span className="ml-auto rounded-full border border-dashed border-[#cbd5e1] px-2 py-0.5 text-xs font-semibold uppercase tracking-wider text-[#64748b]">
               {t('fmComingSoon')}
             </span>
           </DropdownMenuItem>
@@ -250,7 +255,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
+              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.ranking} aria-label={t('rkTitle')}>
                 <Trophy className="h-4 w-4" />
@@ -263,7 +268,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
+              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.account}>
                 <User className="h-4 w-4 mr-1" />

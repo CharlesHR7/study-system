@@ -174,9 +174,9 @@ export const ROUTES = {
   // Balloons modules
   balloonsBregs: '/app/balloons/bregs',
 
-  // REGS subpages
-  regsCars: '/app/regs/cars',
-  regsStandards: '/app/regs/standards',
+  // (F14, Missão 4: as constantes regsCars/regsStandards saíram — não
+  // tinham nenhum uso; as páginas /app/regs/cars e /app/regs/standards
+  // são redirects para ROUTES.regs desde o lote 2.)
 
   // FAA One (área própria, irmã do AME One): a home da família FAA e as
   // três provas escritas (cada prova é uma "licença" de um módulo só).

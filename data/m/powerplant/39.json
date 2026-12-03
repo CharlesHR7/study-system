@@ -1,1267 +1,1260 @@
 [
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P02"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A vortex dissipator blows compressor bleed air at the ground in front of the inlet to break up the vortex that can lift debris into the engine.",
-   "whyOthersAreWrong": {
-    "B": "Pressure recovery is the job of the inlet duct design, not of the dissipator jets.",
-    "C": "Ice and particle separation is done by inertial separators, not by bleed-air jets at the inlet lip.",
-    "D": "It has no acoustic function; its purpose is FOD protection."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P02"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A vortex dissipator blows compressor bleed air at the ground in front of the inlet to break up the vortex that can lift debris into the engine.",
+      "whyOthersAreWrong": {
+        "B": "Pressure recovery is the job of the inlet duct design, not of the dissipator jets.",
+        "C": "Ice and particle separation is done by inertial separators, not by bleed-air jets at the inlet lip.",
+        "D": "It has no acoustic function; its purpose is FOD protection."
+      }
+    },
+    "id": "PP-390-001",
+    "options": [
+      {
+        "id": "B",
+        "text": "It increases inlet pressure recovery at high angles of attack."
+      },
+      {
+        "id": "C",
+        "text": "It separates ice crystals from the inlet air before they reach the compressor."
+      },
+      {
+        "id": "A",
+        "text": "It destroys the ground vortex at the inlet with compressor bleed-air jets, reducing FOD ingestion."
+      },
+      {
+        "id": "D",
+        "text": "It silences the compressor by breaking up the inlet airflow."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Inlets - vortex dissipators",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of a vortex dissipator fitted at the inlet of some turbine engines?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.1",
+    "tcTopicTitle": "Inlets and inlet screens",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.1",
+        "title": "Inlets and inlet screens"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-001",
-  "options": [
-   {
-    "id": "B",
-    "text": "It increases inlet pressure recovery at high angles of attack."
-   },
-   {
-    "id": "C",
-    "text": "It separates ice crystals from the inlet air before they reach the compressor."
-   },
-   {
-    "id": "A",
-    "text": "It destroys the ground vortex at the inlet with compressor bleed-air jets, reducing FOD ingestion."
-   },
-   {
-    "id": "D",
-    "text": "It silences the compressor by breaking up the inlet airflow."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Inlets - vortex dissipators",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 44.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the purpose of a vortex dissipator fitted at the inlet of some turbine engines?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.1",
-  "tcTopicTitle": "Inlets and inlet screens",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.1",
-    "title": "Inlets and inlet screens"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P02",
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A divergent (diffuser) duct decelerates the air and converts velocity into pressure, delivering slower, higher-pressure air to the compressor face.",
-   "whyOthersAreWrong": {
-    "A": "Speeding up and dropping pressure describes a convergent duct, the opposite shape.",
-    "C": "The duct is not a cooling device; temperature change is minor and not its purpose.",
-    "D": "Inlet guide vanes manage swirl; the duct shape itself is a diffuser."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P02",
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A divergent (diffuser) duct decelerates the air and converts velocity into pressure, delivering slower, higher-pressure air to the compressor face.",
+      "whyOthersAreWrong": {
+        "A": "Speeding up and dropping pressure describes a convergent duct, the opposite shape.",
+        "C": "The duct is not a cooling device; temperature change is minor and not its purpose.",
+        "D": "Inlet guide vanes manage swirl; the duct shape itself is a diffuser."
+      }
+    },
+    "id": "PP-390-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "It speeds the air up and lowers its pressure."
+      },
+      {
+        "id": "C",
+        "text": "It cools the air by expanding it rapidly."
+      },
+      {
+        "id": "B",
+        "text": "It slows the air down and raises its pressure before the compressor face."
+      },
+      {
+        "id": "D",
+        "text": "It swirls the air to help the first compressor stage grip it."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Inlets - subsonic diffuser ducts",
+        "note": "Standard inlet theory per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "A subsonic inlet duct on a turbine engine is normally divergent in shape. What does this do to the incoming air?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.1",
+    "tcTopicTitle": "Inlets and inlet screens",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.1",
+        "title": "Inlets and inlet screens"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-002",
-  "options": [
-   {
-    "id": "A",
-    "text": "It speeds the air up and lowers its pressure."
-   },
-   {
-    "id": "C",
-    "text": "It cools the air by expanding it rapidly."
-   },
-   {
-    "id": "B",
-    "text": "It slows the air down and raises its pressure before the compressor face."
-   },
-   {
-    "id": "D",
-    "text": "It swirls the air to help the first compressor stage grip it."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Inlets - subsonic diffuser ducts",
-    "note": "Standard inlet theory per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "A subsonic inlet duct on a turbine engine is normally divergent in shape. What does this do to the incoming air?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.1",
-  "tcTopicTitle": "Inlets and inlet screens",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.1",
-    "title": "Inlets and inlet screens"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A screen gives ice a place to form; the build-up chokes the inlet and broken ice can be ingested as FOD.",
-   "whyOthersAreWrong": {
-    "A": "The hazard is airflow restriction and ice ingestion, not engine temperature.",
-    "C": "Screens are structural parts of the installation; RPM does not weaken them.",
-    "D": "Surge can follow from severe blockage, but the direct caution is ice accumulation on the screen."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A screen gives ice a place to form; the build-up chokes the inlet and broken ice can be ingested as FOD.",
+      "whyOthersAreWrong": {
+        "A": "The hazard is airflow restriction and ice ingestion, not engine temperature.",
+        "C": "Screens are structural parts of the installation; RPM does not weaken them.",
+        "D": "Surge can follow from severe blockage, but the direct caution is ice accumulation on the screen."
+      }
+    },
+    "id": "PP-390-003",
+    "options": [
+      {
+        "id": "B",
+        "text": "Ice can build up on the screen itself, restricting airflow and later shedding into the engine."
+      },
+      {
+        "id": "A",
+        "text": "It makes the engine run hotter at takeoff power."
+      },
+      {
+        "id": "C",
+        "text": "It weakens the inlet structure at high RPM."
+      },
+      {
+        "id": "D",
+        "text": "It causes the compressor to surge at idle."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Inlets - screens and ice guards",
+        "note": "Standard inlet icing teaching per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must an inlet screen or ice guard be treated with caution in icing conditions?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.1",
+    "tcTopicTitle": "Inlets and inlet screens",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.1",
+        "title": "Inlets and inlet screens"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-003",
-  "options": [
-   {
-    "id": "B",
-    "text": "Ice can build up on the screen itself, restricting airflow and later shedding into the engine."
-   },
-   {
-    "id": "A",
-    "text": "It makes the engine run hotter at takeoff power."
-   },
-   {
-    "id": "C",
-    "text": "It weakens the inlet structure at high RPM."
-   },
-   {
-    "id": "D",
-    "text": "It causes the compressor to surge at idle."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Inlets - screens and ice guards",
-    "note": "Standard inlet icing teaching per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why must an inlet screen or ice guard be treated with caution in icing conditions?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.1",
-  "tcTopicTitle": "Inlets and inlet screens",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.1",
-    "title": "Inlets and inlet screens"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Inertial separation exploits particle momentum: the air turns into the engine, the heavier sand and dust cannot make the turn and are ejected by scavenge air.",
-   "whyOthersAreWrong": {
-    "A": "There is no paper filter element in an inertial separator; separation is aerodynamic.",
-    "C": "The separator does not heat or burn anything.",
-    "D": "Compressor washing is a separate maintenance procedure, not the separator's function."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Inertial separation exploits particle momentum: the air turns into the engine, the heavier sand and dust cannot make the turn and are ejected by scavenge air.",
+      "whyOthersAreWrong": {
+        "A": "There is no paper filter element in an inertial separator; separation is aerodynamic.",
+        "C": "The separator does not heat or burn anything.",
+        "D": "Compressor washing is a separate maintenance procedure, not the separator's function."
+      }
+    },
+    "id": "PP-390-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It filters all dust out of the air with a paper element in the inlet."
+      },
+      {
+        "id": "C",
+        "text": "It heats the air so particles burn before reaching the compressor face."
+      },
+      {
+        "id": "D",
+        "text": "It washes the compressor with water at each start to clean it."
+      },
+      {
+        "id": "B",
+        "text": "It uses a sharp turn in the airflow so heavier particles continue straight and are scavenged overboard, while clean air turns into the engine."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "What does an inertial particle separator in a turboshaft inlet do?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.1",
+    "tcTopicTitle": "Inlets and inlet screens",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.1",
+        "title": "Inlets and inlet screens"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-004",
-  "options": [
-   {
-    "id": "A",
-    "text": "It filters all dust out of the air with a paper element in the inlet."
-   },
-   {
-    "id": "C",
-    "text": "It heats the air so particles burn before reaching the compressor face."
-   },
-   {
-    "id": "D",
-    "text": "It washes the compressor with water at each start to clean it."
-   },
-   {
-    "id": "B",
-    "text": "It uses a sharp turn in the airflow so heavier particles continue straight and are scavenged overboard, while clean air turns into the engine."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "What does an inertial particle separator in a turboshaft inlet do?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.1",
-  "tcTopicTitle": "Inlets and inlet screens",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.1",
-    "title": "Inlets and inlet screens"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P02",
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A convergent duct accelerates the flow: velocity and kinetic energy increase while pressure falls, which is how the exhaust nozzle produces thrust.",
-   "whyOthersAreWrong": {
-    "A": "Pressure rise with velocity drop describes a divergent duct (diffuser).",
-    "C": "The gas expands and cools slightly; it is not compressed.",
-    "D": "Mass flow is set by the engine; the nozzle shapes velocity, it does not reduce mass flow in normal operation."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P02",
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A convergent duct accelerates the flow: velocity and kinetic energy increase while pressure falls, which is how the exhaust nozzle produces thrust.",
+      "whyOthersAreWrong": {
+        "A": "Pressure rise with velocity drop describes a divergent duct (diffuser).",
+        "C": "The gas expands and cools slightly; it is not compressed.",
+        "D": "Mass flow is set by the engine; the nozzle shapes velocity, it does not reduce mass flow in normal operation."
+      }
+    },
+    "id": "PP-390-005",
+    "options": [
+      {
+        "id": "B",
+        "text": "Its kinetic energy (velocity) increases as it is accelerated toward the exit."
+      },
+      {
+        "id": "A",
+        "text": "Its pressure increases and its velocity decreases."
+      },
+      {
+        "id": "C",
+        "text": "Its temperature rises because the gas is compressed."
+      },
+      {
+        "id": "D",
+        "text": "Its mass flow decreases because the duct restricts it."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Exhaust - convergent nozzle flow",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a convergent exhaust duct, what happens to the exhaust gas?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-005",
-  "options": [
-   {
-    "id": "B",
-    "text": "Its kinetic energy (velocity) increases as it is accelerated toward the exit."
-   },
-   {
-    "id": "A",
-    "text": "Its pressure increases and its velocity decreases."
-   },
-   {
-    "id": "C",
-    "text": "Its temperature rises because the gas is compressed."
-   },
-   {
-    "id": "D",
-    "text": "Its mass flow decreases because the duct restricts it."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Exhaust - convergent nozzle flow",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 7.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "In a convergent exhaust duct, what happens to the exhaust gas?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P02",
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The cone, with the outer duct, forms a divergent passage that slows the gas leaving the turbine and straightens the flow before the nozzle.",
-   "whyOthersAreWrong": {
-    "A": "Acceleration to high velocity happens at the convergent nozzle, not at the cone passage.",
-    "C": "Mixing of bypass and core flows is done by a mixer in turbofan engines, not by the tail cone.",
-    "D": "The cone does carry structure, but its aerodynamic job is diffusion and flow straightening."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P02",
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The cone, with the outer duct, forms a divergent passage that slows the gas leaving the turbine and straightens the flow before the nozzle.",
+      "whyOthersAreWrong": {
+        "A": "Acceleration to high velocity happens at the convergent nozzle, not at the cone passage.",
+        "C": "Mixing of bypass and core flows is done by a mixer in turbofan engines, not by the tail cone.",
+        "D": "The cone does carry structure, but its aerodynamic job is diffusion and flow straightening."
+      }
+    },
+    "id": "PP-390-006",
+    "options": [
+      {
+        "id": "B",
+        "text": "It acts as a diffuser, decreasing gas velocity and increasing pressure so the flow leaves in an orderly stream."
+      },
+      {
+        "id": "A",
+        "text": "It accelerates the gas to supersonic speed."
+      },
+      {
+        "id": "C",
+        "text": "It mixes bypass air with the exhaust gas."
+      },
+      {
+        "id": "D",
+        "text": "It supports the exhaust nozzle against gas pressure loads only."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Exhaust - exhaust cone function",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the function of the exhaust cone (tail cone) behind the turbine?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-006",
-  "options": [
-   {
-    "id": "B",
-    "text": "It acts as a diffuser, decreasing gas velocity and increasing pressure so the flow leaves in an orderly stream."
-   },
-   {
-    "id": "A",
-    "text": "It accelerates the gas to supersonic speed."
-   },
-   {
-    "id": "C",
-    "text": "It mixes bypass air with the exhaust gas."
-   },
-   {
-    "id": "D",
-    "text": "It supports the exhaust nozzle against gas pressure loads only."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Exhaust - exhaust cone function",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 38.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the function of the exhaust cone (tail cone) behind the turbine?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The high-velocity exhaust stream in the augmentor entrains cooling air, increasing airflow over the engine and lowering back pressure.",
-   "whyOthersAreWrong": {
-    "B": "Noise reduction is the muffler's job; augmentors are about cooling airflow and back pressure.",
-    "C": "No fuel is added to the exhaust in an augmentor installation.",
-    "D": "Cabin heat comes from a heat exchanger (shroud) around the exhaust, not from the augmentor tube itself."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The high-velocity exhaust stream in the augmentor entrains cooling air, increasing airflow over the engine and lowering back pressure.",
+      "whyOthersAreWrong": {
+        "B": "Noise reduction is the muffler's job; augmentors are about cooling airflow and back pressure.",
+        "C": "No fuel is added to the exhaust in an augmentor installation.",
+        "D": "Cabin heat comes from a heat exchanger (shroud) around the exhaust, not from the augmentor tube itself."
+      }
+    },
+    "id": "PP-390-007",
+    "options": [
+      {
+        "id": "B",
+        "text": "They muffle the exhaust so the aircraft meets noise rules at airports."
+      },
+      {
+        "id": "A",
+        "text": "They use the velocity of the exhaust gases to pump cooling air through the cowling and reduce exhaust back pressure."
+      },
+      {
+        "id": "C",
+        "text": "They inject extra fuel into the exhaust to raise thrust slightly."
+      },
+      {
+        "id": "D",
+        "text": "They heat the cabin air directly with exhaust gas from the engine."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Exhaust - augmentor tubes",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of exhaust augmentor tubes on a reciprocating engine installation?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-007",
-  "options": [
-   {
-    "id": "B",
-    "text": "They muffle the exhaust so the aircraft meets noise rules at airports."
-   },
-   {
-    "id": "A",
-    "text": "They use the velocity of the exhaust gases to pump cooling air through the cowling and reduce exhaust back pressure."
-   },
-   {
-    "id": "C",
-    "text": "They inject extra fuel into the exhaust to raise thrust slightly."
-   },
-   {
-    "id": "D",
-    "text": "They heat the cabin air directly with exhaust gas from the engine."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Exhaust - augmentor tubes",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 17 and 25 (merged).",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the purpose of exhaust augmentor tubes on a reciprocating engine installation?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Exhaust parts are judged against the manufacturer's limits: some cracks are acceptable within limits, and parts are rejected when cracks exceed them.",
-   "whyOthersAreWrong": {
-    "A": "The manufacturer's data, not a blanket rule, decides; minor cracks within limits may be acceptable.",
-    "C": "Flange width is not the criterion; the published crack limits are.",
-    "D": "Exhaust cracks can grow, leak hot gas and cause fire or carbon monoxide hazards; they always matter."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Exhaust parts are judged against the manufacturer's limits: some cracks are acceptable within limits, and parts are rejected when cracks exceed them.",
+      "whyOthersAreWrong": {
+        "A": "The manufacturer's data, not a blanket rule, decides; minor cracks within limits may be acceptable.",
+        "C": "Flange width is not the criterion; the published crack limits are.",
+        "D": "Exhaust cracks can grow, leak hot gas and cause fire or carbon monoxide hazards; they always matter."
+      }
+    },
+    "id": "PP-390-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any crack, however small, always means rejection."
+      },
+      {
+        "id": "C",
+        "text": "Only when the crack is longer than the flange is wide."
+      },
+      {
+        "id": "B",
+        "text": "Only when the crack is beyond the manufacturer's published limits; cracks within limits are not automatic cause for rejection."
+      },
+      {
+        "id": "D",
+        "text": "Cracks never matter in the exhaust section because temperatures relieve the stress."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "During an exhaust system inspection you find a crack in the exhaust section. When must the part be rejected?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-008",
-  "options": [
-   {
-    "id": "A",
-    "text": "Any crack, however small, always means rejection."
-   },
-   {
-    "id": "C",
-    "text": "Only when the crack is longer than the flange is wide."
-   },
-   {
-    "id": "B",
-    "text": "Only when the crack is beyond the manufacturer's published limits; cracks within limits are not automatic cause for rejection."
-   },
-   {
-    "id": "D",
-    "text": "Cracks never matter in the exhaust section because temperatures relieve the stress."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "During an exhaust system inspection you find a crack in the exhaust section. When must the part be rejected?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Cabin heat air passes over the hot exhaust inside the shroud; a crack lets exhaust gas, including odourless carbon monoxide, into the cabin.",
-   "whyOthersAreWrong": {
-    "B": "Overheating the cabin is a comfort issue, not the safety hazard of a cracked exchanger.",
-    "C": "A small leak's effect on power is negligible compared with the CO hazard.",
-    "D": "Carburetor icing is an induction-system phenomenon, unrelated to the heat exchanger."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Cabin heat air passes over the hot exhaust inside the shroud; a crack lets exhaust gas, including odourless carbon monoxide, into the cabin.",
+      "whyOthersAreWrong": {
+        "B": "Overheating the cabin is a comfort issue, not the safety hazard of a cracked exchanger.",
+        "C": "A small leak's effect on power is negligible compared with the CO hazard.",
+        "D": "Carburetor icing is an induction-system phenomenon, unrelated to the heat exchanger."
+      }
+    },
+    "id": "PP-390-009",
+    "options": [
+      {
+        "id": "B",
+        "text": "It can make the cabin too hot on the ground."
+      },
+      {
+        "id": "C",
+        "text": "It reduces engine power by leaking exhaust pressure."
+      },
+      {
+        "id": "D",
+        "text": "It causes the carburetor to ice up in summer."
+      },
+      {
+        "id": "A",
+        "text": "It can let carbon monoxide from the exhaust enter the cabin air."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "AC 43.13-1B",
+        "locator": "Exhaust heat exchangers - carbon monoxide hazard",
+        "note": "Standard exhaust inspection teaching per AC 43.13-1B.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is a leaking exhaust heat exchanger (muffler shroud) used for cabin heat especially dangerous?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-009",
-  "options": [
-   {
-    "id": "B",
-    "text": "It can make the cabin too hot on the ground."
-   },
-   {
-    "id": "C",
-    "text": "It reduces engine power by leaking exhaust pressure."
-   },
-   {
-    "id": "D",
-    "text": "It causes the carburetor to ice up in summer."
-   },
-   {
-    "id": "A",
-    "text": "It can let carbon monoxide from the exhaust enter the cabin air."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "AC 43.13-1B",
-    "locator": "Exhaust heat exchangers - carbon monoxide hazard",
-    "note": "Standard exhaust inspection teaching per AC 43.13-1B.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why is a leaking exhaust heat exchanger (muffler shroud) used for cabin heat especially dangerous?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P02",
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The exhaust system gathers the turbine discharge and ejects it rearward as a high-velocity jet, while keeping back pressure low so engine performance is not penalised.",
-   "whyOthersAreWrong": {
-    "B": "The gases leave still very hot; cooling to ambient is neither possible nor intended.",
-    "C": "Bypass air comes from the fan, not from the exhaust gas.",
-    "D": "The duct stores nothing; flow is continuous."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P02",
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The exhaust system gathers the turbine discharge and ejects it rearward as a high-velocity jet, while keeping back pressure low so engine performance is not penalised.",
+      "whyOthersAreWrong": {
+        "B": "The gases leave still very hot; cooling to ambient is neither possible nor intended.",
+        "C": "Bypass air comes from the fan, not from the exhaust gas.",
+        "D": "The duct stores nothing; flow is continuous."
+      }
+    },
+    "id": "PP-390-010",
+    "options": [
+      {
+        "id": "B",
+        "text": "To cool the gases to ambient temperature before release."
+      },
+      {
+        "id": "A",
+        "text": "To collect the gases and discharge them rearward at high velocity with minimum back pressure on the engine."
+      },
+      {
+        "id": "C",
+        "text": "To convert the exhaust gas into bypass air."
+      },
+      {
+        "id": "D",
+        "text": "To store exhaust gas during throttle transients."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Exhaust - system function",
+        "note": "Standard exhaust theory per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the basic job of the turbine engine exhaust duct and nozzle?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-010",
-  "options": [
-   {
-    "id": "B",
-    "text": "To cool the gases to ambient temperature before release."
-   },
-   {
-    "id": "A",
-    "text": "To collect the gases and discharge them rearward at high velocity with minimum back pressure on the engine."
-   },
-   {
-    "id": "C",
-    "text": "To convert the exhaust gas into bypass air."
-   },
-   {
-    "id": "D",
-    "text": "To store exhaust gas during throttle transients."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Exhaust - system function",
-    "note": "Standard exhaust theory per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the basic job of the turbine engine exhaust duct and nozzle?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Clamshell doors are a mechanical blockage reverser: they swing into the exhaust stream, block it, and turn it outward and forward.",
-   "whyOthersAreWrong": {
-    "A": "Cascade/blocker-door diversion of fan air is the aerodynamic blockage (target/cascade) type, not the clamshell.",
-    "C": "The fan never reverses rotation.",
-    "D": "The nozzle does not feather; doors physically block the duct."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Clamshell doors are a mechanical blockage reverser: they swing into the exhaust stream, block it, and turn it outward and forward.",
+      "whyOthersAreWrong": {
+        "A": "Cascade/blocker-door diversion of fan air is the aerodynamic blockage (target/cascade) type, not the clamshell.",
+        "C": "The fan never reverses rotation.",
+        "D": "The nozzle does not feather; doors physically block the duct."
+      }
+    },
+    "id": "PP-390-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aerodynamic blockage: blocker doors divert fan air through cascade vanes."
+      },
+      {
+        "id": "C",
+        "text": "It reverses the rotation of the fan."
+      },
+      {
+        "id": "D",
+        "text": "It feathers the exhaust nozzle to a negative angle."
+      },
+      {
+        "id": "B",
+        "text": "Mechanical blockage: hinged clamshell doors close off the exhaust duct and deflect the gas forward."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Thrust reversers - clamshell (mechanical blockage)",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "A clamshell-type thrust reverser works by which principle?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.3",
+    "tcTopicTitle": "Thrust reversers",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.3",
+        "title": "Thrust reversers"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-011",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aerodynamic blockage: blocker doors divert fan air through cascade vanes."
-   },
-   {
-    "id": "C",
-    "text": "It reverses the rotation of the fan."
-   },
-   {
-    "id": "D",
-    "text": "It feathers the exhaust nozzle to a negative angle."
-   },
-   {
-    "id": "B",
-    "text": "Mechanical blockage: hinged clamshell doors close off the exhaust duct and deflect the gas forward."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Thrust reversers - clamshell (mechanical blockage)",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 40 and 56 (merged).",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "A clamshell-type thrust reverser works by which principle?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.3",
-  "tcTopicTitle": "Thrust reversers",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.3",
-    "title": "Thrust reversers"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In the cascade reverser the fan stream is blocked and redirected through cascade vanes, which aim it forward to create reverse thrust.",
-   "whyOthersAreWrong": {
-    "A": "That describes the clamshell mechanical blockage reverser acting on the exhaust.",
-    "C": "Fan blades do not change pitch on turbofan reversers; propellers use reverse pitch, a different system.",
-    "D": "Wing spoilers help on the ground roll but they are not the thrust reverser."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In the cascade reverser the fan stream is blocked and redirected through cascade vanes, which aim it forward to create reverse thrust.",
+      "whyOthersAreWrong": {
+        "A": "That describes the clamshell mechanical blockage reverser acting on the exhaust.",
+        "C": "Fan blades do not change pitch on turbofan reversers; propellers use reverse pitch, a different system.",
+        "D": "Wing spoilers help on the ground roll but they are not the thrust reverser."
+      }
+    },
+    "id": "PP-390-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clamshell doors block the core exhaust and turn it forward."
+      },
+      {
+        "id": "B",
+        "text": "Blocker doors shut off the fan duct while cascade vanes turn the fan air outward and forward."
+      },
+      {
+        "id": "C",
+        "text": "The fan blades change to a reverse pitch angle."
+      },
+      {
+        "id": "D",
+        "text": "Spoilers on the wing kill lift so the brakes work harder."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Thrust reversers - cascade type",
+        "note": "Standard reverser theory per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does a cascade (aerodynamic blockage) thrust reverser produce reverse thrust on a turbofan?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.3",
+    "tcTopicTitle": "Thrust reversers",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.3",
+        "title": "Thrust reversers"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-012",
-  "options": [
-   {
-    "id": "A",
-    "text": "Clamshell doors block the core exhaust and turn it forward."
-   },
-   {
-    "id": "B",
-    "text": "Blocker doors shut off the fan duct while cascade vanes turn the fan air outward and forward."
-   },
-   {
-    "id": "C",
-    "text": "The fan blades change to a reverse pitch angle."
-   },
-   {
-    "id": "D",
-    "text": "Spoilers on the wing kill lift so the brakes work harder."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Thrust reversers - cascade type",
-    "note": "Standard reverser theory per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "How does a cascade (aerodynamic blockage) thrust reverser produce reverse thrust on a turbofan?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.3",
-  "tcTopicTitle": "Thrust reversers",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.3",
-    "title": "Thrust reversers"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In-flight deployment is a catastrophic hazard, so reversers are interlocked with ground sensing and throttle position and are mechanically locked when stowed.",
-   "whyOthersAreWrong": {
-    "A": "Brake temperature is unrelated to reverser interlocks.",
-    "C": "The doors can be forced by airflow and actuators; that is exactly why locks are needed.",
-    "D": "Reversers are used after touchdown at high speed; the 60-knot idea refers to reducing reverse to idle to avoid FOD and compressor stalls, not to certification of the interlock."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In-flight deployment is a catastrophic hazard, so reversers are interlocked with ground sensing and throttle position and are mechanically locked when stowed.",
+      "whyOthersAreWrong": {
+        "A": "Brake temperature is unrelated to reverser interlocks.",
+        "C": "The doors can be forced by airflow and actuators; that is exactly why locks are needed.",
+        "D": "Reversers are used after touchdown at high speed; the 60-knot idea refers to reducing reverse to idle to avoid FOD and compressor stalls, not to certification of the interlock."
+      }
+    },
+    "id": "PP-390-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because reverse thrust overheats the brakes if used in flight or on the ground at high speed."
+      },
+      {
+        "id": "C",
+        "text": "Because the reverser doors cannot physically open against flight airflow at any speed or altitude."
+      },
+      {
+        "id": "D",
+        "text": "Because reverse thrust is only certified for use above 60 knots on the runway after touchdown."
+      },
+      {
+        "id": "B",
+        "text": "Because an uncommanded deployment in flight would cause a severe loss of thrust and control problems, so the system is locked out unless weight is on the wheels and throttles are at idle."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Thrust reversers - safety interlocks",
+        "note": "Standard reverser safety teaching per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why are thrust reversers protected by interlocks and stow locks, and normally usable only on the ground?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.3",
+    "tcTopicTitle": "Thrust reversers",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.3",
+        "title": "Thrust reversers"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-013",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because reverse thrust overheats the brakes if used in flight or on the ground at high speed."
-   },
-   {
-    "id": "C",
-    "text": "Because the reverser doors cannot physically open against flight airflow at any speed or altitude."
-   },
-   {
-    "id": "D",
-    "text": "Because reverse thrust is only certified for use above 60 knots on the runway after touchdown."
-   },
-   {
-    "id": "B",
-    "text": "Because an uncommanded deployment in flight would cause a severe loss of thrust and control problems, so the system is locked out unless weight is on the wheels and throttles are at idle."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Thrust reversers - safety interlocks",
-    "note": "Standard reverser safety teaching per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "Why are thrust reversers protected by interlocks and stow locks, and normally usable only on the ground?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.3",
-  "tcTopicTitle": "Thrust reversers",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.3",
-    "title": "Thrust reversers"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P02"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Engine anti-icing for the IGVs uses hot air bled from the compressor, passed through the hollow vanes to keep them above freezing.",
-   "whyOthersAreWrong": {
-    "A": "Oil is not used as an anti-icing medium on the vanes.",
-    "C": "Some spinners and small parts use electric heat, but IGV anti-icing is a bleed-air system.",
-    "D": "No such coating is the standard means of IGV ice protection."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P02"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Engine anti-icing for the IGVs uses hot air bled from the compressor, passed through the hollow vanes to keep them above freezing.",
+      "whyOthersAreWrong": {
+        "A": "Oil is not used as an anti-icing medium on the vanes.",
+        "C": "Some spinners and small parts use electric heat, but IGV anti-icing is a bleed-air system.",
+        "D": "No such coating is the standard means of IGV ice protection."
+      }
+    },
+    "id": "PP-390-014",
+    "options": [
+      {
+        "id": "B",
+        "text": "Hot compressor bleed air is ducted through the hollow vanes."
+      },
+      {
+        "id": "A",
+        "text": "Hot oil is sprayed on the vanes before start."
+      },
+      {
+        "id": "C",
+        "text": "Electrical heating elements are bonded to each vane."
+      },
+      {
+        "id": "D",
+        "text": "The vanes are coated with Teflon so ice cannot stick."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Anti-ice - inlet guide vanes",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the inlet guide vanes (IGVs) of a turbine engine protected against icing?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.4",
+    "tcTopicTitle": "Anti-ice systems",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.4",
+        "title": "Anti-ice systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-014",
-  "options": [
-   {
-    "id": "B",
-    "text": "Hot compressor bleed air is ducted through the hollow vanes."
-   },
-   {
-    "id": "A",
-    "text": "Hot oil is sprayed on the vanes before start."
-   },
-   {
-    "id": "C",
-    "text": "Electrical heating elements are bonded to each vane."
-   },
-   {
-    "id": "D",
-    "text": "The vanes are coated with Teflon so ice cannot stick."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Anti-ice - inlet guide vanes",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 19 and 30 (merged).",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "How are the inlet guide vanes (IGVs) of a turbine engine protected against icing?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.4",
-  "tcTopicTitle": "Anti-ice systems",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.4",
-    "title": "Anti-ice systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Bleed air is fed into the hollow inlet lip and distributed by a piccolo tube with small holes, heating the surface before the spent air is dumped overboard.",
-   "whyOthersAreWrong": {
-    "B": "Raw exhaust gas is far too hot and dirty to route into the cowl lip.",
-    "C": "Pneumatic boots are a wing and tail de-ice method, not used on engine inlets.",
-    "D": "There is no rubbing contact between fan blades and the lip."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Bleed air is fed into the hollow inlet lip and distributed by a piccolo tube with small holes, heating the surface before the spent air is dumped overboard.",
+      "whyOthersAreWrong": {
+        "B": "Raw exhaust gas is far too hot and dirty to route into the cowl lip.",
+        "C": "Pneumatic boots are a wing and tail de-ice method, not used on engine inlets.",
+        "D": "There is no rubbing contact between fan blades and the lip."
+      }
+    },
+    "id": "PP-390-015",
+    "options": [
+      {
+        "id": "B",
+        "text": "By exhaust gas piped directly into the lip from the tailpipe."
+      },
+      {
+        "id": "C",
+        "text": "By a rubber boot that inflates to crack the ice off the lip."
+      },
+      {
+        "id": "D",
+        "text": "By the heat of the fan blades rubbing the lip as they turn."
+      },
+      {
+        "id": "A",
+        "text": "By hot compressor bleed air circulated inside the lip, often through a piccolo tube, and exhausted overboard."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Anti-ice - inlet lip",
+        "note": "Standard anti-ice teaching per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is the engine inlet lip (cowl leading edge) usually anti-iced on a turbine engine?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.4",
+    "tcTopicTitle": "Anti-ice systems",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.4",
+        "title": "Anti-ice systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-015",
-  "options": [
-   {
-    "id": "B",
-    "text": "By exhaust gas piped directly into the lip from the tailpipe."
-   },
-   {
-    "id": "C",
-    "text": "By a rubber boot that inflates to crack the ice off the lip."
-   },
-   {
-    "id": "D",
-    "text": "By the heat of the fan blades rubbing the lip as they turn."
-   },
-   {
-    "id": "A",
-    "text": "By hot compressor bleed air circulated inside the lip, often through a piccolo tube, and exhausted overboard."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Anti-ice - inlet lip",
-    "note": "Standard anti-ice teaching per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "How is the engine inlet lip (cowl leading edge) usually anti-iced on a turbine engine?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.4",
-  "tcTopicTitle": "Anti-ice systems",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.4",
-    "title": "Anti-ice systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Inlet ice chokes the airflow and, when it breaks off, the chunks are ingested: blade damage, surge/stall and even flameout can follow.",
-   "whyOthersAreWrong": {
-    "A": "Ice ingestion is a recognised cause of compressor damage and power loss.",
-    "C": "Ice roughens and blocks the inlet; it never improves performance.",
-    "D": "The danger is to the whole engine, not just to a valve."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Inlet ice chokes the airflow and, when it breaks off, the chunks are ingested: blade damage, surge/stall and even flameout can follow.",
+      "whyOthersAreWrong": {
+        "A": "Ice ingestion is a recognised cause of compressor damage and power loss.",
+        "C": "Ice roughens and blocks the inlet; it never improves performance.",
+        "D": "The danger is to the whole engine, not just to a valve."
+      }
+    },
+    "id": "PP-390-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing serious; the compressor chops the ice harmlessly."
+      },
+      {
+        "id": "C",
+        "text": "The engine produces more thrust because the inlet is smoother."
+      },
+      {
+        "id": "B",
+        "text": "Airflow is restricted, and shed ice can cause FOD, compressor damage, stall or flameout."
+      },
+      {
+        "id": "D",
+        "text": "Only the anti-ice valve can be damaged."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Anti-ice - effects of inlet icing",
+        "note": "Standard anti-ice teaching per FAA powerplant handbook.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "What can happen if ice is allowed to build up on a turbine engine inlet and then sheds?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.4",
+    "tcTopicTitle": "Anti-ice systems",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.4",
+        "title": "Anti-ice systems"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-016",
-  "options": [
-   {
-    "id": "A",
-    "text": "Nothing serious; the compressor chops the ice harmlessly."
-   },
-   {
-    "id": "C",
-    "text": "The engine produces more thrust because the inlet is smoother."
-   },
-   {
-    "id": "B",
-    "text": "Airflow is restricted, and shed ice can cause FOD, compressor damage, stall or flameout."
-   },
-   {
-    "id": "D",
-    "text": "Only the anti-ice valve can be damaged."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Anti-ice - effects of inlet icing",
-    "note": "Standard anti-ice teaching per FAA powerplant handbook.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "What can happen if ice is allowed to build up on a turbine engine inlet and then sheds?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.4",
-  "tcTopicTitle": "Anti-ice systems",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.4",
-    "title": "Anti-ice systems"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 3,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Augmentors pump cooling air using exhaust velocity; on the ground there is little natural airflow, so a blocked or damaged augmentor shows up first as ground overheating, while flight airflow masks it.",
-   "whyOthersAreWrong": {
-    "B": "A rich idle mixture does not explain overheating that disappears in flight.",
-    "C": "An oversized oil cooler would cool better, not worse, on the ground.",
-    "D": "Ground cooling is the weak case for air-cooled engines; the report is consistent with augmentor trouble."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Augmentors pump cooling air using exhaust velocity; on the ground there is little natural airflow, so a blocked or damaged augmentor shows up first as ground overheating, while flight airflow masks it.",
+      "whyOthersAreWrong": {
+        "B": "A rich idle mixture does not explain overheating that disappears in flight.",
+        "C": "An oversized oil cooler would cool better, not worse, on the ground.",
+        "D": "Ground cooling is the weak case for air-cooled engines; the report is consistent with augmentor trouble."
+      }
+    },
+    "id": "PP-390-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "The augmentors are blocked or damaged, so exhaust-driven cooling airflow is lost at low airspeed, when the aircraft depends on it most."
+      },
+      {
+        "id": "B",
+        "text": "The carburetor mixture is too rich at idle."
+      },
+      {
+        "id": "C",
+        "text": "The oil cooler is oversized for ground operation."
+      },
+      {
+        "id": "D",
+        "text": "The propeller slipstream always cools better on the ground, so the report must be wrong."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Exhaust - augmentor troubleshooting",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "An engine with exhaust augmentors is reported to overheat on the ground in calm conditions, but cools normally in flight. What is the most likely explanation?",
+    "tags": [
+      "others-cards",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-017",
-  "options": [
-   {
-    "id": "A",
-    "text": "The augmentors are blocked or damaged, so exhaust-driven cooling airflow is lost at low airspeed, when the aircraft depends on it most."
-   },
-   {
-    "id": "B",
-    "text": "The carburetor mixture is too rich at idle."
-   },
-   {
-    "id": "C",
-    "text": "The oil cooler is oversized for ground operation."
-   },
-   {
-    "id": "D",
-    "text": "The propeller slipstream always cools better on the ground, so the report must be wrong."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Exhaust - augmentor troubleshooting",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 17 and 25 (merged).",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "An engine with exhaust augmentors is reported to overheat on the ground in calm conditions, but cools normally in flight. What is the most likely explanation?",
-  "tags": [
-   "others-cards",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Soot tracks at a joint plus exhaust smell in the cabin heat point to an exhaust leak; leaking hot gas is a fire hazard and can feed carbon monoxide into the cabin, so the system is inspected and repaired before flight.",
-   "whyOthersAreWrong": {
-    "A": "Soot at a joint is a classic leak signature, not normal staining to be wiped away.",
-    "C": "Turning the heat down hides the symptom while the leak and its hazards remain.",
-    "D": "Breather oil mist does not produce exhaust smell in the cabin heat outlet or soot at an exhaust joint."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Soot tracks at a joint plus exhaust smell in the cabin heat point to an exhaust leak; leaking hot gas is a fire hazard and can feed carbon monoxide into the cabin, so the system is inspected and repaired before flight.",
+      "whyOthersAreWrong": {
+        "A": "Soot at a joint is a classic leak signature, not normal staining to be wiped away.",
+        "C": "Turning the heat down hides the symptom while the leak and its hazards remain.",
+        "D": "Breather oil mist does not produce exhaust smell in the cabin heat outlet or soot at an exhaust joint."
+      }
+    },
+    "id": "PP-390-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal exhaust staining; wipe it off and return the aircraft to service without further checks."
+      },
+      {
+        "id": "B",
+        "text": "A leaking exhaust joint/gasket: exhaust gas is escaping, so the exhaust system must be inspected and repaired before flight because of fire and carbon monoxide risk."
+      },
+      {
+        "id": "C",
+        "text": "The cabin heat is set too high; reduce it and monitor on the next flight to see if it recurs."
+      },
+      {
+        "id": "D",
+        "text": "The soot comes from the oil breather and only requires cleaning of the cowling."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "AC 43.13-1B",
+        "locator": "Exhaust leaks - soot indications",
+        "note": "Scenario built on standard exhaust inspection practice in AC 43.13-1B.",
+        "topic": "39"
+      }
+    ],
+    "status": "draft",
+    "stem": "During a walk-around after flight, a mechanic finds black soot streaks on the cowling beside an exhaust joint and a burnt smell in the cabin heat outlet. What is the most probable cause and the correct action?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.2",
+    "tcTopicTitle": "Exhaust",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.2",
+        "title": "Exhaust"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-390-018",
-  "options": [
-   {
-    "id": "A",
-    "text": "Normal exhaust staining; wipe it off and return the aircraft to service without further checks."
-   },
-   {
-    "id": "B",
-    "text": "A leaking exhaust joint/gasket: exhaust gas is escaping, so the exhaust system must be inspected and repaired before flight because of fire and carbon monoxide risk."
-   },
-   {
-    "id": "C",
-    "text": "The cabin heat is set too high; reduce it and monitor on the next flight to see if it recurs."
-   },
-   {
-    "id": "D",
-    "text": "The soot comes from the oil breather and only requires cleaning of the cowling."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "AC 43.13-1B",
-    "locator": "Exhaust leaks - soot indications",
-    "note": "Scenario built on standard exhaust inspection practice in AC 43.13-1B.",
-    "topic": "39"
-   }
-  ],
-  "status": "draft",
-  "stem": "During a walk-around after flight, a mechanic finds black soot streaks on the cowling beside an exhaust joint and a burnt smell in the cabin heat outlet. What is the most probable cause and the correct action?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.2",
-  "tcTopicTitle": "Exhaust",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.2",
-    "title": "Exhaust"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P03"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Anti-ice selected with no temperature rise and ice present means the hot air never arrived: the shutoff/control valve path is the prime suspect, ahead of engine bleed capacity.",
-   "whyOthersAreWrong": {
-    "A": "Even at cruise, bleed pressure is normally adequate for anti-icing; a total absence of heating points to the valve/control, not marginal pressure.",
-    "C": "A wrong inlet would be a configuration issue found on inspection records, not the cause of a sudden anti-ice failure.",
-    "D": "Ice found on the inlet after flight in icing conditions, with a low temperature indication, is evidence the system did not work in flight."
-   }
-  },
-  "id": "PP-390-019",
-  "options": [
-   {
-    "id": "A",
-    "text": "The compressor was making too little bleed pressure at cruise power."
-   },
-   {
-    "id": "C",
-    "text": "The inlet is the wrong part number for the engine."
-   },
-   {
-    "id": "B",
-    "text": "The anti-ice shutoff valve failed to open (or its control failed), so no hot bleed air reached the inlet and IGVs."
-   },
-   {
-    "id": "D",
-    "text": "The ice formed after shutdown, so no fault exists."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "An aircraft returns with a report: 'Engine anti-ice selected ON in icing conditions, but inlet temperature indication stayed low and light ice was found on the inlet after landing.' What is the most likely system fault?",
-  "tags": [
-   "outline",
-   "batch-1"
-  ],
-  "tcSectionCode": "39.0",
-  "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
-  "tcTopicCode": "39.4",
-  "tcTopicTitle": "Anti-ice systems",
-  "topicPath": [
-   {
-    "code": "39.0",
-    "title": "Turbine Engine Induction and Exhaust Systems"
-   },
-   {
-    "code": "39.4",
-    "title": "Anti-ice systems"
-   }
-  ],
-  "version": 1
- }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P03"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Anti-ice selected with no temperature rise and ice present means the hot air never arrived: the shutoff/control valve path is the prime suspect, ahead of engine bleed capacity.",
+      "whyOthersAreWrong": {
+        "A": "Even at cruise, bleed pressure is normally adequate for anti-icing; a total absence of heating points to the valve/control, not marginal pressure.",
+        "C": "A wrong inlet would be a configuration issue found on inspection records, not the cause of a sudden anti-ice failure.",
+        "D": "Ice found on the inlet after flight in icing conditions, with a low temperature indication, is evidence the system did not work in flight."
+      }
+    },
+    "id": "PP-390-019",
+    "options": [
+      {
+        "id": "A",
+        "text": "The compressor was making too little bleed pressure at cruise power."
+      },
+      {
+        "id": "C",
+        "text": "The inlet is the wrong part number for the engine."
+      },
+      {
+        "id": "B",
+        "text": "The anti-ice shutoff valve failed to open (or its control failed), so no hot bleed air reached the inlet and IGVs."
+      },
+      {
+        "id": "D",
+        "text": "The ice formed after shutdown, so no fault exists."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "An aircraft returns with a report: 'Engine anti-ice selected ON in icing conditions, but inlet temperature indication stayed low and light ice was found on the inlet after landing.' What is the most likely system fault?",
+    "tags": [
+      "outline",
+      "batch-1"
+    ],
+    "tcSectionCode": "39.0",
+    "tcSectionTitle": "Turbine Engine Induction and Exhaust Systems",
+    "tcTopicCode": "39.4",
+    "tcTopicTitle": "Anti-ice systems",
+    "topicPath": [
+      {
+        "code": "39.0",
+        "title": "Turbine Engine Induction and Exhaust Systems"
+      },
+      {
+        "code": "39.4",
+        "title": "Anti-ice systems"
+      }
+    ],
+    "version": 1
+  }
 ]

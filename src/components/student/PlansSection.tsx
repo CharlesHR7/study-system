@@ -714,8 +714,12 @@ export default function PlansSection() {
 
     const toolsGroup = {
       key: 'tools',
+      emblem: undefined,
       title: t('plHouseTools'),
+      summary: null,
       rows: [logbookRow],
+      emptyLine: null,
+      footer: null,
     };
 
     // Ordem do registro; família `coming` não aparece (nada a gerir).

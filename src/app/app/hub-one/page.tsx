@@ -18,6 +18,7 @@ import {
   ModerationQueue,
   type AppointedModerator,
   type QueueFlag,
+  type QueueForumFlag,
   type QueueProposal,
 } from '@/components/hub/ModerationQueue';
 import { ROUTES } from '@/lib/routes';
@@ -115,6 +116,7 @@ export default async function HubOneIndexPage() {
   // podem não existir ainda (SQL de produção pendente) — a página segue.
   let queue: {
     flags: QueueFlag[];
+    forumFlags: QueueForumFlag[];
     proposals: QueueProposal[];
     moderators: AppointedModerator[];
     canAppoint: boolean;
@@ -146,7 +148,15 @@ export default async function HubOneIndexPage() {
           },
         }),
       ]);
-      const forumFlags = await getOpenForumFlags();
+      const forumFlags: QueueForumFlag[] = (await getOpenForumFlags()).map((f) => ({
+        id: f.id,
+        reason: f.reason,
+        createdAtLabel: f.createdAt.toLocaleDateString('en-CA'),
+        topicId: f.topicId ?? '',
+        topicTitle: f.topicTitle,
+        reporterName: f.reporterName,
+        isReply: f.isReply,
+      }));
       queue = {
         flags: flagRows.map((f) => ({
           id: f.id,

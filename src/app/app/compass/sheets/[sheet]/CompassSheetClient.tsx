@@ -41,24 +41,9 @@ export default function CompassSheetClient({
   return (
     <div className="sheet-reader mx-auto max-w-3xl space-y-6">
       {/* Tipografia dos corpos renderizados (marked): a mesma base das
-          lições FAM (.lesson-prose em globals.css) + a fonte da casa. */}
-      <style>{`
-        .sheet-reader .lesson-prose,
-        .sheet-reader .lesson-prose p,
-        .sheet-reader .lesson-prose li,
-        .sheet-reader .lesson-prose h1,
-        .sheet-reader .lesson-prose h2,
-        .sheet-reader .lesson-prose h3,
-        .sheet-reader .lesson-prose h4,
-        .sheet-reader .lesson-prose td,
-        .sheet-reader .lesson-prose th,
-        .sheet-reader .lesson-prose blockquote {
-          font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-        }
-        .sheet-reader .lesson-prose code {
-          font-family: 'IBM Plex Mono', ui-monospace, monospace;
-        }
-      `}</style>
+          lições FAM (.lesson-prose em globals.css) + a fonte da casa —
+          as regras .sheet-reader vivem em globals.css, junto a
+          .lesson-prose (AD-19, Missão 4; sem <style> inline). */}
 
       <div>
         <Button asChild variant="outline" className="btn-outline-light">
@@ -69,7 +54,7 @@ export default function CompassSheetClient({
       </div>
 
       <div>
-        <h1 className="flex items-start gap-2 text-2xl font-semibold text-[#0d213f]">
+        <h1 className="flex items-start gap-2 font-display text-3xl font-extrabold tracking-tight text-[#0d213f]">
           <FileText className="mt-1 h-6 w-6 shrink-0 text-[#d97706]" />
           <span>
             {id} — {title}
@@ -119,7 +104,7 @@ export default function CompassSheetClient({
                       {b.section}
                     </span>
                   ) : null}
-                  <span className="block text-sm font-semibold text-[#0d213f]">
+                  <span className="block text-base font-semibold text-[#0d213f]">
                     {b.title}
                   </span>
                 </span>

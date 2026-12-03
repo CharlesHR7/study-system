@@ -269,22 +269,30 @@ export default function ChooserDoors({
   });
 
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="space-y-8">
+      {/* AD-01 (Missão 4): rótulos de grupo importados do padrão da
+          landing (eyebrow mono uppercase, globals.css) — Licenças /
+          Comunidade / Ferramentas — sobre sub-grelhas da MESMA grelha
+          de portas. A ORDEM das portas não muda: é a ordem validada
+          pelo dono (licenças, comunidade, ferramentas). */}
+      <section aria-label={t('chGroupLicences')}>
+        <div className="eyebrow mb-4">{t('chGroupLicences')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* AME One — no ar */}
-      <Link href={AME.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+      <Link href={AME.homeRoute ?? ROUTES.appHub} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={AME.emblem} alt={AME.name} />} name={AME.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{ameState}</p>
         </DoorShell>
       </Link>
 
       {/* FAA One — no ar (30/nov/2026) */}
-      <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
+      <Link href={FAA.homeRoute ?? ROUTES.faa} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{faaState}</p>
         </DoorShell>
       </Link>
 
@@ -292,77 +300,104 @@ export default function ChooserDoors({
           a porta acendeu nesta mesma posição no lançamento. */}
       {ANAC.status === 'coming' ? (
         <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
+          {/* AD-04 (Missão 4): tratamento "coming" ÚNICO da casa —
+              o da landing (DoorCard ramo `coming`): casca tracejada,
+              medalhão dessaturado, selo tracejado. Sem opacity-75. */}
+          <DoorShell dashed>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+            {/* AD-03/AD-20: reserva da linha de estado (cartão sem
+                estado) — a grelha não muda de altura entre cartões. */}
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </div>
       ) : (
-        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="block transition hover:-translate-y-0.5">
+        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="card-link-focus block transition hover:-translate-y-0.5">
           <DoorShell>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-            <p className="mt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
+            <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{anacState}</p>
           </DoorShell>
         </Link>
       )}
 
       {/* FAM One — no ar */}
-      <Link href={FAM.homeRoute ?? ROUTES.fam} className="block transition hover:-translate-y-0.5">
+      <Link href={FAM.homeRoute ?? ROUTES.fam} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAM.emblem} alt={FAM.name} />} name={FAM.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{famState}</p>
         </DoorShell>
       </Link>
 
       {/* EASA One — idem, o último da fila */}
       {EASA.status === 'coming' ? (
         <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
+          {/* AD-04 (Missão 4): tratamento "coming" ÚNICO da casa —
+              o da landing (DoorCard ramo `coming`): casca tracejada,
+              medalhão dessaturado, selo tracejado. Sem opacity-75. */}
+          <DoorShell dashed>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+            {/* AD-03/AD-20: reserva da linha de estado (cartão sem
+                estado) — a grelha não muda de altura entre cartões. */}
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </div>
       ) : (
-        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="card-link-focus block transition hover:-translate-y-0.5">
           <DoorShell>
             <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </Link>
       )}
 
+        </div>
+      </section>
+
+      <section aria-label={t('chGroupCommunity')}>
+        <div className="eyebrow mb-4">{t('chGroupCommunity')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* Hub One — porta própria, direto pra comunidade. Pro
           especialista/moderador com trabalho esperando, a porta mostra
           a contagem e entra DIRETO na fila de validação (a fila tem o
           caminho de volta pra home do Hub). */}
       <Link
         href={hubPendingCount > 0 ? ROUTES.hubQueue : ROUTES.hubOne}
-        className="block transition hover:-translate-y-0.5"
+        className="card-link-focus block transition hover:-translate-y-0.5"
       >
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/hub.png" alt="Hub One" />} name="Hub One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
+          {/* AD-03/AD-20: todo o bloco de estado/indicadores ancora
+              ao fundo do cartão (mt-auto); a pílula de novidade —
+              calculada no cliente após o mount — tem a altura final
+              RESERVADA (min-h) para a grelha não saltar entre a
+              primeira pintura e o efeito. */}
+          <div className="mt-auto">
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <LevelPins pins={hubPins} />
-            <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
+            <span className="text-sm font-semibold text-[var(--h101-ink)]">{hubStats}</span>
           </div>
-          {hubNewCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-              {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
-                count: hubNewCount > 99 ? '99+' : hubNewCount,
-              })}
-            </p>
-          )}
+          <div aria-hidden={hubNewCount === 0} className="mt-2 min-h-[28px]">
+            {hubNewCount > 0 && (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+                {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
+                  count: hubNewCount > 99 ? '99+' : hubNewCount,
+                })}
+              </p>
+            )}
+          </div>
           {hubActivity?.latest && (
             <div className="mt-3">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 {t('chHubLatest')} · {hubActivity.latest.aircraftLabel}
               </div>
               <p
-                className="truncate text-sm font-semibold text-[#0d213f]"
+                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
                 title={hubActivity.latest.title}
               >
                 {hubActivity.latest.title}
@@ -370,10 +405,17 @@ export default function ChooserDoors({
             </div>
           )}
           {hubPendingCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-xs font-bold text-[#92400e]">
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[var(--h101-amber)] bg-[var(--h101-amber-soft)] px-2.5 py-1 text-xs font-bold text-[var(--h101-amber-ink)]">
+              {/* AD-15 (Missão 4): a pílula âmbar promovida a
+                  explicação — diz que ESTA porta abre a fila de
+                  validação, não a home do Hub. O destino (href) não
+                  muda. */}
               {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}
+              {' · '}
+              {t('chHubQueueNote')}
             </p>
           )}
+          </div>
         </DoorShell>
       </Link>
 
@@ -383,47 +425,60 @@ export default function ChooserDoors({
           perguntas gerais e de estudo vivem sem pontos — o
           reconhecimento é a resposta aceite. Sem medalhão próprio:
           o ícone da conversa faz o papel de emblema. */}
-      <Link href={ROUTES.forum} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.forum} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead
             emblem={
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#d7dee8] bg-[#eef4ff]">
-                <MessagesSquare className="h-6 w-6 text-[#0d213f]" />
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[var(--h101-line)] bg-[#eef4ff]">
+                <MessagesSquare className="h-6 w-6 text-[var(--h101-ink)]" />
               </span>
             }
             name={t('fmDoorName')}
           />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('fmDoorDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">
+          {/* AD-03/AD-20: bloco de estado ancorado ao fundo
+              (mt-auto) e altura da pílula de novidade reservada
+              (min-h) antes do mount — como no cartão do Hub. */}
+          <div className="mt-auto">
+          <p className="mt-3 text-sm font-semibold text-[var(--h101-ink)]">
             {forumStats && forumStats.topics > 0
               ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
-              : ' '}
+              : '\u00a0'}
           </p>
-          {forumNewCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-              {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
-                count: forumNewCount > 99 ? '99+' : forumNewCount,
-              })}
-            </p>
-          )}
+          <div aria-hidden={forumNewCount === 0} className="mt-2 min-h-[28px]">
+            {forumNewCount > 0 && (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+                {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
+                  count: forumNewCount > 99 ? '99+' : forumNewCount,
+                })}
+              </p>
+            )}
+          </div>
           {forumActivity?.latest && (
             <div className="mt-3">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 {t('chForumLatest')}
                 {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
               </div>
               <p
-                className="truncate text-sm font-semibold text-[#0d213f]"
+                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
                 title={forumActivity.latest.title}
               >
                 {forumActivity.latest.title}
               </p>
             </div>
           )}
+          </div>
         </DoorShell>
       </Link>
 
+        </div>
+      </section>
+
+      <section aria-label={t('chGroupTools')}>
+        <div className="eyebrow mb-4">{t('chGroupTools')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* Logbook — porta da casa (Esqueleto da Vitrine, seção 4):
           produto transversal (incluído em todo passe ou avulso), por
           isso mora na fileira da casa, ao lado de FAM e Hub — achável
@@ -431,11 +486,11 @@ export default function ChooserDoors({
           logbook que já existe (/app/logbook); os logbooks em si
           continuam dentro de cada licença. Sem preço, sem botão de
           compra: a porta navega e situa. */}
-      <Link href={ROUTES.logbook} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.logbook} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/logbook.png" alt="Logbook" />} name={t('acnLogbookTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLogbookDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{logbookState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{logbookState}</p>
         </DoorShell>
       </Link>
 
@@ -447,15 +502,15 @@ export default function ChooserDoors({
           canônicos dentro dos mundos; as Bússolas por licença e seus
           cartões de entrada continuam onde estão. Sem preço e sem
           botão de compra: a porta navega e situa. */}
-      <Link href={ROUTES.compass} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.compass} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/compass.png" alt="Compass" />} name={t('cpTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chCompassDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{t('chCompassState')}</p>
         </DoorShell>
       </Link>
-
-
+        </div>
+      </section>
     </div>
   );
 }

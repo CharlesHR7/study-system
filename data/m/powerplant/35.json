@@ -1,731 +1,722 @@
 [
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A continuous-loop system uses a continuous sensing element routed around the protected area. An overheat or fire changes the electrical continuity (resistance) characteristics of that element, and the control unit responds with a warning.",
-   "whyOthersAreWrong": {
-    "A": "Fusible plugs that melt belong to pneumatic/wheel-well type detectors and some extinguishing discharge indicators, not to the continuous-loop sensing principle.",
-    "C": "A bimetallic strip operating at a single point describes a spot detector, not a continuous loop.",
-    "D": "Loss of pressure in a gas-filled tube describes the pneumatic (Lindberg) type detector, a different system."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A continuous-loop system uses a continuous sensing element routed around the protected area. An overheat or fire changes the electrical continuity (resistance) characteristics of that element, and the control unit responds with a warning.",
+      "whyOthersAreWrong": {
+        "A": "Fusible plugs that melt belong to pneumatic/wheel-well type detectors and some extinguishing discharge indicators, not to the continuous-loop sensing principle.",
+        "C": "A bimetallic strip operating at a single point describes a spot detector, not a continuous loop.",
+        "D": "Loss of pressure in a gas-filled tube describes the pneumatic (Lindberg) type detector, a different system."
+      }
+    },
+    "id": "PP-350-001",
+    "options": [
+      {
+        "id": "B",
+        "text": "A change in the electrical continuity of a continuous sensing element exposed to the overheat."
+      },
+      {
+        "id": "A",
+        "text": "The melting of a fusible plug at the hottest point."
+      },
+      {
+        "id": "C",
+        "text": "The expansion of a bimetallic strip at one sensing point."
+      },
+      {
+        "id": "D",
+        "text": "A loss of gas pressure in a sealed detector tube."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - continuous-loop detection",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does a continuous-loop fire detection system detect an overheat condition?",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-001",
-  "options": [
-   {
-    "id": "B",
-    "text": "A change in the electrical continuity of a continuous sensing element exposed to the overheat."
-   },
-   {
-    "id": "A",
-    "text": "The melting of a fusible plug at the hottest point."
-   },
-   {
-    "id": "C",
-    "text": "The expansion of a bimetallic strip at one sensing point."
-   },
-   {
-    "id": "D",
-    "text": "A loss of gas pressure in a sealed detector tube."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection - continuous-loop detection",
-    "note": "Fact base: Charles's Fire Protection study deck, card 1.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "How does a continuous-loop fire detection system detect an overheat condition?",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A continuous-loop detector is an overheat detector: it warns when the temperature in the protected area reaches a set overheat value. It responds to general overheat of the area, not to the rate at which temperature rises.",
-   "whyOthersAreWrong": {
-    "B": "A rate-of-rise detector responds to how fast temperature climbs (as in thermocouple rate systems); the continuous loop responds to an overheat condition.",
-    "C": "Flame detectors sense the radiation of an actual flame; a continuous loop senses heat/overheat.",
-    "D": "Smoke detectors are used in cargo and cabin areas, not as engine fire detectors of the continuous-loop type."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A continuous-loop detector is an overheat detector: it warns when the temperature in the protected area reaches a set overheat value. It responds to general overheat of the area, not to the rate at which temperature rises.",
+      "whyOthersAreWrong": {
+        "B": "A rate-of-rise detector responds to how fast temperature climbs (as in thermocouple rate systems); the continuous loop responds to an overheat condition.",
+        "C": "Flame detectors sense the radiation of an actual flame; a continuous loop senses heat/overheat.",
+        "D": "Smoke detectors are used in cargo and cabin areas, not as engine fire detectors of the continuous-loop type."
+      }
+    },
+    "id": "PP-350-002",
+    "options": [
+      {
+        "id": "B",
+        "text": "A rate-of-rise detector."
+      },
+      {
+        "id": "A",
+        "text": "An overheat detector."
+      },
+      {
+        "id": "C",
+        "text": "A flame detector."
+      },
+      {
+        "id": "D",
+        "text": "A smoke detector."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - detector types",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "A continuous-loop fire detector is classified as what type of detector?",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-002",
-  "options": [
-   {
-    "id": "B",
-    "text": "A rate-of-rise detector."
-   },
-   {
-    "id": "A",
-    "text": "An overheat detector."
-   },
-   {
-    "id": "C",
-    "text": "A flame detector."
-   },
-   {
-    "id": "D",
-    "text": "A smoke detector."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection - detector types",
-    "note": "Fact base: Charles's Fire Protection study deck, card 3.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "A continuous-loop fire detector is classified as what type of detector?",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A spot detector is a thermal switch: two different metals bonded together (bimetallic) bend with heat, and at a preset high temperature the switch closes, completing the warning circuit.",
-   "whyOthersAreWrong": {
-    "A": "A continuous sensing element is the principle of the continuous-loop system, not of a spot detector.",
-    "B": "Gas pressure change in a tube is the pneumatic detector principle.",
-    "C": "A photoelectric cell is used in smoke detection, not in a thermal spot detector."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A spot detector is a thermal switch: two different metals bonded together (bimetallic) bend with heat, and at a preset high temperature the switch closes, completing the warning circuit.",
+      "whyOthersAreWrong": {
+        "A": "A continuous sensing element is the principle of the continuous-loop system, not of a spot detector.",
+        "B": "Gas pressure change in a tube is the pneumatic detector principle.",
+        "C": "A photoelectric cell is used in smoke detection, not in a thermal spot detector."
+      }
+    },
+    "id": "PP-350-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "A continuous element whose resistance changes along its whole length."
+      },
+      {
+        "id": "B",
+        "text": "A sealed tube whose gas pressure rises with heat."
+      },
+      {
+        "id": "D",
+        "text": "A bimetallic thermoswitch that closes when heated to a high temperature."
+      },
+      {
+        "id": "C",
+        "text": "A photoelectric cell that senses flame radiation."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - spot detectors",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the operating principle of a spot-type detector sensor in a fire detection system?",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-003",
-  "options": [
-   {
-    "id": "A",
-    "text": "A continuous element whose resistance changes along its whole length."
-   },
-   {
-    "id": "B",
-    "text": "A sealed tube whose gas pressure rises with heat."
-   },
-   {
-    "id": "D",
-    "text": "A bimetallic thermoswitch that closes when heated to a high temperature."
-   },
-   {
-    "id": "C",
-    "text": "A photoelectric cell that senses flame radiation."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection - spot detectors",
-    "note": "Fact base: Charles's Fire Protection study deck, card 4.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the operating principle of a spot-type detector sensor in a fire detection system?",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A thermocouple consists of two dissimilar metal junctions: a measuring (hot) junction exposed to the gas temperature and a reference junction at a known temperature. The voltage produced is proportional to the temperature difference between the two junctions.",
-   "whyOthersAreWrong": {
-    "A": "A thermocouple has one measuring junction and one reference junction; two reference junctions would produce no useful signal.",
-    "B": "A thermocouple responds to temperature difference only; pressure plays no part in its output.",
-    "D": "Resistance measurement of a wire describes a resistance thermometer (RTD), not a thermocouple."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A thermocouple consists of two dissimilar metal junctions: a measuring (hot) junction exposed to the gas temperature and a reference junction at a known temperature. The voltage produced is proportional to the temperature difference between the two junctions.",
+      "whyOthersAreWrong": {
+        "A": "A thermocouple has one measuring junction and one reference junction; two reference junctions would produce no useful signal.",
+        "B": "A thermocouple responds to temperature difference only; pressure plays no part in its output.",
+        "D": "Resistance measurement of a wire describes a resistance thermometer (RTD), not a thermocouple."
+      }
+    },
+    "id": "PP-350-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "The temperatures of two reference junctions."
+      },
+      {
+        "id": "B",
+        "text": "The gas temperature and the gas pressure."
+      },
+      {
+        "id": "C",
+        "text": "The temperature at a measuring junction with the temperature at a reference junction."
+      },
+      {
+        "id": "D",
+        "text": "The resistances of two identical wires at different temperatures."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection / Indicating - thermocouple principle",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "A thermocouple temperature-measuring device works by comparing:",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-004",
-  "options": [
-   {
-    "id": "A",
-    "text": "The temperatures of two reference junctions."
-   },
-   {
-    "id": "B",
-    "text": "The gas temperature and the gas pressure."
-   },
-   {
-    "id": "C",
-    "text": "The temperature at a measuring junction with the temperature at a reference junction."
-   },
-   {
-    "id": "D",
-    "text": "The resistances of two identical wires at different temperatures."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection / Indicating - thermocouple principle",
-    "note": "Fact base: Charles's Fire Protection study deck, card 12.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "A thermocouple temperature-measuring device works by comparing:",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Jet engine EGT thermocouples (type K) are made of chromel and alumel, a pair of alloys that produce a predictable voltage over the high temperature range of the exhaust gases.",
-   "whyOthersAreWrong": {
-    "A": "Copper and constantan form a type T thermocouple used for lower temperature ranges, not jet engine EGT.",
-    "C": "Iron and constantan form a type J thermocouple, also not used for EGT probes.",
-    "D": "Platinum and platinum-rhodium form noble-metal thermocouples for laboratory/extreme use, not standard aircraft EGT probes."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Jet engine EGT thermocouples (type K) are made of chromel and alumel, a pair of alloys that produce a predictable voltage over the high temperature range of the exhaust gases.",
+      "whyOthersAreWrong": {
+        "A": "Copper and constantan form a type T thermocouple used for lower temperature ranges, not jet engine EGT.",
+        "C": "Iron and constantan form a type J thermocouple, also not used for EGT probes.",
+        "D": "Platinum and platinum-rhodium form noble-metal thermocouples for laboratory/extreme use, not standard aircraft EGT probes."
+      }
+    },
+    "id": "PP-350-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper and constantan."
+      },
+      {
+        "id": "C",
+        "text": "Iron and constantan."
+      },
+      {
+        "id": "D",
+        "text": "Platinum and rhodium."
+      },
+      {
+        "id": "B",
+        "text": "Chromel and alumel."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 9 — Thermocouple Systems",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Jet engine exhaust gas temperature (EGT) probes are usually made of:",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-005",
-  "options": [
-   {
-    "id": "A",
-    "text": "Copper and constantan."
-   },
-   {
-    "id": "C",
-    "text": "Iron and constantan."
-   },
-   {
-    "id": "D",
-    "text": "Platinum and rhodium."
-   },
-   {
-    "id": "B",
-    "text": "Chromel and alumel."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 9 — Thermocouple Systems",
-    "note": "Fact base: Charles's Fire Protection study deck, cards 6, 8 and 9.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "Jet engine exhaust gas temperature (EGT) probes are usually made of:",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 3,
-  "sheetIds": [
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "TIT (turbine inlet temperature) probes are connected in parallel so their outputs average. If one probe or part of the system fails, the remaining probes still give an indication, so the reading survives a partial system malfunction.",
-   "whyOthersAreWrong": {
-    "B": "Parallel connection averages the outputs; it does not add them to increase voltage (that would be a series connection).",
-    "C": "In parallel the cockpit receives one combined (averaged) indication, not individual probe readings.",
-    "D": "Wiring weight is not the design reason; reliability of the indication is."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "TIT (turbine inlet temperature) probes are connected in parallel so their outputs average. If one probe or part of the system fails, the remaining probes still give an indication, so the reading survives a partial system malfunction.",
+      "whyOthersAreWrong": {
+        "B": "Parallel connection averages the outputs; it does not add them to increase voltage (that would be a series connection).",
+        "C": "In parallel the cockpit receives one combined (averaged) indication, not individual probe readings.",
+        "D": "Wiring weight is not the design reason; reliability of the indication is."
+      }
+    },
+    "id": "PP-350-006",
+    "options": [
+      {
+        "id": "B",
+        "text": "So their voltages add up to a stronger signal."
+      },
+      {
+        "id": "C",
+        "text": "So each probe can be read separately in the cockpit."
+      },
+      {
+        "id": "A",
+        "text": "So they give an averaged indication that remains available even with a partial system malfunction."
+      },
+      {
+        "id": "D",
+        "text": "To reduce the amount of wiring in the engine."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 10 — Exhaust Gas Temperature Indicator (EGT)",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "TIT probes are connected in parallel in order to:",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-006",
-  "options": [
-   {
-    "id": "B",
-    "text": "So their voltages add up to a stronger signal."
-   },
-   {
-    "id": "C",
-    "text": "So each probe can be read separately in the cockpit."
-   },
-   {
-    "id": "A",
-    "text": "So they give an averaged indication that remains available even with a partial system malfunction."
-   },
-   {
-    "id": "D",
-    "text": "To reduce the amount of wiring in the engine."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 10 — Exhaust Gas Temperature Indicator (EGT)",
-    "note": "Fact base: Charles's Fire Protection study deck, cards 10 and 11.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "TIT probes are connected in parallel in order to:",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 3,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Thermocouple leads are part of the calibrated measuring system: they are designed for a specific installation, with a specified length and resistance. Shortening or otherwise altering them changes the circuit resistance and falsifies the temperature indication, so they may not be altered.",
-   "whyOthersAreWrong": {
-    "A": "The prohibition is on altering the leads at all, in either direction, because the system's calibration depends on their exact characteristics.",
-    "B": "The restriction is not about who does the work; even the manufacturer-supplied installation must keep the leads as designed for that installation.",
-    "C": "Thermocouple leads carry only a very small millivolt signal; high voltage is not the reason they cannot be altered."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Thermocouple leads are part of the calibrated measuring system: they are designed for a specific installation, with a specified length and resistance. Shortening or otherwise altering them changes the circuit resistance and falsifies the temperature indication, so they may not be altered.",
+      "whyOthersAreWrong": {
+        "A": "The prohibition is on altering the leads at all, in either direction, because the system's calibration depends on their exact characteristics.",
+        "B": "The restriction is not about who does the work; even the manufacturer-supplied installation must keep the leads as designed for that installation.",
+        "C": "Thermocouple leads carry only a very small millivolt signal; high voltage is not the reason they cannot be altered."
+      }
+    },
+    "id": "PP-350-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leads may be lengthened with approved wire but never shortened."
+      },
+      {
+        "id": "B",
+        "text": "Only the engine manufacturer is allowed to cut thermocouple wire."
+      },
+      {
+        "id": "C",
+        "text": "The leads carry high voltage and would become unsafe."
+      },
+      {
+        "id": "D",
+        "text": "The leads are designed for a specific installation and may not be altered."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection / Indicating - thermocouple leads",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "During an installation, a mechanic finds the thermocouple leads too long and proposes to shorten them. Why is this not permitted?",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-007",
-  "options": [
-   {
-    "id": "A",
-    "text": "Leads may be lengthened with approved wire but never shortened."
-   },
-   {
-    "id": "B",
-    "text": "Only the engine manufacturer is allowed to cut thermocouple wire."
-   },
-   {
-    "id": "C",
-    "text": "The leads carry high voltage and would become unsafe."
-   },
-   {
-    "id": "D",
-    "text": "The leads are designed for a specific installation and may not be altered."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection / Indicating - thermocouple leads",
-    "note": "Fact base: Charles's Fire Protection study deck, card 7.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "During an installation, a mechanic finds the thermocouple leads too long and proposes to shorten them. Why is this not permitted?",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A spot detector protects only the single point where it is installed. A continuous-loop element runs through the whole protected zone, so it senses an overheat anywhere along its length, covering a large area with one system.",
-   "whyOthersAreWrong": {
-    "A": "Both systems are electrically powered warning systems; the loop has no power advantage.",
-    "B": "Neither the loop nor the spot detector senses smoke; both are heat/overheat devices.",
-    "D": "A continuous loop can in fact give false warnings if the element is damaged or chafed; immunity to false alarms is not its advantage."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A spot detector protects only the single point where it is installed. A continuous-loop element runs through the whole protected zone, so it senses an overheat anywhere along its length, covering a large area with one system.",
+      "whyOthersAreWrong": {
+        "A": "Both systems are electrically powered warning systems; the loop has no power advantage.",
+        "B": "Neither the loop nor the spot detector senses smoke; both are heat/overheat devices.",
+        "D": "A continuous loop can in fact give false warnings if the element is damaged or chafed; immunity to false alarms is not its advantage."
+      }
+    },
+    "id": "PP-350-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires no electrical power."
+      },
+      {
+        "id": "C",
+        "text": "It senses an overheat over a large area, not only at individual points."
+      },
+      {
+        "id": "B",
+        "text": "It can also detect smoke in the nacelle."
+      },
+      {
+        "id": "D",
+        "text": "It is immune to false warnings."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - loop versus spot detection",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Compared with spot-type detectors, a continuous-loop detection system has the advantage of:",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-008",
-  "options": [
-   {
-    "id": "A",
-    "text": "It requires no electrical power."
-   },
-   {
-    "id": "C",
-    "text": "It senses an overheat over a large area, not only at individual points."
-   },
-   {
-    "id": "B",
-    "text": "It can also detect smoke in the nacelle."
-   },
-   {
-    "id": "D",
-    "text": "It is immune to false warnings."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fire Protection - loop versus spot detection",
-    "note": "Fact base: Charles's Fire Protection study deck, cards 1, 3 and 4 (contrast between the two systems).",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "Compared with spot-type detectors, a continuous-loop detection system has the advantage of:",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Carbon dioxide is the most effective agent for a carburetor intake fire: it smothers the fire in the induction passages without leaving a residue that would damage the engine.",
-   "whyOthersAreWrong": {
-    "A": "Water would be ineffective and damaging if drawn into a running engine's induction system.",
-    "C": "Foam is used on fuel spill fires on the ground, not for an intake fire in a running engine.",
-    "D": "Dry chemical can extinguish the fire but leaves a corrosive, abrasive residue inside the engine; CO2 is the agent given as most effective for this case."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Carbon dioxide is the most effective agent for a carburetor intake fire: it smothers the fire in the induction passages without leaving a residue that would damage the engine.",
+      "whyOthersAreWrong": {
+        "A": "Water would be ineffective and damaging if drawn into a running engine's induction system.",
+        "C": "Foam is used on fuel spill fires on the ground, not for an intake fire in a running engine.",
+        "D": "Dry chemical can extinguish the fire but leaves a corrosive, abrasive residue inside the engine; CO2 is the agent given as most effective for this case."
+      }
+    },
+    "id": "PP-350-009",
+    "options": [
+      {
+        "id": "B",
+        "text": "Carbon dioxide."
+      },
+      {
+        "id": "A",
+        "text": "Water."
+      },
+      {
+        "id": "C",
+        "text": "Foam."
+      },
+      {
+        "id": "D",
+        "text": "Dry chemical powder."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the most effective extinguishing agent for a carburetor intake fire?",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-009",
-  "options": [
-   {
-    "id": "B",
-    "text": "Carbon dioxide."
-   },
-   {
-    "id": "A",
-    "text": "Water."
-   },
-   {
-    "id": "C",
-    "text": "Foam."
-   },
-   {
-    "id": "D",
-    "text": "Dry chemical powder."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the most effective extinguishing agent for a carburetor intake fire?",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.2",
-  "tcTopicTitle": "Engine fire extinguishing",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.2",
-    "title": "Engine fire extinguishing"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "An extremely lean mixture burns so slowly that combustion is not complete at the end of the exhaust stroke; the lingering flame ignites the fresh charge in the induction system when the intake valve opens — a backfire (FAA-H-8083-32B). An overly rich mixture instead produces afterfiring in the exhaust.",
-   "whyOthersAreWrong": {
-    "B": "An overly rich mixture is associated with afterfiring in the exhaust, not backfiring into the induction system.",
-    "C": "Fouled plugs cause misfiring of individual cylinders, not flame propagation back through the intake.",
-    "D": "Low idle RPM may cause roughness or stalling; it does not ignite the charge in the induction passages."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "An extremely lean mixture burns so slowly that combustion is not complete at the end of the exhaust stroke; the lingering flame ignites the fresh charge in the induction system when the intake valve opens — a backfire (FAA-H-8083-32B). An overly rich mixture instead produces afterfiring in the exhaust.",
+      "whyOthersAreWrong": {
+        "B": "An overly rich mixture is associated with afterfiring in the exhaust, not backfiring into the induction system.",
+        "C": "Fouled plugs cause misfiring of individual cylinders, not flame propagation back through the intake.",
+        "D": "Low idle RPM may cause roughness or stalling; it does not ignite the charge in the induction passages."
+      }
+    },
+    "id": "PP-350-010",
+    "options": [
+      {
+        "id": "B",
+        "text": "An overly rich mixture."
+      },
+      {
+        "id": "C",
+        "text": "Fouled spark plugs."
+      },
+      {
+        "id": "D",
+        "text": "Excessively low idle RPM."
+      },
+      {
+        "id": "A",
+        "text": "An excessively lean mixture."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 2 — Air-Fuel Mixtures",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "A backfire in the induction system of a reciprocating engine can be caused by:",
+    "tags": [
+      "fire-protection",
+      "pilot-batch"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-350-010",
-  "options": [
-   {
-    "id": "B",
-    "text": "An overly rich mixture."
-   },
-   {
-    "id": "C",
-    "text": "Fouled spark plugs."
-   },
-   {
-    "id": "D",
-    "text": "Excessively low idle RPM."
-   },
-   {
-    "id": "A",
-    "text": "An excessively lean mixture."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 2 — Air-Fuel Mixtures",
-    "note": "Fact base: Charles's Fire Protection study deck, card 2.",
-    "topic": "35"
-   }
-  ],
-  "status": "draft",
-  "stem": "A backfire in the induction system of a reciprocating engine can be caused by:",
-  "tags": [
-   "fire-protection",
-   "pilot-batch"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.2",
-  "tcTopicTitle": "Engine fire extinguishing",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.2",
-    "title": "Engine fire extinguishing"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P10"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A megger applies a high test voltage and measures insulation resistance in megohms, revealing moisture or breakdown in the sensing element insulation that a normal ohmmeter would miss.",
-   "whyOthersAreWrong": {
-    "A": "A voltmeter range measures system voltage, not insulation condition.",
-    "C": "Bourdon testers are for pressure instruments.",
-    "D": "Tachometer testers check speed systems, not detector insulation."
-   }
-  },
-  "id": "PP-350-011",
-  "options": [
-   {
-    "id": "A",
-    "text": "A standard multimeter on the volts range."
-   },
-   {
-    "id": "B",
-    "text": "A megohmmeter (megger)."
-   },
-   {
-    "id": "C",
-    "text": "A Bourdon tube tester."
-   },
-   {
-    "id": "D",
-    "text": "A tachometer generator tester."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "Which instrument is used to check the insulation resistance of heat-sensing elements (such as fire detector sensing elements and their wiring)?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "35.0",
-  "tcSectionTitle": "Engine Fire Protection Systems",
-  "tcTopicCode": "35.1",
-  "tcTopicTitle": "Engine fire detection",
-  "topicPath": [
-   {
-    "code": "35.0",
-    "title": "Engine Fire Protection Systems"
-   },
-   {
-    "code": "35.1",
-    "title": "Engine fire detection"
-   }
-  ],
-  "version": 1
- }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A megger applies a high test voltage and measures insulation resistance in megohms, revealing moisture or breakdown in the sensing element insulation that a normal ohmmeter would miss.",
+      "whyOthersAreWrong": {
+        "A": "A voltmeter range measures system voltage, not insulation condition.",
+        "C": "Bourdon testers are for pressure instruments.",
+        "D": "Tachometer testers check speed systems, not detector insulation."
+      }
+    },
+    "id": "PP-350-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "A standard multimeter on the volts range."
+      },
+      {
+        "id": "B",
+        "text": "A megohmmeter (megger)."
+      },
+      {
+        "id": "C",
+        "text": "A Bourdon tube tester."
+      },
+      {
+        "id": "D",
+        "text": "A tachometer generator tester."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "Which instrument is used to check the insulation resistance of heat-sensing elements (such as fire detector sensing elements and their wiring)?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  }
 ]

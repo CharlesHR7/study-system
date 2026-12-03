@@ -1,9 +1,6 @@
 import { handleUpload, type HandleUploadBody } from '@vercel/blob/client';
-import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
-import { isSiteAdmin } from '@/lib/siteAdmin';
+import { getAdminUser } from '@/lib/serverAuth';
 import { isBlobConfigured } from '@/lib/blob';
 
 export const runtime = 'nodejs';
@@ -13,15 +10,10 @@ export const runtime = 'nodejs';
 // cabem no corpo de uma function), e esta rota só emite o token pra
 // quem é admin do site. Sem BLOB_READ_WRITE_TOKEN (store ainda não
 // criado na Vercel), responde 503 com o motivo — nunca quebra.
+// F9 (Missão 4): forma booleana do helper partilhado getAdminUser
+// (serverAuth) — antes era outra cópia inline da resolução de sessão.
 async function isAdminRequest(): Promise<boolean> {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return false;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return false;
-  const user = await prisma.user.findUnique({ where: { id: session.userId } });
-  if (!user) return false;
-  return isSiteAdmin(user.email);
+  return (await getAdminUser()) !== null;
 }
 
 export async function POST(req: NextRequest): Promise<NextResponse> {

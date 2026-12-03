@@ -1,2126 +1,1916 @@
 [
- {
-  "id": "ANAC-BAS-06-001",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.A",
-  "anacTopicTitle": "Metais ferrosos e ligas de aço",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.A",
-    "title": "Metais ferrosos e ligas de aço"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O que caracteriza um metal como ferroso?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Ele contém alumínio como elemento principal."
-   },
-   {
-    "id": "C",
-    "text": "Ele não pode ser magnetizado em nenhuma condição."
-   },
-   {
-    "id": "D",
-    "text": "Ele é sempre resistente à corrosão sem proteção."
-   },
-   {
-    "id": "A",
-    "text": "Ele tem o ferro como elemento principal da liga."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
-    "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Disposições aplicáveis a metais ferrosos e ligas de aço na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a metais ferrosos e ligas de aço."
-   }
-  ],
-  "explanation": {
-   "correct": "Aço e ferro são ferrosos porque o ferro predomina na composição; o alumínio é não ferroso e os ferrosos em geral enferrujam sem proteção.",
-   "whyOthersAreWrong": {
-    "B": "Alumínio é metal não ferroso, logo não define os ferrosos.",
-    "C": "Muitos aços são magnéticos; o magnetismo não é o critério de classificação.",
-    "D": "Aços comuns corroem facilmente e exigem proteção superficial."
-   }
+  {
+    "id": "ANAC-BAS-06-001",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.A",
+    "anacTopicTitle": "Metais ferrosos e ligas de aço",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.A",
+        "title": "Metais ferrosos e ligas de aço"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O que caracteriza um metal como ferroso?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Ele contém alumínio como elemento principal."
+      },
+      {
+        "id": "C",
+        "text": "Ele não pode ser magnetizado em nenhuma condição."
+      },
+      {
+        "id": "D",
+        "text": "Ele é sempre resistente à corrosão sem proteção."
+      },
+      {
+        "id": "A",
+        "text": "Ele tem o ferro como elemento principal da liga."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Metais ferrosos e ligas de aço",
+        "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
+        "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Aço e ferro são ferrosos porque o ferro predomina na composição; o alumínio é não ferroso e os ferrosos em geral enferrujam sem proteção.",
+      "whyOthersAreWrong": {
+        "B": "Alumínio é metal não ferroso, logo não define os ferrosos.",
+        "C": "Muitos aços são magnéticos; o magnetismo não é o critério de classificação.",
+        "D": "Aços comuns corroem facilmente e exigem proteção superficial."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-002",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.A",
-  "anacTopicTitle": "Metais ferrosos e ligas de aço",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.A",
-    "title": "Metais ferrosos e ligas de aço"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um aço SAE 1040, o que indica, em regra, o número 40 da designação?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Um teor aproximado de 0,40% de carbono."
-   },
-   {
-    "id": "A",
-    "text": "Uma resistência à tração de 40 kgf/mm² garantida."
-   },
-   {
-    "id": "C",
-    "text": "Um teor de 40% de cromo na liga."
-   },
-   {
-    "id": "D",
-    "text": "Uma dureza de 40 na escala Rockwell C."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
-    "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Disposições aplicáveis a metais ferrosos e ligas de aço na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a metais ferrosos e ligas de aço."
-   }
-  ],
-  "explanation": {
-   "correct": "Na série SAE 10xx, os dois últimos algarismos indicam o teor de carbono em centésimos de por cento: 40 corresponde a cerca de 0,40%.",
-   "whyOthersAreWrong": {
-    "A": "A designação SAE codifica a composição química, não um valor de resistência.",
-    "C": "A série 10xx é de aços-carbono, sem cromo como elemento definidor.",
-    "D": "Dureza Rockwell é resultado de ensaio, não parte do código SAE."
-   }
+  {
+    "id": "ANAC-BAS-06-002",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.A",
+    "anacTopicTitle": "Metais ferrosos e ligas de aço",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.A",
+        "title": "Metais ferrosos e ligas de aço"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um aço SAE 1040, o que indica, em regra, o número 40 da designação?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Um teor aproximado de 0,40% de carbono."
+      },
+      {
+        "id": "A",
+        "text": "Uma resistência à tração de 40 kgf/mm² garantida."
+      },
+      {
+        "id": "C",
+        "text": "Um teor de 40% de cromo na liga."
+      },
+      {
+        "id": "D",
+        "text": "Uma dureza de 40 na escala Rockwell C."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Metais ferrosos e ligas de aço",
+        "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
+        "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Na série SAE 10xx, os dois últimos algarismos indicam o teor de carbono em centésimos de por cento: 40 corresponde a cerca de 0,40%.",
+      "whyOthersAreWrong": {
+        "A": "A designação SAE codifica a composição química, não um valor de resistência.",
+        "C": "A série 10xx é de aços-carbono, sem cromo como elemento definidor.",
+        "D": "Dureza Rockwell é resultado de ensaio, não parte do código SAE."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-003",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.A",
-  "anacTopicTitle": "Metais ferrosos e ligas de aço",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.A",
-    "title": "Metais ferrosos e ligas de aço"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é a principal contribuição do cromo nos aços inoxidáveis aeronáuticos?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aumentar fortemente a condutividade elétrica do aço."
-   },
-   {
-    "id": "B",
-    "text": "Reduzir a densidade do aço à metade."
-   },
-   {
-    "id": "D",
-    "text": "Tornar o aço soldável sem nenhum cuidado especial."
-   },
-   {
-    "id": "C",
-    "text": "Formar uma camada passiva de óxido que protege contra a corrosão."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
-    "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Disposições aplicáveis a metais ferrosos e ligas de aço na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a metais ferrosos e ligas de aço."
-   }
-  ],
-  "explanation": {
-   "correct": "O cromo (em geral acima de 10,5%) forma um filme passivo de óxido de cromo, autorregenerativo, que confere resistência à corrosão.",
-   "whyOthersAreWrong": {
-    "A": "O cromo não é adicionado para melhorar a condutividade elétrica.",
-    "B": "O cromo praticamente não altera a densidade do aço nessa proporção.",
-    "D": "A soldagem de inoxidáveis exige cuidados próprios, como controle de contaminação."
-   }
+  {
+    "id": "ANAC-BAS-06-003",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.A",
+    "anacTopicTitle": "Metais ferrosos e ligas de aço",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.A",
+        "title": "Metais ferrosos e ligas de aço"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é a principal contribuição do cromo nos aços inoxidáveis aeronáuticos?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumentar fortemente a condutividade elétrica do aço."
+      },
+      {
+        "id": "B",
+        "text": "Reduzir a densidade do aço à metade."
+      },
+      {
+        "id": "D",
+        "text": "Tornar o aço soldável sem nenhum cuidado especial."
+      },
+      {
+        "id": "C",
+        "text": "Formar uma camada passiva de óxido que protege contra a corrosão."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Metais ferrosos e ligas de aço",
+        "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
+        "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O cromo (em geral acima de 10,5%) forma um filme passivo de óxido de cromo, autorregenerativo, que confere resistência à corrosão.",
+      "whyOthersAreWrong": {
+        "A": "O cromo não é adicionado para melhorar a condutividade elétrica.",
+        "B": "O cromo praticamente não altera a densidade do aço nessa proporção.",
+        "D": "A soldagem de inoxidáveis exige cuidados próprios, como controle de contaminação."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-004",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.A",
-  "anacTopicTitle": "Metais ferrosos e ligas de aço",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.A",
-    "title": "Metais ferrosos e ligas de aço"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Por que o aço cromo-molibdênio SAE 4130 é muito usado em estruturas tubulares de aeronaves?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Por sua boa relação resistência/peso e boa soldabilidade."
-   },
-   {
-    "id": "A",
-    "text": "Porque ele nunca precisa de tratamento térmico."
-   },
-   {
-    "id": "B",
-    "text": "Porque ele é mais leve que as ligas de alumínio."
-   },
-   {
-    "id": "C",
-    "text": "Porque ele não sofre corrosão em ambiente marinho."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
-    "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Disposições aplicáveis a metais ferrosos e ligas de aço na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a metais ferrosos e ligas de aço."
-   }
-  ],
-  "explanation": {
-   "correct": "O 4130 combina resistência elevada, tenacidade e soldabilidade, sendo clássico em treliças e berços de motor.",
-   "whyOthersAreWrong": {
-    "A": "O 4130 frequentemente recebe normalização ou têmpera para atingir suas propriedades.",
-    "B": "Sua densidade é cerca de três vezes a do alumínio.",
-    "C": "Como outros aços, o 4130 corrói e precisa de proteção."
-   }
+  {
+    "id": "ANAC-BAS-06-004",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.A",
+    "anacTopicTitle": "Metais ferrosos e ligas de aço",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.A",
+        "title": "Metais ferrosos e ligas de aço"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Por que o aço cromo-molibdênio SAE 4130 é muito usado em estruturas tubulares de aeronaves?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Por sua boa relação resistência/peso e boa soldabilidade."
+      },
+      {
+        "id": "A",
+        "text": "Porque ele nunca precisa de tratamento térmico."
+      },
+      {
+        "id": "B",
+        "text": "Porque ele é mais leve que as ligas de alumínio."
+      },
+      {
+        "id": "C",
+        "text": "Porque ele não sofre corrosão em ambiente marinho."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Metais ferrosos e ligas de aço",
+        "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
+        "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O 4130 combina resistência elevada, tenacidade e soldabilidade, sendo clássico em treliças e berços de motor.",
+      "whyOthersAreWrong": {
+        "A": "O 4130 frequentemente recebe normalização ou têmpera para atingir suas propriedades.",
+        "B": "Sua densidade é cerca de três vezes a do alumínio.",
+        "C": "Como outros aços, o 4130 corrói e precisa de proteção."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-005",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.A",
-  "anacTopicTitle": "Metais ferrosos e ligas de aço",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.A",
-    "title": "Metais ferrosos e ligas de aço"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "À medida que o teor de carbono de um aço aumenta, o que ocorre, em regra?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Aumentam a ductilidade e a facilidade de conformação."
-   },
-   {
-    "id": "A",
-    "text": "Aumentam a dureza e a resistência, e diminui a ductilidade."
-   },
-   {
-    "id": "C",
-    "text": "Diminui a dureza, qualquer que seja o tratamento."
-   },
-   {
-    "id": "D",
-    "text": "O aço se torna automaticamente inoxidável."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
-    "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Metais ferrosos e ligas de aço",
-    "locator": "Disposições aplicáveis a metais ferrosos e ligas de aço na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a metais ferrosos e ligas de aço."
-   }
-  ],
-  "explanation": {
-   "correct": "Mais carbono eleva a dureza e a resistência após têmpera, mas reduz ductilidade, tenacidade e soldabilidade.",
-   "whyOthersAreWrong": {
-    "B": "O efeito é oposto: mais carbono reduz a ductilidade.",
-    "C": "Com mais carbono, a temperabilidade e a dureza potencial aumentam.",
-    "D": "A inoxidabilidade depende do cromo, não do carbono."
-   }
+  {
+    "id": "ANAC-BAS-06-005",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.A",
+    "anacTopicTitle": "Metais ferrosos e ligas de aço",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.A",
+        "title": "Metais ferrosos e ligas de aço"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "À medida que o teor de carbono de um aço aumenta, o que ocorre, em regra?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Aumentam a ductilidade e a facilidade de conformação."
+      },
+      {
+        "id": "A",
+        "text": "Aumentam a dureza e a resistência, e diminui a ductilidade."
+      },
+      {
+        "id": "C",
+        "text": "Diminui a dureza, qualquer que seja o tratamento."
+      },
+      {
+        "id": "D",
+        "text": "O aço se torna automaticamente inoxidável."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Metais ferrosos e ligas de aço",
+        "locator": "Seção BAS.06, tópico BAS.06.A — Metais ferrosos e ligas de aço",
+        "note": "Conteúdo programático de Metais ferrosos e ligas de aço exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Mais carbono eleva a dureza e a resistência após têmpera, mas reduz ductilidade, tenacidade e soldabilidade.",
+      "whyOthersAreWrong": {
+        "B": "O efeito é oposto: mais carbono reduz a ductilidade.",
+        "C": "Com mais carbono, a temperabilidade e a dureza potencial aumentam.",
+        "D": "A inoxidabilidade depende do cromo, não do carbono."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-006",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.B",
-  "anacTopicTitle": "Ligas de alumínio e têmpera",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.B",
-    "title": "Ligas de alumínio e têmpera"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Na liga de alumínio 2024, qual é o principal elemento de liga?",
-  "options": [
-   {
-    "id": "A",
-    "text": "O zinco."
-   },
-   {
-    "id": "B",
-    "text": "O cobre."
-   },
-   {
-    "id": "C",
-    "text": "O chumbo."
-   },
-   {
-    "id": "D",
-    "text": "O estanho."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
-    "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Disposições aplicáveis a ligas de alumínio e têmpera na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a ligas de alumínio e têmpera."
-   }
-  ],
-  "explanation": {
-   "correct": "A série 2xxx tem o cobre como principal elemento de liga, conferindo alta resistência, típica de revestimentos e estruturas.",
-   "whyOthersAreWrong": {
-    "A": "O zinco é o elemento principal da série 7xxx.",
-    "C": "O chumbo não é elemento de liga estrutural do alumínio aeronáutico.",
-    "D": "O estanho não define a série 2xxx."
-   }
+  {
+    "id": "ANAC-BAS-06-006",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.B",
+    "anacTopicTitle": "Ligas de alumínio e têmpera",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.B",
+        "title": "Ligas de alumínio e têmpera"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Na liga de alumínio 2024, qual é o principal elemento de liga?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O zinco."
+      },
+      {
+        "id": "B",
+        "text": "O cobre."
+      },
+      {
+        "id": "C",
+        "text": "O chumbo."
+      },
+      {
+        "id": "D",
+        "text": "O estanho."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Ligas de alumínio e têmpera",
+        "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
+        "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A série 2xxx tem o cobre como principal elemento de liga, conferindo alta resistência, típica de revestimentos e estruturas.",
+      "whyOthersAreWrong": {
+        "A": "O zinco é o elemento principal da série 7xxx.",
+        "C": "O chumbo não é elemento de liga estrutural do alumínio aeronáutico.",
+        "D": "O estanho não define a série 2xxx."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-007",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.B",
-  "anacTopicTitle": "Ligas de alumínio e têmpera",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.B",
-    "title": "Ligas de alumínio e têmpera"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O que significa a têmpera T6 em uma liga de alumínio tratável termicamente?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Recozimento total, sem envelhecimento."
-   },
-   {
-    "id": "B",
-    "text": "Trabalho a frio, sem nenhum tratamento térmico."
-   },
-   {
-    "id": "D",
-    "text": "Resfriamento ao ar logo após a fundição, sem mais nada."
-   },
-   {
-    "id": "C",
-    "text": "Solubilização seguida de envelhecimento artificial (precipitação)."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
-    "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Disposições aplicáveis a ligas de alumínio e têmpera na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a ligas de alumínio e têmpera."
-   }
-  ],
-  "explanation": {
-   "correct": "T6 significa tratamento de solubilização seguido de envelhecimento artificial, que precipita fases endurecedoras e eleva a resistência.",
-   "whyOthersAreWrong": {
-    "A": "O recozimento corresponde à condição O, não à T6.",
-    "B": "Trabalho a frio é indicado pela letra H, não por T6.",
-    "D": "A T6 exige solubilização e envelhecimento controlado, não simples resfriamento."
-   }
+  {
+    "id": "ANAC-BAS-06-007",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.B",
+    "anacTopicTitle": "Ligas de alumínio e têmpera",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.B",
+        "title": "Ligas de alumínio e têmpera"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O que significa a têmpera T6 em uma liga de alumínio tratável termicamente?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recozimento total, sem envelhecimento."
+      },
+      {
+        "id": "B",
+        "text": "Trabalho a frio, sem nenhum tratamento térmico."
+      },
+      {
+        "id": "D",
+        "text": "Resfriamento ao ar logo após a fundição, sem mais nada."
+      },
+      {
+        "id": "C",
+        "text": "Solubilização seguida de envelhecimento artificial (precipitação)."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Ligas de alumínio e têmpera",
+        "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
+        "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "T6 significa tratamento de solubilização seguido de envelhecimento artificial, que precipita fases endurecedoras e eleva a resistência.",
+      "whyOthersAreWrong": {
+        "A": "O recozimento corresponde à condição O, não à T6.",
+        "B": "Trabalho a frio é indicado pela letra H, não por T6.",
+        "D": "A T6 exige solubilização e envelhecimento controlado, não simples resfriamento."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-008",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.B",
-  "anacTopicTitle": "Ligas de alumínio e têmpera",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.B",
-    "title": "Ligas de alumínio e têmpera"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O que é o alclad em chapas de liga de alumínio de alta resistência?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Uma camada de tinta epóxi aplicada após a montagem."
-   },
-   {
-    "id": "B",
-    "text": "Uma camada de zinco aplicada por imersão a quente."
-   },
-   {
-    "id": "D",
-    "text": "Uma camada superficial de alumínio de alta pureza ligada metalurgicamente à liga."
-   },
-   {
-    "id": "C",
-    "text": "Um filme plástico adesivo de proteção temporária."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
-    "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Disposições aplicáveis a ligas de alumínio e têmpera na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a ligas de alumínio e têmpera."
-   }
-  ],
-  "explanation": {
-   "correct": "O alclad reveste o núcleo resistente com alumínio puro, muito mais resistente à corrosão, protegendo a chapa.",
-   "whyOthersAreWrong": {
-    "A": "O alclad é metálico e faz parte da chapa; não é pintura.",
-    "B": "Zinco por imersão é galvanização, típica de aços.",
-    "C": "Filme plástico é proteção temporária de transporte, não alclad."
-   }
+  {
+    "id": "ANAC-BAS-06-008",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.B",
+    "anacTopicTitle": "Ligas de alumínio e têmpera",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.B",
+        "title": "Ligas de alumínio e têmpera"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O que é o alclad em chapas de liga de alumínio de alta resistência?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uma camada de tinta epóxi aplicada após a montagem."
+      },
+      {
+        "id": "B",
+        "text": "Uma camada de zinco aplicada por imersão a quente."
+      },
+      {
+        "id": "D",
+        "text": "Uma camada superficial de alumínio de alta pureza ligada metalurgicamente à liga."
+      },
+      {
+        "id": "C",
+        "text": "Um filme plástico adesivo de proteção temporária."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Ligas de alumínio e têmpera",
+        "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
+        "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O alclad reveste o núcleo resistente com alumínio puro, muito mais resistente à corrosão, protegendo a chapa.",
+      "whyOthersAreWrong": {
+        "A": "O alclad é metálico e faz parte da chapa; não é pintura.",
+        "B": "Zinco por imersão é galvanização, típica de aços.",
+        "C": "Filme plástico é proteção temporária de transporte, não alclad."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-009",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.B",
-  "anacTopicTitle": "Ligas de alumínio e têmpera",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.B",
-    "title": "Ligas de alumínio e têmpera"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual liga de alumínio é conhecida pela resistência mecânica mais elevada, usada em longarinas e conexões estruturais?",
-  "options": [
-   {
-    "id": "A",
-    "text": "A liga 7075, cujo principal elemento de liga é o zinco."
-   },
-   {
-    "id": "B",
-    "text": "A liga 1100, de alumínio comercialmente puro."
-   },
-   {
-    "id": "C",
-    "text": "A liga 3003, de alumínio-manganês."
-   },
-   {
-    "id": "D",
-    "text": "A liga 5052, de alumínio-magnésio."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
-    "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Disposições aplicáveis a ligas de alumínio e têmpera na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a ligas de alumínio e têmpera."
-   }
-  ],
-  "explanation": {
-   "correct": "A 7075 (Al-Zn-Mg-Cu) está entre as ligas de alumínio mais resistentes, empregada em componentes estruturais críticos.",
-   "whyOthersAreWrong": {
-    "B": "A 1100 é quase alumínio puro, de baixa resistência.",
-    "C": "A 3003 é liga não tratável, de resistência moderada, para usos gerais.",
-    "D": "A 5052 tem boa resistência à corrosão marinha, mas resistência bem menor que a da 7075."
-   }
+  {
+    "id": "ANAC-BAS-06-009",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.B",
+    "anacTopicTitle": "Ligas de alumínio e têmpera",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.B",
+        "title": "Ligas de alumínio e têmpera"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual liga de alumínio é conhecida pela resistência mecânica mais elevada, usada em longarinas e conexões estruturais?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A liga 7075, cujo principal elemento de liga é o zinco."
+      },
+      {
+        "id": "B",
+        "text": "A liga 1100, de alumínio comercialmente puro."
+      },
+      {
+        "id": "C",
+        "text": "A liga 3003, de alumínio-manganês."
+      },
+      {
+        "id": "D",
+        "text": "A liga 5052, de alumínio-magnésio."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Ligas de alumínio e têmpera",
+        "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
+        "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A 7075 (Al-Zn-Mg-Cu) está entre as ligas de alumínio mais resistentes, empregada em componentes estruturais críticos.",
+      "whyOthersAreWrong": {
+        "B": "A 1100 é quase alumínio puro, de baixa resistência.",
+        "C": "A 3003 é liga não tratável, de resistência moderada, para usos gerais.",
+        "D": "A 5052 tem boa resistência à corrosão marinha, mas resistência bem menor que a da 7075."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-010",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.B",
-  "anacTopicTitle": "Ligas de alumínio e têmpera",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.B",
-    "title": "Ligas de alumínio e têmpera"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O que acontece com uma liga de alumínio tratável quando ela é recozida (condição O)?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Ela atinge sua máxima resistência mecânica."
-   },
-   {
-    "id": "C",
-    "text": "Ela se torna impossível de conformar."
-   },
-   {
-    "id": "B",
-    "text": "Ela atinge sua condição mais macia e dúctil, com menor resistência."
-   },
-   {
-    "id": "D",
-    "text": "Ela ganha automaticamente uma camada anodizada."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
-    "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Ligas de alumínio e têmpera",
-    "locator": "Disposições aplicáveis a ligas de alumínio e têmpera na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a ligas de alumínio e têmpera."
-   }
-  ],
-  "explanation": {
-   "correct": "O recozimento alivia tensões e redistribui os precipitados, deixando a liga macia e fácil de conformar.",
-   "whyOthersAreWrong": {
-    "A": "A máxima resistência ocorre em têmperas como a T6, não no recozimento.",
-    "C": "É o contrário: recozida, a liga se conforma com mais facilidade.",
-    "D": "Anodização é processo eletroquímico separado do recozimento."
-   }
+  {
+    "id": "ANAC-BAS-06-010",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.B",
+    "anacTopicTitle": "Ligas de alumínio e têmpera",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.B",
+        "title": "Ligas de alumínio e têmpera"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O que acontece com uma liga de alumínio tratável quando ela é recozida (condição O)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ela atinge sua máxima resistência mecânica."
+      },
+      {
+        "id": "C",
+        "text": "Ela se torna impossível de conformar."
+      },
+      {
+        "id": "B",
+        "text": "Ela atinge sua condição mais macia e dúctil, com menor resistência."
+      },
+      {
+        "id": "D",
+        "text": "Ela ganha automaticamente uma camada anodizada."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Ligas de alumínio e têmpera",
+        "locator": "Seção BAS.06, tópico BAS.06.B — Ligas de alumínio e têmpera",
+        "note": "Conteúdo programático de Ligas de alumínio e têmpera exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O recozimento alivia tensões e redistribui os precipitados, deixando a liga macia e fácil de conformar.",
+      "whyOthersAreWrong": {
+        "A": "A máxima resistência ocorre em têmperas como a T6, não no recozimento.",
+        "C": "É o contrário: recozida, a liga se conforma com mais facilidade.",
+        "D": "Anodização é processo eletroquímico separado do recozimento."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-011",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.C",
-  "anacTopicTitle": "Magnésio, titânio e outros metais",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.C",
-    "title": "Magnésio, titânio e outros metais"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é a principal limitação prática das ligas de magnésio na manutenção aeronáutica?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Sua elevada suscetibilidade à corrosão e a inflamabilidade de aparas e pós."
-   },
-   {
-    "id": "A",
-    "text": "Sua densidade maior que a do aço."
-   },
-   {
-    "id": "B",
-    "text": "Sua impossibilidade de serem usinadas."
-   },
-   {
-    "id": "D",
-    "text": "Sua resistência excessiva, que quebra as ferramentas."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
-    "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Disposições aplicáveis a magnésio, titânio e outros metais na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a magnésio, titânio e outros metais."
-   }
-  ],
-  "explanation": {
-   "correct": "O magnésio é muito leve, mas corrói com facilidade e limalhas e pós podem se inflamar, exigindo cuidados especiais.",
-   "whyOthersAreWrong": {
-    "A": "O magnésio é mais leve que o alumínio e bem menos denso que o aço.",
-    "B": "O magnésio é facilmente usinável — justamente daí vem o risco das aparas.",
-    "D": "O problema não é resistência excessiva, e sim corrosão e fogo."
-   }
+  {
+    "id": "ANAC-BAS-06-011",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.C",
+    "anacTopicTitle": "Magnésio, titânio e outros metais",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.C",
+        "title": "Magnésio, titânio e outros metais"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é a principal limitação prática das ligas de magnésio na manutenção aeronáutica?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Sua elevada suscetibilidade à corrosão e a inflamabilidade de aparas e pós."
+      },
+      {
+        "id": "A",
+        "text": "Sua densidade maior que a do aço."
+      },
+      {
+        "id": "B",
+        "text": "Sua impossibilidade de serem usinadas."
+      },
+      {
+        "id": "D",
+        "text": "Sua resistência excessiva, que quebra as ferramentas."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Magnésio, titânio e outros metais",
+        "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
+        "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O magnésio é muito leve, mas corrói com facilidade e limalhas e pós podem se inflamar, exigindo cuidados especiais.",
+      "whyOthersAreWrong": {
+        "A": "O magnésio é mais leve que o alumínio e bem menos denso que o aço.",
+        "B": "O magnésio é facilmente usinável — justamente daí vem o risco das aparas.",
+        "D": "O problema não é resistência excessiva, e sim corrosão e fogo."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-012",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.C",
-  "anacTopicTitle": "Magnésio, titânio e outros metais",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.C",
-    "title": "Magnésio, titânio e outros metais"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Por que o titânio é empregado em áreas quentes e em componentes de motores aeronáuticos?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Porque é o metal estrutural mais barato disponível."
-   },
-   {
-    "id": "D",
-    "text": "Porque mantém boa resistência em temperaturas elevadas e resiste bem à corrosão."
-   },
-   {
-    "id": "B",
-    "text": "Porque é mais leve que o magnésio em igual volume."
-   },
-   {
-    "id": "C",
-    "text": "Porque pode ser soldado sem proteção gasosa."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
-    "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Disposições aplicáveis a magnésio, titânio e outros metais na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a magnésio, titânio e outros metais."
-   }
-  ],
-  "explanation": {
-   "correct": "O titânio combina resistência específica alta, bom desempenho a quente e excelente resistência à corrosão.",
-   "whyOthersAreWrong": {
-    "A": "O titânio é caro; seu uso se justifica pelo desempenho.",
-    "B": "O titânio é mais denso que o magnésio e que o alumínio.",
-    "C": "A soldagem do titânio exige atmosfera inerte rigorosa."
-   }
+  {
+    "id": "ANAC-BAS-06-012",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.C",
+    "anacTopicTitle": "Magnésio, titânio e outros metais",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.C",
+        "title": "Magnésio, titânio e outros metais"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Por que o titânio é empregado em áreas quentes e em componentes de motores aeronáuticos?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Porque é o metal estrutural mais barato disponível."
+      },
+      {
+        "id": "D",
+        "text": "Porque mantém boa resistência em temperaturas elevadas e resiste bem à corrosão."
+      },
+      {
+        "id": "B",
+        "text": "Porque é mais leve que o magnésio em igual volume."
+      },
+      {
+        "id": "C",
+        "text": "Porque pode ser soldado sem proteção gasosa."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Magnésio, titânio e outros metais",
+        "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
+        "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O titânio combina resistência específica alta, bom desempenho a quente e excelente resistência à corrosão.",
+      "whyOthersAreWrong": {
+        "A": "O titânio é caro; seu uso se justifica pelo desempenho.",
+        "B": "O titânio é mais denso que o magnésio e que o alumínio.",
+        "C": "A soldagem do titânio exige atmosfera inerte rigorosa."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-013",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.C",
-  "anacTopicTitle": "Magnésio, titânio e outros metais",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.C",
-    "title": "Magnésio, titânio e outros metais"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Ligas de níquel, como o Inconel, são escolhidas para escapamentos e partes de turbinas principalmente por:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Serem magnéticas em qualquer temperatura."
-   },
-   {
-    "id": "C",
-    "text": "Terem o menor custo entre as ligas aeronáuticas."
-   },
-   {
-    "id": "A",
-    "text": "Manterem a resistência e resistirem à oxidação em temperaturas muito altas."
-   },
-   {
-    "id": "D",
-    "text": "Serem mais leves que as ligas de alumínio."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
-    "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Disposições aplicáveis a magnésio, titânio e outros metais na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a magnésio, titânio e outros metais."
-   }
-  ],
-  "explanation": {
-   "correct": "As superligas de níquel suportam temperaturas que enfraqueceriam aços e titânio, resistindo à oxidação a quente.",
-   "whyOthersAreWrong": {
-    "B": "O magnetismo não é o critério de seleção para essas aplicações.",
-    "C": "As superligas de níquel estão entre os materiais mais caros.",
-    "D": "São bem mais densas que o alumínio; o ganho é térmico, não de peso."
-   }
+  {
+    "id": "ANAC-BAS-06-013",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.C",
+    "anacTopicTitle": "Magnésio, titânio e outros metais",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.C",
+        "title": "Magnésio, titânio e outros metais"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ligas de níquel, como o Inconel, são escolhidas para escapamentos e partes de turbinas principalmente por:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Serem magnéticas em qualquer temperatura."
+      },
+      {
+        "id": "C",
+        "text": "Terem o menor custo entre as ligas aeronáuticas."
+      },
+      {
+        "id": "A",
+        "text": "Manterem a resistência e resistirem à oxidação em temperaturas muito altas."
+      },
+      {
+        "id": "D",
+        "text": "Serem mais leves que as ligas de alumínio."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Magnésio, titânio e outros metais",
+        "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
+        "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "As superligas de níquel suportam temperaturas que enfraqueceriam aços e titânio, resistindo à oxidação a quente.",
+      "whyOthersAreWrong": {
+        "B": "O magnetismo não é o critério de seleção para essas aplicações.",
+        "C": "As superligas de níquel estão entre os materiais mais caros.",
+        "D": "São bem mais densas que o alumínio; o ganho é térmico, não de peso."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-014",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.C",
-  "anacTopicTitle": "Magnésio, titânio e outros metais",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.C",
-    "title": "Magnésio, titânio e outros metais"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em contatos elétricos e buchas de aeronaves, o cobre e suas ligas são valorizados sobretudo por:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Sua baixíssima densidade."
-   },
-   {
-    "id": "C",
-    "text": "Sua resistência à tração superior à do aço 4130."
-   },
-   {
-    "id": "B",
-    "text": "Sua alta condutividade elétrica e térmica."
-   },
-   {
-    "id": "D",
-    "text": "Sua total imunidade à corrosão."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
-    "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Disposições aplicáveis a magnésio, titânio e outros metais na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a magnésio, titânio e outros metais."
-   }
-  ],
-  "explanation": {
-   "correct": "Cobre e ligas como bronze e latão conduzem bem eletricidade e calor, úteis em terminais, buchas e mancais.",
-   "whyOthersAreWrong": {
-    "A": "O cobre é denso, cerca de três vezes o alumínio.",
-    "C": "As ligas de cobre não superam os aços estruturais em tração.",
-    "D": "O cobre também corrói e forma pátina; não é imune."
-   }
+  {
+    "id": "ANAC-BAS-06-014",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.C",
+    "anacTopicTitle": "Magnésio, titânio e outros metais",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.C",
+        "title": "Magnésio, titânio e outros metais"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em contatos elétricos e buchas de aeronaves, o cobre e suas ligas são valorizados sobretudo por:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sua baixíssima densidade."
+      },
+      {
+        "id": "C",
+        "text": "Sua resistência à tração superior à do aço 4130."
+      },
+      {
+        "id": "B",
+        "text": "Sua alta condutividade elétrica e térmica."
+      },
+      {
+        "id": "D",
+        "text": "Sua total imunidade à corrosão."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Magnésio, titânio e outros metais",
+        "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
+        "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Cobre e ligas como bronze e latão conduzem bem eletricidade e calor, úteis em terminais, buchas e mancais.",
+      "whyOthersAreWrong": {
+        "A": "O cobre é denso, cerca de três vezes o alumínio.",
+        "C": "As ligas de cobre não superam os aços estruturais em tração.",
+        "D": "O cobre também corrói e forma pátina; não é imune."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-015",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.C",
-  "anacTopicTitle": "Magnésio, titânio e outros metais",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.C",
-    "title": "Magnésio, titânio e outros metais"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Ao armazenar chapas de magnésio em uma oficina, qual cuidado é correto?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Guardá-las junto a panos embebidos em óleo e solvente."
-   },
-   {
-    "id": "C",
-    "text": "Mantê-las secas e separadas da umidade e de metais dissimilares."
-   },
-   {
-    "id": "B",
-    "text": "Empilhá-las diretamente sobre chapas de aço úmidas."
-   },
-   {
-    "id": "D",
-    "text": "Lixá-las deixando o pó acumulado sobre a bancada."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
-    "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Magnésio, titânio e outros metais",
-    "locator": "Disposições aplicáveis a magnésio, titânio e outros metais na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a magnésio, titânio e outros metais."
-   }
-  ],
-  "explanation": {
-   "correct": "Ambiente seco e isolamento de metais dissimilares reduzem a corrosão galvânica e os riscos associados ao magnésio.",
-   "whyOthersAreWrong": {
-    "A": "Panos com solvente aumentam o risco de incêndio e de contaminação.",
-    "B": "O contato com aço úmido acelera a corrosão galvânica do magnésio.",
-    "D": "Pó de magnésio acumulado é inflamável e deve ser removido com segurança."
-   }
+  {
+    "id": "ANAC-BAS-06-015",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.C",
+    "anacTopicTitle": "Magnésio, titânio e outros metais",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.C",
+        "title": "Magnésio, titânio e outros metais"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ao armazenar chapas de magnésio em uma oficina, qual cuidado é correto?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guardá-las junto a panos embebidos em óleo e solvente."
+      },
+      {
+        "id": "C",
+        "text": "Mantê-las secas e separadas da umidade e de metais dissimilares."
+      },
+      {
+        "id": "B",
+        "text": "Empilhá-las diretamente sobre chapas de aço úmidas."
+      },
+      {
+        "id": "D",
+        "text": "Lixá-las deixando o pó acumulado sobre a bancada."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Magnésio, titânio e outros metais",
+        "locator": "Seção BAS.06, tópico BAS.06.C — Magnésio, titânio e outros metais",
+        "note": "Conteúdo programático de Magnésio, titânio e outros metais exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Ambiente seco e isolamento de metais dissimilares reduzem a corrosão galvânica e os riscos associados ao magnésio.",
+      "whyOthersAreWrong": {
+        "A": "Panos com solvente aumentam o risco de incêndio e de contaminação.",
+        "B": "O contato com aço úmido acelera a corrosão galvânica do magnésio.",
+        "D": "Pó de magnésio acumulado é inflamável e deve ser removido com segurança."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-016",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.D",
-  "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.D",
-    "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Por que a madeira de spruce foi historicamente preferida em estruturas de aeronaves leves?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Por sua excelente relação resistência/peso e pela grã reta e uniforme."
-   },
-   {
-    "id": "A",
-    "text": "Porque ela é imune à umidade, sem nenhum verniz."
-   },
-   {
-    "id": "B",
-    "text": "Porque ela é mais resistente que o aço em tração."
-   },
-   {
-    "id": "C",
-    "text": "Porque ela dispensa inspeção de apodrecimento."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Disposições aplicáveis a materiais não metálicos (madeira, tecidos, plásticos, borracha) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a materiais não metálicos (madeira, tecidos, plásticos, borracha)."
-   }
-  ],
-  "explanation": {
-   "correct": "O spruce combina leveza, resistência adequada e grã uniforme, ideal para longarinas e nervuras de aeronaves leves.",
-   "whyOthersAreWrong": {
-    "A": "A madeira absorve umidade e precisa de proteção com verniz.",
-    "B": "Sua resistência absoluta é muito menor que a do aço.",
-    "C": "A madeira exige inspeção de fungos, umidade e descolamento."
-   }
+  {
+    "id": "ANAC-BAS-06-016",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.D",
+    "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.D",
+        "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Por que a madeira de spruce foi historicamente preferida em estruturas de aeronaves leves?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Por sua excelente relação resistência/peso e pela grã reta e uniforme."
+      },
+      {
+        "id": "A",
+        "text": "Porque ela é imune à umidade, sem nenhum verniz."
+      },
+      {
+        "id": "B",
+        "text": "Porque ela é mais resistente que o aço em tração."
+      },
+      {
+        "id": "C",
+        "text": "Porque ela dispensa inspeção de apodrecimento."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O spruce combina leveza, resistência adequada e grã uniforme, ideal para longarinas e nervuras de aeronaves leves.",
+      "whyOthersAreWrong": {
+        "A": "A madeira absorve umidade e precisa de proteção com verniz.",
+        "B": "Sua resistência absoluta é muito menor que a do aço.",
+        "C": "A madeira exige inspeção de fungos, umidade e descolamento."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "A03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "A03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-017",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.D",
-  "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.D",
-    "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Nos revestimentos de tecido de aeronaves clássicas, qual é a função do dope (verniz tensor)?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Substituir a estrutura primária da asa."
-   },
-   {
-    "id": "C",
-    "text": "Aumentar a condutividade elétrica do revestimento."
-   },
-   {
-    "id": "D",
-    "text": "Servir como reserva de combustível em emergência."
-   },
-   {
-    "id": "A",
-    "text": "Tensionar o tecido e protegê-lo contra umidade e raios ultravioleta."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Disposições aplicáveis a materiais não metálicos (madeira, tecidos, plásticos, borracha) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a materiais não metálicos (madeira, tecidos, plásticos, borracha)."
-   }
-  ],
-  "explanation": {
-   "correct": "O dope contrai e tensiona o tecido ao secar e o protege do ambiente, contribuindo para o perfil aerodinâmico.",
-   "whyOthersAreWrong": {
-    "B": "O tecido entelado não substitui a estrutura primária.",
-    "C": "O dope não tem função elétrica.",
-    "D": "O dope é inflamável e jamais é usado como combustível."
-   }
+  {
+    "id": "ANAC-BAS-06-017",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.D",
+    "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.D",
+        "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Nos revestimentos de tecido de aeronaves clássicas, qual é a função do dope (verniz tensor)?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Substituir a estrutura primária da asa."
+      },
+      {
+        "id": "C",
+        "text": "Aumentar a condutividade elétrica do revestimento."
+      },
+      {
+        "id": "D",
+        "text": "Servir como reserva de combustível em emergência."
+      },
+      {
+        "id": "A",
+        "text": "Tensionar o tecido e protegê-lo contra umidade e raios ultravioleta."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O dope contrai e tensiona o tecido ao secar e o protege do ambiente, contribuindo para o perfil aerodinâmico.",
+      "whyOthersAreWrong": {
+        "B": "O tecido entelado não substitui a estrutura primária.",
+        "C": "O dope não tem função elétrica.",
+        "D": "O dope é inflamável e jamais é usado como combustível."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "A03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "A03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-018",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.D",
-  "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.D",
-    "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Transparências (para-brisas e janelas) de aeronaves leves são geralmente feitas de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Vidro comum igual ao de automóveis antigos."
-   },
-   {
-    "id": "B",
-    "text": "Plástico acrílico, leve e moldável, sensível a solventes inadequados."
-   },
-   {
-    "id": "C",
-    "text": "Madeira laminada com verniz transparente."
-   },
-   {
-    "id": "D",
-    "text": "Borracha sintética transparente."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Disposições aplicáveis a materiais não metálicos (madeira, tecidos, plásticos, borracha) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a materiais não metálicos (madeira, tecidos, plásticos, borracha)."
-   }
-  ],
-  "explanation": {
-   "correct": "O acrílico (e, em alguns casos, o policarbonato) oferece leveza e moldabilidade; deve ser limpo com produtos compatíveis para não trincar.",
-   "whyOthersAreWrong": {
-    "A": "O vidro é pesado e frágil para a maioria das aeronaves leves.",
-    "C": "Madeira não é transparente nem usada em para-brisas.",
-    "D": "Borracha não é material de transparências."
-   }
+  {
+    "id": "ANAC-BAS-06-018",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.D",
+    "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.D",
+        "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Transparências (para-brisas e janelas) de aeronaves leves são geralmente feitas de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vidro comum igual ao de automóveis antigos."
+      },
+      {
+        "id": "B",
+        "text": "Plástico acrílico, leve e moldável, sensível a solventes inadequados."
+      },
+      {
+        "id": "C",
+        "text": "Madeira laminada com verniz transparente."
+      },
+      {
+        "id": "D",
+        "text": "Borracha sintética transparente."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O acrílico (e, em alguns casos, o policarbonato) oferece leveza e moldabilidade; deve ser limpo com produtos compatíveis para não trincar.",
+      "whyOthersAreWrong": {
+        "A": "O vidro é pesado e frágil para a maioria das aeronaves leves.",
+        "C": "Madeira não é transparente nem usada em para-brisas.",
+        "D": "Borracha não é material de transparências."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-019",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.D",
-  "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.D",
-    "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual agente é conhecido por deteriorar fortemente componentes de borracha aeronáutica?",
-  "options": [
-   {
-    "id": "C",
-    "text": "O ozônio, que provoca rachaduras superficiais sob tensão."
-   },
-   {
-    "id": "A",
-    "text": "O nitrogênio seco usado nos pneus."
-   },
-   {
-    "id": "B",
-    "text": "A água destilada em temperatura ambiente."
-   },
-   {
-    "id": "D",
-    "text": "A luz de cabine de baixa intensidade."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Disposições aplicáveis a materiais não metálicos (madeira, tecidos, plásticos, borracha) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a materiais não metálicos (madeira, tecidos, plásticos, borracha)."
-   }
-  ],
-  "explanation": {
-   "correct": "O ozônio ataca as ligações da borracha causando trincas, sobretudo em peças tensionadas e expostas ao ar.",
-   "whyOthersAreWrong": {
-    "A": "O nitrogênio seco é inerte e até protege o interior do pneu.",
-    "B": "A água destilada não é o agente clássico de degradação da borracha.",
-    "D": "A degradação típica vem de ozônio, calor, óleos e UV, não da luz de cabine."
-   }
+  {
+    "id": "ANAC-BAS-06-019",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.D",
+    "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.D",
+        "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual agente é conhecido por deteriorar fortemente componentes de borracha aeronáutica?",
+    "options": [
+      {
+        "id": "C",
+        "text": "O ozônio, que provoca rachaduras superficiais sob tensão."
+      },
+      {
+        "id": "A",
+        "text": "O nitrogênio seco usado nos pneus."
+      },
+      {
+        "id": "B",
+        "text": "A água destilada em temperatura ambiente."
+      },
+      {
+        "id": "D",
+        "text": "A luz de cabine de baixa intensidade."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O ozônio ataca as ligações da borracha causando trincas, sobretudo em peças tensionadas e expostas ao ar.",
+      "whyOthersAreWrong": {
+        "A": "O nitrogênio seco é inerte e até protege o interior do pneu.",
+        "B": "A água destilada não é o agente clássico de degradação da borracha.",
+        "D": "A degradação típica vem de ozônio, calor, óleos e UV, não da luz de cabine."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-020",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.D",
-  "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.D",
-    "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um compósito de fibra de vidro com resina, qual é o papel da matriz de resina?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Servir apenas como tinta de acabamento externo."
-   },
-   {
-    "id": "B",
-    "text": "Substituir completamente as fibras na resistência à tração."
-   },
-   {
-    "id": "C",
-    "text": "Impedir qualquer transferência de carga entre as fibras."
-   },
-   {
-    "id": "D",
-    "text": "Unir as fibras, transferir cargas entre elas e proteger o reforço."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
-    "locator": "Disposições aplicáveis a materiais não metálicos (madeira, tecidos, plásticos, borracha) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a materiais não metálicos (madeira, tecidos, plásticos, borracha)."
-   }
-  ],
-  "explanation": {
-   "correct": "A matriz mantém as fibras posicionadas, distribui e transfere esforços e as protege do ambiente; as fibras suportam a maior parte da tração.",
-   "whyOthersAreWrong": {
-    "A": "A matriz é estrutural, não apenas acabamento.",
-    "B": "Quem resiste à tração são principalmente as fibras, não a resina sozinha.",
-    "C": "A matriz existe justamente para transferir carga entre as fibras."
-   }
+  {
+    "id": "ANAC-BAS-06-020",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.D",
+    "anacTopicTitle": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.D",
+        "title": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um compósito de fibra de vidro com resina, qual é o papel da matriz de resina?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Servir apenas como tinta de acabamento externo."
+      },
+      {
+        "id": "B",
+        "text": "Substituir completamente as fibras na resistência à tração."
+      },
+      {
+        "id": "C",
+        "text": "Impedir qualquer transferência de carga entre as fibras."
+      },
+      {
+        "id": "D",
+        "text": "Unir as fibras, transferir cargas entre elas e proteger o reforço."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "locator": "Seção BAS.06, tópico BAS.06.D — Materiais não metálicos (madeira, tecidos, plásticos, borracha)",
+        "note": "Conteúdo programático de Materiais não metálicos (madeira, tecidos, plásticos, borracha) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A matriz mantém as fibras posicionadas, distribui e transfere esforços e as protege do ambiente; as fibras suportam a maior parte da tração.",
+      "whyOthersAreWrong": {
+        "A": "A matriz é estrutural, não apenas acabamento.",
+        "B": "Quem resiste à tração são principalmente as fibras, não a resina sozinha.",
+        "C": "A matriz existe justamente para transferir carga entre as fibras."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-021",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.E",
-  "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.E",
-    "title": "Fixadores (parafusos, rebites, porcas — identificação)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um parafuso aeronáutico (bolt), qual região deve, preferencialmente, suportar as cargas de cisalhamento de uma junta?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Os primeiros filetes da rosca, dentro da porca."
-   },
-   {
-    "id": "A",
-    "text": "O fuste liso (parte sem rosca) do parafuso."
-   },
-   {
-    "id": "C",
-    "text": "A cabeça do parafuso, isoladamente."
-   },
-   {
-    "id": "D",
-    "text": "A arruela colocada sob a porca."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
-    "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Disposições aplicáveis a fixadores (parafusos, rebites, porcas — identificação) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a fixadores (parafusos, rebites, porcas — identificação)."
-   }
-  ],
-  "explanation": {
-   "correct": "O fuste liso tem seção plena e é dimensionado para o cisalhamento; a rosca na área de corte reduz a seção resistente.",
-   "whyOthersAreWrong": {
-    "B": "A rosca na zona de cisalhamento reduz a área e concentra tensões.",
-    "C": "A cabeça transmite o aperto; não é a seção de corte projetada.",
-    "D": "A arruela distribui a pressão; não é o elemento de cisalhamento."
-   }
+  {
+    "id": "ANAC-BAS-06-021",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.E",
+    "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.E",
+        "title": "Fixadores (parafusos, rebites, porcas — identificação)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um parafuso aeronáutico (bolt), qual região deve, preferencialmente, suportar as cargas de cisalhamento de uma junta?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Os primeiros filetes da rosca, dentro da porca."
+      },
+      {
+        "id": "A",
+        "text": "O fuste liso (parte sem rosca) do parafuso."
+      },
+      {
+        "id": "C",
+        "text": "A cabeça do parafuso, isoladamente."
+      },
+      {
+        "id": "D",
+        "text": "A arruela colocada sob a porca."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
+        "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
+        "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O fuste liso tem seção plena e é dimensionado para o cisalhamento; a rosca na área de corte reduz a seção resistente.",
+      "whyOthersAreWrong": {
+        "B": "A rosca na zona de cisalhamento reduz a área e concentra tensões.",
+        "C": "A cabeça transmite o aperto; não é a seção de corte projetada.",
+        "D": "A arruela distribui a pressão; não é o elemento de cisalhamento."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-022",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.E",
-  "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.E",
-    "title": "Fixadores (parafusos, rebites, porcas — identificação)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Como se identifica, em regra, a liga de um rebite sólido de alumínio?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas pela cor da embalagem do lote."
-   },
-   {
-    "id": "C",
-    "text": "Pelo som que o rebite faz ao cair no chão."
-   },
-   {
-    "id": "D",
-    "text": "Rebites não têm nenhuma forma de identificação."
-   },
-   {
-    "id": "B",
-    "text": "Pelas marcas na cabeça do rebite, características de cada liga."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
-    "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Disposições aplicáveis a fixadores (parafusos, rebites, porcas — identificação) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a fixadores (parafusos, rebites, porcas — identificação)."
-   }
-  ],
-  "explanation": {
-   "correct": "As marcas na cabeça identificam a liga conforme a tabela padronizada (AC 43.13-1B, Tabela 4-8): a pequena cavidade (dimple) é dos rebites 2117 (código AD); os rebites 2024 (código DD) têm dois traços em relevo na cabeça.",
-   "whyOthersAreWrong": {
-    "A": "A cor da embalagem não é método confiável de identificação.",
-    "C": "O som ao cair não identifica liga alguma.",
-    "D": "Existem marcas padronizadas de identificação na cabeça."
-   }
+  {
+    "id": "ANAC-BAS-06-022",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.E",
+    "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.E",
+        "title": "Fixadores (parafusos, rebites, porcas — identificação)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Como se identifica, em regra, a liga de um rebite sólido de alumínio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas pela cor da embalagem do lote."
+      },
+      {
+        "id": "C",
+        "text": "Pelo som que o rebite faz ao cair no chão."
+      },
+      {
+        "id": "D",
+        "text": "Rebites não têm nenhuma forma de identificação."
+      },
+      {
+        "id": "B",
+        "text": "Pelas marcas na cabeça do rebite, características de cada liga."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
+        "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
+        "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "As marcas na cabeça identificam a liga conforme a tabela padronizada (AC 43.13-1B, Tabela 4-8): a pequena cavidade (dimple) é dos rebites 2117 (código AD); os rebites 2024 (código DD) têm dois traços em relevo na cabeça.",
+      "whyOthersAreWrong": {
+        "A": "A cor da embalagem não é método confiável de identificação.",
+        "C": "O som ao cair não identifica liga alguma.",
+        "D": "Existem marcas padronizadas de identificação na cabeça."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-023",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.E",
-  "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.E",
-    "title": "Fixadores (parafusos, rebites, porcas — identificação)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é a limitação clássica das porcas autotravantes com inserto de fibra (nylon)?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Não devem ser usadas onde a temperatura ultrapassa o limite do inserto (cerca de 120 °C)."
-   },
-   {
-    "id": "A",
-    "text": "Elas nunca podem ser reutilizadas em nenhuma situação."
-   },
-   {
-    "id": "B",
-    "text": "Elas só funcionam em parafusos de aço inoxidável."
-   },
-   {
-    "id": "D",
-    "text": "Elas dispensam qualquer torque de aperto."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
-    "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Disposições aplicáveis a fixadores (parafusos, rebites, porcas — identificação) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a fixadores (parafusos, rebites, porcas — identificação)."
-   }
-  ],
-  "explanation": {
-   "correct": "O inserto de fibra perde a capacidade de travamento com calor excessivo; em áreas quentes, usam-se porcas autotravantes totalmente metálicas.",
-   "whyOthersAreWrong": {
-    "A": "Podem ser reutilizadas se o torque de travamento ainda estiver dentro do limite.",
-    "B": "Funcionam com diversos materiais de parafuso compatíveis.",
-    "D": "Todo fixador rosqueado exige o torque especificado."
-   }
+  {
+    "id": "ANAC-BAS-06-023",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.E",
+    "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.E",
+        "title": "Fixadores (parafusos, rebites, porcas — identificação)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é a limitação clássica das porcas autotravantes com inserto de fibra (nylon)?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Não devem ser usadas onde a temperatura ultrapassa o limite do inserto (cerca de 120 °C)."
+      },
+      {
+        "id": "A",
+        "text": "Elas nunca podem ser reutilizadas em nenhuma situação."
+      },
+      {
+        "id": "B",
+        "text": "Elas só funcionam em parafusos de aço inoxidável."
+      },
+      {
+        "id": "D",
+        "text": "Elas dispensam qualquer torque de aperto."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
+        "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
+        "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O inserto de fibra perde a capacidade de travamento com calor excessivo; em áreas quentes, usam-se porcas autotravantes totalmente metálicas.",
+      "whyOthersAreWrong": {
+        "A": "Podem ser reutilizadas se o torque de travamento ainda estiver dentro do limite.",
+        "B": "Funcionam com diversos materiais de parafuso compatíveis.",
+        "D": "Todo fixador rosqueado exige o torque especificado."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-024",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.E",
-  "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.E",
-    "title": "Fixadores (parafusos, rebites, porcas — identificação)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Para que serve, principalmente, uma arruela plana sob uma porca aeronáutica?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aumentar o comprimento da rosca do parafuso."
-   },
-   {
-    "id": "B",
-    "text": "Travar a porca como um contrapino."
-   },
-   {
-    "id": "D",
-    "text": "Distribuir a carga de aperto e proteger a superfície da peça."
-   },
-   {
-    "id": "C",
-    "text": "Substituir o torque de aperto especificado."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
-    "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Disposições aplicáveis a fixadores (parafusos, rebites, porcas — identificação) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a fixadores (parafusos, rebites, porcas — identificação)."
-   }
-  ],
-  "explanation": {
-   "correct": "A arruela reparte a pressão sobre uma área maior, evitando dano à superfície e perda localizada de aperto.",
-   "whyOthersAreWrong": {
-    "A": "A arruela não altera o comprimento útil da rosca.",
-    "B": "O travamento é função de contrapinos, arames de freno ou insertos — não da arruela plana.",
-    "C": "Nenhuma arruela substitui o torque especificado."
-   }
+  {
+    "id": "ANAC-BAS-06-024",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.E",
+    "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.E",
+        "title": "Fixadores (parafusos, rebites, porcas — identificação)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Para que serve, principalmente, uma arruela plana sob uma porca aeronáutica?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumentar o comprimento da rosca do parafuso."
+      },
+      {
+        "id": "B",
+        "text": "Travar a porca como um contrapino."
+      },
+      {
+        "id": "D",
+        "text": "Distribuir a carga de aperto e proteger a superfície da peça."
+      },
+      {
+        "id": "C",
+        "text": "Substituir o torque de aperto especificado."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
+        "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
+        "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A arruela reparte a pressão sobre uma área maior, evitando dano à superfície e perda localizada de aperto.",
+      "whyOthersAreWrong": {
+        "A": "A arruela não altera o comprimento útil da rosca.",
+        "B": "O travamento é função de contrapinos, arames de freno ou insertos — não da arruela plana.",
+        "C": "Nenhuma arruela substitui o torque especificado."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C04"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C04"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-025",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.E",
-  "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.E",
-    "title": "Fixadores (parafusos, rebites, porcas — identificação)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual fixador é projetado para ser travado com contrapino através de furos alinhados?",
-  "options": [
-   {
-    "id": "B",
-    "text": "A porca autotravante de fibra."
-   },
-   {
-    "id": "C",
-    "text": "O rebite cego (tipo pop)."
-   },
-   {
-    "id": "A",
-    "text": "A porca castelo, usada com parafuso furado."
-   },
-   {
-    "id": "D",
-    "text": "A arruela de pressão."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
-    "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
-    "locator": "Disposições aplicáveis a fixadores (parafusos, rebites, porcas — identificação) na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a fixadores (parafusos, rebites, porcas — identificação)."
-   }
-  ],
-  "explanation": {
-   "correct": "A porca castelo tem castelos que permitem passar o contrapino pelo furo do parafuso — travamento positivo exigido em juntas críticas.",
-   "whyOthersAreWrong": {
-    "B": "A porca de fibra trava pelo atrito do inserto, sem contrapino.",
-    "C": "O rebite cego é fixador permanente, sem porca nem contrapino.",
-    "D": "A arruela de pressão não usa contrapino."
-   }
+  {
+    "id": "ANAC-BAS-06-025",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.E",
+    "anacTopicTitle": "Fixadores (parafusos, rebites, porcas — identificação)",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.E",
+        "title": "Fixadores (parafusos, rebites, porcas — identificação)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual fixador é projetado para ser travado com contrapino através de furos alinhados?",
+    "options": [
+      {
+        "id": "B",
+        "text": "A porca autotravante de fibra."
+      },
+      {
+        "id": "C",
+        "text": "O rebite cego (tipo pop)."
+      },
+      {
+        "id": "A",
+        "text": "A porca castelo, usada com parafuso furado."
+      },
+      {
+        "id": "D",
+        "text": "A arruela de pressão."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Fixadores (parafusos, rebites, porcas — identificação)",
+        "locator": "Seção BAS.06, tópico BAS.06.E — Fixadores (parafusos, rebites, porcas — identificação)",
+        "note": "Conteúdo programático de Fixadores (parafusos, rebites, porcas — identificação) exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A porca castelo tem castelos que permitem passar o contrapino pelo furo do parafuso — travamento positivo exigido em juntas críticas.",
+      "whyOthersAreWrong": {
+        "B": "A porca de fibra trava pelo atrito do inserto, sem contrapino.",
+        "C": "O rebite cego é fixador permanente, sem porca nem contrapino.",
+        "D": "A arruela de pressão não usa contrapino."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C04"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C04"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-026",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.F",
-  "anacTopicTitle": "Tratamentos térmicos e de superfície",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.F",
-    "title": "Tratamentos térmicos e de superfície"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é o objetivo do recozimento (annealing) de um metal?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Obter a máxima dureza possível da peça."
-   },
-   {
-    "id": "B",
-    "text": "Amolecer o material, aliviar tensões internas e restaurar a ductilidade."
-   },
-   {
-    "id": "C",
-    "text": "Aplicar uma camada de zinco contra a corrosão."
-   },
-   {
-    "id": "D",
-    "text": "Endurecer apenas a superfície, mantendo o núcleo macio."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
-    "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Disposições aplicáveis a tratamentos térmicos e de superfície na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a tratamentos térmicos e de superfície."
-   }
-  ],
-  "explanation": {
-   "correct": "O recozimento aquece e resfria lentamente o metal, deixando-o macio, dúctil e livre das tensões do trabalho a frio.",
-   "whyOthersAreWrong": {
-    "A": "A máxima dureza é objetivo da têmpera, não do recozimento.",
-    "C": "A camada de zinco é galvanização, processo de superfície distinto.",
-    "D": "O endurecimento superficial seletivo é a cementação ou a nitretação."
-   }
+  {
+    "id": "ANAC-BAS-06-026",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.F",
+    "anacTopicTitle": "Tratamentos térmicos e de superfície",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.F",
+        "title": "Tratamentos térmicos e de superfície"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é o objetivo do recozimento (annealing) de um metal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obter a máxima dureza possível da peça."
+      },
+      {
+        "id": "B",
+        "text": "Amolecer o material, aliviar tensões internas e restaurar a ductilidade."
+      },
+      {
+        "id": "C",
+        "text": "Aplicar uma camada de zinco contra a corrosão."
+      },
+      {
+        "id": "D",
+        "text": "Endurecer apenas a superfície, mantendo o núcleo macio."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Tratamentos térmicos e de superfície",
+        "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
+        "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O recozimento aquece e resfria lentamente o metal, deixando-o macio, dúctil e livre das tensões do trabalho a frio.",
+      "whyOthersAreWrong": {
+        "A": "A máxima dureza é objetivo da têmpera, não do recozimento.",
+        "C": "A camada de zinco é galvanização, processo de superfície distinto.",
+        "D": "O endurecimento superficial seletivo é a cementação ou a nitretação."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-027",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.F",
-  "anacTopicTitle": "Tratamentos térmicos e de superfície",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.F",
-    "title": "Tratamentos térmicos e de superfície"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Na têmpera (quenching) de um aço, o resfriamento rápido a partir da temperatura de austenitização serve para:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Tornar o aço mais macio que no recozimento."
-   },
-   {
-    "id": "B",
-    "text": "Eliminar completamente a necessidade de revenido."
-   },
-   {
-    "id": "C",
-    "text": "Formar uma estrutura dura (martensita), elevando dureza e resistência."
-   },
-   {
-    "id": "D",
-    "text": "Impedir qualquer distorção da peça."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
-    "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 65",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Disposições aplicáveis a tratamentos térmicos e de superfície na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a tratamentos térmicos e de superfície."
-   }
-  ],
-  "explanation": {
-   "correct": "O resfriamento brusco transforma a austenita em martensita, estrutura muito dura; em seguida, o revenido ajusta a tenacidade.",
-   "whyOthersAreWrong": {
-    "A": "O resfriamento rápido endurece; o lento amolece.",
-    "B": "Após a têmpera, o revenido é normalmente necessário para reduzir a fragilidade.",
-    "D": "A têmpera pode causar distorções, que devem ser controladas."
-   }
+  {
+    "id": "ANAC-BAS-06-027",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.F",
+    "anacTopicTitle": "Tratamentos térmicos e de superfície",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.F",
+        "title": "Tratamentos térmicos e de superfície"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Na têmpera (quenching) de um aço, o resfriamento rápido a partir da temperatura de austenitização serve para:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tornar o aço mais macio que no recozimento."
+      },
+      {
+        "id": "B",
+        "text": "Eliminar completamente a necessidade de revenido."
+      },
+      {
+        "id": "C",
+        "text": "Formar uma estrutura dura (martensita), elevando dureza e resistência."
+      },
+      {
+        "id": "D",
+        "text": "Impedir qualquer distorção da peça."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Tratamentos térmicos e de superfície",
+        "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
+        "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O resfriamento brusco transforma a austenita em martensita, estrutura muito dura; em seguida, o revenido ajusta a tenacidade.",
+      "whyOthersAreWrong": {
+        "A": "O resfriamento rápido endurece; o lento amolece.",
+        "B": "Após a têmpera, o revenido é normalmente necessário para reduzir a fragilidade.",
+        "D": "A têmpera pode causar distorções, que devem ser controladas."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-028",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.F",
-  "anacTopicTitle": "Tratamentos térmicos e de superfície",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.F",
-    "title": "Tratamentos térmicos e de superfície"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O que é a cementação de um aço de baixo carbono?",
-  "options": [
-   {
-    "id": "A",
-    "text": "A imersão da peça em zinco fundido, que deposita uma camada de zinco sobre toda a superfície"
-   },
-   {
-    "id": "B",
-    "text": "O resfriamento lento dentro do forno desligado, que amoleceria o aço e aliviaria as tensões"
-   },
-   {
-    "id": "C",
-    "text": "A aplicação eletrolítica de cromo decorativo, que deposita uma camada brilhante de cromo"
-   },
-   {
-    "id": "D",
-    "text": "A difusão de carbono na superfície aquecida, criando uma camada externa dura e um núcleo tenaz."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
-    "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Disposições aplicáveis a tratamentos térmicos e de superfície na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a tratamentos térmicos e de superfície."
-   }
-  ],
-  "explanation": {
-   "correct": "Na cementação, o carbono difunde na superfície do aço pobre em carbono; após a têmpera, a casca fica dura e resistente ao desgaste.",
-   "whyOthersAreWrong": {
-    "A": "Zinco fundido descreve a galvanização.",
-    "B": "O resfriamento lento no forno descreve o recozimento.",
-    "C": "Cromo eletrolítico é cromagem, outro processo de superfície."
-   }
+  {
+    "id": "ANAC-BAS-06-028",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.F",
+    "anacTopicTitle": "Tratamentos térmicos e de superfície",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.F",
+        "title": "Tratamentos térmicos e de superfície"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O que é a cementação de um aço de baixo carbono?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A imersão da peça em zinco fundido, que deposita uma camada de zinco sobre toda a superfície"
+      },
+      {
+        "id": "B",
+        "text": "O resfriamento lento dentro do forno desligado, que amoleceria o aço e aliviaria as tensões"
+      },
+      {
+        "id": "C",
+        "text": "A aplicação eletrolítica de cromo decorativo, que deposita uma camada brilhante de cromo"
+      },
+      {
+        "id": "D",
+        "text": "A difusão de carbono na superfície aquecida, criando uma camada externa dura e um núcleo tenaz."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Tratamentos térmicos e de superfície",
+        "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
+        "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "Na cementação, o carbono difunde na superfície do aço pobre em carbono; após a têmpera, a casca fica dura e resistente ao desgaste.",
+      "whyOthersAreWrong": {
+        "A": "Zinco fundido descreve a galvanização.",
+        "B": "O resfriamento lento no forno descreve o recozimento.",
+        "C": "Cromo eletrolítico é cromagem, outro processo de superfície."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-029",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.F",
-  "anacTopicTitle": "Tratamentos térmicos e de superfície",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.F",
-    "title": "Tratamentos térmicos e de superfície"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A anodização do alumínio tem como finalidade principal:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Criar uma camada de óxido controlada que aumenta a resistência à corrosão e serve de base para a pintura."
-   },
-   {
-    "id": "B",
-    "text": "Aumentar a condutividade elétrica da superfície, facilitando a passagem de corrente elétrica"
-   },
-   {
-    "id": "C",
-    "text": "Reduzir o peso da chapa pela metade, removendo parte do metal da chapa durante o banho químico"
-   },
-   {
-    "id": "D",
-    "text": "Soldar duas chapas sem eletrodo, unindo-as permanentemente pela camada de óxido formada na superfície"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
-    "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Disposições aplicáveis a tratamentos térmicos e de superfície na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a tratamentos térmicos e de superfície."
-   }
-  ],
-  "explanation": {
-   "correct": "A anodização espessa eletroquimicamente o óxido natural do alumínio, protegendo contra a corrosão e melhorando a aderência de primers.",
-   "whyOthersAreWrong": {
-    "B": "O óxido anodizado é isolante elétrico, não condutor.",
-    "C": "A anodização praticamente não altera o peso da chapa.",
-    "D": "Anodização não é processo de soldagem."
-   }
+  {
+    "id": "ANAC-BAS-06-029",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.F",
+    "anacTopicTitle": "Tratamentos térmicos e de superfície",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.F",
+        "title": "Tratamentos térmicos e de superfície"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A anodização do alumínio tem como finalidade principal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Criar uma camada de óxido controlada que aumenta a resistência à corrosão e serve de base para a pintura."
+      },
+      {
+        "id": "B",
+        "text": "Aumentar a condutividade elétrica da superfície, facilitando a passagem de corrente elétrica"
+      },
+      {
+        "id": "C",
+        "text": "Reduzir o peso da chapa pela metade, removendo parte do metal da chapa durante o banho químico"
+      },
+      {
+        "id": "D",
+        "text": "Soldar duas chapas sem eletrodo, unindo-as permanentemente pela camada de óxido formada na superfície"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Tratamentos térmicos e de superfície",
+        "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
+        "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "A anodização espessa eletroquimicamente o óxido natural do alumínio, protegendo contra a corrosão e melhorando a aderência de primers.",
+      "whyOthersAreWrong": {
+        "B": "O óxido anodizado é isolante elétrico, não condutor.",
+        "C": "A anodização praticamente não altera o peso da chapa.",
+        "D": "Anodização não é processo de soldagem."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-06-030",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.06",
-  "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
-  "anacTopicCode": "BAS.06.F",
-  "anacTopicTitle": "Tratamentos térmicos e de superfície",
-  "topicPath": [
-   {
-    "code": "BAS.06",
-    "title": "Tecnologia dos Materiais Aeronáuticos"
-   },
-   {
-    "code": "BAS.06.F",
-    "title": "Tratamentos térmicos e de superfície"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Após a têmpera, por que se realiza o revenido (tempering) em peças de aço?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Para aumentar ainda mais a dureza até o máximo teórico."
-   },
-   {
-    "id": "B",
-    "text": "Para reduzir a fragilidade da martensita, trocando um pouco de dureza por tenacidade."
-   },
-   {
-    "id": "C",
-    "text": "Para remover a camada de óxido da anodização."
-   },
-   {
-    "id": "D",
-    "text": "Para transformar o aço comum em aço inoxidável."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Tecnologia dos materiais aeronáuticos",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
-    "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Manutenção e inspeção de aeronaves",
-    "topic": "Tratamentos térmicos e de superfície",
-    "locator": "Disposições aplicáveis a tratamentos térmicos e de superfície na manutenção aeronáutica",
-    "note": "Fonte oficial complementar sobre práticas e responsabilidades ligadas a tratamentos térmicos e de superfície."
-   }
-  ],
-  "explanation": {
-   "correct": "O revenido reaquece moderadamente a peça temperada, aliviando tensões e tornando-a menos quebradiça e utilizável.",
-   "whyOthersAreWrong": {
-    "A": "O revenido diminui levemente a dureza; não a maximiza.",
-    "C": "O revenido nada tem a ver com a anodização do alumínio.",
-    "D": "A inoxidabilidade vem da composição com cromo, não do revenido."
-   }
-  },
-  "difficulty": 3,
-  "sheetIds": [
-   "C03"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "ANAC-BAS-06-030",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.06",
+    "anacSectionTitle": "Tecnologia dos Materiais Aeronáuticos",
+    "anacTopicCode": "BAS.06.F",
+    "anacTopicTitle": "Tratamentos térmicos e de superfície",
+    "topicPath": [
+      {
+        "code": "BAS.06",
+        "title": "Tecnologia dos Materiais Aeronáuticos"
+      },
+      {
+        "code": "BAS.06.F",
+        "title": "Tratamentos térmicos e de superfície"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Após a têmpera, por que se realiza o revenido (tempering) em peças de aço?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Para aumentar ainda mais a dureza até o máximo teórico."
+      },
+      {
+        "id": "B",
+        "text": "Para reduzir a fragilidade da martensita, trocando um pouco de dureza por tenacidade."
+      },
+      {
+        "id": "C",
+        "text": "Para remover a camada de óxido da anodização."
+      },
+      {
+        "id": "D",
+        "text": "Para transformar o aço comum em aço inoxidável."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Tecnologia dos materiais aeronáuticos",
+        "topic": "Tratamentos térmicos e de superfície",
+        "locator": "Seção BAS.06, tópico BAS.06.F — Tratamentos térmicos e de superfície",
+        "note": "Conteúdo programático de Tratamentos térmicos e de superfície exigido no módulo Básico do MMA."
+      }
+    ],
+    "explanation": {
+      "correct": "O revenido reaquece moderadamente a peça temperada, aliviando tensões e tornando-a menos quebradiça e utilizável.",
+      "whyOthersAreWrong": {
+        "A": "O revenido diminui levemente a dureza; não a maximiza.",
+        "C": "O revenido nada tem a ver com a anodização do alumínio.",
+        "D": "A inoxidabilidade vem da composição com cromo, não do revenido."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]

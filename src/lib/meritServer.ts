@@ -20,9 +20,11 @@ import {
 // (localStorage), então o mérito que vale pro ranking é gravado aqui:
 // o motor de estudo reporta o evento quando uma PROVA (modo teste)
 // fecha acima de 90% com a seleção do deck em Full/deck inteiro
-// (POST /api/merit/report — a rota exige a flag fullDeck; ajuste do
-// dono, 2/dez/2026) e o servidor grava com deduplicação por
+// (POST /api/merit/report) e o servidor grava com deduplicação por
 // (usuário, mundo, tipo, referência) — cada exame conta UMA vez.
+// Missão 4 · F3: a rota já não confia em score/fullDeck declarados —
+// o cliente apresenta a sessionKey e o servidor recomputa score e
+// completude da StudySession gravada (lib/meritEligibility.ts).
 // Como todo evento 'exam' gravado passou por esse portão, a tabela
 // não precisa de coluna pra flag: evento de exame É, por construção,
 // volta completa em modo prova acima de 90%.

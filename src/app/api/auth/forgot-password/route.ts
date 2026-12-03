@@ -67,7 +67,7 @@ export async function POST(req: Request) {
           <p>If you didn’t request this, you can ignore this email.</p>
         `,
       });
-    } catch (e) {
+    } catch {
       // Don’t block user flow if mail fails.
     }
   }

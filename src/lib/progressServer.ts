@@ -8,6 +8,7 @@ import {
   PROGRESS_AGENCIES,
   PROGRESS_WORLDS,
   isProgressTarget,
+  progressModule,
   type ProgressAgencySummary,
   type ProgressModuleSummary,
   type ProgressSessionRow,
@@ -164,6 +165,54 @@ export async function recordSession(
   } catch {
     return 'unavailable';
   }
+}
+
+export type StudySessionSnapshot = {
+  world: string;
+  moduleId: string;
+  mode: string;
+  total: number;
+  correct: number;
+  pct: number;
+};
+
+/**
+ * Missão 4 · F3: lê UMA sessão gravada pela sua sessionKey (do próprio
+ * utilizador) — é a prova de servidor de onde o mérito nasce.
+ * null = sessão inexistente OU tabela indisponível (fail-soft: sem
+ * prova, sem medalha — nunca o contrário).
+ */
+export async function getStudySessionByKey(
+  userId: string,
+  sessionKey: string,
+): Promise<StudySessionSnapshot | null> {
+  const key = String(sessionKey ?? '').slice(0, 80);
+  if (!key) return null;
+  try {
+    const rows = await prisma.$queryRaw<StudySessionSnapshot[]>`
+      SELECT "world", "moduleId", "mode", "total", "correct", "pct"
+      FROM "StudySession"
+      WHERE "userId" = ${userId} AND "sessionKey" = ${key}
+      LIMIT 1
+    `;
+    return rows[0] ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Missão 4 · F3: total de questões do deck de um módulo do registro
+ * de progresso (via decks.server.ts, cacheado como no resumo).
+ * null = módulo fora do registro ou deck ilegível.
+ */
+export async function deckTotalForProgressModule(
+  world: string,
+  moduleId: string,
+): Promise<number | null> {
+  const mod = progressModule(world, moduleId);
+  if (!mod) return null;
+  return moduleTotal(mod.deckLicense, mod.deckModule);
 }
 
 // ---------------------------------------------------------------------

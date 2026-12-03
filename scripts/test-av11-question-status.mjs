@@ -1,0 +1,62 @@
+// AV-11 (Mission 4) — evidence guard: the question-bank `status` field
+// is DEAD metadata. Nothing in the served path filters on it:
+//  - src/lib/study/decks.server.ts (all deck builders) never mentions
+//    `status` — files are read whole and served whole;
+//  - src/app/api/study/deck/route.ts gates by entitlement/usage only
+//    (its `status:` hits are HTTP status codes);
+//  - src/app/api/question-by-id/route.ts gates by entitlement scope only;
+//  - AdvancedEngine only DECLARES the field in RawQuestion
+//    ('draft' | 'validated' | 'published' — note the data also carries
+//    "approved" on 15 M items, a value the type does not even admit,
+//    which proves nothing enforces it) and never compares it.
+// If a future change starts filtering served questions by `status`,
+// this guard fails and the change must be reviewed as a behaviour
+// change, not a cleanup. Counts below document the audited state.
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+
+let checks = 0, failures = 0;
+function check(cond, label) {
+  checks++;
+  if (!cond) { failures++; console.error("FAIL:", label); }
+}
+
+const decks = readFileSync("src/lib/study/decks.server.ts", "utf8");
+check(!/\.status/.test(decks), "decks.server.ts never reads question .status");
+
+const engine = readFileSync("src/components/study/AdvancedEngine.tsx", "utf8");
+check(!/\.status\s*===?\s*['\"](draft|validated|published|approved)/.test(engine)
+   && !/status\s*===?\s*['\"]/.test(engine.replace(/res\.status/g, "")),
+  "AdvancedEngine never compares question status");
+
+for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by-id/route.ts"]) {
+  const src = readFileSync(route, "utf8");
+  check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
+}
+
+// Corpus counts (audited state, 2026-12-03): 6,399 draft + 15 approved.
+let draft = 0, approved = 0, other = 0;
+function walk(dir) {
+  for (const e of readdirSync(dir, { withFileTypes: true })) {
+    const p = join(dir, e.name);
+    if (e.isDirectory()) { if (e.name !== "drafts") walk(p); }
+    else if (e.name.endsWith(".json") && e.name !== "metadata.json") {
+      let items;
+      try { items = JSON.parse(readFileSync(p, "utf8")); } catch { continue; }
+      if (!Array.isArray(items)) continue;
+      for (const it of items) {
+        if (!it || typeof it !== "object" || !("status" in it)) continue;
+        if (it.status === "draft") draft++;
+        else if (it.status === "approved") approved++;
+        else other++;
+      }
+    }
+  }
+}
+walk("data");
+check(draft === 6399, `draft count is 6,399 (got ${draft})`);
+check(approved === 15, `approved count is 15 (got ${approved})`);
+check(other === 0, `no other status values (got ${other})`);
+
+console.log(`AV-11 guard: ${checks - failures}/${checks} checks passed (draft=${draft}, approved=${approved})`);
+if (failures) process.exit(1);
