@@ -7,6 +7,7 @@ import {
   broadcastReleaseNotice,
   countAllUsers,
   isValidReleaseSlug,
+  isValidReleaseTarget,
   listReleaseBroadcasts,
 } from '@/lib/notifications';
 
@@ -84,6 +85,11 @@ export async function POST(req: NextRequest) {
   const slug = String(body?.slug ?? '').trim().toLowerCase();
   const title = String(body?.title ?? '').trim().slice(0, 160);
   const text = String(body?.body ?? '').trim().slice(0, 600);
+  // Destino OPCIONAL do botão no fim da mensagem: vazio = o habitual
+  // (Hub One); preenchido tem de ser um caminho interno /app/... válido
+  // (a mesma régua de isValidReleaseTarget usada na leitura).
+  const rawTarget = typeof body?.target === 'string' ? body.target.trim() : '';
+  const target = rawTarget ? rawTarget : undefined;
 
   if (!isValidReleaseSlug(slug)) {
     return NextResponse.json(
@@ -94,9 +100,15 @@ export async function POST(req: NextRequest) {
   if (!title || !text) {
     return NextResponse.json({ ok: false, error: 'Title and body are required.' }, { status: 400 });
   }
+  if (target !== undefined && !isValidReleaseTarget(target)) {
+    return NextResponse.json(
+      { ok: false, error: 'Destination must be an internal path starting with /app/ (e.g. /app/history).' },
+      { status: 400 },
+    );
+  }
   try {
-    const result = await broadcastReleaseNotice({ slug, title, body: text });
-    return NextResponse.json({ ok: true, slug, ...result });
+    const result = await broadcastReleaseNotice({ slug, title, body: text, target });
+    return NextResponse.json({ ok: true, slug, target: target ?? null, ...result });
   } catch {
     return pendingSql();
   }

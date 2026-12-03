@@ -25,9 +25,12 @@ export type NotificationItem = {
 // cliente, NotificationList) — deixam de depender do snapshot em
 // inglês. O snapshot (title) continua a ser gravado e é o FALLBACK:
 // linhas antigas sem params mostram o snapshot, tal e qual. Textos
-// livres de humanos NÃO ganham params e nunca são traduzidos: o título
-// de um post do Hub / tópico do fórum (hub_queue / forum_reply é
-// conteúdo do autor) e a novidade composta no painel admin (release).
+// livres de humanos nunca são traduzidos: o título de um post do Hub /
+// tópico do fórum (hub_queue / forum_reply) é conteúdo do autor. A
+// novidade composta no painel admin (release) é o caso especial: pode
+// ganhar params, mas SÓ com o DESTINO do botão no fim da mensagem
+// ({tpl:'release', target}) — o texto continua a ser o snapshot do
+// autor, nunca renderizado a partir de modelo.
 // O aviso de PERGUNTA NOVA à moderação (forum_new, 3/dez/2026) é o
 // híbrido deliberado: a MOLDURA é texto da casa e lê-se na língua do
 // leitor, mas carrega dentro dos params o título do tópico — texto do
@@ -41,7 +44,8 @@ export type NotificationParams =
       first: boolean;
       pos: number | null;
     }
-  | { tpl: 'forum_new'; board: string; title: string; topicId: string };
+  | { tpl: 'forum_new'; board: string; title: string; topicId: string }
+  | { tpl: 'release'; target?: string };
 
 export function serializeNotificationParams(p: NotificationParams): string {
   return JSON.stringify(p);
@@ -74,6 +78,11 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
       typeof v.topicId === 'string'
     ) {
       return { tpl: 'forum_new', board: v.board, title: v.title, topicId: v.topicId };
+    }
+    if (v.tpl === 'release') {
+      // Só o destino viaja nos params; destino inválido é descartado
+      // (a leitura cai no destino habitual da novidade).
+      return { tpl: 'release', target: isValidReleaseTarget(v.target) ? v.target : undefined };
     }
     return null;
   } catch {
@@ -211,16 +220,23 @@ export async function listNotifications(userId: string): Promise<NotificationIte
  *  ao tópico (Hub), à placa do ranking (badge de mérito), à página
  *  que explica como o site funciona (boas-vindas →
  *  ROUTES.instructions, /instructions — "How to use Hangar 101";
- *  Charles, 2/dez/2026) ou ao Hub One (novidades da casa, kind
- *  'release'). A rota de leitura continua a devolver este destino. */
+ *  Charles, 2/dez/2026) ou, nas novidades da casa (kind 'release'),
+ *  ao destino escolhido no disparo quando ele viaja nos params
+ *  ({tpl:'release', target} válido) — sem destino guardado, o
+ *  habitual é o Hub One (é o caso de TODAS as notas antigas). A rota
+ *  de leitura continua a devolver este destino. */
 export function notificationTarget(n: {
   kind?: string | null;
   postId: string | null;
   aircraft: string | null;
+  params?: NotificationParams | null;
 }): string {
   if (n.kind === 'welcome') return '/instructions';
   if (n.kind === 'merit_badge') return '/app/ranking';
-  if (n.kind === 'release') return '/app/hub-one';
+  if (n.kind === 'release') {
+    const target = n.params?.tpl === 'release' ? n.params.target : undefined;
+    return isValidReleaseTarget(target) ? target : '/app/hub-one';
+  }
   // Fórum da comunidade: postId guarda o id do TÓPICO do fórum (não é
   // um post do Hub — a aeronave vem nula, por isso esta regra corre
   // antes do ramo do Hub). Vale pra resposta nova (forum_reply) e pra
@@ -261,6 +277,23 @@ export function releaseNotificationId(slug: string, userId: string): string {
   return `${RELEASE_ID_PREFIX}${slug}_${userId}`;
 }
 
+/** Destino interno válido pra uma novidade: SÓ caminhos da app
+ *  começados por `/app/` (sem query, sem fragmento, sem barras
+ *  duplas nem backslashes — nada de URLs externas nem esquemas).
+ *  É a mesma régua na escrita (painel/rota), na leitura dos params
+ *  e no cálculo do destino: o que não passa aqui cai no fallback. */
+export function isValidReleaseTarget(target: unknown): target is string {
+  return (
+    typeof target === 'string' &&
+    target.length >= 6 &&
+    target.length <= 200 &&
+    target.startsWith('/app/') &&
+    !/[\s\\?#]/.test(target) &&
+    !target.includes('//') &&
+    !target.includes('..')
+  );
+}
+
 /** Snapshot guardado na caixa: título + corpo numa só string, o padrão
  *  da casa (mérito e boas-vindas fazem o mesmo — AppNotification só tem
  *  o campo title). */
@@ -278,12 +311,17 @@ export type ReleaseBroadcastResult = {
 /**
  * Cria a notificação de novidade `slug` na caixa de TODOS os usuários.
  * Não lança: devolve as contagens. `title`/`body` já vêm validados e
- * cortados pela rota chamadora.
+ * cortados pela rota chamadora. `target` é o destino OPCIONAL do botão
+ * no fim da mensagem (caminho interno `/app/...`): quando válido,
+ * viaja nos params da cópia ({tpl:'release', target}); sem ele, a
+ * leitura cai no destino habitual (Hub One) — é o comportamento de
+ * todas as notas disparadas antes desta opção existir.
  */
 export async function broadcastReleaseNotice(args: {
   slug: string;
   title: string;
   body: string;
+  target?: string;
 }): Promise<ReleaseBroadcastResult> {
   const users = await prisma.user.findMany({ select: { id: true } });
   const ids = users.map((u) => releaseNotificationId(args.slug, u.id));
@@ -299,6 +337,8 @@ export async function broadcastReleaseNotice(args: {
     ).map((r) => r.id),
   );
   const snapshot = releaseSnapshot(args.title, args.body);
+  const target = isValidReleaseTarget(args.target) ? args.target : undefined;
+  const paramsJson = target ? serializeNotificationParams({ tpl: 'release', target }) : null;
   let inserted = 0;
   let failed = 0;
   const pending = users.filter((u) => !already.has(releaseNotificationId(args.slug, u.id)));
@@ -307,17 +347,31 @@ export async function broadcastReleaseNotice(args: {
     const batch = pending.slice(i, i + 25);
     await Promise.all(
       batch.map(async (u) => {
+        const data = {
+          id: releaseNotificationId(args.slug, u.id),
+          userId: u.id,
+          kind: RELEASE_KIND,
+          title: snapshot,
+        };
         try {
           await prisma.appNotification.create({
-            data: {
-              id: releaseNotificationId(args.slug, u.id),
-              userId: u.id,
-              kind: RELEASE_KIND,
-              title: snapshot,
-            },
+            data: paramsJson ? { ...data, params: paramsJson } : data,
           });
           inserted += 1;
         } catch {
+          // Com params, uma falha pode ser só a coluna params ainda não
+          // existir: repete SEM eles (a cópia entrega-se com o destino
+          // habitual) antes de contar como falha — o padrão tolerante
+          // de createAppNotification.
+          if (paramsJson) {
+            try {
+              await prisma.appNotification.create({ data });
+              inserted += 1;
+              return;
+            } catch {
+              /* cai pra contagem de falha abaixo */
+            }
+          }
           // Corrida com outro disparo do mesmo slug: a PK determinística
           // faz a segunda cópia bater e ser engolida — conta como falha
           // de inserção aqui, mas a linha existe (idempotente no efeito).

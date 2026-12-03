@@ -36,6 +36,7 @@ function ReleasesAdmin() {
   const [slug, setSlug] = useState('');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
+  const [target, setTarget] = useState('');
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
 
@@ -70,7 +71,7 @@ function ReleasesAdmin() {
       const r = await fetch('/api/admin/releases', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ slug, title, body }),
+        body: JSON.stringify({ slug, title, body, target: target.trim() || undefined }),
       });
       if (r.status === 401) { setSessionExpired(true); setForbidden(true); return; }
       if (r.status === 403) { setForbidden(true); return; }
@@ -80,6 +81,7 @@ function ReleasesAdmin() {
       setSlug('');
       setTitle('');
       setBody('');
+      setTarget('');
       await load();
     } finally {
       setBusy(false);
@@ -145,6 +147,17 @@ function ReleasesAdmin() {
             maxLength={600}
             required
           />
+        </div>
+        <div>
+          <label className="text-sm font-semibold text-[#0d213f]">{tr('rlTarget')}</label>
+          <input
+            value={target}
+            onChange={(e) => setTarget(e.target.value)}
+            placeholder="/app/history"
+            className="mt-1 w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-[#0d213f] placeholder:text-[#94a3b8]"
+            maxLength={200}
+          />
+          <p className="mt-1 text-xs text-[#94a3b8]">{tr('rlTargetHelp')}</p>
         </div>
         <div className="flex items-center gap-2">
           <button

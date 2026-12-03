@@ -118,7 +118,10 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       case 'merit_badge':
         return t('rkSeeRanking');
       case 'release':
-        return t('ntLinkHub');
+        // Destino escolhido no disparo (params da nota): a History
+        // ganha o rótulo próprio; qualquer outro destino — e todas
+        // as notas antigas, sem destino guardado — mantêm o habitual.
+        return n.url === '/app/history' ? t('ntLinkHistory') : t('ntLinkHub');
       case 'forum_reply':
         return t('ntLinkDiscussion');
       case 'forum_new_topic':

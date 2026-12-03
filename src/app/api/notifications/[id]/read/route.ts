@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
-import { notificationTarget } from '@/lib/notifications';
+import { notificationTarget, parseNotificationParams } from '@/lib/notifications';
 
 // POST /api/notifications/[id]/read — abrir o aviso marca como lido e
 // devolve o destino (direto ao tópico).
@@ -22,7 +22,15 @@ export async function POST(
     if (!row.readAt) {
       await prisma.appNotification.update({ where: { id }, data: { readAt: new Date() } });
     }
-    return NextResponse.json({ ok: true, url: notificationTarget(row) });
+    return NextResponse.json({
+      ok: true,
+      url: notificationTarget({
+        kind: row.kind,
+        postId: row.postId,
+        aircraft: row.aircraft,
+        params: parseNotificationParams(row.params),
+      }),
+    });
   } catch {
     return NextResponse.json(
       { ok: false, error: 'Notifications are not available yet.', pendingSql: true },
