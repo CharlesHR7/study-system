@@ -11,6 +11,7 @@ import {
   ArrowLeft,
   Mail,
   ListChecks,
+  Wallet,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -277,6 +278,250 @@ export default function BecomeAMEPage() {
                   {t('baNotesB')} <b>{t('baNotesSchools')}</b>
                   {t('baNotesC')}
                 </p>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* Brazil section */}
+        <div className="space-y-1 pt-2">
+          <div className="section-tag">{t('bzTag')}</div>
+          <h2 className="text-xl md:text-2xl font-bold text-[#0d213f]">
+            {t('bzTitle')}
+          </h2>
+          <p className="page-intro">{t('bzIntro')}</p>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2 items-start">
+          {/* Block 1 — the hard truth + minimum requirements */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <ShieldCheck className="h-5 w-5" />
+                {t('bzHardT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzHardD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <p className="text-sm text-[#334155]">{t('bzHardP')}</p>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('bzReqT')}
+                </div>
+                <ul className="mt-2 text-sm text-[#334155] space-y-1">
+                  <li>• {t('bzReq1')}</li>
+                  <li>• {t('bzReq2')}</li>
+                  <li>• {t('bzReq3')}</li>
+                  <li>• {t('bzReq4')}</li>
+                  <li>• {t('bzReq5')}</li>
+                </ul>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Block 2 — categories and the Brazilian base */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <ListChecks className="h-5 w-5" />
+                {t('bzCatT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzCatD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <ul className="text-sm text-[#334155] space-y-1">
+                <li>
+                  <b>M1</b> {t('bzCatM1')}
+                </li>
+                <li>
+                  <b>M2</b> {t('bzCatM2')}
+                </li>
+                <li>
+                  <b>E</b> {t('bzCatE')}
+                </li>
+                <li>
+                  <b>S</b> {t('bzCatS')}
+                </li>
+              </ul>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('bzEqT')}
+                </div>
+                <p className="mt-2 text-sm text-[#334155]">{t('bzEqP')}</p>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Block 3 — the Brazilian dossier */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <FileText className="h-5 w-5" />
+                {t('bzDossT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzDossD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <ul className="text-sm text-[#334155] space-y-2">
+                <li>• {t('bzDoss1')}</li>
+                <li>• {t('bzDoss2')}</li>
+                <li>• {t('bzDoss3')}</li>
+                <li>• {t('bzDoss4')}</li>
+                <li>• {t('bzDoss5')}</li>
+                <li>• {t('bzDoss6')}</li>
+                <li>• {t('bzDoss7')}</li>
+                <li>• {t('bzDoss8')}</li>
+              </ul>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('bzTransT')}
+                </div>
+                <p className="mt-2 text-sm text-[#334155]">{t('bzTransP')}</p>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Block 4 — the authorization step */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <FileText className="h-5 w-5" />
+                {t('bzAuthT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzAuthD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <ul className="text-sm text-[#334155] space-y-2">
+                <li>{t('bzAuth1')}</li>
+                <li>{t('bzAuth2')}</li>
+                <li>{t('bzAuth3')}</li>
+                <li>{t('bzAuth4')}</li>
+                <li>{t('bzAuth5')}</li>
+                <li>{t('bzAuth6')}</li>
+              </ul>
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2 items-start">
+          {/* Block 4b — the application email model */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <Mail className="h-5 w-5" />
+                {t('bzMailT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzMailD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <div className="inset-panel">
+                <p className="text-sm text-[#334155]">
+                  <b>{t('baMailSubjectL')}</b> {t('bzMailSubject')}
+                </p>
+                <p className="mt-3 text-sm text-[#334155]">
+                  {t('baMailHello')}
+                  <br />
+                  <br />
+                  {t('bzMailP1')}
+                  <br />
+                  <br />
+                  {t('bzMailP2')}
+                  <br />
+                  <br />
+                  {t('bzMailP3')}
+                  <br />
+                  <br />
+                  {t('baMailThanks')}
+                  <br />
+                  {t('baMailName')}
+                  <br />
+                  {t('baMailPhone')}
+                  <br />
+                  {t('baMailCity')}
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Block 5 — gaps and the school pathway */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <GraduationCap className="h-5 w-5" />
+                {t('bzGapT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzGapD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <p className="text-sm text-[#334155]">{t('bzGapP1')}</p>
+              <p className="text-sm text-[#334155]">{t('bzGapP2')}</p>
+            </CardContent>
+          </Card>
+
+          {/* Block 6 — after the authorization */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <Clock className="h-5 w-5" />
+                {t('bzNextT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzNextD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <ul className="text-sm text-[#334155] space-y-2">
+                <li>• {t('bzNext1')}</li>
+                <li>• {t('bzNext2')}</li>
+                <li>• {t('bzNext3')}</li>
+                <li>• {t('bzNext4')}</li>
+              </ul>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('bzLangT')}
+                </div>
+                <p className="mt-2 text-sm text-[#334155]">{t('bzLangP')}</p>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Block 7 — costs in CAD */}
+          <Card className="card-std">
+            <CardHeader>
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+                <Wallet className="h-5 w-5" />
+                {t('bzCostT')}
+              </CardTitle>
+              <CardDescription className="text-[#64748b]">
+                {t('bzCostD')}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <ul className="text-sm text-[#334155] space-y-2">
+                <li>• {t('bzCost1')}</li>
+                <li>• {t('bzCost2')}</li>
+                <li>• {t('bzCost3')}</li>
+                <li>• {t('bzCost4')}</li>
+              </ul>
+
+              <div className="callout-amber">
+                <p className="text-sm text-[#0d213f]">{t('bzCostP')}</p>
               </div>
             </CardContent>
           </Card>
