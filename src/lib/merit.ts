@@ -8,8 +8,12 @@
 // LICENÇA" + emenda das badges de mérito): cada licença/mundo tem seu
 // Top 10 contando SÓ eventos de mérito — os mesmos que concedem a
 // badge de mérito daquele mundo:
-//   1) 'exam'        — nota ACIMA de 90% num exame do app daquela
-//                      licença (automático; cada exame conta UMA vez);
+//   1) 'exam'        — nota ACIMA de 90% numa PROVA (modo teste) do
+//                      app daquela licença, com a seleção do deck em
+//                      Full (deck inteiro) — ajuste do dono, 2/dez/2026:
+//                      practice/flashcard nunca geram mérito e volta
+//                      parcial também não (automático; cada exame
+//                      conta UMA vez);
 //   2) 'question'    — questão contribuída e ACEITA no banco;
 //   3) 'exam_result' — resultado real de prova compartilhado
 //                      voluntariamente e aceito.

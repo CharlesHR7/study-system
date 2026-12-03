@@ -14,6 +14,13 @@ export const runtime = 'nodejs';
 // que a tela de resultado usa pro aviso na hora (addendum do Charles,
 // 30/nov/2026). Fail-soft: sem a tabela MeritEvent em produção, nada
 // grava e a resposta é recorded:false, sem erro pro aluno.
+//
+// Ajuste da regra (Charles, 2/dez/2026): além do >90%, a volta tem de
+// ser de DECK INTEIRO — a seleção cobrindo TODOS os assuntos/tópicos
+// do módulo (body.fullDeck === true, calculado pelo motor a partir da
+// seleção daquela volta). Volta parcial conta pro estudo, mas não
+// vira mérito: o servidor recusa com reason 'partial_deck', então a
+// régua vale mesmo se um cliente antigo/forjado reportar sem a flag.
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
   if (!user) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
@@ -22,6 +29,7 @@ export async function POST(req: NextRequest) {
   const world = String(body?.world ?? '');
   const examKey = String(body?.examKey ?? '').slice(0, 80);
   const score = Math.round(Number(body?.score ?? 0));
+  const fullDeck = body?.fullDeck === true;
 
   if (!meritWorld(world) || !examKey) {
     return NextResponse.json({ ok: false, error: 'Invalid merit report' }, { status: 400 });
@@ -29,6 +37,10 @@ export async function POST(req: NextRequest) {
   // A régua é do servidor também: só acima de 90% vira mérito.
   if (!Number.isFinite(score) || score <= 90 || score > 100) {
     return NextResponse.json({ ok: true, recorded: false, reason: 'below_threshold' });
+  }
+  // E só com o deck inteiro selecionado (ajuste de 2/dez/2026).
+  if (!fullDeck) {
+    return NextResponse.json({ ok: true, recorded: false, reason: 'partial_deck' });
   }
 
   const before = await getMeritStanding(user.id, world);

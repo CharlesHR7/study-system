@@ -805,6 +805,25 @@ function AdvancedEngine({
   const meritReportedRef = useRef(false);
   const [meritNotice, setMeritNotice] = useState<MeritNoticeData | null>(null);
 
+  // Ajuste da regra da medalha (dono, 2/dez/2026): o >90% só vira
+  // mérito em MODO PROVA com a seleção do deck em Full (DECK INTEIRO
+  // = todas as seções deste módulo). A flag é capturada no início de
+  // cada teste — é a configuração DAQUELA volta que vale, não a
+  // seleção atual. Practice/flashcard nunca geram mérito.
+  const meritFullDeckRef = useRef(false);
+
+  // Deck inteiro = a seleção efetiva cobre TODAS as seções do módulo.
+  // Espelha a semântica do buildDeckForSections: seleção vazia cai
+  // pra todas as seções.
+  const selectionIsFullDeck = (ids: string[]): boolean => {
+    const active = ids.length > 0 ? ids : sectionIds;
+    return (
+      sectionIds.length > 0 &&
+      active.length >= sectionIds.length &&
+      sectionIds.every((id) => active.includes(id))
+    );
+  };
+
   // Progresso no servidor (30/nov/2026): contexto (agência, licença)
   // deste módulo, o mapa que o servidor já confirmou (pra calcular o
   // delta que sobe) e a guarda de 1 reporte por sessão de prática.
@@ -1133,6 +1152,9 @@ function AdvancedEngine({
     meritReportedRef.current = false;
     practiceReportedRef.current = false;
     setMeritNotice(null);
+    // Mérito: congela a configuração DESTA volta (deck inteiro ou não).
+    meritFullDeckRef.current =
+      modeToUse === 'test' && selectionIsFullDeck(selectedSections);
 
     // ----------------------------------------------------
     // Experience gating (MVP) — based on license plan
@@ -1220,6 +1242,7 @@ function AdvancedEngine({
     savedResultRef.current = false;
     autoFinishRef.current = false;
     meritReportedRef.current = false;
+    meritFullDeckRef.current = false;
     practiceReportedRef.current = false;
     setMeritNotice(null);
   };
@@ -1348,6 +1371,10 @@ function AdvancedEngine({
     meritReportedRef.current = false;
     practiceReportedRef.current = false;
     setMeritNotice(null);
+    // Repetir o teste reconstrói da MESMA seleção — a flag de deck
+    // inteiro é recapturada pra volta nova valer pela própria config.
+    meritFullDeckRef.current =
+      studyMode === 'test' && selectionIsFullDeck(selectedSections);
 
     if (studyMode === 'test') {
       const newTestQuestions = buildTestExamQuestions(
@@ -1555,7 +1582,20 @@ function AdvancedEngine({
     // exame conta uma vez). O aviso na tela só monta se o evento for
     // NOVO — repetir o mesmo exame acima de 90% não anuncia de novo.
     // FAM não tem licenseId → não reporta (FAM tem as próprias asas).
-    if (licenseId && percentage > 90 && !meritReportedRef.current) {
+    // Ajuste do dono (2/dez/2026): a volta precisa ser de DECK
+    // INTEIRO (seleção em Full = todas as seções do módulo) — volta
+    // por tópico ou recorte parcial conta pro estudo, mas NÃO gera
+    // medalha nem posição. E só em MODO PROVA: este efeito inteiro
+    // só corre com studyMode === 'test' e a flag só é capturada em
+    // início de teste — practice e flashcard nunca chegam aqui,
+    // mesmo com deck completo e >90%. O servidor confere a flag
+    // também (régua dupla).
+    if (
+      licenseId &&
+      percentage > 90 &&
+      meritFullDeckRef.current &&
+      !meritReportedRef.current
+    ) {
       meritReportedRef.current = true;
       (async () => {
         try {
@@ -1566,6 +1606,7 @@ function AdvancedEngine({
               world: licenseId,
               examKey: moduleId,
               score: percentage,
+              fullDeck: true,
             }),
           });
           const j = await res.json().catch(() => null);
