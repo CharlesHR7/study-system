@@ -76,7 +76,20 @@ export default async function ForumBoardPage({
           </CardContent>
         </Card>
       ) : (
-        <ForumTopicRows rows={topics} aircraftLabels={labels} />
+        <>
+          <ForumTopicRows rows={topics} aircraftLabels={labels} />
+          {/* Lista longa: o botão de perguntar repete no fundo — ninguém
+              devia ter de voltar ao topo para abrir o seu tópico. */}
+          {canPost && topics.length >= 6 && (
+            <div>
+              <Button asChild className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56]">
+                <Link href={`/app/forum/${board.slug}/new`}>
+                  <PenLine className="h-4 w-4" /> <T k="fmNewTopic" />
+                </Link>
+              </Button>
+            </div>
+          )}
+        </>
       )}
     </div>
   );

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { ArrowLeft, MessagesSquare, PenLine, Search } from 'lucide-react';
+import { ArrowLeft, ChevronRight, MessagesSquare, PenLine, Search } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
@@ -82,12 +82,14 @@ export default async function ForumIndexPage() {
       {/* Quadros */}
       <div className="space-y-3">
         {boards.map(({ board, topics, last }) => (
-          <Card key={board.slug} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+          <Card key={board.slug} className="relative rounded-[24px] border-[#d7dee8] bg-white shadow-sm transition-shadow hover:shadow-md">
             <CardContent className="pt-4 space-y-2">
               <div className="flex flex-wrap items-center gap-2">
+                {/* Carta inteira é a porta do quadro (link esticado);
+                    o link do último tópico fica por cima (z-10). */}
                 <Link
                   href={`/app/forum/${board.slug}`}
-                  className="text-base font-bold text-[#0d213f] hover:underline"
+                  className="text-base font-bold text-[#0d213f] hover:underline after:absolute after:inset-0"
                 >
                   <T k={board.nameKey} />
                 </Link>
@@ -96,8 +98,9 @@ export default async function ForumIndexPage() {
                     <T k="fmHouseOnly" />
                   </Badge>
                 )}
-                <span className="ml-auto text-xs font-semibold text-[#64748b]">
+                <span className="ml-auto flex items-center gap-1 text-xs font-semibold text-[#64748b]">
                   <T k={topics === 1 ? 'fmTopics1' : 'fmTopicsN'} vars={{ count: topics }} />
+                  <ChevronRight className="h-4 w-4 text-[#94a3b8]" />
                 </span>
               </div>
               <p className="text-sm text-[#64748b]">
@@ -109,7 +112,7 @@ export default async function ForumIndexPage() {
                     <T k="fmLastTopic" />
                   </span>
                   {' · '}
-                  <Link href={`/app/forum/topic/${last.id}`} className="font-medium text-[#0d213f] hover:underline">
+                  <Link href={`/app/forum/topic/${last.id}`} className="relative z-10 font-medium text-[#0d213f] hover:underline">
                     {last.title}
                   </Link>
                   {' · '}
