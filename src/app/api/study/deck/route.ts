@@ -55,5 +55,20 @@ export async function GET(req: Request) {
   }
 
   const deck = await entry.build();
-  return NextResponse.json({ ok: true, deck });
+  // Missão 4 · F11 (peça segura): SEM cache HTTP positivo nesta rota,
+  // nem mesmo privado. A resposta é POR UTILIZADOR e traz as respostas
+  // do banco: o gate de entitlement e o gate de uso do F1 (lote 1)
+  // são avaliados a cada pedido, e uma cópia guardada (browser, proxy
+  // ou service worker) poderia continuar a servir o deck depois de o
+  // aluno esgotar os usos free ou de um entitlement ser revogado
+  // (ex.: reembolso, F4). Por isso o header é explicitamente
+  // `private, no-store`: proíbe armazenamento em vez de o permitir.
+  // O ganho de performance do F11 vem do cache em memória com teto
+  // em decks.server.ts, não de cache HTTP. Reavaliar só se o deck
+  // passar a ser servido sem respostas ou com ETag validado contra
+  // o estado de uso do utilizador.
+  return NextResponse.json(
+    { ok: true, deck },
+    { headers: { 'Cache-Control': 'private, no-store' } },
+  );
 }

@@ -26,14 +26,35 @@ export type DeckPayload = {
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 
+// Missão 4 · F11 (peça segura): o cache de ficheiros JSON lidos de
+// data/ tinha um Map SEM limite — cada instância serverless guardava
+// para sempre tudo o que já tinha parseado. Agora tem teto de
+// entradas com evacuação FIFO (o Map preserva a ordem de inserção):
+// ao exceder o teto, sai a entrada mais antiga. Evacuar é seguro —
+// readJson volta a ler do disco em caso de miss (fail-soft intacto:
+// um erro de leitura continua a propagar-se como antes, nunca serve
+// dados inventados). Sem TTL: o conteúdo de data/ só muda em deploy,
+// e um deploy arranca processos novos; o teto resolve o crescimento
+// sem introduzir re-parses periódicos nem risco de servir versões
+// mistas a meio de um pedido.
+const CACHE_MAX_ENTRIES = 512;
+
 const cache = new Map<string, unknown>();
+
+function cacheSet(rel: string, parsed: unknown) {
+  if (!cache.has(rel) && cache.size >= CACHE_MAX_ENTRIES) {
+    const oldest = cache.keys().next().value;
+    if (oldest !== undefined) cache.delete(oldest);
+  }
+  cache.set(rel, parsed);
+}
 
 async function readJson<T>(rel: string): Promise<T> {
   const hit = cache.get(rel);
   if (hit !== undefined) return hit as T;
   const raw = await fs.readFile(path.join(DATA_DIR, rel), 'utf-8');
   const parsed = JSON.parse(raw) as T;
-  cache.set(rel, parsed);
+  cacheSet(rel, parsed);
   return parsed;
 }
 
