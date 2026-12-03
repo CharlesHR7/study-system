@@ -27,10 +27,14 @@ export async function POST(req: Request) {
     return NextResponse.json({ message: 'Invalid or expired token.' }, { status: 400 });
   }
 
+  // NOTE: só passwordHash — o schema não tem coluna de "última troca"
+  // (o update com lastPasswordChangeAt lançava erro de validação do
+  // Prisma em runtime e o reset de senha falhava com 500). Mesmo
+  // defeito já corrigido em api/me/password/route.ts (Missão 4 · F2).
   await prisma.$transaction([
     prisma.user.update({
       where: { id: row.userId },
-      data: { passwordHash: hashPassword(p), lastPasswordChangeAt: new Date() },
+      data: { passwordHash: hashPassword(p) },
     }),
     prisma.passwordResetToken.update({
       where: { id: row.id },
