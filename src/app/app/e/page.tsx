@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Radio, BookOpen, ClipboardList, FileText, ShieldCheck } from 'lucide-react';
+import { Radio, BookOpen, FileText, ShieldCheck } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';

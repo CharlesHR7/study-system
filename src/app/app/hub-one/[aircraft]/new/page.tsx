@@ -36,7 +36,6 @@ export default async function HubNewPostPage({
   // no rótulo do botão. Com ?kind= explícito, o cabeçalho acompanha o tipo.
   const isQuestion = kind === 'question';
   const isSolution = kind === 'solution';
-  const isNeutral = !isQuestion && !isSolution;
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">

@@ -17,7 +17,6 @@ import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
 import { LevelPin } from '@/components/hub/LevelPin';
-import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';

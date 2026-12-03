@@ -115,7 +115,7 @@ function NewsAdmin() {
         <h1 className="mt-2 text-xl font-bold text-[#0d213f]">Aviation News — posts</h1>
         <p className="text-sm text-[#64748b]">
           Dated news posts for the Aviation News section (newest first). Editorial content is always in
-          English, whatever the reader's interface language. Drafts stay invisible until published.
+          English, whatever the reader&rsquo;s interface language. Drafts stay invisible until published.
         </p>
       </div>
 

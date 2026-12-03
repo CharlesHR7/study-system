@@ -38,10 +38,6 @@ export function normalizeModuleKey(moduleKey: string): string {
   return `${normKey(licenseRaw)}.${normKey(modRaw)}`;
 }
 
-function emptyState(): StudentState {
-  return { entitlements: [], licenseEntitlements: {}, products: {}, bundlesOwned: [] };
-}
-
 export async function getStudentState(opts?: { force?: boolean }): Promise<StudentState | null> {
   const force = !!opts?.force;
 

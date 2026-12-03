@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Hammer, FileText, BookOpen, ClipboardList, ShieldCheck } from 'lucide-react';
+import { Hammer, FileText, BookOpen, ShieldCheck } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';

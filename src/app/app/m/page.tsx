@@ -5,7 +5,6 @@ import React from 'react';
 import {
   Wrench,
   FileText,
-  ClipboardList,
   ShieldCheck,
   Plane,
   Cog,
