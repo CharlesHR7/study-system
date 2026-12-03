@@ -269,7 +269,15 @@ export default function ChooserDoors({
   });
 
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="space-y-8">
+      {/* AD-01 (Missão 4): rótulos de grupo importados do padrão da
+          landing (eyebrow mono uppercase, globals.css) — Licenças /
+          Comunidade / Ferramentas — sobre sub-grelhas da MESMA grelha
+          de portas. A ORDEM das portas não muda: é a ordem validada
+          pelo dono (licenças, comunidade, ferramentas). */}
+      <section aria-label={t('chGroupLicences')}>
+        <div className="eyebrow mb-4">{t('chGroupLicences')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* AME One — no ar */}
       <Link href={AME.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
         <DoorShell>
@@ -333,6 +341,12 @@ export default function ChooserDoors({
         </Link>
       )}
 
+        </div>
+      </section>
+
+      <section aria-label={t('chGroupCommunity')}>
+        <div className="eyebrow mb-4">{t('chGroupCommunity')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* Hub One — porta própria, direto pra comunidade. Pro
           especialista/moderador com trabalho esperando, a porta mostra
           a contagem e entra DIRETO na fila de validação (a fila tem o
@@ -424,6 +438,12 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
+        </div>
+      </section>
+
+      <section aria-label={t('chGroupTools')}>
+        <div className="eyebrow mb-4">{t('chGroupTools')}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* Logbook — porta da casa (Esqueleto da Vitrine, seção 4):
           produto transversal (incluído em todo passe ou avulso), por
           isso mora na fileira da casa, ao lado de FAM e Hub — achável
@@ -454,8 +474,8 @@ export default function ChooserDoors({
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
         </DoorShell>
       </Link>
-
-
+        </div>
+      </section>
     </div>
   );
 }

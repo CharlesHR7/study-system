@@ -94,7 +94,16 @@ export default async function AppHomePage() {
           forumActivity={forumActivity}
         />
 
-        {/* Vida editorial — inglês fixo, nível Hangar 101. */}
+        {/* Vida editorial — inglês fixo, nível Hangar 101.
+            AD-01 (Missão 4): a faixa ganha o mesmo rótulo de grupo
+            das portas (eyebrow mono; chave hmEditorialLabel já usada
+            na landing) — o rótulo é cromagem da interface (traduzida,
+            como o cartão da Library); o CONTEÚDO editorial continua
+            em inglês fixo, regra do dono (ver AD-16). */}
+        <section aria-label="Editorial" className="space-y-4">
+          <div className="eyebrow">
+            <T k="hmEditorialLabel" />
+          </div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
             <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
@@ -185,6 +194,7 @@ export default async function AppHomePage() {
             </p>
           </div>
         </Link>
+        </section>
 
         {/* Recursos — guias e utilidades em botões visíveis no rodapé
             do saguão (Charles, 2026-12-01: a lista de links em texto
