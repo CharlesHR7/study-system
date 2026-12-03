@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronDown } from 'lucide-react';
 
 /* ============================
    API helpers
@@ -177,6 +178,15 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
     TASK_GROUPS.map(() => false),
   );
 
+  // Signatory Information accordion (owner, 2026-12-03): the 15-row
+  // signatory table can be collapsed on screen, in the house accordion
+  // pattern (header-button, aria-expanded, chevron). Default stays
+  // EXPANDED — the current behaviour — because signatories are the
+  // setup step: they must exist before any task can be signed. The
+  // choice persists in the same localStorage blob as everything else,
+  // and printing always expands it (see the beforeprint hook).
+  const [signatoriesExpanded, setSignatoriesExpanded] = useState(true);
+
   const [signWarningRow, setSignWarningRow] = useState<number | null>(null);
   const signWarnTimer = useRef<number | null>(null);
 
@@ -252,6 +262,9 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
 
         if (Array.isArray(parsed?.expandedGroups))
           setExpandedGroups(parsed.expandedGroups);
+
+        if (parsed?.signatoriesExpanded !== undefined)
+          setSignatoriesExpanded(!!parsed.signatoriesExpanded);
       }
     } catch {
       // ignore
@@ -278,6 +291,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
             selectedSignatoryIndex,
             signedBySignatoryIndex,
             expandedGroups,
+            signatoriesExpanded,
           }),
         );
       } catch {
@@ -300,10 +314,16 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
     selectedSignatoryIndex,
     signedBySignatoryIndex,
     expandedGroups,
+    signatoriesExpanded,
   ]);
 
   useEffect(() => {
-    const onBeforePrint = () => setExpandedGroups(TASK_GROUPS.map(() => true));
+    // Printing always shows the FULL logbook: every ATA group and the
+    // signatory table expand for print, whatever the screen state is.
+    const onBeforePrint = () => {
+      setExpandedGroups(TASK_GROUPS.map(() => true));
+      setSignatoriesExpanded(true);
+    };
     window.addEventListener('beforeprint', onBeforePrint);
     return () => window.removeEventListener('beforeprint', onBeforePrint);
   }, []);
@@ -749,12 +769,31 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
           </p>
         </div>
 
-        {/* Signatory title */}
+        {/* Signatory title — accordion header (house pattern:
+            header-button + aria-expanded + chevron that rotates 180°).
+            The chevron is screen-only; in print the table is always
+            expanded (beforeprint hook), so the printed form is whole. */}
         <div className="px-2 pt-2 border-b border-black">
-          <div className="font-semibold mb-1">Signatory Information</div>
+          <button
+            type="button"
+            onClick={() => setSignatoriesExpanded((v) => !v)}
+            aria-expanded={signatoriesExpanded}
+            className="flex w-full items-center justify-between gap-2 pb-1 text-left"
+          >
+            <span className="font-semibold">Signatory Information</span>
+            <span className="screen-only">
+              <ChevronDown
+                className={cx(
+                  'h-4 w-4 shrink-0 text-gray-600 transition-transform',
+                  signatoriesExpanded && 'rotate-180',
+                )}
+              />
+            </span>
+          </button>
         </div>
 
         {/* Signatory table */}
+        {signatoriesExpanded && (
         <table className="w-full border-b border-black border-collapse">
           <thead>
             <tr>
@@ -992,6 +1031,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
             })}
           </tbody>
         </table>
+        )}
 
         {/* Supporting documentation (PRINT ONLY) */}
         <div className="print-only px-2 pt-3">
