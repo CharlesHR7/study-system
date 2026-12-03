@@ -66,8 +66,28 @@
   --h101-surface: #f7f8fa;
   --h101-line: #d7dee8;
   --h101-on-navy-soft: #cbd5e1;
-  --h101-radius-card: 28px;
+  /* AD-08 (Missão 4): os tokens de raio passam a DIZER a prática
+     aprovada e dominante dos componentes, medida por grep em src/**:
+     cartões de conteúdo = rounded-[30px] (×108; rounded-[28px] só ×4)
+     e portas da casa (DoorShell) = rounded-[26px] (×32). Antes o
+     token dizia 28px — um valor que a prática já tinha trocado.
+     --h101-radius-card é consumido NESTE ficheiro por .card-std e
+     .page-header: essas duas classes mantêm o seu 28px efectivo
+     declarado explicitamente nelas (prática própria registada —
+     superfícies de página, não cartões de conteúdo), para esta
+     correcção ser documental e NÃO mudar um pixel servido. */
+  --h101-radius-card: 30px;
+  --h101-radius-door: 26px;
   --h101-radius-inset: 22px;
+  /* AD-08 (Missão 4) — SOMBRA, divergência registada e aprovada:
+     a prática dos componentes construídos com utilities é shadow-sm
+     (×103), mas ESTE token é consumido de facto por .card-std e
+     .page-header (53+ usos de classe), onde a sombra suave abaixo É
+     a prática servida. Alinhar o token ao shadow-sm apagaria a
+     sombra dessas superfícies — mudança visual real, fora do
+     objectivo desta correcção. Ficam DUAS práticas aprovadas e
+     documentadas: shadow-sm nos cartões-utilities; esta sombra nas
+     classes globais .card-std/.page-header. */
   --h101-shadow-card: 0 8px 28px rgba(13, 33, 63, 0.08);
   --h101-shadow-panel: 0 10px 35px rgba(13, 33, 63, 0.1);
   --h101-font-display: 'Archivo', 'Inter', sans-serif;
@@ -233,10 +253,14 @@
 }
 
 /* Standard page header band (sits on the light background) */
+/* AD-08 (Missão 4): raio 28px EXPLÍCITO — prática própria desta
+   classe (e de .card-std), registada nos tokens acima; o token
+   --h101-radius-card (30px) descreve os cartões de conteúdo dos
+   componentes. Valor servido inalterado. */
 .page-header {
   background: var(--h101-card);
   border: 1px solid var(--h101-line);
-  border-radius: var(--h101-radius-card);
+  border-radius: 28px;
   box-shadow: var(--h101-shadow-card);
   padding: 1.25rem;
 }
@@ -285,7 +309,8 @@
 .card-std {
   background: var(--h101-card);
   border: 1px solid var(--h101-line);
-  border-radius: var(--h101-radius-card);
+  /* AD-08 (Missão 4): 28px explícito — ver a nota em .page-header. */
+  border-radius: 28px;
   box-shadow: var(--h101-shadow-card);
 }
 
@@ -361,7 +386,8 @@
    perder a acção principal. O raio acompanha o do cartão (26px)
    para o contorno seguir os cantos. */
 .card-link-focus {
-  border-radius: 26px;
+  /* AD-08 (Missão 4): o raio das portas tem token próprio. */
+  border-radius: var(--h101-radius-door);
 }
 .card-link-focus:focus-visible {
   outline: 3px solid rgba(37, 99, 235, 0.5);
