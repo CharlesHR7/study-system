@@ -124,14 +124,21 @@ export async function POST(req: NextRequest) {
       const now = new Date();
       // Mensal: a vigência é o fim do período vigente da assinatura
       // (renovações chegam por customer.subscription.updated). Único:
-      // RENOVAÇÃO SOMA TEMPO (correcção do dono, 3/dez/2026, 16:00) —
-      // a duração do passe (licenças 12 meses; FAM One 6 meses,
-      // decisão do dono de 30/nov/2026) SOMA-SE à data de fim ACTUAL
-      // de cada licença coberta: novo fim = max(fim actual, agora) +
-      // duração. Passe vencido começa de agora (compra normal);
-      // pacote com licenças em fins diferentes estende cada uma do
-      // seu próprio fim; linha premium sem relógio (concessão manual
-      // sem prazo) fica sem relógio. A matemática é a função pura de
+      // o novo fim de cada licença depende da ORIGEM do alvo
+      // (grantOriginFor, lib/purchaseRules):
+      //  - licença que já vive de PASSE ÚNICO → RENOVAÇÃO SOMA TEMPO
+      //    (correcção do dono, 3/dez/2026, 16:00): a duração soma-se
+      //    à data de fim ACTUAL dessa licença (pacote com fins
+      //    diferentes estende cada uma do seu próprio fim);
+      //  - licença que vive de plano MENSAL e é CONVERTIDA (upgrade)
+      //    → o passe começa NA COMPRA (agora + duração): no upgrade,
+      //    os dias não usados do mês são compensados SÓ pelo desconto
+      //    proporcional — estender do fim do período mensal
+      //    contá-los-ia duas vezes (correcção do dono, 3/dez/2026,
+      //    ~16:30);
+      //  - sem premium vigente → começa de agora (compra normal).
+      // Linha premium sem relógio (concessão manual sem prazo) fica
+      // sem relógio. A matemática é a função pura de
       // lib/purchaseRules, partilhada com o aviso da revisão de
       // compra — o que o aviso promete é o que aqui se grava. (Quem
       // comprou FAM com 12 meses gravados antes da regra dos 6 meses
@@ -144,7 +151,7 @@ export async function POST(req: NextRequest) {
       for (const licenseId of targets) {
         const existing = await prisma.licenseEntitlement.findUnique({
           where: { userId_licenseId: { userId, licenseId } },
-          select: { plan: true, expiresAt: true },
+          select: { plan: true, planType: true, expiresAt: true },
         });
         let expiresAt = monthlyExpiresAt;
         if (planType !== 'monthly') {
@@ -152,6 +159,7 @@ export async function POST(req: NextRequest) {
             existing
               ? {
                   plan: existing.plan,
+                  planType: existing.planType ?? null,
                   expiresAtMs: existing.expiresAt ? existing.expiresAt.getTime() : null,
                 }
               : null,

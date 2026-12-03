@@ -63,7 +63,9 @@ export async function POST(req: NextRequest) {
   //    proporcional pelos dias não usados (calculado da subscrição
   //    real) aplicado uma vez via cupão de valor, e as subscrições
   //    mensais seguem no metadata para o webhook as cancelar ao
-  //    activar;
+  //    activar; o passe das licenças convertidas começa NA COMPRA
+  //    (não estende do fim do período mensal — no upgrade, só o
+  //    desconto; correcção do dono, 3/dez/2026, ~16:30);
   //  - único com passe único já activo → RENOVAÇÃO: a compra segue;
   //    a concessão no webhook SOMA a duração ao fim actual de cada
   //    licença coberta, e a revisão de compra mostrou o aviso com as

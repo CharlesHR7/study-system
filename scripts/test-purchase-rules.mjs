@@ -20,6 +20,13 @@
       (new end = max(current end, now) + duration; expired starts
       from now; FAM +6 months), and the checkout review shows the
       dates before payment.
+   5. UPGRADE GETS ONLY THE DISCOUNT (owner correction, 3 Dec 2026,
+      ~16:30): a licence CONVERTED by an upgrade (held monthly) does
+      NOT extend from the monthly period end — its pass starts at
+      purchase (now + duration). The unused monthly days are
+      compensated ONLY by the pro-rated discount; extending would
+      count them twice. Mixed bundle: each licence follows its own
+      origin.
 */
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
@@ -194,6 +201,70 @@ check(
 check(
   'FAM renewal adds 6 months to the current end',
   lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: endE }, T0, lib.passDurationMonths('fam-b767')) === lib.addMonthsMs(endE, 6),
+);
+
+/* ---- (f) upgrade origin: ONLY the discount (owner, 3 Dec 2026 ~16:30) ---- */
+console.log('grantOriginFor + upgrade grant math:');
+const monthlyEndM = T0 + 20 * DAY; // monthly period end, 20 unused days
+check(
+  '(f) origin: active monthly row → upgrade',
+  lib.grantOriginFor({ plan: 'premium', planType: 'monthly', expiresAtMs: monthlyEndM }, T0) === 'upgrade',
+);
+check(
+  '(f) origin: active one-time row → renew',
+  lib.grantOriginFor({ plan: 'premium', planType: 'one-time', expiresAtMs: endM }, T0) === 'renew',
+);
+check(
+  '(f) origin: expired monthly row → new (plain purchase)',
+  lib.grantOriginFor({ plan: 'premium', planType: 'monthly', expiresAtMs: T0 - DAY }, T0) === 'new',
+);
+check(
+  '(f) origin: no row / basic row → new',
+  lib.grantOriginFor(null, T0) === 'new' &&
+    lib.grantOriginFor({ plan: 'basic', planType: null, expiresAtMs: null }, T0) === 'new',
+);
+check(
+  '(f) UPGRADE single: pass starts at PURCHASE (now + 12m), NOT monthly-end + 12m',
+  lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'monthly', expiresAtMs: monthlyEndM }, T0, 12) === lib.addMonthsMs(T0, 12) &&
+    lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'monthly', expiresAtMs: monthlyEndM }, T0, 12) !== lib.addMonthsMs(monthlyEndM, 12),
+);
+check(
+  '(f) RENEWAL single (planType pinned): still extends from its own end',
+  lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'one-time', expiresAtMs: endM }, T0, 12) === lib.addMonthsMs(endM, 12),
+);
+check(
+  '(f) expired monthly row grants from NOW (same as plain purchase)',
+  lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'monthly', expiresAtMs: T0 - DAY }, T0, 12) === lib.addMonthsMs(T0, 12),
+);
+check(
+  '(f) monthly row with NO clock is still left untouched → null',
+  lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'monthly', expiresAtMs: null }, T0, 12) === null,
+);
+/* Mixed bundle, simulated exactly as the webhook grant loop does it:
+   per target licence, feed its own row into the shared math. */
+const mixedRows = [
+  { licenseId: 'm', plan: 'premium', planType: 'monthly', expiresAtMs: monthlyEndM },
+  { licenseId: 'e', plan: 'premium', planType: 'one-time', expiresAtMs: endE },
+];
+const grantFor = (rows, licence, months) => {
+  const r = rows.find((x) => x.licenseId === licence) ?? null;
+  return lib.computeExtendedExpiryMs(
+    r ? { plan: r.plan, planType: r.planType, expiresAtMs: r.expiresAtMs } : null,
+    T0,
+    months,
+  );
+};
+check(
+  '(f) MIXED bundle: upgraded licence (monthly M) starts at purchase',
+  grantFor(mixedRows, 'm', 12) === lib.addMonthsMs(T0, 12),
+);
+check(
+  '(f) MIXED bundle: pass-held licence (E) extends from ITS OWN end',
+  grantFor(mixedRows, 'e', 12) === lib.addMonthsMs(endE, 12),
+);
+check(
+  '(f) MIXED bundle: uncovered licence (S) starts at purchase',
+  grantFor(mixedRows, 's', 12) === lib.addMonthsMs(T0, 12),
 );
 
 /* ---- discount: the owner’s worked example ---- */

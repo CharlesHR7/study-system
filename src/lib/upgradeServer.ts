@@ -284,9 +284,14 @@ export type RenewalResolution = {
  * das linhas reais — o passe está activo até <fim actual>; a compra
  * soma a duração; o novo fim será <novo fim>. A projecção usa a
  * MESMA função pura da concessão no webhook
- * (computeExtendedExpiryMs), para o aviso nunca divergir do que a
- * concessão vai gravar. Licenças premium sem relógio (expiresAt
- * null) não têm data para mostrar e ficam fora do aviso.
+ * (computeExtendedExpiryMs), com os MESMOS inputs (incl. planType),
+ * para o aviso nunca divergir do que a concessão vai gravar. Só
+ * entram licenças com PASSE ÚNICO activo (origem 'renew'): as que
+ * vivem de mensal são alvos de UPGRADE — tratadas pelo painel do
+ * desconto, e a concessão delas começa na compra, sem data de
+ * extensão para anunciar (correcção do dono, 3/dez/2026, ~16:30).
+ * Licenças premium sem relógio (expiresAt null) não têm data para
+ * mostrar e ficam fora do aviso.
  */
 export async function resolveRenewal(
   userId: string,
@@ -302,7 +307,7 @@ export async function resolveRenewal(
     const row = rows.find((r) => r.licenseId === licence);
     if (!row || row.expiresAtMs === null) continue;
     const newEndMs = computeExtendedExpiryMs(
-      { plan: row.plan, expiresAtMs: row.expiresAtMs },
+      { plan: row.plan, planType: row.planType, expiresAtMs: row.expiresAtMs },
       nowMs,
       months,
     );

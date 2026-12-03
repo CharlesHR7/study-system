@@ -32,6 +32,15 @@
 //      estende cada licença do seu próprio fim). E a revisão de
 //      compra mostra o aviso com as datas ANTES de pagar — sem
 //      aviso, sem venda.
+//   6. Correcção do dono (3/dez/2026, ~16:30) — NO UPGRADE, SÓ O
+//      DESCONTO: a fórmula de extensão NÃO se aplica às licenças
+//      CONVERTIDAS por upgrade. Quem vive de um plano mensal e compra
+//      o passe de 12 meses começa o passe NA COMPRA (agora +
+//      duração): os dias não usados do mês já são compensados pelo
+//      desconto proporcional — estender do fim do período mensal
+//      contá-los-ia DUAS VEZES. A distinção é por licença (origem do
+//      alvo: 'upgrade' vs 'renew' vs 'new', ver grantOriginFor), por
+//      isso o caso misto trata cada licença pela sua régua.
 //
 // Sem imports e sem acesso a banco/Stripe de propósito (o mesmo
 // padrão de lib/refundPolicy.ts): as rotas e o webhook buscam as
@@ -118,7 +127,10 @@ export type PurchaseDecision =
  *  - plan 'one-time' + qualquer alvo com mensal activo → UPGRADE
  *    (confirmação + desconto + cancelamento do mensal); os alvos que
  *    já têm passe único activo viajam no mesmo resultado, porque a
- *    concessão dessas licenças ESTENDE (regra seguinte).
+ *    concessão dessas licenças ESTENDE (regra seguinte), enquanto a
+ *    concessão dos alvos convertidos do mensal começa na compra —
+ *    no upgrade, os dias não usados pagam-se SÓ pelo desconto
+ *    (correcção do dono, 3/dez/2026, ~16:30).
  *  - plan 'one-time' + qualquer alvo com passe único activo (e
  *    nenhum mensal) → RENEW: a compra segue, a concessão soma a
  *    duração ao fim actual de cada licença coberta, e a revisão de
@@ -170,20 +182,60 @@ export function addMonthsMs(fromMs: number, months: number): number {
   return d.getTime();
 }
 
+export type GrantOrigin = 'upgrade' | 'renew' | 'new';
+
 /**
- * RENOVAÇÃO SOMA TEMPO (correcção do dono, 3/dez/2026, 16:00): o novo
- * fim de UMA licença na concessão de um passe único.
- *   novo fim = max(fim actual, agora) + duração
- * - linha premium com fim no futuro → estende DESSE fim (cada licença
- *   do pacote estende do seu próprio fim);
- * - linha vencida, não-premium ou inexistente → começa de agora
- *   (compra normal);
+ * A ORIGEM de um alvo na concessão de um passe único (correcção do
+ * dono, 3/dez/2026, ~16:30 — "no upgrade, só o desconto"):
+ *  - 'upgrade': a licença vive AGORA de um plano MENSAL activo e é
+ *    CONVERTIDA pelo passe — o passe começa na compra; os dias não
+ *    usados do mês são compensados SÓ pelo desconto proporcional.
+ *  - 'renew': a licença já vive de um PASSE ÚNICO activo — é
+ *    RENOVAÇÃO, e a duração soma-se ao fim actual.
+ *  - 'new': sem premium vigente nessa forma (sem linha, não-premium,
+ *    ou relógio já vencido) — compra normal, começa de agora.
+ * Linha premium SEM relógio (concessão manual sem prazo) classifica
+ * 'renew' quando não é mensal — mas a concessão nunca lhe toca:
+ * computeExtendedExpiryMs devolve null para ela.
+ */
+export function grantOriginFor(
+  existing: {
+    plan: string;
+    planType?: string | null;
+    expiresAtMs: number | null;
+  } | null,
+  nowMs: number,
+): GrantOrigin {
+  if (!existing || existing.plan !== 'premium') return 'new';
+  if (existing.expiresAtMs !== null && existing.expiresAtMs <= nowMs) return 'new';
+  if (existing.planType === 'monthly') return 'upgrade';
+  return 'renew';
+}
+
+/**
+ * O novo fim de UMA licença na concessão de um passe único, conforme
+ * a ORIGEM do alvo (grantOriginFor) — UMA só fórmula, sem variantes
+ * divergentes:
+ *   'renew'   → novo fim = max(fim actual, agora) + duração
+ *               (RENOVAÇÃO SOMA TEMPO, correcção do dono de
+ *               3/dez/2026, 16:00: cada licença do pacote estende do
+ *               seu próprio fim);
+ *   'upgrade' → novo fim = agora + duração (NO UPGRADE, SÓ O
+ *               DESCONTO, correcção do dono de 3/dez/2026, ~16:30:
+ *               estender do fim do período mensal contaria os dias
+ *               não usados duas vezes — eles já voltaram como
+ *               desconto);
+ *   'new'     → agora + duração (compra normal).
  * - linha premium SEM relógio (expiresAt null — concessão manual sem
  *   prazo) → devolve null: não se mexe num acesso sem prazo, nunca
  *   se encurta o que não tinha fim.
  */
 export function computeExtendedExpiryMs(
-  existing: { plan: string; expiresAtMs: number | null } | null,
+  existing: {
+    plan: string;
+    planType?: string | null;
+    expiresAtMs: number | null;
+  } | null,
   nowMs: number,
   months: number,
 ): number | null {
@@ -192,7 +244,10 @@ export function computeExtendedExpiryMs(
   }
   const end =
     existing && existing.plan === 'premium' ? existing.expiresAtMs : null;
-  const base = end !== null && end > nowMs ? end : nowMs;
+  const base =
+    grantOriginFor(existing, nowMs) === 'renew' && end !== null && end > nowMs
+      ? end
+      : nowMs;
   return addMonthsMs(base, months);
 }
 
