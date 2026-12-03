@@ -279,7 +279,7 @@ export default function ChooserDoors({
         <div className="eyebrow mb-4">{t('chGroupLicences')}</div>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* AME One — no ar */}
-      <Link href={AME.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+      <Link href={AME.homeRoute ?? ROUTES.appHub} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={AME.emblem} alt={AME.name} />} name={AME.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
@@ -288,7 +288,7 @@ export default function ChooserDoors({
       </Link>
 
       {/* FAA One — no ar (30/nov/2026) */}
-      <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
+      <Link href={FAA.homeRoute ?? ROUTES.faa} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
@@ -312,7 +312,7 @@ export default function ChooserDoors({
           </DoorShell>
         </div>
       ) : (
-        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="block transition hover:-translate-y-0.5">
+        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="card-link-focus block transition hover:-translate-y-0.5">
           <DoorShell>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
@@ -322,7 +322,7 @@ export default function ChooserDoors({
       )}
 
       {/* FAM One — no ar */}
-      <Link href={FAM.homeRoute ?? ROUTES.fam} className="block transition hover:-translate-y-0.5">
+      <Link href={FAM.homeRoute ?? ROUTES.fam} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAM.emblem} alt={FAM.name} />} name={FAM.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
@@ -345,7 +345,7 @@ export default function ChooserDoors({
           </DoorShell>
         </div>
       ) : (
-        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="card-link-focus block transition hover:-translate-y-0.5">
           <DoorShell>
             <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
@@ -366,7 +366,7 @@ export default function ChooserDoors({
           caminho de volta pra home do Hub). */}
       <Link
         href={hubPendingCount > 0 ? ROUTES.hubQueue : ROUTES.hubOne}
-        className="block transition hover:-translate-y-0.5"
+        className="card-link-focus block transition hover:-translate-y-0.5"
       >
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/hub.png" alt="Hub One" />} name="Hub One" />
@@ -425,7 +425,7 @@ export default function ChooserDoors({
           perguntas gerais e de estudo vivem sem pontos — o
           reconhecimento é a resposta aceite. Sem medalhão próprio:
           o ícone da conversa faz o papel de emblema. */}
-      <Link href={ROUTES.forum} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.forum} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead
             emblem={
@@ -486,7 +486,7 @@ export default function ChooserDoors({
           logbook que já existe (/app/logbook); os logbooks em si
           continuam dentro de cada licença. Sem preço, sem botão de
           compra: a porta navega e situa. */}
-      <Link href={ROUTES.logbook} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.logbook} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/logbook.png" alt="Logbook" />} name={t('acnLogbookTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLogbookDesc')}</p>
@@ -502,7 +502,7 @@ export default function ChooserDoors({
           canônicos dentro dos mundos; as Bússolas por licença e seus
           cartões de entrada continuam onde estão. Sem preço e sem
           botão de compra: a porta navega e situa. */}
-      <Link href={ROUTES.compass} className="block transition hover:-translate-y-0.5">
+      <Link href={ROUTES.compass} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/compass.png" alt="Compass" />} name={t('cpTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chCompassDesc')}</p>

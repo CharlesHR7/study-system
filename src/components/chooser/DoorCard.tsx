@@ -157,7 +157,7 @@ export function DoorCard({
   }
   if (href) {
     return (
-      <Link href={href} className="block transition hover:-translate-y-0.5">
+      <Link href={href} className="card-link-focus block transition hover:-translate-y-0.5">
         {inner}
       </Link>
     );

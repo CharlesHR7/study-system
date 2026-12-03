@@ -125,7 +125,7 @@ export default async function AppHomePage() {
             <T k="hmEditorialLabel" />
           </div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
+          <Link href={ROUTES.news} className="card-link-focus block transition hover:-translate-y-0.5">
             <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
@@ -166,7 +166,7 @@ export default async function AppHomePage() {
             </div>
           </Link>
 
-          <Link href={ROUTES.history} className="block transition hover:-translate-y-0.5">
+          <Link href={ROUTES.history} className="card-link-focus block transition hover:-translate-y-0.5">
             <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
@@ -201,7 +201,7 @@ export default async function AppHomePage() {
             o Library & Support abaixo do History com o mesmo layout").
             Saiu da grade de portas: na ante-sala ela aparece UMA vez,
             aqui. Documentos públicos hospedados pra download. */}
-        <Link href={ROUTES.library} className="block transition hover:-translate-y-0.5">
+        <Link href={ROUTES.library} className="card-link-focus block transition hover:-translate-y-0.5">
           <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
             <div className="flex items-center gap-2.5">
               <Image
