@@ -19,15 +19,33 @@ export const runtime = 'nodejs';
 // em si é o helper broadcastReleaseNotice (ids determinísticos
 // release_<slug>_<userId> — re-disparar nunca duplica). Conteúdo do
 // aviso SEMPRE em inglês, como os demais snapshots da caixa.
-async function adminUser() {
+// Distingue as causas de recusa (antes tudo virava o mesmo 403
+// 'Forbidden', sem caminho de recuperação): sessão ausente, inválida,
+// inexistente ou expirada — inclusive apagada pela SESSÃO ÚNICA quando
+// o dono entra em outro aparelho — é 401 com mensagem acionável;
+// sessão válida sem privilégio de admin continua 403.
+type AdminCheck = { kind: 'ok' } | { kind: 'session' } | { kind: 'forbidden' };
+
+async function adminCheck(): Promise<AdminCheck> {
   const raw = (await cookies()).get('ameone_session')?.value;
   const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
+  if (!sessionId) return { kind: 'session' };
   const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
+  if (!session || session.expiresAt.getTime() < Date.now()) return { kind: 'session' };
   const user = await prisma.user.findUnique({ where: { id: session.userId } });
-  if (!user || !(await isSiteAdmin(user.email))) return null;
-  return user;
+  if (!user) return { kind: 'session' };
+  if (!(await isSiteAdmin(user.email))) return { kind: 'forbidden' };
+  return { kind: 'ok' };
+}
+
+function gateResponse(check: AdminCheck) {
+  if (check.kind === 'session') {
+    return NextResponse.json(
+      { ok: false, error: 'Session expired — please sign in again.' },
+      { status: 401 },
+    );
+  }
+  return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
 }
 
 function pendingSql() {
@@ -38,8 +56,8 @@ function pendingSql() {
 }
 
 export async function GET() {
-  const admin = await adminUser();
-  if (!admin) return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
+  const check = await adminCheck();
+  if (check.kind !== 'ok') return gateResponse(check);
   try {
     const [userCount, releases] = await Promise.all([countAllUsers(), listReleaseBroadcasts()]);
     return NextResponse.json({
@@ -59,8 +77,8 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
-  const admin = await adminUser();
-  if (!admin) return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
+  const check = await adminCheck();
+  if (check.kind !== 'ok') return gateResponse(check);
 
   const body = await req.json().catch(() => ({} as any));
   const slug = String(body?.slug ?? '').trim().toLowerCase();

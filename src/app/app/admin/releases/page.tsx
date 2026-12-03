@@ -32,6 +32,7 @@ function ReleasesAdmin() {
   const [pendingSql, setPendingSql] = useState(false);
   const [loading, setLoading] = useState(true);
   const [forbidden, setForbidden] = useState(false);
+  const [sessionExpired, setSessionExpired] = useState(false);
   const [slug, setSlug] = useState('');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
@@ -41,6 +42,7 @@ function ReleasesAdmin() {
   const load = useCallback(async () => {
     try {
       const r = await fetch('/api/admin/releases');
+      if (r.status === 401) { setSessionExpired(true); setForbidden(true); return; }
       if (r.status === 403) { setForbidden(true); return; }
       const j = await r.json();
       if (j.ok) {
@@ -70,6 +72,8 @@ function ReleasesAdmin() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ slug, title, body }),
       });
+      if (r.status === 401) { setSessionExpired(true); setForbidden(true); return; }
+      if (r.status === 403) { setForbidden(true); return; }
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) { setMsg(j.error || 'Could not send.'); return; }
       setMsg(tr('rlResult', { inserted: j.inserted ?? 0, existing: j.existing ?? 0, failed: j.failed ?? 0 }));
@@ -83,7 +87,7 @@ function ReleasesAdmin() {
   }
 
   if (forbidden) {
-    return <div className="p-6 text-[#334155]">{tr('rlForbidden')}</div>;
+    return <div className="p-6 text-[#334155]">{sessionExpired ? tr('rlSessionExpired') : tr('rlForbidden')}</div>;
   }
 
   return (
