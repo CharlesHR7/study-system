@@ -40,8 +40,8 @@ function getPoint(e: PointerEvent, el: HTMLElement) {
   };
 }
 
-export default function VerifyPage({ params }: { params: { token: string } }) {
-  const token = params.token;
+export default function VerifyPage({ params }: { params: Promise<{ token: string }> }) {
+  const { token } = React.use(params);
 
   const PAD_W = 520;
   const PAD_H = 180;

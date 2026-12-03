@@ -19,6 +19,7 @@ export type HubAircraftSpace = {
   manufacturer: string | null;
   note: string | null;
   official: boolean;
+  active: boolean;
   createdById: string | null;
 };
 
@@ -30,6 +31,7 @@ function seedSpaces(): HubAircraftSpace[] {
     manufacturer: s.manufacturer,
     note: null,
     official: true,
+    active: true,
     createdById: null,
   }));
 }
@@ -48,6 +50,7 @@ export async function getHubAircraftList(): Promise<HubAircraftSpace[]> {
       manufacturer: r.manufacturer,
       note: r.note,
       official: r.official,
+      active: r.active,
       createdById: r.createdById,
     }));
   } catch {

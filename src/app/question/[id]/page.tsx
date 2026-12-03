@@ -52,9 +52,9 @@ async function getQuestion(id: string): Promise<Q | null> {
 export default async function QuestionPage({
   params,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
-  const id = decodeURIComponent(params.id);
+  const id = decodeURIComponent((await params).id);
   const q = await getQuestion(id);
 
   if (!q) {

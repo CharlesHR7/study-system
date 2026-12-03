@@ -94,7 +94,7 @@ export async function POST(req: NextRequest) {
     if (!Array.isArray(body.products)) {
       return NextResponse.json({ ok: false, error: 'products must be an array or null' }, { status: 400 });
     }
-    const keys = [...new Set(body.products.map((k: unknown) => String(k)))];
+    const keys: string[] = Array.from(new Set<string>(body.products.map((k: unknown) => String(k))));
     const invalid = keys.filter((k) => !GRANT_PRODUCT_KEYS.includes(k));
     if (invalid.length > 0) {
       return NextResponse.json({ ok: false, error: `Unknown product keys: ${invalid.join(', ')}` }, { status: 400 });

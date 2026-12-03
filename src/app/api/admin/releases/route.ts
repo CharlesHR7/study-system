@@ -108,7 +108,11 @@ export async function POST(req: NextRequest) {
   }
   try {
     const result = await broadcastReleaseNotice({ slug, title, body: text, target });
-    return NextResponse.json({ ok: true, slug, target: target ?? null, ...result });
+    // NB: result.target is the recipient COUNT (ReleaseBroadcastResult),
+    // not the destination path — the explicit path prop used to be
+    // silently overwritten by this spread; keep the spread last so the
+    // response shape is unchanged.
+    return NextResponse.json({ ok: true, slug, ...result });
   } catch {
     return pendingSql();
   }

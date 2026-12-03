@@ -37,12 +37,12 @@ export async function POST(req: Request) {
     }
     const target = await prisma.user.findUnique({
       where: { email },
-      select: { id: true, email: true },
+      select: { id: true, email: true, username: true },
     });
     if (!target) {
       return NextResponse.json({ ok: false, error: 'No account with that email.' }, { status: 404 });
     }
-    const targetProfile = await getHubProfile({ id: target.id, email: target.email });
+    const targetProfile = await getHubProfile(target);
     if (targetProfile.specialistAircraft.length < 1) {
       return NextResponse.json(
         { ok: false, error: 'A new moderator must already be a Specialist in at least one aircraft.' },

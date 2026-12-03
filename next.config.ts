@@ -46,11 +46,17 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  // Mission 4 · F7 (partial): TypeScript validation is RESTORED —
+  // `npx tsc --noEmit` is clean (was 38 errors) and the build now
+  // type-checks for real; do not re-add typescript.ignoreBuildErrors.
+  // ESLint still runs outside the build: 107 pre-existing errors
+  // (93× no-explicit-any across the codebase, 4× no-assign-module-
+  // variable, ~9 unused vars, 1 unescaped entity) + 22 warnings are
+  // documented debt in the Mission 4 register — clearing them is a
+  // dedicated sweep, not a config change. Until then the build keeps
+  // ignoreDuringBuilds so deploys stay green.
   eslint: {
     ignoreDuringBuilds: true,
-  },
-  typescript: {
-    ignoreBuildErrors: true,
   },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];

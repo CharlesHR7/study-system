@@ -27,7 +27,7 @@ export default async function AdminModeratorsPage() {
 
   const rows = await prisma.hubModerator.findMany({
     where: { revokedAt: null },
-    orderBy: { createdAt: 'desc' },
+    orderBy: { appointedAt: 'desc' },
     include: { user: { select: { username: true, email: true } } },
   });
   const appointerIds = [...new Set(rows.map((r) => r.appointedBy))];
@@ -45,7 +45,7 @@ export default async function AdminModeratorsPage() {
     username: r.user.username,
     email: r.user.email,
     appointedByLabel: appointerLabel.get(r.appointedBy) ?? r.appointedBy,
-    createdAt: r.createdAt.toISOString(),
+    createdAt: r.appointedAt.toISOString(),
   }));
 
   return (

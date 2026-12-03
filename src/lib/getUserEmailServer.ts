@@ -14,11 +14,11 @@ export async function getUserEmailServer(): Promise<string | null> {
   // Clerk: currentUser() etc.
 
   // 2) Cookie
-  const fromCookie = cookies().get("ameone_email")?.value;
+  const fromCookie = (await cookies()).get("ameone_email")?.value;
   if (fromCookie) return fromCookie;
 
   // 2) Header
-  const fromHeader = headers().get("x-ameone-email");
+  const fromHeader = (await headers()).get("x-ameone-email");
   if (fromHeader) return fromHeader;
 
   // 3) DEV fallback (safe)
