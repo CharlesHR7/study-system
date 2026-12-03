@@ -67,17 +67,19 @@ function NotificationMailbox() {
 // Menu dos MUNDOS do Hangar 101 (Charles, 2026-11-29): o Hub One saiu
 // da barra como botão solto e "Meus Planos" foi pra dentro de Minha
 // Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
-// (a ante-sala /app continua sendo a casa/porteiro). Ordem dele: Hub,
-// FAM, AME no ar; FAA One e ANAC One entraram no ar em 30/nov/2026;
-// EASA visível como "em breve", sem entrar (espelha a ante-sala).
+// (a ante-sala /app continua sendo a casa/porteiro). FAA One e ANAC
+// One entraram no ar em 30/nov/2026; EASA visível como "em breve",
+// sem entrar (espelha a ante-sala). AD-11 (Missão 4): a ordem do
+// menu é a ordem canónica do Lobby — licenças primeiro (AME, FAA,
+// ANAC, FAM), Hub depois; uma só ordem nas duas navegações oficiais.
 function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' }) {
   const { t } = useLang();
   const live: { name: string; href: string; active: boolean }[] = [
-    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
-    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
     { name: 'AME One', href: ROUTES.appHub, active: area === 'ame' },
     { name: 'FAA One', href: ROUTES.faa, active: area === 'faa' },
     { name: 'ANAC One', href: ROUTES.anac, active: area === 'anac' },
+    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
+    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
   ];
   const soon = ['EASA One'];
   return (
