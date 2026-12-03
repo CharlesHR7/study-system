@@ -385,7 +385,13 @@ export default function ChooserDoors({
           )}
           {hubPendingCount > 0 && (
             <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-xs font-bold text-[#92400e]">
+              {/* AD-15 (Missão 4): a pílula âmbar promovida a
+                  explicação — diz que ESTA porta abre a fila de
+                  validação, não a home do Hub. O destino (href) não
+                  muda. */}
               {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}
+              {' · '}
+              {t('chHubQueueNote')}
             </p>
           )}
         </DoorShell>
