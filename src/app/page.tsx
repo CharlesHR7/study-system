@@ -233,7 +233,6 @@ export default function HomePage() {
   const anchorLine = [
     fill(t('hmAnchorFrom'), { price: fmtPrice(Math.min(...anchorValues), lang) }),
     ...(foundingActive() ? [t('hmAnchorFounding')] : []),
-    t('hmAnchorFree'),
   ].join(' · ');
   return (
     <div className="min-h-screen">
@@ -293,7 +292,7 @@ export default function HomePage() {
             <div className="space-y-5">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
                 <ShieldCheck className="h-4 w-4" />
-                {t('hmBadgeHouse')}
+                {t('hmBadgeFree')}
               </div>
 
               <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
