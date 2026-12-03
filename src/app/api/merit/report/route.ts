@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
 import { meritWorld } from '@/lib/merit';
-import { getMeritStanding, recordMeritEvent } from '@/lib/meritServer';
+import { getMeritStanding, notifyMeritBadge, recordMeritEvent } from '@/lib/meritServer';
 
 export const runtime = 'nodejs';
 
@@ -12,8 +12,10 @@ export const runtime = 'nodejs';
 // repetir não farma ponto. A resposta diz se o evento é NOVO e o
 // efeito dele (primeira badge do mundo? posição no ranking?) — é o
 // que a tela de resultado usa pro aviso na hora (addendum do Charles,
-// 30/nov/2026). Fail-soft: sem a tabela MeritEvent em produção, nada
-// grava e a resposta é recorded:false, sem erro pro aluno.
+// 30/nov/2026). Evento NOVO também deixa aviso na caixa de
+// notificações do aluno (notifyMeritBadge, 2/dez/2026) — duplicado
+// não avisa de novo. Fail-soft: sem a tabela MeritEvent em produção,
+// nada grava e a resposta é recorded:false, sem erro pro aluno.
 //
 // Ajuste da regra (Charles, 2/dez/2026): além do >90%, a volta tem de
 // ser de DECK INTEIRO — a seleção cobrindo TODOS os assuntos/tópicos
@@ -57,6 +59,15 @@ export async function POST(req: NextRequest) {
   }
 
   const standing = await getMeritStanding(user.id, world);
+  // Evento novo: o mesmo aviso na caixa de notificações que a
+  // concessão manual do admin deixa (fail-soft dentro da função).
+  await notifyMeritBadge({
+    userId: user.id,
+    world,
+    kind: 'exam',
+    firstInWorld: (before?.events ?? 0) === 0,
+    position: standing.position,
+  });
   return NextResponse.json({
     ok: true,
     recorded: true,

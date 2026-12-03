@@ -238,11 +238,12 @@ const KIND_PHRASE: Record<MeritKind, string> = {
 };
 
 /**
- * Aviso na caixa de notificações do app quando um mérito é concedido
- * pelos caminhos NÃO automáticos (questão aceita / resultado real
- * aceito — concessão do admin). O snapshot é em inglês, como os
- * demais títulos do sistema. Fail-soft: notificação nunca quebra a
- * concessão.
+ * Aviso na caixa de notificações do app quando um mérito é gravado:
+ * concessão manual do admin (grantMeritEvent — questão aceita /
+ * resultado real aceito) e caminho automático da medalha de exame
+ * (rota /api/merit/report, só em evento NOVO — ligado 2/dez/2026).
+ * O snapshot é em inglês, como os demais títulos do sistema.
+ * Fail-soft: notificação nunca quebra a concessão.
  */
 export async function notifyMeritBadge(args: {
   userId: string;
