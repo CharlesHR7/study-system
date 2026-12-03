@@ -61,7 +61,14 @@ export default async function AppHomePage() {
 
   return (
     <div className="py-2">
-      <div className="mx-auto max-w-6xl space-y-8">
+      {/* AD-02 (Missão 4): largura ÚNICA da casa dentro do app =
+          os 1280px (max-w-7xl) do layout — cabeçalho e conteúdo
+          alinhados. O wrapper max-w-6xl aninhado que aqui vivia foi
+          removido; esta página herda a largura do <main> do layout.
+          (A landing é superfície própria e auto-consistente a
+          1152px — cabeçalho, herói, corpo e rodapé todos a
+          max-w-6xl; não foi unificada, ver registo da Missão 4.) */}
+      <div className="space-y-8">
         {/* Cabeçalho do saguão — o suricato recebe; os emblemas marcam os mundos. */}
         <div className="flex items-center gap-4">
           <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
