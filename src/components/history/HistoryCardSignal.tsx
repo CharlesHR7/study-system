@@ -51,14 +51,18 @@ export default function HistoryCardSignal({
 
   return (
     <>
-      {newCount > 0 && (
-        <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-          {fill(t(newCount === 1 ? 'chHistoryNew1' : 'chHistoryNewN'), {
-            count: newCount > 99 ? '99+' : newCount,
-          })}
-        </p>
-      )}
+      {/* AD-20 (Missão 4): altura final da pílula reservada
+          (min-h) antes do mount — o aperitivo abaixo não salta. */}
+      <div aria-hidden={newCount === 0} className="mt-2 min-h-[28px]">
+        {newCount > 0 && (
+          <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+            {fill(t(newCount === 1 ? 'chHistoryNew1' : 'chHistoryNewN'), {
+              count: newCount > 99 ? '99+' : newCount,
+            })}
+          </p>
+        )}
+      </div>
       {activity.latest && (
         <div className="mt-3">
           <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">

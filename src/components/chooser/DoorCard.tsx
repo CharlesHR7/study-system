@@ -42,6 +42,10 @@ export function Medallion({
   );
 }
 
+// AD-03 (Missão 4): a casca é uma COLUNA flex — o bloco de
+// estado/indicadores de cada cartão ancora ao fundo com `mt-auto`
+// (ver ChooserDoors), para o sinal accionável ter sítio fixo em
+// todos os cartões da grelha, tenham eles estado ou não.
 export function DoorShell({
   children,
   muted,
@@ -53,7 +57,7 @@ export function DoorShell({
 }) {
   return (
     <div
-      className={`h-full rounded-[26px] border bg-white p-5 shadow-sm ${
+      className={`flex h-full flex-col rounded-[26px] border bg-white p-5 shadow-sm ${
         dashed ? 'border-dashed border-[#c3cedd]' : 'border-[#d7dee8]'
       } ${muted ? 'opacity-75' : ''}`}
     >

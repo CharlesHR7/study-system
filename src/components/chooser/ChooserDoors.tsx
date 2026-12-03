@@ -283,7 +283,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={AME.emblem} alt={AME.name} />} name={AME.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
         </DoorShell>
       </Link>
 
@@ -292,7 +292,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
         </DoorShell>
       </Link>
 
@@ -303,6 +303,9 @@ export default function ChooserDoors({
           <DoorShell muted>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+            {/* AD-03/AD-20: reserva da linha de estado (cartão sem
+                estado) — a grelha não muda de altura entre cartões. */}
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </div>
       ) : (
@@ -310,7 +313,7 @@ export default function ChooserDoors({
           <DoorShell>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-            <p className="mt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
+            <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
           </DoorShell>
         </Link>
       )}
@@ -320,7 +323,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAM.emblem} alt={FAM.name} />} name={FAM.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
         </DoorShell>
       </Link>
 
@@ -330,6 +333,9 @@ export default function ChooserDoors({
           <DoorShell muted>
             <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+            {/* AD-03/AD-20: reserva da linha de estado (cartão sem
+                estado) — a grelha não muda de altura entre cartões. */}
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </div>
       ) : (
@@ -337,6 +343,7 @@ export default function ChooserDoors({
           <DoorShell>
             <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+            <p aria-hidden="true" className="mt-auto pt-3 text-sm font-semibold">{'\u00a0'}</p>
           </DoorShell>
         </Link>
       )}
@@ -358,18 +365,26 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/hub.png" alt="Hub One" />} name="Hub One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
+          {/* AD-03/AD-20: todo o bloco de estado/indicadores ancora
+              ao fundo do cartão (mt-auto); a pílula de novidade —
+              calculada no cliente após o mount — tem a altura final
+              RESERVADA (min-h) para a grelha não saltar entre a
+              primeira pintura e o efeito. */}
+          <div className="mt-auto">
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <LevelPins pins={hubPins} />
             <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
           </div>
-          {hubNewCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-              {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
-                count: hubNewCount > 99 ? '99+' : hubNewCount,
-              })}
-            </p>
-          )}
+          <div aria-hidden={hubNewCount === 0} className="mt-2 min-h-[28px]">
+            {hubNewCount > 0 && (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+                {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
+                  count: hubNewCount > 99 ? '99+' : hubNewCount,
+                })}
+              </p>
+            )}
+          </div>
           {hubActivity?.latest && (
             <div className="mt-3">
               <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
@@ -394,6 +409,7 @@ export default function ChooserDoors({
               {t('chHubQueueNote')}
             </p>
           )}
+          </div>
         </DoorShell>
       </Link>
 
@@ -414,19 +430,25 @@ export default function ChooserDoors({
             name={t('fmDoorName')}
           />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('fmDoorDesc')}</p>
+          {/* AD-03/AD-20: bloco de estado ancorado ao fundo
+              (mt-auto) e altura da pílula de novidade reservada
+              (min-h) antes do mount — como no cartão do Hub. */}
+          <div className="mt-auto">
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">
             {forumStats && forumStats.topics > 0
               ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
               : '\u00a0'}
           </p>
-          {forumNewCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-              {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
-                count: forumNewCount > 99 ? '99+' : forumNewCount,
-              })}
-            </p>
-          )}
+          <div aria-hidden={forumNewCount === 0} className="mt-2 min-h-[28px]">
+            {forumNewCount > 0 && (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+                {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
+                  count: forumNewCount > 99 ? '99+' : forumNewCount,
+                })}
+              </p>
+            )}
+          </div>
           {forumActivity?.latest && (
             <div className="mt-3">
               <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
@@ -441,6 +463,7 @@ export default function ChooserDoors({
               </p>
             </div>
           )}
+          </div>
         </DoorShell>
       </Link>
 
@@ -461,7 +484,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/logbook.png" alt="Logbook" />} name={t('acnLogbookTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLogbookDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{logbookState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{logbookState}</p>
         </DoorShell>
       </Link>
 
@@ -477,7 +500,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/compass.png" alt="Compass" />} name={t('cpTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chCompassDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
         </DoorShell>
       </Link>
         </div>

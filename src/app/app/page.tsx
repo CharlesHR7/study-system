@@ -126,7 +126,7 @@ export default async function AppHomePage() {
           </div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
-            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
                   src="/emblems/news.png"
@@ -159,12 +159,15 @@ export default async function AppHomePage() {
               {/* Sinal de novidade (AD-14, Missão 4): a mesma pílula
                   verde do Hub/fórum/History — notícias novas desde a
                   última visita à secção (NewsCardSignal). */}
-              <NewsCardSignal activity={newsActivity} />
+              {/* AD-03: sinal ancorado ao fundo do cartão. */}
+              <div className="mt-auto">
+                <NewsCardSignal activity={newsActivity} />
+              </div>
             </div>
           </Link>
 
           <Link href={ROUTES.history} className="block transition hover:-translate-y-0.5">
-            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
                 <Image
                   src="/emblems/history.png"
@@ -185,7 +188,10 @@ export default async function AppHomePage() {
               {/* Sinal de novidade (Charles, 2026-12-03): o mesmo selo
                   verde + aperitivo dos cartões do Hub e do fórum —
                   histórias novas desde a última visita à secção. */}
-              <HistoryCardSignal activity={historyActivity} />
+              {/* AD-03: sinal ancorado ao fundo do cartão. */}
+              <div className="mt-auto">
+                <HistoryCardSignal activity={historyActivity} />
+              </div>
             </div>
           </Link>
         </div>

@@ -46,7 +46,10 @@ export default function NewsCardSignal({
     setNewCount(activity.recentAts.filter((at) => Date.parse(at) > cutoff).length);
   }, [activity]);
 
-  if (!activity || newCount === 0) return null;
+  if (!activity) return null;
+  // AD-20 (Missão 4): sem novidades, reserva-se a altura final da
+  // pílula — o cartão não muda de altura quando o efeito corre.
+  if (newCount === 0) return <div aria-hidden="true" className="mt-3 min-h-[28px]" />;
 
   return (
     <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
