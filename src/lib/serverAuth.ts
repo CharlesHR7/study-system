@@ -44,6 +44,44 @@ export async function getSessionUser(): Promise<SessionUser | null> {
   return user ?? null;
 }
 
+// --- F9 (Missão 4): consolidação gradual da resolução de sessão -----------
+// A sequência "cookie assinado → linha Session na BD → expiração" vivia
+// copiada em ~20 sítios. Os helpers abaixo são as ÚNICAS formas novas:
+//   - getSessionUser()  — devolve { id, email } (acima).
+//   - getSessionUserId() — a mesma resolução, devolvendo só o userId
+//     (para rotas que nunca lêem a linha User); NÃO verifica que a linha
+//     User existe — exactamente como as cópias inline que substitui.
+//   - getAdminUser() — getSessionUser + gate isSiteAdmin (o antigo
+//     adminUser() copiado nas rotas api/admin/*).
+// Variantes legítimas que FICAM (semântica própria, não são cópias):
+//   - hub/server.getHubUser — devolve o perfil Hub { id, email, username };
+//     a resolução da sessão delega em getSessionUserId().
+//   - api/admin/admins ownerUser() — gate do DONO (isAdminEmail do env),
+//     deliberadamente mais estrito que isSiteAdmin.
+//   - api/admin/releases adminCheck() — distingue sessão inválida (401)
+//     de falta de privilégio (403); o resultado tri-estado é a semântica.
+//   - api/auth/logout — usa verifySignedSession para REVOGAR a sessão
+//     (F10), não para resolver identidade.
+
+/** Session resolution returning only the user id (no User-row lookup). */
+export async function getSessionUserId(): Promise<string | null> {
+  const raw = (await cookies()).get('ameone_session')?.value;
+  const sessionId = verifySignedSession(raw);
+  if (!sessionId) return null;
+
+  const session = await prisma.session.findUnique({ where: { id: sessionId } });
+  if (!session || session.expiresAt.getTime() < Date.now()) return null;
+
+  return session.userId;
+}
+
+/** Logged-in site admin (session + isSiteAdmin), or null. */
+export async function getAdminUser(): Promise<SessionUser | null> {
+  const user = await getSessionUser();
+  if (!user || !(await isSiteAdmin(user.email))) return null;
+  return user;
+}
+
 export type LicenceAccess = { plan: string; logbook: boolean };
 
 export type UserAccess = {

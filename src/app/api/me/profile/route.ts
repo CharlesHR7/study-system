@@ -1,18 +1,12 @@
 import { NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 
-async function getUserIdOrThrow() {
-  const cookie = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(cookie);
-  if (!sessionId) return null;
-
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  return session.userId;
-}
+// F9 (Missão 4): getUserIdOrThrow() era uma cópia inline da resolução de
+// sessão (e nunca lançava — devolvia null) — substituído pelo helper
+// partilhado getSessionUserId.
+const getUserIdOrThrow = getSessionUserId;
 
 export async function GET() {
   const userId = await getUserIdOrThrow();

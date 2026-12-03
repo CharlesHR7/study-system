@@ -1,22 +1,13 @@
 import { NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 import { defaultLicenseExperience } from '@/lib/planEntitlements';
 
 export async function POST(req: Request) {
-  const cookie = (await cookies()).get('ameone_session')?.value;
-  if (!cookie) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
-  const sessionId = verifySignedSession(cookie);
-  if (!sessionId) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt < new Date()) {
+  // F9 (Missão 4): resolução de sessão partilhada (antes: cópia inline;
+  // a comparação de expiração era `expiresAt < new Date()`, equivalente).
+  const userId = await getSessionUserId();
+  if (!userId) {
     return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
   }
 
@@ -44,7 +35,7 @@ export async function POST(req: Request) {
   const exp = defaultLicenseExperience(tier as any);
 
   await prisma.licenseEntitlement.upsert({
-    where: { userId_licenseId: { userId: session.userId, licenseId: lid } },
+    where: { userId_licenseId: { userId, licenseId: lid } },
     update: {
       plan: exp.plan,
       flashcards: exp.flashcards,
@@ -58,7 +49,7 @@ export async function POST(req: Request) {
       logbookExpiresAt: null,
     },
     create: {
-      userId: session.userId,
+      userId,
       licenseId: lid,
       plan: exp.plan,
       flashcards: exp.flashcards,

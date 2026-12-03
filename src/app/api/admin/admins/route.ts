@@ -13,6 +13,9 @@ export const runtime = 'nodejs';
 // revogação é uma linha na tabela AdminGrant (grantedBy/revokedBy +
 // timestamps) — a tabela É o log. Nenhum segundo admin é hardcoded:
 // nascem só daqui, pela mão do dono.
+// F9 (Missão 4): variante LEGÍTIMA, mantida de propósito — o gate é o
+// DONO (isAdminEmail do env), não isSiteAdmin; NÃO migrar para
+// getAdminUser (alargaria quem pode conceder/revogar admins).
 async function ownerUser() {
   const raw = (await cookies()).get('ameone_session')?.value;
   const sessionId = verifySignedSession(raw);

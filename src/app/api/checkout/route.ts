@@ -1,7 +1,5 @@
-import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
@@ -11,11 +9,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false, error: 'Payments are not configured yet' }, { status: 501 });
   }
 
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) {
+  // F9 (Missão 4): resolução de sessão partilhada — antes era uma cópia
+  // inline da sequência cookie→Session→expiração; a rota só precisa do
+  // userId (metadata do Stripe), nunca lê a linha User.
+  const userId = await getSessionUserId();
+  if (!userId) {
     return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
   }
 
@@ -63,9 +61,9 @@ export async function POST(req: NextRequest) {
     allow_promotion_codes: true,
     success_url: `${appUrl}/app/hub?checkout=success`,
     cancel_url: `${appUrl}/pricing?checkout=cancelled`,
-    metadata: { userId: session.userId, licence, planType },
+    metadata: { userId, licence, planType },
     ...(mode === 'subscription'
-      ? { subscription_data: { metadata: { userId: session.userId, licence, planType } } }
+      ? { subscription_data: { metadata: { userId, licence, planType } } }
       : // Compras únicas também geram fatura no Stripe (assinatura já
         // fatura automaticamente) — é a fatura do histórico de compras.
         { invoice_creation: { enabled: true } }),

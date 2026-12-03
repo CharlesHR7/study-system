@@ -1,19 +1,13 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUser } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
-async function currentUser() {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  return prisma.user.findUnique({ where: { id: session.userId } });
-}
+// F9 (Missão 4): resolução de sessão partilhada (getSessionUser) — os
+// chamadores usam só id/email. (Antes: currentUser() inline idêntico.)
+const currentUser = getSessionUser;
 
 export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));

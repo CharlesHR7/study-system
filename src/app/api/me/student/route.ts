@@ -1,9 +1,8 @@
 // src/app/api/me/student/route.ts
 import { NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
 import {
   GRANT_LICENCE_KEYS,
@@ -25,20 +24,11 @@ function normalizeModuleKey(moduleKey: string): string {
 }
 
 export async function GET() {
-  const cookieStore = await cookies();
-  const raw = cookieStore.get('ameone_session')?.value;
-
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) {
+  // F9 (Missão 4): resolução de sessão partilhada (antes: cópia inline).
+  const userId = await getSessionUserId();
+  if (!userId) {
     return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
   }
-
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) {
-    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
-  }
-
-  const userId = session.userId;
 
   const entRows = await prisma.entitlement.findMany({
     where: { userId, granted: true },

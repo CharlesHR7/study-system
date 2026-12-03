@@ -1,7 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUser } from '@/lib/serverAuth';
 import {
   clientIp,
   recordThrottleFailure,
@@ -30,14 +29,9 @@ const CONTACT_MAX_REQUESTS = 5;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-async function currentUser() {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  return prisma.user.findUnique({ where: { id: session.userId } });
-}
+// F9 (Missão 4): a resolução de sessão é a partilhada (getSessionUser);
+// os chamadores usam só id/email, que é exactamente o que ela devolve.
+// (Antes: cópia inline que devolvia a linha User inteira.)
 
 function clean(v: unknown, max: number): string {
   return String(v ?? '').trim().slice(0, max);
@@ -88,7 +82,7 @@ export async function POST(req: NextRequest) {
   }
   await recordThrottleFailure('contact', throttleId, ip, CONTACT_MAX_REQUESTS);
 
-  const user = await currentUser().catch(() => null);
+  const user = await getSessionUser().catch(() => null);
 
   // Compor o registo + o e-mail a partir dos campos do formulário.
   let type = 'GENERAL';

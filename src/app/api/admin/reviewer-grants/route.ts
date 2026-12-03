@@ -1,8 +1,6 @@
 import { prisma } from '@/lib/prisma';
+import { getAdminUser } from '@/lib/serverAuth';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
-import { isSiteAdmin } from '@/lib/siteAdmin';
 import { sendModeratorInvite } from '@/lib/moderatorInvite';
 import { GRANT_PRODUCT_KEYS, parseGrantProducts } from '@/lib/grants';
 
@@ -11,16 +9,11 @@ export const runtime = 'nodejs';
 // Admin: concede, lista e revoga acessos de validador — agora com ESCOPO
 // por produto (extensão 3 do painel) e visibilidade de atividade por
 // pessoa (extensão 4). products NULL = concessão plena (legado).
-async function adminUser() {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  const user = await prisma.user.findUnique({ where: { id: session.userId } });
-  if (!user || !(await isSiteAdmin(user.email))) return null;
-  return user;
-}
+// F9 (Missão 4): adminUser() era uma cópia byte-idêntica em 7 rotas
+// admin — agora é o helper partilhado getAdminUser (serverAuth):
+// sessão→BD→expiração→isSiteAdmin. Os chamadores usam só o gate e
+// admin.email, que é o que o helper devolve.
+const adminUser = getAdminUser;
 
 export async function GET() {
   const admin = await adminUser();

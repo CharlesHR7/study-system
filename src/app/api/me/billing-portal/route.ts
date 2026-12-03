@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
-import { verifySignedSession } from '@/lib/auth';
+import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe } from '@/lib/stripe';
 
 // Abre o Stripe Billing Portal do usuário logado: métodos de pagamento,
@@ -12,15 +11,9 @@ import { getStripe } from '@/lib/stripe';
 // um e-mail diferente no Stripe, ex.: Stripe Link); sem perfil válido,
 // cai pra busca por e-mail da conta, como antes.
 
-async function getUserIdOrNull() {
-  const cookie = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(cookie);
-  if (!sessionId) return null;
-
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  return session.userId;
-}
+// F9 (Missão 4): getUserIdOrNull() era uma cópia inline da resolução de
+// sessão — substituído pelo helper partilhado getSessionUserId.
+const getUserIdOrNull = getSessionUserId;
 
 export async function POST(req: NextRequest) {
   const stripe = getStripe();

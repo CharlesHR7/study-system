@@ -64,9 +64,15 @@ check('fam course page renders only registry metadata + client shell',
   /getFamCourse/.test(read('src/app/app/fam/[course]/page.tsx')) && !/prisma|loadLesson/.test(read('src/app/app/fam/[course]/page.tsx')));
 check('student page is a redirect only', /redirect\(ROUTES\.plans\)/.test(read('src/app/app/student/page.tsx')));
 
-// The two DB resolvers really consult the Session row.
+// The two DB resolvers really consult the Session row. (F9: getHubUser
+// now DELEGATES the session step to getSessionUserId in serverAuth —
+// the Session-row consultation happens there; either shape satisfies
+// the invariant this guard protects.)
 check('getSessionUser consults the Session row', /prisma\.session\.findUnique/.test(read('src/lib/serverAuth.ts')));
-check('getHubUser consults the Session row', /prisma\.session\.findUnique/.test(read('src/lib/hub/server.ts')));
+check('getHubUser consults the Session row (directly or via getSessionUserId)',
+  /prisma\.session\.findUnique/.test(read('src/lib/hub/server.ts')) ||
+  (/getSessionUserId\(\)/.test(read('src/lib/hub/server.ts')) &&
+    /getSessionUserId[\s\S]*?prisma\.session\.findUnique/.test(read('src/lib/serverAuth.ts'))));
 
 // The middleware itself must stay Edge-only (no prisma import) —
 // F16 is accepted risk, not a mandate to move DB checks to Edge.

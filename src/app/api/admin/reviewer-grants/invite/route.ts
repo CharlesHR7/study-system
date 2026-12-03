@@ -1,21 +1,14 @@
 import { prisma } from '@/lib/prisma';
+import { getAdminUser } from '@/lib/serverAuth';
 import { NextRequest, NextResponse } from 'next/server';
-import { cookies } from 'next/headers';
-import { verifySignedSession } from '@/lib/auth';
-import { isSiteAdmin } from '@/lib/siteAdmin';
 import { sendModeratorInvite } from '@/lib/moderatorInvite';
 
 // Admin: (re)envia o e-mail de convite de moderador para uma concessão ativa.
-async function adminUser() {
-  const raw = (await cookies()).get('ameone_session')?.value;
-  const sessionId = verifySignedSession(raw);
-  if (!sessionId) return null;
-  const session = await prisma.session.findUnique({ where: { id: sessionId } });
-  if (!session || session.expiresAt.getTime() < Date.now()) return null;
-  const user = await prisma.user.findUnique({ where: { id: session.userId } });
-  if (!user || !(await isSiteAdmin(user.email))) return null;
-  return user;
-}
+// F9 (Missão 4): adminUser() era uma cópia byte-idêntica em 7 rotas
+// admin — agora é o helper partilhado getAdminUser (serverAuth):
+// sessão→BD→expiração→isSiteAdmin. Os chamadores usam só o gate e
+// admin.email, que é o que o helper devolve.
+const adminUser = getAdminUser;
 
 export async function POST(req: NextRequest) {
   const admin = await adminUser();
