@@ -34,6 +34,7 @@ import {
   BookOpen,
   Brain,
   Check,
+  GraduationCap,
   Lock,
   RefreshCw,
   Trophy,
@@ -133,6 +134,7 @@ interface Question {
   explanation?: RawQuestion['explanation'];
 
   difficulty?: number;
+  sheetIds?: string[];
   tags?: string[];
 }
 
@@ -362,6 +364,126 @@ function WhyOthersIncorrect({ question }: { question: Question }) {
           );
         })}
     </div>
+  );
+}
+
+// --------------------------------------------------------
+// Bloco de ensino da ficha do Compass — SÓ no modo flashcard
+// (dono, 2/dez/2026: a carta mostrava a explicação de uma linha e o
+// "Verificar em", mas não o trecho que ensina o porquê — "no flash card
+// mode é onde ensina, onde o user também aprende o conteúdo"; princípio
+// dele de 1/dez: "ensinar é no flashcard e na explicação").
+// Para cada sheetId da questão, busca o trecho de ensino da ficha
+// (título + passagem do resumo que ensina o conceito) em
+// /api/study/sheet-teach e mostra-o sob o "Verificar em", com ligação
+// para a ficha completa. Questão sem sheetIds — ou ficha sem trecho —
+// não mostra bloco nenhum (sem placeholders). Cache por sessão: cada
+// ficha é pedida uma vez, por mais questões que a partilhem.
+// --------------------------------------------------------
+
+type SheetTeach = {
+  id: string;
+  slug: string;
+  title: string;
+  html: string;
+};
+
+const sheetTeachCache = new Map<string, SheetTeach | null>();
+const sheetTeachInflight = new Map<string, Promise<void>>();
+
+function fetchSheetTeach(ids: string[]): Promise<void> {
+  const missing = ids.filter((id) => !sheetTeachCache.has(id));
+  if (missing.length === 0) return Promise.resolve();
+  const key = missing.join(',');
+  const existing = sheetTeachInflight.get(key);
+  if (existing) return existing;
+  const p = (async () => {
+    try {
+      const res = await fetch(
+        `/api/study/sheet-teach?ids=${encodeURIComponent(key)}`,
+      );
+      const data = await res.json().catch(() => null);
+      if (res.ok && data?.ok && data.sheets) {
+        missing.forEach((id) => {
+          sheetTeachCache.set(id, (data.sheets[id] as SheetTeach) ?? null);
+        });
+      } else {
+        missing.forEach((id) => sheetTeachCache.set(id, null));
+      }
+    } catch {
+      missing.forEach((id) => sheetTeachCache.set(id, null));
+    } finally {
+      sheetTeachInflight.delete(key);
+    }
+  })();
+  sheetTeachInflight.set(key, p);
+  return p;
+}
+
+function SheetTeachBlock({ sheetIds }: { sheetIds?: string[] }) {
+  const { t } = useLang();
+  const ids = useMemo(
+    () =>
+      Array.from(
+        new Set((sheetIds ?? []).map((s) => s.trim()).filter(Boolean)),
+      ),
+    [sheetIds],
+  );
+  const [, setLoadedTick] = useState(0);
+
+  useEffect(() => {
+    if (ids.length === 0) return;
+    if (ids.every((id) => sheetTeachCache.has(id))) return;
+    let alive = true;
+    fetchSheetTeach(ids).then(() => {
+      if (alive) setLoadedTick((n) => n + 1);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [ids]);
+
+  if (ids.length === 0) return null;
+  const sheets = ids
+    .map((id) => sheetTeachCache.get(id))
+    .filter((s): s is SheetTeach => !!s);
+  if (sheets.length === 0) return null;
+
+  return (
+    <>
+      {sheets.map((sheet) => (
+        <div
+          key={sheet.id}
+          className="rounded-2xl border border-[#fde68a] bg-[#fffbeb] p-3 space-y-2"
+        >
+          <p className="flex items-center gap-1.5 font-semibold text-[#0d213f] text-sm">
+            <GraduationCap className="h-4 w-4" />
+            {t('stSheetTeach')}
+          </p>
+          <p className="text-sm font-medium text-[#0d213f]">
+            <span translate="no" className="notranslate">
+              {sheet.id}
+            </span>
+            {' · '}
+            {sheet.title}
+          </p>
+          <div
+            className="lesson-prose text-sm"
+            dangerouslySetInnerHTML={{ __html: sheet.html }}
+          />
+          <p>
+            <a
+              href={`/app/compass/sheets/${sheet.slug}`}
+              target="_blank"
+              rel="noreferrer"
+              className="text-sm font-medium text-[#92400e] underline hover:text-[#0d213f]"
+            >
+              {t('stSheetFull')} →
+            </a>
+          </p>
+        </div>
+      ))}
+    </>
   );
 }
 
@@ -754,6 +876,7 @@ function AdvancedEngine({
           explanation: q.explanation,
 
           difficulty: q.difficulty,
+          sheetIds: q.sheetIds,
           tags: q.tags,
         };
 
@@ -1887,6 +2010,8 @@ function AdvancedEngine({
                   )}
 
                   <VerifyInBlock references={currentQuestion.references} />
+
+                  <SheetTeachBlock sheetIds={currentQuestion.sheetIds} />
 
                   <div className="text-right">
                     <a
