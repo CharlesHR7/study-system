@@ -6,10 +6,11 @@ import { T } from '@/lib/i18n';
 import { getHubLobbyActivity, getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
 import { getForumDoorStats, getForumLobbyActivity } from '@/lib/forum/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
-import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
+import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews, getNewsLobbyActivity } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
 import CommunityStats from '@/components/community/CommunityStats';
 import HistoryCardSignal from '@/components/history/HistoryCardSignal';
+import NewsCardSignal from '@/components/news/NewsCardSignal';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -34,7 +35,7 @@ export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity] = await Promise.all([
+  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity, newsActivity] = await Promise.all([
     getHubProfile(user),
     getLatestNews(3),
     getHistoryTimeline(),
@@ -42,6 +43,7 @@ export default async function AppHomePage() {
     getForumDoorStats(),
     getForumLobbyActivity(user.id),
     getHistoryLobbyActivity(),
+    getNewsLobbyActivity(),
   ]);
   const hubPins = hubPinDescriptors(profile);
   // Trabalho esperando o especialista/moderador: a porta do Hub mostra
@@ -147,6 +149,10 @@ export default async function AppHomePage() {
                   ))}
                 </ul>
               )}
+              {/* Sinal de novidade (AD-14, Missão 4): a mesma pílula
+                  verde do Hub/fórum/History — notícias novas desde a
+                  última visita à secção (NewsCardSignal). */}
+              <NewsCardSignal activity={newsActivity} />
             </div>
           </Link>
 

@@ -120,6 +120,46 @@ export async function getHistoryLobbyActivity(): Promise<HistoryLobbyActivity> {
   }
 }
 
+export type NewsLobbyActivity = {
+  /**
+   * Instantes (ISO) das notícias publicadas recentes (janela de 30
+   * dias, teto de 200) — o cliente conta quantas são posteriores à
+   * última visita do usuário às News (marcador local) e acende o
+   * selo, o mesmo padrão dos cartões do Hub, do fórum e da History.
+   * O instante de publicação é publishedAt (com createdAt como
+   * reserva, como o cartão já faz ao mostrar as datas).
+   */
+  recentAts: string[];
+};
+
+/**
+ * Actividade das News pra o cartão do saguão (AD-14, Missão 4): o
+ * News era o único cartão editorial sem sinal de novidade — ganha a
+ * MESMA pílula verde dos vizinhos (ver NewsCardSignal). As manchetes
+ * continuam visíveis no cartão; a pílula acrescenta o "desde a tua
+ * última visita". Falha de banco degrada pra "sem actividade" — o
+ * saguão nunca quebra por causa do selo.
+ */
+export async function getNewsLobbyActivity(): Promise<NewsLobbyActivity> {
+  try {
+    const since = Date.now() - 30 * 24 * 60 * 60 * 1000;
+    const recent = await prisma.newsPost.findMany({
+      where: { published: true },
+      orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
+      take: 200,
+      select: { publishedAt: true, createdAt: true },
+    });
+    return {
+      recentAts: recent
+        .map((r) => (r.publishedAt ?? r.createdAt).getTime())
+        .filter((at) => at >= since)
+        .map((at) => new Date(at).toISOString()),
+    };
+  } catch {
+    return { recentAts: [] }; // tabela ainda não existe (SQL pendente)
+  }
+}
+
 /** Data editorial exibida (inglês, formato curto): "Nov 29, 2026". */
 export function formatEditorialDate(d: Date | null | undefined): string {
   if (!d) return "";
