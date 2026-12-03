@@ -220,6 +220,16 @@ export default async function InstructionsPage() {
               <Bullet>
                 <T k="insCompass4" />
               </Bullet>
+              {/* AV-12 (Missão 4): declaração honesta da fase EN-only das
+                  fichas — o mesmo texto exacto (cpSheetsNote) das páginas
+                  do Compass, nas 3 línguas da interface. NOTA (regra da
+                  casa, 2/dez/2026): esta frase nova na página /instructions
+                  reflecte comportamento que JÁ existia (fichas EN-only
+                  desde 1/dez/2026); o texto foi proposto/aprovado no âmbito
+                  da Missão 4 — ver registo. */}
+              <Bullet>
+                <T k="cpSheetsNote" />
+              </Bullet>
             </ul>
           </CardContent>
         </Card>
