@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Bell, Mail, Megaphone, MessageCircle, Trash2, Trophy } from 'lucide-react';
+import { ArrowRight, Bell, ClipboardCheck, Mail, Megaphone, MessageCircle, Trash2, Trophy } from 'lucide-react';
 
 import { useLang, type DictKey } from '@/lib/i18n';
 import { forumBoardBySlug } from '@/lib/forum/constants';
@@ -79,6 +79,18 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         .replace('{board}', t(board.nameKey))
         .replace('{title}', p.title);
     }
+    if (p.tpl === 'feedback_handled') {
+      // Moldura da casa no idioma de quem reportou; a resolução é
+      // texto de quem tratou e entra tal e qual, nunca traduzida.
+      let s = t('ntFeedbackHandled');
+      if (p.questionId) {
+        s += ' ' + t('ntFeedbackQuestion').replace('{questionId}', p.questionId);
+      }
+      if (p.resolution) {
+        s += ' ' + t('ntFeedbackResolution').replace('{resolution}', p.resolution);
+      }
+      return s;
+    }
     return n.title;
   }
 
@@ -142,6 +154,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return <MessageCircle className={cls} />;
       case 'forum_new_topic':
         return <MessageCircle className={cls} />;
+      case 'feedback_handled':
+        return <ClipboardCheck className={cls} />;
       case 'release':
         return <Megaphone className={cls} />;
       case 'welcome':
@@ -159,6 +173,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return `${n.aircraftLabel} · ${t('ntForumKind')} · ${n.dateLabel}`;
       case 'forum_new_topic':
         return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${n.dateLabel}`;
+      case 'feedback_handled':
+        return `${n.aircraftLabel} · ${t('ntFeedbackKind')} · ${n.dateLabel}`;
       case 'release':
         return `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${n.dateLabel}`;
       case 'welcome':
@@ -213,13 +229,17 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
             </button>
             {open && (
               <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-[#e2e8f0] pt-3">
-                <Link
-                  href={n.url}
-                  className="inline-flex items-center gap-1.5 rounded-full bg-[#0d213f] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#16305c]"
-                >
-                  {linkLabel(n)}
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
+                {/* Report tratado não tem destino: a mensagem É a
+                    resposta. Os outros kinds mantêm o link no fim. */}
+                {n.kind !== 'feedback_handled' && (
+                  <Link
+                    href={n.url}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-[#0d213f] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#16305c]"
+                  >
+                    {linkLabel(n)}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                )}
                 <button
                   type="button"
                   onClick={() => remove(n)}

@@ -2,6 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUser } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
+import { notifyFeedbackHandled } from '@/lib/notifications';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
@@ -64,6 +65,11 @@ export async function GET() {
 // (sessão-BD + isSiteAdmin); as rotas /api/admin/* são colecções
 // próprias sem GET público irmão. Sem migração: Feedback.status já
 // existe com default "NEW".
+// Aviso ao autor (dono, 3/dez/2026): na transição para DONE, quem
+// reportou recebe uma nota na própria caixa (kind feedback_handled)
+// com a resolução opcional escrita por quem tratou — campo
+// `resolution` do corpo (trim, máx. 300). Fail-soft: a nota nunca
+// quebra a marcação; reabrir não apaga nem reenvia nada.
 export async function PATCH(req: NextRequest) {
   const user = await currentUser();
   if (!user || !(await isSiteAdmin(user.email))) {
@@ -72,6 +78,8 @@ export async function PATCH(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));
   const id = String(body?.id ?? '').trim();
   const status = String(body?.status ?? '');
+  const resolution =
+    typeof body?.resolution === 'string' ? body.resolution.trim().slice(0, 300) : '';
   if (!id) {
     return NextResponse.json({ ok: false, error: 'id is required' }, { status: 400 });
   }
@@ -87,5 +95,13 @@ export async function PATCH(req: NextRequest) {
     data: { status },
     include: { user: { select: { email: true, username: true } } },
   });
+  if (status === 'DONE' && existing.status !== 'DONE' && existing.userId) {
+    await notifyFeedbackHandled({
+      id: existing.id,
+      userId: existing.userId,
+      questionId: existing.questionId,
+      resolution: resolution || undefined,
+    });
+  }
   return NextResponse.json({ ok: true, item });
 }

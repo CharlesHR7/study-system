@@ -758,6 +758,10 @@ const dict = {
     ntMeritPhraseQuestion: 'your contributed question was accepted into the bank',
     ntMeritPhraseExamResult: 'your real exam result was accepted',
     ntMeritPosition: "You're #{position} in the {world} ranking.",
+    ntFeedbackKind: 'Feedback',
+    ntFeedbackHandled: 'Your report was reviewed and handled.',
+    ntFeedbackQuestion: 'It was about question {questionId}.',
+    ntFeedbackResolution: 'What was done: {resolution}',
     rlTitle: 'Release notices',
     rlIntro:
       'Short “what’s new” notes delivered to every user’s mailbox. Owner rule (Dec 2, 2026): every deploy with user-visible changes gets one of these — write what changed for THEM, in plain language. One slug = one notice, forever: re-sending the same slug never duplicates.',
@@ -2368,6 +2372,10 @@ const dict = {
     ntMeritPhraseQuestion: 'a sua pergunta contribuída foi aceita no banco',
     ntMeritPhraseExamResult: 'o seu resultado real de prova foi aceito',
     ntMeritPosition: 'Você é o #{position} no ranking de {world}.',
+    ntFeedbackKind: 'Feedback',
+    ntFeedbackHandled: 'O teu report foi revisto e tratado.',
+    ntFeedbackQuestion: 'Era sobre a questão {questionId}.',
+    ntFeedbackResolution: 'O que foi feito: {resolution}',
     rlTitle: 'Novidades',
     rlIntro:
       'Avisos curtos de "o que há de novo" entregues na caixa de correspondência de todos os utilizadores. Regra do dono (2/dez/2026): todo o deploy com mudanças visíveis tem um destes — escreve o que mudou para ELES, em linguagem simples. Um slug = um aviso, para sempre: reenviar o mesmo slug nunca duplica.',
@@ -3978,6 +3986,10 @@ const dict = {
     ntMeritPhraseQuestion: 'tu pregunta aportada fue aceptada en el banco',
     ntMeritPhraseExamResult: 'tu resultado real de examen fue aceptado',
     ntMeritPosition: 'Eres el #{position} en el ranking de {world}.',
+    ntFeedbackKind: 'Comentarios',
+    ntFeedbackHandled: 'Tu reporte fue revisado y resuelto.',
+    ntFeedbackQuestion: 'Era sobre la pregunta {questionId}.',
+    ntFeedbackResolution: 'Lo que se hizo: {resolution}',
     rlTitle: 'Novedades',
     rlIntro:
       'Avisos cortos de "qué hay de nuevo" entregados en el buzón de todos los usuarios. Regla del dueño (2/dic/2026): cada despliegue con cambios visibles lleva uno de estos — escribe lo que cambió para ELLOS, en lenguaje sencillo. Un slug = un aviso, para siempre: reenviar el mismo slug nunca duplica.',

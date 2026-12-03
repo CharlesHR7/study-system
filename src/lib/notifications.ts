@@ -35,6 +35,10 @@ export type NotificationItem = {
 // híbrido deliberado: a MOLDURA é texto da casa e lê-se na língua do
 // leitor, mas carrega dentro dos params o título do tópico — texto do
 // autor, reproduzido tal e qual, nunca traduzido.
+// O aviso de REPORT TRATADO (feedback_handled, dono 3/dez/2026) é o
+// mesmo híbrido: a moldura lê-se na língua de quem reportou e a
+// RESOLUÇÃO viaja nos params como texto de quem tratou — tal e qual,
+// nunca traduzida.
 export type NotificationParams =
   | { tpl: 'welcome' }
   | {
@@ -45,6 +49,7 @@ export type NotificationParams =
       pos: number | null;
     }
   | { tpl: 'forum_new'; board: string; title: string; topicId: string }
+  | { tpl: 'feedback_handled'; questionId?: string; resolution?: string }
   | { tpl: 'release'; target?: string };
 
 export function serializeNotificationParams(p: NotificationParams): string {
@@ -78,6 +83,18 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
       typeof v.topicId === 'string'
     ) {
       return { tpl: 'forum_new', board: v.board, title: v.title, topicId: v.topicId };
+    }
+    if (v.tpl === 'feedback_handled') {
+      // Moldura da casa + texto livre de quem tratou (resolução) e o id
+      // da questão reportada — ambos reproduzidos tal e qual na caixa.
+      // Campos com tipo errado são descartados, nunca inventados.
+      return {
+        tpl: 'feedback_handled',
+        questionId:
+          typeof v.questionId === 'string' && v.questionId ? v.questionId.slice(0, 80) : undefined,
+        resolution:
+          typeof v.resolution === 'string' && v.resolution ? v.resolution.slice(0, 300) : undefined,
+      };
     }
     if (v.tpl === 'release') {
       // Só o destino viaja nos params; destino inválido é descartado
@@ -164,6 +181,49 @@ export async function ensureWelcomeNotification(userId: string): Promise<void> {
   }
 }
 
+// ─── Aviso a quem reportou: "o teu report foi tratado" ─────────────
+// Decisão do dono (3/dez/2026): ao marcar um feedback como tratado
+// (PATCH /api/feedback, NEW → DONE), o AUTOR do report recebe uma nota
+// na própria caixa a dizer o que foi feito — a resolução escrita por
+// quem tratou viaja nos params como texto do autor (tal e qual, nunca
+// traduzida) e a moldura lê-se na língua de quem lê (ntFeedback*).
+// Idempotência pelo id determinístico `fbhandled_<feedbackId>`:
+// remarcar (reabrir → tratar outra vez) bate na PK e é engolido —
+// uma só nota por report, para sempre. Reabrir não apaga nem reenvia.
+// Fail-soft no todo: avisar nunca quebra a marcação.
+export const FEEDBACK_HANDLED_KIND = 'feedback_handled';
+
+const FEEDBACK_HANDLED_TITLE = 'Your report was reviewed and handled.';
+
+export async function notifyFeedbackHandled(feedback: {
+  id: string;
+  userId: string;
+  questionId: string | null;
+  resolution?: string;
+}): Promise<void> {
+  try {
+    const questionId = feedback.questionId?.trim() ? feedback.questionId.trim().slice(0, 80) : undefined;
+    const resolution = feedback.resolution?.trim()
+      ? feedback.resolution.trim().slice(0, 300)
+      : undefined;
+    // Snapshot em inglês (fallback das linhas sem params renderizável):
+    // a mesma frase que a caixa compõe a partir do modelo.
+    let snapshot = FEEDBACK_HANDLED_TITLE;
+    if (questionId) snapshot += ` It was about question ${questionId}.`;
+    if (resolution) snapshot += ` What was done: ${resolution}`;
+    await createAppNotification({
+      id: `fbhandled_${feedback.id}`,
+      userId: feedback.userId,
+      kind: FEEDBACK_HANDLED_KIND,
+      title: snapshot,
+      params: { tpl: 'feedback_handled', questionId, resolution },
+    });
+  } catch {
+    /* id determinístico: remarcar bate na PK e é engolido; qualquer
+       outra falha de escrita nunca quebra a marcação como tratado */
+  }
+}
+
 export async function getNotificationSummary(
   userId: string,
 ): Promise<{ total: number; unread: number }> {
@@ -233,6 +293,10 @@ export function notificationTarget(n: {
 }): string {
   if (n.kind === 'welcome') return '/instructions';
   if (n.kind === 'merit_badge') return '/app/ranking';
+  // Report tratado: a nota não tem destino próprio — a caixa esconde o
+  // botão neste kind; este alvo é só o fallback inofensivo de quem
+  // consome a rota de leitura.
+  if (n.kind === 'feedback_handled') return '/app/notifications';
   if (n.kind === 'release') {
     const target = n.params?.tpl === 'release' ? n.params.target : undefined;
     return isValidReleaseTarget(target) ? target : '/app/hub-one';

@@ -59,6 +59,8 @@ function FeedbackAdmin() {
   const [typeFilter, setTypeFilter] = useState<FeedbackTypeFilter>('ALL');
   const [statusFilter, setStatusFilter] = useState<FeedbackStatusFilter>('NEW');
   const [busyId, setBusyId] = useState<string | null>(null);
+  const [resolvingId, setResolvingId] = useState<string | null>(null);
+  const [resolutionText, setResolutionText] = useState('');
   const [msg, setMsg] = useState('');
 
   const load = useCallback(async () => {
@@ -80,21 +82,40 @@ function FeedbackAdmin() {
   );
   const newCount = useMemo(() => items.filter((i) => i.status === 'NEW').length, [items]);
 
-  async function toggle(item: FeedbackRow) {
+  async function submitStatus(item: FeedbackRow, status: string, resolution?: string) {
     setBusyId(item.id); setMsg('');
     try {
       const r = await fetch('/api/feedback', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ id: item.id, status: toggledFeedbackStatus(item.status) }),
+        body: JSON.stringify({
+          id: item.id,
+          status,
+          ...(resolution ? { resolution } : {}),
+        }),
       });
       if (r.status === 403) { setForbidden(true); return; }
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) { setMsg(j.error ?? 'Could not update.'); return; }
       setItems((prev) => prev.map((p) => (p.id === item.id ? { ...p, status: j.item.status } : p)));
+      setResolvingId(null);
+      setResolutionText('');
     } finally {
       setBusyId(null);
     }
+  }
+
+  // Reabrir é um clique, como até aqui. Marcar como tratado abre
+  // primeiro o campo da resolução (abaixo): quem reportou recebe uma
+  // nota na própria caixa com o que foi feito.
+  function toggle(item: FeedbackRow) {
+    if (item.status === 'DONE') {
+      void submitStatus(item, toggledFeedbackStatus(item.status));
+      return;
+    }
+    setMsg('');
+    setResolutionText('');
+    setResolvingId(item.id);
   }
 
   if (forbidden) {
@@ -126,7 +147,9 @@ function FeedbackAdmin() {
           Everything members send from the feedback page: question reports from the study
           engine, real exam reports and general messages — newest first (latest 100).
           {!loading && ` ${newCount} new.`} Mark an item handled when it has been dealt
-          with; handled items can be reopened.
+          with; handled items can be reopened. When you mark one handled, the member
+          who sent it gets a mailbox note with what was done — write the resolution
+          in the box that appears (optional).
         </p>
       </div>
 
@@ -172,17 +195,19 @@ function FeedbackAdmin() {
                   {item.status === 'DONE' ? 'Handled' : 'New'}
                 </span>
                 <span className="text-xs text-[#94a3b8]">{fmt(item.createdAt)}</span>
-                <button
-                  onClick={() => toggle(item)}
-                  disabled={busyId === item.id}
-                  className="ml-auto rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa] disabled:opacity-50"
-                >
-                  {busyId === item.id
-                    ? 'Saving…'
-                    : item.status === 'DONE'
-                      ? 'Reopen'
-                      : 'Mark as handled'}
-                </button>
+                {resolvingId !== item.id && (
+                  <button
+                    onClick={() => toggle(item)}
+                    disabled={busyId === item.id}
+                    className="ml-auto rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa] disabled:opacity-50"
+                  >
+                    {busyId === item.id
+                      ? 'Saving…'
+                      : item.status === 'DONE'
+                        ? 'Reopen'
+                        : 'Mark as handled'}
+                  </button>
+                )}
               </div>
 
               <div className="mt-2 text-xs text-[#64748b]">
@@ -209,6 +234,47 @@ function FeedbackAdmin() {
               </div>
 
               <p className="mt-2 whitespace-pre-wrap text-sm text-[#475569]">{item.message}</p>
+
+              {resolvingId === item.id && (
+                <div className="mt-3 space-y-2 rounded-xl bg-[#f7f8fa] px-3 py-3">
+                  <label
+                    htmlFor={`resolution-${item.id}`}
+                    className="block text-xs font-semibold text-[#334155]"
+                  >
+                    What was done? (optional, up to 300 characters)
+                  </label>
+                  <textarea
+                    id={`resolution-${item.id}`}
+                    value={resolutionText}
+                    onChange={(e) => setResolutionText(e.target.value)}
+                    maxLength={300}
+                    rows={2}
+                    placeholder="e.g. Fixed: the sheet now defines the term and the question links to it."
+                    className="w-full rounded-lg border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#334155] placeholder:text-[#94a3b8] focus:border-[#0b1e3a] focus:outline-none"
+                  />
+                  <p className="text-xs text-[#64748b]">
+                    {item.user
+                      ? `Sent as written, in a mailbox note to ${item.user.email} — it is not translated. Leave empty to send the note without it.`
+                      : 'Anonymous / signed-out report: no mailbox note can be sent, but the item is still marked handled.'}
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      onClick={() => void submitStatus(item, 'DONE', resolutionText.trim() || undefined)}
+                      disabled={busyId === item.id}
+                      className="rounded-lg bg-[#0b1e3a] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#16305c] disabled:opacity-50"
+                    >
+                      {busyId === item.id ? 'Saving…' : 'Confirm handled'}
+                    </button>
+                    <button
+                      onClick={() => { setResolvingId(null); setResolutionText(''); }}
+                      disabled={busyId === item.id}
+                      className="rounded-lg border border-[#d7dee8] bg-white px-3 py-1.5 text-xs text-[#334155] hover:bg-[#f7f8fa] disabled:opacity-50"
+                    >
+                      Cancel
+                    </button>
+                  </div>
+                </div>
+              )}
 
               {item.type === 'EXAM_REPORT' && (
                 <div className="mt-3 space-y-1 rounded-xl bg-[#f7f8fa] px-3 py-2 text-xs text-[#334155]">
