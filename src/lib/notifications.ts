@@ -13,17 +13,101 @@ export type NotificationItem = {
   postId: string | null;
   aircraft: string | null;
   title: string;
+  params: NotificationParams | null;
   createdAt: Date;
   readAt: Date | null;
 };
+
+// ─── Mensagens por MODELO no idioma do leitor (dono, 3/dez/2026) ────
+// As mensagens que o SISTEMA gera a partir de um modelo (boas-vindas,
+// medalha de mérito) guardam chave + parâmetros em `params` (JSON) e a
+// caixa RENDERIZA o texto na língua seleccionada por quem lê (i18n no
+// cliente, NotificationList) — deixam de depender do snapshot em
+// inglês. O snapshot (title) continua a ser gravado e é o FALLBACK:
+// linhas antigas sem params mostram o snapshot, tal e qual. Textos
+// livres de humanos NÃO ganham params e nunca são traduzidos: o título
+// de um post do Hub / tópico do fórum (hub_queue / forum_reply é
+// conteúdo do autor) e a novidade composta no painel admin (release).
+export type NotificationParams =
+  | { tpl: 'welcome' }
+  | {
+      tpl: 'merit';
+      world: string;
+      mk: 'exam' | 'question' | 'exam_result';
+      first: boolean;
+      pos: number | null;
+    };
+
+export function serializeNotificationParams(p: NotificationParams): string {
+  return JSON.stringify(p);
+}
+
+/** Parse defensivo: qualquer coisa fora dos modelos conhecidos → null
+ *  (a leitura cai no snapshot). Nunca lança. */
+export function parseNotificationParams(raw: string | null | undefined): NotificationParams | null {
+  if (!raw) return null;
+  try {
+    const v = JSON.parse(raw) as Record<string, unknown>;
+    if (v.tpl === 'welcome') return { tpl: 'welcome' };
+    if (
+      v.tpl === 'merit' &&
+      typeof v.world === 'string' &&
+      (v.mk === 'exam' || v.mk === 'question' || v.mk === 'exam_result')
+    ) {
+      return {
+        tpl: 'merit',
+        world: v.world,
+        mk: v.mk,
+        first: v.first === true,
+        pos: typeof v.pos === 'number' && Number.isFinite(v.pos) ? v.pos : null,
+      };
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+type AppNotificationCreateData = {
+  id?: string;
+  userId: string;
+  kind: string;
+  postId?: string | null;
+  aircraft?: string | null;
+  title: string;
+  params?: NotificationParams | null;
+};
+
+/**
+ * Cria uma notificação tolerando a coluna `params` ainda não existir
+ * em produção (o *-prod.sql é passo do dono): tenta COM params e, se a
+ * escrita falhar, repete SEM eles — a mensagem é entregue com o
+ * snapshot, como até aqui, e passa a renderizar localizada assim que
+ * a coluna existir e novas linhas forem escritas. Lança só se as duas
+ * tentativas falharem (quem chama decide o fail-soft, como até aqui).
+ */
+export async function createAppNotification(data: AppNotificationCreateData): Promise<void> {
+  const { params, ...rest } = data;
+  if (params) {
+    try {
+      await prisma.appNotification.create({
+        data: { ...rest, params: serializeNotificationParams(params) },
+      });
+      return;
+    } catch {
+      /* coluna params ainda não existe em produção — repete sem ela */
+    }
+  }
+  await prisma.appNotification.create({ data: rest });
+}
 
 // Boas-vindas da caixa de correspondência (Charles, 2/dez/2026): quem
 // NUNCA RECEBEU A BOAS-VINDAS encontra UMA mensagem de boas-vindas à
 // espera — o critério é a existência da própria boas-vindas, não a
 // caixa vazia (um usuário antigo com avisos do Hub também a recebe).
-// O snapshot é em inglês, como os demais títulos do sistema (o idioma
-// do usuário vive só no aparelho, em localStorage — não chega ao
-// servidor).
+// O snapshot fica em inglês (fallback), mas a linha nasce com
+// params {tpl:'welcome'}: a caixa mostra a versão no idioma do leitor
+// (ntWelcomeBody, dono 3/dez/2026).
 const WELCOME_TITLE =
   'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. At the end of this message you will find a link to see how the site works.';
 
@@ -46,8 +130,12 @@ export async function ensureWelcomeNotification(userId: string): Promise<void> {
       select: { id: true },
     });
     if (existing) return;
-    await prisma.appNotification.create({
-      data: { id: welcomeId, userId, kind: 'welcome', title: WELCOME_TITLE },
+    await createAppNotification({
+      id: welcomeId,
+      userId,
+      kind: 'welcome',
+      title: WELCOME_TITLE,
+      params: { tpl: 'welcome' },
     });
   } catch {
     /* boas-vindas nunca quebram o fluxo */
@@ -69,23 +157,39 @@ export async function getNotificationSummary(
 }
 
 export async function listNotifications(userId: string): Promise<NotificationItem[]> {
+  const baseSelect = {
+    id: true,
+    kind: true,
+    postId: true,
+    aircraft: true,
+    title: true,
+    createdAt: true,
+    readAt: true,
+  } as const;
   try {
-    return await prisma.appNotification.findMany({
+    // Com params: a caixa renderiza os modelos no idioma do leitor.
+    const rows = await prisma.appNotification.findMany({
       where: { userId, deletedAt: null },
       orderBy: { createdAt: 'desc' },
       take: 50,
-      select: {
-        id: true,
-        kind: true,
-        postId: true,
-        aircraft: true,
-        title: true,
-        createdAt: true,
-        readAt: true,
-      },
+      select: { ...baseSelect, params: true },
     });
+    return rows.map((r) => ({ ...r, params: parseNotificationParams(r.params) }));
   } catch {
-    return [];
+    // Coluna params ainda não existe em produção (SQL é passo do
+    // dono): repete sem ela — a caixa funciona com os snapshots, como
+    // até aqui, em vez de ler vazia.
+    try {
+      const rows = await prisma.appNotification.findMany({
+        where: { userId, deletedAt: null },
+        orderBy: { createdAt: 'desc' },
+        take: 50,
+        select: baseSelect,
+      });
+      return rows.map((r) => ({ ...r, params: null }));
+    } catch {
+      return [];
+    }
   }
 }
 

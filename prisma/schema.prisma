@@ -879,6 +879,15 @@ model AppNotification {
   postId    String?
   aircraft  String?
   title     String // snapshot do título do tópico
+  // Dados ESTRUTURADOS das mensagens geradas por MODELO (dono,
+  // 3/dez/2026): JSON com a chave do modelo + parâmetros (ex.:
+  // {"tpl":"merit","world":"m","mk":"exam","first":true,"pos":2}).
+  // Quando presente, a caixa RENDERIZA a mensagem no idioma do leitor
+  // (i18n no cliente) em vez do snapshot — o snapshot continua a ser
+  // gravado e serve de fallback (linhas antigas não têm params).
+  // Textos livres de humanos (novidade composta no admin, título de
+  // post/tópico) NÃO usam params: ficam exactamente como escritos.
+  params    String?
   createdAt DateTime  @default(now())
   readAt    DateTime?
   // Exclusão SUAVE (dono, 3/dez/2026): apagar marca deletedAt e a

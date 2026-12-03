@@ -18,7 +18,9 @@ export const dynamic = 'force-dynamic';
 // entre usuários. Mais novos primeiro; abrir mostra a mensagem na
 // íntegra e marca como lido (o destino é um link no fim da mensagem,
 // não um redireccionamento — Charles, 3/dez/2026) e cada mensagem lida
-// pode ser excluída (exclusão suave).
+// pode ser excluída (exclusão suave). As mensagens geradas por modelo
+// (boas-vindas, mérito) são renderizadas no idioma de quem lê a partir
+// dos params estruturados; o snapshot é o fallback (Charles, 3/dez/2026).
 export default async function NotificationsPage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
@@ -36,6 +38,7 @@ export default async function NotificationsPage() {
     id: n.id,
     kind: n.kind,
     title: n.title,
+    params: n.params,
     url: notificationTarget(n),
     aircraftLabel:
       n.kind === 'merit_badge' || n.kind === 'welcome' || n.kind === 'release' || n.kind === 'forum_reply'

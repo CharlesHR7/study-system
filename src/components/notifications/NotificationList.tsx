@@ -4,16 +4,25 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, Bell, Mail, Megaphone, MessageCircle, Trash2, Trophy } from 'lucide-react';
 
-import { useLang } from '@/lib/i18n';
+import { useLang, type DictKey } from '@/lib/i18n';
+import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
+import type { NotificationParams } from '@/lib/notifications';
 
 export type NotificationRow = {
   id: string;
   kind?: string;
   title: string;
+  params?: NotificationParams | null;
   url: string;
   aircraftLabel: string;
   dateLabel: string;
   read: boolean;
+};
+
+const MERIT_PHRASE_KEY: Record<'exam' | 'question' | 'exam_result', DictKey> = {
+  exam: 'ntMeritPhraseExam',
+  question: 'ntMeritPhraseQuestion',
+  exam_result: 'ntMeritPhraseExamResult',
 };
 
 // Lista da caixa de correspondência. Desde 3/dez/2026 (dono, ao usar):
@@ -21,6 +30,9 @@ export type NotificationRow = {
 // como lida — e o destino é um LINK no fim da mensagem aberta, nunca
 // um redireccionamento ao toque. Mensagem aberta ganha também a acção
 // de excluir (exclusão suave no servidor: a linha fica, some da lista).
+// E as mensagens geradas por modelo (boas-vindas, mérito) são aqui
+// renderizadas no idioma de quem lê (displayTitle) — o snapshot só
+// aparece nas linhas sem params e nos textos livres de humanos.
 export function NotificationList({ items }: { items: NotificationRow[] }) {
   const { t } = useLang();
   const [rows, setRows] = React.useState<NotificationRow[]>(items);
@@ -29,6 +41,35 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
   const [deletingId, setDeletingId] = React.useState('');
 
   const isRead = (n: NotificationRow) => n.read || readIds.has(n.id);
+
+  // Texto da mensagem: as geradas por MODELO (params presentes) são
+  // renderizadas AQUI, no idioma de quem lê (decisão do dono,
+  // 3/dez/2026); as restantes — textos livres de humanos e TODAS as
+  // linhas antigas sem params — mostram o snapshot guardado, tal e
+  // qual. Modelo desconhecido ou mundo sem nome no dicionário → cai
+  // no snapshot, nunca inventa.
+  function displayTitle(n: NotificationRow): string {
+    const p = n.params;
+    if (!p) return n.title;
+    if (p.tpl === 'welcome') return t('ntWelcomeBody');
+    if (p.tpl === 'merit') {
+      const worldKey = MERIT_WORLD_NAME_KEYS[p.world];
+      if (!worldKey) return n.title;
+      const world = t(worldKey);
+      let s = t(p.first ? 'ntMeritFirst' : 'ntMeritNew')
+        .replace('{world}', world)
+        .replace('{phrase}', t(MERIT_PHRASE_KEY[p.mk]));
+      if (p.pos) {
+        s +=
+          ' ' +
+          t('ntMeritPosition')
+            .replace('{position}', String(p.pos))
+            .replace('{world}', world);
+      }
+      return s;
+    }
+    return n.title;
+  }
 
   async function toggle(n: NotificationRow) {
     if (openId === n.id) {
@@ -141,7 +182,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
                       open ? '' : 'truncate '
                     }${read ? 'font-medium text-[#334155]' : 'font-bold text-[#0d213f]'}`}
                   >
-                    {n.title}
+                    {displayTitle(n)}
                   </span>
                   <span className="mt-0.5 block text-xs text-[#64748b]">{kindLine(n)}</span>
                 </span>

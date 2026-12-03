@@ -3,6 +3,7 @@ import 'server-only';
 import { randomUUID } from 'crypto';
 
 import { prisma } from '@/lib/prisma';
+import { createAppNotification } from '@/lib/notifications';
 import {
   MERIT_WORLDS,
   meritWorld,
@@ -242,7 +243,11 @@ const KIND_PHRASE: Record<MeritKind, string> = {
  * concessão manual do admin (grantMeritEvent — questão aceita /
  * resultado real aceito) e caminho automático da medalha de exame
  * (rota /api/merit/report, só em evento NOVO — ligado 2/dez/2026).
- * O snapshot é em inglês, como os demais títulos do sistema.
+ * O snapshot fica em inglês (fallback), mas a linha nasce com params
+ * do modelo: a caixa mostra a versão no idioma do leitor (dono,
+ * 3/dez/2026 — ntMerit* no dicionário). A NOTA livre de uma concessão
+ * manual NÃO entra na notificação — nunca entrou; o texto da casa é
+ * só o modelo, por isso pode ser localizado sem tocar em texto humano.
  * Fail-soft: notificação nunca quebra a concessão.
  */
 export async function notifyMeritBadge(args: {
@@ -258,8 +263,17 @@ export async function notifyMeritBadge(args: {
       ? `Merit badge earned — ${label}: ${KIND_PHRASE[args.kind]}.`
       : `New merit recorded — ${label}: ${KIND_PHRASE[args.kind]}.`;
     if (args.position) title += ` You're #${args.position} in the ${label} ranking.`;
-    await prisma.appNotification.create({
-      data: { userId: args.userId, kind: 'merit_badge', title },
+    await createAppNotification({
+      userId: args.userId,
+      kind: 'merit_badge',
+      title,
+      params: {
+        tpl: 'merit',
+        world: args.world,
+        mk: args.kind,
+        first: args.firstInWorld,
+        pos: args.position,
+      },
     });
   } catch {
     /* notificações nunca quebram o fluxo */

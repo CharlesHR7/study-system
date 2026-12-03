@@ -740,6 +740,14 @@ const dict = {
     ntLinkDiscussion: 'Open the discussion',
     ntLinkQueue: 'Open the validation queue',
     ntDelete: 'Delete',
+    ntWelcomeBody:
+      'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. At the end of this message you will find a link to see how the site works.',
+    ntMeritFirst: 'Merit badge earned — {world}: {phrase}.',
+    ntMeritNew: 'New merit recorded — {world}: {phrase}.',
+    ntMeritPhraseExam: 'you scored above 90% in an app exam',
+    ntMeritPhraseQuestion: 'your contributed question was accepted into the bank',
+    ntMeritPhraseExamResult: 'your real exam result was accepted',
+    ntMeritPosition: "You're #{position} in the {world} ranking.",
     rlTitle: 'Release notices',
     rlIntro:
       'Short “what’s new” notes delivered to every user’s mailbox. Owner rule (Dec 2, 2026): every deploy with user-visible changes gets one of these — write what changed for THEM, in plain language. One slug = one notice, forever: re-sending the same slug never duplicates.',
@@ -2230,6 +2238,14 @@ const dict = {
     ntLinkDiscussion: 'Abrir a discussão',
     ntLinkQueue: 'Abrir a fila de validação',
     ntDelete: 'Excluir',
+    ntWelcomeBody:
+      'Bem-vindo ao Hangar 101! Esta é a sua caixa de correspondência — avisos da casa, atualizações de validação do Hub e as suas medalhas de mérito chegarão aqui. No fim desta mensagem você encontra um link para ver como o site funciona.',
+    ntMeritFirst: 'Medalha de mérito conquistada — {world}: {phrase}.',
+    ntMeritNew: 'Novo mérito registrado — {world}: {phrase}.',
+    ntMeritPhraseExam: 'você tirou acima de 90% em uma prova do app',
+    ntMeritPhraseQuestion: 'a sua pergunta contribuída foi aceita no banco',
+    ntMeritPhraseExamResult: 'o seu resultado real de prova foi aceito',
+    ntMeritPosition: 'Você é o #{position} no ranking de {world}.',
     rlTitle: 'Novidades',
     rlIntro:
       'Avisos curtos de "o que há de novo" entregues na caixa de correspondência de todos os utilizadores. Regra do dono (2/dez/2026): todo o deploy com mudanças visíveis tem um destes — escreve o que mudou para ELES, em linguagem simples. Um slug = um aviso, para sempre: reenviar o mesmo slug nunca duplica.',
@@ -3720,6 +3736,14 @@ const dict = {
     ntLinkDiscussion: 'Abrir la discusión',
     ntLinkQueue: 'Abrir la cola de validación',
     ntDelete: 'Eliminar',
+    ntWelcomeBody:
+      '¡Bienvenido a Hangar 101! Este es tu buzón de correspondencia — aquí llegarán los avisos de la casa, las actualizaciones de validación del Hub y tus medallas de mérito. Al final de este mensaje encontrarás un enlace para ver cómo funciona el sitio.',
+    ntMeritFirst: 'Medalla de mérito ganada — {world}: {phrase}.',
+    ntMeritNew: 'Nuevo mérito registrado — {world}: {phrase}.',
+    ntMeritPhraseExam: 'sacaste más de 90% en un examen de la app',
+    ntMeritPhraseQuestion: 'tu pregunta aportada fue aceptada en el banco',
+    ntMeritPhraseExamResult: 'tu resultado real de examen fue aceptado',
+    ntMeritPosition: 'Eres el #{position} en el ranking de {world}.',
     rlTitle: 'Novedades',
     rlIntro:
       'Avisos cortos de "qué hay de nuevo" entregados en el buzón de todos los usuarios. Regla del dueño (2/dic/2026): cada despliegue con cambios visibles lleva uno de estos — escribe lo que cambió para ELLOS, en lenguaje sencillo. Un slug = un aviso, para siempre: reenviar el mismo slug nunca duplica.',
