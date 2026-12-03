@@ -144,6 +144,9 @@ export default async function InstructionsPage() {
                   <T k="insMayP" />
                 </p>
                 <p className="mt-2 text-sm text-[#334155]">
+                  <T k="insBalanceP" />
+                </p>
+                <p className="mt-2 text-sm text-[#334155]">
                   <T k="insFamP" />
                 </p>
               </div>
