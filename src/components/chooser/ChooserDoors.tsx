@@ -417,7 +417,7 @@ export default function ChooserDoors({
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">
             {forumStats && forumStats.topics > 0
               ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
-              : ' '}
+              : '\u00a0'}
           </p>
           {forumNewCount > 0 && (
             <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
