@@ -50,7 +50,7 @@ function NotificationMailbox() {
       variant="ghost"
       size="sm"
       asChild
-      className="relative text-white/80 hover:text-white hover:bg-white/10"
+      className="relative h-10 text-white/80 hover:text-white hover:bg-white/10"
     >
       <Link href="/app/notifications" aria-label={t('ntTitle')}>
         <Mail className="h-4 w-4" />
@@ -88,7 +88,7 @@ function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' |
         <Button
           variant="ghost"
           size="sm"
-          className="text-white/80 hover:text-white hover:bg-white/10"
+          className="h-10 text-white/80 hover:text-white hover:bg-white/10"
           aria-label={t('navWorlds')}
         >
           <LayoutGrid className="h-4 w-4 sm:mr-1" />
@@ -255,7 +255,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
+              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.ranking} aria-label={t('rkTitle')}>
                 <Trophy className="h-4 w-4" />
@@ -268,7 +268,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
+              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.account}>
                 <User className="h-4 w-4 mr-1" />

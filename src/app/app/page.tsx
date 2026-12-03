@@ -89,7 +89,7 @@ export default async function AppHomePage() {
                 a casa já usa no rodapé do saguão (btn-amber), a
                 apontar para /instructions. Nada de tutorial novo. */}
             <div className="pt-1">
-              <Button asChild size="sm" className="btn-amber">
+              <Button asChild size="sm" className="btn-amber h-10">
                 <Link href={ROUTES.instructions}>
                   <T k="chNewHere" />
                 </Link>
@@ -226,6 +226,10 @@ export default async function AppHomePage() {
         </Link>
         </section>
 
+        {/* AD-12 (Missão 4): todas as pílulas desta página (cabeçalho
+            do saguão + recursos) têm h-10 = alvo de toque de 40px;
+            o `sm` global (32px) fica reservado a superfícies de
+            rato/admin e não foi alterado. */}
         {/* Recursos — guias e utilidades em botões visíveis no rodapé
             do saguão (Charles, 2026-12-01: a lista de links em texto
             era praticamente invisível — "se o usuário não sabe, nunca
@@ -238,49 +242,49 @@ export default async function AppHomePage() {
             <T k="chResources" />
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeAme}>
                 <T k="pgHowToBecome" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeAp}>
                 <T k="pgHowToBecomeAp" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.becomeMma}>
                 <T k="pgHowToBecomeMma" />
               </Link>
             </Button>
           </div>
           <div className="mt-2 flex flex-wrap gap-2">
-            <Button asChild size="sm" className="btn-amber">
+            <Button asChild size="sm" className="btn-amber h-10">
               <Link href={ROUTES.instructions}>
                 <T k="pgAppInstructions" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.help}>
                 <T k="pgSupportHelp" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.feedback}>
                 <T k="chSendFeedback" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.about}>
                 <T k="hmAbout" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.terms}>
                 <T k="prTerms" />
               </Link>
             </Button>
-            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+            <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.privacy}>
                 <T k="prPrivacy" />
               </Link>
