@@ -18,27 +18,34 @@ export type NotificationItem = {
 };
 
 // Boas-vindas da caixa de correspondência (Charles, 2/dez/2026): quem
-// NUNCA teve nenhum aviso encontra UMA mensagem de boas-vindas à
-// espera no primeiro acesso. O snapshot é em inglês, como os demais
-// títulos do sistema (o idioma do usuário vive só no aparelho, em
-// localStorage — não chega ao servidor).
+// NUNCA RECEBEU A BOAS-VINDAS encontra UMA mensagem de boas-vindas à
+// espera — o critério é a existência da própria boas-vindas, não a
+// caixa vazia (um usuário antigo com avisos do Hub também a recebe).
+// O snapshot é em inglês, como os demais títulos do sistema (o idioma
+// do usuário vive só no aparelho, em localStorage — não chega ao
+// servidor).
 const WELCOME_TITLE =
   'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. Tap this message to see how the site works.';
 
 /**
- * Semeia a boas-vindas se — e só se — o usuário ainda não tem NENHUM
- * aviso. Uma única vez por usuário, garantido pela chave primária
- * determinística `welcome_<userId>`: duas corridas simultâneas podem
- * passar as duas na contagem zero, mas só uma grava — a outra bate na
- * PK e é engolida. Fail-soft: nunca quebra o fluxo (e enquanto a
- * tabela não existe em produção, degrada pra nada).
+ * Semeia a boas-vindas se — e só se — a linha de boas-vindas daquele
+ * usuário ainda não existe (verificação direta pela chave primária
+ * determinística `welcome_<userId>`). Uma única vez por usuário, à
+ * prova de corridas: duas chamadas simultâneas podem passar as duas
+ * na verificação, mas só uma grava — a outra bate na PK e é engolida.
+ * Fail-soft: nunca quebra o fluxo (e enquanto a tabela não existe em
+ * produção, degrada pra nada).
  */
 export async function ensureWelcomeNotification(userId: string): Promise<void> {
   try {
-    const total = await prisma.appNotification.count({ where: { userId } });
-    if (total > 0) return;
+    const welcomeId = `welcome_${userId}`;
+    const existing = await prisma.appNotification.findUnique({
+      where: { id: welcomeId },
+      select: { id: true },
+    });
+    if (existing) return;
     await prisma.appNotification.create({
-      data: { id: `welcome_${userId}`, userId, kind: 'welcome', title: WELCOME_TITLE },
+      data: { id: welcomeId, userId, kind: 'welcome', title: WELCOME_TITLE },
     });
   } catch {
     /* boas-vindas nunca quebram o fluxo */
