@@ -1,972 +1,957 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A13"
-  ],
-  "id": "AF-260-001",
-  "stem": "Aircraft fire detection systems are installed mainly in",
-  "options": [
-   {
-    "id": "A",
-    "text": "the passenger cabin ceiling only, above the passengers"
-   },
-   {
-    "id": "C",
-    "text": "the fuel tanks and the engine fuel lines"
-   },
-   {
-    "id": "D",
-    "text": "the wheel wells of the nose gear only, and nowhere else"
-   },
-   {
-    "id": "B",
-    "text": "designated fire zones such as engine compartments, APUs, cargo and baggage compartments"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Detectors protect the areas where fire is most likely and most dangerous: engine nacelles, APU compartments, cargo/baggage bays, and similar designated fire zones.",
-   "whyOthersAreWrong": {
-    "A": "The cabin relies mainly on crew observation and handheld extinguishers; fixed detection covers the fire zones.",
-    "C": "Detectors are not installed inside fuel tanks.",
-    "D": "Detection is not limited to one wheel well."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A13"
+    ],
+    "id": "AF-260-001",
+    "stem": "Aircraft fire detection systems are installed mainly in",
+    "options": [
+      {
+        "id": "A",
+        "text": "the passenger cabin ceiling only, above the passengers"
+      },
+      {
+        "id": "C",
+        "text": "the fuel tanks and the engine fuel lines"
+      },
+      {
+        "id": "D",
+        "text": "the wheel wells of the nose gear only, and nowhere else"
+      },
+      {
+        "id": "B",
+        "text": "designated fire zones such as engine compartments, APUs, cargo and baggage compartments"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Detectors protect the areas where fire is most likely and most dangerous: engine nacelles, APU compartments, cargo/baggage bays, and similar designated fire zones.",
+      "whyOthersAreWrong": {
+        "A": "The cabin relies mainly on crew observation and handheld extinguishers; fixed detection covers the fire zones.",
+        "C": "Detectors are not installed inside fuel tanks.",
+        "D": "Detection is not limited to one wheel well."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-002",
+    "stem": "A thermocouple fire detection system warns of fire because the thermocouples",
+    "options": [
+      {
+        "id": "A",
+        "text": "melt at a set temperature and break a circuit to warn the crew"
+      },
+      {
+        "id": "B",
+        "text": "change resistance as they absorb smoke from a fire"
+      },
+      {
+        "id": "D",
+        "text": "produce a small electrical current when heated, which operates a sensitive relay and the warning"
+      },
+      {
+        "id": "C",
+        "text": "expand a gas that closes a pressure switch in the loop"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Junctions of dissimilar metals generate a voltage when heated. In a thermocouple system a rapid temperature rise produces enough current to trip the sensitive relay and give the fire warning; the system responds to rate of temperature rise.",
+      "whyOthersAreWrong": {
+        "A": "Melting links describe a fusible device, not a thermocouple system.",
+        "B": "Resistance change with temperature is the thermistor principle, not the thermocouple principle.",
+        "C": "Gas expansion operating a switch is the pneumatic (continuous-loop pressure) principle."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-003",
+    "stem": "In a continuous-loop (thermistor-type) fire detection system, a fire is detected when the heat causes the sensing element's",
+    "options": [
+      {
+        "id": "B",
+        "text": "internal gas to condense"
+      },
+      {
+        "id": "A",
+        "text": "electrical resistance to decrease, allowing current to flow and trigger the alarm"
+      },
+      {
+        "id": "C",
+        "text": "metal tube to melt through"
+      },
+      {
+        "id": "D",
+        "text": "resistance to increase until the circuit opens"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The continuous loop uses a temperature-sensitive (thermistor) material whose resistance drops sharply as it is heated; the resulting current flow signals a fire (or an overheat) to the control unit.",
+      "whyOthersAreWrong": {
+        "B": "The pneumatic loop works by gas expansion, not condensation, and that is a different system type.",
+        "C": "The sensing element must not melt; it has to survive and keep monitoring after the event.",
+        "D": "Heating lowers the thermistor material's resistance; a rise to open-circuit would indicate a fault, not a fire."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-004",
+    "stem": "Optical fire detectors (flame detectors) in aircraft respond to",
+    "options": [
+      {
+        "id": "B",
+        "text": "the infrared or ultraviolet radiation given off by a flame"
+      },
+      {
+        "id": "A",
+        "text": "the smell of burning insulation"
+      },
+      {
+        "id": "C",
+        "text": "a slow rise in cabin pressure"
+      },
+      {
+        "id": "D",
+        "text": "carbon monoxide in the compartment air"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Optical detectors sense the radiation a flame emits — infrared and/or ultraviolet energy — and are very fast, but they must have a clear view and can be fooled by other radiation sources if badly installed.",
+      "whyOthersAreWrong": {
+        "A": "Detectors do not sense smell; smoke detectors sense particles or obscuration.",
+        "C": "A fire does not produce a slow cabin pressure rise that a flame detector could use.",
+        "D": "Carbon monoxide sensing is a separate function, not how a flame detector works."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A13"
+    ],
+    "id": "AF-260-005",
+    "stem": "Smoke detectors are fitted in cargo and baggage compartments because in those closed areas",
+    "options": [
+      {
+        "id": "A",
+        "text": "smoke detectors also extinguish the fire once it is detected"
+      },
+      {
+        "id": "B",
+        "text": "smoke is the only product of any cargo fire in the compartment"
+      },
+      {
+        "id": "D",
+        "text": "a fire may produce smoke well before flames or high heat reach a heat detector, and the crew cannot see the compartment"
+      },
+      {
+        "id": "C",
+        "text": "heat detectors are not allowed by regulation in cargo compartments"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Cargo compartments are not visible to the crew, and smouldering cargo fires make smoke early. Smoke detection gives the earliest warning so the crew can act.",
+      "whyOthersAreWrong": {
+        "B": "Cargo fires also produce heat and flame; smoke is simply the earliest reliable sign in that space.",
+        "C": "Heat detection is permitted; smoke detection is chosen because it warns earlier in these compartments.",
+        "A": "Detectors only warn; extinguishing is a separate system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A13"
+    ],
+    "id": "AF-260-006",
+    "stem": "In a pneumatic continuous-loop (Systron-Donner/Meggitt) detection system, a single helium-filled sensor tube with a hydrogen-charged core, connected to a responder unit, is used so the system can",
+    "options": [
+      {
+        "id": "A",
+        "text": "detect two separate fires at the same time in different zones, one from each of its two gas fills"
+      },
+      {
+        "id": "C",
+        "text": "operate without any electrical power, since the gas pressure alone drives the warning"
+      },
+      {
+        "id": "D",
+        "text": "measure the exact temperature of the engine along the tube and display it in the cockpit"
+      },
+      {
+        "id": "B",
+        "text": "respond both to a general overheat (average temperature) and to a local fire (discrete temperature), while a loss of sensor-tube pressure signals a fault rather than a fire warning"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "One sensor tube does both jobs: the helium fill answers the average temperature (overheat) through the responder's pressure diaphragm, and the hydrogen-charged core answers a local flame (discrete temperature). If the tube is cut or chafed, helium escapes, the integrity switch opens and the system signals a fault — it does not produce a fire warning (FAA-H-8083-31B, Ch. 17).",
+      "whyOthersAreWrong": {
+        "A": "One loop covers one zone; separate zones have separate loops.",
+        "C": "The loop's pressure switches work electrically with the warning circuits; it is not power-free.",
+        "D": "The system warns of overheat/fire conditions; it is not a temperature gauge."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-007",
+    "stem": "When a fire warning is triggered in the cockpit, the crew is alerted by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a red FIRE warning light (often in the fire handle or switch) and an audible warning such as a bell"
+      },
+      {
+        "id": "B",
+        "text": "an amber caution light only, with no sound and no bell"
+      },
+      {
+        "id": "C",
+        "text": "a message printed on the flight recorder for later reading"
+      },
+      {
+        "id": "D",
+        "text": "automatic shutdown of the engine with no indication at all"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Fire warnings are the highest-level cockpit alert: a red warning light identifying the zone — often built into the fire handle/switch used to fight the fire — plus an audible alarm to get immediate attention.",
+      "whyOthersAreWrong": {
+        "B": "Fire is a warning (red) condition, not an amber caution, and it includes an audible alert.",
+        "C": "The flight recorder records data; it does not alert the crew.",
+        "D": "The system always indicates; nothing about a fire is left unannunciated."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.1",
+    "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.1",
+        "title": "Fire detection systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-008",
+    "stem": "Pressing the fire detection system TEST switch on the ground should",
+    "options": [
+      {
+        "id": "A",
+        "text": "discharge the extinguisher bottles to prove they work"
+      },
+      {
+        "id": "B",
+        "text": "reset a fire warning that is currently active"
+      },
+      {
+        "id": "C",
+        "text": "simulate a fire signal so the warning lights and alarm can be checked without an actual fire"
+      },
+      {
+        "id": "D",
+        "text": "disconnect the detectors for maintenance"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The test circuit injects a simulated fire signal into the control unit so the crew/AME can verify the warning lights, bell and system continuity without heating the detectors.",
+      "whyOthersAreWrong": {
+        "A": "The test function never fires the bottles; discharging is a separate, deliberate action.",
+        "B": "Test does not reset a real warning; the warning clears when the fire condition goes away.",
+        "D": "Testing checks the system — it does not disconnect the detectors."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-009",
+    "stem": "The extinguishing agent most commonly used in modern built-in engine fire extinguishing systems is a",
+    "options": [
+      {
+        "id": "A",
+        "text": "water-based foam"
+      },
+      {
+        "id": "C",
+        "text": "halogenated hydrocarbon (Halon-type) agent"
+      },
+      {
+        "id": "B",
+        "text": "dry powder"
+      },
+      {
+        "id": "D",
+        "text": "carbon dioxide only, in all installations"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Halon-type agents are used in built-in systems because they are very effective at interrupting combustion, leave no damaging residue, and work in the small bottle volumes available on aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Water/foam is unsuitable for engine nacelles and electrical fires and would freeze at altitude.",
+        "B": "Dry powder leaves heavy residue and is not used in built-in engine systems.",
+        "D": "CO2 is used in some (especially older and cargo/lavatory) applications, but Halon-type agents are the standard for engine systems."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-010",
+    "stem": "A high-rate-discharge (HRD) extinguisher bottle releases its agent when",
+    "options": [
+      {
+        "id": "B",
+        "text": "an electrically fired squib (explosive cartridge) ruptures the discharge seal/disc"
+      },
+      {
+        "id": "A",
+        "text": "a fusible plug melts from the fire's heat"
+      },
+      {
+        "id": "C",
+        "text": "the pilot opens a manual cable-operated valve on the bottle"
+      },
+      {
+        "id": "D",
+        "text": "bottle pressure rises above its normal charge"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "HRD bottles are sealed until needed. Firing the squib with the cockpit fire switch shatters the disc/diaphragm so the pressurized agent discharges in about a second through the distribution lines.",
+      "whyOthersAreWrong": {
+        "A": "The bottle is fired electrically on crew command; it does not wait for a plug to melt.",
+        "C": "Built-in HRD bottles have no manual valve to open; the discharge is explosive-actuated.",
+        "D": "Normal charge pressure is contained by the sealed disc; pressure alone does not discharge it."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-011",
+    "stem": "On an aircraft with red and yellow discharge indicator discs for the engine extinguisher bottles, a missing (blown-out) red disc indicates that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bottle was discharged by the crew using the fire switch (normal discharge)"
+      },
+      {
+        "id": "C",
+        "text": "the bottle is fully charged and serviceable"
+      },
+      {
+        "id": "B",
+        "text": "the bottle discharged because of overpressure/overheat (thermal discharge) and its contents were vented overboard"
+      },
+      {
+        "id": "D",
+        "text": "the bottle pressure is low but still usable"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The yellow disc confirms a normal, crew-commanded discharge. The red disc is blown out when the bottle's safety/thermal relief vents the agent overboard because of excessive pressure — the bottle is then empty without ever being used on a fire.",
+      "whyOthersAreWrong": {
+        "A": "A crew-commanded (normal) discharge is shown by the yellow indicator, not the red one.",
+        "C": "A missing red disc means the bottle has vented and is not serviceable.",
+        "D": "The discs show discharge events, not a 'low but usable' pressure state; pressure is checked with the bottle gauge."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A13",
+      "C11"
+    ],
+    "id": "AF-260-012",
+    "stem": "For a fire involving flammable liquids (a Class B fire), such as fuel or oil, a suitable handheld extinguisher agent is one that",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses water to cool the fuel below its flash point"
+      },
+      {
+        "id": "B",
+        "text": "smothers/interrupts the combustion, such as CO2, Halon-type or dry chemical"
+      },
+      {
+        "id": "C",
+        "text": "adds oxygen to burn the fuel off quickly"
+      },
+      {
+        "id": "D",
+        "text": "is any agent, because all extinguishers work on all fires"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Class B fires need an agent that smothers the fire or interrupts the chemical reaction — CO2, Halon-type and dry chemical agents do this. Water spreads burning fuel and is not used.",
+      "whyOthersAreWrong": {
+        "A": "Water on a fuel fire spreads the burning liquid and can make the fire worse.",
+        "C": "Adding oxygen feeds a fire; extinguishers work by removing heat, fuel or oxygen, or interrupting combustion.",
+        "D": "Agents are class-specific; using the wrong agent can be ineffective or dangerous."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13"
+    ],
+    "id": "AF-260-013",
+    "stem": "Before a built-in extinguisher bottle is returned to service or at inspection, its contents are verified mainly by",
+    "options": [
+      {
+        "id": "A",
+        "text": "discharging a small amount of agent"
+      },
+      {
+        "id": "B",
+        "text": "opening the discharge head to inspect the agent"
+      },
+      {
+        "id": "C",
+        "text": "shaking the bottle and listening for liquid"
+      },
+      {
+        "id": "D",
+        "text": "checking the bottle's pressure gauge and/or weighing the bottle against its stamped limits"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Bottle serviceability is checked non-destructively: the pressure gauge reading (corrected for temperature) and/or the bottle weight must be within the limits marked on the bottle or in the maintenance manual.",
+      "whyOthersAreWrong": {
+        "A": "Discharging agent to test it wastes the charge and is never an inspection method.",
+        "C": "Listening for liquid proves nothing about pressure or quantity.",
+        "B": "The discharge head is sealed; opening it would discharge or scrap the bottle."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A13"
+    ],
+    "id": "AF-260-014",
+    "stem": "Carbon dioxide (CO2) used as an extinguishing agent in a closed compartment requires care after discharge because CO2",
+    "options": [
+      {
+        "id": "A",
+        "text": "leaves a corrosive powder on all surfaces"
+      },
+      {
+        "id": "B",
+        "text": "displaces oxygen and can suffocate anyone who enters the compartment"
+      },
+      {
+        "id": "C",
+        "text": "becomes highly flammable in a closed space"
+      },
+      {
+        "id": "D",
+        "text": "damages all electrical equipment it touches"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "CO2 extinguishes by displacing oxygen. In a closed compartment the oxygen level stays too low to support life, so the space must be ventilated before anyone enters without breathing protection.",
+      "whyOthersAreWrong": {
+        "A": "CO2 leaves no powder residue — that is dry chemical agent.",
+        "C": "CO2 is non-flammable; that is why it works as an extinguishing agent.",
+        "D": "CO2 is actually preferred around electrical equipment because it is non-conductive and clean."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Fire Protection Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Fire Protection Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "Fire extinguishing systems — components, adjustments and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "26.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A13",
+      "P10"
+    ],
+    "id": "AF-260-015",
+    "stem": "On a twin-engine aircraft with a two-shot extinguishing system, the second shot allows the crew to",
+    "options": [
+      {
+        "id": "A",
+        "text": "test the system in flight without losing any extinguishing agent"
+      },
+      {
+        "id": "B",
+        "text": "refill the first bottle in flight from a reserve supply"
+      },
+      {
+        "id": "D",
+        "text": "extinguish a cabin fire with the engine bottles and lines"
+      },
+      {
+        "id": "C",
+        "text": "discharge both bottles into the same engine, or use the remaining bottle on the other engine if it catches fire"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "A two-shot system gives two discharges: both can be selected to one engine (if the first shot did not put the fire out), or one shot can be used on each engine.",
+      "whyOthersAreWrong": {
+        "B": "Bottles cannot be refilled in flight; they are replaced on the ground.",
+        "A": "There is no test discharge; firing a shot always expends a bottle.",
+        "D": "Engine bottles discharge only into their engine nacelles, not into the cabin."
+      }
+    }
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-002",
-  "stem": "A thermocouple fire detection system warns of fire because the thermocouples",
-  "options": [
-   {
-    "id": "A",
-    "text": "melt at a set temperature and break a circuit to warn the crew"
-   },
-   {
-    "id": "B",
-    "text": "change resistance as they absorb smoke from a fire"
-   },
-   {
-    "id": "D",
-    "text": "produce a small electrical current when heated, which operates a sensitive relay and the warning"
-   },
-   {
-    "id": "C",
-    "text": "expand a gas that closes a pressure switch in the loop"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Junctions of dissimilar metals generate a voltage when heated. In a thermocouple system a rapid temperature rise produces enough current to trip the sensitive relay and give the fire warning; the system responds to rate of temperature rise.",
-   "whyOthersAreWrong": {
-    "A": "Melting links describe a fusible device, not a thermocouple system.",
-    "B": "Resistance change with temperature is the thermistor principle, not the thermocouple principle.",
-    "C": "Gas expansion operating a switch is the pneumatic (continuous-loop pressure) principle."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-003",
-  "stem": "In a continuous-loop (thermistor-type) fire detection system, a fire is detected when the heat causes the sensing element's",
-  "options": [
-   {
-    "id": "B",
-    "text": "internal gas to condense"
-   },
-   {
-    "id": "A",
-    "text": "electrical resistance to decrease, allowing current to flow and trigger the alarm"
-   },
-   {
-    "id": "C",
-    "text": "metal tube to melt through"
-   },
-   {
-    "id": "D",
-    "text": "resistance to increase until the circuit opens"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The continuous loop uses a temperature-sensitive (thermistor) material whose resistance drops sharply as it is heated; the resulting current flow signals a fire (or an overheat) to the control unit.",
-   "whyOthersAreWrong": {
-    "B": "The pneumatic loop works by gas expansion, not condensation, and that is a different system type.",
-    "C": "The sensing element must not melt; it has to survive and keep monitoring after the event.",
-    "D": "Heating lowers the thermistor material's resistance; a rise to open-circuit would indicate a fault, not a fire."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-004",
-  "stem": "Optical fire detectors (flame detectors) in aircraft respond to",
-  "options": [
-   {
-    "id": "B",
-    "text": "the infrared or ultraviolet radiation given off by a flame"
-   },
-   {
-    "id": "A",
-    "text": "the smell of burning insulation"
-   },
-   {
-    "id": "C",
-    "text": "a slow rise in cabin pressure"
-   },
-   {
-    "id": "D",
-    "text": "carbon monoxide in the compartment air"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Optical detectors sense the radiation a flame emits — infrared and/or ultraviolet energy — and are very fast, but they must have a clear view and can be fooled by other radiation sources if badly installed.",
-   "whyOthersAreWrong": {
-    "A": "Detectors do not sense smell; smoke detectors sense particles or obscuration.",
-    "C": "A fire does not produce a slow cabin pressure rise that a flame detector could use.",
-    "D": "Carbon monoxide sensing is a separate function, not how a flame detector works."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A13"
-  ],
-  "id": "AF-260-005",
-  "stem": "Smoke detectors are fitted in cargo and baggage compartments because in those closed areas",
-  "options": [
-   {
-    "id": "A",
-    "text": "smoke detectors also extinguish the fire once it is detected"
-   },
-   {
-    "id": "B",
-    "text": "smoke is the only product of any cargo fire in the compartment"
-   },
-   {
-    "id": "D",
-    "text": "a fire may produce smoke well before flames or high heat reach a heat detector, and the crew cannot see the compartment"
-   },
-   {
-    "id": "C",
-    "text": "heat detectors are not allowed by regulation in cargo compartments"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Cargo compartments are not visible to the crew, and smouldering cargo fires make smoke early. Smoke detection gives the earliest warning so the crew can act.",
-   "whyOthersAreWrong": {
-    "B": "Cargo fires also produce heat and flame; smoke is simply the earliest reliable sign in that space.",
-    "C": "Heat detection is permitted; smoke detection is chosen because it warns earlier in these compartments.",
-    "A": "Detectors only warn; extinguishing is a separate system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A13"
-  ],
-  "id": "AF-260-006",
-  "stem": "In a pneumatic continuous-loop (Systron-Donner/Meggitt) detection system, a single helium-filled sensor tube with a hydrogen-charged core, connected to a responder unit, is used so the system can",
-  "options": [
-   {
-    "id": "A",
-    "text": "detect two separate fires at the same time in different zones, one from each of its two gas fills"
-   },
-   {
-    "id": "C",
-    "text": "operate without any electrical power, since the gas pressure alone drives the warning"
-   },
-   {
-    "id": "D",
-    "text": "measure the exact temperature of the engine along the tube and display it in the cockpit"
-   },
-   {
-    "id": "B",
-    "text": "respond both to a general overheat (average temperature) and to a local fire (discrete temperature), while a loss of sensor-tube pressure signals a fault rather than a fire warning"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "One sensor tube does both jobs: the helium fill answers the average temperature (overheat) through the responder's pressure diaphragm, and the hydrogen-charged core answers a local flame (discrete temperature). If the tube is cut or chafed, helium escapes, the integrity switch opens and the system signals a fault — it does not produce a fire warning (FAA-H-8083-31B, Ch. 17).",
-   "whyOthersAreWrong": {
-    "A": "One loop covers one zone; separate zones have separate loops.",
-    "C": "The loop's pressure switches work electrically with the warning circuits; it is not power-free.",
-    "D": "The system warns of overheat/fire conditions; it is not a temperature gauge."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-007",
-  "stem": "When a fire warning is triggered in the cockpit, the crew is alerted by",
-  "options": [
-   {
-    "id": "A",
-    "text": "a red FIRE warning light (often in the fire handle or switch) and an audible warning such as a bell"
-   },
-   {
-    "id": "B",
-    "text": "an amber caution light only, with no sound and no bell"
-   },
-   {
-    "id": "C",
-    "text": "a message printed on the flight recorder for later reading"
-   },
-   {
-    "id": "D",
-    "text": "automatic shutdown of the engine with no indication at all"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Fire warnings are the highest-level cockpit alert: a red warning light identifying the zone — often built into the fire handle/switch used to fight the fire — plus an audible alarm to get immediate attention.",
-   "whyOthersAreWrong": {
-    "B": "Fire is a warning (red) condition, not an amber caution, and it includes an audible alert.",
-    "C": "The flight recorder records data; it does not alert the crew.",
-    "D": "The system always indicates; nothing about a fire is left unannunciated."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.1",
-  "tcTopicTitle": "Fire detection systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.1",
-    "title": "Fire detection systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-008",
-  "stem": "Pressing the fire detection system TEST switch on the ground should",
-  "options": [
-   {
-    "id": "A",
-    "text": "discharge the extinguisher bottles to prove they work"
-   },
-   {
-    "id": "B",
-    "text": "reset a fire warning that is currently active"
-   },
-   {
-    "id": "C",
-    "text": "simulate a fire signal so the warning lights and alarm can be checked without an actual fire"
-   },
-   {
-    "id": "D",
-    "text": "disconnect the detectors for maintenance"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The test circuit injects a simulated fire signal into the control unit so the crew/AME can verify the warning lights, bell and system continuity without heating the detectors.",
-   "whyOthersAreWrong": {
-    "A": "The test function never fires the bottles; discharging is a separate, deliberate action.",
-    "B": "Test does not reset a real warning; the warning clears when the fire condition goes away.",
-    "D": "Testing checks the system — it does not disconnect the detectors."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-009",
-  "stem": "The extinguishing agent most commonly used in modern built-in engine fire extinguishing systems is a",
-  "options": [
-   {
-    "id": "A",
-    "text": "water-based foam"
-   },
-   {
-    "id": "C",
-    "text": "halogenated hydrocarbon (Halon-type) agent"
-   },
-   {
-    "id": "B",
-    "text": "dry powder"
-   },
-   {
-    "id": "D",
-    "text": "carbon dioxide only, in all installations"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Halon-type agents are used in built-in systems because they are very effective at interrupting combustion, leave no damaging residue, and work in the small bottle volumes available on aircraft.",
-   "whyOthersAreWrong": {
-    "A": "Water/foam is unsuitable for engine nacelles and electrical fires and would freeze at altitude.",
-    "B": "Dry powder leaves heavy residue and is not used in built-in engine systems.",
-    "D": "CO2 is used in some (especially older and cargo/lavatory) applications, but Halon-type agents are the standard for engine systems."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-010",
-  "stem": "A high-rate-discharge (HRD) extinguisher bottle releases its agent when",
-  "options": [
-   {
-    "id": "B",
-    "text": "an electrically fired squib (explosive cartridge) ruptures the discharge seal/disc"
-   },
-   {
-    "id": "A",
-    "text": "a fusible plug melts from the fire's heat"
-   },
-   {
-    "id": "C",
-    "text": "the pilot opens a manual cable-operated valve on the bottle"
-   },
-   {
-    "id": "D",
-    "text": "bottle pressure rises above its normal charge"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "HRD bottles are sealed until needed. Firing the squib with the cockpit fire switch shatters the disc/diaphragm so the pressurized agent discharges in about a second through the distribution lines.",
-   "whyOthersAreWrong": {
-    "A": "The bottle is fired electrically on crew command; it does not wait for a plug to melt.",
-    "C": "Built-in HRD bottles have no manual valve to open; the discharge is explosive-actuated.",
-    "D": "Normal charge pressure is contained by the sealed disc; pressure alone does not discharge it."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-011",
-  "stem": "On an aircraft with red and yellow discharge indicator discs for the engine extinguisher bottles, a missing (blown-out) red disc indicates that",
-  "options": [
-   {
-    "id": "A",
-    "text": "the bottle was discharged by the crew using the fire switch (normal discharge)"
-   },
-   {
-    "id": "C",
-    "text": "the bottle is fully charged and serviceable"
-   },
-   {
-    "id": "B",
-    "text": "the bottle discharged because of overpressure/overheat (thermal discharge) and its contents were vented overboard"
-   },
-   {
-    "id": "D",
-    "text": "the bottle pressure is low but still usable"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The yellow disc confirms a normal, crew-commanded discharge. The red disc is blown out when the bottle's safety/thermal relief vents the agent overboard because of excessive pressure — the bottle is then empty without ever being used on a fire.",
-   "whyOthersAreWrong": {
-    "A": "A crew-commanded (normal) discharge is shown by the yellow indicator, not the red one.",
-    "C": "A missing red disc means the bottle has vented and is not serviceable.",
-    "D": "The discs show discharge events, not a 'low but usable' pressure state; pressure is checked with the bottle gauge."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A13",
-   "C11"
-  ],
-  "id": "AF-260-012",
-  "stem": "For a fire involving flammable liquids (a Class B fire), such as fuel or oil, a suitable handheld extinguisher agent is one that",
-  "options": [
-   {
-    "id": "A",
-    "text": "uses water to cool the fuel below its flash point"
-   },
-   {
-    "id": "B",
-    "text": "smothers/interrupts the combustion, such as CO2, Halon-type or dry chemical"
-   },
-   {
-    "id": "C",
-    "text": "adds oxygen to burn the fuel off quickly"
-   },
-   {
-    "id": "D",
-    "text": "is any agent, because all extinguishers work on all fires"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Class B fires need an agent that smothers the fire or interrupts the chemical reaction — CO2, Halon-type and dry chemical agents do this. Water spreads burning fuel and is not used.",
-   "whyOthersAreWrong": {
-    "A": "Water on a fuel fire spreads the burning liquid and can make the fire worse.",
-    "C": "Adding oxygen feeds a fire; extinguishers work by removing heat, fuel or oxygen, or interrupting combustion.",
-    "D": "Agents are class-specific; using the wrong agent can be ineffective or dangerous."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13"
-  ],
-  "id": "AF-260-013",
-  "stem": "Before a built-in extinguisher bottle is returned to service or at inspection, its contents are verified mainly by",
-  "options": [
-   {
-    "id": "A",
-    "text": "discharging a small amount of agent"
-   },
-   {
-    "id": "B",
-    "text": "opening the discharge head to inspect the agent"
-   },
-   {
-    "id": "C",
-    "text": "shaking the bottle and listening for liquid"
-   },
-   {
-    "id": "D",
-    "text": "checking the bottle's pressure gauge and/or weighing the bottle against its stamped limits"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Bottle serviceability is checked non-destructively: the pressure gauge reading (corrected for temperature) and/or the bottle weight must be within the limits marked on the bottle or in the maintenance manual.",
-   "whyOthersAreWrong": {
-    "A": "Discharging agent to test it wastes the charge and is never an inspection method.",
-    "C": "Listening for liquid proves nothing about pressure or quantity.",
-    "B": "The discharge head is sealed; opening it would discharge or scrap the bottle."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A13"
-  ],
-  "id": "AF-260-014",
-  "stem": "Carbon dioxide (CO2) used as an extinguishing agent in a closed compartment requires care after discharge because CO2",
-  "options": [
-   {
-    "id": "A",
-    "text": "leaves a corrosive powder on all surfaces"
-   },
-   {
-    "id": "B",
-    "text": "displaces oxygen and can suffocate anyone who enters the compartment"
-   },
-   {
-    "id": "C",
-    "text": "becomes highly flammable in a closed space"
-   },
-   {
-    "id": "D",
-    "text": "damages all electrical equipment it touches"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "CO2 extinguishes by displacing oxygen. In a closed compartment the oxygen level stays too low to support life, so the space must be ventilated before anyone enters without breathing protection.",
-   "whyOthersAreWrong": {
-    "A": "CO2 leaves no powder residue — that is dry chemical agent.",
-    "C": "CO2 is non-flammable; that is why it works as an extinguishing agent.",
-    "D": "CO2 is actually preferred around electrical equipment because it is non-conductive and clean."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "26.0",
-  "tcSectionTitle": "Fire Protection Systems",
-  "tcTopicCode": "26.2",
-  "tcTopicTitle": "Fire extinguishing systems — components, adjustments and operating principles",
-  "topicPath": [
-   {
-    "code": "26.0",
-    "title": "Fire Protection Systems"
-   },
-   {
-    "code": "26.2",
-    "title": "Fire extinguishing systems — components, adjustments and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "26.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Fire protection systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A13",
-   "P10"
-  ],
-  "id": "AF-260-015",
-  "stem": "On a twin-engine aircraft with a two-shot extinguishing system, the second shot allows the crew to",
-  "options": [
-   {
-    "id": "A",
-    "text": "test the system in flight without losing any extinguishing agent"
-   },
-   {
-    "id": "B",
-    "text": "refill the first bottle in flight from a reserve supply"
-   },
-   {
-    "id": "D",
-    "text": "extinguish a cabin fire with the engine bottles and lines"
-   },
-   {
-    "id": "C",
-    "text": "discharge both bottles into the same engine, or use the remaining bottle on the other engine if it catches fire"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "A two-shot system gives two discharges: both can be selected to one engine (if the first shot did not put the fire out), or one shot can be used on each engine.",
-   "whyOthersAreWrong": {
-    "B": "Bottles cannot be refilled in flight; they are replaced on the ground.",
-    "A": "There is no test discharge; firing a shot always expends a bottle.",
-    "D": "Engine bottles discharge only into their engine nacelles, not into the cabin."
-   }
-  }
- }
 ]

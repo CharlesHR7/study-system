@@ -1,642 +1,632 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: the title block and drawing identification",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-001",
-  "stem": "What information is normally found in the title block of an aircraft drawing?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The drawing number, the name or title of the part or assembly, the scale, the date, and the name of the firm or organization, with approval signatures"
-   },
-   {
-    "id": "A",
-    "text": "Only the part number, the material specification, and the finish of the part"
-   },
-   {
-    "id": "C",
-    "text": "The complete repair and modification history of the aircraft"
-   },
-   {
-    "id": "D",
-    "text": "The torque values and tightening sequence for every fastener on the drawing"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The title block, usually in the lower right corner, identifies the drawing: its number, the title of the part or assembly, the scale used, the date, and the company, and it carries the approval and checker signatures.",
-   "whyOthersAreWrong": {
-    "A": "The title block contains much more identification data than just a part number and material.",
-    "C": "Repair history is recorded in the aircraft records, not in a drawing title block.",
-    "D": "Torque values come from manuals or torque tables; they are not the content of a title block."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: the title block and drawing identification"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-001",
+    "stem": "What information is normally found in the title block of an aircraft drawing?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The drawing number, the name or title of the part or assembly, the scale, the date, and the name of the firm or organization, with approval signatures"
+      },
+      {
+        "id": "A",
+        "text": "Only the part number, the material specification, and the finish of the part"
+      },
+      {
+        "id": "C",
+        "text": "The complete repair and modification history of the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "The torque values and tightening sequence for every fastener on the drawing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The title block, usually in the lower right corner, identifies the drawing: its number, the title of the part or assembly, the scale used, the date, and the company, and it carries the approval and checker signatures.",
+      "whyOthersAreWrong": {
+        "A": "The title block contains much more identification data than just a part number and material.",
+        "C": "Repair history is recorded in the aircraft records, not in a drawing title block.",
+        "D": "Torque values come from manuals or torque tables; they are not the content of a title block."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: types of lines and line conventions"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-002",
+    "stem": "On an aircraft drawing, a medium-weight line made of short dashes represents:",
+    "options": [
+      {
+        "id": "C",
+        "text": "A hidden edge or outline"
+      },
+      {
+        "id": "A",
+        "text": "A center line"
+      },
+      {
+        "id": "B",
+        "text": "A visible edge or outline"
+      },
+      {
+        "id": "D",
+        "text": "A cutting plane"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Hidden lines are medium-weight dashed lines. They show edges and outlines of an object that are hidden behind other surfaces in that view.",
+      "whyOthersAreWrong": {
+        "A": "A center line is a thin line of alternating long and short dashes.",
+        "B": "Visible edges are shown with a continuous, solid object (visible) line.",
+        "D": "A cutting plane line is a heavy line of long dashes separated by two short dashes, with arrowheads showing the viewing direction."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: center lines and line conventions"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-003",
+    "stem": "A thin line made up of alternating long and short dashes passes through the middle of a drilled hole pattern on a drawing. This line is used to:",
+    "options": [
+      {
+        "id": "D",
+        "text": "Locate the center of the holes and of symmetrical features"
+      },
+      {
+        "id": "A",
+        "text": "Show where the part is cut for a section view"
+      },
+      {
+        "id": "B",
+        "text": "Indicate a surface that is not visible in this view"
+      },
+      {
+        "id": "C",
+        "text": "Break the view so the drawing fits the sheet"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "That is a center line. Center lines locate the centers of holes, circles, and symmetrical parts, and dimensions are often referenced from them.",
+      "whyOthersAreWrong": {
+        "A": "A cutting plane is shown by a heavy cutting-plane line with arrowheads, not by a thin long-short dash line.",
+        "B": "Hidden features are shown by medium dashed hidden lines.",
+        "C": "Break lines are used to shorten a view; they are thin ruled or freehand lines, not center lines."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: section views and cutting plane lines"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-004",
+    "stem": "A drawing view shows a heavy line with arrowheads at its ends, passing through a part, and the view next to it is labeled with the same letters as the arrowheads. The second view is:",
+    "options": [
+      {
+        "id": "B",
+        "text": "An exploded view of the assembly"
+      },
+      {
+        "id": "A",
+        "text": "A section view, showing the part as if cut along the cutting plane line"
+      },
+      {
+        "id": "C",
+        "text": "A detail view drawn to a larger scale"
+      },
+      {
+        "id": "D",
+        "text": "An auxiliary view of an inclined surface"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The heavy line is a cutting plane line; its arrowheads show the direction of sight, and the matching labeled view is the section view, which shows internal structure as if the material in front of the plane were removed.",
+      "whyOthersAreWrong": {
+        "B": "An exploded view separates parts along an axis to show assembly order; it is not produced by a cutting plane.",
+        "C": "A detail view enlarges a small area and is identified by its own scale note, not by cutting-plane letters.",
+        "D": "An auxiliary view projects an inclined surface true-size; it does not result from a cut."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: orthographic projection and multiview drawings"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-005",
+    "stem": "In a standard three-view orthographic drawing of a part, the three views normally shown are:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Isometric, front, and bottom"
+      },
+      {
+        "id": "C",
+        "text": "Exploded, section, and detail"
+      },
+      {
+        "id": "D",
+        "text": "Plan, elevation, and pictorial"
+      },
+      {
+        "id": "A",
+        "text": "Front, top, and side"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Orthographic projection describes a three-dimensional part with flat two-dimensional views, normally the front, top, and one side view, aligned with each other.",
+      "whyOthersAreWrong": {
+        "B": "An isometric view is a pictorial drawing, not one of the standard orthographic views.",
+        "C": "Exploded, section, and detail drawings are other drawing types, not the standard three orthographic views.",
+        "D": "A pictorial view is a single three-dimensional representation, not part of the three-view orthographic set."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing scale and reading dimensions"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-006",
+    "stem": "A structural drawing is marked 'SCALE: 1:2' (one-half size). A feature measures 30 mm on the paper. What is the actual size of the feature on the part?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 mm"
+      },
+      {
+        "id": "C",
+        "text": "60 mm"
+      },
+      {
+        "id": "B",
+        "text": "30 mm"
+      },
+      {
+        "id": "D",
+        "text": "Scale does not affect measurements taken from a drawing"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "At a scale of 1:2 the drawing is drawn at half the actual size, so the real feature is twice the paper measurement: 30 mm × 2 = 60 mm. In practice, dimensions given on the drawing — not scaled measurements — govern the work.",
+      "whyOthersAreWrong": {
+        "A": "15 mm would result from dividing by two; at half scale the part is larger than the drawing, not smaller.",
+        "B": "30 mm is the paper size only; at 1:2 it represents twice that on the part.",
+        "D": "Scale is exactly the ratio between the drawing size and the actual size."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing revisions and the revision block"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-007",
+    "stem": "When a change is made to an approved aircraft drawing, where is the change recorded on the drawing itself?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the bill of material only"
+      },
+      {
+        "id": "B",
+        "text": "In the revision block, with a revision letter or number, a description of the change, and the date"
+      },
+      {
+        "id": "C",
+        "text": "On the back of the sheet, in pencil"
+      },
+      {
+        "id": "D",
+        "text": "Changes are never shown; a completely new drawing number is always issued"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Drawing changes are documented in the revision block (usually in the upper right corner): each revision is identified by a letter or number, describes what changed, and is dated, so the user can confirm the drawing is current.",
+      "whyOthersAreWrong": {
+        "A": "The bill of material lists parts and materials; it is not the record of drawing changes.",
+        "C": "Revisions are formal, permanent entries on the face of the drawing, not informal pencil notes.",
+        "D": "Drawings are routinely revised under the same number with a new revision letter; a new number is not always required."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: dimensions and tolerances on drawings"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-008",
+    "stem": "A repair drawing dimensions a hole diameter as 6.35 mm ± 0.05 mm. A drilled hole measures 6.42 mm. What is the correct disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acceptable — the hole is within tolerance"
+      },
+      {
+        "id": "C",
+        "text": "Acceptable — tolerances apply only to length dimensions"
+      },
+      {
+        "id": "D",
+        "text": "Reject — any hole not exactly 6.35 mm is out of tolerance"
+      },
+      {
+        "id": "B",
+        "text": "Reject — the hole exceeds the maximum permitted size of 6.40 mm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The tolerance gives an acceptable range of 6.30 mm to 6.40 mm. A hole of 6.42 mm is above the 6.40 mm maximum limit, so it is out of tolerance and must be rejected or dispositioned by approved data.",
+      "whyOthersAreWrong": {
+        "A": "6.42 mm is greater than the upper limit of 6.35 + 0.05 = 6.40 mm, so it is not within tolerance.",
+        "C": "Tolerances apply to any dimension they are attached to, including diameters.",
+        "D": "The tolerance band exists precisely so that sizes within ±0.05 mm of nominal are acceptable; exact nominal size is not required."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: assembly and exploded view drawings"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-009",
+    "stem": "What is the purpose of an exploded view on an assembly drawing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To show the internal cross-section of a sealed unit"
+      },
+      {
+        "id": "C",
+        "text": "To show the part at a reduced scale so it fits the sheet"
+      },
+      {
+        "id": "B",
+        "text": "To show each part separated along an axis, in the relative position and order in which the parts are assembled"
+      },
+      {
+        "id": "D",
+        "text": "To show dimensions that cannot fit on the orthographic views"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "An exploded view pulls the parts of an assembly apart along a common axis while keeping their relative positions, so the assembly sequence and the relationship of each part can be understood.",
+      "whyOthersAreWrong": {
+        "A": "Internal detail of a sealed unit is shown with a section view, not an exploded view.",
+        "C": "Fitting the sheet is a function of drawing scale, not of an exploded view.",
+        "D": "Dimensions belong on the orthographic and detail views; the exploded view shows assembly relationship."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "5.0",
+    "tcSectionTitle": "Drawings & Structural Diagrams",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Drawings & Structural Diagrams",
+    "topicPath": [
+      {
+        "code": "5.0",
+        "title": "Drawings & Structural Diagrams"
+      },
+      {
+        "code": "5.1",
+        "title": "Drawings & Structural Diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "5.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing revisions; working to current approved data"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C02"
+    ],
+    "id": "ST-050-010",
+    "stem": "A technician is about to work from a structural repair scheme drawing and notices the revision letter on the copy in the shop is older than the revision called out in the work order. What is the correct action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proceed — revision letters do not change repair dimensions"
+      },
+      {
+        "id": "B",
+        "text": "Proceed, but note the difference in the work record"
+      },
+      {
+        "id": "C",
+        "text": "Stop and obtain the current revision of the drawing before starting the repair"
+      },
+      {
+        "id": "D",
+        "text": "Use whichever revision gives the larger material allowance"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Work must be done to the current, approved revision of the drawing. A revision can change dimensions, materials, or the repair scheme itself, so the technician must get the revision specified before starting.",
+      "whyOthersAreWrong": {
+        "A": "Revisions frequently change dimensions or procedures; assuming they do not is unsafe.",
+        "B": "Noting the difference does not make work done to superseded data acceptable.",
+        "D": "Choosing a revision for convenience is not permitted; only the specified current revision governs the repair."
+      }
+    }
   }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: types of lines and line conventions",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-002",
-  "stem": "On an aircraft drawing, a medium-weight line made of short dashes represents:",
-  "options": [
-   {
-    "id": "C",
-    "text": "A hidden edge or outline"
-   },
-   {
-    "id": "A",
-    "text": "A center line"
-   },
-   {
-    "id": "B",
-    "text": "A visible edge or outline"
-   },
-   {
-    "id": "D",
-    "text": "A cutting plane"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Hidden lines are medium-weight dashed lines. They show edges and outlines of an object that are hidden behind other surfaces in that view.",
-   "whyOthersAreWrong": {
-    "A": "A center line is a thin line of alternating long and short dashes.",
-    "B": "Visible edges are shown with a continuous, solid object (visible) line.",
-    "D": "A cutting plane line is a heavy line of long dashes separated by two short dashes, with arrowheads showing the viewing direction."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: center lines and line conventions",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-003",
-  "stem": "A thin line made up of alternating long and short dashes passes through the middle of a drilled hole pattern on a drawing. This line is used to:",
-  "options": [
-   {
-    "id": "D",
-    "text": "Locate the center of the holes and of symmetrical features"
-   },
-   {
-    "id": "A",
-    "text": "Show where the part is cut for a section view"
-   },
-   {
-    "id": "B",
-    "text": "Indicate a surface that is not visible in this view"
-   },
-   {
-    "id": "C",
-    "text": "Break the view so the drawing fits the sheet"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "That is a center line. Center lines locate the centers of holes, circles, and symmetrical parts, and dimensions are often referenced from them.",
-   "whyOthersAreWrong": {
-    "A": "A cutting plane is shown by a heavy cutting-plane line with arrowheads, not by a thin long-short dash line.",
-    "B": "Hidden features are shown by medium dashed hidden lines.",
-    "C": "Break lines are used to shorten a view; they are thin ruled or freehand lines, not center lines."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: section views and cutting plane lines",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-004",
-  "stem": "A drawing view shows a heavy line with arrowheads at its ends, passing through a part, and the view next to it is labeled with the same letters as the arrowheads. The second view is:",
-  "options": [
-   {
-    "id": "B",
-    "text": "An exploded view of the assembly"
-   },
-   {
-    "id": "A",
-    "text": "A section view, showing the part as if cut along the cutting plane line"
-   },
-   {
-    "id": "C",
-    "text": "A detail view drawn to a larger scale"
-   },
-   {
-    "id": "D",
-    "text": "An auxiliary view of an inclined surface"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The heavy line is a cutting plane line; its arrowheads show the direction of sight, and the matching labeled view is the section view, which shows internal structure as if the material in front of the plane were removed.",
-   "whyOthersAreWrong": {
-    "B": "An exploded view separates parts along an axis to show assembly order; it is not produced by a cutting plane.",
-    "C": "A detail view enlarges a small area and is identified by its own scale note, not by cutting-plane letters.",
-    "D": "An auxiliary view projects an inclined surface true-size; it does not result from a cut."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: orthographic projection and multiview drawings",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-005",
-  "stem": "In a standard three-view orthographic drawing of a part, the three views normally shown are:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Isometric, front, and bottom"
-   },
-   {
-    "id": "C",
-    "text": "Exploded, section, and detail"
-   },
-   {
-    "id": "D",
-    "text": "Plan, elevation, and pictorial"
-   },
-   {
-    "id": "A",
-    "text": "Front, top, and side"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Orthographic projection describes a three-dimensional part with flat two-dimensional views, normally the front, top, and one side view, aligned with each other.",
-   "whyOthersAreWrong": {
-    "B": "An isometric view is a pictorial drawing, not one of the standard orthographic views.",
-    "C": "Exploded, section, and detail drawings are other drawing types, not the standard three orthographic views.",
-    "D": "A pictorial view is a single three-dimensional representation, not part of the three-view orthographic set."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing scale and reading dimensions",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-006",
-  "stem": "A structural drawing is marked 'SCALE: 1:2' (one-half size). A feature measures 30 mm on the paper. What is the actual size of the feature on the part?",
-  "options": [
-   {
-    "id": "A",
-    "text": "15 mm"
-   },
-   {
-    "id": "C",
-    "text": "60 mm"
-   },
-   {
-    "id": "B",
-    "text": "30 mm"
-   },
-   {
-    "id": "D",
-    "text": "Scale does not affect measurements taken from a drawing"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "At a scale of 1:2 the drawing is drawn at half the actual size, so the real feature is twice the paper measurement: 30 mm × 2 = 60 mm. In practice, dimensions given on the drawing — not scaled measurements — govern the work.",
-   "whyOthersAreWrong": {
-    "A": "15 mm would result from dividing by two; at half scale the part is larger than the drawing, not smaller.",
-    "B": "30 mm is the paper size only; at 1:2 it represents twice that on the part.",
-    "D": "Scale is exactly the ratio between the drawing size and the actual size."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing revisions and the revision block",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-007",
-  "stem": "When a change is made to an approved aircraft drawing, where is the change recorded on the drawing itself?",
-  "options": [
-   {
-    "id": "A",
-    "text": "In the bill of material only"
-   },
-   {
-    "id": "B",
-    "text": "In the revision block, with a revision letter or number, a description of the change, and the date"
-   },
-   {
-    "id": "C",
-    "text": "On the back of the sheet, in pencil"
-   },
-   {
-    "id": "D",
-    "text": "Changes are never shown; a completely new drawing number is always issued"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Drawing changes are documented in the revision block (usually in the upper right corner): each revision is identified by a letter or number, describes what changed, and is dated, so the user can confirm the drawing is current.",
-   "whyOthersAreWrong": {
-    "A": "The bill of material lists parts and materials; it is not the record of drawing changes.",
-    "C": "Revisions are formal, permanent entries on the face of the drawing, not informal pencil notes.",
-    "D": "Drawings are routinely revised under the same number with a new revision letter; a new number is not always required."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: dimensions and tolerances on drawings",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-008",
-  "stem": "A repair drawing dimensions a hole diameter as 6.35 mm ± 0.05 mm. A drilled hole measures 6.42 mm. What is the correct disposition?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Acceptable — the hole is within tolerance"
-   },
-   {
-    "id": "C",
-    "text": "Acceptable — tolerances apply only to length dimensions"
-   },
-   {
-    "id": "D",
-    "text": "Reject — any hole not exactly 6.35 mm is out of tolerance"
-   },
-   {
-    "id": "B",
-    "text": "Reject — the hole exceeds the maximum permitted size of 6.40 mm"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The tolerance gives an acceptable range of 6.30 mm to 6.40 mm. A hole of 6.42 mm is above the 6.40 mm maximum limit, so it is out of tolerance and must be rejected or dispositioned by approved data.",
-   "whyOthersAreWrong": {
-    "A": "6.42 mm is greater than the upper limit of 6.35 + 0.05 = 6.40 mm, so it is not within tolerance.",
-    "C": "Tolerances apply to any dimension they are attached to, including diameters.",
-    "D": "The tolerance band exists precisely so that sizes within ±0.05 mm of nominal are acceptable; exact nominal size is not required."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: assembly and exploded view drawings",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-009",
-  "stem": "What is the purpose of an exploded view on an assembly drawing?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To show the internal cross-section of a sealed unit"
-   },
-   {
-    "id": "C",
-    "text": "To show the part at a reduced scale so it fits the sheet"
-   },
-   {
-    "id": "B",
-    "text": "To show each part separated along an axis, in the relative position and order in which the parts are assembled"
-   },
-   {
-    "id": "D",
-    "text": "To show dimensions that cannot fit on the orthographic views"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "An exploded view pulls the parts of an assembly apart along a common axis while keeping their relative positions, so the assembly sequence and the relationship of each part can be understood.",
-   "whyOthersAreWrong": {
-    "A": "Internal detail of a sealed unit is shown with a section view, not an exploded view.",
-    "C": "Fitting the sheet is a function of drawing scale, not of an exploded view.",
-    "D": "Dimensions belong on the orthographic and detail views; the exploded view shows assembly relationship."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "5.0",
-  "tcSectionTitle": "Drawings & Structural Diagrams",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Drawings & Structural Diagrams",
-  "topicPath": [
-   {
-    "code": "5.0",
-    "title": "Drawings & Structural Diagrams"
-   },
-   {
-    "code": "5.1",
-    "title": "Drawings & Structural Diagrams"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "5.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: drawing revisions; working to current approved data",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C02"
-  ],
-  "id": "ST-050-010",
-  "stem": "A technician is about to work from a structural repair scheme drawing and notices the revision letter on the copy in the shop is older than the revision called out in the work order. What is the correct action?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Proceed — revision letters do not change repair dimensions"
-   },
-   {
-    "id": "B",
-    "text": "Proceed, but note the difference in the work record"
-   },
-   {
-    "id": "C",
-    "text": "Stop and obtain the current revision of the drawing before starting the repair"
-   },
-   {
-    "id": "D",
-    "text": "Use whichever revision gives the larger material allowance"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Work must be done to the current, approved revision of the drawing. A revision can change dimensions, materials, or the repair scheme itself, so the technician must get the revision specified before starting.",
-   "whyOthersAreWrong": {
-    "A": "Revisions frequently change dimensions or procedures; assuming they do not is unsafe.",
-    "B": "Noting the difference does not make work done to superseded data acceptable.",
-    "D": "Choosing a revision for convenience is not permitted; only the specified current revision governs the repair."
-   }
-  }
- }
 ]

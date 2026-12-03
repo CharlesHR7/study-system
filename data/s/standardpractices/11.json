@@ -1,652 +1,642 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "FAA-H-8083-31B, Airframe construction — fuselage structure: monocoque and semimonocoque",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-001",
-  "stem": "In a monocoque fuselage structure, what carries most of the structural loads?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The skin alone"
-   },
-   {
-    "id": "A",
-    "text": "The frames and formers alone"
-   },
-   {
-    "id": "C",
-    "text": "The longerons alone"
-   },
-   {
-    "id": "D",
-    "text": "The internal truss members"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "In monocoque construction the skin itself carries most of the loads. There is little internal framework, so the stressed skin is the main structure.",
-   "whyOthersAreWrong": {
-    "A": "Frames and formers give shape in semimonocoque construction; in a pure monocoque the skin carries the loads.",
-    "C": "Longerons are the main longitudinal members of semimonocoque construction, not of a pure monocoque.",
-    "D": "A truss is a different type of construction, made of members joined together; a monocoque does not depend on an internal truss."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "FAA-H-8083-31B, Airframe construction — fuselage structure: monocoque and semimonocoque"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-001",
+    "stem": "In a monocoque fuselage structure, what carries most of the structural loads?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The skin alone"
+      },
+      {
+        "id": "A",
+        "text": "The frames and formers alone"
+      },
+      {
+        "id": "C",
+        "text": "The longerons alone"
+      },
+      {
+        "id": "D",
+        "text": "The internal truss members"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "In monocoque construction the skin itself carries most of the loads. There is little internal framework, so the stressed skin is the main structure.",
+      "whyOthersAreWrong": {
+        "A": "Frames and formers give shape in semimonocoque construction; in a pure monocoque the skin carries the loads.",
+        "C": "Longerons are the main longitudinal members of semimonocoque construction, not of a pure monocoque.",
+        "D": "A truss is a different type of construction, made of members joined together; a monocoque does not depend on an internal truss."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "FAA-H-8083-31B, Airframe construction — fuselage structure: monocoque and semimonocoque"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-002",
+    "stem": "How does semimonocoque construction differ from monocoque construction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It uses no skin at all"
+      },
+      {
+        "id": "C",
+        "text": "The skin works together with frames, longerons and stringers to carry the loads"
+      },
+      {
+        "id": "B",
+        "text": "The skin is purely decorative and carries no load"
+      },
+      {
+        "id": "D",
+        "text": "It is built only from welded steel tubes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "In semimonocoque construction the skin shares the loads with the internal framework of frames, longerons and stringers. This is the construction used on most modern aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Semimonocoque structure has a metal skin; the skin is a working part of the structure.",
+        "B": "The skin in semimonocoque construction is stressed skin — it carries part of the load, it is not decorative.",
+        "D": "Welded steel tubes form a truss fuselage, a different construction type."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: structural members"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-003",
+    "stem": "According to AC 43.13-1B, longerons and stringers are designed to carry principally which type of load?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Side loads only"
+      },
+      {
+        "id": "A",
+        "text": "Axial loads"
+      },
+      {
+        "id": "C",
+        "text": "Torsion from the propeller only"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulic pressure loads"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 4-50 states that longerons and stringers are designed to carry principally axial loads, although they sometimes also carry side loads and bending moments, for example where they frame cutouts.",
+      "whyOthersAreWrong": {
+        "B": "Side loads and bending moments are the main work of frame and beam members, not longerons and stringers.",
+        "C": "Propeller torsion is an engine and mount load case, not the principal design load of longerons and stringers.",
+        "D": "Hydraulic pressure acts inside hydraulic lines and actuators; it is not a structural load carried by longerons and stringers."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "FAA-H-8083-31B, Airframe construction — fuselage and wing structure: longerons and stringers"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "ST-110-004",
+    "stem": "What is the main structural difference between a longeron and a stringer in a semimonocoque fuselage?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Longerons are the heavier main longitudinal members; stringers are lighter longitudinal members spaced between them"
+      },
+      {
+        "id": "A",
+        "text": "Longerons are transverse members and stringers are longitudinal"
+      },
+      {
+        "id": "B",
+        "text": "Stringers are heavier than longerons"
+      },
+      {
+        "id": "C",
+        "text": "Longerons run spanwise in the wing and stringers run chordwise"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Both run lengthwise in the fuselage, but longerons are the heavier, main longitudinal members, while the lighter stringers are spaced between them to support the skin and share axial load.",
+      "whyOthersAreWrong": {
+        "A": "Both longerons and stringers run longitudinally; the transverse members are frames and formers.",
+        "B": "It is the longeron that is the heavier member; stringers are the lighter ones.",
+        "C": "In the wing, the main spanwise members are spars, not longerons."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: truss members"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-005",
+    "stem": "A truss structure is built from members joined at their ends. How are truss members designed to be loaded?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With bending moments applied along their length"
+      },
+      {
+        "id": "C",
+        "text": "With side loads applied at mid-span"
+      },
+      {
+        "id": "B",
+        "text": "With axial tension and compression loads applied to their ends only"
+      },
+      {
+        "id": "D",
+        "text": "With complex three-dimensional stresses in the skin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 4-50 states that truss members are designed to carry axial (tension and compression) loads applied to their ends only.",
+      "whyOthersAreWrong": {
+        "A": "Members designed for bending along their length are beams or beam-columns, not simple truss members.",
+        "C": "Side loads at mid-span would bend a truss member; truss design assumes loads enter at the joints, at the ends.",
+        "D": "Complex, sometimes three-dimensional stresses are what elements such as skins, plates, shells, ribs and bulkheads are designed to resist, per paragraph 4-50."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "FAA-H-8083-31B, Airframe construction — wing structure: spars and ribs"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-006",
+    "stem": "In a wing, what is the function of the ribs?",
+    "options": [
+      {
+        "id": "B",
+        "text": "They are the main spanwise bending members of the wing"
+      },
+      {
+        "id": "C",
+        "text": "They separate the fuselage into pressure compartments"
+      },
+      {
+        "id": "A",
+        "text": "They give the wing its airfoil shape and transfer loads from the skin to the spars"
+      },
+      {
+        "id": "D",
+        "text": "They carry the landing gear loads into the fuselage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Ribs run chordwise, give the wing its airfoil shape, support the skin and transfer air loads from the skin into the spars, which are the main spanwise members.",
+      "whyOthersAreWrong": {
+        "B": "The main spanwise bending members are the spars, not the ribs.",
+        "C": "Separating the fuselage into compartments is the work of bulkheads, not wing ribs.",
+        "D": "Landing gear loads enter the structure through gear fittings and their supporting structure, not through wing ribs as their primary path."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: load path through a repair"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-007",
+    "stem": "A repair is made to a principal structural element. What must the repair do with the stresses in the structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block the stresses so they cannot pass through the repaired area"
+      },
+      {
+        "id": "B",
+        "text": "Transfer all stresses into the skin only, bypassing the repaired member"
+      },
+      {
+        "id": "D",
+        "text": "Make the repaired area as strong and stiff as possible, well above the original design"
+      },
+      {
+        "id": "C",
+        "text": "Allow the stresses to enter the repair, sustain them, and return them into the structure, with the repair equal to the original structure but not stronger or stiffer"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 4-50 states that any repair must allow all stresses to enter, sustain them, and return them into the structure. The repair must be equal to the original structure, but not stronger or stiffer, because excess stiffness causes stress concentrations.",
+      "whyOthersAreWrong": {
+        "A": "Blocking the load path would overload the structure around the repair; stresses must pass through it and back into the structure.",
+        "B": "Bypassing the member changes the designed load path and overloads other elements.",
+        "D": "A repair that is too strong or too stiff creates stress risers and can cause cracks in other locations, per paragraph 4-50."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: station numbering: fuselage stations, butt lines and water lines"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C02",
+      "C09",
+      "A01"
+    ],
+    "id": "ST-110-008",
+    "stem": "On a structural drawing, a fuselage station number tells the technician what?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The height of a point above the ground when the aircraft is on jacks"
+      },
+      {
+        "id": "C",
+        "text": "The distance of a point to the left or right of the aircraft centreline only"
+      },
+      {
+        "id": "D",
+        "text": "The frame number counted from the tail, with no relation to a datum"
+      },
+      {
+        "id": "A",
+        "text": "The distance of a point from a fixed datum, measured along the fuselage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Fuselage stations are distances measured from a fixed datum (station zero, usually at or ahead of the nose) along the longitudinal axis, so any point in the fuselage can be located exactly.",
+      "whyOthersAreWrong": {
+        "B": "Height above a reference plane is given by water lines, not fuselage stations.",
+        "C": "Distance left or right of the centreline is given by butt lines, not fuselage stations.",
+        "D": "Stations are measurements from the datum, not a simple count of frames from the tail."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: structural elements and complex stresses"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-009",
+    "stem": "An inspector finds a cracked fuselage bulkhead at a station where the landing gear loads and fuselage bending loads combine. Why is this member treated as highly critical in classification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because bulkheads are always non-structural fairings in the fuselage"
+      },
+      {
+        "id": "B",
+        "text": "Because a bulkhead is a skin panel and can be patched like any other skin panel"
+      },
+      {
+        "id": "C",
+        "text": "Because bulkheads are decorative interior partitions only, with no load path"
+      },
+      {
+        "id": "D",
+        "text": "Because bulkheads are structural elements designed to resist complex stresses, and this one also concentrates major loads into the fuselage structure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 4-50 lists bulkheads among the structural elements designed to resist complex stresses. A bulkhead that also introduces concentrated loads into the structure is a critical load-path member, so its damage needs an approved structural repair, not a simple skin patch.",
+      "whyOthersAreWrong": {
+        "A": "Bulkheads are structural members, not fairings; paragraph 4-50 lists them with ribs, skins and ring frames as load-carrying elements.",
+        "B": "A bulkhead is a transverse structural member, not a skin panel; treating it as skin would ignore the loads it carries.",
+        "C": "Interior partitions can be non-structural, but a fuselage bulkhead is part of the airframe structure and carries load."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "11.0",
+    "tcSectionTitle": "Basic Structural Concepts",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Basic Structural Concepts",
+    "topicPath": [
+      {
+        "code": "11.0",
+        "title": "Basic Structural Concepts"
+      },
+      {
+        "code": "11.1",
+        "title": "Basic Structural Concepts"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "11.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-52 — Aluminum Alloy Structures: stressed-skin repairs"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "ST-110-010",
+    "stem": "Extensive damage is found in the stressed skin of a monocoque-type aluminum alloy structure. What is the correct source of repair instructions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any general sheet metal textbook the technician prefers"
+      },
+      {
+        "id": "B",
+        "text": "FAA-approved manufacturer's instructions or another FAA-approved source"
+      },
+      {
+        "id": "C",
+        "text": "The same repair used on a fabric-covered aircraft"
+      },
+      {
+        "id": "D",
+        "text": "No instructions are needed if the same thickness of material is used"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 4-52 states that extensive repairs to damaged stressed skin on monocoque-type aluminum alloy structures must be made in accordance with FAA-approved manufacturer's instructions or another FAA-approved source.",
+      "whyOthersAreWrong": {
+        "A": "General textbooks may explain principles, but paragraph 4-51/4-52 require approved data for repairs to major structural members and stressed skin.",
+        "C": "Fabric repair methods do not apply to stressed metal skin, which is primary structure.",
+        "D": "Using the same thickness alone is not enough; the repair must follow approved data so strength, rigidity and the load path are restored."
+      }
+    }
   }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "FAA-H-8083-31B, Airframe construction — fuselage structure: monocoque and semimonocoque",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-002",
-  "stem": "How does semimonocoque construction differ from monocoque construction?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It uses no skin at all"
-   },
-   {
-    "id": "C",
-    "text": "The skin works together with frames, longerons and stringers to carry the loads"
-   },
-   {
-    "id": "B",
-    "text": "The skin is purely decorative and carries no load"
-   },
-   {
-    "id": "D",
-    "text": "It is built only from welded steel tubes"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "In semimonocoque construction the skin shares the loads with the internal framework of frames, longerons and stringers. This is the construction used on most modern aircraft.",
-   "whyOthersAreWrong": {
-    "A": "Semimonocoque structure has a metal skin; the skin is a working part of the structure.",
-    "B": "The skin in semimonocoque construction is stressed skin — it carries part of the load, it is not decorative.",
-    "D": "Welded steel tubes form a truss fuselage, a different construction type."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: structural members",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-003",
-  "stem": "According to AC 43.13-1B, longerons and stringers are designed to carry principally which type of load?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Side loads only"
-   },
-   {
-    "id": "A",
-    "text": "Axial loads"
-   },
-   {
-    "id": "C",
-    "text": "Torsion from the propeller only"
-   },
-   {
-    "id": "D",
-    "text": "Hydraulic pressure loads"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 4-50 states that longerons and stringers are designed to carry principally axial loads, although they sometimes also carry side loads and bending moments, for example where they frame cutouts.",
-   "whyOthersAreWrong": {
-    "B": "Side loads and bending moments are the main work of frame and beam members, not longerons and stringers.",
-    "C": "Propeller torsion is an engine and mount load case, not the principal design load of longerons and stringers.",
-    "D": "Hydraulic pressure acts inside hydraulic lines and actuators; it is not a structural load carried by longerons and stringers."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "FAA-H-8083-31B, Airframe construction — fuselage and wing structure: longerons and stringers",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01"
-  ],
-  "id": "ST-110-004",
-  "stem": "What is the main structural difference between a longeron and a stringer in a semimonocoque fuselage?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Longerons are the heavier main longitudinal members; stringers are lighter longitudinal members spaced between them"
-   },
-   {
-    "id": "A",
-    "text": "Longerons are transverse members and stringers are longitudinal"
-   },
-   {
-    "id": "B",
-    "text": "Stringers are heavier than longerons"
-   },
-   {
-    "id": "C",
-    "text": "Longerons run spanwise in the wing and stringers run chordwise"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Both run lengthwise in the fuselage, but longerons are the heavier, main longitudinal members, while the lighter stringers are spaced between them to support the skin and share axial load.",
-   "whyOthersAreWrong": {
-    "A": "Both longerons and stringers run longitudinally; the transverse members are frames and formers.",
-    "B": "It is the longeron that is the heavier member; stringers are the lighter ones.",
-    "C": "In the wing, the main spanwise members are spars, not longerons."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: truss members",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-005",
-  "stem": "A truss structure is built from members joined at their ends. How are truss members designed to be loaded?",
-  "options": [
-   {
-    "id": "A",
-    "text": "With bending moments applied along their length"
-   },
-   {
-    "id": "C",
-    "text": "With side loads applied at mid-span"
-   },
-   {
-    "id": "B",
-    "text": "With axial tension and compression loads applied to their ends only"
-   },
-   {
-    "id": "D",
-    "text": "With complex three-dimensional stresses in the skin"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 4-50 states that truss members are designed to carry axial (tension and compression) loads applied to their ends only.",
-   "whyOthersAreWrong": {
-    "A": "Members designed for bending along their length are beams or beam-columns, not simple truss members.",
-    "C": "Side loads at mid-span would bend a truss member; truss design assumes loads enter at the joints, at the ends.",
-    "D": "Complex, sometimes three-dimensional stresses are what elements such as skins, plates, shells, ribs and bulkheads are designed to resist, per paragraph 4-50."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "FAA-H-8083-31B, Airframe construction — wing structure: spars and ribs",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-006",
-  "stem": "In a wing, what is the function of the ribs?",
-  "options": [
-   {
-    "id": "B",
-    "text": "They are the main spanwise bending members of the wing"
-   },
-   {
-    "id": "C",
-    "text": "They separate the fuselage into pressure compartments"
-   },
-   {
-    "id": "A",
-    "text": "They give the wing its airfoil shape and transfer loads from the skin to the spars"
-   },
-   {
-    "id": "D",
-    "text": "They carry the landing gear loads into the fuselage"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Ribs run chordwise, give the wing its airfoil shape, support the skin and transfer air loads from the skin into the spars, which are the main spanwise members.",
-   "whyOthersAreWrong": {
-    "B": "The main spanwise bending members are the spars, not the ribs.",
-    "C": "Separating the fuselage into compartments is the work of bulkheads, not wing ribs.",
-    "D": "Landing gear loads enter the structure through gear fittings and their supporting structure, not through wing ribs as their primary path."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: load path through a repair",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-007",
-  "stem": "A repair is made to a principal structural element. What must the repair do with the stresses in the structure?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Block the stresses so they cannot pass through the repaired area"
-   },
-   {
-    "id": "B",
-    "text": "Transfer all stresses into the skin only, bypassing the repaired member"
-   },
-   {
-    "id": "D",
-    "text": "Make the repaired area as strong and stiff as possible, well above the original design"
-   },
-   {
-    "id": "C",
-    "text": "Allow the stresses to enter the repair, sustain them, and return them into the structure, with the repair equal to the original structure but not stronger or stiffer"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 4-50 states that any repair must allow all stresses to enter, sustain them, and return them into the structure. The repair must be equal to the original structure, but not stronger or stiffer, because excess stiffness causes stress concentrations.",
-   "whyOthersAreWrong": {
-    "A": "Blocking the load path would overload the structure around the repair; stresses must pass through it and back into the structure.",
-    "B": "Bypassing the member changes the designed load path and overloads other elements.",
-    "D": "A repair that is too strong or too stiff creates stress risers and can cause cracks in other locations, per paragraph 4-50."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "FAA-H-8083-30B, Chapter 4 — Aircraft Drawings: station numbering: fuselage stations, butt lines and water lines",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C02",
-   "C09",
-   "A01"
-  ],
-  "id": "ST-110-008",
-  "stem": "On a structural drawing, a fuselage station number tells the technician what?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The height of a point above the ground when the aircraft is on jacks"
-   },
-   {
-    "id": "C",
-    "text": "The distance of a point to the left or right of the aircraft centreline only"
-   },
-   {
-    "id": "D",
-    "text": "The frame number counted from the tail, with no relation to a datum"
-   },
-   {
-    "id": "A",
-    "text": "The distance of a point from a fixed datum, measured along the fuselage"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Fuselage stations are distances measured from a fixed datum (station zero, usually at or ahead of the nose) along the longitudinal axis, so any point in the fuselage can be located exactly.",
-   "whyOthersAreWrong": {
-    "B": "Height above a reference plane is given by water lines, not fuselage stations.",
-    "C": "Distance left or right of the centreline is given by butt lines, not fuselage stations.",
-    "D": "Stations are measurements from the datum, not a simple count of frames from the tail."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-50 — Metal Repair Procedures: structural elements and complex stresses",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-009",
-  "stem": "An inspector finds a cracked fuselage bulkhead at a station where the landing gear loads and fuselage bending loads combine. Why is this member treated as highly critical in classification?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because bulkheads are always non-structural fairings in the fuselage"
-   },
-   {
-    "id": "B",
-    "text": "Because a bulkhead is a skin panel and can be patched like any other skin panel"
-   },
-   {
-    "id": "C",
-    "text": "Because bulkheads are decorative interior partitions only, with no load path"
-   },
-   {
-    "id": "D",
-    "text": "Because bulkheads are structural elements designed to resist complex stresses, and this one also concentrates major loads into the fuselage structure"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 4-50 lists bulkheads among the structural elements designed to resist complex stresses. A bulkhead that also introduces concentrated loads into the structure is a critical load-path member, so its damage needs an approved structural repair, not a simple skin patch.",
-   "whyOthersAreWrong": {
-    "A": "Bulkheads are structural members, not fairings; paragraph 4-50 lists them with ribs, skins and ring frames as load-carrying elements.",
-    "B": "A bulkhead is a transverse structural member, not a skin panel; treating it as skin would ignore the loads it carries.",
-    "C": "Interior partitions can be non-structural, but a fuselage bulkhead is part of the airframe structure and carries load."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "11.0",
-  "tcSectionTitle": "Basic Structural Concepts",
-  "tcTopicCode": "11.1",
-  "tcTopicTitle": "Basic Structural Concepts",
-  "topicPath": [
-   {
-    "code": "11.0",
-    "title": "Basic Structural Concepts"
-   },
-   {
-    "code": "11.1",
-    "title": "Basic Structural Concepts"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "11.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-52 — Aluminum Alloy Structures: stressed-skin repairs",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A01",
-   "D-TC03"
-  ],
-  "id": "ST-110-010",
-  "stem": "Extensive damage is found in the stressed skin of a monocoque-type aluminum alloy structure. What is the correct source of repair instructions?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Any general sheet metal textbook the technician prefers"
-   },
-   {
-    "id": "B",
-    "text": "FAA-approved manufacturer's instructions or another FAA-approved source"
-   },
-   {
-    "id": "C",
-    "text": "The same repair used on a fabric-covered aircraft"
-   },
-   {
-    "id": "D",
-    "text": "No instructions are needed if the same thickness of material is used"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 4-52 states that extensive repairs to damaged stressed skin on monocoque-type aluminum alloy structures must be made in accordance with FAA-approved manufacturer's instructions or another FAA-approved source.",
-   "whyOthersAreWrong": {
-    "A": "General textbooks may explain principles, but paragraph 4-51/4-52 require approved data for repairs to major structural members and stressed skin.",
-    "C": "Fabric repair methods do not apply to stressed metal skin, which is primary structure.",
-    "D": "Using the same thickness alone is not enough; the repair must follow approved data so strength, rigidity and the load path are restored."
-   }
-  }
- }
 ]

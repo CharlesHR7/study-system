@@ -1,649 +1,639 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: the Structural Repair Manual: allowable damage and repair chapters",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A01",
-   "C12",
-   "D-TC03"
-  ],
-  "id": "ST-120-001",
-  "stem": "When you open the manufacturer's Structural Repair Manual (SRM) for a damaged area, where do you look first to decide whether the damage can be left as-is or blended out?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The allowable damage chapter for that structure"
-   },
-   {
-    "id": "B",
-    "text": "The repair chapter for a different aircraft model"
-   },
-   {
-    "id": "C",
-    "text": "The illustrated parts catalogue"
-   },
-   {
-    "id": "D",
-    "text": "The flight manual limitations section"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The SRM separates allowable damage limits from repair procedures. The allowable damage chapter for the specific structure tells you whether the damage is within limits, needs a repair, or the part must be replaced.",
-   "whyOthersAreWrong": {
-    "B": "Repair data must be for the exact aircraft and structure; another model's SRM does not apply.",
-    "C": "The parts catalogue identifies parts; it does not give damage limits or repair instructions.",
-    "D": "Flight manual limitations govern operation of the aircraft, not structural damage limits."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: the Structural Repair Manual: allowable damage and repair chapters"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "C12",
+      "D-TC03"
+    ],
+    "id": "ST-120-001",
+    "stem": "When you open the manufacturer's Structural Repair Manual (SRM) for a damaged area, where do you look first to decide whether the damage can be left as-is or blended out?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The allowable damage chapter for that structure"
+      },
+      {
+        "id": "B",
+        "text": "The repair chapter for a different aircraft model"
+      },
+      {
+        "id": "C",
+        "text": "The illustrated parts catalogue"
+      },
+      {
+        "id": "D",
+        "text": "The flight manual limitations section"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The SRM separates allowable damage limits from repair procedures. The allowable damage chapter for the specific structure tells you whether the damage is within limits, needs a repair, or the part must be replaced.",
+      "whyOthersAreWrong": {
+        "B": "Repair data must be for the exact aircraft and structure; another model's SRM does not apply.",
+        "C": "The parts catalogue identifies parts; it does not give damage limits or repair instructions.",
+        "D": "Flight manual limitations govern operation of the aircraft, not structural damage limits."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Paragraph 5-18 — Visual Inspection Procedures (confirming suspected cracks)"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-120-002",
+    "stem": "During a visual inspection you find a surface indication that you suspect is a crack, but you cannot be certain. According to AC 43.13-1B, what should you use first to confirm the existence of the suspected crack?",
+    "options": [
+      {
+        "id": "C",
+        "text": "A 10-power magnifying glass"
+      },
+      {
+        "id": "A",
+        "text": "A micrometer, to measure the depth of the crack"
+      },
+      {
+        "id": "B",
+        "text": "A borescope, to look at the crack from inside the structure"
+      },
+      {
+        "id": "D",
+        "text": "A coin tap test over the suspected area"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Paragraph 5-18 directs the inspector to use a 10-power magnifying glass to confirm the existence of a suspected crack. If the magnifier is not adequate, other NDI techniques such as penetrant, magnetic particle, or eddy current are then used to verify the crack.",
+      "whyOthersAreWrong": {
+        "A": "A micrometer measures dimensions of parts; it is not the tool the AC prescribes to confirm a suspected surface crack, and an unopened surface crack has no depth that can be measured this way.",
+        "B": "A borescope is used to inspect internal or otherwise inaccessible areas. A suspected surface crack is confirmed first with magnification, not with a borescope.",
+        "D": "Tap testing detects delamination and disbonds in bonded or composite structure. It does not confirm whether a surface indication is a crack."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: precleaning"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-120-003",
+    "stem": "Before inspecting an area visually, you preclean it. What must you NOT do during precleaning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove loose contaminants from the surface"
+      },
+      {
+        "id": "B",
+        "text": "Remove the protective finish from the part or area prior to inspection"
+      },
+      {
+        "id": "C",
+        "text": "Check for foreign objects in the area"
+      },
+      {
+        "id": "D",
+        "text": "Provide adequate lighting for the area"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 5-18 states: clean the area and remove contaminants that might hide indications, but do not remove the protective finish prior to inspection. Finish removal may be required later only if other NDI techniques are needed to verify an indication.",
+      "whyOthersAreWrong": {
+        "A": "Removing contaminants is exactly what precleaning is for; they can hinder discovery of surface indications.",
+        "C": "Checking for foreign objects is part of the preliminary inspection in paragraph 5-18.",
+        "D": "Adequate lighting is required by paragraph 5-18 before the inspection itself."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: preliminary inspection"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-120-004",
+    "stem": "What is the first step of the visual inspection procedure described in AC 43.13-1B, paragraph 5-18?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat any corrosion found"
+      },
+      {
+        "id": "B",
+        "text": "Record all discrepancies on video"
+      },
+      {
+        "id": "D",
+        "text": "Perform a preliminary inspection of the overall general area"
+      },
+      {
+        "id": "C",
+        "text": "Direct the flashlight beam at the inspection surface"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Paragraph 5-18 begins with a preliminary inspection of the overall general area — for cleanliness, foreign objects, deformed or missing fasteners and security of parts — before the detailed look at a selected part or area.",
+      "whyOthersAreWrong": {
+        "A": "Corrosion treatment comes after the visual inspection of the selected part or area is complete, per paragraph 5-18.",
+        "B": "Recordkeeping is the last step of the procedure, not the first.",
+        "C": "Flashlight technique is used during the inspection step, after the preliminary inspection, lighting and precleaning."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: searching for surface cracks"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-120-005",
+    "stem": "While searching for a surface crack with a flashlight, how should the light beam be directed?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Straight down at 90 degrees, looking directly into the reflected beam"
+      },
+      {
+        "id": "C",
+        "text": "From behind the inspector's back so no light reaches the surface directly"
+      },
+      {
+        "id": "D",
+        "text": "Parallel to the surface at 0 degrees, shining into the inspector's eyes"
+      },
+      {
+        "id": "A",
+        "text": "At a 5 to 45 degree angle to the inspection surface, towards the face, keeping the eyes above the reflected beam"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "AC 43.13-1B, paragraph 5-18 directs the beam at a 5 to 45 degree angle to the surface, towards the face, and warns not to let the reflected beam shine directly into the eyes; keep the eyes above the reflected beam. A suspected crack is confirmed with a 10-power magnifying glass or another NDI method.",
+      "whyOthersAreWrong": {
+        "B": "A beam at 90 degrees reflects straight back into the eyes and hides fine cracks instead of revealing them.",
+        "C": "The surface must be lit directly at a low angle so the crack shadows and shows; indirect light from behind does not do this.",
+        "D": "Shining light into the eyes destroys the inspector's vision for the task and is the opposite of the procedure in paragraph 5-18."
+      }
+    },
+    "sheetIds": [
+      "C07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: major and minor repair classification and approved data"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "C12",
+      "D-TC03"
+    ],
+    "id": "ST-120-006",
+    "stem": "A structural repair will change the load path of a primary structure and is not described in the SRM. How is this kind of repair classified and handled?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a minor repair the technician can design and sign off alone"
+      },
+      {
+        "id": "C",
+        "text": "As preventive maintenance, with no record entry needed"
+      },
+      {
+        "id": "D",
+        "text": "As an allowable damage item, with no repair needed"
+      },
+      {
+        "id": "B",
+        "text": "As a major repair, requiring approved data and the required documentation and approval process"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "A repair to primary structure that is not covered by the SRM's approved data is a major repair: it must be done to approved data, documented, and processed through the required approval route. Minor repairs are those done with accepted data that do not appreciably affect airworthiness in the ways that define a major repair.",
+      "whyOthersAreWrong": {
+        "A": "Designing a new repair for primary structure is beyond a minor repair; it needs approved data, not the technician's own design alone.",
+        "C": "Structural repair is not preventive maintenance, and every repair must be recorded.",
+        "D": "Allowable damage is damage within SRM limits that can remain without a repair; damage needing a new structural repair is not in that category."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: recordkeeping"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-120-007",
+    "stem": "During a visual inspection you find a discontinuity. What does AC 43.13-1B require for recordkeeping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing, provided the part will be inspected again at the next scheduled check and the finding is minor"
+      },
+      {
+        "id": "C",
+        "text": "Document all discrepancies by written report, photograph and/or video recording, recording the size, shape and location of the discontinuity and any rework or disposition"
+      },
+      {
+        "id": "B",
+        "text": "Only a verbal report to the next shift, so the finding is passed on by word of mouth"
+      },
+      {
+        "id": "D",
+        "text": "Record only the discrepancies that caused the aircraft to be grounded"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Paragraph 5-18, recordkeeping, requires documenting all discrepancies, and states the full value of visual inspection is realized only if records are kept — including the size, shape and location of the discontinuity, plus rework performed or disposition.",
+      "whyOthersAreWrong": {
+        "A": "An unrecorded finding is lost information; the next inspection cannot trend or follow up what was never written down.",
+        "B": "A verbal report is not a record; the AC requires written documentation, photograph and/or video.",
+        "D": "All discrepancies must be documented, not only grounding items; small recorded findings are how repeat and growing damage is detected."
+      }
+    },
+    "sheetIds": [
+      "C07",
+      "C12"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: personal comfort, noise and access"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-120-008",
+    "stem": "Which set of factors does AC 43.13-1B identify as affecting the reliability of a visual inspection?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Only the brand of flashlight used"
+      },
+      {
+        "id": "A",
+        "text": "The inspector's personal comfort, noise levels, and ease of access to the inspection area"
+      },
+      {
+        "id": "C",
+        "text": "The colour of the aircraft paint scheme"
+      },
+      {
+        "id": "D",
+        "text": "The time of day the aircraft arrived at the gate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Paragraph 5-18 lists personal comfort (temperature, wind, rain), noise (which reduces concentration and increases errors) and inspection area access (primary and secondary access) as factors in visual inspection reliability — classic human factors in structural inspection.",
+      "whyOthersAreWrong": {
+        "B": "Lighting quality matters, but the AC's reliability factors are the human and access conditions, not a flashlight brand.",
+        "C": "Paint colour is not listed as a reliability factor in paragraph 5-18.",
+        "D": "Arrival time is a scheduling matter, not one of the inspection reliability factors in the AC."
+      }
+    },
+    "sheetIds": [
+      "C07",
+      "C14"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-50 — Corrosion Prevention and Control Plan"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C06"
+    ],
+    "id": "ST-120-009",
+    "stem": "A corrosion control program is being set up for a fleet. Which combination does AC 43.13-1B, paragraph 6-50 require as part of that comprehensive plan?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Adequately trained personnel, inspection for corrosion on a scheduled basis, prompt treatment after detection, and accurate record-keeping with reporting of material or design deficiencies to the manufacturer and the FAA"
+      },
+      {
+        "id": "A",
+        "text": "Inspection only when corrosion becomes visible from outside the aircraft, and no records or reporting of any kind"
+      },
+      {
+        "id": "C",
+        "text": "Washing the aircraft once a year and replacing corroded parts only at overhaul, with no other program elements"
+      },
+      {
+        "id": "D",
+        "text": "Applying corrosion preventive compound everywhere on a calendar basis, with no scheduled inspection program"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Paragraph 6-50 lists the elements of a comprehensive corrosion prevention and control plan, including adequately trained personnel, scheduled inspection, prompt treatment after detection, and accurate record-keeping and reporting of deficiencies to the manufacturer and the FAA.",
+      "whyOthersAreWrong": {
+        "A": "Waiting for externally visible corrosion defeats the program; inspection is on a scheduled basis and records are a required element.",
+        "C": "Cleaning is only one element; the plan also requires scheduled inspection, prompt treatment and record-keeping throughout operation, not only at overhaul.",
+        "D": "Preventive compounds support the plan, but without scheduled inspection there is no detection, and the AC requires both."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "12.0",
+    "tcSectionTitle": "Maintenance Procedures",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Maintenance Procedures",
+    "topicPath": [
+      {
+        "code": "12.0",
+        "title": "Maintenance Procedures"
+      },
+      {
+        "code": "12.1",
+        "title": "Maintenance Procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "12.0",
+        "locator": "AC 43.13-1B, Chapter 6, Section 5, Paragraph 6-63 — Visual Corrosion Inspection Guide: precedence"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C06",
+      "C12"
+    ],
+    "id": "ST-120-010",
+    "stem": "An operator's corrosion inspection task conflicts with the general visual corrosion inspection guide in AC 43.13-1B, Chapter 6, Section 5. Which instruction governs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The AC guide, because advisory circulars always override the manufacturer"
+      },
+      {
+        "id": "B",
+        "text": "Whichever instruction the inspector personally prefers"
+      },
+      {
+        "id": "D",
+        "text": "The manufacturer's recommended corrosion inspection program, which takes precedence over the AC guideline"
+      },
+      {
+        "id": "C",
+        "text": "The older of the two documents"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Paragraph 6-63 states the AC guide is for use where the manufacturer has not provided a recommended program, and that the manufacturer's recommended corrosion inspection program will take precedence over the guideline.",
+      "whyOthersAreWrong": {
+        "A": "It is the opposite: paragraph 6-63 gives precedence to the manufacturer's program; the AC guide fills gaps only.",
+        "B": "Personal preference is never the rule; approved and recommended data govern maintenance.",
+        "C": "Age of a document does not decide precedence; the manufacturer's program for that aircraft governs."
+      }
+    }
   }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Paragraph 5-18 — Visual Inspection Procedures (confirming suspected cracks)",
-    "note": "Replacement written at consolidation: the original item duplicated ST-180-001 (same stem and fact). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-120-002",
-  "stem": "During a visual inspection you find a surface indication that you suspect is a crack, but you cannot be certain. According to AC 43.13-1B, what should you use first to confirm the existence of the suspected crack?",
-  "options": [
-   {
-    "id": "C",
-    "text": "A 10-power magnifying glass"
-   },
-   {
-    "id": "A",
-    "text": "A micrometer, to measure the depth of the crack"
-   },
-   {
-    "id": "B",
-    "text": "A borescope, to look at the crack from inside the structure"
-   },
-   {
-    "id": "D",
-    "text": "A coin tap test over the suspected area"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Paragraph 5-18 directs the inspector to use a 10-power magnifying glass to confirm the existence of a suspected crack. If the magnifier is not adequate, other NDI techniques such as penetrant, magnetic particle, or eddy current are then used to verify the crack.",
-   "whyOthersAreWrong": {
-    "A": "A micrometer measures dimensions of parts; it is not the tool the AC prescribes to confirm a suspected surface crack, and an unopened surface crack has no depth that can be measured this way.",
-    "B": "A borescope is used to inspect internal or otherwise inaccessible areas. A suspected surface crack is confirmed first with magnification, not with a borescope.",
-    "D": "Tap testing detects delamination and disbonds in bonded or composite structure. It does not confirm whether a surface indication is a crack."
-   }
-  },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: precleaning",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-120-003",
-  "stem": "Before inspecting an area visually, you preclean it. What must you NOT do during precleaning?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Remove loose contaminants from the surface"
-   },
-   {
-    "id": "B",
-    "text": "Remove the protective finish from the part or area prior to inspection"
-   },
-   {
-    "id": "C",
-    "text": "Check for foreign objects in the area"
-   },
-   {
-    "id": "D",
-    "text": "Provide adequate lighting for the area"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 5-18 states: clean the area and remove contaminants that might hide indications, but do not remove the protective finish prior to inspection. Finish removal may be required later only if other NDI techniques are needed to verify an indication.",
-   "whyOthersAreWrong": {
-    "A": "Removing contaminants is exactly what precleaning is for; they can hinder discovery of surface indications.",
-    "C": "Checking for foreign objects is part of the preliminary inspection in paragraph 5-18.",
-    "D": "Adequate lighting is required by paragraph 5-18 before the inspection itself."
-   }
-  },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: preliminary inspection",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-120-004",
-  "stem": "What is the first step of the visual inspection procedure described in AC 43.13-1B, paragraph 5-18?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Treat any corrosion found"
-   },
-   {
-    "id": "B",
-    "text": "Record all discrepancies on video"
-   },
-   {
-    "id": "D",
-    "text": "Perform a preliminary inspection of the overall general area"
-   },
-   {
-    "id": "C",
-    "text": "Direct the flashlight beam at the inspection surface"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Paragraph 5-18 begins with a preliminary inspection of the overall general area — for cleanliness, foreign objects, deformed or missing fasteners and security of parts — before the detailed look at a selected part or area.",
-   "whyOthersAreWrong": {
-    "A": "Corrosion treatment comes after the visual inspection of the selected part or area is complete, per paragraph 5-18.",
-    "B": "Recordkeeping is the last step of the procedure, not the first.",
-    "C": "Flashlight technique is used during the inspection step, after the preliminary inspection, lighting and precleaning."
-   }
-  },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: searching for surface cracks",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-120-005",
-  "stem": "While searching for a surface crack with a flashlight, how should the light beam be directed?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Straight down at 90 degrees, looking directly into the reflected beam"
-   },
-   {
-    "id": "C",
-    "text": "From behind the inspector's back so no light reaches the surface directly"
-   },
-   {
-    "id": "D",
-    "text": "Parallel to the surface at 0 degrees, shining into the inspector's eyes"
-   },
-   {
-    "id": "A",
-    "text": "At a 5 to 45 degree angle to the inspection surface, towards the face, keeping the eyes above the reflected beam"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "AC 43.13-1B, paragraph 5-18 directs the beam at a 5 to 45 degree angle to the surface, towards the face, and warns not to let the reflected beam shine directly into the eyes; keep the eyes above the reflected beam. A suspected crack is confirmed with a 10-power magnifying glass or another NDI method.",
-   "whyOthersAreWrong": {
-    "B": "A beam at 90 degrees reflects straight back into the eyes and hides fine cracks instead of revealing them.",
-    "C": "The surface must be lit directly at a low angle so the crack shadows and shows; indirect light from behind does not do this.",
-    "D": "Shining light into the eyes destroys the inspector's vision for the task and is the opposite of the procedure in paragraph 5-18."
-   }
-  },
-  "sheetIds": [
-   "C07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: major and minor repair classification and approved data",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A01",
-   "C12",
-   "D-TC03"
-  ],
-  "id": "ST-120-006",
-  "stem": "A structural repair will change the load path of a primary structure and is not described in the SRM. How is this kind of repair classified and handled?",
-  "options": [
-   {
-    "id": "A",
-    "text": "As a minor repair the technician can design and sign off alone"
-   },
-   {
-    "id": "C",
-    "text": "As preventive maintenance, with no record entry needed"
-   },
-   {
-    "id": "D",
-    "text": "As an allowable damage item, with no repair needed"
-   },
-   {
-    "id": "B",
-    "text": "As a major repair, requiring approved data and the required documentation and approval process"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "A repair to primary structure that is not covered by the SRM's approved data is a major repair: it must be done to approved data, documented, and processed through the required approval route. Minor repairs are those done with accepted data that do not appreciably affect airworthiness in the ways that define a major repair.",
-   "whyOthersAreWrong": {
-    "A": "Designing a new repair for primary structure is beyond a minor repair; it needs approved data, not the technician's own design alone.",
-    "C": "Structural repair is not preventive maintenance, and every repair must be recorded.",
-    "D": "Allowable damage is damage within SRM limits that can remain without a repair; damage needing a new structural repair is not in that category."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: recordkeeping",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-120-007",
-  "stem": "During a visual inspection you find a discontinuity. What does AC 43.13-1B require for recordkeeping?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Nothing, provided the part will be inspected again at the next scheduled check and the finding is minor"
-   },
-   {
-    "id": "C",
-    "text": "Document all discrepancies by written report, photograph and/or video recording, recording the size, shape and location of the discontinuity and any rework or disposition"
-   },
-   {
-    "id": "B",
-    "text": "Only a verbal report to the next shift, so the finding is passed on by word of mouth"
-   },
-   {
-    "id": "D",
-    "text": "Record only the discrepancies that caused the aircraft to be grounded"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Paragraph 5-18, recordkeeping, requires documenting all discrepancies, and states the full value of visual inspection is realized only if records are kept — including the size, shape and location of the discontinuity, plus rework performed or disposition.",
-   "whyOthersAreWrong": {
-    "A": "An unrecorded finding is lost information; the next inspection cannot trend or follow up what was never written down.",
-    "B": "A verbal report is not a record; the AC requires written documentation, photograph and/or video.",
-    "D": "All discrepancies must be documented, not only grounding items; small recorded findings are how repeat and growing damage is detected."
-   }
-  },
-  "sheetIds": [
-   "C07",
-   "C12"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 5, Section 2, Paragraph 5-18 — Visual Inspection Procedures: personal comfort, noise and access",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-120-008",
-  "stem": "Which set of factors does AC 43.13-1B identify as affecting the reliability of a visual inspection?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Only the brand of flashlight used"
-   },
-   {
-    "id": "A",
-    "text": "The inspector's personal comfort, noise levels, and ease of access to the inspection area"
-   },
-   {
-    "id": "C",
-    "text": "The colour of the aircraft paint scheme"
-   },
-   {
-    "id": "D",
-    "text": "The time of day the aircraft arrived at the gate"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Paragraph 5-18 lists personal comfort (temperature, wind, rain), noise (which reduces concentration and increases errors) and inspection area access (primary and secondary access) as factors in visual inspection reliability — classic human factors in structural inspection.",
-   "whyOthersAreWrong": {
-    "B": "Lighting quality matters, but the AC's reliability factors are the human and access conditions, not a flashlight brand.",
-    "C": "Paint colour is not listed as a reliability factor in paragraph 5-18.",
-    "D": "Arrival time is a scheduling matter, not one of the inspection reliability factors in the AC."
-   }
-  },
-  "sheetIds": [
-   "C07",
-   "C14"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-50 — Corrosion Prevention and Control Plan",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C06"
-  ],
-  "id": "ST-120-009",
-  "stem": "A corrosion control program is being set up for a fleet. Which combination does AC 43.13-1B, paragraph 6-50 require as part of that comprehensive plan?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Adequately trained personnel, inspection for corrosion on a scheduled basis, prompt treatment after detection, and accurate record-keeping with reporting of material or design deficiencies to the manufacturer and the FAA"
-   },
-   {
-    "id": "A",
-    "text": "Inspection only when corrosion becomes visible from outside the aircraft, and no records or reporting of any kind"
-   },
-   {
-    "id": "C",
-    "text": "Washing the aircraft once a year and replacing corroded parts only at overhaul, with no other program elements"
-   },
-   {
-    "id": "D",
-    "text": "Applying corrosion preventive compound everywhere on a calendar basis, with no scheduled inspection program"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Paragraph 6-50 lists the elements of a comprehensive corrosion prevention and control plan, including adequately trained personnel, scheduled inspection, prompt treatment after detection, and accurate record-keeping and reporting of deficiencies to the manufacturer and the FAA.",
-   "whyOthersAreWrong": {
-    "A": "Waiting for externally visible corrosion defeats the program; inspection is on a scheduled basis and records are a required element.",
-    "C": "Cleaning is only one element; the plan also requires scheduled inspection, prompt treatment and record-keeping throughout operation, not only at overhaul.",
-    "D": "Preventive compounds support the plan, but without scheduled inspection there is no detection, and the AC requires both."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "12.0",
-  "tcSectionTitle": "Maintenance Procedures",
-  "tcTopicCode": "12.1",
-  "tcTopicTitle": "Maintenance Procedures",
-  "topicPath": [
-   {
-    "code": "12.0",
-    "title": "Maintenance Procedures"
-   },
-   {
-    "code": "12.1",
-    "title": "Maintenance Procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "12.0",
-    "locator": "AC 43.13-1B, Chapter 6, Section 5, Paragraph 6-63 — Visual Corrosion Inspection Guide: precedence",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C06",
-   "C12"
-  ],
-  "id": "ST-120-010",
-  "stem": "An operator's corrosion inspection task conflicts with the general visual corrosion inspection guide in AC 43.13-1B, Chapter 6, Section 5. Which instruction governs?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The AC guide, because advisory circulars always override the manufacturer"
-   },
-   {
-    "id": "B",
-    "text": "Whichever instruction the inspector personally prefers"
-   },
-   {
-    "id": "D",
-    "text": "The manufacturer's recommended corrosion inspection program, which takes precedence over the AC guideline"
-   },
-   {
-    "id": "C",
-    "text": "The older of the two documents"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Paragraph 6-63 states the AC guide is for use where the manufacturer has not provided a recommended program, and that the manufacturer's recommended corrosion inspection program will take precedence over the guideline.",
-   "whyOthersAreWrong": {
-    "A": "It is the opposite: paragraph 6-63 gives precedence to the manufacturer's program; the AC guide fills gaps only.",
-    "B": "Personal preference is never the rule; approved and recommended data govern maintenance.",
-    "C": "Age of a document does not decide precedence; the manufacturer's program for that aircraft governs."
-   }
-  }
- }
 ]

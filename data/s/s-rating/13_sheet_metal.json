@@ -1,1159 +1,1141 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-2 — Identification of Steel Stock",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-001",
-  "stem": "In the SAE/AISI four-digit steel designation, what does the designation '1020' indicate?",
-  "options": [
-   {
-    "id": "A",
-    "text": "A nickel steel with about 3% nickel and 0.30% carbon"
-   },
-   {
-    "id": "C",
-    "text": "A chromium-molybdenum steel with 0.30% carbon"
-   },
-   {
-    "id": "D",
-    "text": "A carbon steel with 20% alloying element"
-   },
-   {
-    "id": "B",
-    "text": "A plain carbon steel with an average of 0.20% carbon"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The first digit 1 means carbon steel, and the last two digits give the mean carbon content, so 1020 is plain carbon steel averaging 0.20 percent carbon (0.18 to 0.23).",
-   "whyOthersAreWrong": {
-    "A": "That describes 2330, a nickel steel.",
-    "C": "That describes 4130, a chromium-molybdenum steel.",
-    "D": "The last two digits are carbon content in hundredths of a percent, not 20 percent alloy."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-2 — Identification of Steel Stock"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-001",
+    "stem": "In the SAE/AISI four-digit steel designation, what does the designation '1020' indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A nickel steel with about 3% nickel and 0.30% carbon"
+      },
+      {
+        "id": "C",
+        "text": "A chromium-molybdenum steel with 0.30% carbon"
+      },
+      {
+        "id": "D",
+        "text": "A carbon steel with 20% alloying element"
+      },
+      {
+        "id": "B",
+        "text": "A plain carbon steel with an average of 0.20% carbon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The first digit 1 means carbon steel, and the last two digits give the mean carbon content, so 1020 is plain carbon steel averaging 0.20 percent carbon (0.18 to 0.23).",
+      "whyOthersAreWrong": {
+        "A": "That describes 2330, a nickel steel.",
+        "C": "That describes 4130, a chromium-molybdenum steel.",
+        "D": "The last two digits are carbon content in hundredths of a percent, not 20 percent alloy."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
   },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-1c — Normalizing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-002",
-  "stem": "What is normalizing of steel?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Heating steel and quenching it rapidly in cold water"
-   },
-   {
-    "id": "B",
-    "text": "Cooling steel slowly inside the furnace after heating"
-   },
-   {
-    "id": "D",
-    "text": "Reheating steel below its critical range to increase hardness only"
-   },
-   {
-    "id": "C",
-    "text": "Heating steel to approximately 150 °F to 225 °F above its critical temperature range, then cooling it in still air"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Normalizing is heating about 150 to 225 degrees F above the critical range, holding until uniformly heated, then cooling in still air. It also removes stresses from machining, forging, bending and welding.",
-   "whyOthersAreWrong": {
-    "A": "Rapid water quenching is quenching, not normalizing, which uses still air.",
-    "B": "Cooling in the furnace is not the still-air cooling described for normalizing.",
-    "D": "Normalizing is classified as a form of annealing and removes stresses; it is not just a low reheating to increase hardness."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-1c — Normalizing"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-002",
+    "stem": "What is normalizing of steel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heating steel and quenching it rapidly in cold water"
+      },
+      {
+        "id": "B",
+        "text": "Cooling steel slowly inside the furnace after heating"
+      },
+      {
+        "id": "D",
+        "text": "Reheating steel below its critical range to increase hardness only"
+      },
+      {
+        "id": "C",
+        "text": "Heating steel to approximately 150 °F to 225 °F above its critical temperature range, then cooling it in still air"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Normalizing is heating about 150 to 225 degrees F above the critical range, holding until uniformly heated, then cooling in still air. It also removes stresses from machining, forging, bending and welding.",
+      "whyOthersAreWrong": {
+        "A": "Rapid water quenching is quenching, not normalizing, which uses still air.",
+        "B": "Cooling in the furnace is not the still-air cooling described for normalizing.",
+        "D": "Normalizing is classified as a form of annealing and removes stresses; it is not just a low reheating to increase hardness."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
   },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-4, Table 4-4 — Basic temper designations",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-003",
-  "stem": "In aluminum alloy temper designations, what does the -T6 temper mean?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Strain-hardened only, without supplementary thermal treatment"
-   },
-   {
-    "id": "A",
-    "text": "Solution heat-treated and artificially aged"
-   },
-   {
-    "id": "C",
-    "text": "Annealed, recrystallized — the softest temper of wrought products"
-   },
-   {
-    "id": "D",
-    "text": "Strain-hardened and then partially annealed to half-hard temper"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Table 4-4 defines -T6 as solution heat-treated and artificially aged, for heat-treatable alloys.",
-   "whyOthersAreWrong": {
-    "B": "That is the -H1 definition for non heat-treatable alloys.",
-    "C": "That is the -0 temper definition.",
-    "D": "That is the -H24 definition."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-4, Table 4-4 — Basic temper designations"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-003",
+    "stem": "In aluminum alloy temper designations, what does the -T6 temper mean?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Strain-hardened only, without supplementary thermal treatment"
+      },
+      {
+        "id": "A",
+        "text": "Solution heat-treated and artificially aged"
+      },
+      {
+        "id": "C",
+        "text": "Annealed, recrystallized — the softest temper of wrought products"
+      },
+      {
+        "id": "D",
+        "text": "Strain-hardened and then partially annealed to half-hard temper"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Table 4-4 defines -T6 as solution heat-treated and artificially aged, for heat-treatable alloys.",
+      "whyOthersAreWrong": {
+        "B": "That is the -H1 definition for non heat-treatable alloys.",
+        "C": "That is the -0 temper definition.",
+        "D": "That is the -H24 definition."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
   },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-4 — Identification of Aluminum",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-004",
-  "stem": "How are aluminum plate and sheet usually marked for identification?",
-  "options": [
-   {
-    "id": "A",
-    "text": "With a single stamp at one corner only"
-   },
-   {
-    "id": "D",
-    "text": "With specification numbers or code markings in rows approximately 5 inches apart"
-   },
-   {
-    "id": "B",
-    "text": "With paint colour codes along one edge"
-   },
-   {
-    "id": "C",
-    "text": "They are never marked; identification is by paperwork only"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Plate and sheet are usually marked with specification numbers or code markings in rows approximately 5 inches apart. Tubes, bars, rods and extrusions are marked at intervals of 3 to 5 feet.",
-   "whyOthersAreWrong": {
-    "A": "The markings repeat in rows, not a single corner stamp.",
-    "B": "Identification is by specification or code marking, not paint colour.",
-    "C": "The text says such metals are usually marked to provide visual identification."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 1, Paragraph 4-4 — Identification of Aluminum"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-004",
+    "stem": "How are aluminum plate and sheet usually marked for identification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With a single stamp at one corner only"
+      },
+      {
+        "id": "D",
+        "text": "With specification numbers or code markings in rows approximately 5 inches apart"
+      },
+      {
+        "id": "B",
+        "text": "With paint colour codes along one edge"
+      },
+      {
+        "id": "C",
+        "text": "They are never marked; identification is by paperwork only"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Plate and sheet are usually marked with specification numbers or code markings in rows approximately 5 inches apart. Tubes, bars, rods and extrusions are marked at intervals of 3 to 5 feet.",
+      "whyOthersAreWrong": {
+        "A": "The markings repeat in rows, not a single corner stamp.",
+        "B": "Identification is by specification or code marking, not paint colour.",
+        "C": "The text says such metals are usually marked to provide visual identification."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
   },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-17 — Rockwell Hardness Test",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-005",
-  "stem": "How does the Rockwell hardness test determine hardness?",
-  "options": [
-   {
-    "id": "A",
-    "text": "By the diameter of a spherical impression left by a 10 mm ball"
-   },
-   {
-    "id": "B",
-    "text": "By the depth of indentation made by a constant load impressing an indenter"
-   },
-   {
-    "id": "C",
-    "text": "By whether the specimen is attracted to a magnet"
-   },
-   {
-    "id": "D",
-    "text": "By the colour change of the metal in caustic soda"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Rockwell differs from Brinell in that hardness is determined by depth of indentation: a minor load sets the ball or diamond cone, then a major load is applied and penetration depth is measured.",
-   "whyOthersAreWrong": {
-    "A": "That describes the Brinell test, which uses load divided by surface area of the impression.",
-    "C": "That is magnetic testing, used for identification, not Rockwell hardness.",
-    "D": "Turning black in caustic soda is a test for some heat-treatable aluminum alloys."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-17 — Rockwell Hardness Test"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-005",
+    "stem": "How does the Rockwell hardness test determine hardness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the diameter of a spherical impression left by a 10 mm ball"
+      },
+      {
+        "id": "B",
+        "text": "By the depth of indentation made by a constant load impressing an indenter"
+      },
+      {
+        "id": "C",
+        "text": "By whether the specimen is attracted to a magnet"
+      },
+      {
+        "id": "D",
+        "text": "By the colour change of the metal in caustic soda"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Rockwell differs from Brinell in that hardness is determined by depth of indentation: a minor load sets the ball or diamond cone, then a major load is applied and penetration depth is measured.",
+      "whyOthersAreWrong": {
+        "A": "That describes the Brinell test, which uses load divided by surface area of the impression.",
+        "C": "That is magnetic testing, used for identification, not Rockwell hardness.",
+        "D": "Turning black in caustic soda is a test for some heat-treatable aluminum alloys."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
   },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57a(2)-(3) — Riveting, rivet identification",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "C04",
-   "A02"
-  ],
-  "id": "ST-130-006",
-  "stem": "A solid rivet has a dimple on its head and is designated 'AD'. What material and temper is it?",
-  "options": [
-   {
-    "id": "A",
-    "text": "2117-T aluminum alloy"
-   },
-   {
-    "id": "B",
-    "text": "1100 aluminum, with no head marking"
-   },
-   {
-    "id": "C",
-    "text": "2024-T aluminum alloy"
-   },
-   {
-    "id": "D",
-    "text": "5056 aluminum alloy"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The 2117-T rivet is designated AD and has a dimple on the head.",
-   "whyOthersAreWrong": {
-    "B": "1100 is the 'A' rivet and has no head marking.",
-    "C": "2024-T is the 'DD' rivet, marked with two dashes.",
-    "D": "5056 is the 'B' rivet, marked with a raised cross."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57a(2)-(3) — Riveting, rivet identification"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C04",
+      "A02"
+    ],
+    "id": "ST-130-006",
+    "stem": "A solid rivet has a dimple on its head and is designated 'AD'. What material and temper is it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2117-T aluminum alloy"
+      },
+      {
+        "id": "B",
+        "text": "1100 aluminum, with no head marking"
+      },
+      {
+        "id": "C",
+        "text": "2024-T aluminum alloy"
+      },
+      {
+        "id": "D",
+        "text": "5056 aluminum alloy"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The 2117-T rivet is designated AD and has a dimple on the head.",
+      "whyOthersAreWrong": {
+        "B": "1100 is the 'A' rivet and has no head marking.",
+        "C": "2024-T is the 'DD' rivet, marked with two dashes.",
+        "D": "5056 is the 'B' rivet, marked with a raised cross."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57c(1) — Rivet edge distance and spacing"
+      }
+    ],
+    "difficulty": 1,
+    "id": "ST-130-007",
+    "stem": "For single-row rivets, what are the minimum edge distance and spacing given in AC 43.13-1B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edge distance 1 times rivet diameter, spacing 2 times diameter"
+      },
+      {
+        "id": "B",
+        "text": "Edge distance 3 times rivet diameter, spacing 2 times diameter"
+      },
+      {
+        "id": "C",
+        "text": "Edge distance not less than 2 times rivet diameter, spacing not less than 3 times rivet diameter"
+      },
+      {
+        "id": "D",
+        "text": "No minimum applies if the original pattern is copied"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "For single row rivets, edge distance should not be less than 2 times the rivet diameter and spacing should not be less than 3 times the rivet diameter.",
+      "whyOthersAreWrong": {
+        "A": "Those values are below the stated minimums.",
+        "B": "The two values are reversed.",
+        "D": "Duplicating the original is the normal rule, but these minimums apply when structural deficiencies are suspected."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-52b — Disassembly Prior to Repairing"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-008",
+    "stem": "A mechanic must remove rivets from thin, unsupported metal skin before a repair. What is the recommended method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cut off the heads with a cold chisel and hammer and drive out the shanks, without supporting the skin inside"
+      },
+      {
+        "id": "D",
+        "text": "Drill the head with a drill the same size as the rivet diameter, exactly centered and only to the base of the head, break off the head with a pin punch, drive out the shank, and support the skin inside with a bucking bar"
+      },
+      {
+        "id": "B",
+        "text": "Drill through the entire rivet with an oversize drill, punch out the remains, and install the next larger size rivet"
+      },
+      {
+        "id": "C",
+        "text": "Punch out the shank first with a drift punch, then drill what remains of the head from the back side"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Rivet heads are undercut by drilling with a drill the same size as the rivet, centered, to the base of the head only; the head is broken off with a pin punch and the shank driven out. Thin unsupported skin is supported inside with a bucking bar.",
+      "whyOthersAreWrong": {
+        "A": "Chisel and hammer removal is not recommended because it damages skin and distorts holes.",
+        "B": "Oversize drilling would enlarge the hole and reduce effective tensile area.",
+        "C": "The head is drilled and removed before the shank is driven out, not the reverse."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-16 — Hardness Testing"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-009",
+    "stem": "Why must hardness tests NOT be used on sealing surfaces, fatigue-critical parts, or load-bearing areas that will return to service?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Hardness testing always heat-treats the part"
+      },
+      {
+        "id": "C",
+        "text": "Hardness testing makes the metal magnetic"
+      },
+      {
+        "id": "A",
+        "text": "Although generally considered nondestructive, hardness testing leaves a small pit in the surface"
+      },
+      {
+        "id": "D",
+        "text": "Hardness testers cannot be calibrated for those surfaces"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Hardness tests leave a small pit, so they should not be used on sealing surfaces, fatigue critical parts, load bearing areas, etc., that will be returned to service.",
+      "whyOthersAreWrong": {
+        "B": "The test does not heat-treat the part.",
+        "C": "Magnetism is a separate identification test, not an effect of hardness testing.",
+        "D": "Calibration is done to ASTM specifications; the pit is the reason for the restriction."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-23b — Test for distinguishing heat-treatable aluminum alloys"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-010",
+    "stem": "An unmarked aluminum sample is immersed in a 10 percent solution of caustic soda and turns black. What does this indicate, and what is the caution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It proves the alloy is nonheat-treatable and may be welded, formed, and riveted as received"
+      },
+      {
+        "id": "C",
+        "text": "It proves the alloy is 7075, which always turns black in caustic soda"
+      },
+      {
+        "id": "D",
+        "text": "It proves the material is clad on the surface and the core is pure aluminum"
+      },
+      {
+        "id": "B",
+        "text": "It suggests a heat-treated alloy containing several percent copper, such as 2014, 2017 or 2024 — but NOT turning black does not prove an alloy is nonheat-treatable"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Heat-treated alloys with several percent copper (2014, 2017, 2024) turn black due to copper content. Alloys such as 6061 and 7075 do not, so no colour change is not evidence of being nonheat-treatable.",
+      "whyOthersAreWrong": {
+        "A": "Turning black points to copper-bearing heat-treatable alloys, the opposite conclusion.",
+        "C": "7075 is listed among alloys that do not turn black because they are not based primarily on copper.",
+        "D": "Clad high-copper alloys do not turn black on the surface; only the exposed core at the edges turns black."
+      }
+    },
+    "sheetIds": [
+      "C03"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 3, Paragraph 4-36b — Painting and Refinishing"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-011",
+    "stem": "During repainting of a balanced flight control surface, what precaution applies?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Avoid adding additional coats of paint in excess of what the manufacturer originally applied"
+      },
+      {
+        "id": "A",
+        "text": "Add extra coats freely, because paint weight does not affect balance"
+      },
+      {
+        "id": "B",
+        "text": "Remove all balance weights before painting"
+      },
+      {
+        "id": "D",
+        "text": "Flight testing is never required after painting"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Too many extra coats of paint affect balanced control surfaces. Mechanics must avoid coats in excess of the manufacturer's original application, and balance must stay within allowable values to prevent flutter.",
+      "whyOthersAreWrong": {
+        "A": "Paint weight does affect balance, especially on lighter surfaces.",
+        "B": "Balance weights are added or removed only when necessary per manufacturer instructions, not routinely for painting.",
+        "D": "The text requires flight testing to ensure flutter is not a problem when balance is affected."
+      }
+    },
+    "sheetIds": [
+      "A07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-56a — Setback"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-012",
+    "stem": "What is the setback for a 90-degree bend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The bend radius only, measured to the inside of the bend"
+      },
+      {
+        "id": "D",
+        "text": "A distance equal to the bend radius plus the metal thickness, measured back from the mold line"
+      },
+      {
+        "id": "B",
+        "text": "The metal thickness only, without the bend radius"
+      },
+      {
+        "id": "C",
+        "text": "Twice the bend radius plus the metal thickness"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "For a 90 degree bend, setback is the distance the brake jaws are set back from the mold line, equal to the bend radius plus the metal thickness.",
+      "whyOthersAreWrong": {
+        "A": "Thickness must also be added.",
+        "B": "Bend radius must also be added.",
+        "C": "No doubling is used for a 90 degree bend; a K-factor is used for other angles."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57g(3) — Designing a rivet pattern"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-013",
+    "stem": "What is the general rule for choosing the diameter of rivets used to join aluminum sheets when designing a rivet pattern under paragraphs 4-58g through 4-58n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a diameter approximately three times the thickness of the thicker sheet"
+      },
+      {
+        "id": "B",
+        "text": "Use a diameter equal to the thickness of the thinner sheet"
+      },
+      {
+        "id": "C",
+        "text": "Use the largest rivet that will fit the edge distance"
+      },
+      {
+        "id": "D",
+        "text": "Use rivets in tension so the heads carry the load"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The general rule is a rivet diameter approximately three times the thickness of the thicker sheet. Rivets must not be placed in tension tending to pull the heads off.",
+      "whyOthersAreWrong": {
+        "B": "The rule is three times the thicker sheet, not one times the thinner.",
+        "C": "Size is based on sheet thickness, not on filling the available edge distance.",
+        "D": "The text expressly says not to use rivets where they would be placed in tension."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Sections 3-4, Paragraphs 4-37b and 4-50b — Load factors and general repair principle"
+      }
+    ],
+    "difficulty": 2,
+    "id": "ST-130-014",
+    "stem": "A repair is being designed for a sheet metal structure. Which statement about repair strength is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Make the repair as strong as possible for extra safety"
+      },
+      {
+        "id": "C",
+        "text": "Extra strength is acceptable if weight is not increased"
+      },
+      {
+        "id": "D",
+        "text": "Only stiffness matters; strength can be lower than original"
+      },
+      {
+        "id": "B",
+        "text": "The repair must be equal to the original structure, but not stronger or stiffer, and must not be too weak either"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "A repair must allow stresses to enter, sustain them, and return into the structure. It must be equal to the original, not stronger or stiffer, because excess strength creates stress risers / stress concentrations and can cause cracks elsewhere.",
+      "whyOthersAreWrong": {
+        "A": "A joint too strong can create stress risers that cause cracks in other locations.",
+        "C": "The prohibition on excess strength applies regardless of weight.",
+        "D": "A joint too weak cannot be tolerated; strength must match the original requirement."
+      }
+    },
+    "sheetIds": [
+      "A02",
+      "D-TC03"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 3, Paragraph 4-36d(1) — Trim Tab Maintenance, free play example"
+      }
+    ],
+    "difficulty": 3,
+    "id": "ST-130-015",
+    "stem": "A trim tab spans less than 35 percent of the span of its supporting control surface and has a 4-inch chord. What is the maximum permissible total free play at the tab trailing edge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.040 inches"
+      },
+      {
+        "id": "B",
+        "text": "0.020 inches"
+      },
+      {
+        "id": "C",
+        "text": "0.080 inches"
+      },
+      {
+        "id": "D",
+        "text": "0.160 inches"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "When tab span does not exceed 35 percent of the supporting surface span, total free play must not exceed 2 percent of tab chord: 4 inches x 0.020 = 0.080 inches total motion up and down, as worked in the text.",
+      "whyOthersAreWrong": {
+        "A": "That is half the permitted value; the limit is 2 percent, not 1 percent, for this span case.",
+        "B": "That is the percentage expressed as inches without multiplying by the 4-inch chord.",
+        "D": "That doubles the correct result."
+      }
+    },
+    "sheetIds": [
+      "A07"
+    ]
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57f — Blind rivets, prohibited uses and caution"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C04",
+      "A02"
+    ],
+    "id": "ST-130-016",
+    "stem": "A technician proposes using blind rivets to repair a fluid-tight area and a wing attachment fitting because access is only from one side. What is the correct disposition?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Not approved — blind rivets shall not be used in fluid-tight areas or on wing attachment fittings and other heavily-stressed locations, and for metal airframe repairs their use must be specifically authorized by the manufacturer or approved by an FAA representative"
+      },
+      {
+        "id": "A",
+        "text": "Approved, because blind rivets are equivalent to driven rivets in strength and locking and may be used wherever driven rivets are used"
+      },
+      {
+        "id": "B",
+        "text": "Approved if the rivets are CherryMax type, installed with the manufacturer's tool, and the joint is sealed afterwards"
+      },
+      {
+        "id": "C",
+        "text": "Approved if extra rivets are added to the pattern to make up for the lower strength and locking of blind rivets"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Blind rivets have poorer locking characteristics than driven rivets and shall not be used in fluid-tight areas, on wing attachment fittings, control surfaces, landing gear fittings and other heavily-stressed locations. Their use requires manufacturer authorization or FAA approval.",
+      "whyOthersAreWrong": {
+        "A": "Blind rivet locking is typically not as good as a driven rivet.",
+        "B": "The prohibition applies to blind rivets generally; naming a mechanical-lock type does not override it.",
+        "C": "Adding more prohibited fasteners does not make a prohibited location acceptable."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57d — Rivet condition before driving"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C04",
+      "A02",
+      "C03"
+    ],
+    "id": "ST-130-017",
+    "stem": "2024 rivets are to be driven, but they have been sitting at room temperature in the quenched condition. What must be done, and why?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Drive them anyway, using a heavier bucking bar and a larger rivet gun, and inspect the heads afterwards"
+      },
+      {
+        "id": "C",
+        "text": "Anneal them permanently, mark them as soft, and drive them in that condition"
+      },
+      {
+        "id": "A",
+        "text": "Reheat-treat them just prior to driving, or keep them packed in dry ice / refrigerated in the quenched condition until driven, because otherwise they would be too hard for satisfactory riveting"
+      },
+      {
+        "id": "D",
+        "text": "Replace them with 1100 rivets of the same size, driven as received"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "All 2024 rivets (and 2017 rivets above 3/16 inch) must be kept in dry ice or refrigerated in the quenched condition until driven, or reheat-treated just prior to driving, otherwise they are too hard for satisfactory riveting. 2117 rivets, by contrast, may be driven as received.",
+      "whyOthersAreWrong": {
+        "B": "Driving too-hard rivets gives unsatisfactory riveting regardless of bucking bar weight.",
+        "C": "Permanent annealing is not the prescribed treatment; reheat treatment to the quenched condition is.",
+        "D": "Rivets may not be replaced by a lower-strength type unless compensated by increased size or number."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "13.0",
+    "tcSectionTitle": "Sheet Metal Structures",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "Sheet Metal Structures",
+    "topicPath": [
+      {
+        "code": "13.0",
+        "title": "Sheet Metal Structures"
+      },
+      {
+        "code": "13.1",
+        "title": "Sheet Metal Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "13.0",
+        "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-58f — Patching of Small Holes, flush patches"
+      }
+    ],
+    "difficulty": 3,
+    "id": "ST-130-018",
+    "stem": "A small hole in a skin panel does not involve damage to the stiffening members, and a flush patch is required on stressed-skin construction. Which repair follows the text?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apply local heating to flatten the damaged area, then cover it with any annealed sheet of the same thickness and rivet it down"
+      },
+      {
+        "id": "C",
+        "text": "Fill the hole with a single blind rivet, file it flush, and paint over it to match the skin"
+      },
+      {
+        "id": "B",
+        "text": "Trim out the damaged area, install a conventional patch plate on the underneath side of the sheet, insert a plug patch plate of the same size and skin thickness as the opening, and rivet it to the patch plate, using a standard rivet pattern"
+      },
+      {
+        "id": "D",
+        "text": "Replace the entire sheet panel from one structural member to the next in every case, whatever the damage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "An acceptable flush patch is made by trimming out the damage, installing a conventional patch on the back side, inserting a plug plate of the same size and skin thickness as the opening, and riveting it to the patch plate with a standard rivet pattern to maintain strength.",
+      "whyOthersAreWrong": {
+        "A": "Local heating of heat-treated aluminum is not to be used, and annealed alloys are not recommended for structural repair.",
+        "C": "A single blind rivet is not a flush patch and does not restore the skin strength.",
+        "D": "Full panel replacement is for extensively damaged skin, not a small hole with undamaged stiffeners."
+      }
+    },
+    "sheetIds": [
+      "A02"
+    ]
   }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57c(1) — Rivet edge distance and spacing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "id": "ST-130-007",
-  "stem": "For single-row rivets, what are the minimum edge distance and spacing given in AC 43.13-1B?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Edge distance 1 times rivet diameter, spacing 2 times diameter"
-   },
-   {
-    "id": "B",
-    "text": "Edge distance 3 times rivet diameter, spacing 2 times diameter"
-   },
-   {
-    "id": "C",
-    "text": "Edge distance not less than 2 times rivet diameter, spacing not less than 3 times rivet diameter"
-   },
-   {
-    "id": "D",
-    "text": "No minimum applies if the original pattern is copied"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "For single row rivets, edge distance should not be less than 2 times the rivet diameter and spacing should not be less than 3 times the rivet diameter.",
-   "whyOthersAreWrong": {
-    "A": "Those values are below the stated minimums.",
-    "B": "The two values are reversed.",
-    "D": "Duplicating the original is the normal rule, but these minimums apply when structural deficiencies are suspected."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-52b — Disassembly Prior to Repairing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-008",
-  "stem": "A mechanic must remove rivets from thin, unsupported metal skin before a repair. What is the recommended method?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Cut off the heads with a cold chisel and hammer and drive out the shanks, without supporting the skin inside"
-   },
-   {
-    "id": "D",
-    "text": "Drill the head with a drill the same size as the rivet diameter, exactly centered and only to the base of the head, break off the head with a pin punch, drive out the shank, and support the skin inside with a bucking bar"
-   },
-   {
-    "id": "B",
-    "text": "Drill through the entire rivet with an oversize drill, punch out the remains, and install the next larger size rivet"
-   },
-   {
-    "id": "C",
-    "text": "Punch out the shank first with a drift punch, then drill what remains of the head from the back side"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Rivet heads are undercut by drilling with a drill the same size as the rivet, centered, to the base of the head only; the head is broken off with a pin punch and the shank driven out. Thin unsupported skin is supported inside with a bucking bar.",
-   "whyOthersAreWrong": {
-    "A": "Chisel and hammer removal is not recommended because it damages skin and distorts holes.",
-    "B": "Oversize drilling would enlarge the hole and reduce effective tensile area.",
-    "C": "The head is drilled and removed before the shank is driven out, not the reverse."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-16 — Hardness Testing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-009",
-  "stem": "Why must hardness tests NOT be used on sealing surfaces, fatigue-critical parts, or load-bearing areas that will return to service?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Hardness testing always heat-treats the part"
-   },
-   {
-    "id": "C",
-    "text": "Hardness testing makes the metal magnetic"
-   },
-   {
-    "id": "A",
-    "text": "Although generally considered nondestructive, hardness testing leaves a small pit in the surface"
-   },
-   {
-    "id": "D",
-    "text": "Hardness testers cannot be calibrated for those surfaces"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Hardness tests leave a small pit, so they should not be used on sealing surfaces, fatigue critical parts, load bearing areas, etc., that will be returned to service.",
-   "whyOthersAreWrong": {
-    "B": "The test does not heat-treat the part.",
-    "C": "Magnetism is a separate identification test, not an effect of hardness testing.",
-    "D": "Calibration is done to ASTM specifications; the pit is the reason for the restriction."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 2, Paragraph 4-23b — Test for distinguishing heat-treatable aluminum alloys",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-010",
-  "stem": "An unmarked aluminum sample is immersed in a 10 percent solution of caustic soda and turns black. What does this indicate, and what is the caution?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It proves the alloy is nonheat-treatable and may be welded, formed, and riveted as received"
-   },
-   {
-    "id": "C",
-    "text": "It proves the alloy is 7075, which always turns black in caustic soda"
-   },
-   {
-    "id": "D",
-    "text": "It proves the material is clad on the surface and the core is pure aluminum"
-   },
-   {
-    "id": "B",
-    "text": "It suggests a heat-treated alloy containing several percent copper, such as 2014, 2017 or 2024 — but NOT turning black does not prove an alloy is nonheat-treatable"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Heat-treated alloys with several percent copper (2014, 2017, 2024) turn black due to copper content. Alloys such as 6061 and 7075 do not, so no colour change is not evidence of being nonheat-treatable.",
-   "whyOthersAreWrong": {
-    "A": "Turning black points to copper-bearing heat-treatable alloys, the opposite conclusion.",
-    "C": "7075 is listed among alloys that do not turn black because they are not based primarily on copper.",
-    "D": "Clad high-copper alloys do not turn black on the surface; only the exposed core at the edges turns black."
-   }
-  },
-  "sheetIds": [
-   "C03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 3, Paragraph 4-36b — Painting and Refinishing",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-011",
-  "stem": "During repainting of a balanced flight control surface, what precaution applies?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Avoid adding additional coats of paint in excess of what the manufacturer originally applied"
-   },
-   {
-    "id": "A",
-    "text": "Add extra coats freely, because paint weight does not affect balance"
-   },
-   {
-    "id": "B",
-    "text": "Remove all balance weights before painting"
-   },
-   {
-    "id": "D",
-    "text": "Flight testing is never required after painting"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Too many extra coats of paint affect balanced control surfaces. Mechanics must avoid coats in excess of the manufacturer's original application, and balance must stay within allowable values to prevent flutter.",
-   "whyOthersAreWrong": {
-    "A": "Paint weight does affect balance, especially on lighter surfaces.",
-    "B": "Balance weights are added or removed only when necessary per manufacturer instructions, not routinely for painting.",
-    "D": "The text requires flight testing to ensure flutter is not a problem when balance is affected."
-   }
-  },
-  "sheetIds": [
-   "A07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-56a — Setback",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-012",
-  "stem": "What is the setback for a 90-degree bend?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The bend radius only, measured to the inside of the bend"
-   },
-   {
-    "id": "D",
-    "text": "A distance equal to the bend radius plus the metal thickness, measured back from the mold line"
-   },
-   {
-    "id": "B",
-    "text": "The metal thickness only, without the bend radius"
-   },
-   {
-    "id": "C",
-    "text": "Twice the bend radius plus the metal thickness"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "For a 90 degree bend, setback is the distance the brake jaws are set back from the mold line, equal to the bend radius plus the metal thickness.",
-   "whyOthersAreWrong": {
-    "A": "Thickness must also be added.",
-    "B": "Bend radius must also be added.",
-    "C": "No doubling is used for a 90 degree bend; a K-factor is used for other angles."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57g(3) — Designing a rivet pattern",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-013",
-  "stem": "What is the general rule for choosing the diameter of rivets used to join aluminum sheets when designing a rivet pattern under paragraphs 4-58g through 4-58n?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Use a diameter approximately three times the thickness of the thicker sheet"
-   },
-   {
-    "id": "B",
-    "text": "Use a diameter equal to the thickness of the thinner sheet"
-   },
-   {
-    "id": "C",
-    "text": "Use the largest rivet that will fit the edge distance"
-   },
-   {
-    "id": "D",
-    "text": "Use rivets in tension so the heads carry the load"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The general rule is a rivet diameter approximately three times the thickness of the thicker sheet. Rivets must not be placed in tension tending to pull the heads off.",
-   "whyOthersAreWrong": {
-    "B": "The rule is three times the thicker sheet, not one times the thinner.",
-    "C": "Size is based on sheet thickness, not on filling the available edge distance.",
-    "D": "The text expressly says not to use rivets where they would be placed in tension."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Sections 3-4, Paragraphs 4-37b and 4-50b — Load factors and general repair principle",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "id": "ST-130-014",
-  "stem": "A repair is being designed for a sheet metal structure. Which statement about repair strength is correct?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Make the repair as strong as possible for extra safety"
-   },
-   {
-    "id": "C",
-    "text": "Extra strength is acceptable if weight is not increased"
-   },
-   {
-    "id": "D",
-    "text": "Only stiffness matters; strength can be lower than original"
-   },
-   {
-    "id": "B",
-    "text": "The repair must be equal to the original structure, but not stronger or stiffer, and must not be too weak either"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "A repair must allow stresses to enter, sustain them, and return into the structure. It must be equal to the original, not stronger or stiffer, because excess strength creates stress risers / stress concentrations and can cause cracks elsewhere.",
-   "whyOthersAreWrong": {
-    "A": "A joint too strong can create stress risers that cause cracks in other locations.",
-    "C": "The prohibition on excess strength applies regardless of weight.",
-    "D": "A joint too weak cannot be tolerated; strength must match the original requirement."
-   }
-  },
-  "sheetIds": [
-   "A02",
-   "D-TC03"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 3, Paragraph 4-36d(1) — Trim Tab Maintenance, free play example",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "ST-130-015",
-  "stem": "A trim tab spans less than 35 percent of the span of its supporting control surface and has a 4-inch chord. What is the maximum permissible total free play at the tab trailing edge?",
-  "options": [
-   {
-    "id": "A",
-    "text": "0.040 inches"
-   },
-   {
-    "id": "B",
-    "text": "0.020 inches"
-   },
-   {
-    "id": "C",
-    "text": "0.080 inches"
-   },
-   {
-    "id": "D",
-    "text": "0.160 inches"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "When tab span does not exceed 35 percent of the supporting surface span, total free play must not exceed 2 percent of tab chord: 4 inches x 0.020 = 0.080 inches total motion up and down, as worked in the text.",
-   "whyOthersAreWrong": {
-    "A": "That is half the permitted value; the limit is 2 percent, not 1 percent, for this span case.",
-    "B": "That is the percentage expressed as inches without multiplying by the 4-inch chord.",
-    "D": "That doubles the correct result."
-   }
-  },
-  "sheetIds": [
-   "A07"
-  ]
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57f — Blind rivets, prohibited uses and caution",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C04",
-   "A02"
-  ],
-  "id": "ST-130-016",
-  "stem": "A technician proposes using blind rivets to repair a fluid-tight area and a wing attachment fitting because access is only from one side. What is the correct disposition?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Not approved — blind rivets shall not be used in fluid-tight areas or on wing attachment fittings and other heavily-stressed locations, and for metal airframe repairs their use must be specifically authorized by the manufacturer or approved by an FAA representative"
-   },
-   {
-    "id": "A",
-    "text": "Approved, because blind rivets are equivalent to driven rivets in strength and locking and may be used wherever driven rivets are used"
-   },
-   {
-    "id": "B",
-    "text": "Approved if the rivets are CherryMax type, installed with the manufacturer's tool, and the joint is sealed afterwards"
-   },
-   {
-    "id": "C",
-    "text": "Approved if extra rivets are added to the pattern to make up for the lower strength and locking of blind rivets"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "Blind rivets have poorer locking characteristics than driven rivets and shall not be used in fluid-tight areas, on wing attachment fittings, control surfaces, landing gear fittings and other heavily-stressed locations. Their use requires manufacturer authorization or FAA approval.",
-   "whyOthersAreWrong": {
-    "A": "Blind rivet locking is typically not as good as a driven rivet.",
-    "B": "The prohibition applies to blind rivets generally; naming a mechanical-lock type does not override it.",
-    "C": "Adding more prohibited fasteners does not make a prohibited location acceptable."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-57d — Rivet condition before driving",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "C04",
-   "A02",
-   "C03"
-  ],
-  "id": "ST-130-017",
-  "stem": "2024 rivets are to be driven, but they have been sitting at room temperature in the quenched condition. What must be done, and why?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Drive them anyway, using a heavier bucking bar and a larger rivet gun, and inspect the heads afterwards"
-   },
-   {
-    "id": "C",
-    "text": "Anneal them permanently, mark them as soft, and drive them in that condition"
-   },
-   {
-    "id": "A",
-    "text": "Reheat-treat them just prior to driving, or keep them packed in dry ice / refrigerated in the quenched condition until driven, because otherwise they would be too hard for satisfactory riveting"
-   },
-   {
-    "id": "D",
-    "text": "Replace them with 1100 rivets of the same size, driven as received"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "All 2024 rivets (and 2017 rivets above 3/16 inch) must be kept in dry ice or refrigerated in the quenched condition until driven, or reheat-treated just prior to driving, otherwise they are too hard for satisfactory riveting. 2117 rivets, by contrast, may be driven as received.",
-   "whyOthersAreWrong": {
-    "B": "Driving too-hard rivets gives unsatisfactory riveting regardless of bucking bar weight.",
-    "C": "Permanent annealing is not the prescribed treatment; reheat treatment to the quenched condition is.",
-    "D": "Rivets may not be replaced by a lower-strength type unless compensated by increased size or number."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "13.0",
-  "tcSectionTitle": "Sheet Metal Structures",
-  "tcTopicCode": "13.1",
-  "tcTopicTitle": "Sheet Metal Structures",
-  "topicPath": [
-   {
-    "code": "13.0",
-    "title": "Sheet Metal Structures"
-   },
-   {
-    "code": "13.1",
-    "title": "Sheet Metal Structures"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Structures",
-    "topic": "13.0",
-    "locator": "AC 43.13-1B, Chapter 4, Section 4, Paragraph 4-58f — Patching of Small Holes, flush patches",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "id": "ST-130-018",
-  "stem": "A small hole in a skin panel does not involve damage to the stiffening members, and a flush patch is required on stressed-skin construction. Which repair follows the text?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apply local heating to flatten the damaged area, then cover it with any annealed sheet of the same thickness and rivet it down"
-   },
-   {
-    "id": "C",
-    "text": "Fill the hole with a single blind rivet, file it flush, and paint over it to match the skin"
-   },
-   {
-    "id": "B",
-    "text": "Trim out the damaged area, install a conventional patch plate on the underneath side of the sheet, insert a plug patch plate of the same size and skin thickness as the opening, and rivet it to the patch plate, using a standard rivet pattern"
-   },
-   {
-    "id": "D",
-    "text": "Replace the entire sheet panel from one structural member to the next in every case, whatever the damage"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "An acceptable flush patch is made by trimming out the damage, installing a conventional patch on the back side, inserting a plug plate of the same size and skin thickness as the opening, and riveting it to the patch plate with a standard rivet pattern to maintain strength.",
-   "whyOthersAreWrong": {
-    "A": "Local heating of heat-treated aluminum is not to be used, and annealed alloys are not recommended for structural repair.",
-    "C": "A single blind rivet is not a flush patch and does not restore the skin strength.",
-    "D": "Full panel replacement is for extensively damaged skin, not a small hole with undamaged stiffeners."
-   }
-  },
-  "sheetIds": [
-   "A02"
-  ]
- }
 ]

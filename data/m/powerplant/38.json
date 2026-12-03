@@ -1,939 +1,926 @@
 [
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A replacement FCU must be trimmed — adjusted during an engine run — so the engine accelerates and delivers power correctly.",
-   "whyOthersAreWrong": {
-    "A": "Nozzle replacement is not part of an FCU change unless the nozzles are independently unserviceable.",
-    "C": "The removed unit's bench status does not set up the new unit; trimming the engine does.",
-    "D": "An FCU change does not disturb the oil system."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A replacement FCU must be trimmed — adjusted during an engine run — so the engine accelerates and delivers power correctly.",
+      "whyOthersAreWrong": {
+        "A": "Nozzle replacement is not part of an FCU change unless the nozzles are independently unserviceable.",
+        "C": "The removed unit's bench status does not set up the new unit; trimming the engine does.",
+        "D": "An FCU change does not disturb the oil system."
+      }
+    },
+    "id": "PP-380-022",
+    "options": [
+      {
+        "id": "A",
+        "text": "replace all the fuel nozzles."
+      },
+      {
+        "id": "C",
+        "text": "bench test the old fuel control."
+      },
+      {
+        "id": "B",
+        "text": "trim the engine."
+      },
+      {
+        "id": "D",
+        "text": "change the engine oil and filters."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU change, engine trim",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "After a fuel control unit (FCU) has been changed on a turbine engine, the mechanic must",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-022",
-  "options": [
-   {
-    "id": "A",
-    "text": "replace all the fuel nozzles."
-   },
-   {
-    "id": "C",
-    "text": "bench test the old fuel control."
-   },
-   {
-    "id": "B",
-    "text": "trim the engine."
-   },
-   {
-    "id": "D",
-    "text": "change the engine oil and filters."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU change, engine trim",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 43.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "After a fuel control unit (FCU) has been changed on a turbine engine, the mechanic must",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 1,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Turbine engine fuel pumps are fuel-lubricated: the fuel flowing through the pump lubricates and cools its internal parts.",
-   "whyOthersAreWrong": {
-    "A": "The pump is not fed by the engine oil system.",
-    "B": "The pump contains no grease packing; it runs in fuel.",
-    "D": "Hydraulic fluid never enters the fuel pump."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Turbine engine fuel pumps are fuel-lubricated: the fuel flowing through the pump lubricates and cools its internal parts.",
+      "whyOthersAreWrong": {
+        "A": "The pump is not fed by the engine oil system.",
+        "B": "The pump contains no grease packing; it runs in fuel.",
+        "D": "Hydraulic fluid never enters the fuel pump."
+      }
+    },
+    "id": "PP-380-023",
+    "options": [
+      {
+        "id": "A",
+        "text": "engine oil."
+      },
+      {
+        "id": "B",
+        "text": "grease packed into the housing."
+      },
+      {
+        "id": "D",
+        "text": "hydraulic fluid."
+      },
+      {
+        "id": "C",
+        "text": "the fuel itself."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel pump lubrication",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "The engine-driven fuel pump on a turbine engine is lubricated by",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-023",
-  "options": [
-   {
-    "id": "A",
-    "text": "engine oil."
-   },
-   {
-    "id": "B",
-    "text": "grease packed into the housing."
-   },
-   {
-    "id": "D",
-    "text": "hydraulic fluid."
-   },
-   {
-    "id": "C",
-    "text": "the fuel itself."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel pump lubrication",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 37.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "The engine-driven fuel pump on a turbine engine is lubricated by",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "The FCU schedules fuel from engine speed (RPM), compressor inlet temperature, and compressor discharge pressure, together with power lever position.",
-   "whyOthersAreWrong": {
-    "B": "EGT, oil pressure, and fuel temperature are monitored/limited elsewhere; they are not the FCU's primary scheduling inputs.",
-    "C": "Manifold pressure and mixture position belong to reciprocating engine practice, not a turbine FCU.",
-    "D": "Fuel pressure is an output of the system, and vibration is a monitoring parameter, not a fuel scheduling input."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The FCU schedules fuel from engine speed (RPM), compressor inlet temperature, and compressor discharge pressure, together with power lever position.",
+      "whyOthersAreWrong": {
+        "B": "EGT, oil pressure, and fuel temperature are monitored/limited elsewhere; they are not the FCU's primary scheduling inputs.",
+        "C": "Manifold pressure and mixture position belong to reciprocating engine practice, not a turbine FCU.",
+        "D": "Fuel pressure is an output of the system, and vibration is a monitoring parameter, not a fuel scheduling input."
+      }
+    },
+    "id": "PP-380-024",
+    "options": [
+      {
+        "id": "B",
+        "text": "Exhaust gas temperature, oil pressure, and fuel temperature"
+      },
+      {
+        "id": "A",
+        "text": "Compressor inlet temperature, compressor discharge pressure, and engine RPM"
+      },
+      {
+        "id": "C",
+        "text": "Manifold pressure, mixture position, and throttle angle only"
+      },
+      {
+        "id": "D",
+        "text": "Fuel pressure, oil temperature, and vibration level"
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU sensed parameters",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which three parameters does a hydromechanical fuel control unit (FCU) primarily monitor to schedule fuel flow?",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-024",
-  "options": [
-   {
-    "id": "B",
-    "text": "Exhaust gas temperature, oil pressure, and fuel temperature"
-   },
-   {
-    "id": "A",
-    "text": "Compressor inlet temperature, compressor discharge pressure, and engine RPM"
-   },
-   {
-    "id": "C",
-    "text": "Manifold pressure, mixture position, and throttle angle only"
-   },
-   {
-    "id": "D",
-    "text": "Fuel pressure, oil temperature, and vibration level"
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU sensed parameters",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 12, 25, 58.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "Which three parameters does a hydromechanical fuel control unit (FCU) primarily monitor to schedule fuel flow?",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04",
-   "P07"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Trim values are corrected to standard conditions, so the mechanic needs the ambient temperature and the field barometric pressure at the time of the trim run.",
-   "whyOthersAreWrong": {
-    "A": "Fuel grade is fixed by the aircraft's approval and is not a trim correction input.",
-    "B": "Humidity and wind are not the standard trim correction parameters.",
-    "D": "EGT margin is a result assessed after trimming, not an input needed before it."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04",
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Trim values are corrected to standard conditions, so the mechanic needs the ambient temperature and the field barometric pressure at the time of the trim run.",
+      "whyOthersAreWrong": {
+        "A": "Fuel grade is fixed by the aircraft's approval and is not a trim correction input.",
+        "B": "Humidity and wind are not the standard trim correction parameters.",
+        "D": "EGT margin is a result assessed after trimming, not an input needed before it."
+      }
+    },
+    "id": "PP-380-025",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel grade and oil temperature."
+      },
+      {
+        "id": "B",
+        "text": "humidity and wind velocity."
+      },
+      {
+        "id": "D",
+        "text": "EGT margin from the last overhaul."
+      },
+      {
+        "id": "C",
+        "text": "ambient temperature and field barometric pressure."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU trimming requirements",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "Before trimming a fuel control unit, a mechanic must know the",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-025",
-  "options": [
-   {
-    "id": "A",
-    "text": "fuel grade and oil temperature."
-   },
-   {
-    "id": "B",
-    "text": "humidity and wind velocity."
-   },
-   {
-    "id": "D",
-    "text": "EGT margin from the last overhaul."
-   },
-   {
-    "id": "C",
-    "text": "ambient temperature and field barometric pressure."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU trimming requirements",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 27.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "Before trimming a fuel control unit, a mechanic must know the",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "FCU calibration is a bench operation: it requires approved test equipment and the manufacturer's procedure on a flow bench. On the aircraft, only trimming is performed.",
-   "whyOthersAreWrong": {
-    "A": "Ground-run adjustment is trimming, not calibration; calibration needs the bench.",
-    "C": "The flight manual does not authorize FCU calibration by the operator.",
-    "D": "Calibration is required after overhaul or repair of the unit."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "FCU calibration is a bench operation: it requires approved test equipment and the manufacturer's procedure on a flow bench. On the aircraft, only trimming is performed.",
+      "whyOthersAreWrong": {
+        "A": "Ground-run adjustment is trimming, not calibration; calibration needs the bench.",
+        "C": "The flight manual does not authorize FCU calibration by the operator.",
+        "D": "Calibration is required after overhaul or repair of the unit."
+      }
+    },
+    "id": "PP-380-026",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the aircraft, by adjusting it during a ground run"
+      },
+      {
+        "id": "C",
+        "text": "By the operator, using the aircraft flight manual"
+      },
+      {
+        "id": "B",
+        "text": "Only with approved equipment and the manufacturer's instructions, on a flow test bench"
+      },
+      {
+        "id": "D",
+        "text": "Calibration is never required after manufacture"
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU calibration",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "How may a fuel control unit be calibrated?",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-026",
-  "options": [
-   {
-    "id": "A",
-    "text": "On the aircraft, by adjusting it during a ground run"
-   },
-   {
-    "id": "C",
-    "text": "By the operator, using the aircraft flight manual"
-   },
-   {
-    "id": "B",
-    "text": "Only with approved equipment and the manufacturer's instructions, on a flow test bench"
-   },
-   {
-    "id": "D",
-    "text": "Calibration is never required after manufacture"
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - FCU calibration",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 20, 79.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "How may a fuel control unit be calibrated?",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A constant-displacement (positive displacement) pump delivers more fuel than the engine needs; the FCU meters what the engine gets and the excess is bypassed back.",
-   "whyOthersAreWrong": {
-    "A": "Metering is the FCU's job; the pump itself always over-delivers.",
-    "B": "The pump is sized to exceed demand at all power settings.",
-    "C": "The pump is engine driven and delivers whenever the engine turns; it is not electrically requested."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A constant-displacement (positive displacement) pump delivers more fuel than the engine needs; the FCU meters what the engine gets and the excess is bypassed back.",
+      "whyOthersAreWrong": {
+        "A": "Metering is the FCU's job; the pump itself always over-delivers.",
+        "B": "The pump is sized to exceed demand at all power settings.",
+        "C": "The pump is engine driven and delivers whenever the engine turns; it is not electrically requested."
+      }
+    },
+    "id": "PP-380-027",
+    "options": [
+      {
+        "id": "A",
+        "text": "exactly the amount of fuel the FCU schedules, with no excess."
+      },
+      {
+        "id": "B",
+        "text": "less fuel than the engine requires at high power."
+      },
+      {
+        "id": "D",
+        "text": "more fuel than is required by the FCU, with the excess returned."
+      },
+      {
+        "id": "C",
+        "text": "fuel only when the FCU requests it electrically."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - constant displacement fuel pump",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "A constant-displacement engine-driven fuel pump delivers",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-027",
-  "options": [
-   {
-    "id": "A",
-    "text": "exactly the amount of fuel the FCU schedules, with no excess."
-   },
-   {
-    "id": "B",
-    "text": "less fuel than the engine requires at high power."
-   },
-   {
-    "id": "D",
-    "text": "more fuel than is required by the FCU, with the excess returned."
-   },
-   {
-    "id": "C",
-    "text": "fuel only when the FCU requests it electrically."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - constant displacement fuel pump",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 16, 33.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "A constant-displacement engine-driven fuel pump delivers",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 3,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "A turbine AFCU has no mixture control — that is a reciprocating engine control. The AFCU works from compressor pressures, inlet temperature, and RPM.",
-   "whyOthersAreWrong": {
-    "A": "Compressor discharge pressure is a primary AFCU input.",
-    "C": "Inlet temperature is sensed to correct fuel scheduling for air density.",
-    "D": "Engine speed is a primary governing input of the AFCU."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A turbine AFCU has no mixture control — that is a reciprocating engine control. The AFCU works from compressor pressures, inlet temperature, and RPM.",
+      "whyOthersAreWrong": {
+        "A": "Compressor discharge pressure is a primary AFCU input.",
+        "C": "Inlet temperature is sensed to correct fuel scheduling for air density.",
+        "D": "Engine speed is a primary governing input of the AFCU."
+      }
+    },
+    "id": "PP-380-028",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressor discharge pressure"
+      },
+      {
+        "id": "B",
+        "text": "Mixture control position"
+      },
+      {
+        "id": "C",
+        "text": "Compressor inlet temperature"
+      },
+      {
+        "id": "D",
+        "text": "Engine RPM"
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - AFCU inputs",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which of the following is NOT a factor in the operation of an automatic fuel control unit (AFCU) used on a turbojet engine?",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-028",
-  "options": [
-   {
-    "id": "A",
-    "text": "Compressor discharge pressure"
-   },
-   {
-    "id": "B",
-    "text": "Mixture control position"
-   },
-   {
-    "id": "C",
-    "text": "Compressor inlet temperature"
-   },
-   {
-    "id": "D",
-    "text": "Engine RPM"
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - AFCU inputs",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 62.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "Which of the following is NOT a factor in the operation of an automatic fuel control unit (AFCU) used on a turbojet engine?",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 1,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Last chance filters are fine screens fitted immediately before the fuel spray nozzles, giving final protection against nozzle blockage.",
-   "whyOthersAreWrong": {
-    "A": "Tank outlet filtration is coarse straining for the boost pump, not last chance filtration.",
-    "C": "The main filter protects the pump and FCU; last chance filters are at the nozzles.",
-    "D": "The FCU has its own internal screens; last chance filters sit at the nozzles."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Last chance filters are fine screens fitted immediately before the fuel spray nozzles, giving final protection against nozzle blockage.",
+      "whyOthersAreWrong": {
+        "A": "Tank outlet filtration is coarse straining for the boost pump, not last chance filtration.",
+        "C": "The main filter protects the pump and FCU; last chance filters are at the nozzles.",
+        "D": "The FCU has its own internal screens; last chance filters sit at the nozzles."
+      }
+    },
+    "id": "PP-380-029",
+    "options": [
+      {
+        "id": "A",
+        "text": "at the outlet of the fuel tank."
+      },
+      {
+        "id": "B",
+        "text": "just before the spray nozzles."
+      },
+      {
+        "id": "C",
+        "text": "upstream of the engine-driven pump."
+      },
+      {
+        "id": "D",
+        "text": "inside the fuel control unit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - last chance fuel filters",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a fuel system, last chance filters are located",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.3",
+    "tcTopicTitle": "Manifolds and nozzles",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.3",
+        "title": "Manifolds and nozzles"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-029",
-  "options": [
-   {
-    "id": "A",
-    "text": "at the outlet of the fuel tank."
-   },
-   {
-    "id": "B",
-    "text": "just before the spray nozzles."
-   },
-   {
-    "id": "C",
-    "text": "upstream of the engine-driven pump."
-   },
-   {
-    "id": "D",
-    "text": "inside the fuel control unit."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - last chance fuel filters",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 17.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "In a fuel system, last chance filters are located",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.3",
-  "tcTopicTitle": "Manifolds and nozzles",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.3",
-    "title": "Manifolds and nozzles"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 1,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Nozzles are cleaned with a soft bristle brush and solvent; anything harder would damage the precisely sized orifices and spray pattern.",
-   "whyOthersAreWrong": {
-    "B": "A steel brush would scratch and distort the nozzle orifices.",
-    "C": "A torch would damage the nozzle and destroy its calibration.",
-    "D": "Reaming would enlarge the orifice and ruin the metered spray."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Nozzles are cleaned with a soft bristle brush and solvent; anything harder would damage the precisely sized orifices and spray pattern.",
+      "whyOthersAreWrong": {
+        "B": "A steel brush would scratch and distort the nozzle orifices.",
+        "C": "A torch would damage the nozzle and destroy its calibration.",
+        "D": "Reaming would enlarge the orifice and ruin the metered spray."
+      }
+    },
+    "id": "PP-380-030",
+    "options": [
+      {
+        "id": "A",
+        "text": "cleaning with a soft bristle brush and solvent."
+      },
+      {
+        "id": "B",
+        "text": "scraping with a steel wire brush."
+      },
+      {
+        "id": "C",
+        "text": "burning the deposits off with a torch."
+      },
+      {
+        "id": "D",
+        "text": "reaming the orifice with a drill bit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "status": "draft",
+    "stem": "Carbon deposits are removed from fuel nozzles by",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.3",
+    "tcTopicTitle": "Manifolds and nozzles",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.3",
+        "title": "Manifolds and nozzles"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-030",
-  "options": [
-   {
-    "id": "A",
-    "text": "cleaning with a soft bristle brush and solvent."
-   },
-   {
-    "id": "B",
-    "text": "scraping with a steel wire brush."
-   },
-   {
-    "id": "C",
-    "text": "burning the deposits off with a torch."
-   },
-   {
-    "id": "D",
-    "text": "reaming the orifice with a drill bit."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "status": "draft",
-  "stem": "Carbon deposits are removed from fuel nozzles by",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.3",
-  "tcTopicTitle": "Manifolds and nozzles",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.3",
-    "title": "Manifolds and nozzles"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "C",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Duplex nozzles have primary and secondary spray orifices; a flow divider (pressurizing valve) feeds the primary manifold at low flow and brings in the secondary as flow increases.",
-   "whyOthersAreWrong": {
-    "A": "Duplex refers to the nozzle/manifold arrangement, not to duplicated pumps.",
-    "B": "A single manifold with one orifice set is a simplex system.",
-    "D": "Nozzle shutoff is not done by individual electric valves."
-   }
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Duplex nozzles have primary and secondary spray orifices; a flow divider (pressurizing valve) feeds the primary manifold at low flow and brings in the secondary as flow increases.",
+      "whyOthersAreWrong": {
+        "A": "Duplex refers to the nozzle/manifold arrangement, not to duplicated pumps.",
+        "B": "A single manifold with one orifice set is a simplex system.",
+        "D": "Nozzle shutoff is not done by individual electric valves."
+      }
+    },
+    "id": "PP-380-031",
+    "options": [
+      {
+        "id": "A",
+        "text": "two engine-driven fuel pumps in series."
+      },
+      {
+        "id": "B",
+        "text": "a single manifold feeding all nozzles equally at all flows."
+      },
+      {
+        "id": "D",
+        "text": "an electrically operated shutoff valve at each nozzle."
+      },
+      {
+        "id": "C",
+        "text": "a flow divider supplying primary and secondary manifolds."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - duplex fuel nozzles",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "A duplex fuel nozzle system operates by using",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.3",
+    "tcTopicTitle": "Manifolds and nozzles",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.3",
+        "title": "Manifolds and nozzles"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-031",
-  "options": [
-   {
-    "id": "A",
-    "text": "two engine-driven fuel pumps in series."
-   },
-   {
-    "id": "B",
-    "text": "a single manifold feeding all nozzles equally at all flows."
-   },
-   {
-    "id": "D",
-    "text": "an electrically operated shutoff valve at each nozzle."
-   },
-   {
-    "id": "C",
-    "text": "a flow divider supplying primary and secondary manifolds."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - duplex fuel nozzles",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 21, 49, 60.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "A duplex fuel nozzle system operates by using",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.3",
-  "tcTopicTitle": "Manifolds and nozzles",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.3",
-    "title": "Manifolds and nozzles"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P02",
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "After shutdown, drain valves empty residual fuel from the combustor so it cannot pool and cause a hot start or fire at the next start.",
-   "whyOthersAreWrong": {
-    "A": "Tank water is handled by tank sumps and drain valves on the airframe, not combustor drains.",
-    "C": "Oil scavenge is handled by the lubrication system, not fuel drain valves.",
-    "D": "Start fuel pressure is controlled by the FCU, not by drain valves."
-   }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P02",
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "After shutdown, drain valves empty residual fuel from the combustor so it cannot pool and cause a hot start or fire at the next start.",
+      "whyOthersAreWrong": {
+        "A": "Tank water is handled by tank sumps and drain valves on the airframe, not combustor drains.",
+        "C": "Oil scavenge is handled by the lubrication system, not fuel drain valves.",
+        "D": "Start fuel pressure is controlled by the FCU, not by drain valves."
+      }
+    },
+    "id": "PP-380-032",
+    "options": [
+      {
+        "id": "A",
+        "text": "water from accumulating in the fuel tanks."
+      },
+      {
+        "id": "B",
+        "text": "fuel from building up in the combustion area after shutdown."
+      },
+      {
+        "id": "C",
+        "text": "oil from draining out of the bearing compartments."
+      },
+      {
+        "id": "D",
+        "text": "excess fuel pressure during engine start."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - combustor drain valves",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "Combustor drain valves in a gas turbine engine are fitted to prevent",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.3",
+    "tcTopicTitle": "Manifolds and nozzles",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.3",
+        "title": "Manifolds and nozzles"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-032",
-  "options": [
-   {
-    "id": "A",
-    "text": "water from accumulating in the fuel tanks."
-   },
-   {
-    "id": "B",
-    "text": "fuel from building up in the combustion area after shutdown."
-   },
-   {
-    "id": "C",
-    "text": "oil from draining out of the bearing compartments."
-   },
-   {
-    "id": "D",
-    "text": "excess fuel pressure during engine start."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - combustor drain valves",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 63, 64.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "Combustor drain valves in a gas turbine engine are fitted to prevent",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.3",
-  "tcTopicTitle": "Manifolds and nozzles",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.3",
-    "title": "Manifolds and nozzles"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "D",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04",
-   "P06"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "In the fuel-oil heat exchanger, hot engine oil gives up heat to the cooler fuel: the oil is cooled and the fuel is warmed, which also helps prevent fuel icing.",
-   "whyOthersAreWrong": {
-    "A": "The heat flow is the other way — the oil is the hot fluid being cooled.",
-    "B": "The fuel leaves warmer, not cooler; cooling the fuel is not a purpose of the unit.",
-    "C": "The exchanger transfers heat only; filtration is done by separate filters."
-   }
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04",
+      "P06"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In the fuel-oil heat exchanger, hot engine oil gives up heat to the cooler fuel: the oil is cooled and the fuel is warmed, which also helps prevent fuel icing.",
+      "whyOthersAreWrong": {
+        "A": "The heat flow is the other way — the oil is the hot fluid being cooled.",
+        "B": "The fuel leaves warmer, not cooler; cooling the fuel is not a purpose of the unit.",
+        "C": "The exchanger transfers heat only; filtration is done by separate filters."
+      }
+    },
+    "id": "PP-380-033",
+    "options": [
+      {
+        "id": "A",
+        "text": "To heat the oil using hot fuel"
+      },
+      {
+        "id": "B",
+        "text": "To cool the fuel before it reaches the nozzles"
+      },
+      {
+        "id": "C",
+        "text": "To filter the fuel and the oil in one unit"
+      },
+      {
+        "id": "D",
+        "text": "To cool the oil, while warming the fuel"
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel-oil heat exchanger",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the primary purpose of the fuel-oil heat exchanger on a turbine engine?",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.5",
+    "tcTopicTitle": "Oil coolers",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.5",
+        "title": "Oil coolers"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-033",
-  "options": [
-   {
-    "id": "A",
-    "text": "To heat the oil using hot fuel"
-   },
-   {
-    "id": "B",
-    "text": "To cool the fuel before it reaches the nozzles"
-   },
-   {
-    "id": "C",
-    "text": "To filter the fuel and the oil in one unit"
-   },
-   {
-    "id": "D",
-    "text": "To cool the oil, while warming the fuel"
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel-oil heat exchanger",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 10, 19.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "What is the primary purpose of the fuel-oil heat exchanger on a turbine engine?",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.5",
-  "tcTopicTitle": "Oil coolers",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.5",
-    "title": "Oil coolers"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "A",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Micronic (fine) fuel filter elements trap particles down to roughly 10–25 microns, protecting the close tolerances of the FCU and nozzles.",
-   "whyOthersAreWrong": {
-    "B": "40–60 microns is coarse strainer territory, not micronic filtration.",
-    "C": "100+ microns is removed by tank and boost pump strainers.",
-    "D": "1–2 micron filtration is finer than micronic fuel filters provide."
-   }
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Micronic (fine) fuel filter elements trap particles down to roughly 10–25 microns, protecting the close tolerances of the FCU and nozzles.",
+      "whyOthersAreWrong": {
+        "B": "40–60 microns is coarse strainer territory, not micronic filtration.",
+        "C": "100+ microns is removed by tank and boost pump strainers.",
+        "D": "1–2 micron filtration is finer than micronic fuel filters provide."
+      }
+    },
+    "id": "PP-380-034",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 to 25 microns."
+      },
+      {
+        "id": "B",
+        "text": "40 to 60 microns."
+      },
+      {
+        "id": "C",
+        "text": "100 to 125 microns."
+      },
+      {
+        "id": "D",
+        "text": "1 to 2 microns."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fuel and Fuel Metering Systems chapter - micronic fuel filters",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "Micronic fuel filters are designed to remove particles in the size range of approximately",
+    "tags": [
+      "fuel-carburetors",
+      "batch-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.6",
+    "tcTopicTitle": "Filters",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.6",
+        "title": "Filters"
+      }
+    ],
+    "version": 1
   },
-  "id": "PP-380-034",
-  "options": [
-   {
-    "id": "A",
-    "text": "10 to 25 microns."
-   },
-   {
-    "id": "B",
-    "text": "40 to 60 microns."
-   },
-   {
-    "id": "C",
-    "text": "100 to 125 microns."
-   },
-   {
-    "id": "D",
-    "text": "1 to 2 microns."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - micronic fuel filters",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 22, 52.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "Micronic fuel filters are designed to remove particles in the size range of approximately",
-  "tags": [
-   "fuel-carburetors",
-   "batch-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.6",
-  "tcTopicTitle": "Filters",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.6",
-    "title": "Filters"
-   }
-  ],
-  "version": 1
- },
- {
-  "correctOptionId": "B",
-  "difficulty": 2,
-  "sheetIds": [
-   "P04"
-  ],
-  "examCode": "PP",
-  "explanation": {
-   "correct": "Variable IGVs are scheduled by the fuel control unit as a function of engine speed and temperature, so the compressor gets the right airflow angle across its range.",
-   "whyOthersAreWrong": {
-    "A": "Propeller governors control propeller pitch on turboprops, not compressor IGV scheduling.",
-    "C": "The anti-ice valve only supplies hot air; it does not schedule vane angle.",
-    "D": "The EGT indicator only displays temperature; it controls nothing."
-   }
-  },
-  "id": "PP-380-014",
-  "options": [
-   {
-    "id": "B",
-    "text": "From the fuel control unit (FCU)."
-   },
-   {
-    "id": "A",
-    "text": "From the propeller governor."
-   },
-   {
-    "id": "C",
-    "text": "From the anti-ice valve."
-   },
-   {
-    "id": "D",
-    "text": "From the EGT indicator."
-   }
-  ],
-  "questionType": "multiple-choice",
-  "ratingCode": "M",
-  "references": [
-   {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "FAA-H-8083-32B, Chapter 2 — FADEC Fuel Control Systems",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 33.",
-    "topic": "38"
-   }
-  ],
-  "status": "draft",
-  "stem": "From where do the inlet guide vanes (IGVs) receive their controlling (actuation scheduling) signal on a typical turbine engine?",
-  "tags": [
-   "others-cards",
-   "topup-1"
-  ],
-  "tcSectionCode": "38.0",
-  "tcSectionTitle": "Turbine Engine Fuel and Control",
-  "tcTopicCode": "38.1",
-  "tcTopicTitle": "Electronic and hydro-mechanical control",
-  "topicPath": [
-   {
-    "code": "38.0",
-    "title": "Turbine Engine Fuel and Control"
-   },
-   {
-    "code": "38.1",
-    "title": "Electronic and hydro-mechanical control"
-   }
-  ],
-  "version": 1
- }
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P04"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Variable IGVs are scheduled by the fuel control unit as a function of engine speed and temperature, so the compressor gets the right airflow angle across its range.",
+      "whyOthersAreWrong": {
+        "A": "Propeller governors control propeller pitch on turboprops, not compressor IGV scheduling.",
+        "C": "The anti-ice valve only supplies hot air; it does not schedule vane angle.",
+        "D": "The EGT indicator only displays temperature; it controls nothing."
+      }
+    },
+    "id": "PP-380-014",
+    "options": [
+      {
+        "id": "B",
+        "text": "From the fuel control unit (FCU)."
+      },
+      {
+        "id": "A",
+        "text": "From the propeller governor."
+      },
+      {
+        "id": "C",
+        "text": "From the anti-ice valve."
+      },
+      {
+        "id": "D",
+        "text": "From the EGT indicator."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 2 — FADEC Fuel Control Systems",
+        "topic": "38"
+      }
+    ],
+    "status": "draft",
+    "stem": "From where do the inlet guide vanes (IGVs) receive their controlling (actuation scheduling) signal on a typical turbine engine?",
+    "tags": [
+      "others-cards",
+      "topup-1"
+    ],
+    "tcSectionCode": "38.0",
+    "tcSectionTitle": "Turbine Engine Fuel and Control",
+    "tcTopicCode": "38.1",
+    "tcTopicTitle": "Electronic and hydro-mechanical control",
+    "topicPath": [
+      {
+        "code": "38.0",
+        "title": "Turbine Engine Fuel and Control"
+      },
+      {
+        "code": "38.1",
+        "title": "Electronic and hydro-mechanical control"
+      }
+    ],
+    "version": 1
+  }
 ]

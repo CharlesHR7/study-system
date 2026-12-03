@@ -1,642 +1,632 @@
 [
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28a — Handling Hydraulic Fluid",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-001",
-  "stem": "Before servicing an aircraft hydraulic system, how must the type of fluid to be used be identified at the servicing point?",
-  "options": [
-   {
-    "id": "A",
-    "text": "By the colour of the fluid already in the reservoir only"
-   },
-   {
-    "id": "C",
-    "text": "By asking another technician which fluid is normally stocked"
-   },
-   {
-    "id": "D",
-    "text": "By the smell of the fluid in an unmarked container"
-   },
-   {
-    "id": "B",
-    "text": "By identification at the filler cap or valve that clearly shows the type of fluid to be used or added"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "AC 43.13-1B requires each aircraft hydraulic system to be properly identified, and the identification at the filler cap or valve must clearly show the type of fluid to be used or added.",
-   "whyOthersAreWrong": {
-    "A": "Colour alone is not the required identification at the servicing point; the filler cap or valve identification governs.",
-    "C": "Verbal habit is not identification. The system must be identified at the filler cap or valve.",
-    "D": "Fluid must come from a properly marked container; an unmarked container gives no positive identification."
-   }
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28a — Handling Hydraulic Fluid"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-001",
+    "stem": "Before servicing an aircraft hydraulic system, how must the type of fluid to be used be identified at the servicing point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the colour of the fluid already in the reservoir only"
+      },
+      {
+        "id": "C",
+        "text": "By asking another technician which fluid is normally stocked"
+      },
+      {
+        "id": "D",
+        "text": "By the smell of the fluid in an unmarked container"
+      },
+      {
+        "id": "B",
+        "text": "By identification at the filler cap or valve that clearly shows the type of fluid to be used or added"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "AC 43.13-1B requires each aircraft hydraulic system to be properly identified, and the identification at the filler cap or valve must clearly show the type of fluid to be used or added.",
+      "whyOthersAreWrong": {
+        "A": "Colour alone is not the required identification at the servicing point; the filler cap or valve identification governs.",
+        "C": "Verbal habit is not identification. The system must be identified at the filler cap or valve.",
+        "D": "Fluid must come from a properly marked container; an unmarked container gives no positive identification."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28b and 9-28c — Handling Hydraulic Fluid"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-002",
+    "stem": "Which statement about mixing hydraulic fluids is correct?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Different categories of hydraulic fluids must never be allowed to become mixed, and a system must never be serviced with a fluid different from that shown on the instruction plate"
+      },
+      {
+        "id": "A",
+        "text": "Different categories of hydraulic fluid may be mixed if the reservoir is flushed afterwards"
+      },
+      {
+        "id": "B",
+        "text": "A system may be serviced with any fire-resistant fluid if none of the specified fluid is available"
+      },
+      {
+        "id": "D",
+        "text": "Mixing is acceptable in small quantities during top-up servicing"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The AC states that different categories of hydraulic fluids must never be mixed — chemical reactions may occur, fire-resistant fluids may lose their fire resistance, and seals may be damaged — and that a system must never be serviced with a fluid different from that shown on the instruction plate.",
+      "whyOthersAreWrong": {
+        "A": "Mixing is prohibited outright; flushing afterwards does not make mixing acceptable.",
+        "B": "The AC says never, under any circumstances, service a system with a fluid different from that shown on the instruction plate.",
+        "D": "There is no permitted small-quantity exception; categories must never be mixed."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-27d(2) — Types of Hydraulic Fluid, Materials of Construction"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-003",
+    "stem": "A small amount of phosphate ester-based hydraulic fluid is spilled on the hangar floor during servicing. What is the correct first clean-up action?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Clean it up immediately with a dry cloth"
+      },
+      {
+        "id": "A",
+        "text": "Leave it to evaporate, since the fluid is fire-resistant"
+      },
+      {
+        "id": "B",
+        "text": "Wash it into the nearest drain with water"
+      },
+      {
+        "id": "C",
+        "text": "Cover it with shop rags and continue the job"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The AC states that if a small amount of fluid is spilled during handling, it must be cleaned up immediately with a dry cloth. Larger quantities call for an absorbent sweeping compound and a final cleaning with an approved solvent or detergent.",
+      "whyOthersAreWrong": {
+        "A": "Spilled fluid is a contamination and safety hazard and must be cleaned up immediately, not left.",
+        "B": "Washing fluid into a drain is not the prescribed clean-up and creates a disposal problem.",
+        "C": "Covering the spill and continuing leaves fluid on the floor and on surrounding surfaces; immediate clean-up is required."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29f — Disposal of Used Hydraulic Fluids"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-004",
+    "stem": "In the absence of organizational guidelines, what is presently the most universally accepted procedure for disposal of used phosphate ester-based hydraulic fluid?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Pouring it into the used engine oil tank"
+      },
+      {
+        "id": "A",
+        "text": "Incineration"
+      },
+      {
+        "id": "C",
+        "text": "Dilution with water and discharge to a storm drain"
+      },
+      {
+        "id": "D",
+        "text": "Burial in sealed containers on site"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The AC states that the technician should be guided by local, state, and federal regulations for disposal, and that presently the most universally accepted procedure for disposal of phosphate ester-based fluid is incineration.",
+      "whyOthersAreWrong": {
+        "B": "Mixing used hydraulic fluid with engine oil is not the accepted disposal procedure given in the AC.",
+        "C": "Discharge to a drain is not an accepted disposal method and conflicts with environmental regulations.",
+        "D": "Burial is not the procedure identified in the AC."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28g, 9-28h and 9-28i — Handling Hydraulic Fluid"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-005",
+    "stem": "A technician is about to handle Skydrol hydraulic fluid during a servicing task. Which personal protection is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No protection is needed because phosphate ester fluids are harmless"
+      },
+      {
+        "id": "C",
+        "text": "Only a dust mask, to avoid breathing the vapour"
+      },
+      {
+        "id": "B",
+        "text": "Gloves impervious to the fluid, and eye protection; skin contact is washed off with soap and water"
+      },
+      {
+        "id": "D",
+        "text": "Heat-resistant gloves, because the fluid is handled hot"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The AC requires gloves impervious to the fluid when handling Skydrol/Hyjet, eye protection when handling phosphate ester-based fluid, and washing with soap and water if skin contact occurs. A respirator is also required where mist or vapour exposure is possible.",
+      "whyOthersAreWrong": {
+        "A": "Phosphate ester fluids are not harmless: eye exposure causes severe pain and skin contact must be washed off.",
+        "C": "A dust mask does not protect skin or eyes; where mist or vapour is possible, a respirator capable of removing organic vapours and mists is required.",
+        "D": "The requirement is for gloves impervious to the fluid, not heat-resistant gloves; the fluid is not handled hot."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 6, Section 7, Paragraph 6-114 — Preparations for Rework"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C06"
+    ],
+    "id": "ST-090-006",
+    "stem": "Before starting corrosion rework on a structure, which set of preparation steps does AC 43.13-1B call for?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Remove all access panels and interior trim first, then decide whether documentation is needed"
+      },
+      {
+        "id": "C",
+        "text": "Apply corrosion preventive compound over the whole area first so it does not corrode further during rework"
+      },
+      {
+        "id": "A",
+        "text": "Document the damage, position the aircraft in a wash rack or provide washing apparatus for rapid rinsing, connect a static ground line, remove batteries and external power, and install applicable safety pins, flags, and jury struts"
+      },
+      {
+        "id": "D",
+        "text": "Pressurize the hydraulic and electrical systems and leave the batteries connected so leaks can be found during rework"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Paragraph 6-114 requires documenting the corrosion damage, positioning the aircraft in a wash rack or providing washing apparatus for rapid rinsing, connecting a static ground line, and preparing the aircraft for safe ground maintenance — including removing batteries and external hydraulic and electric power and installing all applicable safety pins, flags, and jury struts.",
+      "whyOthersAreWrong": {
+        "B": "Documentation of the damage is the first listed step, not an afterthought.",
+        "C": "Protective restoration comes after cleaning, stripping, and corrosion removal, not before rework begins.",
+        "D": "External hydraulic and electric power must be removed for safe ground maintenance, not applied."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-50h — Corrosion Preventive Maintenance, Guidelines: All Aircraft"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C06"
+    ],
+    "id": "ST-090-007",
+    "stem": "As part of corrosion preventive maintenance, what must be done about drain holes and passages in the airframe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They should be sealed with sealant to keep moisture out"
+      },
+      {
+        "id": "C",
+        "text": "They only need checking after the aircraft has operated over salt water"
+      },
+      {
+        "id": "B",
+        "text": "They should be kept open and functional, and must not be blocked by sealants, leveling compounds, debris, or corrosion inhibitors"
+      },
+      {
+        "id": "D",
+        "text": "They may be blocked temporarily if a corrosion inhibitor is applied inside"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The corrosion prevention guidelines require keeping drain holes and passages open and functional, and state that sealants, leveling compounds, miscellaneous debris, or corrosion inhibitors should not block drain paths, so water cannot be trapped in the structure.",
+      "whyOthersAreWrong": {
+        "A": "Sealing drain holes traps water inside the structure and promotes corrosion — the opposite of the guideline.",
+        "C": "Keeping drains open is a general guideline for all aircraft, not only after salt-water operation.",
+        "D": "Drain paths must not be blocked at all; trapped moisture leads to corrosion."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-51a — Guidelines: Aircraft Operating Over Salt Water"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C06"
+    ],
+    "id": "ST-090-008",
+    "stem": "An aircraft has been operating over salt water. In addition to the normal corrosion prevention program, what treatment is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wash the aircraft only at the next scheduled major inspection"
+      },
+      {
+        "id": "C",
+        "text": "Remove all traces of salt water and salt water residue by thoroughly washing the aircraft with fresh water"
+      },
+      {
+        "id": "B",
+        "text": "Remove all paint so salt residue can be inspected visually"
+      },
+      {
+        "id": "D",
+        "text": "Spray the exterior with hydraulic fluid to displace the salt"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "For aircraft operating over salt water, the AC requires removing all traces of salt water and salt water residue by thoroughly washing the aircraft with fresh water, followed by corrosion preventive treatment of unprotected parts after drying.",
+      "whyOthersAreWrong": {
+        "A": "Salt residue must be removed promptly by washing, not left until a major inspection.",
+        "B": "Stripping all paint is not required; thorough fresh-water washing is the prescribed treatment.",
+        "D": "Hydraulic fluid is not a wash medium; the exposed landing gear strut piston is wiped with a cloth soaked in the applicable hydraulic fluid, but the aircraft itself is washed with fresh water."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29b(1) — Hydraulic System Maintenance Practices, Contamination Control"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-009",
+    "stem": "During a hydraulic servicing check, a technician finds that the differential pressure (∆P) indicator on a system filter has popped up. What is the correct disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reset the indicator and return the aircraft to service, since cold starts often cause false indications on this type"
+      },
+      {
+        "id": "B",
+        "text": "Reset the indicator and check it again after the next flight before deciding"
+      },
+      {
+        "id": "C",
+        "text": "Replace the filter element at the next scheduled filter change, not before"
+      },
+      {
+        "id": "D",
+        "text": "Replace the filter element — an activated indicator means the element is holding contamination; some indicator designs cannot even be reset unless the filter bowl is removed and the element replaced"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The AC states that ∆P indicators pop up when the pressure drop across the element reaches a predetermined value caused by contamination held by the element, that they are designed to prevent false indications from cold start, pump ripple, and shock loads, and that a filter whose indicator has been activated must be replaced.",
+      "whyOthersAreWrong": {
+        "A": "The indicators are specifically designed to prevent false indications from cold starts, so a popped indicator is a real contamination signal, not something to reset and ignore.",
+        "B": "Resetting and deferring leaves a contaminated element in the system; the filter must be replaced.",
+        "C": "The AC requires replacement when the indicator has activated, not deferral to the next scheduled change."
+      }
+    }
+  },
+  {
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "9.0",
+    "tcSectionTitle": "Servicing & General Practices",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Servicing & General Practices",
+    "topicPath": [
+      {
+        "code": "9.0",
+        "title": "Servicing & General Practices"
+      },
+      {
+        "code": "9.1",
+        "title": "Servicing & General Practices"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "9.0",
+        "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29d(1) — Hydraulic System Maintenance Practices, Inspections"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A09"
+    ],
+    "id": "ST-090-010",
+    "stem": "During a hydraulic system inspection, a technician finds two conditions: (1) a leak at a stationary tubing connection, and (2) a thin film of fluid on an actuator piston rod. Which disposition is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are acceptable; a small amount of leakage is permitted everywhere in the system, including at connections"
+      },
+      {
+        "id": "B",
+        "text": "The stationary connection leak is not permitted and must be repaired; the thin film on the piston rod can be acceptable, because it indicates the seals are being properly lubricated, where the manual permits a limited amount of seepage"
+      },
+      {
+        "id": "C",
+        "text": "Both must be repaired immediately by replacing all the seals in both components"
+      },
+      {
+        "id": "D",
+        "text": "The piston rod film must be repaired, but the stationary connection may leak if the reservoir level is checked daily and topped up"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The AC states that leakage from any stationary connection is not permitted and, if found, should be repaired. It also states that a small amount of fluid seepage may be permitted on actuator piston rods and rotating shafts, where a thin film indicates the seals are being properly lubricated, as specified in the appropriate manual.",
+      "whyOthersAreWrong": {
+        "A": "Leakage at a stationary connection is expressly not permitted, so the two conditions are not both acceptable.",
+        "C": "The thin film on the rod is a normal indication of seal lubrication where permitted; it is not automatically a defect requiring seal replacement.",
+        "D": "This reverses the rule: the stationary connection leak is the one that is never permitted."
+      }
+    }
   }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28b and 9-28c — Handling Hydraulic Fluid",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-002",
-  "stem": "Which statement about mixing hydraulic fluids is correct?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Different categories of hydraulic fluids must never be allowed to become mixed, and a system must never be serviced with a fluid different from that shown on the instruction plate"
-   },
-   {
-    "id": "A",
-    "text": "Different categories of hydraulic fluid may be mixed if the reservoir is flushed afterwards"
-   },
-   {
-    "id": "B",
-    "text": "A system may be serviced with any fire-resistant fluid if none of the specified fluid is available"
-   },
-   {
-    "id": "D",
-    "text": "Mixing is acceptable in small quantities during top-up servicing"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "The AC states that different categories of hydraulic fluids must never be mixed — chemical reactions may occur, fire-resistant fluids may lose their fire resistance, and seals may be damaged — and that a system must never be serviced with a fluid different from that shown on the instruction plate.",
-   "whyOthersAreWrong": {
-    "A": "Mixing is prohibited outright; flushing afterwards does not make mixing acceptable.",
-    "B": "The AC says never, under any circumstances, service a system with a fluid different from that shown on the instruction plate.",
-    "D": "There is no permitted small-quantity exception; categories must never be mixed."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-27d(2) — Types of Hydraulic Fluid, Materials of Construction",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-003",
-  "stem": "A small amount of phosphate ester-based hydraulic fluid is spilled on the hangar floor during servicing. What is the correct first clean-up action?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Clean it up immediately with a dry cloth"
-   },
-   {
-    "id": "A",
-    "text": "Leave it to evaporate, since the fluid is fire-resistant"
-   },
-   {
-    "id": "B",
-    "text": "Wash it into the nearest drain with water"
-   },
-   {
-    "id": "C",
-    "text": "Cover it with shop rags and continue the job"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "The AC states that if a small amount of fluid is spilled during handling, it must be cleaned up immediately with a dry cloth. Larger quantities call for an absorbent sweeping compound and a final cleaning with an approved solvent or detergent.",
-   "whyOthersAreWrong": {
-    "A": "Spilled fluid is a contamination and safety hazard and must be cleaned up immediately, not left.",
-    "B": "Washing fluid into a drain is not the prescribed clean-up and creates a disposal problem.",
-    "C": "Covering the spill and continuing leaves fluid on the floor and on surrounding surfaces; immediate clean-up is required."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29f — Disposal of Used Hydraulic Fluids",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-004",
-  "stem": "In the absence of organizational guidelines, what is presently the most universally accepted procedure for disposal of used phosphate ester-based hydraulic fluid?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Pouring it into the used engine oil tank"
-   },
-   {
-    "id": "A",
-    "text": "Incineration"
-   },
-   {
-    "id": "C",
-    "text": "Dilution with water and discharge to a storm drain"
-   },
-   {
-    "id": "D",
-    "text": "Burial in sealed containers on site"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "The AC states that the technician should be guided by local, state, and federal regulations for disposal, and that presently the most universally accepted procedure for disposal of phosphate ester-based fluid is incineration.",
-   "whyOthersAreWrong": {
-    "B": "Mixing used hydraulic fluid with engine oil is not the accepted disposal procedure given in the AC.",
-    "C": "Discharge to a drain is not an accepted disposal method and conflicts with environmental regulations.",
-    "D": "Burial is not the procedure identified in the AC."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-28g, 9-28h and 9-28i — Handling Hydraulic Fluid",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-005",
-  "stem": "A technician is about to handle Skydrol hydraulic fluid during a servicing task. Which personal protection is required?",
-  "options": [
-   {
-    "id": "A",
-    "text": "No protection is needed because phosphate ester fluids are harmless"
-   },
-   {
-    "id": "C",
-    "text": "Only a dust mask, to avoid breathing the vapour"
-   },
-   {
-    "id": "B",
-    "text": "Gloves impervious to the fluid, and eye protection; skin contact is washed off with soap and water"
-   },
-   {
-    "id": "D",
-    "text": "Heat-resistant gloves, because the fluid is handled hot"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The AC requires gloves impervious to the fluid when handling Skydrol/Hyjet, eye protection when handling phosphate ester-based fluid, and washing with soap and water if skin contact occurs. A respirator is also required where mist or vapour exposure is possible.",
-   "whyOthersAreWrong": {
-    "A": "Phosphate ester fluids are not harmless: eye exposure causes severe pain and skin contact must be washed off.",
-    "C": "A dust mask does not protect skin or eyes; where mist or vapour is possible, a respirator capable of removing organic vapours and mists is required.",
-    "D": "The requirement is for gloves impervious to the fluid, not heat-resistant gloves; the fluid is not handled hot."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 6, Section 7, Paragraph 6-114 — Preparations for Rework",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C06"
-  ],
-  "id": "ST-090-006",
-  "stem": "Before starting corrosion rework on a structure, which set of preparation steps does AC 43.13-1B call for?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Remove all access panels and interior trim first, then decide whether documentation is needed"
-   },
-   {
-    "id": "C",
-    "text": "Apply corrosion preventive compound over the whole area first so it does not corrode further during rework"
-   },
-   {
-    "id": "A",
-    "text": "Document the damage, position the aircraft in a wash rack or provide washing apparatus for rapid rinsing, connect a static ground line, remove batteries and external power, and install applicable safety pins, flags, and jury struts"
-   },
-   {
-    "id": "D",
-    "text": "Pressurize the hydraulic and electrical systems and leave the batteries connected so leaks can be found during rework"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Paragraph 6-114 requires documenting the corrosion damage, positioning the aircraft in a wash rack or providing washing apparatus for rapid rinsing, connecting a static ground line, and preparing the aircraft for safe ground maintenance — including removing batteries and external hydraulic and electric power and installing all applicable safety pins, flags, and jury struts.",
-   "whyOthersAreWrong": {
-    "B": "Documentation of the damage is the first listed step, not an afterthought.",
-    "C": "Protective restoration comes after cleaning, stripping, and corrosion removal, not before rework begins.",
-    "D": "External hydraulic and electric power must be removed for safe ground maintenance, not applied."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-50h — Corrosion Preventive Maintenance, Guidelines: All Aircraft",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C06"
-  ],
-  "id": "ST-090-007",
-  "stem": "As part of corrosion preventive maintenance, what must be done about drain holes and passages in the airframe?",
-  "options": [
-   {
-    "id": "A",
-    "text": "They should be sealed with sealant to keep moisture out"
-   },
-   {
-    "id": "C",
-    "text": "They only need checking after the aircraft has operated over salt water"
-   },
-   {
-    "id": "B",
-    "text": "They should be kept open and functional, and must not be blocked by sealants, leveling compounds, debris, or corrosion inhibitors"
-   },
-   {
-    "id": "D",
-    "text": "They may be blocked temporarily if a corrosion inhibitor is applied inside"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The corrosion prevention guidelines require keeping drain holes and passages open and functional, and state that sealants, leveling compounds, miscellaneous debris, or corrosion inhibitors should not block drain paths, so water cannot be trapped in the structure.",
-   "whyOthersAreWrong": {
-    "A": "Sealing drain holes traps water inside the structure and promotes corrosion — the opposite of the guideline.",
-    "C": "Keeping drains open is a general guideline for all aircraft, not only after salt-water operation.",
-    "D": "Drain paths must not be blocked at all; trapped moisture leads to corrosion."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 6, Section 4, Paragraph 6-51a — Guidelines: Aircraft Operating Over Salt Water",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "C06"
-  ],
-  "id": "ST-090-008",
-  "stem": "An aircraft has been operating over salt water. In addition to the normal corrosion prevention program, what treatment is required?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Wash the aircraft only at the next scheduled major inspection"
-   },
-   {
-    "id": "C",
-    "text": "Remove all traces of salt water and salt water residue by thoroughly washing the aircraft with fresh water"
-   },
-   {
-    "id": "B",
-    "text": "Remove all paint so salt residue can be inspected visually"
-   },
-   {
-    "id": "D",
-    "text": "Spray the exterior with hydraulic fluid to displace the salt"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "For aircraft operating over salt water, the AC requires removing all traces of salt water and salt water residue by thoroughly washing the aircraft with fresh water, followed by corrosion preventive treatment of unprotected parts after drying.",
-   "whyOthersAreWrong": {
-    "A": "Salt residue must be removed promptly by washing, not left until a major inspection.",
-    "B": "Stripping all paint is not required; thorough fresh-water washing is the prescribed treatment.",
-    "D": "Hydraulic fluid is not a wash medium; the exposed landing gear strut piston is wiped with a cloth soaked in the applicable hydraulic fluid, but the aircraft itself is washed with fresh water."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29b(1) — Hydraulic System Maintenance Practices, Contamination Control",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-009",
-  "stem": "During a hydraulic servicing check, a technician finds that the differential pressure (∆P) indicator on a system filter has popped up. What is the correct disposition?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Reset the indicator and return the aircraft to service, since cold starts often cause false indications on this type"
-   },
-   {
-    "id": "B",
-    "text": "Reset the indicator and check it again after the next flight before deciding"
-   },
-   {
-    "id": "C",
-    "text": "Replace the filter element at the next scheduled filter change, not before"
-   },
-   {
-    "id": "D",
-    "text": "Replace the filter element — an activated indicator means the element is holding contamination; some indicator designs cannot even be reset unless the filter bowl is removed and the element replaced"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "The AC states that ∆P indicators pop up when the pressure drop across the element reaches a predetermined value caused by contamination held by the element, that they are designed to prevent false indications from cold start, pump ripple, and shock loads, and that a filter whose indicator has been activated must be replaced.",
-   "whyOthersAreWrong": {
-    "A": "The indicators are specifically designed to prevent false indications from cold starts, so a popped indicator is a real contamination signal, not something to reset and ignore.",
-    "B": "Resetting and deferring leaves a contaminated element in the system; the filter must be replaced.",
-    "C": "The AC requires replacement when the indicator has activated, not deferral to the next scheduled change."
-   }
-  }
- },
- {
-  "ratingCode": "S",
-  "examCode": "ST",
-  "tcSectionCode": "9.0",
-  "tcSectionTitle": "Servicing & General Practices",
-  "tcTopicCode": "9.1",
-  "tcTopicTitle": "Servicing & General Practices",
-  "topicPath": [
-   {
-    "code": "9.0",
-    "title": "Servicing & General Practices"
-   },
-   {
-    "code": "9.1",
-    "title": "Servicing & General Practices"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "9.0",
-    "locator": "AC 43.13-1B, Chapter 9, Section 2, Paragraph 9-29d(1) — Hydraulic System Maintenance Practices, Inspections",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A09"
-  ],
-  "id": "ST-090-010",
-  "stem": "During a hydraulic system inspection, a technician finds two conditions: (1) a leak at a stationary tubing connection, and (2) a thin film of fluid on an actuator piston rod. Which disposition is correct?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Both are acceptable; a small amount of leakage is permitted everywhere in the system, including at connections"
-   },
-   {
-    "id": "B",
-    "text": "The stationary connection leak is not permitted and must be repaired; the thin film on the piston rod can be acceptable, because it indicates the seals are being properly lubricated, where the manual permits a limited amount of seepage"
-   },
-   {
-    "id": "C",
-    "text": "Both must be repaired immediately by replacing all the seals in both components"
-   },
-   {
-    "id": "D",
-    "text": "The piston rod film must be repaired, but the stationary connection may leak if the reservoir level is checked daily and topped up"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The AC states that leakage from any stationary connection is not permitted and, if found, should be repaired. It also states that a small amount of fluid seepage may be permitted on actuator piston rods and rotating shafts, where a thin film indicates the seals are being properly lubricated, as specified in the appropriate manual.",
-   "whyOthersAreWrong": {
-    "A": "Leakage at a stationary connection is expressly not permitted, so the two conditions are not both acceptable.",
-    "C": "The thin film on the rod is a normal indication of seal lubrication where permitted; it is not automatically a defect requiring seal replacement.",
-    "D": "This reverses the rule: the stationary connection leak is the one that is never permitted."
-   }
-  }
- }
 ]

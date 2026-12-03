@@ -1,961 +1,947 @@
 [
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-30B, Chapter 6 — Aircraft Weight & Balance (Standard Weights)",
-    "note": "Converted from the student's own study flashcards (TCA AME Airframe — general). Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11",
-   "C09"
-  ],
-  "id": "AF-250-001",
-  "stem": "One US gallon of aviation gasoline weighs approximately",
-  "options": [
-   {
-    "id": "A",
-    "text": "4 pounds"
-   },
-   {
-    "id": "B",
-    "text": "7.5 pounds"
-   },
-   {
-    "id": "D",
-    "text": "8.3 pounds"
-   },
-   {
-    "id": "C",
-    "text": "6 pounds"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "Aviation gasoline weighs about 6 pounds per US gallon — the standard figure used in weight-and-balance and fuel calculations.",
-   "whyOthersAreWrong": {
-    "A": "4 lb/gal is too light for any common aviation fuel.",
-    "B": "7.5 lb/gal is the standard weight of lubricating oil, not gasoline (turbine fuel is 6.7 lb/gal).",
-    "D": "8.3 lb/gal is the weight of water, not gasoline."
-   }
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-30B, Chapter 6 — Aircraft Weight & Balance (Standard Weights)"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11",
+      "C09"
+    ],
+    "id": "AF-250-001",
+    "stem": "One US gallon of aviation gasoline weighs approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 pounds"
+      },
+      {
+        "id": "B",
+        "text": "7.5 pounds"
+      },
+      {
+        "id": "D",
+        "text": "8.3 pounds"
+      },
+      {
+        "id": "C",
+        "text": "6 pounds"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Aviation gasoline weighs about 6 pounds per US gallon — the standard figure used in weight-and-balance and fuel calculations.",
+      "whyOthersAreWrong": {
+        "A": "4 lb/gal is too light for any common aviation fuel.",
+        "B": "7.5 lb/gal is the standard weight of lubricating oil, not gasoline (turbine fuel is 6.7 lb/gal).",
+        "D": "8.3 lb/gal is the weight of water, not gasoline."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-002",
+    "stem": "A gravity-feed fuel system can supply fuel to the engine without a pump because",
+    "options": [
+      {
+        "id": "B",
+        "text": "the carburetor draws fuel up from the tanks by suction alone"
+      },
+      {
+        "id": "C",
+        "text": "the tanks are pressurized with engine bleed air"
+      },
+      {
+        "id": "D",
+        "text": "a venturi in the fuel line pulls the fuel forward"
+      },
+      {
+        "id": "A",
+        "text": "the fuel tanks are located above the carburetor, so fuel flows downhill under its own weight"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "In a gravity-feed system the tanks sit above the carburetor and the head of fuel above it produces the pressure that makes fuel flow to the engine — no pump is needed.",
+      "whyOthersAreWrong": {
+        "B": "Suction alone is not the operating principle; the system works because of the height of the fuel above the carburetor.",
+        "C": "Gravity-feed tanks are vented to the atmosphere, not pressurized with bleed air.",
+        "D": "There is no venturi in the line; flow comes from gravity head pressure."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-003",
+    "stem": "A pressure-feed (pump-feed) fuel system is required when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft has more than one fuel tank"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft flies only at low altitude"
+      },
+      {
+        "id": "B",
+        "text": "the fuel tanks are too low, or too far from the engine, for gravity to feed it reliably"
+      },
+      {
+        "id": "D",
+        "text": "the engine is fitted with a carburetor instead of fuel injection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "When tank position cannot guarantee flow by gravity — tanks in the wings of a low-wing aircraft, below the engine — pumps must move the fuel, so a pressure-feed system is used.",
+      "whyOthersAreWrong": {
+        "A": "Multiple tanks can be, and often are, used with gravity feed; tank count is not the reason.",
+        "C": "Low altitude does not remove the need; tank position relative to the engine decides the system type.",
+        "D": "Both carbureted and injected engines are used with pump-feed systems."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-004",
+    "stem": "The main purpose of the electric boost (auxiliary) pump in a pressure-feed fuel system is to",
+    "options": [
+      {
+        "id": "D",
+        "text": "supply fuel pressure for starting and back up the engine-driven pump in flight"
+      },
+      {
+        "id": "A",
+        "text": "increase engine power during takeoff and climb"
+      },
+      {
+        "id": "B",
+        "text": "mix fuel and air before the carburetor or injector"
+      },
+      {
+        "id": "C",
+        "text": "return excess fuel to the tanks from the engine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The boost pump provides fuel pressure for engine starting (before the engine-driven pump can work) and serves as a backup if the engine-driven pump fails; it also helps suppress vapour lock at altitude.",
+      "whyOthersAreWrong": {
+        "A": "The boost pump feeds fuel; it does not add power by itself.",
+        "B": "Fuel/air mixing happens in the carburetor or injection unit, not in the boost pump.",
+        "C": "Returning excess fuel is a feature of some injection systems, not the boost pump's purpose."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-005",
+    "stem": "An aircraft is fuelled with 40 US gallons of aviation gasoline. Using the standard weight of gasoline, the fuel load weighs approximately",
+    "options": [
+      {
+        "id": "B",
+        "text": "300 pounds"
+      },
+      {
+        "id": "C",
+        "text": "332 pounds"
+      },
+      {
+        "id": "A",
+        "text": "240 pounds"
+      },
+      {
+        "id": "D",
+        "text": "160 pounds"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Aviation gasoline weighs about 6 lb per US gallon, so 40 gallons weigh 40 × 6 = 240 lb. (Converted and applied from the student's flashcard: one gallon of gasoline weighs 6 lb.)",
+      "whyOthersAreWrong": {
+        "B": "300 lb would be 7.5 lb per gallon — too heavy for gasoline.",
+        "C": "332 lb is 40 gallons at the weight of water (8.3 lb/gal), not gasoline.",
+        "D": "160 lb would be only 4 lb per gallon — too light for gasoline."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-006",
+    "stem": "The fuel strainer (filter) in an aircraft fuel system is installed mainly to",
+    "options": [
+      {
+        "id": "B",
+        "text": "remove solid contaminants and help trap water before the fuel reaches the engine"
+      },
+      {
+        "id": "A",
+        "text": "cool the fuel before it reaches the engine"
+      },
+      {
+        "id": "C",
+        "text": "regulate the fuel pressure to the carburetor"
+      },
+      {
+        "id": "D",
+        "text": "measure the fuel flow to the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The strainer filters dirt, rust and other solids out of the fuel and provides a low point where water can collect and be drained, protecting the carburetor or injection unit.",
+      "whyOthersAreWrong": {
+        "A": "Cooling is not a strainer function.",
+        "C": "Pressure is regulated by the pump/regulator, not by the strainer.",
+        "D": "Flow measurement is done by a flowmeter/transducer, not the strainer."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-007",
+    "stem": "On an aircraft with left, right and crossfeed selector positions, selecting CROSSFEED allows",
+    "options": [
+      {
+        "id": "B",
+        "text": "both engines to draw fuel from either side's tanks, balancing fuel use"
+      },
+      {
+        "id": "A",
+        "text": "fuel to be transferred from one tank into the other tank"
+      },
+      {
+        "id": "C",
+        "text": "fuel to bypass the fuel strainer"
+      },
+      {
+        "id": "D",
+        "text": "the boost pumps to be switched off automatically"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "A crossfeed valve connects the left and right systems so an engine can be fed from tanks on the other side — used to balance fuel consumption or after an engine failure.",
+      "whyOthersAreWrong": {
+        "A": "Crossfeed feeds engines from the opposite side; it does not pump fuel from tank to tank.",
+        "C": "Crossfeed does not bypass the strainer; fuel still passes through the normal filtering path.",
+        "D": "The selector position does not switch the boost pumps off."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-008",
+    "stem": "The engine primer system is used to",
+    "options": [
+      {
+        "id": "B",
+        "text": "pressurize the fuel tanks before takeoff"
+      },
+      {
+        "id": "A",
+        "text": "inject a small amount of fuel into the intake (or cylinders) to help start a cold engine"
+      },
+      {
+        "id": "C",
+        "text": "drain water from the fuel strainer"
+      },
+      {
+        "id": "D",
+        "text": "prime the oil pump before the first flight of the day"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Priming sprays raw fuel into the intake manifold or directly into cylinders, giving a rich, easily ignited charge for starting a cold engine.",
+      "whyOthersAreWrong": {
+        "B": "Priming does not pressurize the tanks; tank pressure comes from venting/ram air or pumps.",
+        "C": "Draining water is done at the strainer/sump drain valve, not with the primer.",
+        "D": "The primer is part of the fuel system, not the oil system."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-009",
+    "stem": "Fuel tanks must be vented to the atmosphere mainly so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel vapour can be burned by the engine"
+      },
+      {
+        "id": "B",
+        "text": "the tank can be inspected without opening the filler cap"
+      },
+      {
+        "id": "D",
+        "text": "excess fuel can overflow in flight"
+      },
+      {
+        "id": "C",
+        "text": "air can enter as fuel is used, preventing a vacuum that would stop fuel flow and could collapse the tank"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "As fuel is consumed, air entering through the vent replaces it. A blocked vent lets a vacuum build up, which stops fuel flow and can even collapse the tank.",
+      "whyOthersAreWrong": {
+        "A": "The vent is not a path for vapour to the engine.",
+        "B": "Inspection access is provided by access panels and the filler, not the vent.",
+        "D": "Overflow in flight is not the vent's purpose, although the vent line also relieves pressure build-up from fuel expansion."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11",
+      "C11"
+    ],
+    "id": "AF-250-010",
+    "stem": "Fuel samples are drained from the tank sumps and strainer before the first flight of the day mainly to check for",
+    "options": [
+      {
+        "id": "A",
+        "text": "the correct fuel octane rating"
+      },
+      {
+        "id": "C",
+        "text": "the fuel temperature"
+      },
+      {
+        "id": "D",
+        "text": "vapour lock in the lines"
+      },
+      {
+        "id": "B",
+        "text": "water and sediment contamination"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Water and sediment settle to the low points of the system overnight; draining a sample from each sump lets the pilot or AME check for water (which sinks below the fuel) and dirt before flight.",
+      "whyOthersAreWrong": {
+        "A": "Octane/grade is checked by colour and by fuelling records, not by a sump sample check for contamination.",
+        "C": "Fuel temperature is not measured with a sump drain sample.",
+        "D": "Vapour lock is a hot-fuel/altitude condition in the lines, not something a sump sample reveals."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-011",
+    "stem": "An integral fuel tank is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a rubber bladder fitted inside a wing bay"
+      },
+      {
+        "id": "C",
+        "text": "a sealed part of the aircraft structure itself, usually the wing, that holds the fuel"
+      },
+      {
+        "id": "B",
+        "text": "a removable metal tank installed in the fuselage"
+      },
+      {
+        "id": "D",
+        "text": "a ferry tank carried in the cabin for long flights"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "In an integral ('wet wing') tank the structure is sealed so that the wing bay itself is the tank, saving weight and space compared with a separate container.",
+      "whyOthersAreWrong": {
+        "A": "That describes a bladder-type tank.",
+        "B": "That describes a rigid removable tank.",
+        "D": "A cabin ferry tank is an auxiliary installation, not an integral tank."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-012",
+    "stem": "Water contaminates fuel and collects at the low points of tanks and lines because water",
+    "options": [
+      {
+        "id": "B",
+        "text": "is lighter than fuel and floats on top of it"
+      },
+      {
+        "id": "A",
+        "text": "is heavier than fuel and does not mix with it, so it sinks and settles"
+      },
+      {
+        "id": "C",
+        "text": "dissolves completely in gasoline and jet fuel"
+      },
+      {
+        "id": "D",
+        "text": "evaporates faster than the fuel around it"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Water is denser than aviation fuel and immiscible with it, so free water sinks to sumps and low points — which is why drains are fitted there and why samples are checked there.",
+      "whyOthersAreWrong": {
+        "B": "Water does not float on fuel; it sinks, which is what makes sump draining effective.",
+        "C": "Free water does not dissolve in fuel; only a small amount can be held in suspension or solution.",
+        "D": "Water does not evaporate out of the system faster than fuel; it must be drained."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-013",
+    "stem": "A capacitance-type fuel quantity system measures fuel level by sensing",
+    "options": [
+      {
+        "id": "A",
+        "text": "the weight of the fuel pressing on the tank floor"
+      },
+      {
+        "id": "B",
+        "text": "the float position on a variable resistor"
+      },
+      {
+        "id": "D",
+        "text": "changes in electrical capacitance of a probe as fuel replaces air in the tank"
+      },
+      {
+        "id": "C",
+        "text": "the pressure at the tank outlet"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "A capacitance probe uses the fuel as part of a capacitor's dielectric; as the level rises, fuel (with a different dielectric constant than air) covers more of the probe and the capacitance changes, giving an accurate quantity indication.",
+      "whyOthersAreWrong": {
+        "A": "Quantity systems do not weigh the fuel on the tank floor.",
+        "B": "That describes a float-type (resistance) gauge used on simpler aircraft.",
+        "C": "Outlet pressure varies with pump operation and is not a level measurement."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A11",
+      "C11"
+    ],
+    "id": "AF-250-014",
+    "stem": "Before fuelling an aircraft, the fuelling nozzle and the aircraft are bonded together and grounded mainly to",
+    "options": [
+      {
+        "id": "A",
+        "text": "speed up the fuel flow rate"
+      },
+      {
+        "id": "C",
+        "text": "allow the fuel quantity gauges to read correctly"
+      },
+      {
+        "id": "B",
+        "text": "prevent a static electricity spark that could ignite fuel vapour"
+      },
+      {
+        "id": "D",
+        "text": "keep dust out of the tank"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Flowing fuel generates static charge. Bonding equalizes the electrical potential between nozzle and aircraft and grounding carries charge away, so no spark can jump at the filler opening where vapour is present.",
+      "whyOthersAreWrong": {
+        "A": "Bonding has no effect on flow rate.",
+        "C": "Gauge accuracy is not related to fuelling bonding.",
+        "D": "Dust control is a matter of caps and cleanliness, not bonding."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "locator": "Reference pending — a solid source for this item is being verified."
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-015",
+    "stem": "A fuel tank is normally not filled completely to the brim when the aircraft will sit in the sun because",
+    "options": [
+      {
+        "id": "A",
+        "text": "a completely full tank makes the fuel gauges read high at all times"
+      },
+      {
+        "id": "B",
+        "text": "fuel expands as it warms, and the expansion (ullage) space prevents fuel spilling from the vents and stressing the tank"
+      },
+      {
+        "id": "C",
+        "text": "the filler cap cannot be locked on a full tank of fuel"
+      },
+      {
+        "id": "D",
+        "text": "full tanks prevent the boost pumps from priming properly"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Fuel expands with temperature. Tanks are built and filled with expansion space so warm fuel has room to expand instead of being forced out of the vents or damaging the tank.",
+      "whyOthersAreWrong": {
+        "A": "Gauges are calibrated for the tank; expansion space is about thermal expansion, not gauge error.",
+        "C": "The cap locks the same whether the tank is full or not.",
+        "D": "Boost pump priming is not affected by a full tank."
+      }
+    }
   }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-002",
-  "stem": "A gravity-feed fuel system can supply fuel to the engine without a pump because",
-  "options": [
-   {
-    "id": "B",
-    "text": "the carburetor draws fuel up from the tanks by suction alone"
-   },
-   {
-    "id": "C",
-    "text": "the tanks are pressurized with engine bleed air"
-   },
-   {
-    "id": "D",
-    "text": "a venturi in the fuel line pulls the fuel forward"
-   },
-   {
-    "id": "A",
-    "text": "the fuel tanks are located above the carburetor, so fuel flows downhill under its own weight"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "In a gravity-feed system the tanks sit above the carburetor and the head of fuel above it produces the pressure that makes fuel flow to the engine — no pump is needed.",
-   "whyOthersAreWrong": {
-    "B": "Suction alone is not the operating principle; the system works because of the height of the fuel above the carburetor.",
-    "C": "Gravity-feed tanks are vented to the atmosphere, not pressurized with bleed air.",
-    "D": "There is no venturi in the line; flow comes from gravity head pressure."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-003",
-  "stem": "A pressure-feed (pump-feed) fuel system is required when",
-  "options": [
-   {
-    "id": "A",
-    "text": "the aircraft has more than one fuel tank"
-   },
-   {
-    "id": "C",
-    "text": "the aircraft flies only at low altitude"
-   },
-   {
-    "id": "B",
-    "text": "the fuel tanks are too low, or too far from the engine, for gravity to feed it reliably"
-   },
-   {
-    "id": "D",
-    "text": "the engine is fitted with a carburetor instead of fuel injection"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "When tank position cannot guarantee flow by gravity — tanks in the wings of a low-wing aircraft, below the engine — pumps must move the fuel, so a pressure-feed system is used.",
-   "whyOthersAreWrong": {
-    "A": "Multiple tanks can be, and often are, used with gravity feed; tank count is not the reason.",
-    "C": "Low altitude does not remove the need; tank position relative to the engine decides the system type.",
-    "D": "Both carbureted and injected engines are used with pump-feed systems."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-004",
-  "stem": "The main purpose of the electric boost (auxiliary) pump in a pressure-feed fuel system is to",
-  "options": [
-   {
-    "id": "D",
-    "text": "supply fuel pressure for starting and back up the engine-driven pump in flight"
-   },
-   {
-    "id": "A",
-    "text": "increase engine power during takeoff and climb"
-   },
-   {
-    "id": "B",
-    "text": "mix fuel and air before the carburetor or injector"
-   },
-   {
-    "id": "C",
-    "text": "return excess fuel to the tanks from the engine"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "The boost pump provides fuel pressure for engine starting (before the engine-driven pump can work) and serves as a backup if the engine-driven pump fails; it also helps suppress vapour lock at altitude.",
-   "whyOthersAreWrong": {
-    "A": "The boost pump feeds fuel; it does not add power by itself.",
-    "B": "Fuel/air mixing happens in the carburetor or injection unit, not in the boost pump.",
-    "C": "Returning excess fuel is a feature of some injection systems, not the boost pump's purpose."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Converted from the student's own study flashcards (card 7: one gallon of gasoline weighs 6 lb), applied as a calculation. Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-005",
-  "stem": "An aircraft is fuelled with 40 US gallons of aviation gasoline. Using the standard weight of gasoline, the fuel load weighs approximately",
-  "options": [
-   {
-    "id": "B",
-    "text": "300 pounds"
-   },
-   {
-    "id": "C",
-    "text": "332 pounds"
-   },
-   {
-    "id": "A",
-    "text": "240 pounds"
-   },
-   {
-    "id": "D",
-    "text": "160 pounds"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Aviation gasoline weighs about 6 lb per US gallon, so 40 gallons weigh 40 × 6 = 240 lb. (Converted and applied from the student's flashcard: one gallon of gasoline weighs 6 lb.)",
-   "whyOthersAreWrong": {
-    "B": "300 lb would be 7.5 lb per gallon — too heavy for gasoline.",
-    "C": "332 lb is 40 gallons at the weight of water (8.3 lb/gal), not gasoline.",
-    "D": "160 lb would be only 4 lb per gallon — too light for gasoline."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-006",
-  "stem": "The fuel strainer (filter) in an aircraft fuel system is installed mainly to",
-  "options": [
-   {
-    "id": "B",
-    "text": "remove solid contaminants and help trap water before the fuel reaches the engine"
-   },
-   {
-    "id": "A",
-    "text": "cool the fuel before it reaches the engine"
-   },
-   {
-    "id": "C",
-    "text": "regulate the fuel pressure to the carburetor"
-   },
-   {
-    "id": "D",
-    "text": "measure the fuel flow to the engine"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "The strainer filters dirt, rust and other solids out of the fuel and provides a low point where water can collect and be drained, protecting the carburetor or injection unit.",
-   "whyOthersAreWrong": {
-    "A": "Cooling is not a strainer function.",
-    "C": "Pressure is regulated by the pump/regulator, not by the strainer.",
-    "D": "Flow measurement is done by a flowmeter/transducer, not the strainer."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-007",
-  "stem": "On an aircraft with left, right and crossfeed selector positions, selecting CROSSFEED allows",
-  "options": [
-   {
-    "id": "B",
-    "text": "both engines to draw fuel from either side's tanks, balancing fuel use"
-   },
-   {
-    "id": "A",
-    "text": "fuel to be transferred from one tank into the other tank"
-   },
-   {
-    "id": "C",
-    "text": "fuel to bypass the fuel strainer"
-   },
-   {
-    "id": "D",
-    "text": "the boost pumps to be switched off automatically"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "A crossfeed valve connects the left and right systems so an engine can be fed from tanks on the other side — used to balance fuel consumption or after an engine failure.",
-   "whyOthersAreWrong": {
-    "A": "Crossfeed feeds engines from the opposite side; it does not pump fuel from tank to tank.",
-    "C": "Crossfeed does not bypass the strainer; fuel still passes through the normal filtering path.",
-    "D": "The selector position does not switch the boost pumps off."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.1",
-  "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.1",
-    "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-008",
-  "stem": "The engine primer system is used to",
-  "options": [
-   {
-    "id": "B",
-    "text": "pressurize the fuel tanks before takeoff"
-   },
-   {
-    "id": "A",
-    "text": "inject a small amount of fuel into the intake (or cylinders) to help start a cold engine"
-   },
-   {
-    "id": "C",
-    "text": "drain water from the fuel strainer"
-   },
-   {
-    "id": "D",
-    "text": "prime the oil pump before the first flight of the day"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Priming sprays raw fuel into the intake manifold or directly into cylinders, giving a rich, easily ignited charge for starting a cold engine.",
-   "whyOthersAreWrong": {
-    "B": "Priming does not pressurize the tanks; tank pressure comes from venting/ram air or pumps.",
-    "C": "Draining water is done at the strainer/sump drain valve, not with the primer.",
-    "D": "The primer is part of the fuel system, not the oil system."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-009",
-  "stem": "Fuel tanks must be vented to the atmosphere mainly so that",
-  "options": [
-   {
-    "id": "A",
-    "text": "fuel vapour can be burned by the engine"
-   },
-   {
-    "id": "B",
-    "text": "the tank can be inspected without opening the filler cap"
-   },
-   {
-    "id": "D",
-    "text": "excess fuel can overflow in flight"
-   },
-   {
-    "id": "C",
-    "text": "air can enter as fuel is used, preventing a vacuum that would stop fuel flow and could collapse the tank"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "As fuel is consumed, air entering through the vent replaces it. A blocked vent lets a vacuum build up, which stops fuel flow and can even collapse the tank.",
-   "whyOthersAreWrong": {
-    "A": "The vent is not a path for vapour to the engine.",
-    "B": "Inspection access is provided by access panels and the filler, not the vent.",
-    "D": "Overflow in flight is not the vent's purpose, although the vent line also relieves pressure build-up from fuel expansion."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 1,
-  "sheetIds": [
-   "A11",
-   "C11"
-  ],
-  "id": "AF-250-010",
-  "stem": "Fuel samples are drained from the tank sumps and strainer before the first flight of the day mainly to check for",
-  "options": [
-   {
-    "id": "A",
-    "text": "the correct fuel octane rating"
-   },
-   {
-    "id": "C",
-    "text": "the fuel temperature"
-   },
-   {
-    "id": "D",
-    "text": "vapour lock in the lines"
-   },
-   {
-    "id": "B",
-    "text": "water and sediment contamination"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Water and sediment settle to the low points of the system overnight; draining a sample from each sump lets the pilot or AME check for water (which sinks below the fuel) and dirt before flight.",
-   "whyOthersAreWrong": {
-    "A": "Octane/grade is checked by colour and by fuelling records, not by a sump sample check for contamination.",
-    "C": "Fuel temperature is not measured with a sump drain sample.",
-    "D": "Vapour lock is a hot-fuel/altitude condition in the lines, not something a sump sample reveals."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-011",
-  "stem": "An integral fuel tank is best described as",
-  "options": [
-   {
-    "id": "A",
-    "text": "a rubber bladder fitted inside a wing bay"
-   },
-   {
-    "id": "C",
-    "text": "a sealed part of the aircraft structure itself, usually the wing, that holds the fuel"
-   },
-   {
-    "id": "B",
-    "text": "a removable metal tank installed in the fuselage"
-   },
-   {
-    "id": "D",
-    "text": "a ferry tank carried in the cabin for long flights"
-   }
-  ],
-  "correctOptionId": "C",
-  "explanation": {
-   "correct": "In an integral ('wet wing') tank the structure is sealed so that the wing bay itself is the tank, saving weight and space compared with a separate container.",
-   "whyOthersAreWrong": {
-    "A": "That describes a bladder-type tank.",
-    "B": "That describes a rigid removable tank.",
-    "D": "A cabin ferry tank is an auxiliary installation, not an integral tank."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-012",
-  "stem": "Water contaminates fuel and collects at the low points of tanks and lines because water",
-  "options": [
-   {
-    "id": "B",
-    "text": "is lighter than fuel and floats on top of it"
-   },
-   {
-    "id": "A",
-    "text": "is heavier than fuel and does not mix with it, so it sinks and settles"
-   },
-   {
-    "id": "C",
-    "text": "dissolves completely in gasoline and jet fuel"
-   },
-   {
-    "id": "D",
-    "text": "evaporates faster than the fuel around it"
-   }
-  ],
-  "correctOptionId": "A",
-  "explanation": {
-   "correct": "Water is denser than aviation fuel and immiscible with it, so free water sinks to sumps and low points — which is why drains are fitted there and why samples are checked there.",
-   "whyOthersAreWrong": {
-    "B": "Water does not float on fuel; it sinks, which is what makes sump draining effective.",
-    "C": "Free water does not dissolve in fuel; only a small amount can be held in suspension or solution.",
-    "D": "Water does not evaporate out of the system faster than fuel; it must be drained."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 2,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-013",
-  "stem": "A capacitance-type fuel quantity system measures fuel level by sensing",
-  "options": [
-   {
-    "id": "A",
-    "text": "the weight of the fuel pressing on the tank floor"
-   },
-   {
-    "id": "B",
-    "text": "the float position on a variable resistor"
-   },
-   {
-    "id": "D",
-    "text": "changes in electrical capacitance of a probe as fuel replaces air in the tank"
-   },
-   {
-    "id": "C",
-    "text": "the pressure at the tank outlet"
-   }
-  ],
-  "correctOptionId": "D",
-  "explanation": {
-   "correct": "A capacitance probe uses the fuel as part of a capacitor's dielectric; as the level rises, fuel (with a different dielectric constant than air) covers more of the probe and the capacitance changes, giving an accurate quantity indication.",
-   "whyOthersAreWrong": {
-    "A": "Quantity systems do not weigh the fuel on the tank floor.",
-    "B": "That describes a float-type (resistance) gauge used on simpler aircraft.",
-    "C": "Outlet pressure varies with pump operation and is not a level measurement."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "doc": "FAA-H-8083-31B",
-    "area": "Airframe",
-    "topic": "25.0",
-    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft fuel systems",
-    "note": "Draft for in-app validation."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A11",
-   "C11"
-  ],
-  "id": "AF-250-014",
-  "stem": "Before fuelling an aircraft, the fuelling nozzle and the aircraft are bonded together and grounded mainly to",
-  "options": [
-   {
-    "id": "A",
-    "text": "speed up the fuel flow rate"
-   },
-   {
-    "id": "C",
-    "text": "allow the fuel quantity gauges to read correctly"
-   },
-   {
-    "id": "B",
-    "text": "prevent a static electricity spark that could ignite fuel vapour"
-   },
-   {
-    "id": "D",
-    "text": "keep dust out of the tank"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Flowing fuel generates static charge. Bonding equalizes the electrical potential between nozzle and aircraft and grounding carries charge away, so no spark can jump at the filler opening where vapour is present.",
-   "whyOthersAreWrong": {
-    "A": "Bonding has no effect on flow rate.",
-    "C": "Gauge accuracy is not related to fuelling bonding.",
-    "D": "Dust control is a matter of caps and cleanliness, not bonding."
-   }
-  }
- },
- {
-  "ratingCode": "M",
-  "examCode": "AF",
-  "tcSectionCode": "25.0",
-  "tcSectionTitle": "Aircraft Fuel Systems",
-  "tcTopicCode": "25.2",
-  "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
-  "topicPath": [
-   {
-    "code": "25.0",
-    "title": "Aircraft Fuel Systems"
-   },
-   {
-    "code": "25.2",
-    "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
-   }
-  ],
-  "questionType": "single_choice",
-  "tags": [],
-  "status": "draft",
-  "version": 1,
-  "references": [
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "difficulty": 3,
-  "sheetIds": [
-   "A11"
-  ],
-  "id": "AF-250-015",
-  "stem": "A fuel tank is normally not filled completely to the brim when the aircraft will sit in the sun because",
-  "options": [
-   {
-    "id": "A",
-    "text": "a completely full tank makes the fuel gauges read high at all times"
-   },
-   {
-    "id": "B",
-    "text": "fuel expands as it warms, and the expansion (ullage) space prevents fuel spilling from the vents and stressing the tank"
-   },
-   {
-    "id": "C",
-    "text": "the filler cap cannot be locked on a full tank of fuel"
-   },
-   {
-    "id": "D",
-    "text": "full tanks prevent the boost pumps from priming properly"
-   }
-  ],
-  "correctOptionId": "B",
-  "explanation": {
-   "correct": "Fuel expands with temperature. Tanks are built and filled with expansion space so warm fuel has room to expand instead of being forced out of the vents or damaging the tank.",
-   "whyOthersAreWrong": {
-    "A": "Gauges are calibrated for the tank; expansion space is about thermal expansion, not gauge error.",
-    "C": "The cap locks the same whether the tank is full or not.",
-    "D": "Boost pump priming is not affected by a full tank."
-   }
-  }
- }
 ]
