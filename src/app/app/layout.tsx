@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { User, Bell, ChevronDown, LayoutGrid, Trophy } from 'lucide-react';
+import { User, Mail, ChevronDown, LayoutGrid, Trophy } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -19,15 +19,15 @@ import {
 import LogoutButton from '@/components/auth/LogoutButton';
 import { LanguageSwitcher, useLang } from '@/lib/i18n';
 
-// Sino da caixa de notificações: só aparece pra quem TEM avisos (a
-// chrome fica limpa pra quem não tem nenhum); o selo é o nº de NÃO
+// Envelope da caixa de correspondência (Charles, 2/dez/2026): a
+// caixa tem identidade de CORRESPONDÊNCIA — ícone de envelope, SEMPRE
+// visível pra quem tem sessão (antes o sino só aparecia pra quem já
+// tinha avisos, e a caixa ficava invisível); o selo é o nº de NÃO
 // lidos. Atualiza a cada navegação.
-function NotificationBell() {
+function NotificationMailbox() {
+  const { t } = useLang();
   const pathname = usePathname();
-  const [state, setState] = React.useState<{ total: number; unread: number }>({
-    total: 0,
-    unread: 0,
-  });
+  const [unread, setUnread] = React.useState(0);
   React.useEffect(() => {
     let alive = true;
     (async () => {
@@ -36,16 +36,15 @@ function NotificationBell() {
         if (!alive || !res.ok) return;
         const j = await res.json().catch(() => ({}));
         if (!alive || !j.ok) return;
-        setState({ total: (j.notifications ?? []).length, unread: j.unread ?? 0 });
+        setUnread(j.unread ?? 0);
       } catch {
-        // sem rede — sino simplesmente não aparece
+        // sem rede — o envelope fica, só o selo não atualiza
       }
     })();
     return () => {
       alive = false;
     };
   }, [pathname]);
-  if (state.total === 0) return null;
   return (
     <Button
       variant="ghost"
@@ -53,11 +52,11 @@ function NotificationBell() {
       asChild
       className="relative text-white/80 hover:text-white hover:bg-white/10"
     >
-      <Link href="/app/notifications" aria-label="Notifications">
-        <Bell className="h-4 w-4" />
-        {state.unread > 0 && (
+      <Link href="/app/notifications" aria-label={t('ntTitle')}>
+        <Mail className="h-4 w-4" />
+        {unread > 0 && (
           <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#f59e0b] px-1 text-[10px] font-bold text-white">
-            {state.unread}
+            {unread}
           </span>
         )}
       </Link>
@@ -243,7 +242,7 @@ export default function AppLayout({
 
           {/* Right: Actions */}
           <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
-            <NotificationBell />
+            <NotificationMailbox />
 
             {/* Ranking por licença (Charles, 30/nov/2026): UM ícone de
                 troféu, UM destino — a placa Top 10 de mérito. */}

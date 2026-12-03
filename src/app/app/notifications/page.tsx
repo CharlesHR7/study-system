@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { Bell, ArrowLeft } from 'lucide-react';
+import { Mail, ArrowLeft } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
@@ -8,7 +8,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { NotificationList, type NotificationRow } from '@/components/notifications/NotificationList';
 import { getHubUser } from '@/lib/hub/server';
-import { listNotifications } from '@/lib/notifications';
+import { ensureWelcomeNotification, listNotifications } from '@/lib/notifications';
 import { getHubAircraftLabels } from '@/lib/hub/aircraft';
 
 export const dynamic = 'force-dynamic';
@@ -21,6 +21,10 @@ export default async function NotificationsPage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
+  // Entrada direta na caixa (sem passar pela rota da API): semeia a
+  // boas-vindas de quem nunca teve avisos, idempotente e fail-soft.
+  await ensureWelcomeNotification(user.id);
+
   const [items, labels] = await Promise.all([
     listNotifications(user.id),
     getHubAircraftLabels(),
@@ -31,7 +35,7 @@ export default async function NotificationsPage() {
     kind: n.kind,
     title: n.title,
     aircraftLabel:
-      n.kind === 'merit_badge'
+      n.kind === 'merit_badge' || n.kind === 'welcome'
         ? 'Hangar 101'
         : n.aircraft
           ? (labels[n.aircraft] ?? n.aircraft)
@@ -50,7 +54,7 @@ export default async function NotificationsPage() {
         </Button>
       </div>
       <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-        <Bell className="h-6 w-6 text-[#f59e0b]" />
+        <Mail className="h-6 w-6 text-[#f59e0b]" />
         <T k="ntTitle" />
       </h1>
       {rows.length === 0 ? (

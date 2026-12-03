@@ -17,6 +17,34 @@ export type NotificationItem = {
   readAt: Date | null;
 };
 
+// Boas-vindas da caixa de correspondência (Charles, 2/dez/2026): quem
+// NUNCA teve nenhum aviso encontra UMA mensagem de boas-vindas à
+// espera no primeiro acesso. O snapshot é em inglês, como os demais
+// títulos do sistema (o idioma do usuário vive só no aparelho, em
+// localStorage — não chega ao servidor).
+const WELCOME_TITLE =
+  'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. Tap this message to see how the site works.';
+
+/**
+ * Semeia a boas-vindas se — e só se — o usuário ainda não tem NENHUM
+ * aviso. Uma única vez por usuário, garantido pela chave primária
+ * determinística `welcome_<userId>`: duas corridas simultâneas podem
+ * passar as duas na contagem zero, mas só uma grava — a outra bate na
+ * PK e é engolida. Fail-soft: nunca quebra o fluxo (e enquanto a
+ * tabela não existe em produção, degrada pra nada).
+ */
+export async function ensureWelcomeNotification(userId: string): Promise<void> {
+  try {
+    const total = await prisma.appNotification.count({ where: { userId } });
+    if (total > 0) return;
+    await prisma.appNotification.create({
+      data: { id: `welcome_${userId}`, userId, kind: 'welcome', title: WELCOME_TITLE },
+    });
+  } catch {
+    /* boas-vindas nunca quebram o fluxo */
+  }
+}
+
 export async function getNotificationSummary(
   userId: string,
 ): Promise<{ total: number; unread: number }> {
@@ -52,13 +80,16 @@ export async function listNotifications(userId: string): Promise<NotificationIte
   }
 }
 
-/** Pra onde o toque na notificação leva: direto ao tópico (Hub) ou
- *  à placa do ranking (badge de mérito). */
+/** Pra onde o toque na notificação leva: direto ao tópico (Hub), à
+ *  placa do ranking (badge de mérito) ou à página que explica como o
+ *  site funciona (boas-vindas → ROUTES.instructions, /instructions —
+ *  "How to use Hangar 101"; Charles, 2/dez/2026). */
 export function notificationTarget(n: {
   kind?: string | null;
   postId: string | null;
   aircraft: string | null;
 }): string {
+  if (n.kind === 'welcome') return '/instructions';
   if (n.kind === 'merit_badge') return '/app/ranking';
   if (n.postId && n.aircraft) return `/app/hub-one/${n.aircraft}/${n.postId}`;
   return '/app/hub-one/queue';
