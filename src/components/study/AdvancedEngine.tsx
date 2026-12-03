@@ -782,6 +782,22 @@ function AdvancedEngine({
     } catch { /* ignore */ }
   }
 
+  // Contador de saldo do nível gratuito (dono, 3/dez/2026): lê dos
+  // mesmos contadores readUsage/writeUsage; saldo = teto − usado.
+  // Actualiza ao montar, ao trocar de ecrã (voltar à home) e logo após
+  // cada arranque de sessão — o saldo desce na hora.
+  const [usage, setUsage] = useState({ flashcards: 0, practice: 0, test: 0 });
+  const refreshUsage = () =>
+    setUsage({
+      flashcards: readUsage('flashcards'),
+      practice: readUsage('practice'),
+      test: readUsage('test'),
+    });
+  useEffect(() => {
+    refreshUsage();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [licenseId, moduleId, screenMode]);
+
   const [lockedQuestions, setLockedQuestions] = useState<
     Record<QuestionId, boolean>
   >({});
@@ -1162,14 +1178,14 @@ function AdvancedEngine({
     if (caps) {
       if (modeToUse === 'flashcard') {
         const used = readUsage('flashcards');
-        const remaining = caps.flashcardsPerDay - used;
-        if (Number.isFinite(remaining) && remaining <= 0) {
+        if (used >= caps.flashcardsPerDay) {
           setLimitNotice('flashcards');
           return;
         }
-        // Consume by deck size (perceived experience)
-        const consume = Math.max(1, Math.min(totalQuestionsSelected || deck.length, remaining));
-        writeUsage('flashcards', used + consume);
+        // Consome por uso (decisão do dono, 3/dez/2026): cada sessão de
+        // Flashcards soma +1, como Prática e Prova — o teto diário conta
+        // sessões, não o tamanho do deck.
+        writeUsage('flashcards', used + 1);
       }
       if (modeToUse === 'practice') {
         const used = readUsage('practice');
@@ -1191,6 +1207,8 @@ function AdvancedEngine({
 
     // Passou pelo teto: a sessão vai começar — o aviso de limite sai.
     setLimitNotice(null);
+    // O uso acabou de ser consumido: o contador de saldo desce na hora.
+    refreshUsage();
 
     if (modeToUse === 'test') {
       const testQuestions = buildTestExamQuestions(
@@ -1842,6 +1860,18 @@ function AdvancedEngine({
                   <p className="text-xs text-[#64748b]">
                     {t('stFlashDesc')}
                   </p>
+                  {plan === 'basic' && caps ? (
+                    <p className="mt-1 text-xs font-medium text-[#64748b]">
+                      {t('ucBalanceToday')
+                        .replace(
+                          '{left}',
+                          String(
+                            Math.max(0, caps.flashcardsPerDay - usage.flashcards),
+                          ),
+                        )
+                        .replace('{total}', String(caps.flashcardsPerDay))}
+                    </p>
+                  ) : null}
                 </div>
                 <Button
                   disabled={totalQuestionsSelected === 0}
@@ -1858,6 +1888,16 @@ function AdvancedEngine({
                   <p className="text-xs text-[#64748b]">
                     {t('stPracticeDesc')}
                   </p>
+                  {plan === 'basic' && caps ? (
+                    <p className="mt-1 text-xs font-medium text-[#64748b]">
+                      {t('ucBalanceToday')
+                        .replace(
+                          '{left}',
+                          String(Math.max(0, caps.practicePerDay - usage.practice)),
+                        )
+                        .replace('{total}', String(caps.practicePerDay))}
+                    </p>
+                  ) : null}
                 </div>
                 <Button
                   disabled={totalQuestionsSelected === 0}
@@ -1874,6 +1914,16 @@ function AdvancedEngine({
                   <p className="text-xs text-[#64748b]">
                     {t('stTestDesc')}
                   </p>
+                  {plan === 'basic' && caps ? (
+                    <p className="mt-1 text-xs font-medium text-[#64748b]">
+                      {t('ucBalanceWeek')
+                        .replace(
+                          '{left}',
+                          String(Math.max(0, caps.testsPerWeek - usage.test)),
+                        )
+                        .replace('{total}', String(caps.testsPerWeek))}
+                    </p>
+                  ) : null}
                 </div>
                 <Button
                   disabled={totalQuestionsSelected === 0}
@@ -1912,6 +1962,32 @@ function AdvancedEngine({
         ? currentQuestion.tcTopicCode
         : null;
 
+    // Saldo do modo activo (só nível gratuito): a sessão que está a
+    // correr já consumiu o uso — a pílula mostra o que resta depois dela.
+    const activeKind = isFlashcard
+      ? 'flashcards'
+      : studyMode === 'practice'
+        ? 'practice'
+        : 'test';
+    const activeCap =
+      activeKind === 'flashcards'
+        ? caps?.flashcardsPerDay
+        : activeKind === 'practice'
+          ? caps?.practicePerDay
+          : caps?.testsPerWeek;
+    const activeLeft =
+      activeCap != null
+        ? Math.max(0, activeCap - usage[activeKind])
+        : null;
+    const activePillKey =
+      activeKind === 'test'
+        ? activeLeft === 1
+          ? 'ucPillWeekOne'
+          : 'ucPillWeekMany'
+        : activeLeft === 1
+          ? 'ucPillTodayOne'
+          : 'ucPillTodayMany';
+
     return (
       <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-4xl mx-auto space-y-6">
@@ -1935,6 +2011,20 @@ function AdvancedEngine({
                   </>
                 )}
               </div>
+
+              {plan === 'basic' && activeLeft != null ? (
+                <div>
+                  <span className="inline-flex items-center gap-1 rounded-full border border-[#d7dee8] bg-white px-2 py-0.5 text-[11px] font-medium text-[#64748b]">
+                    {isFlashcard
+                      ? t('stFlash')
+                      : studyMode === 'practice'
+                        ? t('stPractice')
+                        : t('stTest')}
+                    {' · '}
+                    {t(activePillKey).replace('{left}', String(activeLeft))}
+                  </span>
+                </div>
+              ) : null}
 
               <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
                 {moduleTitle}
