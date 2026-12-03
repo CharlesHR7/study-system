@@ -14,6 +14,7 @@ import {
   HUB_SPECIALIST_THRESHOLD,
   hubAircraftShortLabel,
 } from '@/lib/hub/constants';
+import { getHubAircraftLabels } from '@/lib/hub/aircraft';
 
 export type HubUser = {
   id: string;
@@ -156,6 +157,58 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     isFoundingModerator,
     isModerator: isFoundingModerator || appointed,
   };
+}
+
+export type HubLobbyActivity = {
+  /** Discussão mais recente do Hub (qualquer autor) — o aperitivo do cartão. */
+  latest: { title: string; aircraftLabel: string; at: string } | null;
+  /**
+   * Instantes (ISO) dos posts recentes de OUTROS autores (janela de 30
+   * dias, teto de 200) — o cliente conta quantos são posteriores à
+   * última visita do usuário ao Hub (marcador local) e acende o selo.
+   */
+  recentAts: string[];
+};
+
+/**
+ * Actividade do Hub pra porta do saguão (Charles, 2026-12-02): os posts
+ * estavam invisíveis — "se postarem ninguém vê, fica escondido dentro
+ * do cartão do Hub". O cartão passa a mostrar selo de novidades +
+ * título da discussão mais recente, estilo WhatsApp, pra puxar o
+ * clique por curiosidade. Só posts REAIS e visíveis: o HubPost não tem
+ * estado oculto/pendente — tudo o que existe na tabela é o que as
+ * listagens do Hub mostram (sinalização é só sinal; moderação não
+ * esconde post). Falha de banco degrada pra "sem actividade" — o
+ * saguão nunca quebra por causa do selo.
+ */
+export async function getHubLobbyActivity(userId: string): Promise<HubLobbyActivity> {
+  try {
+    const since = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000);
+    const [latest, recent] = await Promise.all([
+      prisma.hubPost.findFirst({
+        orderBy: { createdAt: 'desc' },
+        select: { title: true, aircraft: true, createdAt: true },
+      }),
+      prisma.hubPost.findMany({
+        where: { createdAt: { gte: since }, authorId: { not: userId } },
+        orderBy: { createdAt: 'desc' },
+        take: 200,
+        select: { createdAt: true },
+      }),
+    ]);
+    if (!latest) return { latest: null, recentAts: [] };
+    const labels = await getHubAircraftLabels();
+    return {
+      latest: {
+        title: latest.title,
+        aircraftLabel: labels[latest.aircraft] ?? hubAircraftShortLabel(latest.aircraft),
+        at: latest.createdAt.toISOString(),
+      },
+      recentAts: recent.map((r) => r.createdAt.toISOString()),
+    };
+  } catch {
+    return { latest: null, recentAts: [] };
+  }
 }
 
 /**

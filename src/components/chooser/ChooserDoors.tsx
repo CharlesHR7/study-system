@@ -21,7 +21,9 @@ const FAM = getFamily('fam');
 const AME_PRODUCT_IDS = licenceProducts(AME).map((p) => p.id);
 const FAA_PRODUCT_IDS = licenceProducts(FAA).map((p) => p.id);
 import type { HubPinDescriptor } from '@/lib/hub/constants';
+import type { HubLobbyActivity } from '@/lib/hub/server';
 import { LevelPins } from '@/components/hub/LevelPin';
+import { HUB_LAST_VISIT_KEY } from '@/components/hub/HubVisitMarker';
 // As peças da porta (Medallion/DoorShell/DoorHead) moram em
 // ./DoorCard desde o estágio 4 do Esqueleto da Vitrine — o MESMO
 // componente alimenta o saguão e a faixa de portas da landing.
@@ -65,14 +67,17 @@ export default function ChooserDoors({
   hubPoints,
   hubValidated,
   hubPendingCount = 0,
+  hubActivity,
 }: {
   hubPins: HubPinDescriptor[];
   hubPoints: number;
   hubValidated: number;
   hubPendingCount?: number;
+  hubActivity?: HubLobbyActivity;
 }) {
   const { t, lang } = useLang();
   const [state, setState] = useState<StudentState | null>(null);
+  const [hubNewCount, setHubNewCount] = useState(0);
 
   const fmtDate = (iso: string | null | undefined) => {
     if (!iso) return null;
@@ -93,6 +98,26 @@ export default function ChooserDoors({
       alive = false;
     };
   }, []);
+
+  // Selo de novidades do Hub (Charles, 2026-12-02): posts de OUTROS
+  // autores desde a última visita do usuário ao Hub (carimbo local
+  // gravado pelo HubVisitMarker). Sem carimbo neste aparelho, janela
+  // fixa honesta: os últimos 7 dias. Os instantes vêm do servidor
+  // (janela de 30 dias) — número nenhum é inventado no cliente.
+  useEffect(() => {
+    if (!hubActivity) return;
+    let cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    try {
+      const raw = window.localStorage.getItem(HUB_LAST_VISIT_KEY);
+      if (raw) {
+        const parsed = Date.parse(raw);
+        if (!Number.isNaN(parsed)) cutoff = parsed;
+      }
+    } catch {
+      // sem storage — fica a janela de 7 dias
+    }
+    setHubNewCount(hubActivity.recentAts.filter((at) => Date.parse(at) > cutoff).length);
+  }, [hubActivity]);
 
   // Estado real da porta AME: licenças com plano pago (premium/standard
   // gravado no entitlement) — a MESMA fonte que /api/me/student serve.
@@ -243,6 +268,27 @@ export default function ChooserDoors({
             <LevelPins pins={hubPins} />
             <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
           </div>
+          {hubNewCount > 0 && (
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+              {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
+                count: hubNewCount > 99 ? '99+' : hubNewCount,
+              })}
+            </p>
+          )}
+          {hubActivity?.latest && (
+            <div className="mt-3">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+                {t('chHubLatest')} · {hubActivity.latest.aircraftLabel}
+              </div>
+              <p
+                className="truncate text-sm font-semibold text-[#0d213f]"
+                title={hubActivity.latest.title}
+              >
+                {hubActivity.latest.title}
+              </p>
+            </div>
+          )}
           {hubPendingCount > 0 && (
             <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-xs font-bold text-[#92400e]">
               {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}

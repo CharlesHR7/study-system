@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { redirect } from 'next/navigation';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
-import { getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
+import { getHubLobbyActivity, getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { formatEditorialDate, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
@@ -31,10 +31,11 @@ export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [profile, headlines, timeline] = await Promise.all([
+  const [profile, headlines, timeline, hubActivity] = await Promise.all([
     getHubProfile(user),
     getLatestNews(3),
     getHistoryTimeline(),
+    getHubLobbyActivity(user.id),
   ]);
   const hubPins = hubPinDescriptors(profile);
   // Trabalho esperando o especialista/moderador: a porta do Hub mostra
@@ -77,6 +78,7 @@ export default async function AppHomePage() {
           hubPoints={profile.pointsBalance}
           hubValidated={profile.validatedTotal}
           hubPendingCount={hubPendingCount}
+          hubActivity={hubActivity}
         />
 
         {/* Vida editorial — inglês fixo, nível Hangar 101. */}
