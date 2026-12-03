@@ -13,7 +13,7 @@ import {
 
 /**
  * Missão 4 · NF-02 — pílulas públicas da comunidade ("N aviadores
- * registados · N online agora"), na landing (variante `dark`, sobre a
+ * registados · N sessões activas"), na landing (variante `dark`, sobre a
  * faixa navy) e no Lobby (variante `light`). Os números vêm de
  * GET /api/community/stats — contagens reais, sem inflação.
  *

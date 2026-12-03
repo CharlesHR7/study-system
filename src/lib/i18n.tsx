@@ -1617,8 +1617,8 @@ const dict = {
     insForum4: "Hub One stays the technical community by aircraft: validated troubleshooting answers there earn Hub points (vouches). Forum answers earn recognition — the accepted-answer count on your profile — never points.",
     cmRegisteredOne: "{n} aviator registered",
     cmRegisteredMany: "{n} aviators registered",
-    cmOnlineOne: "{n} online now",
-    cmOnlineMany: "{n} online now",
+    cmOnlineOne: "{n} active session",
+    cmOnlineMany: "{n} active sessions",
 
   },
   pt: {
@@ -3226,8 +3226,8 @@ const dict = {
     insForum4: "O Hub One continua a comunidade técnica por aeronave: as respostas de pane validadas lá valem pontos do Hub (vouches). As respostas do fórum valem reconhecimento — a contagem de respostas aceites no seu perfil — nunca pontos.",
     cmRegisteredOne: "{n} aviador registado",
     cmRegisteredMany: "{n} aviadores registados",
-    cmOnlineOne: "{n} online agora",
-    cmOnlineMany: "{n} online agora",
+    cmOnlineOne: "{n} sessão activa",
+    cmOnlineMany: "{n} sessões activas",
 
   },
   es: {
@@ -4835,8 +4835,8 @@ const dict = {
     insForum4: "Hub One sigue siendo la comunidad técnica por aeronave: las respuestas de fallas validadas allí valen puntos del Hub (vouches). Las respuestas del foro valen reconocimiento — el conteo de respuestas aceptadas en tu perfil — nunca puntos.",
     cmRegisteredOne: "{n} aviador registrado",
     cmRegisteredMany: "{n} aviadores registrados",
-    cmOnlineOne: "{n} en línea ahora",
-    cmOnlineMany: "{n} en línea ahora",
+    cmOnlineOne: "{n} sesión activa",
+    cmOnlineMany: "{n} sesiones activas",
 
   },
 } as const;

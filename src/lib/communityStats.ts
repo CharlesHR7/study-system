@@ -1,6 +1,6 @@
 /**
  * Missão 4 · NF-02 — contadores públicos de comunidade (pedido do dono,
- * 3/dez/2026): total de contas registadas + utilizadores "online agora",
+ * 3/dez/2026): total de contas registadas + contas com sessão activa,
  * visíveis a TODOS na landing e no Lobby.
  *
  * HONESTIDADE (regra do dono): os números são REAIS — contagens directas
@@ -18,10 +18,13 @@
  * as outras sessões), há no máximo UMA sessão viva por conta; contamos
  * utilizadores distintos de qualquer forma, para o número continuar
  * verdade mesmo se essa regra mudar. Ressalva conhecida e aceite: a
- * sessão dura até 30 dias, logo "online" significa "com sessão viva"
+ * sessão dura até 30 dias, logo o contador significa "com sessão viva"
  * (entrou e a sessão não expirou nem foi revogada no logout) — NÃO
  * actividade neste minuto. Não actualizamos nenhum timestamp para
- * fazer o número parecer outra coisa.
+ * fazer o número parecer outra coisa. Por isso a etiqueta na UI diz
+ * "sessões activas / active sessions" (corrigida no deploy controlado
+ * da Missão 4, 3/dez/2026, por decisão do dono — a etiqueta anterior
+ * "online agora / online now" era mais forte que o critério).
  *
  * Este ficheiro é lógica PURA (sem BD, sem React) — testável em
  * `scripts/test-community-stats.mjs`. A contagem vive em

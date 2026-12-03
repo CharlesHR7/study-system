@@ -52,8 +52,8 @@ check('onlineKey(0)', lib.onlineKey(0) === 'cmOnlineMany');
 // --- {n} filling / locale grouping (number itself never altered) -------
 check('fillCount en grouping', lib.fillCount('{n} aviators registered', 1234, 'en') === '1,234 aviators registered');
 check('fillCount pt grouping', lib.fillCount('{n} aviadores registados', 1234, 'pt') === '1.234 aviadores registados');
-check('fillCount es grouping', lib.fillCount('{n} en línea ahora', 1234, 'es') === '1234 en línea ahora');
-check('fillCount small number untouched', lib.fillCount('{n} online now', 1, 'en') === '1 online now');
+check('fillCount es grouping', lib.fillCount('{n} sesión activa', 1234, 'es') === '1234 sesión activa');
+check('fillCount small number untouched', lib.fillCount('{n} active session', 1, 'en') === '1 active session');
 check('fillCount unknown lang falls back', lib.fillCount('{n} x', 5, 'fr') === '5 x');
 
 // --- TTL cache ------------------------------------------------------------
@@ -75,9 +75,9 @@ for (const key of ['cmRegisteredOne', 'cmRegisteredMany', 'cmOnlineOne', 'cmOnli
   check(`i18n key ${key} present ×3 (en/pt/es)`, count === 3, `found ${count}`);
 }
 for (const text of [
-  '{n} aviator registered', '{n} aviators registered', '{n} online now',
-  '{n} aviador registado', '{n} aviadores registados', '{n} online agora',
-  '{n} aviador registrado', '{n} aviadores registrados', '{n} en línea ahora',
+  '{n} aviator registered', '{n} aviators registered', '{n} active session',
+  '{n} aviador registado', '{n} aviadores registados', '{n} sessão activa',
+  '{n} aviador registrado', '{n} aviadores registrados', '{n} sesión activa',
 ]) {
   check(`i18n text "${text}"`, i18n.includes(text));
 }
