@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useRouter } from 'next/navigation';
-import { Bell, Mail, Trophy } from 'lucide-react';
+import { Bell, Mail, Megaphone, Trophy } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 
@@ -48,6 +48,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
           <span className="flex items-start gap-3">
             {n.kind === 'merit_badge' ? (
               <Trophy className={`mt-0.5 h-4 w-4 shrink-0 ${n.read ? 'text-[#94a3b8]' : 'text-[#f59e0b]'}`} />
+            ) : n.kind === 'release' ? (
+              <Megaphone className={`mt-0.5 h-4 w-4 shrink-0 ${n.read ? 'text-[#94a3b8]' : 'text-[#f59e0b]'}`} />
             ) : n.kind === 'welcome' ? (
               <Mail className={`mt-0.5 h-4 w-4 shrink-0 ${n.read ? 'text-[#94a3b8]' : 'text-[#f59e0b]'}`} />
             ) : (
@@ -64,7 +66,9 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
               <span className="mt-0.5 block text-xs text-[#64748b]">
                 {n.kind === 'merit_badge'
                   ? `${n.aircraftLabel} · ${t('rkNotifKind')} · ${n.dateLabel}`
-                  : n.kind === 'welcome'
+                  : n.kind === 'release'
+                    ? `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${n.dateLabel}`
+                    : n.kind === 'welcome'
                     ? `${n.aircraftLabel} · ${t('ntWelcomeKind')} · ${n.dateLabel}`
                     : `${n.aircraftLabel} · ${t('ntWaitingValidation')} · ${n.dateLabel}`}
               </span>

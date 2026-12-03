@@ -35,7 +35,7 @@ export default async function NotificationsPage() {
     kind: n.kind,
     title: n.title,
     aircraftLabel:
-      n.kind === 'merit_badge' || n.kind === 'welcome'
+      n.kind === 'merit_badge' || n.kind === 'welcome' || n.kind === 'release'
         ? 'Hangar 101'
         : n.aircraft
           ? (labels[n.aircraft] ?? n.aircraft)

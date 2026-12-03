@@ -72,6 +72,11 @@ export default async function AdminPanelPage() {
       body: 'Post the dated news of the Aviation News section (newest first). Editorial content is always in English. Drafts stay invisible until published.',
     },
     {
+      href: '/app/admin/releases',
+      title: 'Release notices',
+      body: 'Broadcast a short “what’s new” note to every user’s mailbox. Owner rule: every deploy with user-visible changes gets one — what changed for THEM, in plain language. One slug per notice; re-sending never duplicates.',
+    },
+    {
       href: '/app/admin/history',
       title: 'History of Aviation',
       body: 'Feed the chronological timeline — manufacturers and aircraft, ordered by year. Editorial content is always in English. Drafts stay invisible until published.',
