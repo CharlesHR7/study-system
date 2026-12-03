@@ -24,8 +24,11 @@ const AME_PRODUCT_IDS = licenceProducts(AME).map((p) => p.id);
 const FAA_PRODUCT_IDS = licenceProducts(FAA).map((p) => p.id);
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import type { HubLobbyActivity } from '@/lib/hub/server';
+import type { ForumLobbyActivity } from '@/lib/forum/server';
+import { forumBoardBySlug } from '@/lib/forum/constants';
 import { LevelPins } from '@/components/hub/LevelPin';
 import { HUB_LAST_VISIT_KEY } from '@/components/hub/HubVisitMarker';
+import { FORUM_LAST_VISIT_KEY } from '@/components/forum/ForumVisitMarker';
 // As peças da porta (Medallion/DoorShell/DoorHead) moram em
 // ./DoorCard desde o estágio 4 do Esqueleto da Vitrine — o MESMO
 // componente alimenta o saguão e a faixa de portas da landing.
@@ -71,6 +74,7 @@ export default function ChooserDoors({
   hubPendingCount = 0,
   hubActivity,
   forumStats,
+  forumActivity,
 }: {
   hubPins: HubPinDescriptor[];
   hubPoints: number;
@@ -78,10 +82,12 @@ export default function ChooserDoors({
   hubPendingCount?: number;
   hubActivity?: HubLobbyActivity;
   forumStats?: { topics: number };
+  forumActivity?: ForumLobbyActivity;
 }) {
   const { t, lang } = useLang();
   const [state, setState] = useState<StudentState | null>(null);
   const [hubNewCount, setHubNewCount] = useState(0);
+  const [forumNewCount, setForumNewCount] = useState(0);
 
   const fmtDate = (iso: string | null | undefined) => {
     if (!iso) return null;
@@ -122,6 +128,31 @@ export default function ChooserDoors({
     }
     setHubNewCount(hubActivity.recentAts.filter((at) => Date.parse(at) > cutoff).length);
   }, [hubActivity]);
+
+  // Selo de novidades do fórum (Charles, 2026-12-03): o MESMO padrão
+  // do Hub — tópicos de OUTROS autores desde a última visita do
+  // usuário ao fórum (carimbo local gravado pelo ForumVisitMarker).
+  // Sem carimbo neste aparelho, janela fixa honesta: os últimos 7
+  // dias. Os instantes vêm do servidor (janela de 30 dias).
+  useEffect(() => {
+    if (!forumActivity) return;
+    let cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    try {
+      const raw = window.localStorage.getItem(FORUM_LAST_VISIT_KEY);
+      if (raw) {
+        const parsed = Date.parse(raw);
+        if (!Number.isNaN(parsed)) cutoff = parsed;
+      }
+    } catch {
+      // sem storage — fica a janela de 7 dias
+    }
+    setForumNewCount(forumActivity.recentAts.filter((at) => Date.parse(at) > cutoff).length);
+  }, [forumActivity]);
+
+  // Quadro do tópico mais recente do fórum (rótulo do aperitivo).
+  const forumLatestBoard = forumActivity?.latest
+    ? forumBoardBySlug(forumActivity.latest.board)
+    : null;
 
   // Estado real da porta AME: licenças com plano pago (premium/standard
   // gravado no entitlement) — a MESMA fonte que /api/me/student serve.
@@ -323,6 +354,28 @@ export default function ChooserDoors({
               ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
               : ' '}
           </p>
+          {forumNewCount > 0 && (
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
+              {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
+                count: forumNewCount > 99 ? '99+' : forumNewCount,
+              })}
+            </p>
+          )}
+          {forumActivity?.latest && (
+            <div className="mt-3">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+                {t('chForumLatest')}
+                {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
+              </div>
+              <p
+                className="truncate text-sm font-semibold text-[#0d213f]"
+                title={forumActivity.latest.title}
+              >
+                {forumActivity.latest.title}
+              </p>
+            </div>
+          )}
         </DoorShell>
       </Link>
 

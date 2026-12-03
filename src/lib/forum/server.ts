@@ -427,6 +427,58 @@ export async function getForumDoorStats(): Promise<{ topics: number }> {
   }
 }
 
+export type ForumLobbyActivity = {
+  /** Tópico mais recente do fórum (qualquer autor) — o aperitivo do cartão. */
+  latest: { title: string; board: string; at: string } | null;
+  /**
+   * Instantes (ISO) dos tópicos recentes de OUTROS autores (janela de
+   * 30 dias, teto de 200) — o cliente conta quantos são posteriores à
+   * última visita do usuário ao fórum (marcador local) e acende o selo.
+   */
+  recentAts: string[];
+};
+
+/**
+ * Actividade do fórum pra porta do saguão (Charles, 2026-12-03): o
+ * dono pediu o sinal estilo WhatsApp no cartão principal — "se alguém
+ * abrir uma pergunta", quem passa pelo saguão tem de VER. Espelha o
+ * getHubLobbyActivity: selo verde com a contagem de tópicos novos
+ * desde a última visita (marcador local gravado pelo ForumVisitMarker)
+ * + título do tópico mais recente com o quadro. Só tópicos REAIS e
+ * visíveis: o ForumTopic não tem estado oculto — tudo o que existe na
+ * tabela é o que as listagens do fórum mostram. Os próprios tópicos do
+ * usuário nunca contam como novidade. Falha de banco degrada pra "sem
+ * actividade" — o saguão nunca quebra por causa do selo.
+ */
+export async function getForumLobbyActivity(userId: string): Promise<ForumLobbyActivity> {
+  try {
+    const since = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000);
+    const [latest, recent] = await Promise.all([
+      prisma.forumTopic.findFirst({
+        orderBy: { createdAt: 'desc' },
+        select: { title: true, board: true, createdAt: true },
+      }),
+      prisma.forumTopic.findMany({
+        where: { createdAt: { gte: since }, authorId: { not: userId } },
+        orderBy: { createdAt: 'desc' },
+        take: 200,
+        select: { createdAt: true },
+      }),
+    ]);
+    if (!latest) return { latest: null, recentAts: [] };
+    return {
+      latest: {
+        title: latest.title,
+        board: latest.board,
+        at: latest.createdAt.toISOString(),
+      },
+      recentAts: recent.map((r) => r.createdAt.toISOString()),
+    };
+  } catch {
+    return { latest: null, recentAts: [] };
+  }
+}
+
 // ─── Sinalizações do fórum pra fila de moderação existente ──────────
 export type ForumFlagRow = {
   id: string;
