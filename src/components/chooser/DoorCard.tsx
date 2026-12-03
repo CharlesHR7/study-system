@@ -92,7 +92,7 @@ export function DoorHead({
         <span
           className={
             badgeClassName ??
-            'rounded-full bg-[#eef1f5] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#64748b]'
+            'rounded-full bg-[#eef1f5] px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-[#64748b]'
           }
         >
           {badge}
@@ -135,7 +135,7 @@ export function DoorCard({
           emblem={<Medallion src={emblem} alt={name} dimmed />}
           name={name}
           badge={t('hmComingSoon')}
-          badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]"
+          badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]"
         />
         <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{line}</p>
       </DoorShell>
@@ -145,7 +145,7 @@ export function DoorCard({
           emblem={<Medallion src={emblem} alt={name} />}
           name={name}
           badge={status === 'live' ? t('pvLive') : undefined}
-          badgeClassName="rounded-full bg-emerald-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-800"
+          badgeClassName="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800"
           plain={status === 'none'}
         />
         <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{line}</p>

@@ -304,7 +304,7 @@ export default function ChooserDoors({
               o da landing (DoorCard ramo `coming`): casca tracejada,
               medalhão dessaturado, selo tracejado. Sem opacity-75. */}
           <DoorShell dashed>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]" />
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
@@ -337,7 +337,7 @@ export default function ChooserDoors({
               o da landing (DoorCard ramo `coming`): casca tracejada,
               medalhão dessaturado, selo tracejado. Sem opacity-75. */}
           <DoorShell dashed>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]" />
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
@@ -393,7 +393,7 @@ export default function ChooserDoors({
           </div>
           {hubActivity?.latest && (
             <div className="mt-3">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 {t('chHubLatest')} · {hubActivity.latest.aircraftLabel}
               </div>
               <p
@@ -457,7 +457,7 @@ export default function ChooserDoors({
           </div>
           {forumActivity?.latest && (
             <div className="mt-3">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-[#64748b]">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 {t('chForumLatest')}
                 {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
               </div>

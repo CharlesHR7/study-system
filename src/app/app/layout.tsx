@@ -118,7 +118,7 @@ function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' |
             {/* AD-04 (Missão 4): o selo "em breve" do menu usa o
                 MESMO tratamento do padrão único (tracejado, como o
                 ramo `coming` de DoorCard) — sem redesenhar o menu. */}
-            <span className="ml-auto rounded-full border border-dashed border-[#cbd5e1] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]">
+            <span className="ml-auto rounded-full border border-dashed border-[#cbd5e1] px-2 py-0.5 text-xs font-semibold uppercase tracking-wider text-[#64748b]">
               {t('fmComingSoon')}
             </span>
           </DropdownMenuItem>
