@@ -38,8 +38,8 @@ check('moderators page orders HubModerator by appointedAt (schema field)',
   /orderBy: \{ appointedAt: 'desc' \}/.test(fs.readFileSync('src/app/app/admin/moderators/page.tsx', 'utf8')));
 check('signatory verify no longer writes phantom signatureUpdatedAt',
   !/signatureUpdatedAt/.test(fs.readFileSync('src/app/api/signatory/verify/route.ts', 'utf8')));
-check('getUserEmailServer awaits cookies()/headers() (Next 15)',
-  /\(await cookies\(\)\)/.test(fs.readFileSync('src/lib/getUserEmailServer.ts', 'utf8')));
+check('getUserEmailServer stays DELETED (F14 — unsigned-cookie identity helper, no callers)',
+  !fs.existsSync('src/lib/getUserEmailServer.ts'));
 for (const p of ['src/app/question/[id]/page.tsx', 'src/app/sign/[token]/page.tsx', 'src/app/signatory/verify/[token]/page.tsx']) {
   check(`${p} uses Promise params`, /params: Promise<\{/.test(fs.readFileSync(p, 'utf8')));
 }
