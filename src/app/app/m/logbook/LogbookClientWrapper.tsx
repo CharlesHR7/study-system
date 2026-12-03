@@ -33,5 +33,5 @@ export default function LogbookClientWrapper() {
     return <div className="p-6 text-gray-700">Loading logbook…</div>;
   }
 
-  return <LogbookUI logbookId={logbookId} />;
+  return <LogbookUI logbookId={logbookId} licenceKey="m" />;
 }

@@ -2,6 +2,16 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import {
+  getLogbookTaskGroups,
+  groupRanges,
+  countTasks,
+  arraysToTaskStateById,
+  taskStateByIdToArrays,
+  legacyArraysToTaskStateById,
+  type TaskEntryState,
+  type TaskStatus,
+} from '@/lib/logbookTasks';
 
 /* ============================
    API helpers
@@ -42,14 +52,6 @@ async function apiSendVerify(signatoryId: string) {
    Types
 ============================ */
 
-type TaskGroup = {
-  ata: string;
-  title: string;
-  tasks: string[];
-};
-
-type TaskStatus = 'pending' | 'signed' | 'na';
-
 type SignatoryStatus = 'DRAFT' | 'VERIFIED' | 'PENDING';
 
 type Signatory = {
@@ -75,57 +77,35 @@ const cx = (...classes: Array<string | false | null | undefined>) =>
 
 const LOGO_SRC = '/ame-one-logo.png'; // put in /public
 
-const TASK_GROUPS: TaskGroup[] = [
-  {
-    ata: '05',
-    title: 'Time limits Mtce Checks',
-    tasks: [
-      '100 hour check (general aviation aircraft)',
-      'Involvement in A,B or C check (transport category aircraft)',
-      'Review records for compliance with airworthiness directives',
-      'Review records for compliance with component life limits',
-      'Inspection following heavy landing',
-      'Inspection following lightning strike',
-    ],
-  },
-  {
-    ata: '06',
-    title: 'Dimensions/Areas',
-    tasks: ['Locate components by station number', 'Perform symmetry check'],
-  },
-  {
-    ata: '07',
-    title: 'Lifting/Shoring',
-    tasks: [
-      'Jack aircraft nose or tail wheel',
-      'Jack complete aircraft',
-      'Sling or trestle major component',
-    ],
-  },
-];
-
-const GROUP_RANGES = (() => {
-  const ranges: { start: number; end: number }[] = [];
-  let idx = 0;
-  TASK_GROUPS.forEach((g) => {
-    const start = idx;
-    const end = idx + g.tasks.length - 1;
-    ranges.push({ start, end });
-    idx = end + 1;
-  });
-  return ranges;
-})();
-
-const TOTAL_ROWS =
-  GROUP_RANGES.length > 0 ? GROUP_RANGES[GROUP_RANGES.length - 1].end + 1 : 0;
-
 const signatoryRows = Array.from({ length: 15 }, (_, i) => i);
 
 function storageKey(logbookId: string, suffix: string) {
   return `ameone_logbook_${logbookId}_${suffix}`;
 }
 
-export default function LogbookUI({ logbookId }: { logbookId: string }) {
+export default function LogbookUI({
+  logbookId,
+  licenceKey = 'm',
+}: {
+  logbookId: string;
+  licenceKey?: string;
+}) {
+  // The task list belongs to the logbook's route (M/E/S/Balloons), not
+  // to the cover-letter selector: TC AWM 566 Appendix B – Part 1 gives
+  // M and E the same 386-task ATA pool, S adds its 104 specific tasks
+  // (490 total), and Balloons keeps the legacy list until the official
+  // Part 2 text is retrieved. Data + IDs: src/lib/logbookTasks.ts.
+  const TASK_GROUPS = useMemo(
+    () => getLogbookTaskGroups(licenceKey),
+    [licenceKey],
+  );
+  const GROUP_RANGES = useMemo(() => groupRanges(TASK_GROUPS), [TASK_GROUPS]);
+  const TOTAL_ROWS = useMemo(() => countTasks(TASK_GROUPS), [TASK_GROUPS]);
+
+  // The save effect must not run before the load effect has hydrated
+  // state from localStorage (it would overwrite the saved blob with
+  // the initial empty state).
+  const hydratedRef = useRef(false);
   const [applicantName, setApplicantName] = useState('');
   const [fileNumber, setFileNumber] = useState('');
 
@@ -247,21 +227,46 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
           setSignatories(normalized);
         }
 
-        if (Array.isArray(parsed?.taskStatus)) setTaskStatus(parsed.taskStatus);
-        if (Array.isArray(parsed?.dateCompleted))
-          setDateCompleted(parsed.dateCompleted);
-        if (Array.isArray(parsed?.aircraftOrComponent))
-          setAircraftOrComponent(parsed.aircraftOrComponent);
-        if (Array.isArray(parsed?.regOrSerial)) setRegOrSerial(parsed.regOrSerial);
-        if (Array.isArray(parsed?.initialsField))
-          setInitialsField(parsed.initialsField);
-        if (Array.isArray(parsed?.selectedSignatoryIndex))
-          setSelectedSignatoryIndex(parsed.selectedSignatoryIndex);
-        if (Array.isArray(parsed?.signedBySignatoryIndex))
-          setSignedBySignatoryIndex(parsed.signedBySignatoryIndex);
+        // Task state — v2 blobs are keyed by stable task ID. A v1 blob
+        // (positional arrays over the 11 legacy tasks) is migrated
+        // through LEGACY_TASK_IDS: those tasks are the official
+        // list's first 11 in the same order, so every signed record
+        // lands on the same task it was signed on.
+        let byId: Record<string, TaskEntryState> | null = null;
+        if (parsed?.taskStateById && typeof parsed.taskStateById === 'object') {
+          byId = parsed.taskStateById as Record<string, TaskEntryState>;
+        } else if (
+          Array.isArray(parsed?.taskStatus) ||
+          Array.isArray(parsed?.dateCompleted) ||
+          Array.isArray(parsed?.signedBySignatoryIndex)
+        ) {
+          byId = legacyArraysToTaskStateById(parsed);
+        }
+        if (byId) {
+          const arr = taskStateByIdToArrays(byId, TASK_GROUPS);
+          setTaskStatus(arr.taskStatus);
+          setDateCompleted(arr.dateCompleted);
+          setAircraftOrComponent(arr.aircraftOrComponent);
+          setRegOrSerial(arr.regOrSerial);
+          setInitialsField(arr.initialsField);
+          setSelectedSignatoryIndex(arr.selectedSignatoryIndex);
+          setSignedBySignatoryIndex(arr.signedBySignatoryIndex);
+        }
 
-        if (Array.isArray(parsed?.expandedGroups))
-          setExpandedGroups(parsed.expandedGroups);
+        if (
+          parsed?.expandedByGroupKey &&
+          typeof parsed.expandedByGroupKey === 'object'
+        ) {
+          setExpandedGroups(
+            TASK_GROUPS.map((g) => !!parsed.expandedByGroupKey[g.key]),
+          );
+        } else if (Array.isArray(parsed?.expandedGroups)) {
+          // Legacy positional: the new list starts with the same
+          // chapters (05, 06, 07) in the same order, so indices align.
+          setExpandedGroups(
+            TASK_GROUPS.map((_, i) => !!parsed.expandedGroups[i]),
+          );
+        }
 
         if (parsed?.signatoriesExpanded !== undefined)
           setSignatoriesExpanded(!!parsed.signatoriesExpanded);
@@ -269,20 +274,22 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
     } catch {
       // ignore
     }
+    hydratedRef.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [logbookId]);
 
   useEffect(() => {
-    // save
+    // save (only after the load effect has hydrated state — otherwise
+    // the initial empty state would overwrite the saved blob)
+    if (!hydratedRef.current) return;
     const t = window.setTimeout(() => {
       try {
-        localStorage.setItem(
-          storageKey(logbookId, 'ui_v1'),
-          JSON.stringify({
-            applicantName,
-            fileNumber,
-            licenceType,
-            signatories,
+        // Per-task state persists keyed by stable task ID (v2), so the
+        // task list can grow or be reordered without remapping signed
+        // records. Group expansion persists by group key for the
+        // same reason.
+        const taskStateById = arraysToTaskStateById(
+          {
             taskStatus,
             dateCompleted,
             aircraftOrComponent,
@@ -290,7 +297,23 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
             initialsField,
             selectedSignatoryIndex,
             signedBySignatoryIndex,
-            expandedGroups,
+          },
+          TASK_GROUPS,
+        );
+        const expandedByGroupKey: Record<string, boolean> = {};
+        TASK_GROUPS.forEach((g, i) => {
+          expandedByGroupKey[g.key] = !!expandedGroups[i];
+        });
+        localStorage.setItem(
+          storageKey(logbookId, 'ui_v1'),
+          JSON.stringify({
+            applicantName,
+            fileNumber,
+            licenceType,
+            signatories,
+            taskStateVersion: 2,
+            taskStateById,
+            expandedByGroupKey,
             signatoriesExpanded,
           }),
         );
@@ -302,6 +325,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
     return () => window.clearTimeout(t);
   }, [
     logbookId,
+    TASK_GROUPS,
     applicantName,
     fileNumber,
     licenceType,
@@ -326,7 +350,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
     };
     window.addEventListener('beforeprint', onBeforePrint);
     return () => window.removeEventListener('beforeprint', onBeforePrint);
-  }, []);
+  }, [TASK_GROUPS]);
 
   useEffect(() => {
     return () => {
@@ -1123,9 +1147,25 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
             {TASK_GROUPS.map((group, groupIndex) => {
               const isExpanded = expandedGroups[groupIndex];
               const start = GROUP_RANGES[groupIndex]?.start ?? 0;
+              // Section divider before the S-rating specific tasks
+              // (Appendix B – Part 1, second part of the S logbook).
+              const isFirstSGroup =
+                group.key.startsWith('s-') &&
+                (groupIndex === 0 ||
+                  !TASK_GROUPS[groupIndex - 1].key.startsWith('s-'));
 
               return (
-                <React.Fragment key={`${group.ata}-${groupIndex}`}>
+                <React.Fragment key={group.key}>
+                  {isFirstSGroup && (
+                    <tr>
+                      <td
+                        colSpan={6}
+                        className="border-t border-black bg-gray-100 px-2 py-1 font-semibold"
+                      >
+                        SPECIFIC TASKS ASSOCIATED WITH THE S RATING
+                      </td>
+                    </tr>
+                  )}
                   <tr>
                     <td
                       className={cx(
@@ -1140,7 +1180,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
                           isExpanded ? 'leading-snug' : 'leading-tight',
                         )}
                       >
-                        <div>ATA {group.ata}</div>
+                        {group.ata ? <div>ATA {group.ata}</div> : null}
                         <div
                           className={cx(
                             'font-normal',
@@ -1232,12 +1272,12 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
                           : '';
 
                       return (
-                        <tr key={`${group.ata}-${index}`}>
+                        <tr key={task.id}>
                           <td className="border-t border-black px-2 py-1" />
 
                           <td className="border-t border-l border-black px-2 py-1">
                             <div className="flex items-start justify-between gap-2">
-                              <span>• {task}</span>
+                              <span>• {task.text}</span>
                               <span className="screen-only text-[10px] text-gray-500">
                                 {getStatusLabel(status)}
                               </span>
