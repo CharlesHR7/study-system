@@ -283,7 +283,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={AME.emblem} alt={AME.name} />} name={AME.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
-          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{ameState}</p>
         </DoorShell>
       </Link>
 
@@ -292,7 +292,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
-          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{faaState}</p>
         </DoorShell>
       </Link>
 
@@ -304,7 +304,7 @@ export default function ChooserDoors({
               o da landing (DoorCard ramo `coming`): casca tracejada,
               medalhão dessaturado, selo tracejado. Sem opacity-75. */}
           <DoorShell dashed>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
@@ -316,7 +316,7 @@ export default function ChooserDoors({
           <DoorShell>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-            <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
+            <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{anacState}</p>
           </DoorShell>
         </Link>
       )}
@@ -326,7 +326,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src={FAM.emblem} alt={FAM.name} />} name={FAM.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
-          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{famState}</p>
         </DoorShell>
       </Link>
 
@@ -337,7 +337,7 @@ export default function ChooserDoors({
               o da landing (DoorCard ramo `coming`): casca tracejada,
               medalhão dessaturado, selo tracejado. Sem opacity-75. */}
           <DoorShell dashed>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
@@ -379,7 +379,7 @@ export default function ChooserDoors({
           <div className="mt-auto">
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <LevelPins pins={hubPins} />
-            <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
+            <span className="text-sm font-semibold text-[var(--h101-ink)]">{hubStats}</span>
           </div>
           <div aria-hidden={hubNewCount === 0} className="mt-2 min-h-[28px]">
             {hubNewCount > 0 && (
@@ -397,7 +397,7 @@ export default function ChooserDoors({
                 {t('chHubLatest')} · {hubActivity.latest.aircraftLabel}
               </div>
               <p
-                className="truncate text-sm font-semibold text-[#0d213f]"
+                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
                 title={hubActivity.latest.title}
               >
                 {hubActivity.latest.title}
@@ -405,7 +405,7 @@ export default function ChooserDoors({
             </div>
           )}
           {hubPendingCount > 0 && (
-            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-xs font-bold text-[#92400e]">
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[var(--h101-amber)] bg-[var(--h101-amber-soft)] px-2.5 py-1 text-xs font-bold text-[var(--h101-amber-ink)]">
               {/* AD-15 (Missão 4): a pílula âmbar promovida a
                   explicação — diz que ESTA porta abre a fila de
                   validação, não a home do Hub. O destino (href) não
@@ -429,8 +429,8 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead
             emblem={
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#d7dee8] bg-[#eef4ff]">
-                <MessagesSquare className="h-6 w-6 text-[#0d213f]" />
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[var(--h101-line)] bg-[#eef4ff]">
+                <MessagesSquare className="h-6 w-6 text-[var(--h101-ink)]" />
               </span>
             }
             name={t('fmDoorName')}
@@ -440,7 +440,7 @@ export default function ChooserDoors({
               (mt-auto) e altura da pílula de novidade reservada
               (min-h) antes do mount — como no cartão do Hub. */}
           <div className="mt-auto">
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">
+          <p className="mt-3 text-sm font-semibold text-[var(--h101-ink)]">
             {forumStats && forumStats.topics > 0
               ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
               : '\u00a0'}
@@ -462,7 +462,7 @@ export default function ChooserDoors({
                 {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
               </div>
               <p
-                className="truncate text-sm font-semibold text-[#0d213f]"
+                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
                 title={forumActivity.latest.title}
               >
                 {forumActivity.latest.title}
@@ -490,7 +490,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/logbook.png" alt="Logbook" />} name={t('acnLogbookTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLogbookDesc')}</p>
-          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{logbookState}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{logbookState}</p>
         </DoorShell>
       </Link>
 
@@ -506,7 +506,7 @@ export default function ChooserDoors({
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/compass.png" alt="Compass" />} name={t('cpTitle')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chCompassDesc')}</p>
-          <p className="mt-auto pt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{t('chCompassState')}</p>
         </DoorShell>
       </Link>
         </div>
