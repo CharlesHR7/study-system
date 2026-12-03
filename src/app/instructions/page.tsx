@@ -476,8 +476,8 @@ export default async function InstructionsPage() {
             </Link>
           </Button>
           <Button asChild className="btn-amber">
-            <Link href={ROUTES.appHub}>
-              <T k="pgGoToStudy" />
+            <Link href={ROUTES.appHome}>
+              <T k="pgGoToLobby" />
             </Link>
           </Button>
         </div>
