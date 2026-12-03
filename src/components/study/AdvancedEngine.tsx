@@ -1601,8 +1601,11 @@ function AdvancedEngine({
     // Progresso no servidor (30/nov/2026): o teste fechado vira uma
     // sessão DATADA no servidor (fila local com sessionKey — sobe
     // agora ou numa próxima abertura; ver lib/progressClient.ts).
+    // A sessionKey fica guardada: é ELA que o reporte de mérito
+    // apresenta ao servidor (Missão 4 · F3).
+    let testSessionKey: string | null = null;
     if (progressCtx) {
-      queueProgressSession({
+      testSessionKey = queueProgressSession({
         ctx: progressCtx,
         moduleId,
         mode: 'test',
@@ -1611,21 +1614,26 @@ function AdvancedEngine({
       });
     }
 
-    // Ranking de mérito (30/nov/2026): teste de LICENÇA acima de 90%
-    // vira evento de mérito no servidor, deduplicado por exame (cada
-    // exame conta uma vez). O aviso na tela só monta se o evento for
-    // NOVO — repetir o mesmo exame acima de 90% não anuncia de novo.
-    // FAM não tem licenseId → não reporta (FAM tem as próprias asas).
+    // Ranking de mérito (30/nov/2026; Missão 4 · F3): teste de
+    // LICENÇA acima de 90% vira evento de mérito no servidor,
+    // deduplicado por exame (cada exame conta uma vez). O aviso na
+    // tela só monta se o evento for NOVO — repetir o mesmo exame
+    // acima de 90% não anuncia de novo. FAM não tem licenseId → não
+    // reporta (FAM tem as próprias asas).
     // Ajuste do dono (2/dez/2026): a volta precisa ser de DECK
     // INTEIRO (seleção em Full = todas as seções do módulo) — volta
     // por tópico ou recorte parcial conta pro estudo, mas NÃO gera
     // medalha nem posição. E só em MODO PROVA: este efeito inteiro
     // só corre com studyMode === 'test' e a flag só é capturada em
-    // início de teste — practice e flashcard nunca chegam aqui,
-    // mesmo com deck completo e >90%. O servidor confere a flag
-    // também (régua dupla).
+    // início de teste — practice e flashcard nunca chegam aqui.
+    // Missão 4 · F3: o cliente já NÃO declara score nem fullDeck —
+    // apresenta a sessionKey da sessão que acabou de gravar e o
+    // SERVIDOR recomputa score e completude a partir da StudySession
+    // (sem sessão verificável, sem medalha). A fila de progresso é
+    // escoada antes do reporte pra sessão já existir no servidor.
     if (
       licenseId &&
+      testSessionKey &&
       percentage > 90 &&
       meritFullDeckRef.current &&
       !meritReportedRef.current
@@ -1633,14 +1641,14 @@ function AdvancedEngine({
       meritReportedRef.current = true;
       (async () => {
         try {
+          await flushProgressOutbox();
           const res = await fetch('/api/merit/report', {
             method: 'POST',
             headers: { 'content-type': 'application/json' },
             body: JSON.stringify({
               world: licenseId,
               examKey: moduleId,
-              score: percentage,
-              fullDeck: true,
+              sessionKey: testSessionKey,
             }),
           });
           const j = await res.json().catch(() => null);

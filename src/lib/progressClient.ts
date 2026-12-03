@@ -115,14 +115,20 @@ export async function reportScoreDelta(
   }
 }
 
-/** Enfileira uma sessão fechada e tenta subir a fila na hora. */
+/**
+ * Enfileira uma sessão fechada e tenta subir a fila na hora.
+ * Devolve a sessionKey gerada — Missão 4 · F3: o reporte de mérito
+ * usa-a pra apontar a sessão que o servidor deve verificar (o mérito
+ * nasce da StudySession gravada, nunca de valores declarados).
+ */
 export function queueProgressSession(args: {
   ctx: ProgressCtx;
   moduleId: string;
   mode: 'practice' | 'test';
   total: number;
   correct: number;
-}): void {
+}): string {
+  const sessionKey = newSessionKey();
   const items = loadOutbox();
   items.push({
     agency: args.ctx.agency,
@@ -131,10 +137,11 @@ export function queueProgressSession(args: {
     mode: args.mode,
     total: args.total,
     correct: args.correct,
-    sessionKey: newSessionKey(),
+    sessionKey,
   });
   saveOutbox(items);
   void flushProgressOutbox();
+  return sessionKey;
 }
 
 /**

@@ -3,26 +3,30 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getHubUser } from '@/lib/hub/server';
 import { meritWorld } from '@/lib/merit';
 import { getMeritStanding, notifyMeritBadge, recordMeritEvent } from '@/lib/meritServer';
+import { evaluateMeritSession } from '@/lib/meritEligibility';
+import { progressModule, progressWorld } from '@/lib/progress';
+import { deckTotalForProgressModule, getStudySessionByKey } from '@/lib/progressServer';
 
 export const runtime = 'nodejs';
 
-// POST /api/merit/report — o motor de estudo reporta um teste fechado
-// ACIMA de 90% numa licença. O servidor grava o evento de mérito com
-// deduplicação por (usuário, mundo, exame): cada exame conta UMA vez,
-// repetir não farma ponto. A resposta diz se o evento é NOVO e o
-// efeito dele (primeira badge do mundo? posição no ranking?) — é o
-// que a tela de resultado usa pro aviso na hora (addendum do Charles,
-// 30/nov/2026). Evento NOVO também deixa aviso na caixa de
-// notificações do aluno (notifyMeritBadge, 2/dez/2026) — duplicado
-// não avisa de novo. Fail-soft: sem a tabela MeritEvent em produção,
-// nada grava e a resposta é recorded:false, sem erro pro aluno.
-//
-// Ajuste da regra (Charles, 2/dez/2026): além do >90%, a volta tem de
-// ser de DECK INTEIRO — a seleção cobrindo TODOS os assuntos/tópicos
-// do módulo (body.fullDeck === true, calculado pelo motor a partir da
-// seleção daquela volta). Volta parcial conta pro estudo, mas não
-// vira mérito: o servidor recusa com reason 'partial_deck', então a
-// régua vale mesmo se um cliente antigo/forjado reportar sem a flag.
+// POST /api/merit/report — Missão 4 · F3: o mérito nasce SÓ de uma
+// sessão de teste registada NO SERVIDOR. Novo contrato: o cliente
+// reporta { world, examKey, sessionKey } — o identificador da sessão
+// que o próprio motor gravou via /api/progress/report (sessionKey
+// deduplicada). O servidor:
+//   1) lê a StudySession DESSE utilizador por essa chave;
+//   2) confere mundo/módulo/modo (test) contra o reporte;
+//   3) RECOMPUTA o score da sessão (round(100 × correct/total) > 90);
+//   4) RECOMPUTA a completude: total da sessão = min(testQuestions do
+//      registro, total do deck do módulo via decks.server.ts) — a
+//      prova de deck inteiro; volta parcial não casa.
+// score/fullDeck declarados pelo cliente deixaram de ser lidos
+// (contrato antigo = medalha forjável por curl; removido). Replays:
+// a mesma sessionKey só pode apontar à sessão real do dono, e o
+// evento de mérito continua deduplicado por (usuário, mundo, exame)
+// — repetir não farma nem duplica. Medalhas legítimas já gravadas
+// não são tocadas. Fail-soft como antes: sem as tabelas, nada grava
+// e a resposta é recorded:false, sem erro pro aluno.
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
   if (!user) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
@@ -30,19 +34,33 @@ export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));
   const world = String(body?.world ?? '');
   const examKey = String(body?.examKey ?? '').slice(0, 80);
-  const score = Math.round(Number(body?.score ?? 0));
-  const fullDeck = body?.fullDeck === true;
+  const sessionKey = String(body?.sessionKey ?? '').slice(0, 80);
 
   if (!meritWorld(world) || !examKey) {
     return NextResponse.json({ ok: false, error: 'Invalid merit report' }, { status: 400 });
   }
-  // A régua é do servidor também: só acima de 90% vira mérito.
-  if (!Number.isFinite(score) || score <= 90 || score > 100) {
-    return NextResponse.json({ ok: true, recorded: false, reason: 'below_threshold' });
+  if (!sessionKey) {
+    return NextResponse.json(
+      { ok: false, error: 'sessionKey required', reason: 'session_required' },
+      { status: 400 },
+    );
   }
-  // E só com o deck inteiro selecionado (ajuste de 2/dez/2026).
-  if (!fullDeck) {
-    return NextResponse.json({ ok: true, recorded: false, reason: 'partial_deck' });
+
+  const worldReg = progressWorld(world);
+  const mod = progressModule(world, examKey);
+  const session = await getStudySessionByKey(user.id, sessionKey);
+  const deckTotal =
+    worldReg && mod ? await deckTotalForProgressModule(world, examKey) : null;
+
+  const verdict = evaluateMeritSession({
+    session,
+    world,
+    examKey,
+    testQuestions: mod?.testQuestions ?? null,
+    deckTotal,
+  });
+  if (!verdict.ok) {
+    return NextResponse.json({ ok: true, recorded: false, reason: verdict.reason });
   }
 
   const before = await getMeritStanding(user.id, world);
@@ -51,7 +69,7 @@ export async function POST(req: NextRequest) {
     world,
     kind: 'exam',
     refKey: examKey,
-    score,
+    score: verdict.score,
   });
   if (!recorded) {
     // Duplicado (exame já contado) ou tabela pendente — sem aviso.
