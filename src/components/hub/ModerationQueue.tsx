@@ -15,6 +15,16 @@ export type QueueFlag = {
   reporterName: string;
 };
 
+export type QueueForumFlag = {
+  id: string;
+  reason: string;
+  createdAtLabel: string;
+  topicId: string;
+  topicTitle: string;
+  reporterName: string;
+  isReply: boolean;
+};
+
 export type QueueProposal = {
   id: string;
   sourceName: string;
@@ -39,11 +49,13 @@ export type AppointedModerator = {
  */
 export function ModerationQueue({
   flags,
+  forumFlags,
   proposals,
   moderators,
   canAppoint,
 }: {
   flags: QueueFlag[];
+  forumFlags?: QueueForumFlag[];
   proposals: QueueProposal[];
   moderators: AppointedModerator[];
   canAppoint: boolean;
@@ -145,6 +157,30 @@ export function ModerationQueue({
             </li>
           ))}
         </ul>
+      )}
+
+      {forumFlags && forumFlags.length > 0 && (
+        <>
+          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+            {t('fmQueueForumFlags')} ({forumFlags.length})
+          </p>
+          <ul className="mt-1 space-y-2">
+            {forumFlags.map((f) => (
+              <li key={f.id} className="flex flex-wrap items-center gap-2 text-sm text-[#334155]">
+                <Link href={`/app/forum/topic/${f.topicId}`} className="font-semibold text-[#0b1e3a] hover:underline">
+                  {f.topicTitle}
+                </Link>
+                <span className="text-xs text-[#64748b]">
+                  {f.reason} · {f.reporterName} · {f.createdAtLabel}
+                  {f.isReply ? ` · ${t('fmQueueReplyBadge')}` : ''}
+                </span>
+                <button type="button" disabled={busyId === f.id} onClick={() => moderation('forum-flag-resolve', f.id)} className={smallBtn}>
+                  {t('hbQueueResolve')}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
 
       <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">

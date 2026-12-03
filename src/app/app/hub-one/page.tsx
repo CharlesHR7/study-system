@@ -5,6 +5,7 @@ import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine, ArrowLeft } from
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
+import { getOpenForumFlags } from '@/lib/forum/server';
 import { Plural, T } from '@/lib/i18n';
 import { hubSeedNoteKey, type HubPinDescriptor } from '@/lib/hub/constants';
 import {
@@ -145,6 +146,7 @@ export default async function HubOneIndexPage() {
           },
         }),
       ]);
+      const forumFlags = await getOpenForumFlags();
       queue = {
         flags: flagRows.map((f) => ({
           id: f.id,
@@ -154,6 +156,7 @@ export default async function HubOneIndexPage() {
           postTitle: f.post.title,
           reporterName: hubDisplayName(f.reporter),
         })),
+        forumFlags,
         proposals: proposalRows.map((p) => ({
           id: p.id,
           sourceName: aircraftNames[p.sourceSlug] ?? p.sourceSlug,
@@ -311,6 +314,7 @@ export default async function HubOneIndexPage() {
       {queue && (
         <ModerationQueue
           flags={queue.flags}
+          forumFlags={queue.forumFlags}
           proposals={queue.proposals}
           moderators={queue.moderators}
           canAppoint={queue.canAppoint}

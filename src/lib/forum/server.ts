@@ -463,3 +463,20 @@ export async function getOpenForumFlags(): Promise<ForumFlagRow[]> {
     return [];
   }
 }
+
+/** Minha conta: os números do fórum do utilizador (tópicos, seguidos,
+ *  respostas aceites — o reconhecimento do fórum, sem pontos). */
+export async function getForumProfileStats(
+  userId: string,
+): Promise<{ topics: number; following: number; accepted: number }> {
+  try {
+    const [topics, following, accepted] = await Promise.all([
+      prisma.forumTopic.count({ where: { authorId: userId } }),
+      prisma.forumSubscription.count({ where: { userId } }),
+      getForumAcceptedCount(userId),
+    ]);
+    return { topics, following, accepted };
+  } catch {
+    return { topics: 0, following: 0, accepted: 0 };
+  }
+}

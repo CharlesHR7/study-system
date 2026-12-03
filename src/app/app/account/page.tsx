@@ -64,6 +64,7 @@ type AccountData = {
     pins: HubPinDescriptor[];
     aircraftList?: { slug: string; name: string }[];
   };
+  forum: { accepted: number; topics: number; following: number };
   logbooks: {
     licenceKey: string | null;
     signatoriesTotal: number;
@@ -536,6 +537,28 @@ export default function MyAccountPage() {
                   </dd>
                 </div>
               </dl>
+
+              {/* Fórum Dúvidas & Respostas — o reconhecimento aqui é a
+                  resposta aceite (regra do dono: sem pontos no fórum). */}
+              {data.forum && (
+                <div className="border-t border-[#e2e8f0] pt-3">
+                  <p className="text-xs font-bold tracking-wide text-[#64748b] uppercase">{t('fmTitle')}</p>
+                  <dl className="mt-2 grid grid-cols-3 gap-3">
+                    <div>
+                      <dt className="text-xs text-[#64748b]">{t('fmStatAccepted')}</dt>
+                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.accepted}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-xs text-[#64748b]">{t('fmStatTopics')}</dt>
+                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.topics}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-xs text-[#64748b]">{t('fmStatFollowing')}</dt>
+                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.following}</dd>
+                    </div>
+                  </dl>
+                </div>
+              )}
 
               {/* Asas de conclusão FAM, junto das outras conquistas. */}
               {famWings.length > 0 && (

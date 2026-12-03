@@ -3,6 +3,8 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
+import { MessagesSquare } from 'lucide-react';
+
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
@@ -68,12 +70,14 @@ export default function ChooserDoors({
   hubValidated,
   hubPendingCount = 0,
   hubActivity,
+  forumStats,
 }: {
   hubPins: HubPinDescriptor[];
   hubPoints: number;
   hubValidated: number;
   hubPendingCount?: number;
   hubActivity?: HubLobbyActivity;
+  forumStats?: { topics: number };
 }) {
   const { t, lang } = useLang();
   const [state, setState] = useState<StudentState | null>(null);
@@ -294,6 +298,31 @@ export default function ChooserDoors({
               {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}
             </p>
           )}
+        </DoorShell>
+      </Link>
+
+      {/* Dúvidas & Respostas — o fórum geral da comunidade (MVP,
+          2/dez/2026): porta própria ao lado do Hub One. O Hub continua
+          a ser o sítio técnico por aeronave (com vouches); aqui as
+          perguntas gerais e de estudo vivem sem pontos — o
+          reconhecimento é a resposta aceite. Sem medalhão próprio:
+          o ícone da conversa faz o papel de emblema. */}
+      <Link href={ROUTES.forum} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead
+            emblem={
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#d7dee8] bg-[#eef4ff]">
+                <MessagesSquare className="h-6 w-6 text-[#0d213f]" />
+              </span>
+            }
+            name={t('fmDoorName')}
+          />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('fmDoorDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">
+            {forumStats && forumStats.topics > 0
+              ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
+              : ' '}
+          </p>
         </DoorShell>
       </Link>
 

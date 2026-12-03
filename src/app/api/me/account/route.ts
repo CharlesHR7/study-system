@@ -5,6 +5,7 @@ import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { getStripe } from '@/lib/stripe';
 import { getHubProfile, hubPinDescriptors } from '@/lib/hub/server';
+import { getForumProfileStats } from '@/lib/forum/server';
 import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
 import { getReviewerGrantScope } from '@/lib/grants';
@@ -200,6 +201,7 @@ export async function GET() {
       pins: hubPinDescriptors(hubProfile, { labels: await getHubAircraftLabels() }),
       aircraftList: (await getHubAircraftList()).map((a) => ({ slug: a.slug, name: a.name })),
     },
+    forum: await getForumProfileStats(user.id),
     logbooks: logbookRows.map((lb) => ({
       licenceKey: lb.licenceKey,
       createdAt: lb.createdAt.toISOString(),

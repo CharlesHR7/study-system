@@ -39,6 +39,15 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
+  // Sinalização do Fórum (Dúvidas & Respostas) — mesma fila, mesmo gesto.
+  if (action === 'forum-flag-resolve') {
+    await prisma.forumFlag.updateMany({
+      where: { id, status: 'open' },
+      data: { status: 'resolved', resolvedBy: user.id, resolvedAt: now },
+    });
+    return NextResponse.json({ ok: true });
+  }
+
   if (action === 'proposal-dismiss' || action === 'proposal-execute') {
     const proposal = await prisma.hubAircraftMergeProposal.findUnique({ where: { id } });
     if (!proposal || proposal.status !== 'pending') {
