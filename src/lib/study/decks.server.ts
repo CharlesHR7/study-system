@@ -405,7 +405,12 @@ async function buildBregs(): Promise<DeckPayload> {
         shortTitle: set.shortTitle ?? '',
         subtitle: set.subtitle ?? '',
         weight: set.weight ?? 1,
-        questions: (filtered.length ? filtered : all) as RawQuestion[],
+        // F15 (Missão 4): serve EXACTLY the filtered section — when the
+        // filter matches nothing the section is empty, like FAA/ANAC.
+        // The old fallback served the WHOLE file whenever the filter
+        // came back empty, so any future set whose code has no questions
+        // yet would silently duplicate the file across sections.
+        questions: filtered as RawQuestion[],
       };
     }) ?? [];
 
