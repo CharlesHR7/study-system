@@ -75,6 +75,17 @@ export default async function AppHomePage() {
             <div className="text-base font-semibold text-[#0d213f]">
               <T k="chChoose" />
             </div>
+            {/* AD-13 (Missão 4): orientação de primeira vez — UMA
+                linha discreta no cabeçalho, no padrão de pílulas que
+                a casa já usa no rodapé do saguão (btn-amber), a
+                apontar para /instructions. Nada de tutorial novo. */}
+            <div className="pt-1">
+              <Button asChild size="sm" className="btn-amber">
+                <Link href={ROUTES.instructions}>
+                  <T k="chNewHere" />
+                </Link>
+              </Button>
+            </div>
           </div>
         </div>
 
