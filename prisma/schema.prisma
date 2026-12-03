@@ -49,6 +49,7 @@ model User {
   billingProfile BillingProfile?
   studyScores StudyScore[]
   studySessions StudySession[]
+  studyUsages StudyUsage[]
 }
 
 model Session {
@@ -304,6 +305,32 @@ model StudySession {
 
   @@unique([userId, sessionKey])
   @@index([userId, agency, world, createdAt])
+}
+
+// Contagem de uso do free tier NO SERVIDOR (Missão 4 · F1): uma linha
+// por (utilizador, licença, módulo, modo, janela) — janela = dia UTC
+// ("D:YYYY-MM-DD") pros modos diários (flashcards/practice) e semana
+// ISO UTC ("W:YYYY-Www") pro modo test. O consumo é um INSERT ...
+// ON CONFLICT ... DO UPDATE ... WHERE count < cap (atómico — pedidos
+// concorrentes não furam o teto de planCaps). Acesso por RAW SQL
+// (lib/studyUsageServer.ts, padrão StudySession/MeritEvent) e tabela
+// criada por study-usage-prod.sql na raiz do repo (o dono corre no
+// Neon ANTES/com o deploy — sem a tabela, os modos com teto são
+// recusados, fail-closed de propósito).
+model StudyUsage {
+  id        String   @id @default(cuid())
+  userId    String
+  licenseId String
+  moduleId  String
+  mode      String // 'flashcards' | 'practice' | 'test'
+  windowKey String // 'D:YYYY-MM-DD' | 'W:YYYY-Www'
+  count     Int      @default(0)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, licenseId, moduleId, mode, windowKey])
+  @@index([userId, licenseId])
 }
 
 model Logbook {

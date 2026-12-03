@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 
 import { getSessionUser, getUserAccess, canAccessModule } from '@/lib/serverAuth';
 import { getDeckBuilder } from '@/lib/study/decks.server';
+import { anyUsageAvailable, capForMode, STUDY_MODES } from '@/lib/studyUsage';
+import { getUsageCounts } from '@/lib/studyUsageServer';
 
 // GET /api/study/deck?license=m&module=standard-practices
 //
@@ -30,6 +32,26 @@ export async function GET(req: Request) {
   const access = await getUserAccess(user);
   if (!canAccessModule(access, entry.guardModuleKey)) {
     return NextResponse.json({ ok: false, error: 'Locked for your current plan' }, { status: 403 });
+  }
+
+  // Missão 4 · F1 (protecção contra extracção em massa): um plano com
+  // teto em TODOS os modos (basic) só recebe o deck — que traz as
+  // respostas — enquanto tiver algum uso disponível; esgotados os
+  // três tetos, o deck deixa de ser servido (403). Planos com algum
+  // modo ilimitado (standard/premium) mantêm o comportamento actual.
+  // Contagem indisponível (tabela por criar) = fail-closed pros
+  // planos com teto: study-usage-prod.sql tem de correr no Neon
+  // antes/com este deploy.
+  const plan = access.licenseEntitlements[license]?.plan ?? 'basic';
+  const allCapped = STUDY_MODES.every((m) => Number.isFinite(capForMode(plan, m)));
+  if (allCapped) {
+    const counts = await getUsageCounts({ userId: user.id, licenseId: license, moduleId: module });
+    if (!counts) {
+      return NextResponse.json({ ok: false, error: 'usage_unavailable' }, { status: 503 });
+    }
+    if (!anyUsageAvailable(plan, counts)) {
+      return NextResponse.json({ ok: false, error: 'limit_reached' }, { status: 403 });
+    }
   }
 
   const deck = await entry.build();
