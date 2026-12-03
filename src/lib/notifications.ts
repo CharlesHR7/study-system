@@ -283,6 +283,8 @@ export function releaseNotificationId(slug: string, userId: string): string {
  *  É a mesma régua na escrita (painel/rota), na leitura dos params
  *  e no cálculo do destino: o que não passa aqui cai no fallback. */
 export function isValidReleaseTarget(target: unknown): target is string {
+  // O Lobby em si (/app ou /app/) é um destino legítimo.
+  if (target === '/app' || target === '/app/') return true;
   return (
     typeof target === 'string' &&
     target.length >= 6 &&

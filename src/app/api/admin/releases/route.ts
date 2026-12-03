@@ -106,7 +106,7 @@ export async function POST(req: NextRequest) {
   }
   if (target !== undefined && !isValidReleaseTarget(target)) {
     return NextResponse.json(
-      { ok: false, error: 'Destination must be an internal path starting with /app/ (e.g. /app/history).' },
+      { ok: false, error: 'Destination must be an internal /app path (e.g. /app or /app/history).' },
       { status: 400 },
     );
   }
