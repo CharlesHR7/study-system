@@ -52,14 +52,23 @@ export async function POST(req: NextRequest) {
     planType = mode === 'subscription' ? 'subscription' : 'one-time';
   }
 
-  // F17 (decisão + emenda do dono, 3/dez/2026): guardas de coexistência
+  // F17 (decisão + emenda do dono, 3/dez/2026) + extensão e correcção
+  // do dono (3/dez/2026, 15:58/16:00): guardas de coexistência
   // único × mensal NO SERVIDOR (a UI só antecipa; quem manda é aqui):
-  //  - mensal com passe único activo na mesma licença → recusado;
+  //  - mensal com passe único activo na mesma licença → recusado
+  //    (MONTHLY_BLOCKED_BY_PASS);
+  //  - mensal com mensal já activo na mesma licença → recusado
+  //    (MONTHLY_ALREADY_ACTIVE — segundo mensal = cobrança dupla);
   //  - único com mensal activo na mesma licença → UPGRADE: desconto
   //    proporcional pelos dias não usados (calculado da subscrição
   //    real) aplicado uma vez via cupão de valor, e as subscrições
   //    mensais seguem no metadata para o webhook as cancelar ao
-  //    activar. O logbook avulso fica fora (não tem as duas formas).
+  //    activar;
+  //  - único com passe único já activo → RENOVAÇÃO: a compra segue;
+  //    a concessão no webhook SOMA a duração ao fim actual de cada
+  //    licença coberta, e a revisão de compra mostrou o aviso com as
+  //    datas (via /api/checkout/renewal-quote) antes do pagamento.
+  //    O logbook avulso fica fora (não tem as duas formas).
   let upgradeCoupon: string | undefined;
   let upgradeFrom: string | undefined;
   let upgradeDiscountCents = 0;
@@ -77,6 +86,16 @@ export async function POST(req: NextRequest) {
           code: 'MONTHLY_BLOCKED_BY_PASS',
           error:
             'Monthly is not available for this licence while your 12-month pass is active.',
+        },
+        { status: 409 },
+      );
+    }
+    if (resolution.decision.kind === 'block-monthly-duplicate') {
+      return NextResponse.json(
+        {
+          ok: false,
+          code: 'MONTHLY_ALREADY_ACTIVE',
+          error: 'You already have an active monthly plan for this licence.',
         },
         { status: 409 },
       );

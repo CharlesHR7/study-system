@@ -19,9 +19,11 @@
 import { prisma } from '@/lib/prisma';
 import {
   activeCoverage,
+  computeExtendedExpiryMs,
   computeUpgradeDiscount,
   evaluatePurchase,
   grantTargetsFor,
+  passDurationMonths,
   selectMonthlyCancellations,
   type EntitlementRowSnapshot,
   type PurchaseDecision,
@@ -260,6 +262,54 @@ export async function cancelMonthlyForUpgrade(
     } catch { /* tabela WS2 ausente = comportamento de hoje */ }
   }
   return cancelled;
+}
+
+export type RenewalItem = {
+  licence: string;
+  /** Fim actual do passe activo dessa licença. */
+  currentEndMs: number;
+  /** Novo fim se a compra se concluir: max(fim actual, agora) + duração. */
+  newEndMs: number;
+};
+
+export type RenewalResolution = {
+  isRenewal: boolean;
+  months: number;
+  items: RenewalItem[];
+};
+
+/**
+ * RENOVAÇÃO SOMA TEMPO, COM AVISO (correcção do dono, 3/dez/2026,
+ * 16:00): as datas do aviso da revisão de compra, calculadas AQUI
+ * das linhas reais — o passe está activo até <fim actual>; a compra
+ * soma a duração; o novo fim será <novo fim>. A projecção usa a
+ * MESMA função pura da concessão no webhook
+ * (computeExtendedExpiryMs), para o aviso nunca divergir do que a
+ * concessão vai gravar. Licenças premium sem relógio (expiresAt
+ * null) não têm data para mostrar e ficam fora do aviso.
+ */
+export async function resolveRenewal(
+  userId: string,
+  product: string,
+): Promise<RenewalResolution> {
+  const nowMs = Date.now();
+  const months = passDurationMonths(product);
+  const targets = grantTargetsFor(product);
+  const rows = await loadEntitlementSnapshots(userId, targets);
+  const cov = activeCoverage(rows, targets, nowMs);
+  const items: RenewalItem[] = [];
+  for (const licence of cov.oneTimeTargets) {
+    const row = rows.find((r) => r.licenseId === licence);
+    if (!row || row.expiresAtMs === null) continue;
+    const newEndMs = computeExtendedExpiryMs(
+      { plan: row.plan, expiresAtMs: row.expiresAtMs },
+      nowMs,
+      months,
+    );
+    if (newEndMs === null) continue;
+    items.push({ licence, currentEndMs: row.expiresAtMs, newEndMs });
+  }
+  return { isRenewal: items.length > 0, months, items };
 }
 
 export { activeCoverage, grantTargetsFor };

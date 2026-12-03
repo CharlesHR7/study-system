@@ -10,7 +10,16 @@
       the unused-days value comes back as a direct DISCOUNT on the
       12-month price (never a stored credit/balance), and the monthly
       subscription the upgrade fully replaces is cancelled.
-   3. Cases the owner did not legislate keep today's behaviour.
+   3. SECOND MONTHLY BLOCKED (owner, 3 Dec 2026, 15:58): a monthly
+      purchase over an already-active monthly covering any target is
+      refused — a second Stripe subscription would double-charge.
+   4. RENEWAL ADDS TIME, WITH NOTICE (owner correction, 3 Dec 2026,
+      16:00 — replaces a brief "block the second pass" extension):
+      a one-time purchase over an active pass is a RENEWAL; the
+      grant extends each covered licence from its own current end
+      (new end = max(current end, now) + duration; expired starts
+      from now; FAM +6 months), and the checkout review shows the
+      dates before payment.
 */
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
@@ -90,17 +99,101 @@ check(
   lib.evaluatePurchase({ rows: [row('m', 'monthly', T0 - DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
 );
 
-/* ---- (c) no pass → both purchasable; unlegislated cases unchanged ---- */
+/* ---- (c) no pass → both purchasable ---- */
 console.log('evaluatePurchase — allow:');
 check('(c) no rows → monthly allowed', lib.evaluatePurchase({ rows: [], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow');
 check('(c) no rows → one-time allowed', lib.evaluatePurchase({ rows: [], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+
+/* ---- (d) second monthly blocked (owner, 3 Dec 2026 15:58) ---- */
+console.log('evaluatePurchase — block-monthly-duplicate:');
+const dupSingle = lib.evaluatePurchase({ rows: monthlyM, product: 'm', plan: 'monthly', nowMs: T0 });
+check('(d) monthly active on M → second monthly M blocked', dupSingle.kind === 'block-monthly-duplicate');
+check('(d) duplicate block names the covered licence', dupSingle.kind === 'block-monthly-duplicate' && JSON.stringify(dupSingle.coveredBy) === JSON.stringify(['m']));
 check(
-  '(c) one-time over one-time keeps today’s behaviour (allow)',
-  lib.evaluatePurchase({ rows: oneTimeM, product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
+  '(d) monthly active on M → monthly BUNDLE blocked too (M already covered)',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate',
+);
+const monthlyBundleRows = ['m', 'e', 's', 'balloons', 'regs'].map((id) => row(id, 'monthly', T0 + 20 * DAY));
+check(
+  '(d) monthly BUNDLE active → monthly single M blocked (covered by the package)',
+  lib.evaluatePurchase({ rows: monthlyBundleRows, product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate',
 );
 check(
-  '(c) monthly over monthly keeps today’s behaviour (allow — flagged, not legislated)',
-  lib.evaluatePurchase({ rows: monthlyM, product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+  '(d) monthly on E does NOT block monthly M (different licence stays purchasable)',
+  lib.evaluatePurchase({ rows: [row('e', 'monthly', T0 + 20 * DAY)], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(d) expired monthly → monthly purchasable again',
+  lib.evaluatePurchase({ rows: [row('m', 'monthly', T0 - DAY)], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(d) pass + monthly both active → monthly purchase hits the ORIGINAL pass block first',
+  lib.evaluatePurchase({ rows: [...oneTimeM, ...monthlyM], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly',
+);
+
+/* ---- (e) renewal adds time (owner correction, 3 Dec 2026 16:00) ---- */
+console.log('evaluatePurchase — renew:');
+const renewSingle = lib.evaluatePurchase({ rows: oneTimeM, product: 'm', plan: 'one-time', nowMs: T0 });
+check('(e) 12-month pass active on M → one-time M is a RENEWAL (not blocked, not plain)', renewSingle.kind === 'renew');
+check('(e) renewal names the covered licences', renewSingle.kind === 'renew' && JSON.stringify(renewSingle.oneTimeTargets) === JSON.stringify(['m']));
+check(
+  '(e) pass active on M → one-time BUNDLE is a renewal too',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'bundle', plan: 'one-time', nowMs: T0 }).kind === 'renew',
+);
+check(
+  '(e) expired pass → plain one-time purchase, not a renewal',
+  lib.evaluatePurchase({ rows: [row('m', 'one-time', T0 - DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(e) pass on E does not make one-time M a renewal',
+  lib.evaluatePurchase({ rows: [row('e', 'one-time', T0 + 300 * DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
+);
+const mixed = lib.evaluatePurchase({
+  rows: [...monthlyM, row('e', 'one-time', T0 + 300 * DAY)],
+  product: 'bundle',
+  plan: 'one-time',
+  nowMs: T0,
+});
+check('(e) monthly M + pass E → bundle one-time is an upgrade…', mixed.kind === 'upgrade');
+check(
+  '(e) …carrying the pass targets whose grants will EXTEND',
+  mixed.kind === 'upgrade' && JSON.stringify(mixed.oneTimeTargets) === JSON.stringify(['e']),
+);
+
+/* ---- renewal math: new end = max(current end, now) + duration ---- */
+console.log('computeExtendedExpiryMs:');
+check('addMonthsMs: 15 Jan 2026 + 12 months → 15 Jan 2027', lib.addMonthsMs(Date.UTC(2026, 0, 15), 12) === Date.UTC(2027, 0, 15));
+check('passDurationMonths: licences 12, FAM 6', lib.passDurationMonths('m') === 12 && lib.passDurationMonths('bundle') === 12 && lib.passDurationMonths('fam-a320') === 6);
+const endM = T0 + 300 * DAY;
+check(
+  'active pass extends FROM ITS OWN END (+12 months)',
+  lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: endM }, T0, 12) === lib.addMonthsMs(endM, 12),
+);
+check(
+  'expired pass starts from NOW (+12 months)',
+  lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: T0 - DAY }, T0, 12) === lib.addMonthsMs(T0, 12),
+);
+check(
+  'no existing row starts from NOW',
+  lib.computeExtendedExpiryMs(null, T0, 12) === lib.addMonthsMs(T0, 12),
+);
+check(
+  'non-premium row with a future date still starts from NOW (no gifted time)',
+  lib.computeExtendedExpiryMs({ plan: 'basic', expiresAtMs: endM }, T0, 12) === lib.addMonthsMs(T0, 12),
+);
+check(
+  'premium row with NO clock (manual grant) is left untouched → null',
+  lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: null }, T0, 12) === null,
+);
+const endE = T0 + 120 * DAY;
+check(
+  'bundle with mixed ends: M extends from M’s end, E from E’s end',
+  lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: endM }, T0, 12) === lib.addMonthsMs(endM, 12) &&
+    lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: endE }, T0, 12) === lib.addMonthsMs(endE, 12),
+);
+check(
+  'FAM renewal adds 6 months to the current end',
+  lib.computeExtendedExpiryMs({ plan: 'premium', expiresAtMs: endE }, T0, lib.passDurationMonths('fam-b767')) === lib.addMonthsMs(endE, 6),
 );
 
 /* ---- discount: the owner’s worked example ---- */

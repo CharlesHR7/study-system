@@ -7,7 +7,7 @@ import {
   shouldRevokeEntitlement,
   shouldRevokeStandaloneLogbook,
 } from '@/lib/refundPolicy';
-import { grantTargetsFor } from '@/lib/purchaseRules';
+import { computeExtendedExpiryMs, grantTargetsFor, passDurationMonths } from '@/lib/purchaseRules';
 import { cancelMonthlyForUpgrade } from '@/lib/upgradeServer';
 
 // Alvos de concessão de um produto de checkout (lib/purchaseRules.ts,
@@ -30,18 +30,6 @@ function isBundleLicence(licence: string | null | undefined): boolean {
 // assinatura), amountCents/currency da sessão. O logbook avulso
 // (assinatura anual) grava o próprio relógio em logbookExpiresAt.
 // Linhas sem esses campos (basic/legadas) = sem expiração registrada.
-
-function plusTwelveMonths(from: Date): Date {
-  const d = new Date(from);
-  d.setUTCMonth(d.getUTCMonth() + 12);
-  return d;
-}
-
-function plusSixMonths(from: Date): Date {
-  const d = new Date(from);
-  d.setUTCMonth(d.getUTCMonth() + 6);
-  return d;
-}
 
 // current_period_end: nas APIs novas do Stripe ele mora no item da
 // assinatura; nas antigas, na própria assinatura. Aceita os dois.
@@ -136,24 +124,51 @@ export async function POST(req: NextRequest) {
       const now = new Date();
       // Mensal: a vigência é o fim do período vigente da assinatura
       // (renovações chegam por customer.subscription.updated). Único:
-      // licenças = 12 meses da compra; FAM One = 6 meses da compra
-      // (decisão do dono, 30/nov/2026 — só compras NOVAS: a vigência é
-      // GRAVADA aqui no expiresAt, então quem comprou FAM antes mantém
-      // os 12 meses já gravados, sem encurtamento retroativo).
-      let expiresAt: Date | null = null;
+      // RENOVAÇÃO SOMA TEMPO (correcção do dono, 3/dez/2026, 16:00) —
+      // a duração do passe (licenças 12 meses; FAM One 6 meses,
+      // decisão do dono de 30/nov/2026) SOMA-SE à data de fim ACTUAL
+      // de cada licença coberta: novo fim = max(fim actual, agora) +
+      // duração. Passe vencido começa de agora (compra normal);
+      // pacote com licenças em fins diferentes estende cada uma do
+      // seu próprio fim; linha premium sem relógio (concessão manual
+      // sem prazo) fica sem relógio. A matemática é a função pura de
+      // lib/purchaseRules, partilhada com o aviso da revisão de
+      // compra — o que o aviso promete é o que aqui se grava. (Quem
+      // comprou FAM com 12 meses gravados antes da regra dos 6 meses
+      // mantém esse fim: a extensão parte dele, nunca o encurta.)
+      let monthlyExpiresAt: Date | null = null;
       if (planType === 'monthly') {
-        expiresAt = await retrievePeriodEnd(stripe, s?.subscription);
-      } else if (licence.startsWith('fam-')) {
-        expiresAt = plusSixMonths(now);
-      } else {
-        expiresAt = plusTwelveMonths(now);
+        monthlyExpiresAt = await retrievePeriodEnd(stripe, s?.subscription);
+        purchaseExpiresAt = monthlyExpiresAt;
       }
-      purchaseExpiresAt = expiresAt;
       for (const licenseId of targets) {
         const existing = await prisma.licenseEntitlement.findUnique({
           where: { userId_licenseId: { userId, licenseId } },
           select: { plan: true, expiresAt: true },
         });
+        let expiresAt = monthlyExpiresAt;
+        if (planType !== 'monthly') {
+          const extendedMs = computeExtendedExpiryMs(
+            existing
+              ? {
+                  plan: existing.plan,
+                  expiresAtMs: existing.expiresAt ? existing.expiresAt.getTime() : null,
+                }
+              : null,
+            now.getTime(),
+            passDurationMonths(licence),
+          );
+          expiresAt = extendedMs !== null ? new Date(extendedMs) : null;
+          // O histórico da compra regista o fim mais tardio concedido
+          // nesta sessão (num pacote com fins mistos, cada licença
+          // tem o seu próprio fim).
+          if (
+            expiresAt &&
+            (!purchaseExpiresAt || expiresAt.getTime() > purchaseExpiresAt.getTime())
+          ) {
+            purchaseExpiresAt = expiresAt;
+          }
+        }
         // Nova concessão (sem linha, linha não-premium ou passe já
         // vencido) reinicia o "ativo desde"; renovação de passe vigente
         // preserva o grantedAt original.

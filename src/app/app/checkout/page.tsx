@@ -141,11 +141,25 @@ type UpgradeQuote = {
   subscriptions: unknown[];
 };
 
+type RenewalQuote = {
+  months: number;
+  items: { licence: string; currentEnd: string; newEnd: string }[];
+};
+
 function fmtMoney(cents: number, currency: string, lang: string): string {
   return new Intl.NumberFormat(
     lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
     { style: 'currency', currency: (currency || 'cad').toUpperCase() },
   ).format(cents / 100);
+}
+
+function fmtDate(iso: string, lang: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return new Intl.DateTimeFormat(
+    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+    { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' },
+  ).format(d);
 }
 
 function CheckoutReview() {
@@ -171,6 +185,9 @@ function CheckoutReview() {
   const [quote, setQuote] = useState<UpgradeQuote | null>(null);
   const [quoteFailed, setQuoteFailed] = useState(false);
   const [upgradeConfirmed, setUpgradeConfirmed] = useState(false);
+  const [renewal, setRenewal] = useState<RenewalQuote | null>(null);
+  const [renewalWaived, setRenewalWaived] = useState(false);
+  const [renewalConfirmed, setRenewalConfirmed] = useState(false);
 
   // Produto sem mensal (logbook) nunca fica com 'monthly' selecionado.
   useEffect(() => {
@@ -191,16 +208,22 @@ function CheckoutReview() {
   const cov = coverageFor(student, product);
   const monthlyBlocked = cov.oneTimeTargets.length > 0;
   const hasMonthlyCoverage = cov.monthlyTargets.length > 0;
+  // Extensão do dono (3/dez/2026, 15:58): segundo mensal bloqueado —
+  // monthlyDuplicate é "mensal já activo" (bloqueia o segundo mensal).
+  const monthlyDuplicate = cov.monthlyTargets.length > 0;
+  const hasPassCoverage = cov.oneTimeTargets.length > 0;
 
   // F17: com passe único activo, o mensal nem é selecionável — a
   // revisão cai para o passe único e explica porquê (o servidor
-  // recusaria de qualquer maneira).
+  // recusaria de qualquer maneira). O mesmo quando o mensal já está
+  // activo: a saída é o upgrade, não uma segunda subscrição.
   useEffect(() => {
-    if (monthlyBlocked && plan === 'monthly') setPlan('one-time');
-  }, [monthlyBlocked, plan]);
+    if ((monthlyBlocked || monthlyDuplicate) && plan === 'monthly') setPlan('one-time');
+  }, [monthlyBlocked, monthlyDuplicate, plan]);
 
   const owned = isOwned(student, product) && !hasMonthlyCoverage;
   const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook';
+  const selectedBlocked = plan === 'monthly' && (monthlyBlocked || monthlyDuplicate);
 
   // A conta do upgrade vem do servidor (valores reais da subscrição);
   // sem ela, o painel mostra a nota de transparência e a confirmação
@@ -245,6 +268,53 @@ function CheckoutReview() {
       alive = false;
     };
   }, [isUpgrade, product]);
+
+  // RENOVAÇÃO SOMA TEMPO, COM AVISO (correcção do dono, 3/dez/2026,
+  // 16:00): com passe único activo a cobrir parte do produto, a
+  // compra ESTENDE — e o aviso com as datas (fim actual → novo fim,
+  // calculadas no servidor) tem de ser visto e confirmado ANTES de
+  // pagar. Sem as datas do servidor, o botão fica desactivado: sem
+  // aviso, sem venda. (Quando o produto já está totalmente detido
+  // por passe, o bloco `owned` substitui a compra neste ecrã.)
+  const isRenewal =
+    plan === 'one-time' && hasPassCoverage && !owned && product !== 'logbook';
+  useEffect(() => {
+    setRenewalConfirmed(false);
+    setRenewalWaived(false);
+    if (!isRenewal) {
+      setRenewal(null);
+      return;
+    }
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch(`/api/checkout/renewal-quote?product=${product}`, {
+          cache: 'no-store',
+        });
+        const data = await res.json().catch(() => null);
+        if (!alive) return;
+        if (res.ok && data?.isRenewal && Array.isArray(data.items)) {
+          setRenewal({
+            months: Number(data.months) || 12,
+            items: data.items,
+          });
+        } else if (res.ok) {
+          // O servidor diz que não há renovação (snapshot local
+          // desactualizado): compra normal, sem aviso.
+          setRenewal(null);
+          setRenewalWaived(true);
+        } else {
+          setRenewal(null);
+        }
+      } catch {
+        if (alive) setRenewal(null);
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [isRenewal, product]);
+  const showRenewal = isRenewal && !renewalWaived;
 
   const monthly = plan === 'monthly' && hasMonthly(product);
   const upgradeFinalLabel =
@@ -324,7 +394,7 @@ function CheckoutReview() {
                   title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product]}`}
                   subtitle={t('plOneTimeLabel')}
                 />
-                <div className={monthlyBlocked ? 'pointer-events-none opacity-50' : undefined}>
+                <div className={monthlyBlocked || monthlyDuplicate ? 'pointer-events-none opacity-50' : undefined}>
                   <PlanOption
                     active={plan === 'monthly'}
                     onSelect={() => setPlan('monthly')}
@@ -336,6 +406,11 @@ function CheckoutReview() {
               {monthlyBlocked ? (
                 <div className="mt-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
                   {t('coMonthlyBlocked')}
+                </div>
+              ) : null}
+              {!monthlyBlocked && monthlyDuplicate ? (
+                <div className="mt-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
+                  {t('coMonthlyAlreadyActive')}
                 </div>
               ) : null}
             </div>
@@ -412,6 +487,48 @@ function CheckoutReview() {
             </div>
           ) : null}
 
+          {showRenewal ? (
+            <div className="space-y-3 rounded-2xl border border-[#0b1e3a] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-bold text-[#0d213f]">
+                {t('coRenewTitle')}
+              </div>
+              <p className="text-sm text-[#334155]">{t('coRenewIntro')}</p>
+              {renewal ? (
+                <dl className="space-y-2.5 text-sm text-[#334155]">
+                  {renewal.items.map((i) => (
+                    <div key={i.licence} className="space-y-0.5">
+                      <div className="font-semibold text-[#0d213f]">
+                        {productName(t, i.licence as CheckoutProduct)}
+                      </div>
+                      <div className="flex items-baseline justify-between gap-3">
+                        <dt>{t('coRenewCurrentEnd')}</dt>
+                        <dd className="font-mono">{fmtDate(i.currentEnd, lang)}</dd>
+                      </div>
+                      <div className="flex items-baseline justify-between gap-3">
+                        <dt>{t('coRenewNewEnd')}</dt>
+                        <dd className="font-mono font-semibold text-[#0d213f]">
+                          {fmtDate(i.newEnd, lang)}
+                        </dd>
+                      </div>
+                    </div>
+                  ))}
+                </dl>
+              ) : (
+                <p className="text-sm text-[#334155]">…</p>
+              )}
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0d213f]">
+                <input
+                  type="checkbox"
+                  className="mt-0.5 h-4 w-4 shrink-0"
+                  checked={renewalConfirmed}
+                  disabled={!renewal}
+                  onChange={(e) => setRenewalConfirmed(e.target.checked)}
+                />
+                <span>{t('coRenewConfirm')}</span>
+              </label>
+            </div>
+          ) : null}
+
           {owned ? (
             <div className="space-y-3">
               <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
@@ -425,7 +542,12 @@ function CheckoutReview() {
             <Button
               className="w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
               onClick={proceed}
-              disabled={loading || (isUpgrade && !upgradeConfirmed)}
+              disabled={
+                loading ||
+                selectedBlocked ||
+                (isUpgrade && !upgradeConfirmed) ||
+                (showRenewal && (!renewal || !renewalConfirmed))
+              }
             >
               {loading
                 ? t('plSaving')

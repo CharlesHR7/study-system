@@ -18,6 +18,20 @@
 //      servidor a partir da subscrição/período REAL —
 //        desconto = valor pago no período × (tempo restante ÷ período)
 //      limitado ao valor pago nesse período, aplicado uma vez.
+//   4. Extensão do dono (3/dez/2026, 15:58) — SEGUNDO MENSAL
+//      BLOQUEADO: mensal ACTIVO cobrindo qualquer licença-alvo → o
+//      mensal desse produto não se vende outra vez
+//      (MONTHLY_ALREADY_ACTIVE). Uma segunda subscrição Stripe da
+//      mesma licença seria cobrança dupla.
+//   5. Correcção do dono (3/dez/2026, 16:00 — substitui a extensão
+//      das 15:58) — RENOVAÇÃO SOMA TEMPO, COM AVISO: o segundo passe
+//      único NÃO é bloqueado. A recompra com passe ACTIVO ESTENDE:
+//      a concessão soma a duração à data de fim ACTUAL de cada
+//      licença coberta (novo fim = max(fim actual, agora) + duração;
+//      passe vencido começa de agora; pacote com fins diferentes
+//      estende cada licença do seu próprio fim). E a revisão de
+//      compra mostra o aviso com as datas ANTES de pagar — sem
+//      aviso, sem venda.
 //
 // Sem imports e sem acesso a banco/Stripe de propósito (o mesmo
 // padrão de lib/refundPolicy.ts): as rotas e o webhook buscam as
@@ -90,16 +104,28 @@ export function activeCoverage(
 export type PurchaseDecision =
   | { kind: 'allow' }
   | { kind: 'block-monthly'; coveredBy: string[] }
-  | { kind: 'upgrade'; monthlyTargets: string[] };
+  | { kind: 'block-monthly-duplicate'; coveredBy: string[] }
+  | { kind: 'renew'; oneTimeTargets: string[] }
+  | { kind: 'upgrade'; monthlyTargets: string[]; oneTimeTargets: string[] };
 
 /**
- * A decisão F17 para uma tentativa de compra:
- *  - plan 'monthly' + qualquer alvo com passe único activo → BLOQUEIA.
+ * A decisão F17 (+ extensão e correcção do dono de 3/dez/2026) para
+ * uma tentativa de compra:
+ *  - plan 'monthly' + qualquer alvo com passe único activo → BLOQUEIA
+ *    (MONTHLY_BLOCKED_BY_PASS, a regra original).
+ *  - plan 'monthly' + qualquer alvo com mensal activo → BLOQUEIA
+ *    (MONTHLY_ALREADY_ACTIVE — segundo mensal = cobrança dupla).
  *  - plan 'one-time' + qualquer alvo com mensal activo → UPGRADE
- *    (confirmação + desconto + cancelamento do mensal).
- *  - resto → comportamento de sempre (permitido, sem regras novas —
- *    o dono não legislou sobre único-sobre-único nem mensal-sobre-
- *    mensal, e este módulo não inventa política).
+ *    (confirmação + desconto + cancelamento do mensal); os alvos que
+ *    já têm passe único activo viajam no mesmo resultado, porque a
+ *    concessão dessas licenças ESTENDE (regra seguinte).
+ *  - plan 'one-time' + qualquer alvo com passe único activo (e
+ *    nenhum mensal) → RENEW: a compra segue, a concessão soma a
+ *    duração ao fim actual de cada licença coberta, e a revisão de
+ *    compra mostra o aviso com as datas antes de pagar.
+ *  - resto → permitido. Cobertura VENCIDA não conta (activeCoverage
+ *    ignora linhas expiradas): passe ou mensal vencidos voltam a ser
+ *    compráveis, e a concessão de um passe vencido começa de agora.
  */
 export function evaluatePurchase(args: {
   rows: EntitlementRowSnapshot[];
@@ -109,13 +135,65 @@ export function evaluatePurchase(args: {
 }): PurchaseDecision {
   const targets = grantTargetsFor(args.product);
   const cov = activeCoverage(args.rows, targets, args.nowMs);
-  if (args.plan === 'monthly' && cov.oneTimeTargets.length > 0) {
-    return { kind: 'block-monthly', coveredBy: cov.oneTimeTargets };
+  if (args.plan === 'monthly') {
+    if (cov.oneTimeTargets.length > 0) {
+      return { kind: 'block-monthly', coveredBy: cov.oneTimeTargets };
+    }
+    if (cov.monthlyTargets.length > 0) {
+      return { kind: 'block-monthly-duplicate', coveredBy: cov.monthlyTargets };
+    }
+    return { kind: 'allow' };
   }
-  if (args.plan === 'one-time' && cov.monthlyTargets.length > 0) {
-    return { kind: 'upgrade', monthlyTargets: cov.monthlyTargets };
+  if (cov.monthlyTargets.length > 0) {
+    return {
+      kind: 'upgrade',
+      monthlyTargets: cov.monthlyTargets,
+      oneTimeTargets: cov.oneTimeTargets,
+    };
+  }
+  if (cov.oneTimeTargets.length > 0) {
+    return { kind: 'renew', oneTimeTargets: cov.oneTimeTargets };
   }
   return { kind: 'allow' };
+}
+
+/** Duração (meses) de um passe único: licenças 12; FAM One 6. */
+export function passDurationMonths(product: string): number {
+  return product.startsWith('fam-') ? 6 : 12;
+}
+
+/** Soma meses de calendário (UTC) a um instante — a mesma régua que
+ *  o webhook sempre usou (setUTCMonth). */
+export function addMonthsMs(fromMs: number, months: number): number {
+  const d = new Date(fromMs);
+  d.setUTCMonth(d.getUTCMonth() + months);
+  return d.getTime();
+}
+
+/**
+ * RENOVAÇÃO SOMA TEMPO (correcção do dono, 3/dez/2026, 16:00): o novo
+ * fim de UMA licença na concessão de um passe único.
+ *   novo fim = max(fim actual, agora) + duração
+ * - linha premium com fim no futuro → estende DESSE fim (cada licença
+ *   do pacote estende do seu próprio fim);
+ * - linha vencida, não-premium ou inexistente → começa de agora
+ *   (compra normal);
+ * - linha premium SEM relógio (expiresAt null — concessão manual sem
+ *   prazo) → devolve null: não se mexe num acesso sem prazo, nunca
+ *   se encurta o que não tinha fim.
+ */
+export function computeExtendedExpiryMs(
+  existing: { plan: string; expiresAtMs: number | null } | null,
+  nowMs: number,
+  months: number,
+): number | null {
+  if (existing && existing.plan === 'premium' && existing.expiresAtMs === null) {
+    return null;
+  }
+  const end =
+    existing && existing.plan === 'premium' ? existing.expiresAtMs : null;
+  const base = end !== null && end > nowMs ? end : nowMs;
+  return addMonthsMs(base, months);
 }
 
 /**
