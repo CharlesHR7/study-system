@@ -2,18 +2,16 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
 import {
   Wrench,
   FileText,
-  BookOpen,
   ClipboardList,
   ShieldCheck,
   Plane,
   Cog,
 } from 'lucide-react';
 
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import UnlockCard from '@/components/student/UnlockCard';
@@ -37,7 +35,7 @@ export default function MMenuPage() {
 
           <p className="text-sm text-[#334155] max-w-2xl">
             Jump straight into your study modules (STDP, Airframe, Powerplant,
-            REGS) and the TC-style logbook — all inside the M Hub.
+            REGS) and the TC-style logbook.
           </p>
         </div>
       </div>
@@ -46,52 +44,11 @@ export default function MMenuPage() {
           aqui; quem já tem o passe vê só a linha de estado. */}
       <UnlockCard productId="m" />
 
-      {/* Primary actions */}
-      <div className="grid gap-4 md:grid-cols-2">
-        {/* Study hub (navigation) */}
-        <Link href={ROUTES.mHub} className="block">
-          <Card
-            className="
-              relative h-full overflow-hidden rounded-[30px]
-              border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md
-              transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer
-            "
-          >
-            {/* Readability overlay */}
-
-            <div className="relative">
-              <CardHeader>
-                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
-                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                    <BookOpen className="h-4 w-4 text-[#0d213f]" />
-                  </span>
-                  M Hub
-                </CardTitle>
-                <CardDescription className="text-xs md:text-sm text-[#334155]">
-                  Central place to navigate modules, practice, and run quizzes.
-                </CardDescription>
-              </CardHeader>
-
-              <CardContent className="text-xs text-[#334155]">
-                <ul className="list-disc pl-4 space-y-1">
-                  <li>See what modules exist (available/locked)</li>
-                  <li>Manage access in Student Area when needed</li>
-                  <li>Open modules instantly when available</li>
-                </ul>
-              </CardContent>
-
-              <CardFooter>
-                {/* Visual label only — the whole card is the Link
-                    (one control per destination). */}
-                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                  Open M Hub
-                </div>
-              </CardFooter>
-            </div>
-          </Card>
-        </Link>
-
-      </div>
+      {/* NF-03 (Missão 4, decisão do dono 3/dez): o cartão "M Hub" foi
+          REMOVIDO — era redundante com os atalhos directos abaixo. A
+          página do hub (/app/m/hub) continua a existir; o logbook que
+          ela listava continua alcançável pela porta Logbook do Lobby
+          (/app/logbook resolve o logbook do próprio utilizador). */}
 
       {/* Direct module shortcuts */}
       <section className="space-y-2">
