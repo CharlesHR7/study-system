@@ -1,0 +1,187 @@
+/* F17 (decisão + emenda + correcção do dono, 3/dez/2026) — tests for
+   the pure purchase-coexistence rules (src/lib/purchaseRules.ts) with
+   FABRICATED data only (no real Stripe objects, no database).
+   Run from the repo root:  node scripts/test-purchase-rules.mjs
+
+   The rules under test:
+   1. Active 12-month pass for a licence → monthly for that licence
+      is BLOCKED (server guard in /api/checkout).
+   2. Active monthly for a licence → the 12-month pass is an UPGRADE:
+      the unused-days value comes back as a direct DISCOUNT on the
+      12-month price (never a stored credit/balance), and the monthly
+      subscription the upgrade fully replaces is cancelled.
+   3. Cases the owner did not legislate keep today's behaviour.
+*/
+import fs from 'node:fs';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const ts = require('typescript');
+
+const src = fs.readFileSync('src/lib/purchaseRules.ts', 'utf8');
+const out = ts.transpileModule(src, {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+}).outputText;
+fs.writeFileSync('/tmp/purchaseRules.cjs', out);
+const lib = require('/tmp/purchaseRules.cjs');
+
+let failures = 0;
+function check(label, cond, extra = '') {
+  if (cond) console.log(`  ok  ${label}`);
+  else {
+    failures += 1;
+    console.log(`FAIL  ${label} ${extra}`);
+  }
+}
+
+const DAY = 24 * 3600 * 1000;
+const T0 = Date.UTC(2026, 11, 1, 12, 0, 0); // 1 Dec 2026
+const row = (licenseId, planType, expiresAtMs, plan = 'premium') => ({
+  licenseId,
+  plan,
+  planType,
+  expiresAtMs,
+});
+
+/* ---- grant targets ---- */
+console.log('grantTargetsFor:');
+check('bundle → 5 AME licences', JSON.stringify(lib.grantTargetsFor('bundle')) === JSON.stringify(['m', 'e', 's', 'balloons', 'regs']));
+check('faa-bundle → 3 exams', lib.grantTargetsFor('faa-bundle').length === 3);
+check('anac-bundle → 4 modules', lib.grantTargetsFor('anac-bundle').length === 4);
+check('anac-cel → [cel, basico]', JSON.stringify(lib.grantTargetsFor('anac-cel')) === JSON.stringify(['anac-cel', 'anac-basico']));
+check('single licence → itself', JSON.stringify(lib.grantTargetsFor('m')) === JSON.stringify(['m']));
+
+/* ---- (a) one-time active → monthly blocked ---- */
+console.log('evaluatePurchase — block:');
+const oneTimeM = [row('m', 'one-time', T0 + 300 * DAY)];
+check(
+  '(a) 12-month pass active on M → monthly M blocked',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly',
+);
+check(
+  '(a) 12-month pass active on M → monthly BUNDLE blocked too (M is a member)',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly',
+);
+check(
+  '(a) expired 12-month pass → monthly allowed again',
+  lib.evaluatePurchase({ rows: [row('m', 'one-time', T0 - DAY)], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(a) 12-month pass on E does not block monthly M',
+  lib.evaluatePurchase({ rows: [row('e', 'one-time', T0 + 300 * DAY)], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(a) manual grant (planType null) does not block monthly',
+  lib.evaluatePurchase({ rows: [row('m', null, null)], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+
+/* ---- (b) monthly active → one-time is an upgrade ---- */
+console.log('evaluatePurchase — upgrade:');
+const monthlyM = [row('m', 'monthly', T0 + 20 * DAY)];
+const up = lib.evaluatePurchase({ rows: monthlyM, product: 'm', plan: 'one-time', nowMs: T0 });
+check('(b) monthly active on M → 12-month M is an upgrade', up.kind === 'upgrade');
+check('(b) upgrade names the monthly targets', up.kind === 'upgrade' && JSON.stringify(up.monthlyTargets) === JSON.stringify(['m']));
+check(
+  '(b) monthly on M → buying the BUNDLE as 12-month is also an upgrade',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'bundle', plan: 'one-time', nowMs: T0 }).kind === 'upgrade',
+);
+check(
+  '(b) expired monthly → plain purchase, not an upgrade',
+  lib.evaluatePurchase({ rows: [row('m', 'monthly', T0 - DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
+);
+
+/* ---- (c) no pass → both purchasable; unlegislated cases unchanged ---- */
+console.log('evaluatePurchase — allow:');
+check('(c) no rows → monthly allowed', lib.evaluatePurchase({ rows: [], product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow');
+check('(c) no rows → one-time allowed', lib.evaluatePurchase({ rows: [], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check(
+  '(c) one-time over one-time keeps today’s behaviour (allow)',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow',
+);
+check(
+  '(c) monthly over monthly keeps today’s behaviour (allow — flagged, not legislated)',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'm', plan: 'monthly', nowMs: T0 }).kind === 'allow',
+);
+
+/* ---- discount: the owner’s worked example ---- */
+console.log('computeUpgradeDiscount:');
+const P_START = Date.UTC(2026, 11, 1, 0, 0, 0);
+const P_END = P_START + 30 * DAY; // a 30-day paid period
+check(
+  'owner example: C$11.20 paid day 1, upgrade day 10 → discount C$7.47',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_START + 10 * DAY }) === 747,
+);
+check(
+  'owner example: final price on the C$98.40 pass → C$90.93',
+  9840 - lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_START + 10 * DAY }) === 9093,
+);
+check(
+  'at period start → the whole paid amount comes back as discount',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_START }) === 1120,
+);
+check(
+  'period almost over (1 minute left) → discount ≈ 0',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_END - 60 * 1000 }) === 0,
+);
+check(
+  'after the period → 0',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_END + DAY }) === 0,
+);
+check(
+  'never more than what was paid (clock before period start)',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_START - DAY }) === 1120,
+);
+check(
+  'REGS monthly C$4.40, 31-day period, 15 days left → C$2.13',
+  lib.computeUpgradeDiscount({ amountPaidCents: 440, periodStartMs: P_START, periodEndMs: P_START + 31 * DAY, nowMs: P_START + 16 * DAY }) === 213,
+);
+check(
+  'illegible period → 0 (no invented discount)',
+  lib.computeUpgradeDiscount({ amountPaidCents: 1120, periodStartMs: P_END, periodEndMs: P_START, nowMs: P_START }) === 0,
+);
+check(
+  'nothing paid → 0',
+  lib.computeUpgradeDiscount({ amountPaidCents: 0, periodStartMs: P_START, periodEndMs: P_END, nowMs: P_START }) === 0,
+);
+
+/* ---- cancellation selection ---- */
+console.log('selectMonthlyCancellations:');
+const sub = (id, licence, planType = 'monthly', status = 'active') => ({ id, licence, planType, status });
+check(
+  'monthly M sub is cancelled by the M upgrade',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_m', 'm')], 'm')) === JSON.stringify(['sub_m']),
+);
+check(
+  'monthly M sub is cancelled by the BUNDLE upgrade (fully replaced)',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_m', 'm')], 'bundle')) === JSON.stringify(['sub_m']),
+);
+check(
+  'monthly BUNDLE sub is NOT cancelled by a single-M upgrade (it also covers E/S/…)',
+  lib.selectMonthlyCancellations([sub('sub_bundle', 'bundle')], 'm').length === 0,
+);
+check(
+  'monthly BUNDLE sub is cancelled by the BUNDLE upgrade',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_bundle', 'bundle')], 'bundle')) === JSON.stringify(['sub_bundle']),
+);
+check(
+  'logbook subscription (planType subscription) is never touched',
+  lib.selectMonthlyCancellations([sub('sub_lb', 'logbook', 'subscription')], 'bundle').length === 0,
+);
+check(
+  'monthly sub of ANOTHER licence is untouched',
+  lib.selectMonthlyCancellations([sub('sub_e', 'e')], 'm').length === 0,
+);
+check(
+  'already-cancelled sub is not selected again (idempotency)',
+  lib.selectMonthlyCancellations([sub('sub_m', 'm', 'monthly', 'canceled')], 'm').length === 0,
+);
+check(
+  'past_due monthly is still selected (it can still charge)',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_m', 'm', 'monthly', 'past_due')], 'm')) === JSON.stringify(['sub_m']),
+);
+
+if (failures > 0) {
+  console.log(`\n${failures} check(s) FAILED`);
+  process.exit(1);
+}
+console.log('\nAll F17 checks passed.');

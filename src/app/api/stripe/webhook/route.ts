@@ -7,22 +7,16 @@ import {
   shouldRevokeEntitlement,
   shouldRevokeStandaloneLogbook,
 } from '@/lib/refundPolicy';
+import { grantTargetsFor } from '@/lib/purchaseRules';
+import { cancelMonthlyForUpgrade } from '@/lib/upgradeServer';
 
-// Alvos de concessão de um produto de checkout: o pacote AME libera as 5
-// licenças; o pacote A&P (FAA One, 30/nov/2026) libera as 3 provas; o
-// pacote MMA (ANAC One, 30/nov/2026) libera os 4 módulos. No ANAC, cada
-// habilitação (CEL/GMP/AVI) inclui o módulo Básico (o comum do RBAC 65,
-// pré-requisito das três — desenho do ANAC One), então a compra dela
-// concede [a habilitação, o Básico]; o Básico avulso concede só ele.
-function grantTargets(licence: string): string[] {
-  if (licence === 'bundle') return ALL_LICENCES;
-  if (licence === 'faa-bundle') return ALL_FAA_LICENCES;
-  if (licence === 'anac-bundle') return ALL_ANAC_LICENCES;
-  if (licence === 'anac-cel' || licence === 'anac-gmp' || licence === 'anac-avi') {
-    return [licence, 'anac-basico'];
-  }
-  return [licence];
-}
+// Alvos de concessão de um produto de checkout (lib/purchaseRules.ts,
+// partilhado com as guardas F17 do checkout): o pacote AME libera as
+// 5 licenças; o pacote A&P (FAA One) libera as 3 provas; o pacote MMA
+// (ANAC One) libera os 4 módulos. No ANAC, cada habilitação inclui o
+// módulo Básico (pré-requisito das três), então a compra dela concede
+// [a habilitação, o Básico]; o Básico avulso concede só ele.
+const grantTargets = grantTargetsFor;
 
 function isBundleLicence(licence: string | null | undefined): boolean {
   return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle';
@@ -231,6 +225,27 @@ export async function POST(req: NextRequest) {
         });
       } catch { /* tabela ausente = concessão vale, histórico nasce depois */ }
     }
+
+    // F17 (decisão + emenda do dono, 3/dez/2026): um passe de 12 meses
+    // que ACTIVA sobre um mensal da mesma licença é um UPGRADE — a
+    // subscrição mensal substituída é cancelada AQUI, depois da
+    // concessão, para nunca haver duas cobranças pelo mesmo acesso.
+    // A selecção é por metadata das subscrições reais (as linhas já
+    // foram reescritas pela concessão) e só cancela o que o upgrade
+    // substitui por inteiro. Idempotente e fail-soft: repetir o
+    // evento não cancela duas vezes e uma falha aqui nunca desfaz a
+    // concessão nem parte a resposta 200.
+    if (userId && licence && licence !== 'logbook' && planType === 'one-time') {
+      try {
+        const extraIds = String(s?.metadata?.upgradeFrom ?? '')
+          .split(',')
+          .map((x) => x.trim())
+          .filter(Boolean);
+        await cancelMonthlyForUpgrade(stripe, userId, licence, extraIds);
+      } catch (e) {
+        console.error('[f17] upgrade cancellation failed:', e);
+      }
+    }
   }
 
   if (event.type === 'customer.subscription.updated') {
@@ -289,12 +304,16 @@ export async function POST(req: NextRequest) {
       // → os 4 módulos). Só o `plan`
       // muda: o logbook NÃO é tocado aqui (o conteúdo do logbook é
       // permanente e o acesso avulso dele tem o ramo próprio abaixo).
-      // Limitação conhecida: se o usuário também tem passe único da mesma
-      // licença, o schema atual não distingue a origem do premium — o
-      // rebaixamento vale pra licença inteira.
+      // F17 (3/dez/2026): o rebaixamento só toca linhas que AINDA são
+      // do mensal (planType 'monthly' no where abaixo). Se a linha já
+      // nasceu de um passe único — o caso do UPGRADE, em que este
+      // cancelamento é despoletado pela activação dos 12 meses — o
+      // passe único fica intocado. (Resolve a limitação conhecida
+      // registada antes: o schema não distingue a origem do premium,
+      // mas o planType da linha viva distingue a forma que a sustenta.)
       const targets = grantTargets(licence);
       await prisma.licenseEntitlement.updateMany({
-        where: { userId, licenseId: { in: targets } },
+        where: { userId, licenseId: { in: targets }, planType: 'monthly' },
         data: { plan: 'basic', planType: null, expiresAt: null },
       });
     } else if (userId && (!licence || licence === 'logbook')) {

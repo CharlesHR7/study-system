@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
+import { resolveUpgrade } from '@/lib/upgradeServer';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
 export async function POST(req: NextRequest) {
@@ -51,17 +52,83 @@ export async function POST(req: NextRequest) {
     planType = mode === 'subscription' ? 'subscription' : 'one-time';
   }
 
+  // F17 (decisão + emenda do dono, 3/dez/2026): guardas de coexistência
+  // único × mensal NO SERVIDOR (a UI só antecipa; quem manda é aqui):
+  //  - mensal com passe único activo na mesma licença → recusado;
+  //  - único com mensal activo na mesma licença → UPGRADE: desconto
+  //    proporcional pelos dias não usados (calculado da subscrição
+  //    real) aplicado uma vez via cupão de valor, e as subscrições
+  //    mensais seguem no metadata para o webhook as cancelar ao
+  //    activar. O logbook avulso fica fora (não tem as duas formas).
+  let upgradeCoupon: string | undefined;
+  let upgradeFrom: string | undefined;
+  let upgradeDiscountCents = 0;
+  if (licence !== 'logbook') {
+    const resolution = await resolveUpgrade(
+      stripe,
+      userId,
+      licence,
+      plan === 'monthly' ? 'monthly' : 'one-time',
+    );
+    if (resolution.decision.kind === 'block-monthly') {
+      return NextResponse.json(
+        {
+          ok: false,
+          code: 'MONTHLY_BLOCKED_BY_PASS',
+          error:
+            'Monthly is not available for this licence while your 12-month pass is active.',
+        },
+        { status: 409 },
+      );
+    }
+    if (resolution.decision.kind === 'upgrade' && resolution.subscriptions.length > 0) {
+      upgradeFrom = resolution.subscriptions.map((s) => s.id).join(',');
+      if (resolution.discountCents > 0) {
+        // O desconto nunca pode comer o preço até zero: fica sempre
+        // pelo menos C$0.50 de cobrança (mínimo prático do Stripe).
+        let cap = resolution.discountCents;
+        try {
+          const priceObj: any = await stripe.prices.retrieve(price as string);
+          const unit = Number(priceObj?.unit_amount);
+          if (Number.isFinite(unit) && unit > 50) cap = Math.min(cap, unit - 50);
+        } catch { /* sem preço legível, vale o desconto calculado */ }
+        if (cap > 0) {
+          const coupon = await stripe.coupons.create({
+            amount_off: cap,
+            currency: resolution.currency,
+            duration: 'once',
+            name: 'Upgrade discount — unused monthly days',
+            metadata: { userId, licence, purpose: 'f17-upgrade-discount' },
+          });
+          upgradeCoupon = coupon.id;
+          upgradeDiscountCents = cap;
+        }
+      }
+    }
+  }
+
   const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
   const checkout = await stripe.checkout.sessions.create({
     mode,
     line_items: [{ price, quantity: 1 }],
     // Campo de código promocional no Stripe: é onde os cupons do Hub
     // One (emitidos pelo admin contra o saldo de pontos do usuário)
-    // são aplicados na compra (30/nov/2026).
-    allow_promotion_codes: true,
+    // são aplicados na compra (30/nov/2026). Com o cupão do desconto de
+    // upgrade, o Stripe não aceita os dois mecanismos na mesma sessão
+    // — o desconto entra pelo cupão, directo no preço.
+    ...(upgradeCoupon
+      ? { discounts: [{ coupon: upgradeCoupon }] }
+      : { allow_promotion_codes: true }),
     success_url: `${appUrl}/app/hub?checkout=success`,
     cancel_url: `${appUrl}/pricing?checkout=cancelled`,
-    metadata: { userId, licence, planType },
+    metadata: {
+      userId,
+      licence,
+      planType,
+      ...(upgradeFrom
+        ? { upgradeFrom, upgradeDiscountCents: String(upgradeDiscountCents) }
+        : {}),
+    },
     ...(mode === 'subscription'
       ? { subscription_data: { metadata: { userId, licence, planType } } }
       : // Compras únicas também geram fatura no Stripe (assinatura já

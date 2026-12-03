@@ -22,6 +22,7 @@ import {
   getStudentState,
   type StudentState,
 } from '@/lib/entitlementsClient';
+import { activeCoverage, grantTargetsFor } from '@/lib/purchaseRules';
 import { PlanOption } from '@/components/student/PlansSection';
 
 import { Button } from '@/components/ui/button';
@@ -112,8 +113,43 @@ function isOwned(student: StudentState | null, p: CheckoutProduct): boolean {
   return getLicenseExperience(student, p)?.plan === 'premium';
 }
 
+// F17 (3/dez/2026): cobertura actual do produto, a partir do snapshot
+// do aluno — a MESMA régua pura do servidor (lib/purchaseRules). A UI
+// só antecipa o que o servidor vai decidir: mensal bloqueado com
+// passe único activo; único sobre mensal activo = upgrade.
+function coverageFor(student: StudentState | null, p: CheckoutProduct) {
+  if (!student) return { oneTimeTargets: [] as string[], monthlyTargets: [] as string[] };
+  const targets = grantTargetsFor(p);
+  const rows = targets.map((id) => {
+    const exp = getLicenseExperience(student, id);
+    return {
+      licenseId: id,
+      plan: exp?.plan ?? 'basic',
+      planType: exp?.planType ?? null,
+      expiresAtMs: exp?.expiresAt ? Date.parse(exp.expiresAt) : null,
+    };
+  });
+  return activeCoverage(rows, targets, Date.now());
+}
+
+type UpgradeQuote = {
+  monthlyPaidCents: number;
+  discountCents: number;
+  oneTimeCents: number | null;
+  finalCents: number | null;
+  currency: string;
+  subscriptions: unknown[];
+};
+
+function fmtMoney(cents: number, currency: string, lang: string): string {
+  return new Intl.NumberFormat(
+    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+    { style: 'currency', currency: (currency || 'cad').toUpperCase() },
+  ).format(cents / 100);
+}
+
 function CheckoutReview() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const params = useSearchParams();
 
   const rawProduct = params?.get('product') ?? '';
@@ -132,6 +168,9 @@ function CheckoutReview() {
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [student, setStudent] = useState<StudentState | null>(null);
+  const [quote, setQuote] = useState<UpgradeQuote | null>(null);
+  const [quoteFailed, setQuoteFailed] = useState(false);
+  const [upgradeConfirmed, setUpgradeConfirmed] = useState(false);
 
   // Produto sem mensal (logbook) nunca fica com 'monthly' selecionado.
   useEffect(() => {
@@ -149,12 +188,73 @@ function CheckoutReview() {
     };
   }, []);
 
-  const owned = isOwned(student, product);
+  const cov = coverageFor(student, product);
+  const monthlyBlocked = cov.oneTimeTargets.length > 0;
+  const hasMonthlyCoverage = cov.monthlyTargets.length > 0;
+
+  // F17: com passe único activo, o mensal nem é selecionável — a
+  // revisão cai para o passe único e explica porquê (o servidor
+  // recusaria de qualquer maneira).
+  useEffect(() => {
+    if (monthlyBlocked && plan === 'monthly') setPlan('one-time');
+  }, [monthlyBlocked, plan]);
+
+  const owned = isOwned(student, product) && !hasMonthlyCoverage;
+  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook';
+
+  // A conta do upgrade vem do servidor (valores reais da subscrição);
+  // sem ela, o painel mostra a nota de transparência e a confirmação
+  // continua obrigatória.
+  useEffect(() => {
+    setUpgradeConfirmed(false);
+    if (!isUpgrade) {
+      setQuote(null);
+      setQuoteFailed(false);
+      return;
+    }
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch(`/api/checkout/upgrade-quote?product=${product}`, {
+          cache: 'no-store',
+        });
+        const data = await res.json().catch(() => null);
+        if (!alive) return;
+        if (res.ok && data?.isUpgrade) {
+          setQuote({
+            monthlyPaidCents: Number(data.monthlyPaidCents) || 0,
+            discountCents: Number(data.discountCents) || 0,
+            oneTimeCents: typeof data.oneTimeCents === 'number' ? data.oneTimeCents : null,
+            finalCents: typeof data.finalCents === 'number' ? data.finalCents : null,
+            currency: typeof data.currency === 'string' ? data.currency : 'cad',
+            subscriptions: Array.isArray(data.subscriptions) ? data.subscriptions : [],
+          });
+          setQuoteFailed(false);
+        } else {
+          setQuote(null);
+          setQuoteFailed(true);
+        }
+      } catch {
+        if (alive) {
+          setQuote(null);
+          setQuoteFailed(true);
+        }
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [isUpgrade, product]);
+
   const monthly = plan === 'monthly' && hasMonthly(product);
-  const priceLabel = monthly
+  const upgradeFinalLabel =
+    isUpgrade && quote?.finalCents !== null && quote?.finalCents !== undefined
+      ? fmtMoney(quote.finalCents, quote.currency, lang)
+      : null;
+  const priceLabel = upgradeFinalLabel ?? (monthly
     ? `${MONTHLY_PRICE[product]}${t('stPerMonth')}`
-    : ONE_TIME_PRICE[product];
-  const regular = !monthly ? REGULAR_PRICE[product] : undefined;
+    : ONE_TIME_PRICE[product]);
+  const regular = !monthly && !isUpgrade ? REGULAR_PRICE[product] : undefined;
   // O prazo de acesso dito com todas as letras: passe único = 12 meses
   // da compra, NÃO vitalício; mensal = assinatura que renova; logbook
   // = assinatura anual.
@@ -224,13 +324,20 @@ function CheckoutReview() {
                   title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product]}`}
                   subtitle={t('plOneTimeLabel')}
                 />
-                <PlanOption
-                  active={plan === 'monthly'}
-                  onSelect={() => setPlan('monthly')}
-                  title={`${t('stMonthly')} — ${MONTHLY_PRICE[product]}${t('stPerMonth')}`}
-                  subtitle={t('acnPlanMonthly')}
-                />
+                <div className={monthlyBlocked ? 'pointer-events-none opacity-50' : undefined}>
+                  <PlanOption
+                    active={plan === 'monthly'}
+                    onSelect={() => setPlan('monthly')}
+                    title={`${t('stMonthly')} — ${MONTHLY_PRICE[product]}${t('stPerMonth')}`}
+                    subtitle={t('acnPlanMonthly')}
+                  />
+                </div>
               </div>
+              {monthlyBlocked ? (
+                <div className="mt-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
+                  {t('coMonthlyBlocked')}
+                </div>
+              ) : null}
             </div>
           ) : null}
 
@@ -248,6 +355,63 @@ function CheckoutReview() {
             </div>
           </div>
 
+          {isUpgrade ? (
+            <div className="space-y-3 rounded-2xl border border-[#0b1e3a] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-bold text-[#0d213f]">
+                {t('coUpgradeTitle')}
+              </div>
+              <p className="text-sm text-[#334155]">{t('coUpgradeIntro')}</p>
+              {quote ? (
+                <dl className="space-y-1.5 text-sm text-[#334155]">
+                  {quote.oneTimeCents !== null ? (
+                    <div className="flex items-baseline justify-between gap-3">
+                      <dt>{t('coUpgradePassPrice')}</dt>
+                      <dd className="font-mono font-semibold text-[#0d213f]">
+                        {fmtMoney(quote.oneTimeCents, quote.currency, lang)}
+                      </dd>
+                    </div>
+                  ) : null}
+                  <div className="flex items-baseline justify-between gap-3">
+                    <dt>{t('coUpgradeMonthlyPaid')}</dt>
+                    <dd className="font-mono">
+                      {fmtMoney(quote.monthlyPaidCents, quote.currency, lang)}
+                    </dd>
+                  </div>
+                  <div className="flex items-baseline justify-between gap-3">
+                    <dt>{t('coUpgradeDiscount')}</dt>
+                    <dd className="font-mono font-semibold text-emerald-700">
+                      −{fmtMoney(quote.discountCents, quote.currency, lang)}
+                    </dd>
+                  </div>
+                  {quote.finalCents !== null ? (
+                    <div className="flex items-baseline justify-between gap-3 border-t border-[#d7dee8] pt-1.5">
+                      <dt className="font-semibold text-[#0d213f]">{t('coUpgradeFinal')}</dt>
+                      <dd className="font-mono text-base font-bold text-[#0d213f]">
+                        {fmtMoney(quote.finalCents, quote.currency, lang)}
+                      </dd>
+                    </div>
+                  ) : null}
+                </dl>
+              ) : (
+                <p className="text-sm text-[#334155]">
+                  {quoteFailed ? t('coUpgradeDiscountNote') : '…'}
+                </p>
+              )}
+              {quote && quote.subscriptions.length > 0 ? (
+                <p className="text-sm text-[#334155]">{t('coUpgradeCancelNote')}</p>
+              ) : null}
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0d213f]">
+                <input
+                  type="checkbox"
+                  className="mt-0.5 h-4 w-4 shrink-0"
+                  checked={upgradeConfirmed}
+                  onChange={(e) => setUpgradeConfirmed(e.target.checked)}
+                />
+                <span>{t('coUpgradeConfirm')}</span>
+              </label>
+            </div>
+          ) : null}
+
           {owned ? (
             <div className="space-y-3">
               <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
@@ -261,11 +425,13 @@ function CheckoutReview() {
             <Button
               className="w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
               onClick={proceed}
-              disabled={loading}
+              disabled={loading || (isUpgrade && !upgradeConfirmed)}
             >
               {loading
                 ? t('plSaving')
-                : `${t('coProceedPayment')} — ${priceLabel}`}
+                : isUpgrade
+                  ? `${t('coUpgradeCta')} — ${priceLabel}`
+                  : `${t('coProceedPayment')} — ${priceLabel}`}
             </Button>
           )}
 
