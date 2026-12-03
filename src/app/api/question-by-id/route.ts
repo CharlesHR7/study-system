@@ -3,7 +3,8 @@ import fs from 'fs/promises';
 import path from 'path';
 
 import { getSessionUser, getUserAccess, canAccessModule, canAccessFamModule } from '@/lib/serverAuth';
-import { getFamCourse, type FamCourse } from '@/lib/fam/courses';
+import { getFamCourse } from '@/lib/fam/courses';
+import { scopeForRel } from '@/lib/questionScope';
 
 type Normalized = {
   qid: string;
@@ -161,22 +162,9 @@ async function getIndex() {
   return cache;
 }
 
-// Which entitlement scope a question file belongs to, from its path under
-// data/: fam/<slug>/module-NN/* -> that FAM course's module NN;
-// m|e|s|regs|bregs/* -> licence.
-function scopeForRel(rel: string): { kind: 'fam'; course: FamCourse; module: number } | { kind: 'licence'; moduleKey: string } | null {
-  const fam = rel.match(/^fam\/([a-z0-9]+)\/module-(\d{1,2})\//);
-  if (fam) {
-    const course = getFamCourse(fam[1]);
-    if (course) return { kind: 'fam', course, module: Number(fam[2]) };
-  }
-  const lic = rel.match(/^(m|e|s|regs|bregs)\//);
-  if (lic) {
-    const licenseId = lic[1] === 'bregs' ? 'balloons' : lic[1];
-    return { kind: 'licence', moduleKey: `${licenseId}.core` };
-  }
-  return null;
-}
+// Scope mapping lives in the pure lib (Mission 4 · F6): fam/<slug>/
+// module-NN, AME licences, and now faa-*/anac-* — which used to fall
+// through to null and 403 legitimate FAA/ANAC buyers.
 
 export async function GET(req: Request) {
   // Pre-launch audit A2: this endpoint used to answer ANY id — correct
@@ -203,9 +191,12 @@ export async function GET(req: Request) {
 
   const scope = scopeForRel(found.rel);
   const access = await getUserAccess(user);
+  const famCourse = scope?.kind === 'fam' ? getFamCourse(scope.courseSlug) : null;
   const allowed = scope
     ? scope.kind === 'fam'
-      ? canAccessFamModule(access, scope.course, scope.module)
+      ? famCourse
+        ? canAccessFamModule(access, famCourse, scope.module)
+        : access.hasOverride
       : canAccessModule(access, scope.moduleKey)
     : access.hasOverride;
   if (!allowed) {
