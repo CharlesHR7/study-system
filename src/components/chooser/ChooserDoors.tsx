@@ -279,6 +279,34 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
+      {/* FAA One — no ar (30/nov/2026) */}
+      <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
+        </DoorShell>
+      </Link>
+
+      {/* ANAC One — no ar (30/nov/2026): o estado vem do registro;
+          a porta acendeu nesta mesma posição no lançamento. */}
+      {ANAC.status === 'coming' ? (
+        <div aria-disabled="true">
+          <DoorShell muted>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+          </DoorShell>
+        </div>
+      ) : (
+        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="block transition hover:-translate-y-0.5">
+          <DoorShell>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+            <p className="mt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
+          </DoorShell>
+        </Link>
+      )}
+
       {/* FAM One — no ar */}
       <Link href={FAM.homeRoute ?? ROUTES.fam} className="block transition hover:-translate-y-0.5">
         <DoorShell>
@@ -287,6 +315,23 @@ export default function ChooserDoors({
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
         </DoorShell>
       </Link>
+
+      {/* EASA One — idem, o último da fila */}
+      {EASA.status === 'coming' ? (
+        <div aria-disabled="true">
+          <DoorShell muted>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+          </DoorShell>
+        </div>
+      ) : (
+        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+          <DoorShell>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+          </DoorShell>
+        </Link>
+      )}
 
       {/* Hub One — porta própria, direto pra comunidade. Pro
           especialista/moderador com trabalho esperando, a porta mostra
@@ -410,50 +455,7 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
-      {/* FAA One — no ar (30/nov/2026) */}
-      <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
-        <DoorShell>
-          <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
-        </DoorShell>
-      </Link>
 
-      {/* ANAC One — no ar (30/nov/2026): o estado vem do registro;
-          a porta acendeu nesta mesma posição no lançamento. */}
-      {ANAC.status === 'coming' ? (
-        <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
-            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-          </DoorShell>
-        </div>
-      ) : (
-        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="block transition hover:-translate-y-0.5">
-          <DoorShell>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
-            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-            <p className="mt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
-          </DoorShell>
-        </Link>
-      )}
-
-      {/* EASA One — idem, o último da fila */}
-      {EASA.status === 'coming' ? (
-        <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
-            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
-          </DoorShell>
-        </div>
-      ) : (
-        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
-          <DoorShell>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
-            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
-          </DoorShell>
-        </Link>
-      )}
     </div>
   );
 }
