@@ -91,6 +91,7 @@ export async function getForumAcceptedCount(userId: string): Promise<number> {
 
 export type ForumTopicRow = {
   id: string;
+  board: string;
   title: string;
   status: string;
   tag: string | null;
@@ -193,6 +194,7 @@ export type ForumMineLists = { mine: ForumTopicRow[]; following: ForumTopicRow[]
 function rowsFromTopics(
   rows: {
     id: string;
+    board: string;
     title: string;
     status: string;
     tag: string | null;
@@ -207,6 +209,7 @@ function rowsFromTopics(
 ): ForumTopicRow[] {
   return rows.map((r) => ({
     id: r.id,
+    board: r.board,
     title: r.title,
     status: r.status,
     tag: r.tag,

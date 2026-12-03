@@ -33,6 +33,20 @@ export function forumBoardBySlug(slug: string): ForumBoard | null {
 /** Mundos que servem de tag livre num tópico (além dos slugs de aeronave do Hub). */
 export const FORUM_WORLD_TAGS = ['ame', 'faa', 'anac', 'fam'] as const;
 
+/** Rótulo visível de uma tag: mundo (nome próprio) ou aeronave (mapa do Hub). */
+export function forumTagLabel(
+  tag: string,
+  aircraftLabels: Record<string, string>,
+): string {
+  const worlds: Record<string, string> = {
+    ame: 'AME One',
+    faa: 'FAA One',
+    anac: 'ANAC One',
+    fam: 'FAM One',
+  };
+  return worlds[tag] ?? aircraftLabels[tag] ?? tag.toUpperCase();
+}
+
 // ─── Anti-spam de escrita (lição Discourse, versão casa) ────────────
 // Conta nova (< 7 dias) nasce limitada: tetos diários apertados e SEM
 // links externos. Conta estabelecida tem tetos folgados mas reais —

@@ -208,6 +208,9 @@ export const ROUTES = {
 
   // Hub One (comunidade por aeronave)
   hubOne: '/app/hub-one',
+
+  // Fórum da comunidade — Dúvidas & Respostas (geral, ao lado do Hub)
+  forum: '/app/forum',
   hubQueue: '/app/hub-one/queue',
   notifications: '/app/notifications',
   hubOneAdmin: '/app/admin/hub',
