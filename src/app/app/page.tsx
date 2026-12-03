@@ -6,8 +6,9 @@ import { T } from '@/lib/i18n';
 import { getHubLobbyActivity, getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
 import { getForumDoorStats, getForumLobbyActivity } from '@/lib/forum/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
-import { formatEditorialDate, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
+import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
+import HistoryCardSignal from '@/components/history/HistoryCardSignal';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -32,13 +33,14 @@ export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity] = await Promise.all([
+  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity] = await Promise.all([
     getHubProfile(user),
     getLatestNews(3),
     getHistoryTimeline(),
     getHubLobbyActivity(user.id),
     getForumDoorStats(),
     getForumLobbyActivity(user.id),
+    getHistoryLobbyActivity(),
   ]);
   const hubPins = hubPinDescriptors(profile);
   // Trabalho esperando o especialista/moderador: a porta do Hub mostra
@@ -141,6 +143,10 @@ export default async function AppHomePage() {
                 Manufacturers and aircraft, in chronological order.
               </p>
               <p className="mt-2 text-sm font-semibold text-[#0d213f]">{historyLine}</p>
+              {/* Sinal de novidade (Charles, 2026-12-03): o mesmo selo
+                  verde + aperitivo dos cartões do Hub e do fórum —
+                  histórias novas desde a última visita à secção. */}
+              <HistoryCardSignal activity={historyActivity} />
             </div>
           </Link>
         </div>

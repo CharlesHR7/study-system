@@ -34,6 +34,7 @@ export type HistoryEntryView = {
   body: string;
   imageUrl: string | null;
   imageCaption: string | null;
+  createdAt: Date;
 };
 
 /** Últimas notícias publicadas, mais novas primeiro (publishedAt desc). */
@@ -61,10 +62,61 @@ export async function getHistoryTimeline(): Promise<HistoryEntryView[]> {
     return await prisma.historyEntry.findMany({
       where: { published: true },
       orderBy: [{ year: "asc" }, { createdAt: "asc" }],
-      select: { id: true, year: true, category: true, title: true, body: true, imageUrl: true, imageCaption: true },
+      select: { id: true, year: true, category: true, title: true, body: true, imageUrl: true, imageCaption: true, createdAt: true },
     });
   } catch {
     return []; // tabela ainda não existe (SQL pendente)
+  }
+}
+
+export type HistoryLobbyActivity = {
+  /** Entrada publicada mais recente (por createdAt) — o aperitivo do cartão. */
+  latest: { title: string; at: string } | null;
+  /**
+   * Instantes (ISO) das entradas publicadas recentes (janela de 30
+   * dias, teto de 200) — o cliente conta quantas são posteriores à
+   * última visita do usuário à History (marcador local) e acende o
+   * selo, o mesmo padrão dos cartões do Hub e do fórum.
+   */
+  recentAts: string[];
+};
+
+/**
+ * Actividade da History pra o cartão do saguão (Charles, 2026-12-03):
+ * o dono notou que nas News se percebe quando há algo novo, mas na
+ * History não — o cartão ganha o MESMO sinal dos cartões do Hub e do
+ * fórum: selo verde com a contagem de histórias novas desde a última
+ * visita (marcador local gravado pelo HistoryVisitMarker) + título da
+ * mais recente. As entradas são editoriais (só a casa publica), por
+ * isso não há exclusão de "posts próprios" como no Hub/fórum — tudo o
+ * que está publicado conta. O instante é o createdAt: no fluxo do
+ * painel, a entrada nasce e é publicada no mesmo acto. Falha de banco
+ * degrada pra "sem actividade" — o saguão nunca quebra por causa do
+ * selo.
+ */
+export async function getHistoryLobbyActivity(): Promise<HistoryLobbyActivity> {
+  try {
+    const since = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000);
+    const [latest, recent] = await Promise.all([
+      prisma.historyEntry.findFirst({
+        where: { published: true },
+        orderBy: { createdAt: "desc" },
+        select: { title: true, createdAt: true },
+      }),
+      prisma.historyEntry.findMany({
+        where: { published: true, createdAt: { gte: since } },
+        orderBy: { createdAt: "desc" },
+        take: 200,
+        select: { createdAt: true },
+      }),
+    ]);
+    if (!latest) return { latest: null, recentAts: [] };
+    return {
+      latest: { title: latest.title, at: latest.createdAt.toISOString() },
+      recentAts: recent.map((r) => r.createdAt.toISOString()),
+    };
+  } catch {
+    return { latest: null, recentAts: [] }; // tabela ainda não existe (SQL pendente)
   }
 }
 
