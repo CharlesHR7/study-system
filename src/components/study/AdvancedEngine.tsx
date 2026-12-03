@@ -84,6 +84,11 @@ export interface RawQuestion {
     note?: string;
   }[];
 
+  // AV-13 (Mission 4): FAA Mechanic ACS area/task code (e.g. "AMA.I.A"),
+  // formerly listed inside `references` next to the factual source. It is
+  // a programme-scope anchor, not a source; nothing renders it yet.
+  acsCode?: string;
+
   explanation?: {
     correct?: string;
     whyOthersAreWrong?: Partial<Record<OptionKey, string>>;
