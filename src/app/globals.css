@@ -4,6 +4,16 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* AD-21 (Missão 4) — RESERVADO, NÃO USAR: as duas linhas --font-*
+   abaixo referenciam as variáveis Geist (--font-geist-sans /
+   --font-geist-mono), que NUNCA são carregadas nesta casa (as
+   fontes reais são Inter + Archivo + IBM Plex Mono, ver o @import
+   no topo e os tokens --h101-font-*). Ficam MARCADAS em vez de
+   removidas de propósito: as utilities font-mono/font-sans são
+   usadas em superfícies vivas (preços, checkout, admin) e hoje
+   resolvem por fallback herdado — apagar ou re-apontar estas
+   linhas mudaria a tipografia servida, o que é uma decisão de
+   desenho deliberada futura, não limpeza de código morto. */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -93,7 +103,16 @@
 }
 
 /* ===============================
-   DARK — AME ONE padrão
+   DARK — RESERVADO, NÃO USAR (AD-21, Missão 4)
+   Este bloco é o tema .dark herdado do template (oklch NEUTRO,
+   fora da paleta navy/âmbar da marca). Verificado em 3/dez/2026:
+   NENHUM sítio aplica a classe `dark` em runtime — não há
+   ThemeProvider/next-themes montado em nenhum layout, e o único
+   consumidor nominal (ui/sonner.tsx) nunca é montado. Fica
+   marcado em vez de removido porque ui/chart.tsx constrói o
+   selector ".dark" para os seus temas: apagar o bloco às cegas
+   podia partir gráficos futuros. NÃO activar dark mode com este
+   bloco sem primeiro o alinhar à marca.
 ================================ */
 .dark {
   --background: oklch(0.19 0 0);
