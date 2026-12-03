@@ -8,6 +8,7 @@ import { getForumDoorStats, getForumLobbyActivity } from '@/lib/forum/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
+import CommunityStats from '@/components/community/CommunityStats';
 import HistoryCardSignal from '@/components/history/HistoryCardSignal';
 import { Button } from '@/components/ui/button';
 
@@ -76,6 +77,11 @@ export default async function AppHomePage() {
             </div>
           </div>
         </div>
+
+        {/* NF-02 (dono, 3/dez): contadores públicos da comunidade —
+            os mesmos números reais da landing, de /api/community/stats;
+            o componente esconde-se em caso de erro. */}
+        <CommunityStats variant="light" />
 
         {/* As portas — um controle por destino. */}
         <ChooserDoors

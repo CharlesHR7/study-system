@@ -27,6 +27,7 @@ import {
   type FamilyId,
 } from '@/lib/families';
 import { DoorCard } from '@/components/chooser/DoorCard';
+import CommunityStats from '@/components/community/CommunityStats';
 
 import { Button } from '@/components/ui/button';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -326,6 +327,11 @@ export default function HomePage() {
               <p className="font-mono text-xs font-semibold leading-relaxed text-[#fbbf24] md:text-sm">
                 {anchorLine}
               </p>
+
+              {/* NF-02 (dono, 3/dez): contadores públicos da comunidade
+                  — números reais de /api/community/stats; o componente
+                  esconde-se em caso de erro. */}
+              <CommunityStats variant="dark" />
             </div>
 
             {/* Mascot */}

@@ -1598,6 +1598,10 @@ const dict = {
     insForum2: "Any signed-in account can ask — free accounts included. You open the topic yourself and pick the board (and, when it fits, the aircraft or the world).",
     insForum3: "Follow a topic and every new reply lands in your mailbox (the envelope in the header). The student who asked can mark the reply that answered the question — it stays highlighted, so the next student finds it fast.",
     insForum4: "Hub One stays the technical community by aircraft: validated troubleshooting answers there earn Hub points (vouches). Forum answers earn recognition — the accepted-answer count on your profile — never points.",
+    cmRegisteredOne: "{n} aviator registered",
+    cmRegisteredMany: "{n} aviators registered",
+    cmOnlineOne: "{n} online now",
+    cmOnlineMany: "{n} online now",
 
   },
   pt: {
@@ -3186,6 +3190,10 @@ const dict = {
     insForum2: "Qualquer conta com sessão pode perguntar — contas gratuitas incluídas. Você mesmo abre o tópico e escolhe o quadro (e, quando couber, a aeronave ou o mundo).",
     insForum3: "Siga um tópico e cada resposta nova cai na sua caixa de correspondência (o envelope no cabeçalho). Quem perguntou pode marcar a resposta que resolveu — ela fica destacada, para o próximo aluno a achar depressa.",
     insForum4: "O Hub One continua a comunidade técnica por aeronave: as respostas de pane validadas lá valem pontos do Hub (vouches). As respostas do fórum valem reconhecimento — a contagem de respostas aceites no seu perfil — nunca pontos.",
+    cmRegisteredOne: "{n} aviador registado",
+    cmRegisteredMany: "{n} aviadores registados",
+    cmOnlineOne: "{n} online agora",
+    cmOnlineMany: "{n} online agora",
 
   },
   es: {
@@ -4774,6 +4782,10 @@ const dict = {
     insForum2: "Cualquier cuenta con sesión puede preguntar — cuentas gratuitas incluidas. Tú mismo abres el tema y eliges el tablero (y, cuando aplique, la aeronave o el mundo).",
     insForum3: "Sigue un tema y cada respuesta nueva llega a tu buzón (el sobre en el encabezado). Quien preguntó puede marcar la respuesta que resolvió — queda destacada, para que el siguiente estudiante la encuentre rápido.",
     insForum4: "Hub One sigue siendo la comunidad técnica por aeronave: las respuestas de fallas validadas allí valen puntos del Hub (vouches). Las respuestas del foro valen reconocimiento — el conteo de respuestas aceptadas en tu perfil — nunca puntos.",
+    cmRegisteredOne: "{n} aviador registrado",
+    cmRegisteredMany: "{n} aviadores registrados",
+    cmOnlineOne: "{n} en línea ahora",
+    cmOnlineMany: "{n} en línea ahora",
 
   },
 } as const;
