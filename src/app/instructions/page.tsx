@@ -321,6 +321,9 @@ export default async function InstructionsPage() {
                 <Bullet>
                   <T k="insLogNav3" />
                 </Bullet>
+                <Bullet>
+                  <T k="insLogNav4" />
+                </Bullet>
               </ul>
             </div>
 
