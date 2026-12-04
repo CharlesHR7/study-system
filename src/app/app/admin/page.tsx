@@ -41,6 +41,16 @@ export default async function AdminPanelPage() {
     feedbackNew = 0;
   }
 
+  // Disputas abertas no cartão (política de 4/dez/2026) — mesma
+  // leitura barata e tolerante a falha: enquanto o SQL da tabela
+  // Dispute não for colado no Neon, o cartão aparece sem selo.
+  let disputesOpen = 0;
+  try {
+    disputesOpen = await prisma.dispute.count({ where: { status: 'open' } });
+  } catch {
+    disputesOpen = 0;
+  }
+
   const cards: { href: string; title: string; body: string; ownerOnly?: boolean; badge?: string }[] = [
     {
       href: '/app/admin/reviewers',
@@ -57,6 +67,12 @@ export default async function AdminPanelPage() {
       title: 'Feedback',
       body: 'The inbox for everything members send: question reports from the study engine, real exam reports and general messages. Read them, follow the link to the reported question, and mark each one handled.',
       badge: feedbackNew > 0 ? `${feedbackNew} new` : undefined,
+    },
+    {
+      href: '/app/admin/disputes',
+      title: 'Payment disputes',
+      body: 'Bank disputes (chargebacks) on Stripe payments, read-only: opening one pauses the pass, a win restores it with the paused days added, a loss revokes it and cancels the subscription. Evidence is presented in the Stripe dashboard — each dispute links there.',
+      badge: disputesOpen > 0 ? `${disputesOpen} open` : undefined,
     },
     {
       href: '/app/admin/specialists',
