@@ -401,14 +401,38 @@ export function releaseNotificationId(slug: string, userId: string): string {
   return `${RELEASE_ID_PREFIX}${slug}_${userId}`;
 }
 
-/** Destino interno válido pra uma novidade: SÓ caminhos da app
+/** Páginas públicas internas que uma novidade pode apontar, além
+ *  dos caminhos da app. Correspondência EXACTA da string: sem
+ *  variantes com barra final, sem normalização, sem descodificação
+ *  — uma string ou é uma destas constantes ou não é. Isso torna
+ *  este ramo imune por construção a `//`, backslashes, codificações
+ *  e contrabando de query/fragmento. */
+export const PUBLIC_RELEASE_TARGETS = [
+  '/',
+  '/pricing',
+  '/instructions',
+  '/help',
+  '/about',
+  '/terms',
+  '/privacy',
+  '/feedback',
+  '/become-ame',
+  '/become-ap',
+  '/become-mma',
+] as const;
+
+/** Destino interno válido pra uma novidade: caminhos da app
  *  começados por `/app/` (sem query, sem fragmento, sem barras
- *  duplas nem backslashes — nada de URLs externas nem esquemas).
- *  É a mesma régua na escrita (painel/rota), na leitura dos params
- *  e no cálculo do destino: o que não passa aqui cai no fallback. */
+ *  duplas nem backslashes — nada de URLs externas nem esquemas)
+ *  OU uma das páginas públicas de PUBLIC_RELEASE_TARGETS, por
+ *  correspondência exacta. É a mesma régua na escrita (painel/rota),
+ *  na leitura dos params e no cálculo do destino: o que não passa
+ *  aqui cai no fallback. */
 export function isValidReleaseTarget(target: unknown): target is string {
   // O Lobby em si (/app ou /app/) é um destino legítimo.
   if (target === '/app' || target === '/app/') return true;
+  if (typeof target === 'string' && (PUBLIC_RELEASE_TARGETS as readonly string[]).includes(target))
+    return true;
   return (
     typeof target === 'string' &&
     target.length >= 6 &&

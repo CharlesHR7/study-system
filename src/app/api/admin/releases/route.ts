@@ -90,7 +90,8 @@ export async function POST(req: NextRequest) {
   const title = String(body?.title ?? '').trim().slice(0, 160);
   const text = String(body?.body ?? '').trim().slice(0, 600);
   // Destino OPCIONAL do botão no fim da mensagem: vazio = o habitual
-  // (Hub One); preenchido tem de ser um caminho interno /app/... válido
+  // (Hub One); preenchido tem de ser um destino interno válido — um
+  // caminho /app/... ou uma das páginas públicas da lista branca
   // (a mesma régua de isValidReleaseTarget usada na leitura).
   const rawTarget = typeof body?.target === 'string' ? body.target.trim() : '';
   const target = rawTarget ? rawTarget : undefined;
@@ -106,7 +107,11 @@ export async function POST(req: NextRequest) {
   }
   if (target !== undefined && !isValidReleaseTarget(target)) {
     return NextResponse.json(
-      { ok: false, error: 'Destination must be an internal /app path (e.g. /app or /app/history).' },
+      {
+        ok: false,
+        error:
+          'Destination must be an internal /app path (e.g. /app or /app/history) or a whitelisted public page (e.g. /pricing or /instructions).',
+      },
       { status: 400 },
     );
   }
