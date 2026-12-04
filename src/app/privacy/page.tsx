@@ -23,7 +23,7 @@ export default async function PrivacyPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SiteHeader />
+      <SiteHeader signedIn={!!user} />
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">

@@ -47,7 +47,7 @@ export default async function InstructionsPage() {
 
   return (
     <div className="min-h-[100dvh] flex flex-col">
-      <SiteHeader />
+      <SiteHeader signedIn={!!user} />
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">
