@@ -419,6 +419,8 @@ export default async function InstructionsPage() {
                 </Bullet>
               </ul>
 
+              <p className="mt-3 text-sm text-[#334155]"><T k="insLogSigLocal" /></p>
+
               <div className="mt-3 callout-amber">
                 <p className="text-sm text-[#0d213f]">
                   <b><T k="insImportant" /></b>{' '}
