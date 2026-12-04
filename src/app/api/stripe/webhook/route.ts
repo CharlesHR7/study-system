@@ -8,6 +8,11 @@ import {
   shouldRevokeStandaloneLogbook,
 } from '@/lib/refundPolicy';
 import { computeExtendedExpiryMs, grantTargetsFor, passDurationMonths } from '@/lib/purchaseRules';
+import {
+  claimWebhookEvent,
+  completeWebhookEventClaim,
+  releaseWebhookEventClaim,
+} from '@/lib/webhookEventClaim';
 import { cancelMonthlyForUpgrade } from '@/lib/upgradeServer';
 import {
   disputeCloseAction,
@@ -304,6 +309,60 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false, error: 'Invalid signature' }, { status: 400 });
   }
 
+  // CRIT-1 completo (Bloco 1, 4/dez/2026): registo de eventos
+  // processados como porta atómica — o evento é RECLAMADO antes de
+  // qualquer ramo correr (lib/webhookEventClaim.ts). Duplicado →
+  // 200 sem tocar em acessos. Erro ao reclamar → 500 fail-closed
+  // (nenhum ramo corre; o Stripe tenta outra vez). Sem event.id
+  // utilizável, processa sem registo (fallback defensivo, como hoje).
+  const eventId: string | null =
+    typeof (event as any)?.id === 'string' && (event as any).id ? (event as any).id : null;
+  let claimed = false;
+  if (eventId) {
+    try {
+      const claim = await claimWebhookEvent(
+        prisma,
+        eventId,
+        String((event as any).type ?? ''),
+        Date.now(),
+      );
+      claimed = claim.claimed;
+    } catch (err) {
+      console.error('[webhook] event claim failed (fail-closed):', eventId, err);
+      return NextResponse.json(
+        { ok: false, error: 'Webhook processing unavailable' },
+        { status: 500 },
+      );
+    }
+    if (!claimed) {
+      return NextResponse.json({ ok: true, received: true, duplicate: true });
+    }
+  }
+
+  try {
+    const response = await processEvent(event, stripe);
+    if (claimed && eventId) await completeWebhookEventClaim(prisma, eventId);
+    return response;
+  } catch (err) {
+    console.error('[webhook] event processing failed; claim released for retry:', eventId, err);
+    if (claimed && eventId) await releaseWebhookEventClaim(prisma, eventId);
+    return NextResponse.json(
+      { ok: false, error: 'Webhook processing failed' },
+      { status: 500 },
+    );
+  }
+}
+
+/**
+ * Despacho dos ramos do webhook (o corpo histórico do POST). Corre
+ * DEPOIS da reclamação do evento: qualquer excepção que escape de um
+ * ramo sobe para o POST, que liberta a reclamação e responde 500 —
+ * o retry do Stripe reprocessa do início e, com a concessão atómica
+ * do ramo de checkout, exactamente uma vez. Os retornos antecipados
+ * históricos (ex.: payment_status !== 'paid') são retornos normais
+ * deste despacho: o evento FOI processado e a reclamação completa-se.
+ */
+async function processEvent(event: any, stripe: any): Promise<NextResponse> {
   if (event.type === 'checkout.session.completed') {
     const s: any = event.data.object;
     // Só concede com o pagamento efetivamente confirmado (sessões com
@@ -371,151 +430,181 @@ export async function POST(req: NextRequest) {
       } catch { /* tabela ausente = comportamento de hoje */ }
     }
 
+    // Leituras à API do Stripe de que a concessão precisa, TODAS
+    // antes da transacção (nenhuma chamada Stripe vive dentro dela):
+    // os fins de período (logbook avulso e mensal) e a fatura da
+    // compra (a linha Purchase nasce dentro da transacção, mas a
+    // leitura da fatura é externa e continua fail-soft).
+    const logbookPeriodEnd =
+      userId && licence === 'logbook' ? await retrievePeriodEnd(stripe, s?.subscription) : null;
+    const monthlyPeriodEnd =
+      userId && licence && licence !== 'logbook' && planType === 'monthly'
+        ? await retrievePeriodEnd(stripe, s?.subscription)
+        : null;
+    let stripeInvoiceId: string | null = null;
+    let invoiceUrl: string | null = null;
+    let stripeChargeId: string | null = null;
+    if (
+      userId &&
+      licence &&
+      amountCents !== null &&
+      typeof s?.id === 'string' &&
+      typeof s?.invoice === 'string' &&
+      s.invoice
+    ) {
+      stripeInvoiceId = s.invoice;
+      try {
+        const inv: any = await stripe.invoices.retrieve(s.invoice);
+        invoiceUrl = typeof inv?.hosted_invoice_url === 'string' ? inv.hosted_invoice_url : null;
+        stripeChargeId = typeof inv?.charge === 'string' ? inv.charge : null;
+      } catch { /* sem fatura legível: a linha nasce sem o link */ }
+    }
+
     // Vigência espelhada no histórico de compras (WS2), calculada nos
     // ramos de concessão abaixo.
     let purchaseExpiresAt: Date | null = null;
 
-    if (userId && licence === 'logbook') {
-      // Plano avulso do logbook (assinatura anual): liga o logbook em
-      // todas as licenças, sem mudar o plano de estudos de nenhuma, e
-      // grava o fim do período vigente no relógio próprio do logbook.
-      const logbookExpiresAt = await retrievePeriodEnd(stripe, s?.subscription);
-      purchaseExpiresAt = logbookExpiresAt;
-      for (const licenseId of ALL_LICENCES) {
-        await prisma.licenseEntitlement.upsert({
-          where: { userId_licenseId: { userId, licenseId } },
-          update: { logbook: true, ...(logbookExpiresAt ? { logbookExpiresAt } : {}) },
-          create: { userId, licenseId, plan: 'basic', logbook: true, logbookExpiresAt },
-        });
-      }
-    } else if (userId && licence) {
-      const targets = grantTargets(licence);
-      const now = new Date();
-      // Mensal: a vigência é o fim do período vigente da assinatura
-      // (renovações chegam por customer.subscription.updated). Único:
-      // o novo fim de cada licença depende da ORIGEM do alvo
-      // (grantOriginFor, lib/purchaseRules):
-      //  - licença que já vive de PASSE ÚNICO → RENOVAÇÃO SOMA TEMPO
-      //    (correcção do dono, 3/dez/2026, 16:00): a duração soma-se
-      //    à data de fim ACTUAL dessa licença (pacote com fins
-      //    diferentes estende cada uma do seu próprio fim);
-      //  - licença que vive de plano MENSAL e é CONVERTIDA (upgrade)
-      //    → o passe começa NA COMPRA (agora + duração): no upgrade,
-      //    os dias não usados do mês são compensados SÓ pelo desconto
-      //    proporcional — estender do fim do período mensal
-      //    contá-los-ia duas vezes (correcção do dono, 3/dez/2026,
-      //    ~16:30);
-      //  - sem premium vigente → começa de agora (compra normal).
-      // Linha premium sem relógio (concessão manual sem prazo) fica
-      // sem relógio. A matemática é a função pura de
-      // lib/purchaseRules, partilhada com o aviso da revisão de
-      // compra — o que o aviso promete é o que aqui se grava. (Quem
-      // comprou FAM com 12 meses gravados antes da regra dos 6 meses
-      // mantém esse fim: a extensão parte dele, nunca o encurta.)
-      let monthlyExpiresAt: Date | null = null;
-      if (planType === 'monthly') {
-        monthlyExpiresAt = await retrievePeriodEnd(stripe, s?.subscription);
-        purchaseExpiresAt = monthlyExpiresAt;
-      }
-      for (const licenseId of targets) {
-        const existing = await prisma.licenseEntitlement.findUnique({
-          where: { userId_licenseId: { userId, licenseId } },
-          select: { plan: true, planType: true, expiresAt: true },
-        });
-        let expiresAt = monthlyExpiresAt;
-        if (planType !== 'monthly') {
-          const extendedMs = computeExtendedExpiryMs(
-            existing
-              ? {
-                  plan: existing.plan,
-                  planType: existing.planType ?? null,
-                  expiresAtMs: existing.expiresAt ? existing.expiresAt.getTime() : null,
-                }
-              : null,
-            now.getTime(),
-            passDurationMonths(licence),
-          );
-          expiresAt = extendedMs !== null ? new Date(extendedMs) : null;
-          // O histórico da compra regista o fim mais tardio concedido
-          // nesta sessão (num pacote com fins mistos, cada licença
-          // tem o seu próprio fim).
-          if (
-            expiresAt &&
-            (!purchaseExpiresAt || expiresAt.getTime() > purchaseExpiresAt.getTime())
-          ) {
-            purchaseExpiresAt = expiresAt;
+    // Concessão ATÓMICA (Bloco 1, fecha os resíduos R1+R2 do CRIT-1):
+    // as concessões E a linha Purchase da sessão gravam-se numa
+    // ÚNICA transacção. Uma falha a meio desfaz TUDO — sem concessões
+    // parciais e sem Purchase gravada — a excepção sobe, a reclamação
+    // do evento é libertada e o retry do Stripe processa do início,
+    // exactamente uma vez. A escrita da Purchase deixou de ser
+    // fail-soft de propósito: ela é a âncora da guarda por sessão do
+    // Bloco 0, e o seu silêncio era o resíduo R2.
+    if (userId && licence) {
+      await prisma.$transaction(async (tx) => {
+        if (licence === 'logbook') {
+          // Plano avulso do logbook (assinatura anual): liga o logbook em
+          // todas as licenças, sem mudar o plano de estudos de nenhuma, e
+          // grava o fim do período vigente no relógio próprio do logbook.
+          const logbookExpiresAt = logbookPeriodEnd;
+          purchaseExpiresAt = logbookExpiresAt;
+          for (const licenseId of ALL_LICENCES) {
+            await tx.licenseEntitlement.upsert({
+              where: { userId_licenseId: { userId, licenseId } },
+              update: { logbook: true, ...(logbookExpiresAt ? { logbookExpiresAt } : {}) },
+              create: { userId, licenseId, plan: 'basic', logbook: true, logbookExpiresAt },
+            });
+          }
+        } else {
+          const targets = grantTargets(licence);
+          const now = new Date();
+          // Mensal: a vigência é o fim do período vigente da assinatura
+          // (renovações chegam por customer.subscription.updated). Único:
+          // o novo fim de cada licença depende da ORIGEM do alvo
+          // (grantOriginFor, lib/purchaseRules):
+          //  - licença que já vive de PASSE ÚNICO → RENOVAÇÃO SOMA TEMPO
+          //    (correcção do dono, 3/dez/2026, 16:00): a duração soma-se
+          //    à data de fim ACTUAL dessa licença (pacote com fins
+          //    diferentes estende cada uma do seu próprio fim);
+          //  - licença que vive de plano MENSAL e é CONVERTIDA (upgrade)
+          //    → o passe começa NA COMPRA (agora + duração): no upgrade,
+          //    os dias não usados do mês são compensados SÓ pelo desconto
+          //    proporcional — estender do fim do período mensal
+          //    contá-los-ia duas vezes (correcção do dono, 3/dez/2026,
+          //    ~16:30);
+          //  - sem premium vigente → começa de agora (compra normal).
+          // Linha premium sem relógio (concessão manual sem prazo) fica
+          // sem relógio. A matemática é a função pura de
+          // lib/purchaseRules, partilhada com o aviso da revisão de
+          // compra — o que o aviso promete é o que aqui se grava. (Quem
+          // comprou FAM com 12 meses gravados antes da regra dos 6 meses
+          // mantém esse fim: a extensão parte dele, nunca o encurta.)
+          let monthlyExpiresAt: Date | null = null;
+          if (planType === 'monthly') {
+            monthlyExpiresAt = monthlyPeriodEnd;
+            purchaseExpiresAt = monthlyExpiresAt;
+          }
+          for (const licenseId of targets) {
+            const existing = await tx.licenseEntitlement.findUnique({
+              where: { userId_licenseId: { userId, licenseId } },
+              select: { plan: true, planType: true, expiresAt: true },
+            });
+            let expiresAt = monthlyExpiresAt;
+            if (planType !== 'monthly') {
+              const extendedMs = computeExtendedExpiryMs(
+                existing
+                  ? {
+                      plan: existing.plan,
+                      planType: existing.planType ?? null,
+                      expiresAtMs: existing.expiresAt ? existing.expiresAt.getTime() : null,
+                    }
+                  : null,
+                now.getTime(),
+                passDurationMonths(licence),
+              );
+              expiresAt = extendedMs !== null ? new Date(extendedMs) : null;
+              // O histórico da compra regista o fim mais tardio concedido
+              // nesta sessão (num pacote com fins mistos, cada licença
+              // tem o seu próprio fim).
+              if (
+                expiresAt &&
+                (!purchaseExpiresAt || expiresAt.getTime() > purchaseExpiresAt.getTime())
+              ) {
+                purchaseExpiresAt = expiresAt;
+              }
+            }
+            // Nova concessão (sem linha, linha não-premium ou passe já
+            // vencido) reinicia o "ativo desde"; renovação de passe vigente
+            // preserva o grantedAt original.
+            const isNewGrant =
+              !existing ||
+              existing.plan !== 'premium' ||
+              (existing.expiresAt !== null && existing.expiresAt.getTime() <= now.getTime());
+            await tx.licenseEntitlement.upsert({
+              where: { userId_licenseId: { userId, licenseId } },
+              update: {
+                plan: 'premium',
+                logbook: true,
+                planType,
+                expiresAt,
+                amountCents,
+                currency,
+                ...(isNewGrant ? { grantedAt: now } : {}),
+              },
+              create: {
+                userId,
+                licenseId,
+                plan: 'premium',
+                logbook: true,
+                planType,
+                expiresAt,
+                amountCents,
+                currency,
+              },
+            });
           }
         }
-        // Nova concessão (sem linha, linha não-premium ou passe já
-        // vencido) reinicia o "ativo desde"; renovação de passe vigente
-        // preserva o grantedAt original.
-        const isNewGrant =
-          !existing ||
-          existing.plan !== 'premium' ||
-          (existing.expiresAt !== null && existing.expiresAt.getTime() <= now.getTime());
-        await prisma.licenseEntitlement.upsert({
-          where: { userId_licenseId: { userId, licenseId } },
-          update: {
-            plan: 'premium',
-            logbook: true,
-            planType,
-            expiresAt,
-            amountCents,
-            currency,
-            ...(isNewGrant ? { grantedAt: now } : {}),
-          },
-          create: {
-            userId,
-            licenseId,
-            plan: 'premium',
-            logbook: true,
-            planType,
-            expiresAt,
-            amountCents,
-            currency,
-          },
-        });
-      }
-    }
 
-    // Histórico de compras (WS2): uma linha por sessão de checkout,
-    // idempotente pelo id da sessão. Defensivo como o perfil de
-    // faturamento: se a tabela ainda não existir em produção, a
-    // concessão acima já aconteceu e o webhook segue respondendo 200.
-    if (userId && licence && amountCents !== null && typeof s?.id === 'string') {
-      try {
-        let stripeInvoiceId: string | null = null;
-        let invoiceUrl: string | null = null;
-        let stripeChargeId: string | null = null;
-        if (typeof s?.invoice === 'string' && s.invoice) {
-          stripeInvoiceId = s.invoice;
-          try {
-            const inv: any = await stripe.invoices.retrieve(s.invoice);
-            invoiceUrl = typeof inv?.hosted_invoice_url === 'string' ? inv.hosted_invoice_url : null;
-            stripeChargeId = typeof inv?.charge === 'string' ? inv.charge : null;
-          } catch { /* sem fatura legível: a linha nasce sem o link */ }
+        // Histórico de compras (WS2): uma linha por sessão de checkout,
+        // idempotente pelo id da sessão — dentro da MESMA transacção
+        // das concessões (Bloco 1): se esta escrita falhar, as
+        // concessões desfazem-se com ela e o retry repete tudo uma
+        // só vez.
+        if (amountCents !== null && typeof s?.id === 'string') {
+          const purchaseData = {
+            userId,
+            productKey: licence,
+            planType,
+            amountCents,
+            currency: currency ?? 'cad',
+            status: 'active',
+            expiresAt: purchaseExpiresAt,
+            stripeCustomerId: typeof s?.customer === 'string' ? s.customer : null,
+            stripePaymentIntentId: typeof s?.payment_intent === 'string' ? s.payment_intent : null,
+            stripeSubscriptionId: typeof s?.subscription === 'string' ? s.subscription : null,
+            stripeChargeId,
+            stripeInvoiceId,
+            invoiceUrl,
+          };
+          await tx.purchase.upsert({
+            where: { stripeCheckoutSessionId: s.id },
+            update: purchaseData,
+            create: { ...purchaseData, stripeCheckoutSessionId: s.id },
+          });
         }
-        const purchaseData = {
-          userId,
-          productKey: licence,
-          planType,
-          amountCents,
-          currency: currency ?? 'cad',
-          status: 'active',
-          expiresAt: purchaseExpiresAt,
-          stripeCustomerId: typeof s?.customer === 'string' ? s.customer : null,
-          stripePaymentIntentId: typeof s?.payment_intent === 'string' ? s.payment_intent : null,
-          stripeSubscriptionId: typeof s?.subscription === 'string' ? s.subscription : null,
-          stripeChargeId,
-          stripeInvoiceId,
-          invoiceUrl,
-        };
-        await prisma.purchase.upsert({
-          where: { stripeCheckoutSessionId: s.id },
-          update: purchaseData,
-          create: { ...purchaseData, stripeCheckoutSessionId: s.id },
-        });
-      } catch { /* tabela ausente = concessão vale, histórico nasce depois */ }
+      });
     }
 
     // F17 (decisão + emenda do dono, 3/dez/2026): um passe de 12 meses
