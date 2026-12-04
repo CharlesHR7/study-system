@@ -46,6 +46,7 @@ model User {
   meritEvents MeritEvent[]
   meritVisibility MeritVisibility?
   purchases Purchase[]
+  disputes Dispute[]
   billingProfile BillingProfile?
   studyScores StudyScore[]
   studySessions StudySession[]
@@ -155,7 +156,7 @@ model LicenseEntitlement {
 // Histórico de compras (gravado pelo webhook do Stripe a cada
 // checkout.session.completed pago). Uma linha por sessão de checkout —
 // é a fonte do histórico exibido em Minha Conta. status:
-// "active" | "refunded" | "cancelled".
+// "active" | "refunded" | "cancelled" | "disputed" | "chargeback_lost".
 model Purchase {
   id        String   @id @default(cuid())
   userId    String
@@ -163,7 +164,7 @@ model Purchase {
   planType  String?  // "one-time" | "monthly" | "subscription"
   amountCents Int
   currency  String
-  status    String   @default("active") // active | refunded | cancelled
+  status    String   @default("active") // active | refunded | cancelled | disputed | chargeback_lost
   purchasedAt DateTime @default(now())
   expiresAt DateTime?
   stripeCustomerId String?
@@ -193,6 +194,36 @@ model BillingProfile {
   updatedAt DateTime @updatedAt
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// Disputas bancárias (chargebacks) — política aprovada pelo dono em
+// 4/dez/2026 (compass-qualidade/politica-disputas-chargebacks-rascunho.md).
+// Uma linha por disputa do Stripe, idempotente pelo stripeDisputeId.
+// Abrir a disputa SUSPENDE o passe (a fotografia do acesso fica em
+// `snapshot`, JSON: [{licenseId, plan, planType, expiresAt, logbook,
+// logbookExpiresAt}]); fechar em "won" restaura a fotografia e estende
+// a vigência pelos dias suspensos; fechar em "lost" revoga como um
+// reembolso total. A linha NUNCA é apagada — só muda de estado.
+model Dispute {
+  id              String   @id @default(cuid())
+  stripeDisputeId String   @unique
+  userId          String
+  purchaseId      String?
+  stripeChargeId  String?
+  amountCents     Int?
+  currency        String?
+  reason          String?
+  status          String   @default("open") // open | won | lost
+  suspendedAt     DateTime?
+  resolvedAt      DateTime?
+  snapshot        String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([status])
 }
 
 model PasswordResetToken {
