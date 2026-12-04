@@ -311,6 +311,37 @@ export async function POST(req: NextRequest) {
     if (s?.payment_status !== 'paid') {
       return NextResponse.json({ ok: true, received: true, granted: false });
     }
+
+    // CRIT-1 containment (Block 0, 4 Dec 2026): minimal per-session
+    // idempotency guard. The Purchase row for a session is written at
+    // the END of this branch (upsert by stripeCheckoutSessionId, a
+    // @unique field), so if a row already exists for THIS checkout
+    // session, this delivery is a duplicate (Stripe retry/resend of
+    // the same session) and the grant cycle must NOT run again —
+    // computeExtendedExpiryMs would add another full pass duration on
+    // top of the already-extended expiry (+12 months per redelivery).
+    // Skipping still answers 200 so Stripe stops retrying. Fail-open
+    // on lookup error, in this branch's defensive style: if the
+    // Purchase table is unavailable, today's behaviour is preserved
+    // rather than breaking every grant. A genuine NEW purchase is a
+    // NEW session id, so renewals/upgrades are never blocked. The
+    // full processed-events registry is Block 1 (not this containment).
+    if (typeof s?.id === 'string' && s.id) {
+      try {
+        const existingPurchase = await prisma.purchase.findUnique({
+          where: { stripeCheckoutSessionId: s.id },
+          select: { id: true },
+        });
+        if (existingPurchase) {
+          return NextResponse.json({
+            ok: true,
+            received: true,
+            granted: false,
+            duplicate: true,
+          });
+        }
+      } catch { /* lookup unavailable = proceed exactly as before */ }
+    }
     const userId = s?.metadata?.userId;
     const licence = s?.metadata?.licence;
     const planType: string =
