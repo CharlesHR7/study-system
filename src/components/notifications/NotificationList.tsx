@@ -136,11 +136,16 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       case 'merit_badge':
         return t('rkSeeRanking');
       case 'release':
-        // Destino escolhido no disparo (params da nota): a History e o
-        // Lobby ganham rótulos próprios; qualquer outro destino — e
-        // todas as notas antigas, sem destino guardado — mantêm o habitual.
+        // Destino escolhido no disparo (params da nota): o rótulo deriva
+        // do destino — Logbook, History, Lobby, Pricing, Instructions e
+        // página inicial ganham rótulos próprios; destinos do Hub One e
+        // notas antigas, sem destino guardado, mantêm o habitual.
+        if (n.url === '/app/logbook' || n.url.startsWith('/app/logbook/')) return t('ntLinkLogbook');
         if (n.url === '/app/history') return t('ntLinkHistory');
         if (n.url === '/app' || n.url === '/app/') return t('ntLinkLobby');
+        if (n.url === '/pricing') return t('ntLinkPricing');
+        if (n.url === '/instructions') return t('ntLinkInstructions');
+        if (n.url === '/' || n.url === '') return t('ntLinkHome');
         return t('ntLinkHub');
       case 'forum_reply':
         return t('ntLinkDiscussion');
