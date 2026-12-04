@@ -301,6 +301,12 @@ export default function HomePage() {
                 <span className="block text-[#fbbf24]">{t('hmH1b')}</span>
               </h1>
 
+              {/* Frase-padrão da casa (dono, 4/dez/2026) — promessa
+                  pública de qualidade, logo abaixo do H1. */}
+              <p className="max-w-2xl border-l-2 border-[#f59e0b] pl-3 text-sm italic leading-relaxed text-white/85 md:text-base">
+                {t('hmPromise')}
+              </p>
+
               <p className="text-white/75 md:text-lg max-w-2xl">
                 {t('hmHero')}
               </p>
