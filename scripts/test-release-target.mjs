@@ -66,6 +66,31 @@ check(
   JSON.stringify(lib.PUBLIC_RELEASE_TARGETS) === JSON.stringify(EXPECTED),
   `got ${JSON.stringify(lib.PUBLIC_RELEASE_TARGETS)}`,
 );
+check(
+  'list is frozen at runtime (Object.isFrozen)',
+  Object.isFrozen(lib.PUBLIC_RELEASE_TARGETS) === true,
+);
+{
+  // In strict mode (transpiled CJS runs sloppy unless the module opts
+  // in, and .mjs test code is strict) push on a frozen array throws;
+  // either way the membership must not change.
+  let threw = false;
+  try {
+    lib.PUBLIC_RELEASE_TARGETS.push('/evil-pushed');
+  } catch {
+    threw = true;
+  }
+  check(
+    'push attempt does not change membership',
+    lib.PUBLIC_RELEASE_TARGETS.length === 11 &&
+      !lib.PUBLIC_RELEASE_TARGETS.includes('/evil-pushed'),
+    `threw=${threw} length=${lib.PUBLIC_RELEASE_TARGETS.length}`,
+  );
+  check(
+    "'/evil-pushed' is still an invalid target after the push attempt",
+    invalid('/evil-pushed'),
+  );
+}
 
 /* ---- whitelist paths accepted ---- */
 console.log('whitelist paths accepted:');

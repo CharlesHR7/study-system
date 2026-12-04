@@ -406,8 +406,10 @@ export function releaseNotificationId(slug: string, userId: string): string {
  *  variantes com barra final, sem normalização, sem descodificação
  *  — uma string ou é uma destas constantes ou não é. Isso torna
  *  este ramo imune por construção a `//`, backslashes, codificações
- *  e contrabando de query/fragmento. */
-export const PUBLIC_RELEASE_TARGETS = [
+ *  e contrabando de query/fragmento. A lista é congelada em
+ *  runtime (Object.freeze): `as const` sozinho é só tempo de
+ *  compilação e não impediria um push em processo. */
+export const PUBLIC_RELEASE_TARGETS = Object.freeze([
   '/',
   '/pricing',
   '/instructions',
@@ -419,7 +421,7 @@ export const PUBLIC_RELEASE_TARGETS = [
   '/become-ame',
   '/become-ap',
   '/become-mma',
-] as const;
+] as const);
 
 /** Destino interno válido pra uma novidade: caminhos da app
  *  começados por `/app/` (sem query, sem fragmento, sem barras
