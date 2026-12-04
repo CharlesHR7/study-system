@@ -50,6 +50,9 @@ export type NotificationParams =
     }
   | { tpl: 'forum_new'; board: string; title: string; topicId: string }
   | { tpl: 'feedback_handled'; questionId?: string; resolution?: string }
+  | { tpl: 'dispute_opened' }
+  | { tpl: 'dispute_won' }
+  | { tpl: 'dispute_lost' }
   | { tpl: 'release'; target?: string };
 
 export function serializeNotificationParams(p: NotificationParams): string {
@@ -96,6 +99,9 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
           typeof v.resolution === 'string' && v.resolution ? v.resolution.slice(0, 300) : undefined,
       };
     }
+    if (v.tpl === 'dispute_opened') return { tpl: 'dispute_opened' };
+    if (v.tpl === 'dispute_won') return { tpl: 'dispute_won' };
+    if (v.tpl === 'dispute_lost') return { tpl: 'dispute_lost' };
     if (v.tpl === 'release') {
       // Só o destino viaja nos params; destino inválido é descartado
       // (a leitura cai no destino habitual da novidade).
@@ -224,6 +230,55 @@ export async function notifyFeedbackHandled(feedback: {
   }
 }
 
+// ─── Avisos de disputa bancária (chargeback) ──────────────────────
+// Política aprovada pelo dono (4/dez/2026): o aluno é avisado na
+// própria caixa nas TRÊS transições — disputa aberta (acesso em
+// pausa), ganha (acesso de volta, com os dias em pausa somados) e
+// perdida (acesso daquela compra terminado) — sempre na língua dele:
+// a moldura é modelo da casa (ntDispute*Body no dicionário) e o
+// snapshot em inglês é o fallback. Idempotência pelo id
+// determinístico `<kind>_<stripeDisputeId>`: reprocessar o mesmo
+// evento do Stripe bate na PK e é engolido — uma nota por transição,
+// para sempre. Fail-soft no todo: avisar nunca quebra o webhook.
+export const DISPUTE_OPENED_KIND = 'dispute_opened';
+export const DISPUTE_WON_KIND = 'dispute_won';
+export const DISPUTE_LOST_KIND = 'dispute_lost';
+
+export type DisputeNoticeKind =
+  | typeof DISPUTE_OPENED_KIND
+  | typeof DISPUTE_WON_KIND
+  | typeof DISPUTE_LOST_KIND;
+
+// Snapshot em inglês = o texto EN aprovado no desenho (secção 6);
+// tem de ser IGUAL à chave ntDispute*Body do dicionário (EN).
+const DISPUTE_TITLES: Record<DisputeNoticeKind, string> = {
+  dispute_opened:
+    'We received a bank dispute for your payment, so your premium access is paused while the bank reviews it. Your study data and logbook are safe. If the dispute is decided in our favour, your access comes back with the paused days added.',
+  dispute_won:
+    'The bank decided in our favour — your premium access is back, with the paused days added to your pass.',
+  dispute_lost:
+    'The bank returned your payment, so the premium access from that purchase has ended. Your free access continues, and you can buy a pass again whenever you like.',
+};
+
+export async function notifyDispute(
+  userId: string,
+  kind: DisputeNoticeKind,
+  stripeDisputeId: string,
+): Promise<void> {
+  try {
+    await createAppNotification({
+      id: `${kind}_${stripeDisputeId}`,
+      userId,
+      kind,
+      title: DISPUTE_TITLES[kind],
+      params: { tpl: kind },
+    });
+  } catch {
+    /* id determinístico: reprocessar bate na PK e é engolido;
+       qualquer outra falha de escrita nunca quebra o webhook */
+  }
+}
+
 export async function getNotificationSummary(
   userId: string,
 ): Promise<{ total: number; unread: number }> {
@@ -297,6 +352,11 @@ export function notificationTarget(n: {
   // botão neste kind; este alvo é só o fallback inofensivo de quem
   // consome a rota de leitura.
   if (n.kind === 'feedback_handled') return '/app/notifications';
+  // Disputas bancárias (política de 4/dez/2026): aberta e ganha
+  // voltam ao Lobby; perdida aponta aos passes (o aluno pode comprar
+  // de novo quando quiser — é o destino que o texto da nota promete).
+  if (n.kind === 'dispute_opened' || n.kind === 'dispute_won') return '/app';
+  if (n.kind === 'dispute_lost') return '/pricing';
   if (n.kind === 'release') {
     const target = n.params?.tpl === 'release' ? n.params.target : undefined;
     return isValidReleaseTarget(target) ? target : '/app/hub-one';

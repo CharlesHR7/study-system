@@ -779,6 +779,14 @@ const dict = {
     ntFeedbackHandled: 'Your report was reviewed and handled.',
     ntFeedbackQuestion: 'It was about question {questionId}.',
     ntFeedbackResolution: 'What was done: {resolution}',
+    ntDisputeKind: 'Payment dispute',
+    ntLinkPricing: 'See the passes',
+    ntDisputeOpenedBody:
+      'We received a bank dispute for your payment, so your premium access is paused while the bank reviews it. Your study data and logbook are safe. If the dispute is decided in our favour, your access comes back with the paused days added.',
+    ntDisputeWonBody:
+      'The bank decided in our favour — your premium access is back, with the paused days added to your pass.',
+    ntDisputeLostBody:
+      'The bank returned your payment, so the premium access from that purchase has ended. Your free access continues, and you can buy a pass again whenever you like.',
     rlTitle: 'Release notices',
     rlIntro:
       'Short “what’s new” notes delivered to every user’s mailbox. Owner rule (Dec 2, 2026): every deploy with user-visible changes gets one of these — write what changed for THEM, in plain language. One slug = one notice, forever: re-sending the same slug never duplicates.',
@@ -2410,6 +2418,14 @@ const dict = {
     ntFeedbackHandled: 'O teu report foi revisto e tratado.',
     ntFeedbackQuestion: 'Era sobre a questão {questionId}.',
     ntFeedbackResolution: 'O que foi feito: {resolution}',
+    ntDisputeKind: 'Contestação de pagamento',
+    ntLinkPricing: 'Ver os passes',
+    ntDisputeOpenedBody:
+      'Recebemos uma contestação bancária do teu pagamento, por isso o acesso premium está em pausa enquanto o banco analisa. Os teus dados de estudo e o logbook estão seguros. Se a decisão for a nosso favor, o acesso volta com os dias em pausa acrescentados.',
+    ntDisputeWonBody:
+      'O banco decidiu a nosso favor — o teu acesso premium está de volta, com os dias em pausa acrescentados ao passe.',
+    ntDisputeLostBody:
+      'O banco devolveu o teu pagamento, por isso o acesso premium dessa compra terminou. O acesso gratuito continua, e podes comprar um passe de novo quando quiseres.',
     rlTitle: 'Novidades',
     rlIntro:
       'Avisos curtos de "o que há de novo" entregues na caixa de correspondência de todos os utilizadores. Regra do dono (2/dez/2026): todo o deploy com mudanças visíveis tem um destes — escreve o que mudou para ELES, em linguagem simples. Um slug = um aviso, para sempre: reenviar o mesmo slug nunca duplica.',
@@ -4041,6 +4057,14 @@ const dict = {
     ntFeedbackHandled: 'Tu reporte fue revisado y resuelto.',
     ntFeedbackQuestion: 'Era sobre la pregunta {questionId}.',
     ntFeedbackResolution: 'Lo que se hizo: {resolution}',
+    ntDisputeKind: 'Disputa de pago',
+    ntLinkPricing: 'Ver los pases',
+    ntDisputeOpenedBody:
+      'Recibimos una disputa bancaria por tu pago, así que tu acceso premium está en pausa mientras el banco lo revisa. Tus datos de estudio y tu logbook están seguros. Si la decisión es a nuestro favor, tu acceso vuelve con los días en pausa añadidos.',
+    ntDisputeWonBody:
+      'El banco decidió a nuestro favor — tu acceso premium está de vuelta, con los días en pausa añadidos a tu pase.',
+    ntDisputeLostBody:
+      'El banco devolvió tu pago, así que el acceso premium de esa compra terminó. Tu acceso gratuito continúa y puedes comprar un pase de nuevo cuando quieras.',
     rlTitle: 'Novedades',
     rlIntro:
       'Avisos cortos de "qué hay de nuevo" entregados en el buzón de todos los usuarios. Regla del dueño (2/dic/2026): cada despliegue con cambios visibles lleva uno de estos — escribe lo que cambió para ELLOS, en lenguaje sencillo. Un slug = un aviso, para siempre: reenviar el mismo slug nunca duplica.',

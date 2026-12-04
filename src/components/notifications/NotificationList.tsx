@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Bell, ClipboardCheck, Mail, Megaphone, MessageCircle, Trash2, Trophy } from 'lucide-react';
+import { ArrowRight, Bell, ClipboardCheck, Mail, Megaphone, MessageCircle, Scale, Trash2, Trophy } from 'lucide-react';
 
 import { useLang, type DictKey } from '@/lib/i18n';
 import { forumBoardBySlug } from '@/lib/forum/constants';
@@ -91,6 +91,12 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       }
       return s;
     }
+    // Disputas bancárias: moldura da casa no idioma do leitor, sem
+    // nenhum texto livre — os três corpos são os textos aprovados no
+    // desenho da política (ntDispute*Body).
+    if (p.tpl === 'dispute_opened') return t('ntDisputeOpenedBody');
+    if (p.tpl === 'dispute_won') return t('ntDisputeWonBody');
+    if (p.tpl === 'dispute_lost') return t('ntDisputeLostBody');
     return n.title;
   }
 
@@ -140,6 +146,12 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return t('ntLinkDiscussion');
       case 'forum_new_topic':
         return t('ntLinkDiscussion');
+      case 'dispute_opened':
+        return t('ntLinkLobby');
+      case 'dispute_won':
+        return t('ntLinkLobby');
+      case 'dispute_lost':
+        return t('ntLinkPricing');
       default:
         return n.url.endsWith('/queue') ? t('ntLinkQueue') : t('ntLinkDiscussion');
     }
@@ -156,6 +168,12 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return <MessageCircle className={cls} />;
       case 'feedback_handled':
         return <ClipboardCheck className={cls} />;
+      case 'dispute_opened':
+        return <Scale className={cls} />;
+      case 'dispute_won':
+        return <Scale className={cls} />;
+      case 'dispute_lost':
+        return <Scale className={cls} />;
       case 'release':
         return <Megaphone className={cls} />;
       case 'welcome':
@@ -175,6 +193,12 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${n.dateLabel}`;
       case 'feedback_handled':
         return `${n.aircraftLabel} · ${t('ntFeedbackKind')} · ${n.dateLabel}`;
+      case 'dispute_opened':
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
+      case 'dispute_won':
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
+      case 'dispute_lost':
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
       case 'release':
         return `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${n.dateLabel}`;
       case 'welcome':
