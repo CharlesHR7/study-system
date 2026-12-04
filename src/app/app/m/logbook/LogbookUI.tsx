@@ -167,23 +167,8 @@ export default function LogbookUI({
   // and printing always expands it (see the beforeprint hook).
   const [signatoriesExpanded, setSignatoriesExpanded] = useState(true);
 
-  const [signWarningRow, setSignWarningRow] = useState<number | null>(null);
-  const signWarnTimer = useRef<number | null>(null);
-
-  const clearSignWarning = () => {
-    setSignWarningRow(null);
-    if (signWarnTimer.current) window.clearTimeout(signWarnTimer.current);
-    signWarnTimer.current = null;
-  };
-
-  const showSignWarning = (rowIndex: number) => {
-    setSignWarningRow(rowIndex);
-    if (signWarnTimer.current) window.clearTimeout(signWarnTimer.current);
-    signWarnTimer.current = window.setTimeout(() => {
-      setSignWarningRow(null);
-      signWarnTimer.current = null;
-    }, 2000);
-  };
+  // (The old sign-warning state lived here; it only served the Sign
+  // button's local-signing effect, removed in the CRIT-3 containment.)
 
   /** ---- Persistence (localStorage) ---- */
   useEffect(() => {
@@ -355,7 +340,6 @@ export default function LogbookUI({
   useEffect(() => {
     return () => {
       copies.forEach((c) => URL.revokeObjectURL(c.url));
-      if (signWarnTimer.current) window.clearTimeout(signWarnTimer.current);
     };
   }, [copies]);
 
@@ -407,10 +391,17 @@ export default function LogbookUI({
     () => taskStatus.filter((s) => s !== 'na').length,
     [taskStatus],
   );
-  const signedCount = useMemo(
+  // CRIT-3 containment (Block 0, 4 Dec 2026): localSignedCount is the
+  // number of rows carrying the LOCAL 'signed' mark. None of them is an
+  // audited signature (no AuditEvent backs any row in this UI yet), so
+  // the OFFICIAL signed count — the one progress is measured by — is 0
+  // until the audited remote flow is wired into this screen (Block 3).
+  // Legacy marks are kept and shown, but they do not count as signed.
+  const localSignedCount = useMemo(
     () => taskStatus.filter((s) => s === 'signed').length,
     [taskStatus],
   );
+  const signedCount = 0;
   const progressPercent =
     totalApplicable === 0
       ? 0
@@ -446,7 +437,12 @@ export default function LogbookUI({
   };
 
   const getStatusLabel = (status: TaskStatus) => {
-    if (status === 'signed') return 'Signed';
+    // CRIT-3 containment (Block 0, 4 Dec 2026): a local 'signed' status
+    // has NO AuditEvent behind it — this UI has no audited signature
+    // state yet (that arrives with the "Pedir assinatura" wiring,
+    // Block 3). Legacy locally-signed rows are therefore labelled for
+    // what they are, never as plain "Signed".
+    if (status === 'signed') return 'Local signature — not verified';
     if (status === 'na') return 'Marked N/A';
     return 'Pending';
   };
@@ -660,8 +656,16 @@ export default function LogbookUI({
           <div className="px-3 pb-2">
             <div className="flex items-center justify-between text-[11px] text-gray-700">
               <div>
-                Progress: <strong>{signedCount}</strong> signed off{' '}
-                <strong>{totalApplicable}</strong> applicable
+                Progress: <strong>{signedCount}</strong> signed off
+                (verified)
+                {localSignedCount > 0 && (
+                  <>
+                    {' '}
+                    · <strong>{localSignedCount}</strong> local — not
+                    verified
+                  </>
+                )}{' '}
+                · of <strong>{totalApplicable}</strong> applicable
               </div>
               <div>
                 <strong>{progressPercent}%</strong>
@@ -1017,14 +1021,26 @@ export default function LogbookUI({
                   </td>
 
                   <td className="border-t border-l border-black px-1 py-1">
-                    {/* Signature preview (prints) */}
+                    {/* Signature preview (prints). CRIT-4 containment
+                        (Block 0, 4 Dec 2026): the stored signatory SVG is
+                        rendered as an <img> data URI — the pattern already
+                        used in sign-client.tsx / SignaturePad.tsx. An SVG
+                        loaded as <img> cannot run script or handlers, so
+                        even already-stored SVGs are neutralised. Never go
+                        back to dangerouslySetInnerHTML for stored SVGs. */}
                     <div className="w-full min-h-[24px] border border-gray-300 bg-blue-50 flex items-center">
                       {s.signatureSvg ? (
                         <div
                           className="w-full h-[24px] overflow-hidden"
                           style={{ padding: '2px' }}
-                          dangerouslySetInnerHTML={{ __html: s.signatureSvg }}
-                        />
+                        >
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            alt=""
+                            className="block h-full w-full object-contain"
+                            src={`data:image/svg+xml;utf8,${encodeURIComponent(s.signatureSvg)}`}
+                          />
+                        </div>
                       ) : (
                         <div className="w-full h-[24px]" />
                       )}
@@ -1362,13 +1378,28 @@ export default function LogbookUI({
 
                             {signActive && signedSigSvg && (
                               <div
-                                className="mt-1 border border-gray-300 bg-white h-10 overflow-hidden"
+                                className="mt-1 border border-gray-300 bg-white overflow-hidden"
                                 style={{ padding: '2px' }}
                               >
-                                <div
-                                  className="w-full h-full"
-                                  dangerouslySetInnerHTML={{ __html: signedSigSvg }}
+                                {/* CRIT-4 containment (Block 0): stored
+                                    signatory SVG as <img> data URI, never
+                                    dangerouslySetInnerHTML (see the
+                                    signatory table above). CRIT-3
+                                    containment: every 'signed' row here is
+                                    a LOCAL mark with no AuditEvent behind
+                                    it, so the signature image is
+                                    screen-only — the row must not PRINT
+                                    as signed; in print only the
+                                    "not verified" seal below appears. */}
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                  alt=""
+                                  className="screen-only block h-10 w-full object-contain"
+                                  src={`data:image/svg+xml;utf8,${encodeURIComponent(signedSigSvg)}`}
                                 />
+                                <div className="text-[9px] text-gray-600">
+                                  Local signature — not verified
+                                </div>
                               </div>
                             )}
 
@@ -1396,51 +1427,29 @@ export default function LogbookUI({
                                   ))}
                                 </select>
 
+                                {/* CRIT-3 containment (Block 0, 4 Dec
+                                    2026): this button used to set the row
+                                    status to 'signed' purely in local
+                                    state — no network call, no AuditEvent
+                                    — bypassing the audited remote signing
+                                    flow. That effect is REMOVED. The
+                                    button stays visible but disabled so
+                                    the layout does not shift; signing a
+                                    task will happen only through the
+                                    signatory's verified signature flow
+                                    (wiring = Block 3, "Pedir
+                                    assinatura"). The explanatory note
+                                    under the buttons says the same in
+                                    words, since disabled buttons do not
+                                    reliably show their title tooltip. */}
                                 <button
                                   type="button"
-                                  disabled={locked && !signActive}
-                                  onClick={() => {
-                                    if (locked) return;
-
-                                    const sigIdx = selectedSignatoryIndex[rowIndex];
-                                    if (sigIdx < 0) {
-                                      showSignWarning(rowIndex);
-                                      return;
-                                    }
-
-                                    // Only allow "Sign" if VERIFIED
-                                    if (
-                                      (signatories[sigIdx]?.status || 'DRAFT') !==
-                                      'VERIFIED'
-                                    ) {
-                                      showSignWarning(rowIndex);
-                                      return;
-                                    }
-
-                                    const autoInitials = (
-                                      signatories[sigIdx]?.initials ?? ''
-                                    ).trim();
-                                    if (autoInitials && !initialsField[rowIndex]) {
-                                      setInitialsField((prev) => {
-                                        const next = [...prev];
-                                        next[rowIndex] = autoInitials;
-                                        return next;
-                                      });
-                                    }
-
-                                    clearSignWarning();
-
-                                    setSignedBySignatoryIndex((prev) => {
-                                      const next = [...prev];
-                                      next[rowIndex] = sigIdx;
-                                      return next;
-                                    });
-                                    setRowStatus(rowIndex, 'signed');
-                                  }}
+                                  disabled
+                                  title="Signing from this screen is disabled: a task counts as signed only when the signatory signs through the verified signature flow."
                                   className={cx(
                                     btnBase,
                                     signActive ? btnActive : btnInactive,
-                                    locked && !signActive && btnDisabled,
+                                    btnDisabled,
                                   )}
                                   aria-pressed={signActive}
                                 >
@@ -1451,7 +1460,6 @@ export default function LogbookUI({
                                   type="button"
                                   disabled={locked && !naActive}
                                   onClick={() => {
-                                    clearSignWarning();
                                     setSignedBySignatoryIndex((prev) => {
                                       const next = [...prev];
                                       next[rowIndex] = -1;
@@ -1472,7 +1480,6 @@ export default function LogbookUI({
                                 <button
                                   type="button"
                                   onClick={() => {
-                                    clearSignWarning();
                                     setSignedBySignatoryIndex((prev) => {
                                       const next = [...prev];
                                       next[rowIndex] = -1;
@@ -1486,21 +1493,11 @@ export default function LogbookUI({
                                 </button>
                               </div>
 
-                              {signWarningRow === rowIndex && (
-                                <div className="text-[10px] text-red-600">
-                                  {(() => {
-                                    const sigIdx =
-                                      selectedSignatoryIndex[rowIndex];
-                                    if (sigIdx < 0) return 'Choose signatory first.';
-                                    if (
-                                      (signatories[sigIdx]?.status || 'DRAFT') !==
-                                      'VERIFIED'
-                                    )
-                                      return 'Signatory must be VERIFIED first.';
-                                    return 'Choose signatory first.';
-                                  })()}
-                                </div>
-                              )}
+                              <div className="text-[10px] text-gray-500">
+                                Signing from this screen is disabled: a task
+                                counts as signed only when the signatory
+                                signs through the verified signature flow.
+                              </div>
 
                               <div className="text-[10px] text-gray-500">
                                 Status: {getStatusLabel(status)}
