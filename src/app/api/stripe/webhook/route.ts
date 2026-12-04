@@ -9,6 +9,25 @@ import {
 } from '@/lib/refundPolicy';
 import { computeExtendedExpiryMs, grantTargetsFor, passDurationMonths } from '@/lib/purchaseRules';
 import { cancelMonthlyForUpgrade } from '@/lib/upgradeServer';
+import {
+  disputeCloseAction,
+  parseSnapshot,
+  purchaseStatusOnDisputeLost,
+  purchaseStatusOnDisputeOpened,
+  purchaseStatusOnDisputeWon,
+  restoredEntitlementUpdate,
+  serializeSnapshot,
+  shouldSuspendEntitlement,
+  suspendedEntitlementUpdate,
+  suspensionExtensionMs,
+  type DisputeEntitlementEntry,
+} from '@/lib/disputePolicy';
+import {
+  DISPUTE_LOST_KIND,
+  DISPUTE_OPENED_KIND,
+  DISPUTE_WON_KIND,
+  notifyDispute,
+} from '@/lib/notifications';
 
 // Alvos de concessão de um produto de checkout (lib/purchaseRules.ts,
 // partilhado com as guardas F17 do checkout): o pacote AME libera as
@@ -46,6 +65,225 @@ async function retrievePeriodEnd(stripe: any, subscriptionId: unknown): Promise<
   } catch {
     return null;
   }
+}
+
+// ─── Disputas bancárias (chargebacks) — política do dono, 4/dez/2026 ──
+// Desenho: compass-qualidade/politica-disputas-chargebacks-rascunho.md;
+// decisões puras em lib/disputePolicy.ts (testadas por
+// scripts/test-dispute-policy.mjs). Abrir a disputa SUSPENDE o passe
+// (fotografia em Dispute.snapshot); fechar em "won" restaura +
+// estende pelos dias suspensos; fechar em "lost" revoga como um
+// reembolso total + cancela a assinatura. TODOS os ramos são
+// fail-safe: qualquer falha (incl. a tabela Dispute ainda não existir
+// em produção — o SQL é passo manual do dono no Neon) é registada e
+// engolida; os 4 eventos antigos nunca são afectados.
+// NOTA: o endpoint do webhook no dashboard do Stripe precisa ter os
+// eventos charge.dispute.created / .updated / .closed habilitados
+// pra estes ramos dispararem (passo do dono no dashboard).
+
+type PurchaseRow = {
+  id: string;
+  userId: string;
+  productKey: string;
+  planType: string | null;
+  expiresAt: Date | null;
+  status: string;
+  stripeSubscriptionId: string | null;
+};
+
+function disputeEntryOf(row: {
+  licenseId: string;
+  plan: string;
+  planType: string | null;
+  expiresAt: Date | null;
+  logbook: boolean;
+  logbookExpiresAt: Date | null;
+}): DisputeEntitlementEntry {
+  return {
+    licenseId: row.licenseId,
+    plan: row.plan,
+    planType: row.planType ?? null,
+    expiresAtMs: row.expiresAt ? row.expiresAt.getTime() : null,
+    logbook: row.logbook,
+    logbookExpiresAtMs: row.logbookExpiresAt ? row.logbookExpiresAt.getTime() : null,
+  };
+}
+
+/** Protecção F17 partilhada com o ramo de reembolso: licenças que
+ *  OUTRA compra activa e vigente do mesmo utilizador cobre, e se há
+ *  outra compra avulsa de logbook activa. */
+async function disputeProtectionFor(userId: string, exceptPurchaseId: string) {
+  const now = new Date();
+  const others = await prisma.purchase.findMany({
+    where: { userId, status: 'active', NOT: { id: exceptPurchaseId } },
+    select: { productKey: true, expiresAt: true },
+  });
+  const protectedLicences = new Set<string>();
+  let otherStandaloneLogbook = false;
+  for (const o of others) {
+    if (o.expiresAt && o.expiresAt.getTime() <= now.getTime()) continue;
+    if (o.productKey === 'logbook') otherStandaloneLogbook = true;
+    for (const t of grantTargets(o.productKey)) protectedLicences.add(t);
+  }
+  return { protectedLicences, otherStandaloneLogbook };
+}
+
+/**
+ * PLANO de rebaixamento de uma compra (só leituras): as linhas que
+ * nasceram desta compra e nenhuma outra compra activa protege — é a
+ * fotografia a guardar na suspensão e o alvo da revogação na derrota.
+ * A decisão por linha é a de lib/disputePolicy/lib/refundPolicy.
+ */
+async function planDowngradeForPurchase(purchase: PurchaseRow): Promise<DisputeEntitlementEntry[]> {
+  const purchaseSnap = {
+    productKey: purchase.productKey,
+    planType: purchase.planType,
+    expiresAtMs: purchase.expiresAt ? purchase.expiresAt.getTime() : null,
+  };
+  const { protectedLicences, otherStandaloneLogbook } = await disputeProtectionFor(
+    purchase.userId,
+    purchase.id,
+  );
+  const entries: DisputeEntitlementEntry[] = [];
+  if (purchase.productKey === 'logbook') {
+    const rows = await prisma.licenseEntitlement.findMany({
+      where: { userId: purchase.userId },
+    });
+    for (const row of rows) {
+      const snap = disputeEntryOf(row);
+      if (
+        shouldRevokeStandaloneLogbook({
+          row: snap,
+          purchase: purchaseSnap,
+          protectedByOtherPurchase: otherStandaloneLogbook,
+        })
+      ) {
+        entries.push(snap);
+      }
+    }
+  } else {
+    for (const licenseId of grantTargets(purchase.productKey)) {
+      const row = await prisma.licenseEntitlement.findUnique({
+        where: { userId_licenseId: { userId: purchase.userId, licenseId } },
+      });
+      if (!row) continue;
+      const snap = disputeEntryOf(row);
+      if (
+        shouldSuspendEntitlement({
+          row: snap,
+          purchase: purchaseSnap,
+          protectedByOtherPurchase: protectedLicences.has(licenseId),
+        })
+      ) {
+        entries.push(snap);
+      }
+    }
+  }
+  return entries;
+}
+
+/** APLICA o rebaixamento planeado: linhas de passe → basic sem
+ *  relógio (o logbook avulso com relógio próprio vivo sobrevive);
+ *  linhas de logbook avulso → logbook desligado. */
+async function applyDowngrade(userId: string, entries: DisputeEntitlementEntry[]): Promise<void> {
+  const nowMs = Date.now();
+  for (const entry of entries) {
+    if (entry.plan === 'premium') {
+      await prisma.licenseEntitlement.updateMany({
+        where: { userId, licenseId: entry.licenseId },
+        data: suspendedEntitlementUpdate(entry, nowMs),
+      });
+    } else if (entry.logbook) {
+      await prisma.licenseEntitlement.updateMany({
+        where: { userId, licenseId: entry.licenseId },
+        data: { logbook: false, logbookExpiresAt: null },
+      });
+    }
+  }
+}
+
+/** Casa a compra de um objecto Dispute do Stripe pela charge ou pelo
+ *  payment_intent (o mesmo padrão do ramo charge.refunded). */
+async function matchPurchaseForDispute(dispute: any): Promise<PurchaseRow | null> {
+  const or: any[] = [];
+  if (typeof dispute?.charge === 'string' && dispute.charge) {
+    or.push({ stripeChargeId: dispute.charge });
+  }
+  if (typeof dispute?.payment_intent === 'string' && dispute.payment_intent) {
+    or.push({ stripePaymentIntentId: dispute.payment_intent });
+  }
+  if (or.length === 0) return null;
+  const purchase = await prisma.purchase.findFirst({ where: { OR: or } });
+  return purchase as PurchaseRow | null;
+}
+
+async function setPurchaseStatus(purchase: PurchaseRow, next: string): Promise<void> {
+  if (next === purchase.status) return;
+  await prisma.purchase.update({ where: { id: purchase.id }, data: { status: next } });
+  purchase.status = next;
+}
+
+/** Cancela a assinatura Stripe de uma compra (derrota na disputa):
+ *  fail-soft — assinatura já cancelada/inexistente não é erro. */
+async function cancelPurchaseSubscription(stripe: any, purchase: PurchaseRow): Promise<void> {
+  if (!purchase.stripeSubscriptionId) return;
+  try {
+    await stripe.subscriptions.cancel(purchase.stripeSubscriptionId);
+  } catch {
+    /* já cancelada ou inexistente: o efeito pretendido já vale */
+  }
+}
+
+/**
+ * Fecho de uma disputa com linha Dispute aberta (partilhado por
+ * charge.dispute.closed e por um charge.dispute.updated que já traga
+ * o estado final). Idempotente: disputeCloseAction só age sobre
+ * 'open'. won → restaura a fotografia + extensão D2; lost → revoga
+ * (o rebaixamento planeado; sobre linhas já suspensas é no-op) +
+ * cancela a assinatura.
+ */
+async function closeDispute(stripe: any, dispute: any, row: any): Promise<void> {
+  const action = disputeCloseAction(row.status, dispute?.status);
+  if (action === 'noop') return;
+  const now = new Date();
+  const purchase: PurchaseRow | null = row.purchaseId
+    ? ((await prisma.purchase.findUnique({ where: { id: row.purchaseId } })) as PurchaseRow | null)
+    : null;
+
+  if (action === 'restore') {
+    const entries = parseSnapshot(row.snapshot);
+    const suspendedFrom = (row.suspendedAt ?? row.createdAt) as Date;
+    const extensionMs = suspensionExtensionMs(suspendedFrom.getTime(), now.getTime());
+    for (const entry of entries) {
+      const current = await prisma.licenseEntitlement.findUnique({
+        where: { userId_licenseId: { userId: row.userId, licenseId: entry.licenseId } },
+      });
+      if (!current) continue;
+      const upd = restoredEntitlementUpdate(entry, disputeEntryOf(current), extensionMs);
+      if (upd) {
+        await prisma.licenseEntitlement.update({ where: { id: current.id }, data: upd });
+      }
+    }
+    if (purchase) await setPurchaseStatus(purchase, purchaseStatusOnDisputeWon(purchase.status));
+    await prisma.dispute.update({
+      where: { id: row.id },
+      data: { status: 'won', resolvedAt: now },
+    });
+    await notifyDispute(row.userId, DISPUTE_WON_KIND, row.stripeDisputeId);
+    return;
+  }
+
+  // action === 'revoke'
+  if (purchase) {
+    await applyDowngrade(purchase.userId, await planDowngradeForPurchase(purchase));
+    await cancelPurchaseSubscription(stripe, purchase);
+    await setPurchaseStatus(purchase, purchaseStatusOnDisputeLost(purchase.status));
+  }
+  await prisma.dispute.update({
+    where: { id: row.id },
+    data: { status: 'lost', resolvedAt: now },
+  });
+  await notifyDispute(row.userId, DISPUTE_LOST_KIND, row.stripeDisputeId);
 }
 
 export async function POST(req: NextRequest) {
@@ -473,6 +711,128 @@ export async function POST(req: NextRequest) {
         }
       }
     } catch { /* tabela ausente = comportamento de hoje */ }
+  }
+
+  if (event.type === 'charge.dispute.created') {
+    // Disputa ABERTA (política do dono, 4/dez/2026): cria a linha
+    // Dispute com a fotografia do acesso e SUSPENDE o passe — o aluno
+    // fica no free tier, com dados/logbook/progresso intocados, até o
+    // banco decidir. Idempotente pelo stripeDisputeId: reprocessar é
+    // no-op. Fail-safe no todo (try/catch com log): a tabela Dispute
+    // pode ainda não existir em produção e NADA aqui pode partir os
+    // outros eventos.
+    const dispute: any = event.data.object;
+    try {
+      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+      if (stripeDisputeId) {
+        const existing = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        if (!existing) {
+          const purchase = await matchPurchaseForDispute(dispute);
+          if (!purchase) {
+            // Sem compra casada não há utilizador a suspender nem a
+            // avisar (Dispute.userId é obrigatório): fica registado
+            // no log pra o admin ver no dashboard do Stripe.
+            console.error(
+              '[dispute] created without a matching purchase:',
+              stripeDisputeId,
+              dispute?.charge ?? null,
+            );
+          } else {
+            // Fotografia ANTES de qualquer escrita de acesso; a
+            // linha Dispute nasce primeiro — se ela falhar (tabela
+            // ausente), nenhum acesso foi tocado.
+            const entries = await planDowngradeForPurchase(purchase);
+            const suspendedAt =
+              typeof dispute?.created === 'number' && Number.isFinite(dispute.created)
+                ? new Date(dispute.created * 1000)
+                : new Date();
+            await prisma.dispute.create({
+              data: {
+                stripeDisputeId,
+                userId: purchase.userId,
+                purchaseId: purchase.id,
+                stripeChargeId: typeof dispute?.charge === 'string' ? dispute.charge : null,
+                amountCents:
+                  typeof dispute?.amount === 'number' && Number.isFinite(dispute.amount)
+                    ? Math.trunc(dispute.amount)
+                    : null,
+                currency: typeof dispute?.currency === 'string' ? dispute.currency : null,
+                reason: typeof dispute?.reason === 'string' ? dispute.reason : null,
+                status: 'open',
+                suspendedAt,
+                snapshot: entries.length > 0 ? serializeSnapshot(entries) : null,
+              },
+            });
+            await applyDowngrade(purchase.userId, entries);
+            await setPurchaseStatus(purchase, purchaseStatusOnDisputeOpened(purchase.status));
+            await notifyDispute(purchase.userId, DISPUTE_OPENED_KIND, stripeDisputeId);
+          }
+        }
+      }
+    } catch (e) {
+      console.error('[dispute] created branch failed:', e);
+    }
+  }
+
+  if (event.type === 'charge.dispute.updated') {
+    // Actualização intermédia: actualiza o MOTIVO no registo, sem
+    // mudança de acesso. Se o evento já trouxer o estado final
+    // (won/lost), o fecho corre pelo mesmo caminho idempotente do
+    // charge.dispute.closed. Fail-safe como os outros ramos.
+    const dispute: any = event.data.object;
+    try {
+      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+      if (stripeDisputeId) {
+        const row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        if (row) {
+          if (typeof dispute?.reason === 'string' && dispute.reason !== row.reason) {
+            await prisma.dispute.update({
+              where: { id: row.id },
+              data: { reason: dispute.reason },
+            });
+          }
+          if (dispute?.status === 'won' || dispute?.status === 'lost') {
+            await closeDispute(stripe, dispute, row);
+          }
+        }
+      }
+    } catch (e) {
+      console.error('[dispute] updated branch failed:', e);
+    }
+  }
+
+  if (event.type === 'charge.dispute.closed') {
+    // Fecho da disputa: won → restaura + estende; lost → revoga +
+    // cancela a assinatura (closeDispute). SEM linha Dispute (a
+    // abertura chegou antes da tabela existir, ou nunca casou na
+    // abertura), a DERROTA cai no comportamento do reembolso total
+    // (desenho, secção 7.3): revoga pela compra casada agora.
+    // Fail-safe como os outros ramos.
+    const dispute: any = event.data.object;
+    try {
+      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+      if (stripeDisputeId) {
+        const row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        if (row) {
+          await closeDispute(stripe, dispute, row);
+        } else if (dispute?.status === 'lost') {
+          const purchase = await matchPurchaseForDispute(dispute);
+          if (purchase) {
+            await applyDowngrade(purchase.userId, await planDowngradeForPurchase(purchase));
+            await cancelPurchaseSubscription(stripe, purchase);
+            await setPurchaseStatus(purchase, purchaseStatusOnDisputeLost(purchase.status));
+            await notifyDispute(purchase.userId, DISPUTE_LOST_KIND, stripeDisputeId);
+          } else {
+            console.error(
+              '[dispute] closed(lost) without dispute row or matching purchase:',
+              stripeDisputeId,
+            );
+          }
+        }
+      }
+    } catch (e) {
+      console.error('[dispute] closed branch failed:', e);
+    }
   }
 
   return NextResponse.json({ ok: true, received: true });
