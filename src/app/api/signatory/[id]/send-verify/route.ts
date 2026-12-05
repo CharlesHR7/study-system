@@ -1,11 +1,17 @@
 import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
 import { addDays, generateRawToken, hashToken } from '@/lib/token';
-import { sendEmailDev } from '@/lib/email-dev';
+import { resend } from '@/lib/resend';
 import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
 
 // Pre-launch audit A3: owner-only (the token itself was already stored
 // hashed and single-use — that part of the legacy family was correct).
+//
+// CRIT-3 Block 3 note (4 Dec 2026): this legacy route has NO caller in
+// the UI (the live flow uses /api/signatories/send-verify), but it is
+// still reachable, and it used the sendEmailDev console.log stub — the
+// same dead-flow trap as sign-request/create. It now sends via the
+// real Resend sender, in the same pattern as its sibling.
 export async function POST(
   req: Request,
   { params }: { params: Promise<{ id: string }> },
@@ -35,13 +41,21 @@ export async function POST(
     },
   });
 
-  const url = `${process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000'}/signatory/verify/${raw}`;
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000').replace(/\/$/, '');
+  const url = `${baseUrl}/signatory/verify/${raw}`;
+  const from = process.env.RESEND_FROM || 'Hangar 101 <no-reply@hangar101.app>';
 
-  await sendEmailDev(
-    signatory.email,
-    'AME ONE — Confirm Signatory Profile',
-    url
-  );
+  await resend.emails.send({
+    from,
+    to: signatory.email,
+    subject: 'AME ONE — Confirm Signatory Profile',
+    html: `
+      <p>Hello ${signatory.name || ''},</p>
+      <p>Please confirm your signatory profile and provide your signature for AME ONE.</p>
+      <p><a href="${url}">Open verification link</a></p>
+      <p>This link expires in 7 days.</p>
+    `,
+  });
 
   await prisma.auditEvent.create({
     data: {

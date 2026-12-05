@@ -9,7 +9,7 @@ export default function SignClient({
 }: {
   rawToken: string;
   signatory: { id: string; name: string; initials: string; signatureSvg: string | null };
-  tasks: Array<{ rowIndex: number; ata?: string; title?: string; taskText: string }>;
+  tasks: Array<{ rowIndex?: number; taskId?: string; ata?: string; title?: string; taskText: string }>;
 }) {
   const [msg, setMsg] = useState('');
 
@@ -63,7 +63,9 @@ export default function SignClient({
                 {t.ata ? `ATA ${t.ata} — ` : ''}
               </span>
               {t.taskText}
-              <span className="text-gray-500 text-[12px]"> (row {t.rowIndex})</span>
+              {typeof t.rowIndex === 'number' && (
+                <span className="text-gray-500 text-[12px]"> (row {t.rowIndex})</span>
+              )}
             </li>
           ))}
         </ul>
