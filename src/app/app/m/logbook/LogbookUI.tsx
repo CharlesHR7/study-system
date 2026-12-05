@@ -37,6 +37,35 @@ async function apiUpsertSignatory(payload: any) {
   return json as { signatory: any };
 }
 
+type SignedTasksResponse = {
+  signed: Array<{ taskId: string; signatoryId: string; signedAt: string }>;
+  pending: Array<{ taskId: string; signatoryId: string; expiresAt: string }>;
+};
+
+async function apiGetSignedTasks(logbookId: string) {
+  const res = await fetch(
+    `/api/logbook/signed-tasks?logbookId=${encodeURIComponent(logbookId)}`,
+  );
+  const json = await res.json();
+  if (!res.ok) throw new Error(json?.error || 'Failed to load signed tasks');
+  return json as SignedTasksResponse;
+}
+
+async function apiCreateSignRequest(payload: {
+  logbookId: string;
+  signatoryId: string;
+  tasks: Array<{ taskId: string }>;
+}) {
+  const res = await fetch('/api/sign-request/create', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+  const json = await res.json();
+  if (!res.ok) throw new Error(json?.error || 'Failed to create signature request');
+  return json as { ok: boolean };
+}
+
 async function apiSendVerify(signatoryId: string) {
   const res = await fetch('/api/signatories/send-verify', {
     method: 'POST',
@@ -101,6 +130,11 @@ export default function LogbookUI({
   );
   const GROUP_RANGES = useMemo(() => groupRanges(TASK_GROUPS), [TASK_GROUPS]);
   const TOTAL_ROWS = useMemo(() => countTasks(TASK_GROUPS), [TASK_GROUPS]);
+  // Flat stable task IDs in row order (rowIndex -> taskId).
+  const TASK_IDS = useMemo(
+    () => TASK_GROUPS.flatMap((g) => g.tasks.map((t) => t.id)),
+    [TASK_GROUPS],
+  );
 
   // The save effect must not run before the load effect has hydrated
   // state from localStorage (it would overwrite the saved blob with
@@ -169,6 +203,52 @@ export default function LogbookUI({
 
   // (The old sign-warning state lived here; it only served the Sign
   // button's local-signing effect, removed in the CRIT-3 containment.)
+
+  /* ---- CRIT-3 full fix (Block 3): DERIVED audited signature state ----
+     A row is signed ONLY when the server says an AuditEvent
+     TASKS_SIGNED covers its taskId (GET /api/logbook/signed-tasks).
+     This overlay wins over the local blob: local state can neither
+     create an audited signature nor erase one. Local 'signed' marks
+     with no AuditEvent behind them stay visible as legacy
+     ("Local signature — not verified") and can be regularized by
+     sending a real signature request. */
+  const [auditedSigned, setAuditedSigned] = useState<
+    Map<string, { signatoryId: string; signedAt: string }>
+  >(() => new Map());
+  const [pendingSignRequests, setPendingSignRequests] = useState<
+    Map<string, { signatoryId: string; expiresAt: string }>
+  >(() => new Map());
+  const [signRequestMsg, setSignRequestMsg] = useState<Record<string, string>>({});
+  const [signRequestBusy, setSignRequestBusy] = useState<Record<string, boolean>>({});
+
+  const refreshSignedTasks = async () => {
+    try {
+      const data = await apiGetSignedTasks(logbookId);
+      setAuditedSigned(
+        new Map(
+          (data.signed || []).map((s) => [
+            s.taskId,
+            { signatoryId: s.signatoryId, signedAt: s.signedAt },
+          ]),
+        ),
+      );
+      setPendingSignRequests(
+        new Map(
+          (data.pending || []).map((p) => [
+            p.taskId,
+            { signatoryId: p.signatoryId, expiresAt: p.expiresAt },
+          ]),
+        ),
+      );
+    } catch {
+      // if it fails, keep whatever derived state we already have
+    }
+  };
+
+  useEffect(() => {
+    void refreshSignedTasks();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [logbookId]);
 
   /** ---- Persistence (localStorage) ---- */
   useEffect(() => {
@@ -387,21 +467,39 @@ export default function LogbookUI({
     })();
   }, [logbookId]);
 
+  // Delta fix (reviews 08 LOW / 05 LOW-4, 4 Dec 2026): the counts
+  // must agree with display/print. getRowStatusLabel already shows
+  // an audited-signed row as "Signed" WHATEVER its local status is —
+  // so applicable(row) = local status !== 'na' OR audited-signed,
+  // and signed(row) = audited-signed. (Before, a local 'na' left on
+  // an audited row dropped it from BOTH counts while the row still
+  // displayed and printed "Signed".)
   const totalApplicable = useMemo(
-    () => taskStatus.filter((s) => s !== 'na').length,
-    [taskStatus],
+    () =>
+      taskStatus.filter(
+        (s, i) => s !== 'na' || auditedSigned.has(TASK_IDS[i]),
+      ).length,
+    [taskStatus, auditedSigned, TASK_IDS],
   );
-  // CRIT-3 containment (Block 0, 4 Dec 2026): localSignedCount is the
-  // number of rows carrying the LOCAL 'signed' mark. None of them is an
-  // audited signature (no AuditEvent backs any row in this UI yet), so
-  // the OFFICIAL signed count — the one progress is measured by — is 0
-  // until the audited remote flow is wired into this screen (Block 3).
-  // Legacy marks are kept and shown, but they do not count as signed.
+  // CRIT-3 (Block 0 containment → Block 3 full fix, 4 Dec 2026):
+  // signedCount is DERIVED — it counts rows whose taskId is covered
+  // by an AuditEvent TASKS_SIGNED on the server, regardless of the
+  // row's local status. A local 'signed' mark with no AuditEvent
+  // behind it is legacy: shown as "Local signature — not verified",
+  // excluded from this count and from print-as-signed, and
+  // regularizable via a signature request.
   const localSignedCount = useMemo(
-    () => taskStatus.filter((s) => s === 'signed').length,
-    [taskStatus],
+    () =>
+      taskStatus.filter(
+        (s, i) => s === 'signed' && !auditedSigned.has(TASK_IDS[i]),
+      ).length,
+    [taskStatus, auditedSigned, TASK_IDS],
   );
-  const signedCount = 0;
+  const signedCount = useMemo(
+    () =>
+      taskStatus.filter((_, i) => auditedSigned.has(TASK_IDS[i])).length,
+    [taskStatus, auditedSigned, TASK_IDS],
+  );
   const progressPercent =
     totalApplicable === 0
       ? 0
@@ -423,7 +521,10 @@ export default function LogbookUI({
   const markGroupNA = (groupIndex: number) => {
     const { start, end } = GROUP_RANGES[groupIndex];
     setTaskStatus((prev) =>
-      prev.map((s, i) => (i >= start && i <= end ? 'na' : s)),
+      prev.map((s, i) =>
+        // Audited-signed rows are never locally re-marked N/A.
+        i >= start && i <= end && !auditedSigned.has(TASK_IDS[i]) ? 'na' : s,
+      ),
     );
   };
 
@@ -437,14 +538,73 @@ export default function LogbookUI({
   };
 
   const getStatusLabel = (status: TaskStatus) => {
-    // CRIT-3 containment (Block 0, 4 Dec 2026): a local 'signed' status
-    // has NO AuditEvent behind it — this UI has no audited signature
-    // state yet (that arrives with the "Pedir assinatura" wiring,
-    // Block 3). Legacy locally-signed rows are therefore labelled for
-    // what they are, never as plain "Signed".
+    // A LOCAL 'signed' status with no AuditEvent behind it is legacy:
+    // labelled for what it is, never as plain "Signed". (Audited rows
+    // are labelled through getRowStatusLabel below.)
     if (status === 'signed') return 'Local signature — not verified';
     if (status === 'na') return 'Marked N/A';
     return 'Pending';
+  };
+
+  // Display label for a row: the derived (audited) state wins over the
+  // local blob — an audited-signed row reads "Signed" whatever the
+  // local status says, and a row with an open signature request reads
+  // "Awaiting signature".
+  const getRowStatusLabel = (rowIndex: number) => {
+    const taskId = TASK_IDS[rowIndex];
+    if (auditedSigned.has(taskId)) return 'Signed';
+    if (taskStatus[rowIndex] !== 'signed' && pendingSignRequests.has(taskId))
+      return 'Awaiting signature';
+    return getStatusLabel(taskStatus[rowIndex]);
+  };
+
+  // "Request signature" / "Resend request": asks the signatory to sign
+  // through the emailed link (the audited remote flow). This NEVER
+  // marks the row signed locally — the row becomes signed only when
+  // the signatory confirms and the server records TASKS_SIGNED.
+  const requestSignature = async (rowIndex: number) => {
+    const taskId = TASK_IDS[rowIndex];
+    const selIdx = selectedSignatoryIndex[rowIndex];
+    const sigIdx =
+      selIdx >= 0 ? selIdx : signedBySignatoryIndex[rowIndex];
+    const sig = sigIdx >= 0 ? signatories[sigIdx] : undefined;
+
+    if (!sig || !sig.id) {
+      setSignRequestMsg((prev) => ({
+        ...prev,
+        [taskId]: 'Choose a signatory for this task first.',
+      }));
+      return;
+    }
+    if (sig.status !== 'VERIFIED') {
+      setSignRequestMsg((prev) => ({
+        ...prev,
+        [taskId]:
+          'This signatory is not verified yet — send the verification link first (Signatory Information, above), and ask them to complete it.',
+      }));
+      return;
+    }
+
+    setSignRequestBusy((prev) => ({ ...prev, [taskId]: true }));
+    try {
+      await apiCreateSignRequest({
+        logbookId,
+        signatoryId: sig.id,
+        tasks: [{ taskId }],
+      });
+      setSignRequestMsg((prev) => ({
+        ...prev,
+        [taskId]: `Signature request sent to ${sig.name || sig.email || 'the signatory'}. The task will show as Signed once they sign through the emailed link.`,
+      }));
+      await refreshSignedTasks();
+    } catch (e: any) {
+      setSignRequestMsg((prev) => ({
+        ...prev,
+        [taskId]: e?.message || 'Failed to send the signature request.',
+      }));
+    } finally {
+      setSignRequestBusy((prev) => ({ ...prev, [taskId]: false }));
+    }
   };
 
   const updateSignatory = (index: number, patch: Partial<Signatory>) => {
@@ -1276,16 +1436,46 @@ export default function LogbookUI({
                     group.tasks.map((task, index) => {
                       const rowIndex = start + index;
                       const status = taskStatus[rowIndex];
-                      const locked = isRowLocked(status);
+                      const taskId = task.id;
 
-                      const signActive = status === 'signed';
+                      // CRIT-3 Block 3: the DERIVED state wins. An
+                      // audited-signed row is locked by the AuditEvent,
+                      // independent of the local status value.
+                      const audited = auditedSigned.get(taskId);
+                      const isAuditedSigned = !!audited;
+                      const locked = isAuditedSigned || isRowLocked(status);
+
+                      const signActive = isAuditedSigned || status === 'signed';
                       const naActive = status === 'na';
+
+                      const isLegacySigned = status === 'signed' && !isAuditedSigned;
+                      const isPendingRequest =
+                        !isAuditedSigned && pendingSignRequests.has(taskId);
 
                       const signedIdx = signedBySignatoryIndex[rowIndex];
                       const signedSigSvg =
                         signedIdx >= 0
                           ? signatories[signedIdx]?.signatureSvg ?? ''
                           : '';
+                      // The audited signatory is identified by DB id
+                      // (from the TASKS_SIGNED event), not by position.
+                      const auditedSigSvg = audited
+                        ? (signatories.find((s) => s.id === audited.signatoryId)
+                            ?.signatureSvg ?? '')
+                        : '';
+
+                      // "Request signature" availability: a selected
+                      // signatory whose DB record exists (the server
+                      // enforces VERIFIED + signature on file anyway).
+                      const reqSelIdx = selectedSignatoryIndex[rowIndex];
+                      const reqSigIdx =
+                        reqSelIdx >= 0 ? reqSelIdx : signedIdx;
+                      const canRequest =
+                        !isAuditedSigned &&
+                        reqSigIdx >= 0 &&
+                        !!(signatories[reqSigIdx]?.id ?? '');
+                      const requestBusy = !!signRequestBusy[taskId];
+                      const requestMsg = signRequestMsg[taskId];
 
                       return (
                         <tr key={task.id}>
@@ -1295,7 +1485,7 @@ export default function LogbookUI({
                             <div className="flex items-start justify-between gap-2">
                               <span>• {task.text}</span>
                               <span className="screen-only text-[10px] text-gray-500">
-                                {getStatusLabel(status)}
+                                {getRowStatusLabel(rowIndex)}
                               </span>
                             </div>
                           </td>
@@ -1376,21 +1566,52 @@ export default function LogbookUI({
                               )}
                             />
 
-                            {signActive && signedSigSvg && (
+                            {/* Audited signature (CRIT-3 Block 3): the
+                                row is covered by a TASKS_SIGNED
+                                AuditEvent, so the signatory's signature
+                                shows on screen AND in print. The print
+                                path reads this same derived state, never
+                                the raw local blob. CRIT-4: stored SVG as
+                                <img> data URI, never innerHTML. */}
+                            {isAuditedSigned && auditedSigSvg && (
                               <div
                                 className="mt-1 border border-gray-300 bg-white overflow-hidden"
                                 style={{ padding: '2px' }}
                               >
-                                {/* CRIT-4 containment (Block 0): stored
-                                    signatory SVG as <img> data URI, never
-                                    dangerouslySetInnerHTML (see the
-                                    signatory table above). CRIT-3
-                                    containment: every 'signed' row here is
-                                    a LOCAL mark with no AuditEvent behind
-                                    it, so the signature image is
-                                    screen-only — the row must not PRINT
-                                    as signed; in print only the
-                                    "not verified" seal below appears. */}
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                  alt=""
+                                  className="block h-10 w-full object-contain"
+                                  src={`data:image/svg+xml;utf8,${encodeURIComponent(auditedSigSvg)}`}
+                                />
+                                <div className="text-[9px] text-gray-600">
+                                  Signed
+                                  {audited?.signedAt
+                                    ? ` — ${audited.signedAt.slice(0, 10)}`
+                                    : ''}
+                                </div>
+                              </div>
+                            )}
+                            {isAuditedSigned && !auditedSigSvg && (
+                              <div className="mt-1 text-[9px] text-gray-600">
+                                Signed
+                                {audited?.signedAt
+                                  ? ` — ${audited.signedAt.slice(0, 10)}`
+                                  : ''}
+                              </div>
+                            )}
+
+                            {/* Legacy local mark (no AuditEvent): the
+                                signature image is screen-only — the row
+                                must not PRINT as signed; in print only
+                                the "not verified" seal appears. Use
+                                "Request signature" below to regularize
+                                it through the audited flow. */}
+                            {isLegacySigned && signedSigSvg && (
+                              <div
+                                className="mt-1 border border-gray-300 bg-white overflow-hidden"
+                                style={{ padding: '2px' }}
+                              >
                                 {/* eslint-disable-next-line @next/next/no-img-element */}
                                 <img
                                   alt=""
@@ -1427,38 +1648,51 @@ export default function LogbookUI({
                                   ))}
                                 </select>
 
-                                {/* CRIT-3 containment (Block 0, 4 Dec
-                                    2026): this button used to set the row
-                                    status to 'signed' purely in local
-                                    state — no network call, no AuditEvent
-                                    — bypassing the audited remote signing
-                                    flow. That effect is REMOVED. The
-                                    button stays visible but disabled so
-                                    the layout does not shift; signing a
-                                    task will happen only through the
-                                    signatory's verified signature flow
-                                    (wiring = Block 3, "Pedir
-                                    assinatura"). The explanatory note
-                                    under the buttons says the same in
-                                    words, since disabled buttons do not
-                                    reliably show their title tooltip. */}
+                                {/* CRIT-3 full fix (Block 3, 4 Dec 2026):
+                                    this button used to set the row status
+                                    to 'signed' purely in local state — no
+                                    network call, no AuditEvent (Block 0
+                                    disabled it). It now sends a REAL
+                                    signature request: the signatory signs
+                                    through the emailed link, the server
+                                    records TASKS_SIGNED, and only then
+                                    does this row show as Signed. Nothing
+                                    on this screen can mark a row signed.
+                                    While a request is open the button
+                                    becomes "Resend request" (a fresh
+                                    request; older ones simply expire). */}
                                 <button
                                   type="button"
-                                  disabled
-                                  title="Signing from this screen is disabled: a task counts as signed only when the signatory signs through the verified signature flow."
+                                  disabled={!canRequest || requestBusy}
+                                  onClick={() => void requestSignature(rowIndex)}
+                                  title={
+                                    isAuditedSigned
+                                      ? 'This task is already signed (verified).'
+                                      : canRequest
+                                        ? 'Email this signatory a link to sign this task'
+                                        : 'Choose a signatory for this task first'
+                                  }
                                   className={cx(
                                     btnBase,
                                     signActive ? btnActive : btnInactive,
-                                    btnDisabled,
+                                    (!canRequest || requestBusy) && btnDisabled,
                                   )}
-                                  aria-pressed={signActive}
                                 >
-                                  Sign
+                                  {requestBusy
+                                    ? 'Sending…'
+                                    : isPendingRequest
+                                      ? 'Resend request'
+                                      : 'Request signature'}
                                 </button>
 
                                 <button
                                   type="button"
-                                  disabled={locked && !naActive}
+                                  disabled={isAuditedSigned || (locked && !naActive)}
+                                  title={
+                                    isAuditedSigned
+                                      ? 'A verified signature cannot be marked N/A.'
+                                      : undefined
+                                  }
                                   onClick={() => {
                                     setSignedBySignatoryIndex((prev) => {
                                       const next = [...prev];
@@ -1470,7 +1704,8 @@ export default function LogbookUI({
                                   className={cx(
                                     btnBase,
                                     naActive ? btnActive : btnInactive,
-                                    locked && !naActive && btnDisabled,
+                                    (isAuditedSigned || (locked && !naActive)) &&
+                                      btnDisabled,
                                   )}
                                   aria-pressed={naActive}
                                 >
@@ -1479,6 +1714,12 @@ export default function LogbookUI({
 
                                 <button
                                   type="button"
+                                  disabled={isAuditedSigned}
+                                  title={
+                                    isAuditedSigned
+                                      ? 'A verified signature cannot be undone here — revocation is not available.'
+                                      : undefined
+                                  }
                                   onClick={() => {
                                     setSignedBySignatoryIndex((prev) => {
                                       const next = [...prev];
@@ -1487,20 +1728,38 @@ export default function LogbookUI({
                                     });
                                     setRowStatus(rowIndex, 'pending');
                                   }}
-                                  className={cx(btnBase, btnInactive)}
+                                  className={cx(
+                                    btnBase,
+                                    btnInactive,
+                                    isAuditedSigned && btnDisabled,
+                                  )}
                                 >
                                   Undo
                                 </button>
                               </div>
 
                               <div className="text-[10px] text-gray-500">
-                                Signing from this screen is disabled: a task
-                                counts as signed only when the signatory
-                                signs through the verified signature flow.
+                                Signing happens by request: choose a
+                                signatory and use “Request signature” — the
+                                signatory signs through the link emailed to
+                                them, and the task then shows as Signed here.
                               </div>
 
+                              {isPendingRequest && (
+                                <div className="text-[10px] text-amber-700">
+                                  Awaiting signature — a request link is
+                                  open for this task.
+                                </div>
+                              )}
+
+                              {requestMsg && (
+                                <div className="text-[10px] text-gray-700">
+                                  {requestMsg}
+                                </div>
+                              )}
+
                               <div className="text-[10px] text-gray-500">
-                                Status: {getStatusLabel(status)}
+                                Status: {getRowStatusLabel(rowIndex)}
                               </div>
                             </div>
                           </td>
