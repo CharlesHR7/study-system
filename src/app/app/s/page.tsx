@@ -2,12 +2,13 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Hammer, FileText, BookOpen, ShieldCheck } from 'lucide-react';
+import { Hammer, BookOpen, ShieldCheck } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import LicenceStudyNote from '@/components/LicenceStudyNote';
 
 import {
   Card,
@@ -115,32 +116,8 @@ export default function SMenuPage() {
         blurb="Illustrated guides for the S subjects — Standard Practices and the Structures Rating, free for every account."
       />
 
-      {/* Study note */}
-      <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-        <div className="relative">
-          <CardHeader>
-            <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-              <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                <FileText className="h-4 w-4 text-[#0d213f]" />
-              </span>
-              Study note
-            </CardTitle>
-            <CardDescription className="text-xs text-[#334155]">
-              This platform is a supplement—not a replacement—for official references.
-            </CardDescription>
-          </CardHeader>
-          <CardContent className="space-y-2 text-sm text-[#334155]">
-            <p>
-              Use AME ONE to practice and reinforce your knowledge, but always
-              study the official Transport Canada references for deeper understanding.
-            </p>
-            <p>
-              Exam strategy: read the whole question, read all options, eliminate
-              the most incorrect answers, then choose the best remaining option.
-            </p>
-          </CardContent>
-        </div>
-      </Card>
+      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
+      <LicenceStudyNote variant="mes" />
     </div>
   );
 }

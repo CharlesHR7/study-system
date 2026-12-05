@@ -2,12 +2,13 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Radio, BookOpen, FileText, ShieldCheck } from 'lucide-react';
+import { Radio, BookOpen, ShieldCheck } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import LicenceStudyNote from '@/components/LicenceStudyNote';
 
 import {
   Card,
@@ -120,38 +121,8 @@ export default function EMenuPage() {
         blurb="Illustrated guides for the E subjects — Standard Practices and the Avionics Rating, free for every account."
       />
 
-      {/* Study note */}
-      <Card className={glassCard}>
-        {glassOverlays}
-        <div className="relative">
-          <CardHeader>
-            <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-              <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                <FileText className="h-4 w-4 text-[#0d213f]" />
-              </span>
-              Study note
-            </CardTitle>
-            <CardDescription className="text-xs text-[#334155]">
-              Always rely on official Transport Canada references.
-            </CardDescription>
-          </CardHeader>
-
-          <CardContent className="space-y-4 text-sm text-[#334155]">
-            <p>
-              AME ONE is a supplement—not a replacement—for official material.
-              Use it to reinforce concepts and exam technique.
-            </p>
-
-            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4">
-              <p className="font-semibold text-[#0d213f] mb-1">Exam strategy</p>
-              <p className="text-[#334155]">
-                Read carefully, eliminate wrong answers, then select the best
-                remaining option.
-              </p>
-            </div>
-          </CardContent>
-        </div>
-      </Card>
+      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
+      <LicenceStudyNote variant="mes" />
     </div>
   );
 }

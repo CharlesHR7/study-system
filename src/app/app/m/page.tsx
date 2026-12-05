@@ -4,15 +4,13 @@
 import React from 'react';
 import {
   Wrench,
-  FileText,
   ShieldCheck,
   Plane,
   Cog,
 } from 'lucide-react';
 
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import { ROUTES } from '@/lib/routes';
@@ -99,36 +97,8 @@ export default function MMenuPage() {
         blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
       />
 
-      {/* Small note */}
-      <section>
-        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-          <div className="relative">
-            <CardHeader>
-              <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-                <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                  <FileText className="h-4 w-4 text-[#0d213f]" />
-                </span>
-                Study note
-              </CardTitle>
-              <CardDescription className="text-xs text-[#334155]">
-                This platform is a supplement—not a replacement—for official references.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>
-                Many questions are inspired by real exam style, but you should
-                always study the official Transport Canada materials for deeper
-                understanding.
-              </p>
-              <p>
-                Exam strategy: read the whole question, read all options,
-                eliminate the most incorrect answers, then choose the best
-                remaining option.
-              </p>
-            </CardContent>
-          </div>
-        </Card>
-      </section>
+      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
+      <LicenceStudyNote variant="mes" />
     </div>
   );
 }

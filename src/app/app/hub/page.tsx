@@ -15,8 +15,6 @@ import {
   X,
 } from 'lucide-react';
 
-import TickerTips from '@/components/TickerTips';
-
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import {
@@ -349,10 +347,24 @@ export default function StudyChooserPage() {
         </Card>
       ) : null}
 
-      {/* Ticker */}
-      <div className="rounded-[22px] border border-[#d7dee8] bg-white backdrop-blur-md p-2 shadow-sm">
-        <TickerTips tips={tips} />
-      </div>
+      {/* Dicas para o dia da prova — lista ESTÁTICA (Alternativa A,
+          4/dez/2026): o letreiro em movimento foi aposentado como
+          veículo das dicas (banner blindness, sem releitura); a lista
+          fica no mesmo sítio, escaneável e re-lível. */}
+      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <CardHeader className="pb-2">
+          <CardTitle className="text-sm text-[#0d213f]">
+            {t('hubTipsTitle')}
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <ul className="list-disc space-y-1 pl-5 text-xs text-[#334155]">
+            {tips.map((tip) => (
+              <li key={tip}>{tip}</li>
+            ))}
+          </ul>
+        </CardContent>
+      </Card>
 
       {/* Licence cards */}
       <div className="grid gap-4 md:grid-cols-2">
