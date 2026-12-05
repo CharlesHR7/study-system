@@ -409,6 +409,9 @@ export default async function InstructionsPage() {
 
               <ul className="mt-2 space-y-2">
                 <Bullet>
+                  <T k="insLogSig0" />
+                </Bullet>
+                <Bullet>
                   <T k="insLogSig1" />
                 </Bullet>
                 <Bullet>
@@ -416,6 +419,9 @@ export default async function InstructionsPage() {
                 </Bullet>
                 <Bullet>
                   <T k="insLogSig3" />
+                </Bullet>
+                <Bullet>
+                  <T k="insLogSig4" />
                 </Bullet>
               </ul>
 
