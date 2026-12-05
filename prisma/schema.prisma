@@ -400,6 +400,26 @@ model Logbook {
   signatories           Signatory[]
   taskSignatureRequests TaskSignatureRequest[]
   auditEvents           AuditEvent[]
+  snapshot              LogbookSnapshot?
+}
+
+// CRIT-2 step (a) — server mirror of the logbook record (P0 Block 4).
+// One snapshot per logbook: the canonical payload (cover + task state
+// keyed by stable task ID, signatories referenced by DB id only — no
+// names, emails, licence numbers or signature SVGs; those stay owned
+// by the Signatory rows). payloadJson is the canonical JSON whose
+// sha256 is contentHash. The table is created by the owner's manual
+// SQL (compass-qualidade/bloco4-crit2a-sql-e-reconciliacao-2026-12-04.sql);
+// the API route is fail-soft until the table exists.
+model LogbookSnapshot {
+  id          String   @id @default(cuid())
+  logbookId   String   @unique
+  payloadJson String
+  contentHash String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  logbook Logbook @relation(fields: [logbookId], references: [id], onDelete: Cascade)
 }
 
 model Signatory {
