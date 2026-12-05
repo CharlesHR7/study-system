@@ -16,6 +16,7 @@ import { Button } from '@/components/ui/button';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 
 /**
  * FAA One — home (a "portaria" da família FAA, irmã do AME One).
@@ -24,6 +25,8 @@ import { ROUTES } from '@/lib/routes';
  * (AMA) e Powerplant (AMP). Lançamento 30/nov/2026.
  */
 export default function FaaHomePage() {
+  const { t } = useLang();
+
   return (
     <div className="space-y-6">
       {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
@@ -105,30 +108,22 @@ export default function FaaHomePage() {
                 <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
                   <FileText className="h-4 w-4 text-[#0d213f]" />
                 </span>
-                Study note
+                {t('snTitle')}
               </CardTitle>
               <CardDescription className="text-xs text-[#334155]">
-                This app prepares you for the written exams — nothing more, nothing less.
+                {t('faaNoteDesc')}
               </CardDescription>
             </CardHeader>
             <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>
-                Each real FAA written exam has 100 questions and a 70% pass
-                mark. The mock exams here mirror it exactly: 100 questions,
-                70% to pass, 1 minute per question.
-              </p>
-              <p>
-                Eligibility, the experience requirements of 14 CFR Part 65 and
-                the oral &amp; practical test with a Designated Mechanic
-                Examiner are handled by the FAA. Passing these mock exams does
-                not grant any certificate.
-              </p>
+              <p>{t('faaNoteScope')}</p>
+              <p>{t('faaNoteExam')}</p>
+              <p>{t('faaNoteGrants')}</p>
               <p>
                 <Link
                   href={ROUTES.becomeAp}
                   className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
                 >
-                  How to become an A&amp;P mechanic — the full guide →
+                  {t('faaNoteGuide')}
                 </Link>
               </p>
             </CardContent>

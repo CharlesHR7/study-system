@@ -2,11 +2,12 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Wind, FileText, BookOpen, ClipboardList } from 'lucide-react';
+import { Wind, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import LicenceStudyNote from '@/components/LicenceStudyNote';
 
 import {
   Card,
@@ -137,40 +138,8 @@ export default function BalloonsMenuPage() {
         blurb="The illustrated guide for BREGS — free for every account."
       />
 
-      {/* Study note */}
-      <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-        <div className="relative">
-          <CardHeader>
-            <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-              <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                <FileText className="h-4 w-4 text-[#0d213f]" />
-              </span>
-              Study note
-            </CardTitle>
-            <CardDescription className="text-xs text-[#334155]">
-              This platform is a supplement—not a replacement—for official
-              references.
-            </CardDescription>
-          </CardHeader>
-
-          <CardContent className="space-y-3 text-sm text-[#334155]">
-            <p>
-              This platform is a supplement—not a replacement—for official
-              references. Many questions are inspired by real exam style, but
-              you should always study the official Transport Canada materials
-              for deeper understanding.
-            </p>
-
-            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4">
-              <p className="font-semibold text-[#0d213f] mb-1">Exam strategy</p>
-              <p className="text-[#334155]">
-                Read the whole question, read all options, eliminate the most
-                incorrect answers, then choose the best remaining option.
-              </p>
-            </div>
-          </CardContent>
-        </div>
-      </Card>
+      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
+      <LicenceStudyNote variant="balloons" />
     </div>
   );
 }

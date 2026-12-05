@@ -1943,6 +1943,13 @@ function AdvancedEngine({
                   <p className="text-xs text-[#64748b]">
                     {t('stTestDesc')}
                   </p>
+                  {/* Linha de estratégia no arranque do teste (Alternativa
+                      A, 4/dez/2026): as duas dicas de estratégia do antigo
+                      letreiro, no ponto onde são aplicadas. O motor é
+                      único — a linha aparece igual em AME, FAA e ANAC. */}
+                  <p className="mt-1 text-xs font-medium text-[#0d213f]">
+                    {t('stTestStrategy')}
+                  </p>
                   {plan === 'basic' && caps ? (
                     <p className="mt-1 text-xs font-medium text-[#64748b]">
                       {t('ucBalanceWeek')

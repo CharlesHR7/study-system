@@ -133,6 +133,11 @@ export default function AnacHomePage() {
                 (CEL, GMP e AVI) e também pode ser estudado sozinho.
               </p>
               <p>
+                Este app é um suplemento — não substitui as referências
+                oficiais da ANAC. Estude sempre o material oficial para
+                aprofundar.
+              </p>
+              <p>
                 Aprovado no exame teórico da habilitação, o aluno recebe o{' '}
                 <strong>CCT</strong> e trabalha sob supervisão. A{' '}
                 <strong>CHT</strong> (habilitação plena) vem depois, com a
