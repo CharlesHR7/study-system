@@ -1,11 +1,7 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { hashToken } from '@/lib/token';
-
-function isProbablySvg(svg: string) {
-  const s = svg.trim();
-  return s.startsWith('<svg') && s.includes('</svg>');
-}
+import { canonicalizeSignatureSvg } from '@/lib/signature-svg';
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
@@ -18,8 +14,12 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Missing token or signatureSvg' }, { status: 400 });
   }
 
-  if (!isProbablySvg(signatureSvg)) {
-    return NextResponse.json({ error: 'signatureSvg must be SVG' }, { status: 400 });
+  // CRIT-4 (Block 2): fail-closed canonical reconstruction — only a
+  // signature the real pads could have produced is accepted, and only
+  // its canonical form is ever stored (never the raw input).
+  const canonical = canonicalizeSignatureSvg(signatureSvg);
+  if (!canonical) {
+    return NextResponse.json({ error: 'signatureSvg is not a valid signature SVG' }, { status: 400 });
   }
 
   const reqRow =
@@ -44,7 +44,7 @@ export async function POST(req: Request) {
 
   await prisma.signatory.update({
     where: { id: reqRow.signatoryId },
-    data: { signatureSvg, status: 'VERIFIED' },
+    data: { signatureSvg: canonical, status: 'VERIFIED' },
   });
 
   await prisma.signatoryVerificationRequest.update({

@@ -1,5 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { hashToken } from '@/lib/token';
+import { canonicalizeSignatureSvg } from '@/lib/signature-svg';
 import { NextResponse } from 'next/server';
 
 function getIp(req: Request) {
@@ -12,6 +13,15 @@ export async function POST(req: Request) {
 
   if (!token || !signatureSvg) {
     return NextResponse.json({ error: 'Missing token or signature' }, { status: 400 });
+  }
+
+  // CRIT-4 (Block 2): fail-closed canonical reconstruction, checked
+  // BEFORE the transaction opens — only a signature the real pads
+  // could have produced is accepted, and only its canonical form is
+  // ever stored (never the raw input).
+  const canonical = canonicalizeSignatureSvg(signatureSvg);
+  if (!canonical) {
+    return NextResponse.json({ error: 'signatureSvg is not a valid signature SVG' }, { status: 400 });
   }
 
   const tokenHash = hashToken(token);
@@ -29,7 +39,7 @@ export async function POST(req: Request) {
     await tx.signatory.update({
       where: { id: vr.signatoryId },
       data: {
-        signatureSvg,
+        signatureSvg: canonical,
         status: 'VERIFIED',
       },
     });
