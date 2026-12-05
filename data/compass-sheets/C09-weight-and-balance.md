@@ -145,7 +145,7 @@ The full calculation kit of the topic. Every relation below is printed in, or is
 - Every aircraft leaves the factory with a weight and balance report: its empty weight, its EWCG, and an equipment list showing the weight and arm of every item in the certificated empty weight. The manufacturer may weigh every aircraft, or weigh an agreed sample (10–20%) and apply the average.
 - A small private aircraft has no periodic reweighing requirement — but its weight and balance data must be current and accurate at all times, and the mechanic must confirm it at each annual inspection.
 - A new report is required when the report is lost, and after extensive repair, major alteration, or the installation of new equipment. The new figures may come from the scales, or from calculation when the exact weight and location of the change are known.
-- Some aircraft must be weighed periodically, typically every 3 years: air taxi and charter twins under 14 CFR part 135, and aircraft with 20 or more seats or a maximum payload of 6,000 lb or more under part 125.
+- Some aircraft must be weighed periodically, typically every 3 years: air taxi and charter twins under 14 CFR part 135, and aircraft with 20 or more seats or a maximum payload of 6,000 lb or more under part 125. *(US operating-rule examples (14 CFR Parts 135/125, as the workbook states them). Periodic-reweigh duties differ by system — Canada: large aircraft every 5 years under Standard 625 App. C, see R-TC04.)*
 - Aircraft gain weight over time — repaint over old paint, dirt, grease and oil in closed bays, small hardware overlooked in change calculations. Periodic weighing on scales is good practice even when not required, to confirm the actual empty weight and EWCG.
 
 ### Unit 5.2b — Preparing the aircraft for weighing
@@ -154,7 +154,7 @@ The full calculation kit of the topic. Every relation below is printed in, or is
 - Assemble everything first: scales, hoisting and jacking equipment, leveling equipment, blocks and chocks, straightedge, spirit level, plumb bobs, chalk line, tape measure, the Specifications/TCDS and the computation forms.
 - Fuel must be in exactly one of three states — never partially full, because the amount could not be determined: (1) tanks and lines completely dry, with the TCDS residual fuel added back mathematically; (2) drained as the manufacturer directs, leaving the unusable fuel that the TCDS accounts for; (3) completely full, with the usable fuel subtracted mathematically.
 - If the aircraft is weighed with fuel aboard, check the fuel's actual weight per gallon with a hydrometer: the standard 6.0 lb/gal for avgas is not exact — on a hot day avgas may weigh 5.85–5.9 lb/gal, a difference of 10–15 lb on 100 gallons.
-- Oil follows the aircraft's certification basis: older (CAR part 3) aircraft exclude oil — drain it, or fill it, compute it at 7.5 lb/gal and subtract it, adding back the undrainable oil from the TCDS. Aircraft certificated since 1978 under parts 23/25 normally include full oil in the empty weight — service the system to full before weighing.
+- Oil follows the aircraft's certification basis: older (CAR part 3) aircraft exclude oil — drain it, or fill it, compute it at 7.5 lb/gal and subtract it, adding back the undrainable oil from the TCDS. Aircraft certificated since 1978 under parts 23/25 normally include full oil in the empty weight — service the system to full before weighing. *('CAR part 3' here means the former US Civil Air Regulations, Part 3 — a US certification basis, not the Canadian CARs. The weighing rule follows the aircraft's own certification basis, whichever system issued it.)*
 - Hydraulic and other reservoirs needed for normal operation are full; potable water, lavatory water and injection water are not part of the empty weight.
 - Flight controls and movable items go where the manufacturer's instructions put them; everything in the certificated empty weight is installed, nothing extra is aboard, baggage compartments are empty, and all panels, caps, covers and doors are back on and in the flight position.
 - The aircraft must be in level flight attitude — by the leveling means in the TCDS (leveling lugs or screws, a spirit level on a stated surface, or a plumb line). Longitudinal leveling accuracy cannot be overemphasised; helicopters must be level laterally as well.
@@ -219,11 +219,12 @@ The full calculation kit of the topic. Every relation below is printed in, or is
 - Weight-shift aircraft (trikes) and powered parachutes use the same weight and balance ideas with almost no loading variables — a seat or two and a fuel tank — and balance is adjusted by moving the wing's attach point slightly fore or aft to suit the occupants' weight. They have no TCDS and no FAA-mandated W&B report; the information comes from the manufacturer and owner.
 - Large airplanes are the same method at a larger scale. Some weigh themselves: load cells built into the landing gear axles or struts feed the flight management system — on the Boeing 777 two independent systems must agree before the data may be used for dispatch.
 
-### Unit 5.2j — Records
+### Unit 5.2j — Records (FAA frame, as the workbook states it)
 
 - A current and accurate empty weight and EWCG must be known for every aircraft; they live in the weight and balance report, which is part of the aircraft's permanent records and must be in the aircraft when it is flown. There is no mandated format for the report.
 - The equipment list is a living part of the record: when an item is added or removed, the list is revised and the weight and balance record is updated with the new empty weight and EWCG.
 - An equipment change done by calculation uses the same report form with the four-column chart — no scale, tare, fuel or oil rows are involved.
+- Canadian record duties for the same report: R-TC04.
 
 ---
 
@@ -253,7 +254,7 @@ The traps of this topic are almost all bookkeeping traps — the physics is one 
 - **C01 — Mathematics, Physics, Measurement & Conversions.** The moment and arm concepts (CON-MOMENT, CON-ARM) are defined there and referenced here; C09 is where they are spent.
 - **C02 — Drawings, Diagrams, Charts & Station Systems.** The station system (fuselage stations, water lines, butt lines) is drawn there; C09 uses the fuselage station as its arm. The station items of the AME bank carry `[C02, C09]`.
 - **C12 — Inspection Workflow & Maintenance Documentation Method.** The record-keeping *method* around the weight and balance report; the legal force of the record itself is regulation (next line).
-- **R-TC03 — TC Maintenance Control, Inspection, Schedules & Release.** The Canadian regulatory frame for the W&B report: amendment after any change to empty weight or CG, certification by maintenance release, periodic reweighing of large aircraft (the AME REGS 33.0 items route there and confront the CARs text, not this sheet's workbook — bank confrontation law, 1 Dec 2026).
+- **R-TC04 — TC Records, Parts, ADs, Modifications & Specialized Maintenance (Unit 13, Standards §33.0):** the Canadian regulatory frame for the W&B report — large-aircraft reweighing at intervals not exceeding 5 years (Standard 625, App. C, item 9; fleet-program exception), against Standard 571 App. C.
 - **A08 — Rotary-Wing Fundamentals.** Helicopter weighing and lateral balance are summarised in Unit 5.2i at recognition depth; the rotorcraft depth lives there.
 - **R-TC05 — Balloons/BREGS frame.** Balloon load and lift accounting follows the balloon frame, not this sheet.
 - **D-FAA04 — FAA Handbook Values & Worked Examples.** The worked examples of this sheet are already the FAA handbook's own; the delta collects the FAA-bank anchors.
