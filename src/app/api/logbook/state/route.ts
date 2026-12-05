@@ -40,24 +40,27 @@ type LogbookSnapshotRow = {
 // `prisma.logbookSnapshot` delegate exactly, so once the client is
 // regenerated (owner/CI) this can be replaced by the direct delegate
 // with no behaviour change.
-const snapshotDelegate = (
-  prisma as unknown as {
-    logbookSnapshot: {
-      findUnique(args: {
-        where: { logbookId: string };
-      }): Promise<LogbookSnapshotRow | null>;
-      upsert(args: {
-        where: { logbookId: string };
-        create: {
-          logbookId: string;
-          payloadJson: string;
-          contentHash: string;
-        };
-        update: { payloadJson: string; contentHash: string };
-      }): Promise<LogbookSnapshotRow>;
+type SnapshotDelegate = {
+  findUnique(args: {
+    where: { logbookId: string };
+  }): Promise<LogbookSnapshotRow | null>;
+  upsert(args: {
+    where: { logbookId: string };
+    create: {
+      logbookId: string;
+      payloadJson: string;
+      contentHash: string;
     };
-  }
-).logbookSnapshot;
+    update: { payloadJson: string; contentHash: string };
+  }): Promise<LogbookSnapshotRow>;
+};
+
+// Returns undefined when the generated Prisma client predates the
+// LogbookSnapshot model (client not regenerated). Callers MUST treat
+// undefined exactly like a missing table — never dereference it.
+function getSnapshotDelegate(client: unknown): SnapshotDelegate | undefined {
+  return (client as { logbookSnapshot?: SnapshotDelegate }).logbookSnapshot;
+}
 
 /** Prisma P2021 = "the table does not exist in the current database"
     (also matched by message, for driver-level variants). */
@@ -92,9 +95,13 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
+  const delegate = getSnapshotDelegate(prisma);
+  if (!delegate) {
+    return NextResponse.json({ snapshot: null, mirrorAvailable: false });
+  }
   let row: LogbookSnapshotRow | null;
   try {
-    row = await snapshotDelegate.findUnique({ where: { logbookId } });
+    row = await delegate.findUnique({ where: { logbookId } });
   } catch (err) {
     if (isMissingTableError(err)) {
       // Table not created yet (owner's SQL pending): the mirror is
@@ -190,25 +197,50 @@ export async function PUT(req: Request) {
       ? Math.max(0, Math.trunc(b.orphanCount))
       : 0;
 
-  let existing: LogbookSnapshotRow | null;
-  try {
-    existing = await snapshotDelegate.findUnique({ where: { logbookId } });
-  } catch (err) {
-    if (isMissingTableError(err)) {
-      return NextResponse.json(
-        { error: 'mirror unavailable' },
-        { status: 503 },
-      );
-    }
-    throw err;
+  const delegate = getSnapshotDelegate(prisma);
+  if (!delegate) {
+    return NextResponse.json(
+      { error: 'mirror unavailable' },
+      { status: 503 },
+    );
   }
-  const isFirstSnapshot = !existing;
 
+  // First-snapshot audit is atomic with the snapshot write: the
+  // existence check, the snapshot write and the conditional audit
+  // event run in ONE transaction, so concurrent first PUTs cannot
+  // double-write TASK_RECORDS_IMPORTED and a failure after the
+  // snapshot write cannot lose the event permanently — the whole
+  // transaction rolls back, this PUT errors, and the client retries
+  // on its next save cycle.
   try {
-    await snapshotDelegate.upsert({
-      where: { logbookId },
-      create: { logbookId, payloadJson, contentHash },
-      update: { payloadJson, contentHash },
+    await prisma.$transaction(async (tx) => {
+      const txDelegate = getSnapshotDelegate(tx);
+      if (!txDelegate) {
+        throw new Error('mirror unavailable');
+      }
+      const existing = await txDelegate.findUnique({
+        where: { logbookId },
+      });
+      const isFirstSnapshot = !existing;
+      await txDelegate.upsert({
+        where: { logbookId },
+        create: { logbookId, payloadJson, contentHash },
+        update: { payloadJson, contentHash },
+      });
+      if (isFirstSnapshot) {
+        await tx.auditEvent.create({
+          data: {
+            logbookId: logbook.id,
+            actorType: 'APPLICANT',
+            action: 'TASK_RECORDS_IMPORTED',
+            metaJson: JSON.stringify({
+              contentHash,
+              taskCount: Object.keys(payload.taskStateById).length,
+              orphanCount,
+            }),
+          },
+        });
+      }
     });
   } catch (err) {
     if (isMissingTableError(err)) {
@@ -218,23 +250,6 @@ export async function PUT(req: Request) {
       );
     }
     throw err;
-  }
-
-  // The import is audited exactly once: the transition from no
-  // snapshot to the first snapshot for this logbook.
-  if (isFirstSnapshot) {
-    await prisma.auditEvent.create({
-      data: {
-        logbookId: logbook.id,
-        actorType: 'APPLICANT',
-        action: 'TASK_RECORDS_IMPORTED',
-        metaJson: JSON.stringify({
-          contentHash,
-          taskCount: Object.keys(payload.taskStateById).length,
-          orphanCount,
-        }),
-      },
-    });
   }
 
   return NextResponse.json({ ok: true, contentHash });

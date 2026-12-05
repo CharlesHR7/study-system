@@ -358,6 +358,150 @@ console.log('source — schema and owner SQL:');
       !/^\s*(UPDATE|DELETE|INSERT)\s/im.test(sql.split('PARTE 2')[1] || ''));
 }
 
+
+/* ---- 11. DELTA FIX 1: undefined delegate == missing table ---- */
+console.log('delta — FIX 1 (route delegate guard):');
+{
+  const route = fs.readFileSync('src/app/api/logbook/state/route.ts', 'utf8');
+  const getSeg = route.slice(route.indexOf('export async function GET'), route.indexOf('export async function PUT'));
+  const putSeg = route.slice(route.indexOf('export async function PUT'));
+  check('FIX1: delegate obtained through a possibly-undefined helper',
+    route.includes('function getSnapshotDelegate') &&
+      route.includes('logbookSnapshot?: SnapshotDelegate') &&
+      route.includes('): SnapshotDelegate | undefined'));
+  check('FIX1: GET guards an undefined delegate exactly as missing-table (200, mirrorAvailable: false)',
+    getSeg.includes('const delegate = getSnapshotDelegate(prisma);') &&
+      /if \(!delegate\) \{\s*return NextResponse\.json\(\{ snapshot: null, mirrorAvailable: false \}\);/.test(getSeg));
+  check('FIX1: PUT guards an undefined delegate exactly as missing-table (503 mirror unavailable)',
+    putSeg.includes('const delegate = getSnapshotDelegate(prisma);') &&
+      /if \(!delegate\) \{\s*return NextResponse\.json\(\s*\{ error: 'mirror unavailable' \},\s*\{ status: 503 \},?\s*\);/.test(putSeg));
+  check('FIX1: both handlers guard (at least two if (!delegate) guards)',
+    (route.match(/if \(!delegate\)/g) || []).length >= 2);
+  check('FIX1: no unguarded dereference of a module-level snapshotDelegate remains',
+    !route.includes('snapshotDelegate.findUnique') &&
+      !route.includes('snapshotDelegate.upsert') &&
+      !route.includes('await snapshotDelegate'));
+}
+
+/* ---- 12. DELTA FIX 5: hash guard is an exact statement pattern ---- */
+console.log('delta — FIX 5 (route hash guard statement pattern):');
+{
+  const route = fs.readFileSync('src/app/api/logbook/state/route.ts', 'utf8');
+  const guardPattern = /^\s*if \(!verifyMirrorContentHash\(payload, b\.contentHash\)\) \{$/m;
+  check('FIX5: PUT hash guard is exactly `if (!verifyMirrorContentHash(...)) {` with no short-circuit prefix',
+    guardPattern.test(route));
+  check('FIX5: no && / || anywhere inside the hash-guard condition',
+    !/if \([^\n)]*(?:&&|\|\|)[^\n)]*verifyMirrorContentHash/.test(route) &&
+      !/if \([^\n)]*verifyMirrorContentHash[^\n)]*(?:&&|\|\|)/.test(route));
+  // Mutation-2 class: guard disabled while all strings remain.
+  const mutated = route.replace(
+    'if (!verifyMirrorContentHash(payload, b.contentHash)) {',
+    'if (false && !verifyMirrorContentHash(payload, b.contentHash)) {');
+  check('FIX5: the Mutation-2 mutation (false && guard, strings intact) FAILS the pattern',
+    mutated !== route && mutated.includes('verifyMirrorContentHash') &&
+      mutated.includes("error: 'Content hash mismatch'") &&
+      !guardPattern.test(mutated));
+}
+
+/* ---- 13. DELTA FIX 4: first-snapshot audit is atomic ---- */
+console.log('delta — FIX 4 (atomic first-snapshot transaction):');
+{
+  const route = fs.readFileSync('src/app/api/logbook/state/route.ts', 'utf8');
+  const txStart = route.indexOf('await prisma.$transaction(async (tx) =>');
+  const txSeg = txStart === -1 ? '' : route.slice(txStart, route.indexOf('return NextResponse.json({ ok: true, contentHash })'));
+  check('FIX4: PUT wraps its writes in prisma.$transaction', txStart !== -1);
+  check('FIX4: inside the transaction, order is findUnique -> upsert -> conditional audit create',
+    txSeg.indexOf('.findUnique(') !== -1 &&
+      txSeg.indexOf('.findUnique(') < txSeg.indexOf('.upsert(') &&
+      txSeg.indexOf('.upsert(') < txSeg.indexOf('tx.auditEvent.create('));
+  check('FIX4: TASK_RECORDS_IMPORTED is created ONLY inside the transaction, guarded by isFirstSnapshot',
+    (route.match(/action: 'TASK_RECORDS_IMPORTED'/g) || []).length === 1 &&
+      txSeg.includes("action: 'TASK_RECORDS_IMPORTED'") &&
+      txSeg.includes('const isFirstSnapshot = !existing;') &&
+      txSeg.includes('if (isFirstSnapshot)'));
+  check('FIX4: transaction failure surfaces (missing table -> 503, anything else rethrown, snapshot rolled back with it)',
+    route.slice(txStart).includes('isMissingTableError(err)') &&
+      route.slice(txStart).includes("error: 'mirror unavailable'") &&
+      /catch \(err\) \{[\s\S]*?throw err;/.test(route.slice(txStart)));
+  check('FIX4: no snapshot write or audit create remains outside the transaction in PUT',
+    !route.slice(route.indexOf('export async function PUT'), txStart).includes('.upsert(') &&
+      !route.slice(route.indexOf('export async function PUT'), txStart).includes('auditEvent.create'));
+}
+
+/* ---- 14. DELTA FIX 2: read failure != read-empty ---- */
+console.log('delta — FIX 2 (signatory load + GET failure discrimination):');
+{
+  const ui = fs.readFileSync('src/app/app/m/logbook/LogbookUI.tsx', 'utf8');
+  check('FIX2: apiGetLogbookState returns a discriminated result (ok:true snapshot | ok:false)',
+    ui.includes('type ApiGetLogbookStateResult') &&
+      ui.includes('| { ok: false }') &&
+      ui.includes('if (!res.ok) return { ok: false };') &&
+      ui.includes('snapshot: json.snapshot ?? null'));
+  // Logic-level: the discrimination contract itself.
+  const classify = (resOk, snapshot) => (resOk ? { ok: true, snapshot: snapshot ?? null } : { ok: false });
+  check('FIX2 logic: failed fetch and successful empty read are distinguishable',
+    classify(false, { payload: 1 }).ok === false &&
+      classify(true, null).ok === true && classify(true, null).snapshot === null &&
+      classify(true, { payload: 1 }).snapshot !== null);
+  const sigStart = ui.indexOf('Step 4.3 — Load signatories from DB on open');
+  const sigSeg = ui.slice(sigStart, ui.indexOf('CRIT-2 step (a) — server mirror: hydrate', sigStart));
+  check('FIX2: Step 4.3 records SUCCESS separately (load-ok ref + loaded flag only on success)',
+    sigSeg.includes('dbSignatoriesLoadOkRef.current = true;') &&
+      sigSeg.includes('setDbSignatoriesLoaded(true);') &&
+      sigSeg.indexOf('dbSignatoriesLoadOkRef.current = true;') < sigSeg.indexOf('setDbSignatoriesLoaded(true);'));
+  check('FIX2: Step 4.3 records FAILURE separately and flips NO loaded flag on failure',
+    sigSeg.includes('dbSignatoriesLoadOkRef.current = false;') &&
+      sigSeg.includes('setDbSignatoriesLoadFailed(true);'));
+  check('FIX2: Step 4.3 has no `finally` flipping the loaded flag either way',
+    !sigSeg.includes('finally'));
+  const mirStart = ui.indexOf('CRIT-2 step (a) — server mirror: hydrate');
+  const mirSeg = ui.slice(mirStart, ui.indexOf('Delta fix (reviews 08 LOW', mirStart));
+  check('FIX2: mirror effect aborts on { ok: false } WITHOUT flipping mirrorHydratedRef',
+    mirSeg.includes('const result = await apiGetLogbookState(logbookId);') &&
+      mirSeg.includes('if (!result.ok) {') &&
+      mirSeg.indexOf('if (!result.ok) {') < mirSeg.indexOf('mirrorHydratedRef.current = true') &&
+      !mirSeg.slice(mirSeg.indexOf('if (!result.ok) {'), mirSeg.indexOf('if (!result.ok) {') + 500)
+        .includes('mirrorHydratedRef.current = true'));
+  check('FIX2: mirror effect is gated on the signatory load having SUCCEEDED',
+    mirSeg.includes('if (!dbSignatoriesLoadOkRef.current) return;') &&
+      mirSeg.includes('if (dbSignatoriesLoadFailed) return;'));
+  check('FIX2: a successful { snapshot: null } still reaches the import branch',
+    mirSeg.includes('const snapshot = result.snapshot;') &&
+      mirSeg.includes('} else if (localBlobPresentRef.current) {'));
+}
+
+/* ---- 15. DELTA FIX 3: import uses latest (post-await) state ---- */
+console.log('delta — FIX 3 (one-time import rebuilt from latest state):');
+{
+  const ui = fs.readFileSync('src/app/app/m/logbook/LogbookUI.tsx', 'utf8');
+  check('FIX3: a latest-state ref is reassigned on every render',
+    ui.includes('const latestMirrorStateRef = useRef({') &&
+      ui.includes('latestMirrorStateRef.current = {'));
+  check('FIX3: a builder reads cover/task arrays/signatories from the latest ref',
+    ui.includes('const buildMirrorPayloadFromLatest = () => {') &&
+      ui.includes('const latest = latestMirrorStateRef.current;'));
+  const mirStart = ui.indexOf('CRIT-2 step (a) — server mirror: hydrate');
+  const mirSeg = ui.slice(mirStart, ui.indexOf('Delta fix (reviews 08 LOW', mirStart));
+  const afterGet = mirSeg.slice(mirSeg.indexOf('await apiGetLogbookState(logbookId)'));
+  check('FIX3: the import payload is built AFTER the GET resolves, from the latest ref',
+    afterGet.includes('buildMirrorPayloadFromLatest()') &&
+      !afterGet.includes('arraysToTaskStateById(') &&
+      !afterGet.includes('cover: { applicantName, fileNumber, licenceType }'));
+  check('FIX3: an edit during the GET/PUT window triggers an immediate follow-up PUT with the newer hash',
+    afterGet.includes('const followUp = buildMirrorPayloadFromLatest();') &&
+      afterGet.includes('followUpHash !== lastMirroredHashRef.current') &&
+      afterGet.includes('scheduleMirrorPut(') &&
+      afterGet.includes('followUp.payload'));
+  // Logic-level: latest-ref semantics — a mutation during the await
+  // window is visible to a builder that reads the ref afterwards.
+  const latestRef = { current: { fileNumber: 'BEFORE' } };
+  const buildFromLatest = () => latestRef.current.fileNumber;
+  const capturedBeforeAwait = latestRef.current.fileNumber;
+  latestRef.current = { fileNumber: 'EDITED-DURING-GET' };
+  check('FIX3 logic: post-await ref read sees the in-window edit; the pre-await capture does not',
+    buildFromLatest() === 'EDITED-DURING-GET' && capturedBeforeAwait === 'BEFORE');
+}
+
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);

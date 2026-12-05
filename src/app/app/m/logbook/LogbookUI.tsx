@@ -85,17 +85,30 @@ type LogbookStateResponse = {
   mirrorAvailable?: boolean;
 };
 
+type ApiGetLogbookStateResult =
+  | { ok: true; snapshot: LogbookStateResponse['snapshot']; mirrorAvailable?: boolean }
+  | { ok: false };
+
+// Discriminated result: a FAILED fetch (network error / non-OK) is
+// { ok: false } and is NEVER conflated with a successful read of an
+// empty mirror ({ ok: true, snapshot: null }). Callers must not run
+// a degrading write (hydrate / one-time import) on { ok: false }.
 async function apiGetLogbookState(
   logbookId: string,
-): Promise<LogbookStateResponse | null> {
+): Promise<ApiGetLogbookStateResult> {
   try {
     const res = await fetch(
       `/api/logbook/state?logbookId=${encodeURIComponent(logbookId)}`,
     );
-    if (!res.ok) return null;
-    return (await res.json()) as LogbookStateResponse;
+    if (!res.ok) return { ok: false };
+    const json = (await res.json()) as LogbookStateResponse;
+    return {
+      ok: true,
+      snapshot: json.snapshot ?? null,
+      mirrorAvailable: json.mirrorAvailable,
+    };
   } catch {
-    return null;
+    return { ok: false };
   }
 }
 
@@ -210,6 +223,13 @@ export default function LogbookUI({
   const mirrorAttemptRef = useRef<string | null>(null);
   const mirrorTimerRef = useRef<number | null>(null);
   const [dbSignatoriesLoaded, setDbSignatoriesLoaded] = useState(false);
+  // Step 4.3 outcome, recorded SEPARATELY for success vs failure:
+  // dbSignatoriesLoaded flips ONLY on success. On failure the mirror
+  // effect never runs this session (no hydrate, no import, mirror
+  // guard unflipped) and the load is retried on the next open.
+  const dbSignatoriesLoadOkRef = useRef(false);
+  const [dbSignatoriesLoadFailed, setDbSignatoriesLoadFailed] =
+    useState(false);
 
   // Debounced (2 s) fire-and-forget mirror PUT. On success the hash
   // is recorded; on any failure nothing is recorded, so the next
@@ -280,6 +300,67 @@ export default function LogbookUI({
   const [signedBySignatoryIndex, setSignedBySignatoryIndex] = useState<
     number[]
   >(() => Array(TOTAL_ROWS).fill(-1));
+
+  /* ---- CRIT-2a delta (FIX 3): latest-state mirror for the import ----
+     Reassigned on EVERY render, so it always holds the newest cover /
+     task arrays / signatories. The one-time import reads this ref
+     AFTER its GET resolves — never the state captured before the
+     await — so an edit made during the GET window is included. */
+  const latestMirrorStateRef = useRef({
+    applicantName: '',
+    fileNumber: '',
+    licenceType: 'M' as 'M' | 'E' | 'S' | 'B',
+    signatories: [] as Signatory[],
+    taskStatus: [] as TaskStatus[],
+    dateCompleted: [] as string[],
+    aircraftOrComponent: [] as string[],
+    regOrSerial: [] as string[],
+    initialsField: [] as string[],
+    selectedSignatoryIndex: [] as number[],
+    signedBySignatoryIndex: [] as number[],
+  });
+  latestMirrorStateRef.current = {
+    applicantName,
+    fileNumber,
+    licenceType,
+    signatories,
+    taskStatus,
+    dateCompleted,
+    aircraftOrComponent,
+    regOrSerial,
+    initialsField,
+    selectedSignatoryIndex,
+    signedBySignatoryIndex,
+  };
+  const buildMirrorPayloadFromLatest = () => {
+    const latest = latestMirrorStateRef.current;
+    const slotToId = new Map<number, string>();
+    latest.signatories.forEach((s) => {
+      if (s.id) slotToId.set(s.slotNumber, s.id);
+    });
+    const latestTaskStateById = arraysToTaskStateById(
+      {
+        taskStatus: latest.taskStatus,
+        dateCompleted: latest.dateCompleted,
+        aircraftOrComponent: latest.aircraftOrComponent,
+        regOrSerial: latest.regOrSerial,
+        initialsField: latest.initialsField,
+        selectedSignatoryIndex: latest.selectedSignatoryIndex,
+        signedBySignatoryIndex: latest.signedBySignatoryIndex,
+      },
+      TASK_GROUPS,
+    );
+    return buildMirrorPayload({
+      logbookId,
+      cover: {
+        applicantName: latest.applicantName,
+        fileNumber: latest.fileNumber,
+        licenceType: latest.licenceType,
+      },
+      taskStateById: latestTaskStateById,
+      slotToId,
+    });
+  };
 
   const [expandedGroups, setExpandedGroups] = useState<boolean[]>(() =>
     TASK_GROUPS.map(() => false),
@@ -596,13 +677,20 @@ export default function LogbookUI({
         }
 
         setSignatories(next);
-      } catch {
-        // if it fails, keep local state
-      } finally {
-        // The CRIT-2a mirror effect waits for this: it needs the DB
-        // signatories (slot -> id / id -> index) before it can import
-        // or hydrate without inventing signatory references.
+        // SUCCESS recorded separately: only now may the CRIT-2a
+        // mirror effect run — it needs the DB signatories
+        // (slot -> id / id -> index) before it can import or
+        // hydrate without inventing signatory references.
+        dbSignatoriesLoadOkRef.current = true;
         setDbSignatoriesLoaded(true);
+      } catch {
+        // FAILURE recorded separately: keep local state, do NOT flip
+        // dbSignatoriesLoaded, do NOT hydrate from a snapshot and do
+        // NOT run the one-time import this session. The mirror guard
+        // (mirrorHydratedRef) stays unflipped; the load retries on
+        // the next open. Local behaviour is unaffected.
+        dbSignatoriesLoadOkRef.current = false;
+        setDbSignatoriesLoadFailed(true);
       }
     })();
   }, [logbookId]);
@@ -625,20 +713,30 @@ export default function LogbookUI({
    * is never deleted or downgraded here. Fail-soft throughout. */
   useEffect(() => {
     if (!dbSignatoriesLoaded) return;
+    if (!dbSignatoriesLoadOkRef.current) return;
+    if (dbSignatoriesLoadFailed) return;
     if (mirrorAttemptRef.current === logbookId) return;
     mirrorAttemptRef.current = logbookId;
     (async () => {
       try {
-        const data = await apiGetLogbookState(logbookId);
-        const snapshot = data?.snapshot ?? null;
+        const result = await apiGetLogbookState(logbookId);
+        if (!result.ok) {
+          // READ FAILURE is not READ-EMPTY: abort WITHOUT flipping
+          // mirrorHydratedRef. The mirror stays write-locked for the
+          // whole session, so no PUT can overwrite a good snapshot
+          // with a mostly-empty payload after a transient GET
+          // failure. It retries on the next open.
+          return;
+        }
+        const snapshot = result.snapshot;
 
         if (snapshot?.payload) {
           if (!localBlobPresentRef.current) {
             const payload = snapshot.payload;
-            // slot -> index from the DB signatories (Step 4.3 state):
-            // the array position IS slotNumber - 1.
+            // slot -> index from the LATEST DB signatories: the
+            // array position IS slotNumber - 1.
             const idToIndex = new Map<string, number>();
-            signatories.forEach((s, i) => {
+            latestMirrorStateRef.current.signatories.forEach((s, i) => {
               if (s.id) idToIndex.set(s.id, i);
             });
             const byId = payloadToTaskStateById(payload, idToIndex);
@@ -658,29 +756,12 @@ export default function LogbookUI({
             setSignedBySignatoryIndex(arr.signedBySignatoryIndex);
             lastMirroredHashRef.current = snapshot.contentHash;
           }
+          mirrorHydratedRef.current = true;
         } else if (localBlobPresentRef.current) {
-          const slotToId = new Map<number, string>();
-          signatories.forEach((s) => {
-            if (s.id) slotToId.set(s.slotNumber, s.id);
-          });
-          const taskStateById = arraysToTaskStateById(
-            {
-              taskStatus,
-              dateCompleted,
-              aircraftOrComponent,
-              regOrSerial,
-              initialsField,
-              selectedSignatoryIndex,
-              signedBySignatoryIndex,
-            },
-            TASK_GROUPS,
-          );
-          const { payload, orphans } = buildMirrorPayload({
-            logbookId,
-            cover: { applicantName, fileNumber, licenceType },
-            taskStateById,
-            slotToId,
-          });
+          // One-time import — payload rebuilt from the LATEST state
+          // (latestMirrorStateRef, read after the GET resolved),
+          // never from the state captured before the await.
+          const { payload, orphans } = buildMirrorPayloadFromLatest();
           const hash = mirrorContentHash(payload);
           const ok = await apiPutLogbookState(
             logbookId,
@@ -689,11 +770,26 @@ export default function LogbookUI({
             orphans.length,
           );
           if (ok) lastMirroredHashRef.current = hash;
+          mirrorHydratedRef.current = true;
+          // An edit made during the GET/PUT window is in the latest
+          // ref but not in the import: mirror it immediately as a
+          // follow-up PUT instead of leaving it unmirrored.
+          const followUp = buildMirrorPayloadFromLatest();
+          const followUpHash = mirrorContentHash(followUp.payload);
+          if (followUpHash !== lastMirroredHashRef.current) {
+            scheduleMirrorPut(
+              followUp.payload,
+              followUpHash,
+              followUp.orphans.length,
+            );
+          }
+        } else {
+          mirrorHydratedRef.current = true;
         }
       } catch {
-        // fail-soft: mirror problems never affect the local logbook
-      } finally {
-        mirrorHydratedRef.current = true;
+        // fail-soft: mirror problems never affect the local logbook.
+        // mirrorHydratedRef is NOT flipped on this path either: a
+        // failed read must never lead to a degrading write.
       }
     })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
