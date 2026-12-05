@@ -141,7 +141,13 @@ export default function VerifyPage({ params }: { params: Promise<{ token: string
           className="mt-4 border border-gray-300 rounded bg-white"
           style={{ height: PAD_H, touchAction: 'none' }}
         >
-          <div className="w-full h-full overflow-hidden" dangerouslySetInnerHTML={{ __html: liveSvg }} />
+          {/* Stored/local signature SVGs are never rendered via innerHTML (Block 2 uniformity) — always as an <img> data URI, like LogbookUI and SignaturePad. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            alt=""
+            className="block h-full w-full"
+            src={`data:image/svg+xml;utf8,${encodeURIComponent(liveSvg)}`}
+          />
         </div>
 
         {error && <div className="mt-3 text-sm text-red-600">{error}</div>}
