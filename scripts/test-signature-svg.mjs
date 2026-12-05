@@ -6,7 +6,8 @@
    acceptance routes (api/signatories/verify and api/signatory/verify)
    store ONLY its output; the verify page's last innerHTML render of
    a signature SVG became an <img> data URI; and lib/signature-scrub.ts
-   + the admin vehicle classify / clean the existing stock.
+   classifies / cleans the existing stock (its one-time admin vehicle
+   was removed once the production stock was confirmed empty).
 
    Method, in the house style (fabricated data only, no database):
    1. BEHAVIOUR: the REAL canonicalizer (transpiled from
@@ -24,8 +25,7 @@
       both verify routes import + call the canonicalizer and store
       its result (route A has no isProbablySvg left; route B checks
       BEFORE the transaction), the verify page has no
-      dangerouslySetInnerHTML, the scrub admin route carries the
-      admin gate + both modes, and LogbookUI still renders stored
+      dangerouslySetInnerHTML, and LogbookUI still renders stored
       SVGs as <img> (Block 0 containment not regressed).
 
    Run from the repo root:  node scripts/test-signature-svg.mjs
@@ -257,7 +257,7 @@ const fake = makeFakePrisma([
 }
 
 /* ---- 4. SOURCE assertions ---- */
-console.log('source — routes, verify page, scrub vehicle, render guard:');
+console.log('source — routes, verify page, render guard:');
 {
   const routeA = fs.readFileSync('src/app/api/signatories/verify/route.ts', 'utf8');
   const routeB = fs.readFileSync('src/app/api/signatory/verify/route.ts', 'utf8');
@@ -280,16 +280,6 @@ console.log('source — routes, verify page, scrub vehicle, render guard:');
   check('verify page: no dangerouslySetInnerHTML anywhere', !verifyPage.includes('dangerouslySetInnerHTML'));
   check('verify page: live preview renders as an <img> data URI',
     verifyPage.includes('<img') && verifyPage.includes('data:image/svg+xml;utf8,${encodeURIComponent(liveSvg)}'));
-
-  const scrubRoute = fs.readFileSync('src/app/api/admin/signature-svg-scrub/route.ts', 'utf8');
-  check('scrub route: admin gate uses verifySignedSession + isSiteAdmin',
-    scrubRoute.includes('verifySignedSession') && scrubRoute.includes('isSiteAdmin'));
-  check('scrub route: distinguishes 401 session from 403 forbidden',
-    scrubRoute.includes('status: 401') && scrubRoute.includes('status: 403'));
-  check('scrub route: both modes wired to the real lib functions',
-    scrubRoute.includes("mode === 'apply'") &&
-      scrubRoute.includes('applySignatureScrub(prisma)') &&
-      scrubRoute.includes('inventorySignatureStock(prisma)'));
 
   const logbookUi = fs.readFileSync('src/app/app/m/logbook/LogbookUI.tsx', 'utf8');
   check('LogbookUI: stored SVGs still render as <img> data URIs (Block 0 intact)',
