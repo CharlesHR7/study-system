@@ -12,6 +12,12 @@ import {
   type TaskEntryState,
   type TaskStatus,
 } from '@/lib/logbookTasks';
+import {
+  buildMirrorPayload,
+  mirrorContentHash,
+  payloadToTaskStateById,
+  type MirrorPayload,
+} from '@/lib/logbookMirror';
 
 /* ============================
    API helpers
@@ -64,6 +70,53 @@ async function apiCreateSignRequest(payload: {
   const json = await res.json();
   if (!res.ok) throw new Error(json?.error || 'Failed to create signature request');
   return json as { ok: boolean };
+}
+
+/* ---- CRIT-2 step (a): server mirror of the record ----
+   Both helpers are fail-soft: they never throw. A null/false result
+   (table not created yet, offline, any error) leaves the local
+   logbook behaviour completely untouched. */
+type LogbookStateResponse = {
+  snapshot: {
+    payload: MirrorPayload;
+    contentHash: string;
+    updatedAt: string;
+  } | null;
+  mirrorAvailable?: boolean;
+};
+
+async function apiGetLogbookState(
+  logbookId: string,
+): Promise<LogbookStateResponse | null> {
+  try {
+    const res = await fetch(
+      `/api/logbook/state?logbookId=${encodeURIComponent(logbookId)}`,
+    );
+    if (!res.ok) return null;
+    return (await res.json()) as LogbookStateResponse;
+  } catch {
+    return null;
+  }
+}
+
+async function apiPutLogbookState(
+  logbookId: string,
+  payload: MirrorPayload,
+  contentHash: string,
+  orphanCount: number,
+): Promise<boolean> {
+  try {
+    const res = await fetch('/api/logbook/state', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ logbookId, payload, contentHash, orphanCount }),
+    });
+    if (!res.ok) return false;
+    const json = await res.json().catch(() => null);
+    return !!json?.ok;
+  } catch {
+    return false;
+  }
 }
 
 async function apiSendVerify(signatoryId: string) {
@@ -140,6 +193,46 @@ export default function LogbookUI({
   // state from localStorage (it would overwrite the saved blob with
   // the initial empty state).
   const hydratedRef = useRef(false);
+
+  /* ---- CRIT-2 step (a) mirror bookkeeping ----
+     lastMirroredHashRef: content hash of the last payload the server
+     confirmed (or of the snapshot we hydrated from) — the save effect
+     only PUTs when the canonical hash differs from it.
+     mirrorHydratedRef: false until BOTH the local load and the
+     server-hydration attempt have completed; the save effect must
+     never PUT before that (it could mirror the initial empty state
+     over a good snapshot — the parecer's named worst bug of this step).
+     localBlobPresentRef: whether a local blob existed at open time,
+     which decides hydrate-from-server vs. one-time import. */
+  const lastMirroredHashRef = useRef<string | null>(null);
+  const mirrorHydratedRef = useRef(false);
+  const localBlobPresentRef = useRef(false);
+  const mirrorAttemptRef = useRef<string | null>(null);
+  const mirrorTimerRef = useRef<number | null>(null);
+  const [dbSignatoriesLoaded, setDbSignatoriesLoaded] = useState(false);
+
+  // Debounced (2 s) fire-and-forget mirror PUT. On success the hash
+  // is recorded; on any failure nothing is recorded, so the next
+  // save cycle retries. Never throws, never blocks the UI.
+  const scheduleMirrorPut = (
+    payload: MirrorPayload,
+    contentHash: string,
+    orphanCount: number,
+  ) => {
+    if (mirrorTimerRef.current) window.clearTimeout(mirrorTimerRef.current);
+    mirrorTimerRef.current = window.setTimeout(() => {
+      void (async () => {
+        const ok = await apiPutLogbookState(
+          payload.logbookId,
+          payload,
+          contentHash,
+          orphanCount,
+        );
+        if (ok) lastMirroredHashRef.current = contentHash;
+      })();
+    }, 2000);
+  };
+
   const [applicantName, setApplicantName] = useState('');
   const [fileNumber, setFileNumber] = useState('');
 
@@ -256,6 +349,7 @@ export default function LogbookUI({
     try {
       const saved = localStorage.getItem(storageKey(logbookId, 'ui_v1'));
       if (saved) {
+        localBlobPresentRef.current = true;
         const parsed = JSON.parse(saved);
 
         if (parsed?.applicantName !== undefined)
@@ -385,6 +479,47 @@ export default function LogbookUI({
       } catch {
         // ignore
       }
+
+      // CRIT-2 step (a): mirror the same state to the server — only
+      // after hydration (local load + server attempt) has completed,
+      // and only when the canonical payload's hash differs from the
+      // last mirrored hash. Fully fail-soft: a failed PUT changes
+      // nothing locally and is retried on the next save cycle. The
+      // local blob above is never deleted or downgraded by the mirror.
+      try {
+        if (mirrorHydratedRef.current) {
+          const slotToId = new Map<number, string>();
+          signatories.forEach((s) => {
+            if (s.id) slotToId.set(s.slotNumber, s.id);
+          });
+          // (Recomputed here: the local-save taskStateById above is
+          // scoped to its own try block.)
+          const mirrorTaskStateById = arraysToTaskStateById(
+            {
+              taskStatus,
+              dateCompleted,
+              aircraftOrComponent,
+              regOrSerial,
+              initialsField,
+              selectedSignatoryIndex,
+              signedBySignatoryIndex,
+            },
+            TASK_GROUPS,
+          );
+          const { payload, orphans } = buildMirrorPayload({
+            logbookId,
+            cover: { applicantName, fileNumber, licenceType },
+            taskStateById: mirrorTaskStateById,
+            slotToId,
+          });
+          const hash = mirrorContentHash(payload);
+          if (hash !== lastMirroredHashRef.current) {
+            scheduleMirrorPut(payload, hash, orphans.length);
+          }
+        }
+      } catch {
+        // mirror is best-effort only
+      }
     }, 250);
 
     return () => window.clearTimeout(t);
@@ -463,9 +598,106 @@ export default function LogbookUI({
         setSignatories(next);
       } catch {
         // if it fails, keep local state
+      } finally {
+        // The CRIT-2a mirror effect waits for this: it needs the DB
+        // signatories (slot -> id / id -> index) before it can import
+        // or hydrate without inventing signatory references.
+        setDbSignatoriesLoaded(true);
       }
     })();
   }, [logbookId]);
+
+  /* =========================================================
+   * CRIT-2 step (a) — server mirror: hydrate or one-time import
+   * =========================================================
+   * Runs once per logbook, after the local load and after the DB
+   * signatories have loaded (Step 4.3). Three cases:
+   * - local blob ABSENT + snapshot exists -> hydrate state from the
+   *   snapshot and record its hash, so the save effect does not
+   *   immediately re-PUT identical content;
+   * - local blob EXISTS + no snapshot -> one-time import: PUT the
+   *   canonical payload built from local state (the route writes
+   *   AuditEvent TASK_RECORDS_IMPORTED on this first snapshot). A
+   *   failed PUT marks nothing — the save cycle retries it;
+   * - BOTH exist -> local wins (current behaviour); the mirror is
+   *   refreshed from local on the next change via the hash rule.
+   * No conflict UI (that is step (b) territory) and the local blob
+   * is never deleted or downgraded here. Fail-soft throughout. */
+  useEffect(() => {
+    if (!dbSignatoriesLoaded) return;
+    if (mirrorAttemptRef.current === logbookId) return;
+    mirrorAttemptRef.current = logbookId;
+    (async () => {
+      try {
+        const data = await apiGetLogbookState(logbookId);
+        const snapshot = data?.snapshot ?? null;
+
+        if (snapshot?.payload) {
+          if (!localBlobPresentRef.current) {
+            const payload = snapshot.payload;
+            // slot -> index from the DB signatories (Step 4.3 state):
+            // the array position IS slotNumber - 1.
+            const idToIndex = new Map<string, number>();
+            signatories.forEach((s, i) => {
+              if (s.id) idToIndex.set(s.id, i);
+            });
+            const byId = payloadToTaskStateById(payload, idToIndex);
+            const arr = taskStateByIdToArrays(byId, TASK_GROUPS);
+            setApplicantName(payload.cover.applicantName);
+            setFileNumber(payload.cover.fileNumber);
+            const t = String(payload.cover.licenceType).toUpperCase();
+            if (t === 'M' || t === 'E' || t === 'S' || t === 'B') {
+              setLicenceType(t as 'M' | 'E' | 'S' | 'B');
+            }
+            setTaskStatus(arr.taskStatus);
+            setDateCompleted(arr.dateCompleted);
+            setAircraftOrComponent(arr.aircraftOrComponent);
+            setRegOrSerial(arr.regOrSerial);
+            setInitialsField(arr.initialsField);
+            setSelectedSignatoryIndex(arr.selectedSignatoryIndex);
+            setSignedBySignatoryIndex(arr.signedBySignatoryIndex);
+            lastMirroredHashRef.current = snapshot.contentHash;
+          }
+        } else if (localBlobPresentRef.current) {
+          const slotToId = new Map<number, string>();
+          signatories.forEach((s) => {
+            if (s.id) slotToId.set(s.slotNumber, s.id);
+          });
+          const taskStateById = arraysToTaskStateById(
+            {
+              taskStatus,
+              dateCompleted,
+              aircraftOrComponent,
+              regOrSerial,
+              initialsField,
+              selectedSignatoryIndex,
+              signedBySignatoryIndex,
+            },
+            TASK_GROUPS,
+          );
+          const { payload, orphans } = buildMirrorPayload({
+            logbookId,
+            cover: { applicantName, fileNumber, licenceType },
+            taskStateById,
+            slotToId,
+          });
+          const hash = mirrorContentHash(payload);
+          const ok = await apiPutLogbookState(
+            logbookId,
+            payload,
+            hash,
+            orphans.length,
+          );
+          if (ok) lastMirroredHashRef.current = hash;
+        }
+      } catch {
+        // fail-soft: mirror problems never affect the local logbook
+      } finally {
+        mirrorHydratedRef.current = true;
+      }
+    })();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [logbookId, dbSignatoriesLoaded]);
 
   // Delta fix (reviews 08 LOW / 05 LOW-4, 4 Dec 2026): the counts
   // must agree with display/print. getRowStatusLabel already shows
