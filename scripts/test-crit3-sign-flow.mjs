@@ -26,6 +26,18 @@
       local 'signed' from a button, wires the request + read routes,
       and its audited signature image is NOT screen-only (it prints).
 
+   Delta fix (reviews 05/08, 4 Dec 2026) adds section 5:
+   - FIX 1 (05 MEDIUM-1): a failed Resend send (returned `error` OR
+     thrown) must not be invisible — sign-request/create and the
+     legacy signatory/[id]/send-verify delete their just-created row,
+     write NO audit event, and return 502. Source-level assertions
+     (ordering included: the 502 return precedes the audit write).
+   - FIX 2 (08 LOW / 05 LOW-4): signedCount/totalApplicable must
+     agree with display/print — an audited-signed row counts as
+     signed AND applicable regardless of its local status. The
+     derivation lives inline in useMemo (not extractable), so these
+     are source-level assertions on the extracted memo blocks.
+
    Run from the repo root:  node scripts/test-crit3-sign-flow.mjs
 */
 import fs from 'node:fs';
@@ -209,6 +221,68 @@ console.log('source — routes and LogbookUI wiring:');
       ui.includes('src={`data:image/svg+xml;utf8,${encodeURIComponent(auditedSigSvg)}`}'));
   check('LogbookUI: audited rows lock Undo (revocation not available)',
     ui.includes('revocation is not available'));
+}
+
+/* ---- 5. DELTA FIX (reviews 05/08): send-failure guard + count honesty ---- */
+console.log('delta — FIX 1: Resend failure is not invisible (05 MEDIUM-1):');
+{
+  const create = fs.readFileSync('src/app/api/sign-request/create/route.ts', 'utf8');
+  check('create route: inspects the SDK result ({ data, error }, no throw on API error)',
+    create.includes('const { error } = await resend.emails.send') &&
+      create.includes('if (error) sendFailed = true'));
+  check('create route: a THROWN send also fails (try/catch around the send)',
+    /try \{\s*const \{ error \} = await resend\.emails\.send/.test(create) &&
+      create.includes('} catch {'));
+  check('create route: on failure the just-created request row is deleted',
+    create.includes('prisma.taskSignatureRequest.delete') &&
+      create.includes('where: { id: reqRecord.id }'));
+  check('create route: on failure → 502 with a clear message',
+    create.includes('status: 502') &&
+      create.includes('Could not send the signature request email — please try again'));
+  check('create route: the 502 return precedes the audit write (no SENT event on failure)',
+    create.indexOf('status: 502') !== -1 &&
+      create.indexOf('status: 502') < create.indexOf("action: 'TASK_SIGNATURE_REQUEST_SENT'"));
+  check('create route: success path unchanged (ok:true still returned)',
+    create.includes('return NextResponse.json({ ok: true })'));
+
+  const legacyVerify = fs.readFileSync('src/app/api/signatory/[id]/send-verify/route.ts', 'utf8');
+  check('legacy [id]/send-verify: inspects the SDK result + catches throws',
+    legacyVerify.includes('const { error } = await resend.emails.send') &&
+      legacyVerify.includes('if (error) sendFailed = true') &&
+      /try \{\s*const \{ error \} = await resend\.emails\.send/.test(legacyVerify) &&
+      legacyVerify.includes('} catch {'));
+  check('legacy [id]/send-verify: on failure its verification row is deleted',
+    legacyVerify.includes('prisma.signatoryVerificationRequest.delete') &&
+      legacyVerify.includes('where: { id: verify.id }'));
+  check('legacy [id]/send-verify: on failure → 502, before the audit write',
+    legacyVerify.includes('status: 502') &&
+      legacyVerify.includes('Could not send the verification email — please try again') &&
+      legacyVerify.indexOf('status: 502') < legacyVerify.indexOf("action: 'SIGNATORY_VERIFY_SENT'"));
+  check('legacy [id]/send-verify: success path unchanged (ok:true still returned)',
+    legacyVerify.includes('return NextResponse.json({ ok: true })'));
+}
+
+console.log('delta — FIX 2: counts agree with display/print (08 LOW / 05 LOW-4):');
+{
+  const ui = fs.readFileSync('src/app/app/m/logbook/LogbookUI.tsx', 'utf8');
+  const memoBlock = (name) =>
+    ui.match(new RegExp(`const ${name} = useMemo\\([\\s\\S]*?\\);`))?.[0] ?? '';
+  const applicableBlock = memoBlock('totalApplicable');
+  const signedBlock = memoBlock('signedCount');
+  const localBlock = memoBlock('localSignedCount');
+
+  check('display premise: an audited-signed row reads "Signed" regardless of local status',
+    ui.includes("if (auditedSigned.has(taskId)) return 'Signed';"));
+  check('totalApplicable: audited-signed rows are applicable even when locally na',
+    applicableBlock.includes("s !== 'na' || auditedSigned.has(TASK_IDS[i])"),
+    `block: ${applicableBlock.slice(0, 120)}`);
+  check('signedCount: audited-signed rows count signed with NO local-status condition',
+    signedBlock.includes('auditedSigned.has(TASK_IDS[i])') && !signedBlock.includes("'na'"),
+    `block: ${signedBlock.slice(0, 120)}`);
+  check('localSignedCount: unchanged (local signed marks without an AuditEvent)',
+    localBlock.includes("s === 'signed' && !auditedSigned.has(TASK_IDS[i])"));
+  check('progress percent still derives from signedCount / totalApplicable',
+    ui.includes('Math.round((signedCount / totalApplicable) * 100)'));
 }
 
 if (failures > 0) {

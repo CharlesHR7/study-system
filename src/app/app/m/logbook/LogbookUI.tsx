@@ -467,16 +467,27 @@ export default function LogbookUI({
     })();
   }, [logbookId]);
 
+  // Delta fix (reviews 08 LOW / 05 LOW-4, 4 Dec 2026): the counts
+  // must agree with display/print. getRowStatusLabel already shows
+  // an audited-signed row as "Signed" WHATEVER its local status is —
+  // so applicable(row) = local status !== 'na' OR audited-signed,
+  // and signed(row) = audited-signed. (Before, a local 'na' left on
+  // an audited row dropped it from BOTH counts while the row still
+  // displayed and printed "Signed".)
   const totalApplicable = useMemo(
-    () => taskStatus.filter((s) => s !== 'na').length,
-    [taskStatus],
+    () =>
+      taskStatus.filter(
+        (s, i) => s !== 'na' || auditedSigned.has(TASK_IDS[i]),
+      ).length,
+    [taskStatus, auditedSigned, TASK_IDS],
   );
   // CRIT-3 (Block 0 containment → Block 3 full fix, 4 Dec 2026):
-  // signedCount is DERIVED — it counts applicable rows whose taskId is
-  // covered by an AuditEvent TASKS_SIGNED on the server. A local
-  // 'signed' mark with no AuditEvent behind it is legacy: shown as
-  // "Local signature — not verified", excluded from this count and
-  // from print-as-signed, and regularizable via a signature request.
+  // signedCount is DERIVED — it counts rows whose taskId is covered
+  // by an AuditEvent TASKS_SIGNED on the server, regardless of the
+  // row's local status. A local 'signed' mark with no AuditEvent
+  // behind it is legacy: shown as "Local signature — not verified",
+  // excluded from this count and from print-as-signed, and
+  // regularizable via a signature request.
   const localSignedCount = useMemo(
     () =>
       taskStatus.filter(
@@ -486,9 +497,7 @@ export default function LogbookUI({
   );
   const signedCount = useMemo(
     () =>
-      taskStatus.filter(
-        (s, i) => s !== 'na' && auditedSigned.has(TASK_IDS[i]),
-      ).length,
+      taskStatus.filter((_, i) => auditedSigned.has(TASK_IDS[i])).length,
     [taskStatus, auditedSigned, TASK_IDS],
   );
   const progressPercent =

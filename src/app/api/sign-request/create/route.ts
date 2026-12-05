@@ -23,6 +23,13 @@ import {
 //   ata/title/taskText are derived SERVER-side from the task's stable
 //   ID. The client sends only taskIds; anything else it claims about a
 //   task is ignored, and an unknown taskId rejects the whole request.
+// - Delta fix (reviews 05 MEDIUM-1 / 08, 4 Dec 2026): a failed send
+//   must not be invisible. The Resend SDK returns { data, error }
+//   without throwing on API errors (and the lazy client CAN throw,
+//   e.g. when RESEND_API_KEY is missing). On either failure the
+//   just-created request row is deleted, NO audit event is written,
+//   and the caller gets a 502 — a request that was never emailed
+//   must not look sent.
 export async function POST(req: Request) {
   const user = await getSessionUser();
   if (!user) {
@@ -105,17 +112,33 @@ export async function POST(req: Request) {
   const url = `${baseUrl}/sign/${raw}`;
   const from = process.env.RESEND_FROM || 'Hangar 101 <no-reply@hangar101.app>';
 
-  await resend.emails.send({
-    from,
-    to: signatory.email,
-    subject: 'AME ONE — Signature request',
-    html: `
+  let sendFailed = false;
+  try {
+    const { error } = await resend.emails.send({
+      from,
+      to: signatory.email,
+      subject: 'AME ONE — Signature request',
+      html: `
       <p>Hello ${signatory.name || ''},</p>
       <p>You have been asked to sign maintenance task(s) in an AME ONE logbook.</p>
       <p><a href="${url}">Open signature link</a></p>
       <p>This link expires in 7 days.</p>
     `,
-  });
+    });
+    if (error) sendFailed = true;
+  } catch {
+    sendFailed = true;
+  }
+
+  if (sendFailed) {
+    // Roll back the request row: no email went out, so no live token
+    // and no TASK_SIGNATURE_REQUEST_SENT event may claim otherwise.
+    await prisma.taskSignatureRequest.delete({ where: { id: reqRecord.id } });
+    return NextResponse.json(
+      { error: 'Could not send the signature request email — please try again' },
+      { status: 502 },
+    );
+  }
 
   await prisma.auditEvent.create({
     data: {
