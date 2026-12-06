@@ -38,7 +38,7 @@ import {
   type Family,
   type FamilyId,
 } from '@/lib/families';
-import { FAM_COURSES, isFoundingFreeCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -685,7 +685,7 @@ function FamPanel() {
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
-        {FAM_COURSES.map((course) => {
+        {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => {
           const foundingFree = isFoundingFreeCourse(course);
           const rp = foundingFree ? null : getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
@@ -730,6 +730,81 @@ function FamPanel() {
                     {/* A implementação ÚNICA de compra do FAM (FamGate):
                         nunca duplicar — o botão carrega o curso exato pro
                         checkout do Stripe e degrada sem quebrar. */}
+                    <FamBuyButton course={course} />
+                  </>
+                )}
+              </div>
+            </GlassCard>
+          );
+        })}
+      </div>
+      <div className="text-center">
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.fam}>{t('pvSeeAllCourses')}</Link>
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Painel de TREINAMENTO (decisão do proprietário, 6/dez/2026): os cursos
+ * de treinamento — hoje o Human Factors One — têm secção própria no
+ * /pricing, fora da grade de familiarização de aeronaves, com o aviso
+ * próprio de treinamento. O motor é o mesmo; a apresentação é outra.
+ */
+function TrainingPanel() {
+  const { t, lang } = useLang();
+  const courses = FAM_COURSES.filter((c) => isTrainingCourse(c));
+  if (!courses.length) return null;
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('pvTrainingHeading')}
+      </h2>
+      <p className="text-xs font-medium text-[#92400e]">{t('trNotCertShort')}</p>
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
+        {courses.map((course) => {
+          const foundingFree = isFoundingFreeCourse(course);
+          const rp = foundingFree ? null : getProduct(course.product)?.product;
+          const cut = rp ? oneTimeCut(rp, lang) : null;
+          return (
+            <GlassCard key={course.slug}>
+              <div className="space-y-3 p-6">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                    {course.title}
+                  </div>
+                  {cut ? (
+                    <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+                      −{cut}
+                    </span>
+                  ) : null}
+                </div>
+                <div className="text-sm text-[#64748b]">
+                  {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
+                  {course.questionCount} {t('fmQuestions')}
+                </div>
+                {foundingFree ? (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+                        {t('fmFoundingFreeChip')}
+                      </span>
+                    </div>
+                    <div className="text-sm text-[#64748b]">{t('fmFoundingFreeNote')}</div>
+                  </>
+                ) : (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-mono text-3xl font-bold text-[#0d213f]">
+                        {course.foundingPrice}
+                      </span>
+                      <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
+                    </div>
+                    <div className="text-sm text-[#64748b]">
+                      {t('fmOneTime')} · {t('fmSixMonths')}
+                    </div>
                     <FamBuyButton course={course} />
                   </>
                 )}
@@ -902,6 +977,7 @@ export default function PricingPage() {
         {panel === 'anac' && <AnacPanel />}
         {panel === 'easa' && <ComingPanel family={getFamily('easa')} />}
         {panel === 'fam' && <FamPanel />}
+        {panel === 'fam' && <TrainingPanel />}
 
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">

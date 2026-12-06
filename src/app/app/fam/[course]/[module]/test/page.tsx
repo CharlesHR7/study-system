@@ -13,6 +13,7 @@ import FamGate from '@/components/fam/FamGate';
 import {
   getFamCourse,
   getFamModule,
+  isTrainingCourse,
   parseFamModuleParam,
 } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
@@ -61,7 +62,9 @@ export default function FamTestPage() {
         id: `fam-${course.slug}-m${mod.id}`,
         title: `${t('fmModule')} ${mod.id} — ${mod.title}`,
         shortTitle: mod.id,
-        subtitle: `FAM One · ${course.aircraft} Familiarization`,
+        subtitle: isTrainingCourse(course)
+          ? `${t('trChip')} · ${course.title}`
+          : `FAM One · ${course.aircraft} Familiarization`,
         topics: mod.lessons
           .filter((l) => l.toLowerCase().startsWith('lesson'))
           .map((l) => l.replace(/^Lesson\s+[\d.]+\s+—\s+/, '')),

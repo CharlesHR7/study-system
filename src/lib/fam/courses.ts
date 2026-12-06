@@ -53,6 +53,15 @@ export type FamCourse = {
    * and is not purchasable. Absent for the regular paid courses.
    */
   accessModel?: string;
+  /**
+   * Presentation category (owner ruling, 6 Dec 2026): 'training'
+   * courses are NOT aircraft familiarization — Human Factors One is a
+   * training course in its own right and is presented under its own
+   * "Training" label, distinct from the FAM One familiarization line.
+   * The engine underneath is shared; only the presentation differs.
+   * Absent in metadata = 'fam'.
+   */
+  category: 'fam' | 'training';
   modules: FamModuleMeta[];
 };
 
@@ -71,6 +80,7 @@ function toCourse(slug: string, meta: any): FamCourse {
     questionCount: meta.questionCount as number,
     freeModules: (meta.freeModules ?? [0, 1]) as number[],
     accessModel: (meta.accessModel as string | undefined) ?? undefined,
+    category: meta.category === 'training' ? 'training' : 'fam',
     modules: meta.modules as FamModuleMeta[],
   };
 }
@@ -113,4 +123,13 @@ export function isFamModuleFree(course: FamCourse, num: number): boolean {
 /** True when the course runs on the founding-free access model (Alternative F). */
 export function isFoundingFreeCourse(course: FamCourse): boolean {
   return course.accessModel === 'founding-free';
+}
+
+/**
+ * True when the course is presented as a TRAINING course (owner ruling,
+ * 6 Dec 2026) — its own standing, distinct from the FAM One aircraft
+ * familiarization line, even though it runs on the same engine.
+ */
+export function isTrainingCourse(course: FamCourse): boolean {
+  return course.category === 'training';
 }

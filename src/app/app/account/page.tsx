@@ -6,7 +6,7 @@ import { ArrowLeft, RefreshCw } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
 import { completedFamCourses } from '@/lib/fam/completion';
 import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, hubAircraftShortLabel, type HubPinDescriptor } from '@/lib/hub/constants';
 import { loadLogbookEntries } from '@/lib/logbookStorage';
@@ -232,7 +232,9 @@ export default function MyAccountPage() {
     if (id === 'balloons') return t('hmBalloons');
     if (id === 'fam') return 'FAM One';
     const course = FAM_COURSES.find((c) => c.product === id);
-    if (course) return `FAM One — ${course.title}`;
+    // Cursos de treinamento têm rótulo próprio (decisão do proprietário,
+    // 6/dez/2026): nunca "FAM One — …".
+    if (course) return isTrainingCourse(course) ? `${t('trChip')} — ${course.title}` : `FAM One — ${course.title}`;
     return id;
   };
 
