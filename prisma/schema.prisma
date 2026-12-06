@@ -42,6 +42,12 @@ model User {
   hubSpecialistGrants HubSpecialistGrant[]
   adminGrants AdminGrant[]
   hubQueueDismissals HubQueueDismissal[]
+  hubMemberRoomsOwned HubMemberRoom[] @relation("HubRoomOwner")
+  hubRoomModeratorAppointments HubRoomModerator[]
+  hubRoomPosts HubRoomPost[]
+  hubRoomReplies HubRoomReply[]
+  hubRoomFlagsMade HubRoomFlag[] @relation("HubRoomFlagReporter")
+  hubRoomEvents HubRoomEvent[]
   notifications AppNotification[]
   meritEvents MeritEvent[]
   meritVisibility MeritVisibility?
@@ -971,6 +977,190 @@ model ForumFlag {
 
   @@index([status, createdAt])
   @@index([topicId])
+}
+
+// =====================================================================
+// SALAS DE MEMBROS — terceira área do Hub One (Etapa B, Fase 1;
+// pacote auditoria/pacote-etapa-b-salas-fase1-2026-12-05.md).
+// Entidade FORA de HubAircraft de propósito: sala de membro tem outro
+// dono, outro ciclo de vida e outra confiança.
+//
+// DUAS VIAS POR CONSTRUÇÃO (regra permanente do dono): nenhum modelo
+// desta secção referencia HubPointsLedger nem HubValidation — dentro
+// de uma sala de membro NÃO existe caminho de código para pontos nem
+// para o selo VALIDATED. Um caso técnico nascido numa sala só ganha o
+// selo migrado/reaberto na sala da aeronave, pelo processo formal
+// completo.
+//
+// PRÉ-CONDIÇÃO VERIFICADA COM EVIDÊNCIA (05, Etapa B): o
+// HubModerationFlag NÃO cobre salas — o seu postId é FK obrigatória
+// para HubPost, logo é estruturalmente incapaz de apontar para uma
+// sala. A denúncia de sala é objecto próprio: HubRoomFlag.
+// O AuditEvent também não serve de registo das acções da casa sobre
+// salas (logbookId é FK obrigatória para Logbook) — o registo é o
+// HubRoomHouseAction.
+// =====================================================================
+
+model HubMemberRoom {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique // slug normalizado (lib/rooms/core)
+  description String   @default("")
+  language    String   // idioma principal OBRIGATÓRIO (ex.: "pt")
+  visibility  String   @default("public") // public | unlisted | invite
+  listed      Boolean  @default(true) // a casa pode DESLISTAR sem suspender
+  status      String   @default("active") // active | suspended | archived
+  isBridge    Boolean  @default(false) // a sala-ponte inaugural (carta §3 do pacote)
+  ownerId     String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  owner        User                 @relation("HubRoomOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+  moderators   HubRoomModerator[]
+  posts        HubRoomPost[]
+  flags        HubRoomFlag[]
+  houseActions HubRoomHouseAction[]
+  events       HubRoomEvent[]
+
+  @@index([status, listed])
+  @@index([ownerId])
+}
+
+// Co-moderador/substituto de UMA sala de membro. Nomeado SÓ pelo dono
+// da sala (ou pela casa); co-moderador NÃO nomeia moderadores nem
+// encerra a sala (matriz de permissões em lib/rooms/core). Uma linha
+// por (sala, utilizador): revogar marca revokedAt; voltar a nomear
+// limpa a marca — o mesmo padrão do HubModerator.
+model HubRoomModerator {
+  id          String    @id @default(cuid())
+  roomId      String
+  userId      String
+  role        String    @default("substitute") // substitute | comoderator
+  appointedBy String    // userId de quem nomeou (dono da sala ou casa)
+  createdAt   DateTime  @default(now())
+  revokedAt   DateTime?
+  revokedBy   String?
+
+  room HubMemberRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, userId])
+  @@index([userId])
+}
+
+// Conversa dentro da sala: tópicos e respostas simples. SEM campos de
+// validação, pontos ou selo — por construção (ver o cabeçalho da secção).
+model HubRoomPost {
+  id        String   @id @default(cuid())
+  roomId    String
+  authorId  String
+  title     String
+  body      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  room    HubMemberRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  author  User          @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  replies HubRoomReply[]
+  flags   HubRoomFlag[]
+
+  @@index([roomId, createdAt])
+  @@index([authorId])
+}
+
+model HubRoomReply {
+  id        String   @id @default(cuid())
+  postId    String
+  authorId  String
+  body      String
+  createdAt DateTime @default(now())
+
+  post   HubRoomPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  author User        @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@index([postId, createdAt])
+  @@index([authorId])
+}
+
+// Denúncia de sala como OBJECTO PRÓPRIO (pacote §1.5): postId nulo =
+// a denúncia é da SALA (nome/descrição/proposta); com postId, é de um
+// conteúdo dentro dela. O destino é SEMPRE a fila da casa — nunca só o
+// dono da sala denunciada.
+model HubRoomFlag {
+  id         String    @id @default(cuid())
+  roomId     String
+  postId     String?
+  reporterId String
+  reason     String
+  status     String    @default("open") // open | resolved
+  createdAt  DateTime  @default(now())
+  resolvedBy String?
+  resolvedAt DateTime?
+
+  room     HubMemberRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  post     HubRoomPost?  @relation(fields: [postId], references: [id], onDelete: SetNull)
+  reporter User          @relation("HubRoomFlagReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@index([roomId])
+}
+
+// Nomes que nenhum membro pode usar numa sala (pré-condição do pacote:
+// registados ANTES de existir criação). A lista é DA CASA e editável
+// por ela no painel, sem deploy de código. `value` guarda a forma
+// NORMALIZADA (lib/rooms/core); kind: exact (nome inteiro) | word
+// (qualquer palavra do nome). A semente inicial mora em
+// lib/rooms/core (RESERVED_ROOM_NAME_SEED) e é plantada pelo script
+// scripts/seed-bridge-room.mjs; em leitura, a tabela manda e a semente
+// é a rede de segurança se a tabela ainda não existir.
+model HubReservedRoomName {
+  id        String   @id @default(cuid())
+  value     String   @unique
+  kind      String   @default("exact") // exact | word
+  note      String?
+  createdBy String   // e-mail da casa que registou
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  @@index([active])
+}
+
+// Registo de auditoria das acções da CASA sobre salas (renomear,
+// deslistar, suspender, encerrar, mexer na lista de nomes reservados).
+// Cada acção da casa grava uma linha — sem excepção. roomId é nulo nas
+// acções sobre a lista de nomes reservados.
+model HubRoomHouseAction {
+  id         String   @id @default(cuid())
+  roomId     String?
+  actorId    String   // userId de quem executou (casa)
+  actorEmail String   // snapshot do e-mail
+  action     String   // rename | unlist | relist | suspend | reactivate | close | reserved_add | reserved_remove
+  metaJson   String?
+  createdAt  DateTime @default(now())
+
+  room HubMemberRoom? @relation(fields: [roomId], references: [id], onDelete: SetNull)
+
+  @@index([roomId, createdAt])
+  @@index([action, createdAt])
+}
+
+// Instrumentação das métricas da ponte (pacote §1.8 / critério A10):
+// eventos mínimos desde o dia 1 — criação, conversa, denúncia, acção
+// da casa. Conversão/activação/retenção/travessia calculam-se destes
+// eventos + das tabelas de conversa e do Hub (ver getBridgeMetrics em
+// lib/rooms/server). Nenhum evento gera pontos nem selo.
+model HubRoomEvent {
+  id        String   @id @default(cuid())
+  roomId    String?
+  userId    String?
+  kind      String   // room_created | room_post | room_reply | room_flag | house_action
+  createdAt DateTime @default(now())
+
+  room HubMemberRoom? @relation(fields: [roomId], references: [id], onDelete: SetNull)
+  user User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([roomId, kind, createdAt])
+  @@index([userId, createdAt])
 }
 
 model AppNotification {

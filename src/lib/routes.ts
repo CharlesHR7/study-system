@@ -212,6 +212,10 @@ export const ROUTES = {
   // Fórum da comunidade — Dúvidas & Respostas (geral, ao lado do Hub)
   forum: '/app/forum',
   hubQueue: '/app/hub-one/queue',
+  // Salas da Comunidade — terceira área do Hub One (Etapa B, Fase 1)
+  hubRooms: '/app/hub-one/rooms',
+  hubRoomsNew: '/app/hub-one/rooms/new',
+  hubRoomsAdmin: '/app/admin/rooms',
   notifications: '/app/notifications',
   hubOneAdmin: '/app/admin/hub',
 

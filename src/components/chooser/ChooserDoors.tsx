@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
-import { MessagesSquare } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -153,6 +152,20 @@ export default function ChooserDoors({
   const forumLatestBoard = forumActivity?.latest
     ? forumBoardBySlug(forumActivity.latest.board)
     : null;
+
+  // GUARDA-CHUVA (dono, 4/dez, direcção A): a comunidade tem UMA
+  // porta só. A novidade do cartão único é a SOMA das duas leituras
+  // (casos + perguntas) e o aperitivo é o mais recente das duas
+  // casas — os carimbos de visita continuam separados por dentro.
+  const communityNewCount = hubNewCount + forumNewCount;
+  const communityLatest = ((): 'hub' | 'forum' | null => {
+    const h = hubActivity?.latest;
+    const f = forumActivity?.latest;
+    if (h && f) return Date.parse(h.at) >= Date.parse(f.at) ? 'hub' : 'forum';
+    if (h) return 'hub';
+    if (f) return 'forum';
+    return null;
+  })();
 
   // Estado real da porta AME: licenças com plano pago (premium/standard
   // gravado no entitlement) — a MESMA fonte que /api/me/student serve.
@@ -360,17 +373,21 @@ export default function ChooserDoors({
       <section aria-label={t('chGroupCommunity')}>
         <div className="eyebrow mb-4">{t('chGroupCommunity')}</div>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {/* Hub One — porta própria, direto pra comunidade. Pro
-          especialista/moderador com trabalho esperando, a porta mostra
-          a contagem e entra DIRETO na fila de validação (a fila tem o
-          caminho de volta pra home do Hub). */}
+      {/* Hub One — A PORTA ÚNICA da comunidade (guarda-chuva,
+          direcção A aprovada pelo dono a 4/dez; o cartão do Fórum
+          saiu do Lobby — /app/forum fica intacto e alcança-se pela
+          área de Dúvidas e Respostas). Pro especialista/moderador
+          com trabalho esperando, a porta mostra a contagem e entra
+          DIRETO na fila de validação (a fila tem o caminho de volta
+          pra home do Hub). */}
       <Link
         href={hubPendingCount > 0 ? ROUTES.hubQueue : ROUTES.hubOne}
         className="card-link-focus block transition hover:-translate-y-0.5"
       >
         <DoorShell>
           <DoorHead emblem={<Medallion src="/emblems/hub.png" alt="Hub One" />} name="Hub One" />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('huDoorDesc')}</p>
+          <p className="mt-1 text-xs font-bold tracking-wide text-[var(--h101-ink)]">{t('huAreasLine')}</p>
           {/* AD-03/AD-20: todo o bloco de estado/indicadores ancora
               ao fundo do cartão (mt-auto); a pílula de novidade —
               calculada no cliente após o mount — tem a altura final
@@ -381,17 +398,24 @@ export default function ChooserDoors({
             <LevelPins pins={hubPins} />
             <span className="text-sm font-semibold text-[var(--h101-ink)]">{hubStats}</span>
           </div>
-          <div aria-hidden={hubNewCount === 0} className="mt-2 min-h-[28px]">
-            {hubNewCount > 0 && (
+          {forumStats && forumStats.topics > 0 && (
+            <p className="mt-1 text-sm font-semibold text-[var(--h101-ink)]">
+              {fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), {
+                count: forumStats.topics,
+              })}
+            </p>
+          )}
+          <div aria-hidden={communityNewCount === 0} className="mt-2 min-h-[28px]">
+            {communityNewCount > 0 && (
               <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-                {fill(t(hubNewCount === 1 ? 'chHubNew1' : 'chHubNewN'), {
-                  count: hubNewCount > 99 ? '99+' : hubNewCount,
+                {fill(t(communityNewCount === 1 ? 'huNew1' : 'huNewN'), {
+                  count: communityNewCount > 99 ? '99+' : communityNewCount,
                 })}
               </p>
             )}
           </div>
-          {hubActivity?.latest && (
+          {communityLatest === 'hub' && hubActivity?.latest && (
             <div className="mt-3">
               <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 {t('chHubLatest')} · {hubActivity.latest.aircraftLabel}
@@ -401,6 +425,20 @@ export default function ChooserDoors({
                 title={hubActivity.latest.title}
               >
                 {hubActivity.latest.title}
+              </p>
+            </div>
+          )}
+          {communityLatest === 'forum' && forumActivity?.latest && (
+            <div className="mt-3">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
+                {t('chForumLatest')}
+                {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
+              </div>
+              <p
+                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
+                title={forumActivity.latest.title}
+              >
+                {forumActivity.latest.title}
               </p>
             </div>
           )}
@@ -414,60 +452,6 @@ export default function ChooserDoors({
               {' · '}
               {t('chHubQueueNote')}
             </p>
-          )}
-          </div>
-        </DoorShell>
-      </Link>
-
-      {/* Dúvidas & Respostas — o fórum geral da comunidade (MVP,
-          2/dez/2026): porta própria ao lado do Hub One. O Hub continua
-          a ser o sítio técnico por aeronave (com vouches); aqui as
-          perguntas gerais e de estudo vivem sem pontos — o
-          reconhecimento é a resposta aceite. Sem medalhão próprio:
-          o ícone da conversa faz o papel de emblema. */}
-      <Link href={ROUTES.forum} className="card-link-focus block transition hover:-translate-y-0.5">
-        <DoorShell>
-          <DoorHead
-            emblem={
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[var(--h101-line)] bg-[#eef4ff]">
-                <MessagesSquare className="h-6 w-6 text-[var(--h101-ink)]" />
-              </span>
-            }
-            name={t('fmDoorName')}
-          />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('fmDoorDesc')}</p>
-          {/* AD-03/AD-20: bloco de estado ancorado ao fundo
-              (mt-auto) e altura da pílula de novidade reservada
-              (min-h) antes do mount — como no cartão do Hub. */}
-          <div className="mt-auto">
-          <p className="mt-3 text-sm font-semibold text-[var(--h101-ink)]">
-            {forumStats && forumStats.topics > 0
-              ? fill(t(forumStats.topics === 1 ? 'fmDoorState1' : 'fmDoorStateN'), { count: forumStats.topics })
-              : '\u00a0'}
-          </p>
-          <div aria-hidden={forumNewCount === 0} className="mt-2 min-h-[28px]">
-            {forumNewCount > 0 && (
-              <p className="inline-flex items-center gap-1.5 rounded-full border border-[#16a34a] bg-[#dcfce7] px-2.5 py-1 text-xs font-bold text-[#166534]">
-                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#16a34a]" />
-                {fill(t(forumNewCount === 1 ? 'chForumNew1' : 'chForumNewN'), {
-                  count: forumNewCount > 99 ? '99+' : forumNewCount,
-                })}
-              </p>
-            )}
-          </div>
-          {forumActivity?.latest && (
-            <div className="mt-3">
-              <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
-                {t('chForumLatest')}
-                {forumLatestBoard ? ` · ${t(forumLatestBoard.nameKey)}` : ''}
-              </div>
-              <p
-                className="truncate text-sm font-semibold text-[var(--h101-ink)]"
-                title={forumActivity.latest.title}
-              >
-                {forumActivity.latest.title}
-              </p>
-            </div>
           )}
           </div>
         </DoorShell>
