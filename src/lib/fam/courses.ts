@@ -15,6 +15,7 @@ import a320Meta from '../../../data/fam/a320/metadata.json';
 import a330Meta from '../../../data/fam/a330/metadata.json';
 import b727Meta from '../../../data/fam/b727/metadata.json';
 import a350Meta from '../../../data/fam/a350/metadata.json';
+import hf1Meta from '../../../data/fam/hf1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -73,6 +74,12 @@ export const FAM_COURSES: FamCourse[] = [
   toCourse('a330', a330Meta),
   toCourse('b727', b727Meta),
   toCourse('a350', a350Meta),
+  // Human Factors One (preview branch hf-one-pilot-preview): pilot pair
+  // (Modules 0 + 3) at full standard; remaining modules carry their
+  // designed scope only until full production. NOT purchasable — no
+  // Stripe price mapping exists for 'fam-hf1' and none is created
+  // before the owner's production approval.
+  toCourse('hf1', hf1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {
