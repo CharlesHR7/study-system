@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 import {
   getFamCourse,
   getFamModule,
+  isTrainingCourse,
   parseFamModuleParam,
 } from '@/lib/fam/courses';
 import { loadLessonSections } from '@/lib/fam/lessons';
@@ -98,7 +99,7 @@ export default async function FamLessonsPage({
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
             <span>
-              FAM One · {course.title} · <T k="fmModule" /> {mod.id}
+              {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} · <T k="fmModule" /> {mod.id}
               {mod.free ? (
                 <>
                   {' '}

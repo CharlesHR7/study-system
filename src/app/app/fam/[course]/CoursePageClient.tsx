@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { getFamCourse, isFoundingFreeCourse } from '@/lib/fam/courses';
+import { getFamCourse, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { useFamCourseComplete } from '@/lib/fam/completion';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
@@ -41,7 +41,9 @@ export default function CoursePageClient({ slug }: { slug: string }) {
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
-            <span>FAM One · {course.aircraft}</span>
+            {/* Cursos de treinamento têm selo próprio (decisão do
+                proprietário, 6/dez/2026): nunca "FAM One". */}
+            <span>{isTrainingCourse(course) ? t('trChip') : `FAM One · ${course.aircraft}`}</span>
           </div>
 
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
@@ -113,9 +115,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
         </div>
       </div>
 
-      {/* Familiarization ≠ certification notice */}
+      {/* Familiarization ≠ certification notice — ou, nos cursos de
+          treinamento, o aviso próprio de treinamento (nunca o de
+          familiarização). */}
       <div className="callout-amber text-sm" role="note">
-        {t('fmNotCertFull')}
+        {isTrainingCourse(course) ? t('trNotCertFull') : t('fmNotCertFull')}
       </div>
 
       {/* Modules */}

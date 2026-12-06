@@ -24,7 +24,7 @@ import {
   licenceProducts,
   type Family,
 } from '@/lib/families';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
 
 import { BookOpen, Check, ChevronDown, ChevronUp } from 'lucide-react';
 
@@ -579,14 +579,17 @@ export default function PlansSection() {
 
     // FAM One: só os cursos DELE entram (comprados ou já vencidos) —
     // descoberta é na área FAM e no /pricing, gestão é aqui.
+    // Cursos de TREINAMENTO (decisão do proprietário, 6/dez/2026) têm
+    // grupo próprio, fora do grupo FAM One — não são familiarização.
     const famFamily = getFamily('fam');
     const famRows: PlanRow[] = [];
+    const trainingRows: PlanRow[] = [];
     for (const course of FAM_COURSES) {
       const exp = getLicenseExperience(student, course.product);
       const premium = exp?.plan === 'premium';
       const expired = isExpired(exp);
       if (!premium && !expired) continue;
-      famRows.push({
+      (isTrainingCourse(course) ? trainingRows : famRows).push({
         key: course.product,
         name: course.title,
         badge: premium
@@ -619,10 +622,34 @@ export default function PlansSection() {
       title: famFamily.name,
       summary: fill(t('plGroupSummary'), {
         active: famRows.filter((r) => r.active).length,
-        total: FAM_COURSES.length,
+        total: FAM_COURSES.filter((c) => !isTrainingCourse(c)).length,
       }),
       rows: famRows,
       emptyLine: t('plFamNone'),
+      footer: (
+        <div className="px-5 pt-2">
+          <Link
+            href={ROUTES.fam}
+            className="text-sm font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+          >
+            {t('pvSeeAllCourses')}
+          </Link>
+        </div>
+      ),
+    };
+
+    // Grupo de TREINAMENTO: estatuto próprio (decisão do proprietário,
+    // 6/dez/2026) — o Human Factors One não é um curso FAM One.
+    const trainingGroup = {
+      key: 'training',
+      emblem: famFamily.emblem,
+      title: t('trChip'),
+      summary: fill(t('plGroupSummary'), {
+        active: trainingRows.filter((r) => r.active).length,
+        total: FAM_COURSES.filter((c) => isTrainingCourse(c)).length,
+      }),
+      rows: trainingRows,
+      emptyLine: t('plTrainingNone'),
       footer: (
         <div className="px-5 pt-2">
           <Link
@@ -728,6 +755,7 @@ export default function PlansSection() {
       licenceGroup(faa, FAA_LICENSE_IDS as string[]),
       licenceGroup(anac, ANAC_LICENSE_IDS as string[]),
       famGroup,
+      trainingGroup,
       toolsGroup,
     ];
   }, [student, t, lang]);

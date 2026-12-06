@@ -10,7 +10,7 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { isFamModuleFree, isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
+import { isFamModuleFree, isFoundingFreeCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -128,7 +128,7 @@ function LockedCard({
         <CardContent className="space-y-3 text-sm text-[#334155]">
           <p>
             {t('fmModule')} {moduleNum} {t('fmGateBodyA')}{' '}
-            <strong>FAM One — {course.title}</strong>
+            <strong>{isTrainingCourse(course) ? `${t('trChip')} — ${course.title}` : `FAM One — ${course.title}`}</strong>
             {t('fmGateBodyB')}
           </p>
 
@@ -164,9 +164,10 @@ function LockedCard({
             </div>
           )}
 
-          {/* Familiarization ≠ certification — must be unmistakable at the point of sale */}
+          {/* Familiarization ≠ certification — must be unmistakable at the point of sale.
+              Cursos de treinamento levam o aviso próprio de treinamento. */}
           <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
-            {t('fmNotCertFull')}
+            {isTrainingCourse(course) ? t('trNotCertFull') : t('fmNotCertFull')}
           </div>
 
           <div className="flex flex-col gap-2 sm:flex-row">
