@@ -4487,41 +4487,44 @@
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "A drop of about 2 PSI from the charged pressure is the tolerated limit; beyond that the preservation is no longer trusted and the container is serviced.",
+      "correct": "FAA-H-8083-32B, Chapter 8: a metal engine shipping container is charged with dehydrated air at approximately 5 psi. If the humidity indicator gives a safe (blue) indication but the air pressure has dropped below 1 psi, the container needs only to be brought back to the proper pressure with dehydrated air. Represervation is required only when the humidity indicator shows an unsafe (pink) condition.",
       "whyOthersAreWrong": {
-        "A": "Small losses over time are expected and allowed within the stated tolerance.",
-        "C": "A 10 PSI loss is impossible in a container charged to only about 5 PSI.",
-        "D": "Pressure and desiccant work together; a big pressure loss means the seal or the charge has failed."
+        "A": "With the pressure below 1 psi the manual requires action even when the humidity indication is safe: the container must be brought back to the proper pressure with dehydrated air.",
+        "C": "Represervation is required when the humidity indicator shows an unsafe (pink) condition — not for a pressure drop alone with a safe (blue) indication.",
+        "D": "The manual's criterion for a pressure drop with a safe humidity indication is to restore the pressure with dehydrated air; it does not call for replacing the desiccant."
       }
     },
     "id": "PP-310-069",
     "options": [
       {
         "id": "A",
-        "text": "No loss is tolerated at all."
+        "text": "No action is required, provided the humidity indicator remains blue."
       },
       {
         "id": "C",
-        "text": "A loss of about 10 PSI."
+        "text": "The engine must be represerved."
       },
       {
         "id": "B",
-        "text": "A loss of about 2 PSI."
+        "text": "The container needs only to be brought back to the proper pressure with dehydrated air."
       },
       {
         "id": "D",
-        "text": "Pressure loss does not matter."
+        "text": "All desiccant in the container must be replaced."
       }
     ],
     "questionType": "multiple-choice",
     "ratingCode": "M",
     "references": [
       {
-        "locator": "Reference pending — a solid source for this item is being verified."
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 8 — Engine Shipping Containers (p. 8-21)",
+        "topic": "31"
       }
     ],
     "status": "draft",
-    "stem": "How much pressure loss is tolerated in a sealed engine storage container before it must be serviced (re-pressurised / desiccant renewed)?",
+    "stem": "A metal engine shipping container is charged with dehydrated air at approximately 5 psi. If the humidity indicator shows a safe (blue) indication, but the air pressure in the container has dropped below 1 psi, what action is required?",
     "tags": [
       "others-cards",
       "topup-1"

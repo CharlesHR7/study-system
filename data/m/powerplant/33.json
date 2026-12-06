@@ -1847,11 +1847,11 @@
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "In a false start, the engine lights up (EGT rises, showing combustion) but the RPM does not increase: the engine fails to accelerate toward idle and the start must be aborted and the engine motored to clear unburned fuel.",
+      "correct": "FAA-H-8083-32B, Chapter 10 defines a hung start as when the engine lights off, but the engine will not accelerate to idle rpm. The start must be aborted and the engine motored to clear unburned fuel.",
       "whyOthersAreWrong": {
-        "A": "An EGT above the limit defines a hot start, not a false start.",
+        "A": "An EGT above the limit defines a hot start, not a hung start.",
         "C": "RPM increasing normally with a stable EGT is a successful start.",
-        "D": "Failure of the starter to crank at all is a starting-system fault before any start has begun, not a false start."
+        "D": "Failure of the starter to crank at all is a starting-system fault before any start has begun, not a hung start."
       }
     },
     "id": "PP-330-029",
@@ -1870,7 +1870,7 @@
       },
       {
         "id": "B",
-        "text": "The engine lights up but RPM does not increase."
+        "text": "The engine lights off but will not accelerate to idle RPM."
       }
     ],
     "questionType": "multiple-choice",
@@ -1884,7 +1884,7 @@
       }
     ],
     "status": "draft",
-    "stem": "A false start is indicated when the engine:",
+    "stem": "A hung start is indicated when the engine:",
     "tags": [
       "ignition-starting",
       "pilot-batch"

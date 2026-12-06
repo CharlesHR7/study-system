@@ -667,10 +667,10 @@
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "As aircraft speed builds, ram pressure rise in the inlet is offset by the pressure drop through the inlet ducting. At the point where ram recovery takes place, the two cancel and the inlet (compressor face) pressure is the same as ambient pressure; beyond that speed, inlet pressure begins to rise above ambient.",
+      "correct": "The FAA-H-8083-32B Glossary defines ram-recovery speed as the speed of an aircraft at which the ram effect caused by the forward movement increases the air pressure at the compressor inlet so that it is the same as that of the ambient air. At that speed the ram pressure rise exactly offsets the pressure losses through the inlet ducting; above that speed, inlet pressure rises above ambient.",
       "whyOthersAreWrong": {
-        "A": "Inlet pressure rises well above ambient only at speeds beyond the ram recovery point, not at the point itself.",
-        "C": "Below the ram recovery point the duct pressure drop dominates and inlet pressure is below the ram value, but at the recovery point it equals ambient.",
+        "A": "Inlet pressure rises above ambient only at speeds above ram-recovery speed, when the ram effect exceeds the duct losses — not at ram-recovery speed itself.",
+        "C": "Below ram-recovery speed the duct losses dominate, but at ram-recovery speed the inlet pressure has risen to equal ambient.",
         "D": "Inlet pressure is never zero in normal operation; the compressor requires a positive inlet pressure to function."
       }
     },
@@ -697,11 +697,14 @@
     "ratingCode": "M",
     "references": [
       {
-        "locator": "Reference pending — a solid source for this item is being verified."
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Glossary — Ram-recovery speed",
+        "topic": "36"
       }
     ],
     "status": "draft",
-    "stem": "At the point where ram recovery takes place in a turbine engine inlet, the inlet pressure is:",
+    "stem": "Ram-recovery speed is the speed at which the air pressure at the compressor inlet is:",
     "tags": [
       "theory-calculations",
       "pilot-batch"

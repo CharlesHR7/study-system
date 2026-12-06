@@ -2493,48 +2493,51 @@
     "version": 1
   },
   {
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "difficulty": 2,
     "sheetIds": [
       "P08"
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "Centrifugal-type loads on the propeller, including torsional stress from rotation, vary with the square of the RPM: doubling the RPM produces four times the stress. This is why overspeeding is so damaging.",
+      "correct": "FAA-H-8083-32B, Chapter 7 (Propellers) states of the severe stresses a propeller must withstand — greater near the hub, caused by centrifugal force and thrust — that 'the stresses increase in proportion to the rpm.' The handbook states no square or cube relationship for these stresses.",
       "whyOthersAreWrong": {
-        "A": "Direct proportion would mean doubling RPM only doubles the stress; centrifugal effects grow faster, with the square.",
-        "C": "The cube relationship applies to power absorbed by a propeller (approximately), not to torsional stress.",
-        "D": "Diameter affects stress, but the proportional relationship asked for is with the square of RPM."
+        "B": "No passage of the FAA-H-8083-32B states a square-of-RPM relationship for propeller stresses; the relationship the handbook states is direct proportion to the rpm.",
+        "C": "No passage of the FAA-H-8083-32B states a cube-of-RPM relationship for propeller stresses.",
+        "D": "The stresses do change with RPM — according to the handbook, they increase in proportion to the rpm."
       }
     },
     "id": "PP-420-039",
     "options": [
       {
         "id": "B",
-        "text": "Proportional to the square of the RPM."
+        "text": "Increase in proportion to the square of the RPM."
       },
       {
         "id": "A",
-        "text": "Directly proportional to the RPM."
+        "text": "Increase in proportion to the RPM."
       },
       {
         "id": "C",
-        "text": "Proportional to the cube of the RPM."
+        "text": "Increase in proportion to the cube of the RPM."
       },
       {
         "id": "D",
-        "text": "Proportional to the propeller diameter only."
+        "text": "Do not change with RPM."
       }
     ],
     "questionType": "multiple-choice",
     "ratingCode": "M",
     "references": [
       {
-        "locator": "Reference pending — a solid source for this item is being verified."
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers",
+        "topic": "42"
       }
     ],
     "status": "draft",
-    "stem": "Propeller torsional stress is proportional to:",
+    "stem": "According to the FAA-H-8083-32B, the stresses acting on a propeller, caused by centrifugal force and thrust:",
     "tags": [
       "propellers",
       "pilot-batch-3"
