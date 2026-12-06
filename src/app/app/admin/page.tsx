@@ -95,6 +95,11 @@ export default async function AdminPanelPage() {
       body: 'Flags, aircraft merge proposals and space management — the live moderation queue inside Hub One.',
     },
     {
+      href: '/app/admin/rooms',
+      title: 'Member rooms',
+      body: 'Community Rooms (Hub One, third area): every member room, the reserved-names list the house edits without a deploy, and the bridge-room metrics readout. House powers over a room run on the room page itself, each one audit-logged.',
+    },
+    {
       href: '/admin/modules',
       title: 'Module control',
       body: 'Licence and module flags (active / coming soon / maintenance) for the whole family of products.',

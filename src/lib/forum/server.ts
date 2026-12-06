@@ -279,6 +279,53 @@ export async function listMyForum(userId: string): Promise<ForumMineLists> {
   }
 }
 
+export type ForumUmbrellaData = {
+  /** Perguntas abertas com ZERO respostas — as mais antigas primeiro
+   *  (o bloco "Sem resposta" do guarda-chuva abre por elas). */
+  unanswered: ForumTopicRow[];
+  unansweredCount: number;
+  /** Perguntas recentes (qualquer estado), para a lista da área. */
+  recent: ForumTopicRow[];
+};
+
+/**
+ * Dados da área de Dúvidas & Respostas na página do guarda-chuva
+ * (Hub One, fase 1): listagem SEPARADA da dos casos — nunca um feed
+ * misto (condição do 07). "Sem resposta" = tópico aberto com zero
+ * respostas; o carimbo "resposta aceite" vem de acceptedReplyId e
+ * NUNCA se chama "solução" (disciplina de vocabulário do 06).
+ */
+export async function getForumUmbrella(): Promise<ForumUmbrellaData> {
+  try {
+    const include = {
+      author: { select: { email: true, username: true } },
+      _count: { select: { replies: true } },
+    } as const;
+    const [openRows, recentRows] = await Promise.all([
+      prisma.forumTopic.findMany({
+        where: { status: 'open' },
+        orderBy: { createdAt: 'asc' },
+        take: 500,
+        include,
+      }),
+      prisma.forumTopic.findMany({
+        orderBy: { lastReplyAt: 'desc' },
+        take: 5,
+        include,
+      }),
+    ]);
+    const zeroReply = openRows.filter((r) => r._count.replies === 0);
+    const names = await lastReplierNames([...zeroReply.slice(0, 5), ...recentRows]);
+    return {
+      unanswered: rowsFromTopics(zeroReply.slice(0, 5), names),
+      unansweredCount: zeroReply.length,
+      recent: rowsFromTopics(recentRows, names),
+    };
+  } catch {
+    return { unanswered: [], unansweredCount: 0, recent: [] };
+  }
+}
+
 // ─── Busca global (tópicos + respostas) ─────────────────────────────
 // Evolução do motor de tokens do Hub: o mesmo normalizador, pontuação
 // por campo (título pesa 3, corpo 1; token com dígito pesa 3) sobre

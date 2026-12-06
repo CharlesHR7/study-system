@@ -25,6 +25,18 @@ export type QueueForumFlag = {
   isReply: boolean;
 };
 
+export type QueueRoomFlag = {
+  id: string;
+  reason: string;
+  createdAtLabel: string;
+  roomSlug: string;
+  roomName: string;
+  /** true = a denúncia é da SALA; false = de um conteúdo dentro dela. */
+  isRoomReport: boolean;
+  postTitle: string | null;
+  reporterName: string;
+};
+
 export type QueueProposal = {
   id: string;
   sourceName: string;
@@ -50,12 +62,14 @@ export type AppointedModerator = {
 export function ModerationQueue({
   flags,
   forumFlags,
+  roomFlags,
   proposals,
   moderators,
   canAppoint,
 }: {
   flags: QueueFlag[];
   forumFlags?: QueueForumFlag[];
+  roomFlags?: QueueRoomFlag[];
   proposals: QueueProposal[];
   moderators: AppointedModerator[];
   canAppoint: boolean;
@@ -75,6 +89,27 @@ export function ModerationQueue({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action, id }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.ok) throw new Error(data?.error || 'error');
+      router.refresh();
+    } catch {
+      setError(t('hbSomethingWrong'));
+    } finally {
+      setBusyId(null);
+    }
+  }
+
+  // Denúncia de sala (objecto próprio, Etapa B): resolve-se na rota
+  // das salas — a fila é a mesma, o gesto é o mesmo.
+  async function resolveRoomFlag(id: string) {
+    setBusyId(id);
+    setError(null);
+    try {
+      const res = await fetch(`/api/hub-one/rooms/flags/${id}/resolve`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
       });
       const data = await res.json().catch(() => null);
       if (!res.ok || !data?.ok) throw new Error(data?.error || 'error');
@@ -175,6 +210,29 @@ export function ModerationQueue({
                   {f.isReply ? ` · ${t('fmQueueReplyBadge')}` : ''}
                 </span>
                 <button type="button" disabled={busyId === f.id} onClick={() => moderation('forum-flag-resolve', f.id)} className={smallBtn}>
+                  {t('hbQueueResolve')}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {roomFlags && roomFlags.length > 0 && (
+        <>
+          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+            {t('rmFlagQueueTitle')} ({roomFlags.length})
+          </p>
+          <ul className="mt-1 space-y-2">
+            {roomFlags.map((f) => (
+              <li key={f.id} className="flex flex-wrap items-center gap-2 text-sm text-[#334155]">
+                <Link href={`/app/hub-one/rooms/${f.roomSlug}`} className="font-semibold text-[#0b1e3a] hover:underline">
+                  {f.roomName}
+                </Link>
+                <span className="text-xs text-[#64748b]">
+                  {f.isRoomReport ? t('rmFlagRoom') : (f.postTitle ?? '')} · {f.reason} · {f.reporterName} · {f.createdAtLabel}
+                </span>
+                <button type="button" disabled={busyId === f.id} onClick={() => resolveRoomFlag(f.id)} className={smallBtn}>
                   {t('hbQueueResolve')}
                 </button>
               </li>
