@@ -1,713 +1,721 @@
 [
- {
-  "id": "AV-SP-02-001",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.11",
-  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.11",
-    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why must wire bundles be protected with grommets or other chafe protection where they pass through bulkheads and structure?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To make the bundle easier to pull through the hole during installation."
-   },
-   {
-    "id": "B",
-    "text": "To prevent the edge of the structure from cutting the insulation and causing a short circuit or fire."
-   },
-   {
-    "id": "C",
-    "text": "To increase the current-carrying capacity of the wires."
-   },
-   {
-    "id": "D",
-    "text": "To identify the bundle for the next inspection."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.11",
-    "locator": "TP 14038E SPE 1.11",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.11",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Sharp structural edges will chafe through insulation under vibration; grommets and chafe strips protect the wires from mechanical damage.",
-   "whyOthersAreWrong": {
-    "A": "Ease of installation is secondary; the purpose is protection in service.",
-    "C": "Protection devices do not change the electrical capacity of the wire.",
-    "D": "Identification is done with markers and labels, not with grommets."
-   }
+  {
+    "id": "AV-SP-02-001",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.11",
+    "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.11",
+        "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must wire bundles be protected with grommets or other chafe protection where they pass through bulkheads and structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the bundle easier to pull through the hole during installation."
+      },
+      {
+        "id": "B",
+        "text": "To prevent the edge of the structure from cutting the insulation and causing a short circuit or fire."
+      },
+      {
+        "id": "C",
+        "text": "To increase the current-carrying capacity of the wires."
+      },
+      {
+        "id": "D",
+        "text": "To identify the bundle for the next inspection."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.11",
+        "locator": "TP 14038E SPE 1.11",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.11",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Sharp structural edges will chafe through insulation under vibration; grommets and chafe strips protect the wires from mechanical damage.",
+      "whyOthersAreWrong": {
+        "A": "Ease of installation is secondary; the purpose is protection in service.",
+        "C": "Protection devices do not change the electrical capacity of the wire.",
+        "D": "Identification is done with markers and labels, not with grommets."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-002",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.12",
-  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.12",
-    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the purpose of bonding aircraft structure and components together?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To provide a low-resistance electrical path that equalizes potential, carries return and fault current, and reduces static and radio interference."
-   },
-   {
-    "id": "B",
-    "text": "To make the structure stronger at the joints by tying all the panels together electrically."
-   },
-   {
-    "id": "C",
-    "text": "To insulate components from the structure so that they cannot short against the airframe."
-   },
-   {
-    "id": "D",
-    "text": "To allow the paint to adhere better to the structure."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.12",
-    "locator": "TP 14038E SPE 1.12",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.12",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Bonding jumpers and connections make the airframe one electrical unit: safe current return, lightning and static dissipation, and a stable reference for radios all depend on it.",
-   "whyOthersAreWrong": {
-    "B": "Bonding is electrical, not structural strengthening.",
-    "C": "Bonding deliberately connects components to structure; insulation would defeat its purpose.",
-    "D": "Paint adhesion is a surface preparation matter, unrelated to bonding."
-   }
+  {
+    "id": "AV-SP-02-002",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.12",
+    "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.12",
+        "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of bonding aircraft structure and components together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To provide a low-resistance electrical path that equalizes potential, carries return and fault current, and reduces static and radio interference."
+      },
+      {
+        "id": "B",
+        "text": "To make the structure stronger at the joints by tying all the panels together electrically."
+      },
+      {
+        "id": "C",
+        "text": "To insulate components from the structure so that they cannot short against the airframe."
+      },
+      {
+        "id": "D",
+        "text": "To allow the paint to adhere better to the structure."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.12",
+        "locator": "TP 14038E SPE 1.12",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.12",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Bonding jumpers and connections make the airframe one electrical unit: safe current return, lightning and static dissipation, and a stable reference for radios all depend on it.",
+      "whyOthersAreWrong": {
+        "B": "Bonding is electrical, not structural strengthening.",
+        "C": "Bonding deliberately connects components to structure; insulation would defeat its purpose.",
+        "D": "Paint adhesion is a surface preparation matter, unrelated to bonding."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-003",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.12",
-  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.12",
-    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the function of the braided shield around a shielded cable?",
-  "options": [
-   {
-    "id": "B",
-    "text": "It intercepts electromagnetic interference and drains the induced currents to ground, protecting the signal in the cable (and nearby circuits)."
-   },
-   {
-    "id": "A",
-    "text": "It increases the mechanical strength of the cable so it can be pulled harder."
-   },
-   {
-    "id": "C",
-    "text": "It carries the main load current in place of the centre conductor."
-   },
-   {
-    "id": "D",
-    "text": "It insulates the conductor against high voltage."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.12",
-    "locator": "TP 14038E SPE 1.12",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.12",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "A grounded shield forms a screen: interference currents are picked up by the shield and taken to ground instead of reaching the signal conductor.",
-   "whyOthersAreWrong": {
-    "A": "The braid adds some strength, but its designed purpose is electrical screening, not pulling strength.",
-    "C": "Load current is carried by the centre conductor; the shield is not a current path in normal operation.",
-    "D": "Voltage insulation is provided by the cable's dielectric insulation, not by the shield."
-   }
+  {
+    "id": "AV-SP-02-003",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.12",
+    "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.12",
+        "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the function of the braided shield around a shielded cable?",
+    "options": [
+      {
+        "id": "B",
+        "text": "It intercepts electromagnetic interference and drains the induced currents to ground, protecting the signal in the cable (and nearby circuits)."
+      },
+      {
+        "id": "A",
+        "text": "It increases the mechanical strength of the cable so it can be pulled harder."
+      },
+      {
+        "id": "C",
+        "text": "It carries the main load current in place of the centre conductor."
+      },
+      {
+        "id": "D",
+        "text": "It insulates the conductor against high voltage."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.12",
+        "locator": "TP 14038E SPE 1.12",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.12",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A grounded shield forms a screen: interference currents are picked up by the shield and taken to ground instead of reaching the signal conductor.",
+      "whyOthersAreWrong": {
+        "A": "The braid adds some strength, but its designed purpose is electrical screening, not pulling strength.",
+        "C": "Load current is carried by the centre conductor; the shield is not a current path in normal operation.",
+        "D": "Voltage insulation is provided by the cable's dielectric insulation, not by the shield."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-004",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.13",
-  "tcTopicTitle": "Soldering and desoldering techniques",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.13",
-    "title": "Soldering and desoldering techniques"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does a properly made solder joint look like?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Dull, rough and grainy, with the solder sitting on the surface."
-   },
-   {
-    "id": "B",
-    "text": "Covered with burnt flux and discoloured insulation."
-   },
-   {
-    "id": "D",
-    "text": "Built up into a large ball of solder around the wire."
-   },
-   {
-    "id": "C",
-    "text": "Smooth, bright and shiny, with the solder flowed evenly over the joint."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.13",
-    "locator": "TP 14038E SPE 1.13",
-    "note": ""
-   },
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "explanation": {
-   "correct": "A good joint is wetted: the solder flows into the joint and solidifies bright and smooth. A dull, grainy joint is a \"cold\" joint and is unreliable.",
-   "whyOthersAreWrong": {
-    "A": "That describes a cold solder joint, a defect that must be reworked.",
-    "B": "Burnt flux and damaged insulation indicate overheating during soldering.",
-    "D": "Excess solder hides the joint and can bridge to adjacent conductors; more is not better."
-   }
+  {
+    "id": "AV-SP-02-004",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.13",
+    "tcTopicTitle": "Soldering and desoldering techniques",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.13",
+        "title": "Soldering and desoldering techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a properly made solder joint look like?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dull, rough and grainy, with the solder sitting on the surface."
+      },
+      {
+        "id": "B",
+        "text": "Covered with burnt flux and discoloured insulation."
+      },
+      {
+        "id": "D",
+        "text": "Built up into a large ball of solder around the wire."
+      },
+      {
+        "id": "C",
+        "text": "Smooth, bright and shiny, with the solder flowed evenly over the joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.13",
+        "locator": "TP 14038E SPE 1.13",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "1.13",
+        "locator": "Ch. 4 – Electric Wire and Wiring Practices · Connecting Devices – soldering conditions",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A good joint is wetted: the solder flows into the joint and solidifies bright and smooth. A dull, grainy joint is a \"cold\" joint and is unreliable.",
+      "whyOthersAreWrong": {
+        "A": "That describes a cold solder joint, a defect that must be reworked.",
+        "B": "Burnt flux and damaged insulation indicate overheating during soldering.",
+        "D": "Excess solder hides the joint and can bridge to adjacent conductors; more is not better."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-005",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.13",
-  "tcTopicTitle": "Soldering and desoldering techniques",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.13",
-    "title": "Soldering and desoldering techniques"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "When desoldering components from an avionics printed circuit board, why must heat be controlled and ESD precautions observed?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Heat control is needed only to protect the technician's fingers."
-   },
-   {
-    "id": "A",
-    "text": "Excessive heat can lift the printed tracks and damage the board and components, and static discharge can destroy the semiconductor devices."
-   },
-   {
-    "id": "C",
-    "text": "ESD precautions are required only when the board is installed in the aircraft."
-   },
-   {
-    "id": "D",
-    "text": "The board must be kept hot so the solder does not melt."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.13",
-    "locator": "TP 14038E SPE 1.13",
-    "note": ""
-   },
-   {
-    "doc": "FAA-H-8083-30B",
-    "area": "Standard Practices",
-    "topic": "1.13",
-    "locator": "FAA-H-8083-30B, Chapter 12 — ESD Considerations + component-handling precautions",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Circuit boards are delicate: too much heat destroys pads and laminate, and the MOS devices fitted to them are exactly the parts most sensitive to static discharge.",
-   "whyOthersAreWrong": {
-    "B": "Protecting the technician is good practice, but the stated reasons concern damage to the board and its devices.",
-    "C": "ESD risk exists at the bench as much as in the aircraft; handling rules apply in both places.",
-    "D": "Desoldering requires melting the solder; uncontrolled heat is the problem, not the solution."
-   }
+  {
+    "id": "AV-SP-02-005",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.13",
+    "tcTopicTitle": "Soldering and desoldering techniques",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.13",
+        "title": "Soldering and desoldering techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When desoldering components from an avionics printed circuit board, why must heat be controlled and ESD precautions observed?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Heat control is needed only to protect the technician's fingers."
+      },
+      {
+        "id": "A",
+        "text": "Excessive heat can lift the printed tracks and damage the board and components, and static discharge can destroy the semiconductor devices."
+      },
+      {
+        "id": "C",
+        "text": "ESD precautions are required only when the board is installed in the aircraft."
+      },
+      {
+        "id": "D",
+        "text": "The board must be kept hot so the solder does not melt."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.13",
+        "locator": "TP 14038E SPE 1.13",
+        "note": ""
+      },
+      {
+        "doc": "FAA-H-8083-30B",
+        "area": "Standard Practices",
+        "topic": "1.13",
+        "locator": "FAA-H-8083-30B, Chapter 12 — ESD Considerations + component-handling precautions",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Circuit boards are delicate: too much heat destroys pads and laminate, and the MOS devices fitted to them are exactly the parts most sensitive to static discharge.",
+      "whyOthersAreWrong": {
+        "B": "Protecting the technician is good practice, but the stated reasons concern damage to the board and its devices.",
+        "C": "ESD risk exists at the bench as much as in the aircraft; handling rules apply in both places.",
+        "D": "Desoldering requires melting the solder; uncontrolled heat is the problem, not the solution."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07",
+      "D-TC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V07",
-   "D-TC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-006",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.19",
-  "tcTopicTitle": "Safety wiring (lock wiring) procedures",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.19",
-    "title": "Safety wiring (lock wiring) procedures"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How must safety wire be installed on a threaded fastener?",
-  "options": [
-   {
-    "id": "A",
-    "text": "So that the wire pulls the fastener in the loosening direction for easy removal."
-   },
-   {
-    "id": "B",
-    "text": "So that the wire is slack and does not touch the fastener."
-   },
-   {
-    "id": "D",
-    "text": "So that the wire pulls the fastener in the tightening direction, resisting any loosening movement."
-   },
-   {
-    "id": "C",
-    "text": "In any direction, as long as the wire is twisted tightly."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.19",
-    "locator": "TP 14038E SPE 1.19",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.19",
-    "locator": "AC 43.13-1B, Chapter 7 – Aircraft Hardware, Control Cables, and Turnbuckles",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Safety wire is a locking device: it must be routed and tensioned so that if the fastener tries to loosen, the wire pulls it back toward tight.",
-   "whyOthersAreWrong": {
-    "A": "Pulling toward loosening would assist the failure the wire is meant to prevent.",
-    "B": "Slack wire cannot restrain the fastener and indicates an incorrect installation.",
-    "C": "Direction matters as much as the twist; a tight wire pulling the wrong way is a failed installation."
-   }
+  {
+    "id": "AV-SP-02-006",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.19",
+    "tcTopicTitle": "Safety wiring (lock wiring) procedures",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.19",
+        "title": "Safety wiring (lock wiring) procedures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How must safety wire be installed on a threaded fastener?",
+    "options": [
+      {
+        "id": "A",
+        "text": "So that the wire pulls the fastener in the loosening direction for easy removal."
+      },
+      {
+        "id": "B",
+        "text": "So that the wire is slack and does not touch the fastener."
+      },
+      {
+        "id": "D",
+        "text": "So that the wire pulls the fastener in the tightening direction, resisting any loosening movement."
+      },
+      {
+        "id": "C",
+        "text": "In any direction, as long as the wire is twisted tightly."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.19",
+        "locator": "TP 14038E SPE 1.19",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.19",
+        "locator": "AC 43.13-1B, Chapter 7 – Aircraft Hardware, Control Cables, and Turnbuckles",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Safety wire is a locking device: it must be routed and tensioned so that if the fastener tries to loosen, the wire pulls it back toward tight.",
+      "whyOthersAreWrong": {
+        "A": "Pulling toward loosening would assist the failure the wire is meant to prevent.",
+        "B": "Slack wire cannot restrain the fastener and indicates an incorrect installation.",
+        "C": "Direction matters as much as the twist; a tight wire pulling the wrong way is a failed installation."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C04"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C04"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-007",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.11",
-  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.11",
-    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why are crimped terminals generally preferred over soldered terminals in areas subject to vibration?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Crimped terminals can carry more current than the wire itself without heating up or loosening."
-   },
-   {
-    "id": "B",
-    "text": "Soldered terminals are not permitted anywhere on an aircraft, including inside avionics boxes."
-   },
-   {
-    "id": "C",
-    "text": "Solder wicks up the conductor strands and creates a stiff section that can fatigue and break under vibration; a correct crimp stays flexible at the wire."
-   },
-   {
-    "id": "D",
-    "text": "Crimping melts the terminal onto the wire for a stronger joint."
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.11",
-    "locator": "TP 14038E SPE 1.11",
-    "note": ""
-   },
-   {
-    "locator": "Reference pending — a solid source for this item is being verified."
-   }
-  ],
-  "explanation": {
-   "correct": "Where solder flows into stranded wire it forms a rigid length that concentrates vibration stress at its end; crimped connections avoid this and are the standard for aircraft power wiring.",
-   "whyOthersAreWrong": {
-    "A": "A terminal never increases the wire's own current capacity.",
-    "B": "Solder is permitted in defined applications (for example inside equipment); the preference for crimping is about vibration areas.",
-    "D": "Crimping is a mechanical compression process; nothing is melted."
-   }
+  {
+    "id": "AV-SP-02-007",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.11",
+    "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.11",
+        "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are crimped terminals generally preferred over soldered terminals in areas subject to vibration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crimped terminals can carry more current than the wire itself without heating up or loosening."
+      },
+      {
+        "id": "B",
+        "text": "Soldered terminals are not permitted anywhere on an aircraft, including inside avionics boxes."
+      },
+      {
+        "id": "C",
+        "text": "Solder wicks up the conductor strands and creates a stiff section that can fatigue and break under vibration; a correct crimp stays flexible at the wire."
+      },
+      {
+        "id": "D",
+        "text": "Crimping melts the terminal onto the wire for a stronger joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.11",
+        "locator": "TP 14038E SPE 1.11",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "1.11",
+        "locator": "Ch. 4 – Electric Wire and Wiring Practices · Connecting Devices – soldered vs crimp-type terminals",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Where solder flows into stranded wire it forms a rigid length that concentrates vibration stress at its end; crimped connections avoid this and are the standard for aircraft power wiring.",
+      "whyOthersAreWrong": {
+        "A": "A terminal never increases the wire's own current capacity.",
+        "B": "Solder is permitted in defined applications (for example inside equipment); the preference for crimping is about vibration areas.",
+        "D": "Crimping is a mechanical compression process; nothing is melted."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-008",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.11",
-  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.11",
-    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the purpose of a drip loop in a wire run entering a connector or a piece of equipment from above?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To give the wire extra length for future repairs."
-   },
-   {
-    "id": "B",
-    "text": "To make moisture run down and drip off the loop instead of following the wire into the connector or equipment."
-   },
-   {
-    "id": "C",
-    "text": "To increase the flexibility of the bundle in flight."
-   },
-   {
-    "id": "D",
-    "text": "To mark the lowest point of the wire run for inspection."
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.11",
-    "locator": "TP 14038E SPE 1.11",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.11",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "A drip loop is a low point formed in the run before the termination: water travelling along the wire drips off at the loop instead of entering the equipment.",
-   "whyOthersAreWrong": {
-    "A": "Extra length for repair is provided by service loops/slack, a different practice.",
-    "C": "The loop's purpose is moisture control, not flexibility.",
-    "D": "The loop is functional, not an inspection marker."
-   }
+  {
+    "id": "AV-SP-02-008",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.11",
+    "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.11",
+        "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a drip loop in a wire run entering a connector or a piece of equipment from above?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To give the wire extra length for future repairs."
+      },
+      {
+        "id": "B",
+        "text": "To make moisture run down and drip off the loop instead of following the wire into the connector or equipment."
+      },
+      {
+        "id": "C",
+        "text": "To increase the flexibility of the bundle in flight."
+      },
+      {
+        "id": "D",
+        "text": "To mark the lowest point of the wire run for inspection."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.11",
+        "locator": "TP 14038E SPE 1.11",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.11",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A drip loop is a low point formed in the run before the termination: water travelling along the wire drips off at the loop instead of entering the equipment.",
+      "whyOthersAreWrong": {
+        "A": "Extra length for repair is provided by service loops/slack, a different practice.",
+        "C": "The loop's purpose is moisture control, not flexibility.",
+        "D": "The loop is functional, not an inspection marker."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-009",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.11",
-  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.11",
-    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Power supply wires that must be routed in the vicinity of a magnetic compass should be twisted together. Why?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Twisting makes the wires stronger so they cannot chafe."
-   },
-   {
-    "id": "B",
-    "text": "Twisting increases the resistance of the wires and reduces the current."
-   },
-   {
-    "id": "C",
-    "text": "Twisting is done only to make the pair easier to identify."
-   },
-   {
-    "id": "D",
-    "text": "The magnetic fields produced by the outgoing and return currents cancel each other, preventing compass deviation."
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.11",
-    "locator": "TP 14038E SPE 1.11",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.11",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   },
-   {
-    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
-    "area": "Standard Practices",
-    "topic": "1.11",
-    "locator": "Card id 48",
-    "note": "Converted and rewritten from the user's own flashcards; not copied."
-   }
-  ],
-  "explanation": {
-   "correct": "A compass is disturbed by the magnetic field around a current-carrying wire. Running the supply and return together, twisted, makes their opposing fields cancel, which is the standard practice near compasses.",
-   "whyOthersAreWrong": {
-    "A": "Mechanical strength is not the reason; untwisted wires in a bundle are equally protected by clamping.",
-    "B": "Twisting does not meaningfully change resistance or current.",
-    "C": "Identification is by wire marking, not by twisting."
-   }
+  {
+    "id": "AV-SP-02-009",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.11",
+    "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.11",
+        "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Power supply wires that must be routed in the vicinity of a magnetic compass should be twisted together. Why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Twisting makes the wires stronger so they cannot chafe."
+      },
+      {
+        "id": "B",
+        "text": "Twisting increases the resistance of the wires and reduces the current."
+      },
+      {
+        "id": "C",
+        "text": "Twisting is done only to make the pair easier to identify."
+      },
+      {
+        "id": "D",
+        "text": "The magnetic fields produced by the outgoing and return currents cancel each other, preventing compass deviation."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.11",
+        "locator": "TP 14038E SPE 1.11",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.11",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      },
+      {
+        "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+        "area": "Standard Practices",
+        "topic": "1.11",
+        "locator": "Card id 48",
+        "note": "Converted and rewritten from the user's own flashcards; not copied."
+      }
+    ],
+    "explanation": {
+      "correct": "A compass is disturbed by the magnetic field around a current-carrying wire. Running the supply and return together, twisted, makes their opposing fields cancel, which is the standard practice near compasses.",
+      "whyOthersAreWrong": {
+        "A": "Mechanical strength is not the reason; untwisted wires in a bundle are equally protected by clamping.",
+        "B": "Twisting does not meaningfully change resistance or current.",
+        "C": "Identification is by wire marking, not by twisting."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "AV-SP-02-010",
-  "ratingCode": "E",
-  "examCode": "SPE",
-  "tcSectionCode": "1.0",
-  "tcSectionTitle": "Standard Practices",
-  "tcTopicCode": "1.12",
-  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
-  "topicPath": [
-   {
-    "code": "1.0",
-    "title": "Standard Practices"
-   },
-   {
-    "code": "1.12",
-    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A radio installation suffers from interference noise that rises and falls with engine RPM. The radio and antenna are serviceable. What should be checked first?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The bonding and grounding of the equipment and antenna, and the integrity of cable shielding in the installation."
-   },
-   {
-    "id": "B",
-    "text": "The squelch setting of the radio, which should be turned fully up."
-   },
-   {
-    "id": "C",
-    "text": "The colour of the antenna, which affects its radiation pattern."
-   },
-   {
-    "id": "D",
-    "text": "The length of the microphone cord."
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "TP 14038E",
-    "area": "Avionics",
-    "topic": "1.12",
-    "locator": "TP 14038E SPE 1.12",
-    "note": ""
-   },
-   {
-    "doc": "AC 43.13-1B",
-    "area": "Standard Practices",
-    "topic": "1.12",
-    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "RPM-related noise is electrical interference entering through poor grounds: broken bonding jumpers, a poorly grounded antenna ground plane or damaged shields are the classic causes after the units themselves check out.",
-   "whyOthersAreWrong": {
-    "B": "Squelch only gates the audio; it does not remove interference entering the installation and would also block weak wanted signals.",
-    "C": "Antenna colour has no electrical effect on interference.",
-    "D": "Microphone cord length does not cause RPM-tracking interference."
-   }
-  },
-  "difficulty": 3,
-  "sheetIds": [
-   "V02",
-   "V07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "AV-SP-02-010",
+    "ratingCode": "E",
+    "examCode": "SPE",
+    "tcSectionCode": "1.0",
+    "tcSectionTitle": "Standard Practices",
+    "tcTopicCode": "1.12",
+    "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+    "topicPath": [
+      {
+        "code": "1.0",
+        "title": "Standard Practices"
+      },
+      {
+        "code": "1.12",
+        "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A radio installation suffers from interference noise that rises and falls with engine RPM. The radio and antenna are serviceable. What should be checked first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The bonding and grounding of the equipment and antenna, and the integrity of cable shielding in the installation."
+      },
+      {
+        "id": "B",
+        "text": "The squelch setting of the radio, which should be turned fully up."
+      },
+      {
+        "id": "C",
+        "text": "The colour of the antenna, which affects its radiation pattern."
+      },
+      {
+        "id": "D",
+        "text": "The length of the microphone cord."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "1.12",
+        "locator": "TP 14038E SPE 1.12",
+        "note": ""
+      },
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Standard Practices",
+        "topic": "1.12",
+        "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "RPM-related noise is electrical interference entering through poor grounds: broken bonding jumpers, a poorly grounded antenna ground plane or damaged shields are the classic causes after the units themselves check out.",
+      "whyOthersAreWrong": {
+        "B": "Squelch only gates the audio; it does not remove interference entering the installation and would also block weak wanted signals.",
+        "C": "Antenna colour has no electrical effect on interference.",
+        "D": "Microphone cord length does not cause RPM-tracking interference."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "V02",
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]
