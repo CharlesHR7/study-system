@@ -38,7 +38,7 @@ import {
   type Family,
   type FamilyId,
 } from '@/lib/families';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, isFoundingFreeCourse } from '@/lib/fam/courses';
 import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -686,7 +686,8 @@ function FamPanel() {
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
         {FAM_COURSES.map((course) => {
-          const rp = getProduct(course.product)?.product;
+          const foundingFree = isFoundingFreeCourse(course);
+          const rp = foundingFree ? null : getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
           return (
             <GlassCard key={course.slug}>
@@ -706,19 +707,32 @@ function FamPanel() {
                   {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
                   {course.questionCount} {t('fmQuestions')}
                 </div>
-                <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                  <span className="font-mono text-3xl font-bold text-[#0d213f]">
-                    {course.foundingPrice}
-                  </span>
-                  <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
-                </div>
-                <div className="text-sm text-[#64748b]">
-                  {t('fmOneTime')} · {t('fmSixMonths')}
-                </div>
-                {/* A implementação ÚNICA de compra do FAM (FamGate):
-                    nunca duplicar — o botão carrega o curso exato pro
-                    checkout do Stripe e degrada sem quebrar. */}
-                <FamBuyButton course={course} />
+                {foundingFree ? (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+                        {t('fmFoundingFreeChip')}
+                      </span>
+                    </div>
+                    <div className="text-sm text-[#64748b]">{t('fmFoundingFreeNote')}</div>
+                  </>
+                ) : (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-mono text-3xl font-bold text-[#0d213f]">
+                        {course.foundingPrice}
+                      </span>
+                      <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
+                    </div>
+                    <div className="text-sm text-[#64748b]">
+                      {t('fmOneTime')} · {t('fmSixMonths')}
+                    </div>
+                    {/* A implementação ÚNICA de compra do FAM (FamGate):
+                        nunca duplicar — o botão carrega o curso exato pro
+                        checkout do Stripe e degrada sem quebrar. */}
+                    <FamBuyButton course={course} />
+                  </>
+                )}
               </div>
             </GlassCard>
           );

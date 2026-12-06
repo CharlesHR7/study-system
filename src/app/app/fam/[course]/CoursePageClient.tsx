@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { getFamCourse } from '@/lib/fam/courses';
+import { getFamCourse, isFoundingFreeCourse } from '@/lib/fam/courses';
 import { useFamCourseComplete } from '@/lib/fam/completion';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
@@ -65,6 +65,10 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-[#15803d]">
                   <Unlock className="h-3 w-3" /> {t('fmFullUnlocked')}
                 </span>
+              ) : isFoundingFreeCourse(course) ? (
+                <span className="inline-flex items-center gap-1 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-[#15803d]">
+                  <Sparkles className="h-3 w-3" /> {t('fmFoundingFreeChip')}
+                </span>
               ) : (
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-[#92400e]">
                   <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
@@ -75,15 +79,22 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             ) : null}
           </div>
 
-          {ready && !premium ? (
+          {ready && !premium && !isFoundingFreeCourse(course) ? (
             <p className="text-xs font-medium text-[#b45309]">
               {t('foundingEndsNote')}
             </p>
           ) : null}
 
+          {ready && !premium && isFoundingFreeCourse(course) ? (
+            <p className="text-xs font-medium text-[#15803d]">
+              {t('fmFoundingFreeNote')}
+            </p>
+          ) : null}
+
           {/* Único CTA de compra da página (não-owners): o mesmo
-              FamBuyButton do LockedCard — uma implementação só. */}
-          {ready && !premium ? (
+              FamBuyButton do LockedCard — uma implementação só.
+              Cursos founding-free (Alternative F) não têm compra: sem botão. */}
+          {ready && !premium && !isFoundingFreeCourse(course) ? (
             <div className="pt-1">
               <FamBuyButton course={course} />
             </div>

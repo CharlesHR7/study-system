@@ -15,6 +15,7 @@ import a320Meta from '../../../data/fam/a320/metadata.json';
 import a330Meta from '../../../data/fam/a330/metadata.json';
 import b727Meta from '../../../data/fam/b727/metadata.json';
 import a350Meta from '../../../data/fam/a350/metadata.json';
+import hf1Meta from '../../../data/fam/hf1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -45,6 +46,13 @@ export type FamCourse = {
   questionCount: number;
   /** Modules open to any logged-in account (public sample). */
   freeModules: number[];
+  /**
+   * Access model override from metadata ("founding-free" for Human
+   * Factors One under Alternative F, owner decision 6 Dec 2026): the
+   * course is free for registered accounts during the founding period
+   * and is not purchasable. Absent for the regular paid courses.
+   */
+  accessModel?: string;
   modules: FamModuleMeta[];
 };
 
@@ -62,6 +70,7 @@ function toCourse(slug: string, meta: any): FamCourse {
     lessonCount: meta.lessonCount as number,
     questionCount: meta.questionCount as number,
     freeModules: (meta.freeModules ?? [0, 1]) as number[],
+    accessModel: (meta.accessModel as string | undefined) ?? undefined,
     modules: meta.modules as FamModuleMeta[],
   };
 }
@@ -73,6 +82,12 @@ export const FAM_COURSES: FamCourse[] = [
   toCourse('a330', a330Meta),
   toCourse('b727', b727Meta),
   toCourse('a350', a350Meta),
+  // Human Factors One — full production (6 Dec 2026, owner approval).
+  // Alternative F access model: free for registered accounts during the
+  // founding period (until 31 May 2027; joined accounts keep access).
+  // NOT purchasable — no Stripe price mapping exists for 'fam-hf1'.
+  // See src/lib/fam/foundingAccess.ts.
+  toCourse('hf1', hf1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {
@@ -93,4 +108,9 @@ export function parseFamModuleParam(course: FamCourse, raw: string): number | nu
 
 export function isFamModuleFree(course: FamCourse, num: number): boolean {
   return course.freeModules.includes(num);
+}
+
+/** True when the course runs on the founding-free access model (Alternative F). */
+export function isFoundingFreeCourse(course: FamCourse): boolean {
+  return course.accessModel === 'founding-free';
 }

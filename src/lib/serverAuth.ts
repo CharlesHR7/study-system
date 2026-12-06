@@ -25,7 +25,8 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { effectiveEntitlement } from '@/lib/planEntitlements';
-import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isFamModuleFree, isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
+import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
 
 export type SessionUser = { id: string; email: string };
 
@@ -160,6 +161,29 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     }
     if (withLogbook) {
       licenseEntitlements[GRANT_LOGBOOK_KEY] = { plan: 'premium', logbook: true };
+    }
+  }
+
+  // Alternative F (decisão do dono, 6/dez/2026): cursos "founding-free"
+  // (Human Factors One) são gratuitos para contas registradas durante o
+  // período de fundação (até 31/mai/2027; quem entrou, mantém o acesso).
+  // Upgrade apenas — nunca rebaixa um premium real. Ver
+  // src/lib/fam/foundingAccess.ts.
+  let foundingApplies = false;
+  for (const course of FAM_COURSES) {
+    if (isFoundingFreeCourse(course)) {
+      const row = await prisma.user.findUnique({
+        where: { id: user.id },
+        select: { createdAt: true },
+      });
+      foundingApplies = hasFoundingAccess(row?.createdAt);
+      if (foundingApplies && licenseEntitlements[course.product]?.plan !== 'premium') {
+        licenseEntitlements[course.product] = {
+          plan: 'premium',
+          logbook: licenseEntitlements[course.product]?.logbook ?? false,
+        };
+      }
+      break;
     }
   }
 
