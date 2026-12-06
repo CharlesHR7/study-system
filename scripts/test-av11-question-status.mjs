@@ -34,11 +34,14 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
-// Corpus counts (audited state, 2026-12-06): 6,711 draft + 15 approved.
+// Corpus counts (audited state, 2026-12-06): 6,921 draft + 15 approved.
 // (2026-12-03: 6,399 draft; +94 on 2026-12-06 — Eismin Study Guide package, bank E;
 //  +191 later on 2026-12-06 — Eismin Study Guide package batch 2, bank E;
 //  +27 later on 2026-12-06 — Human Factors One pilot pair, FAM course questions
-//  on the preview branch hf-one-pilot-preview, NOT in production.)
+//  on the preview branch hf-one-pilot-preview, NOT in production;
+//  +210 on 2026-12-06 — Human Factors One FULL production (owner approval):
+//  90 course questions (Modules 1, 2, 4–7) + 120 bank items
+//  (ANAC BAS.15 +15, FAA AMG.I.L +45, TC M/E/S +20 each).)
 let draft = 0, approved = 0, other = 0;
 function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -58,7 +61,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 6711, `draft count is 6,711 (got ${draft})`);
+check(draft === 6921, `draft count is 6,921 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

@@ -1,0 +1,33 @@
+// src/lib/fam/foundingAccess.ts
+//
+// Alternative F — founding-period free access (owner decision, 6 Dec 2026).
+//
+// Human Factors One (fam-hf1) is FREE for registered accounts during the
+// founding period, which runs until 31 May 2027. Access is by registration
+// only: there is no Stripe product and no purchase path for this course.
+// Accounts created before the founding cutoff keep full access after the
+// period ends ("accounts that joined keep their access"); accounts created
+// on or after the cutoff do not receive it through this rule.
+//
+// Anonymous visitors keep the course's freeModules (0 and 1) — those are
+// gated by the usual free-module rule, not by this file.
+
+/** Founding period ends 31 May 2027; the cutoff is the start of 1 Jun 2027 (UTC). */
+export const FOUNDING_ACCESS_CUTOFF = new Date('2027-06-01T00:00:00.000Z');
+
+/** Products governed by the founding-free access model. */
+export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set(['fam-hf1']);
+
+/**
+ * True when the account qualifies for founding-period free access:
+ * a registered account created before the founding cutoff.
+ */
+export function hasFoundingAccess(accountCreatedAt: Date | null | undefined): boolean {
+  if (!accountCreatedAt) return false;
+  return accountCreatedAt.getTime() < FOUNDING_ACCESS_CUTOFF.getTime();
+}
+
+/** True when the product is a founding-free course (access by registration). */
+export function isFoundingFreeProduct(product: string): boolean {
+  return FOUNDING_FREE_PRODUCTS.has(product);
+}

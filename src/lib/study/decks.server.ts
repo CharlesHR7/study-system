@@ -121,7 +121,8 @@ async function loadFileMap(dir: string, files: string[]): Promise<Record<string,
 async function buildMStandardPractices(): Promise<DeckPayload> {
   const dir = 'm/standard_practices';
   const m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
-  const files = Array.from({ length: 10 }, (_, i) => `${i + 1}.json`);
+  // 11 files since 6 Dec 2026: file 11.json is the Human Factors set (st11).
+  const files = Array.from({ length: 11 }, (_, i) => `${i + 1}.json`);
   const fileMap = await loadFileMap(dir, files);
   const sub = m.submodules?.[0];
 
@@ -229,6 +230,7 @@ async function buildEStandardPractices(): Promise<DeckPayload> {
     ['sp21', '1.0 – Standard Practices', 'Standard Practices', 'Aircraft electrical wiring — supports, routing and installation practices.', '21.json'],
     ['sp22', '3.0 – Aircraft Hardware', 'Hardware', 'Connectors and wiring hardware for avionics installations.', '22.json'],
     ['sp23', '23.0 – Electricity and Electronics', 'Electricity/Electronics', 'Basic electricity, batteries, semiconductors and logic for avionics.', '23.json'],
+    ['sp24', 'HF – Human Factors in Maintenance', 'Human Factors', 'Human factors in maintenance: error, the models and the Dirty Dozen (FAA-H-8083-30B Ch. 14; TC anchor AWM 566 App. C).', '24.json'],
   ];
 
   const sections: DeckSection[] = [];

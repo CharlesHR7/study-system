@@ -10,7 +10,8 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, isFoundingFreeCourse } from '@/lib/fam/courses';
+import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
 
 function norm(s: string) {
   return String(s ?? '').trim().toLowerCase().replace(/_/g, '-');
@@ -167,7 +168,7 @@ export async function GET() {
   // depender de linhas legadas no banco.
   const me = await prisma.user.findUnique({
     where: { id: userId },
-    select: { email: true },
+    select: { email: true, createdAt: true },
   });
   let reviewer: { active: boolean; expiresAt?: string } = { active: false };
   let hasOverride = await isSiteAdmin(me?.email);
@@ -258,6 +259,14 @@ export async function GET() {
       licenseEntitlements[course.product]?.plan === 'premium' || hasOverride
         ? 'premium'
         : 'basic';
+  }
+  // Alternative F (decisão do dono, 6/dez/2026): cursos "founding-free"
+  // (Human Factors One) = premium para contas criadas antes do corte de
+  // fundação (1/jun/2027 UTC) — espelho de serverAuth.getUserAccess.
+  if (hasFoundingAccess(me?.createdAt)) {
+    for (const course of FAM_COURSES) {
+      if (isFoundingFreeCourse(course)) products[course.product] = 'premium';
+    }
   }
 
   // Pacotes com compra ATIVA no histórico (WS2): é a fonte que distingue

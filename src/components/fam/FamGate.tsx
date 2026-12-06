@@ -10,7 +10,7 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
+import { isFamModuleFree, isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -132,24 +132,37 @@ function LockedCard({
             {t('fmGateBodyB')}
           </p>
 
-          <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
-            <div className="text-sm text-[#0d213f]">
-              <strong>{course.foundingPrice}</strong> {t('fmFoundingPrice')} ·{' '}
-              <s className="text-[#94a3b8]">{course.price}</s>{' '}
-              <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
-                {t('prSaveSmall')}
-              </span>{' '}
-              · {t('fmOneTime')} · {t('fmSixMonths')}
+          {isFoundingFreeCourse(course) ? (
+            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
+              <div className="text-sm font-semibold text-[#0d213f]">
+                {t('fmFoundingFreeChip')}
+              </div>
+              <div className="text-xs text-[#64748b]">{t('fmFoundingFreeNote')}</div>
+              <div className="text-xs text-[#64748b]">
+                {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
+                {t('fmLessons')} · {course.questionCount} {t('fmQuestions')}
+              </div>
             </div>
-            <div className="text-xs text-[#64748b]">
-              {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
-              {t('fmLessons')} · {course.questionCount} {t('fmQuestions')} ·{' '}
-              {t('fmYoursToKeep')}
+          ) : (
+            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
+              <div className="text-sm text-[#0d213f]">
+                <strong>{course.foundingPrice}</strong> {t('fmFoundingPrice')} ·{' '}
+                <s className="text-[#94a3b8]">{course.price}</s>{' '}
+                <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+                  {t('prSaveSmall')}
+                </span>{' '}
+                · {t('fmOneTime')} · {t('fmSixMonths')}
+              </div>
+              <div className="text-xs text-[#64748b]">
+                {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
+                {t('fmLessons')} · {course.questionCount} {t('fmQuestions')} ·{' '}
+                {t('fmYoursToKeep')}
+              </div>
+              <div className="text-xs font-medium text-[#b45309]">
+                {t('foundingEndsNote')}
+              </div>
             </div>
-            <div className="text-xs font-medium text-[#b45309]">
-              {t('foundingEndsNote')}
-            </div>
-          </div>
+          )}
 
           {/* Familiarization ≠ certification — must be unmistakable at the point of sale */}
           <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
@@ -157,7 +170,7 @@ function LockedCard({
           </div>
 
           <div className="flex flex-col gap-2 sm:flex-row">
-            <FamBuyButton course={course} />
+            {isFoundingFreeCourse(course) ? null : <FamBuyButton course={course} />}
 
             <Button
               asChild
