@@ -14,7 +14,7 @@ import { getSessionUser } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-const LAST_UPDATED = '2026-12-04';
+const LAST_UPDATED = '2026-12-05';
 
 export default async function TermsPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
@@ -124,6 +124,27 @@ export default async function TermsPage() {
               </p>
               <p>
                 <T k="tmS4P4" />
+              </p>
+            </section>
+
+            <section className="space-y-2">
+              <h2 className="text-base font-semibold text-[#0d213f]">
+                <T k="tmRoomsH" />
+              </h2>
+              <p>
+                <T k="tmRoomsP1" />
+              </p>
+              <p>
+                <T k="tmRoomsP2" />
+              </p>
+              <p>
+                <T k="tmRoomsP3" />
+              </p>
+              <p>
+                <T k="tmRoomsP4" />
+              </p>
+              <p>
+                <T k="tmRoomsP5" />
               </p>
             </section>
 

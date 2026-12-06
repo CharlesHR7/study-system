@@ -15,6 +15,7 @@ import {
   MessagesSquare,
   Users,
   Newspaper,
+  DoorOpen,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -289,6 +290,34 @@ export default async function InstructionsPage() {
               </Bullet>
               <Bullet>
                 <T k="insHub3" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* SALAS DA COMUNIDADE — Etapa B (5/dez/2026): bloco novo
+            aprovado pelo proprietário (docs/etapa-b/instructions-hub-block.md,
+            parte A), junto à secção do Hub One. */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <DoorOpen className="h-5 w-5" />
+              <T k="insRoomsT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insRoomsD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insRooms1" />
+              </Bullet>
+              <Bullet>
+                <T k="insRooms2" />
+              </Bullet>
+              <Bullet>
+                <T k="insRooms3" />
               </Bullet>
             </ul>
           </CardContent>
