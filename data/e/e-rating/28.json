@@ -5122,5 +5122,999 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-280-051",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What term is used to describe the condition where a synchro secondary winding produces zero voltage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The neutral position"
+      },
+      {
+        "id": "B",
+        "text": "The aligned position"
+      },
+      {
+        "id": "C",
+        "text": "The target position"
+      },
+      {
+        "id": "D",
+        "text": "The null position"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Synchro null position",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "When the synchro rotor aligns so the secondary winding couples zero voltage, the system is at its null position — the reference used for alignment.",
+      "whyOthersAreWrong": {
+        "A": "Neutral position is not the synchro term for zero secondary output.",
+        "B": "Aligned position is a general description, not the defined term.",
+        "C": "Target position is not used for the zero-voltage synchro condition."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-052",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of electromechanical instrument incorporates command bars as part of its display?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The horizontal situation indicator"
+      },
+      {
+        "id": "B",
+        "text": "The air data display"
+      },
+      {
+        "id": "C",
+        "text": "The symbol generator"
+      },
+      {
+        "id": "D",
+        "text": "The attitude director indicator"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Attitude director indicator",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The attitude director indicator combines the attitude display with flight director command bars that show the pilot the steering inputs to follow.",
+      "whyOthersAreWrong": {
+        "A": "The HSI displays heading and navigation deviation, without attitude command bars.",
+        "B": "An air data display presents pressure-derived values, not command bars.",
+        "C": "The symbol generator drives electronic displays; it is not an electromechanical instrument."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-053",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What system is found on many modern transport-category aircraft to replace most of the electromechanical instruments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An electronic flight instrument system"
+      },
+      {
+        "id": "B",
+        "text": "A computerized flight management system"
+      },
+      {
+        "id": "C",
+        "text": "An analog flight director system"
+      },
+      {
+        "id": "D",
+        "text": "A digital flight director system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Electronic flight instrument system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "EFIS replaces most electromechanical instruments with electronic displays driven by symbol generators, presenting attitude, navigation and system data.",
+      "whyOthersAreWrong": {
+        "B": "The flight management system computes routes and performance; it does not replace the instrument displays.",
+        "C": "An analog flight director only adds steering commands to an attitude indicator.",
+        "D": "A digital flight director computes commands but is not the display system replacing the instruments."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-054",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A common AC tachometer uses what kind of stator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-phase"
+      },
+      {
+        "id": "B",
+        "text": "Two-phase"
+      },
+      {
+        "id": "C",
+        "text": "Three-phase"
+      },
+      {
+        "id": "D",
+        "text": "Four-phase"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · AC tachometer",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A common AC tachometer generator uses a three-phase stator winding, producing a frequency and voltage proportional to engine speed for the indicator.",
+      "whyOthersAreWrong": {
+        "A": "Single-phase stators are not the common AC tachometer arrangement.",
+        "B": "Two-phase windings are used in some synchros and servos, not this tachometer.",
+        "D": "Four-phase stators are not used in the common AC tachometer."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-055",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermocouple leads are often made of what materials?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constantan and iron"
+      },
+      {
+        "id": "B",
+        "text": "Iron and copper"
+      },
+      {
+        "id": "C",
+        "text": "Copper and zinc"
+      },
+      {
+        "id": "D",
+        "text": "Lead and zinc"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Thermocouple lead materials",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Iron-constantan is a common thermocouple pair; its dissimilar-metal junction produces a voltage proportional to temperature, and the leads must match the junction materials.",
+      "whyOthersAreWrong": {
+        "B": "Iron and copper is not the standard pair described for these leads.",
+        "C": "Copper and zinc form brass; they are not a thermocouple lead pair.",
+        "D": "Lead and zinc are not used as thermocouple lead materials."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-056",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following are two common fuel-quantity indicators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance and transducer types"
+      },
+      {
+        "id": "B",
+        "text": "Resistance and capacitance types"
+      },
+      {
+        "id": "C",
+        "text": "Capacitance and transducer types"
+      },
+      {
+        "id": "D",
+        "text": "Capacitance and inductance types"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Fuel-quantity indicators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Common fuel-quantity systems are the resistance type, using a float-driven variable resistor, and the capacitance type, using tank probes whose capacitance changes with fuel level.",
+      "whyOthersAreWrong": {
+        "A": "Transducer type is not one of the two common indicator types named.",
+        "C": "This pairing omits the resistance type and adds a non-standard category.",
+        "D": "Inductance probes are not a common fuel-quantity indicating type."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-057",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which electromechanical instrument typically includes the attitude indicator, the turn-and-slip indicator, pitch-and-bank steering bars, the glide slope indicator, and a variety of warning flags?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSI"
+      },
+      {
+        "id": "B",
+        "text": "Flight director"
+      },
+      {
+        "id": "C",
+        "text": "Air data indicator"
+      },
+      {
+        "id": "D",
+        "text": "ADI"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Attitude director indicator contents",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The attitude director indicator combines attitude, turn-and-slip, steering bars, glide slope deviation and warning flags in one electromechanical instrument.",
+      "whyOthersAreWrong": {
+        "A": "The HSI combines heading and navigation displays, not attitude and steering bars.",
+        "B": "The flight director is the command system; the combined instrument displaying it is the ADI.",
+        "C": "An air data indicator presents airspeed, altitude and related values only."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-058",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is used for the display on first-generation electronic flight instrument systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cathode-ray tube (CRT) displays"
+      },
+      {
+        "id": "B",
+        "text": "LED displays"
+      },
+      {
+        "id": "C",
+        "text": "Electromechanical displays"
+      },
+      {
+        "id": "D",
+        "text": "Touchscreen displays"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · First-generation EFIS displays",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "First-generation EFIS display units were cathode-ray tubes, later replaced by flat-panel LCD displays in subsequent generations.",
+      "whyOthersAreWrong": {
+        "B": "LED displays were not the first-generation EFIS display unit.",
+        "C": "Electromechanical displays are what EFIS replaced.",
+        "D": "Touchscreens arrived much later than the first EFIS generation."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-059",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following displays are typically found on a second-generation electronic instrument system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary flight display"
+      },
+      {
+        "id": "B",
+        "text": "Navigational display"
+      },
+      {
+        "id": "C",
+        "text": "Multifunction display"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Second-generation electronic instrument systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Second-generation electronic instrument systems combine the primary flight display, navigation display and multifunction display in one integrated installation.",
+      "whyOthersAreWrong": {
+        "A": "The primary flight display is only one of the displays fitted.",
+        "B": "The navigation display is only one of the displays fitted.",
+        "C": "The multifunction display is only one of the displays fitted."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-060",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which alert message of the EICAS requires immediate attention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Level A"
+      },
+      {
+        "id": "B",
+        "text": "Level B"
+      },
+      {
+        "id": "C",
+        "text": "Level C"
+      },
+      {
+        "id": "D",
+        "text": "Level D"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · EICAS alert levels",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "EICAS Level A messages are warnings requiring the crew's immediate attention and action; lower levels are cautions and advisories.",
+      "whyOthersAreWrong": {
+        "B": "Level B messages are cautions, below the immediate-attention warning level.",
+        "C": "Level C messages are advisories requiring awareness, not immediate action.",
+        "D": "Level D is not the EICAS level demanding immediate attention."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-061",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The integrated avionics units (IAUs) are the main processors for the Cirrus SR-20 integrated display system. Where are the IAUs located on the aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the main equipment bay"
+      },
+      {
+        "id": "B",
+        "text": "In the aft equipment rack"
+      },
+      {
+        "id": "C",
+        "text": "Under the pilot and copilot seats"
+      },
+      {
+        "id": "D",
+        "text": "Behind the flat panel displays"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Cirrus SR-20 integrated displays",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "On the Cirrus SR-20 the integrated avionics units sit directly behind the flat panel displays, acting as their main processors.",
+      "whyOthersAreWrong": {
+        "A": "The IAUs are not mounted in the main equipment bay.",
+        "B": "They are not installed in the aft equipment rack.",
+        "C": "They are not located under the crew seats."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-062",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On many modern aircraft, what two systems indicate airframe and power plant parameters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The EADI and EHSI"
+      },
+      {
+        "id": "B",
+        "text": "The ADI and HSI"
+      },
+      {
+        "id": "C",
+        "text": "The EICAS and MPU"
+      },
+      {
+        "id": "D",
+        "text": "The EICAS and ECAM"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · EICAS and ECAM",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "EICAS (Boeing practice) and ECAM (Airbus practice) are the centralized systems that indicate engine, airframe and power plant parameters and alert the crew.",
+      "whyOthersAreWrong": {
+        "A": "EADI and EHSI present flight and navigation data, not system parameters.",
+        "B": "ADI and HSI are flight instruments, not parameter-alerting systems.",
+        "C": "The MPU is not a parameter indicating and alerting system paired with EICAS."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-063",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following best describes a Class I electronic flight bag (EFB)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Portable electronic devices (PEDs) that must be stowed during takeoff and landing"
+      },
+      {
+        "id": "B",
+        "text": "Portable electronic devices (PEDs) that are designed to be mounted in the aircraft and used during flight"
+      },
+      {
+        "id": "C",
+        "text": "Displays permanently installed in the aircraft to help pilots with flight management tasks"
+      },
+      {
+        "id": "D",
+        "text": "All permanently installed devices with a trackball or keyboard"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Class I electronic flight bag",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A Class I EFB is a portable electronic device with no aircraft mounting or data connection, and it must be stowed during takeoff and landing.",
+      "whyOthersAreWrong": {
+        "B": "A PED designed to be mounted and used in flight describes a Class II EFB.",
+        "C": "Permanently installed displays describe a Class III EFB installation.",
+        "D": "Permanent installation with controls is not the Class I definition."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-280-064",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Instrument Systems",
+    "tcTopicCode": "28.0",
+    "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Instrument Systems"
+      },
+      {
+        "code": "28.0",
+        "title": "Flight instruments – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following systems include a combiner, projector unit, processor, and related controls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthetic vision"
+      },
+      {
+        "id": "B",
+        "text": "Heads-up display"
+      },
+      {
+        "id": "C",
+        "text": "Primary flight displays"
+      },
+      {
+        "id": "D",
+        "text": "Electronic flight bags"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "TP 14038E AV 28.0",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight instruments – Theory, construction and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Heads-up display",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A heads-up display projects flight symbology from a projector unit through a processor onto a transparent combiner in the pilot's forward field of view.",
+      "whyOthersAreWrong": {
+        "A": "Synthetic vision renders a terrain image on a panel display; it has no combiner.",
+        "C": "Primary flight displays are panel-mounted screens without a combiner or projector.",
+        "D": "Electronic flight bags are information devices without HUD projection components."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]

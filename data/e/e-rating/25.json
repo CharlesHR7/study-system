@@ -2471,5 +2471,76 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-252-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Autoflight Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Autoflight Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Flight Management Computer System – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many flight management computers are employed by the flight management system of a Boeing 757?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Flight Management Computer System – Theory, components and inspection",
+        "locator": "TP 14038E AV 25.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Flight Management Computer System – Theory, components and inspection",
+        "locator": "Ch. 17 – Instruments and Autoflight Systems · Flight management computers – Boeing 757",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The Boeing 757 flight management system employs two flight management computers, which synchronize so one consistent flight plan is maintained.",
+      "whyOthersAreWrong": {
+        "A": "A single FMC would leave the 757 system without its paired redundancy.",
+        "C": "Three FMCs are fitted to some other types, not the 757 installation described.",
+        "D": "Four FMCs exceeds the 757's flight management installation."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]

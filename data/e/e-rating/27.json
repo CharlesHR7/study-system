@@ -1956,5 +1956,141 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-273-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Recording and Emergency Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Recording and Emergency Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How often is the battery pack typically replaced in an ELT that operates at 406 MHz?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every 1 year"
+      },
+      {
+        "id": "B",
+        "text": "Every 2 years"
+      },
+      {
+        "id": "C",
+        "text": "Every 4 years"
+      },
+      {
+        "id": "D",
+        "text": "Every 6 years"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Emergency Locator Transmitter – Theory, components and inspection/test",
+        "locator": "TP 14038E AV 27.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Emergency Locator Transmitter – Theory, components and inspection/test",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ELT battery replacement",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "406 MHz ELT battery packs are typically long-life packs replaced at the marked expiry, typically a six-year interval, or sooner after use.",
+      "whyOthersAreWrong": {
+        "A": "One year is the ELT inspection interval, not the typical 406 MHz pack life.",
+        "B": "Two years understates the typical long-life pack replacement interval.",
+        "C": "Four years is shorter than the typical pack life for this ELT type."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-273-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Recording and Emergency Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Recording and Emergency Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How may battery replacement for an emergency locator transmitter (ELT) be determined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By removing the batteries and testing them under a measured load to determine if 50 percent of the useful life remains."
+      },
+      {
+        "id": "B",
+        "text": "By inspection of the aircraft maintenance records to determine the installation date. ELT batteries must be replaced every 12 months."
+      },
+      {
+        "id": "C",
+        "text": "By observing the battery replacement date marked on the outside of the transmitter."
+      },
+      {
+        "id": "D",
+        "text": "By activating the transmitter and measuring the signal strength."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Emergency Locator Transmitter – Theory, components and inspection/test",
+        "locator": "TP 14038E AV 27.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Emergency Locator Transmitter – Theory, components and inspection/test",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ELT battery replacement date",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "ELT battery replacement is determined from the replacement date marked on the outside of the transmitter; that date controls removal from service.",
+      "whyOthersAreWrong": {
+        "A": "Load testing removed cells is not the prescribed way to set replacement.",
+        "B": "Batteries are not on a blanket 12-month replacement; the marked date governs.",
+        "D": "Signal strength on activation does not establish remaining battery life."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]

@@ -7291,5 +7291,4341 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-241-031",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The electromagnetic field produced by a radio transmitter antenna is at right angles to which other field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnetic field"
+      },
+      {
+        "id": "B",
+        "text": "Electric field"
+      },
+      {
+        "id": "C",
+        "text": "Inductive field"
+      },
+      {
+        "id": "D",
+        "text": "Radiant field"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Wave fields",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A radiated radio wave has two field components, electric and electromagnetic, and the two fields lie at right angles (90 degrees) to each other.",
+      "whyOthersAreWrong": {
+        "A": "The magnetic component is part of the electromagnetic field itself, not the separate field at right angles to it.",
+        "C": "Induction describes near-field coupling between conductors, not a field component of the radiated wave.",
+        "D": "Radiant is a general description of radiated energy, not the name of the second field component."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-032",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the radiated field of electric and electromagnetic energy from a transmitter called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modulated wave"
+      },
+      {
+        "id": "B",
+        "text": "Sideband wave"
+      },
+      {
+        "id": "C",
+        "text": "Carrier wave"
+      },
+      {
+        "id": "D",
+        "text": "Standing wave"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Carrier wave",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The radiated electric and electromagnetic field that carries the signal away from the transmitter is the carrier wave.",
+      "whyOthersAreWrong": {
+        "A": "A modulated wave is a carrier that has already had intelligence impressed on it; the radiated field itself is the carrier.",
+        "B": "Sidebands are the frequency components created by modulation, not the radiated field itself.",
+        "D": "A standing wave is a stationary pattern on a feed line, usually from an impedance mismatch, not the radiated field."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-033",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Carrier waves are usually in which frequency range, which is in excess of 20,000 Hz?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radio frequency (RF)"
+      },
+      {
+        "id": "B",
+        "text": "Audio frequency (AF)"
+      },
+      {
+        "id": "C",
+        "text": "Intermediate frequency (IF)"
+      },
+      {
+        "id": "D",
+        "text": "Ultrasonic frequency"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Radio frequency range",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Carrier waves lie in the radio frequency (RF) range, above 20,000 Hz; that is the range used to radiate signals through space.",
+      "whyOthersAreWrong": {
+        "B": "Audio frequency is the range below 20,000 Hz, the range of the intelligence signal, not the carrier.",
+        "C": "Intermediate frequency is a fixed internal receiver frequency produced by mixing, not the carrier range.",
+        "D": "Ultrasonic refers to sound waves above the audible range, not to radiated radio carriers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-034",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Frequencies below 20,000 Hz are in which frequency range?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radio frequency (RF)"
+      },
+      {
+        "id": "B",
+        "text": "Intermediate frequency (IF)"
+      },
+      {
+        "id": "C",
+        "text": "Microwave frequency"
+      },
+      {
+        "id": "D",
+        "text": "Audio frequency (AF)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Audio frequency range",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Frequencies below 20,000 Hz fall in the audio frequency (AF) range, roughly the range of human hearing and of the intelligence signal.",
+      "whyOthersAreWrong": {
+        "A": "Radio frequency begins above 20,000 Hz, where carrier waves are found.",
+        "B": "Intermediate frequency is a fixed frequency inside a receiver, not a name for the band below 20,000 Hz.",
+        "C": "Microwave frequencies are far above the audio range, in the gigahertz region."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-035",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At its resonant frequency, a circuit will naturally oscillate in what way?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With smaller amplitude than at other frequencies"
+      },
+      {
+        "id": "B",
+        "text": "With greater amplitude than at other frequencies"
+      },
+      {
+        "id": "C",
+        "text": "Only when driven by an external oscillator"
+      },
+      {
+        "id": "D",
+        "text": "At exactly half the applied frequency"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Resonance",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "At resonance a circuit oscillates naturally with greater amplitude than at other frequencies, because its inductive and capacitive reactances cancel.",
+      "whyOthersAreWrong": {
+        "A": "Resonance increases amplitude; off resonance the reactances oppose the current and amplitude falls.",
+        "C": "Resonant oscillation is a natural property of the circuit; no external oscillator is required.",
+        "D": "A resonant circuit oscillates at its own resonant frequency, not at half the applied frequency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-036",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which type of wave is found at frequencies above 30 MHz and, because of its high frequency, can travel through the ionosphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Space wave"
+      },
+      {
+        "id": "B",
+        "text": "Ground wave"
+      },
+      {
+        "id": "C",
+        "text": "Sky wave"
+      },
+      {
+        "id": "D",
+        "text": "Surface wave"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Space waves",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Above 30 MHz, space waves are not returned by the ionosphere; they pass through it, which is why they are used for space communication and line-of-sight links.",
+      "whyOthersAreWrong": {
+        "B": "Ground waves follow the surface of the earth and are a low-frequency propagation mode.",
+        "C": "Sky waves are refracted by the ionosphere back to earth; they do not pass through it.",
+        "D": "Surface wave is another name for the ground wave, which hugs the earth's surface."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-037",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a specially designed conductor that accepts energy from a transmitter and radiates it into the atmosphere called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waveguide"
+      },
+      {
+        "id": "B",
+        "text": "Dummy load"
+      },
+      {
+        "id": "C",
+        "text": "Feed line"
+      },
+      {
+        "id": "D",
+        "text": "Antenna"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Antennas",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An antenna is the specially designed conductor that takes energy from the transmitter and radiates it into the atmosphere as radio waves.",
+      "whyOthersAreWrong": {
+        "A": "A waveguide is a hollow conductor that guides microwave energy between units; it is not the radiating element.",
+        "B": "A dummy load absorbs transmitter energy for testing and is designed not to radiate it.",
+        "C": "A feed line only carries energy between the transmitter and the antenna; the antenna does the radiating."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-038",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where a transmitter and a receiver are built into one unit, and the same antenna may serve both, the unit is called a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transponder"
+      },
+      {
+        "id": "B",
+        "text": "Converter"
+      },
+      {
+        "id": "C",
+        "text": "Transceiver"
+      },
+      {
+        "id": "D",
+        "text": "Repeater"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Transceivers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A transceiver combines transmitter and receiver in one unit, so a single antenna can be shared between transmitting and receiving.",
+      "whyOthersAreWrong": {
+        "A": "A transponder automatically transmits a reply when interrogated, as in ATC radar; it is not the general combined unit.",
+        "B": "A converter changes a signal from one frequency to another; it does not combine a transmitter and receiver.",
+        "D": "A repeater receives a signal and retransmits it, usually at a ground station, to extend coverage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-039",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Smaller antennas produce less drag, and can be placed behind nonconductive panels. This arrangement produces what type of antenna system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blade antenna system"
+      },
+      {
+        "id": "B",
+        "text": "Flush-mounted antenna system"
+      },
+      {
+        "id": "C",
+        "text": "Whip antenna system"
+      },
+      {
+        "id": "D",
+        "text": "Wire antenna system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Flush-mounted antennas",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Antennas mounted behind nonconductive panels, or sized to sit flush with the skin, form a flush-mounted system that adds little or no drag.",
+      "whyOthersAreWrong": {
+        "A": "A blade antenna protrudes into the airflow in a streamlined housing; it is not flush with the skin.",
+        "C": "A whip antenna is a thin protruding rod, the opposite of a flush installation.",
+        "D": "A wire antenna is strung externally between points on the airframe and produces drag."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-040",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In which class of amplifier does emitter-collector current flow at all times, because the bias voltage never reaches a sufficiently negative value to cut off the electron flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class A"
+      },
+      {
+        "id": "B",
+        "text": "Class B"
+      },
+      {
+        "id": "C",
+        "text": "Class C"
+      },
+      {
+        "id": "D",
+        "text": "Class D"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Class A amplifiers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a class A amplifier the bias keeps emitter-collector current flowing at all times; the signal never drives the transistor into cutoff.",
+      "whyOthersAreWrong": {
+        "B": "A class B amplifier is biased at cutoff, so current flows for only about half of each cycle.",
+        "C": "A class C amplifier is biased well beyond cutoff, so current flows for only a small part of each cycle.",
+        "D": "Class D is a switching amplifier class, not the always-conducting bias arrangement described."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-041",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which class of amplifier is biased at approximately the cutoff point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class A"
+      },
+      {
+        "id": "B",
+        "text": "Class C"
+      },
+      {
+        "id": "C",
+        "text": "Class AB"
+      },
+      {
+        "id": "D",
+        "text": "Class B"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Class B amplifiers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A class B amplifier is biased at approximately cutoff, so the transistor conducts for roughly one half of the input cycle only.",
+      "whyOthersAreWrong": {
+        "A": "A class A amplifier is biased so current flows at all times, well away from cutoff.",
+        "B": "A class C amplifier is biased well beyond cutoff, not approximately at it.",
+        "C": "Class AB is biased slightly above cutoff, between class A and class B operating points."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-042",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Class B amplification is often used in which type of amplifier, in which two transistors are employed, one amplifying one half of the signal and the other amplifying the other half?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-ended amplifier"
+      },
+      {
+        "id": "B",
+        "text": "Differential amplifier"
+      },
+      {
+        "id": "C",
+        "text": "Push-pull amplifier"
+      },
+      {
+        "id": "D",
+        "text": "Emitter-follower amplifier"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Push-pull amplifiers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a push-pull amplifier two transistors work in class B, each amplifying one half of the signal; their outputs combine to reproduce the full waveform.",
+      "whyOthersAreWrong": {
+        "A": "A single-ended amplifier uses one device to amplify the whole signal, not one device per half-cycle.",
+        "B": "A differential amplifier amplifies the difference between two inputs; it is not defined by split half-cycle conduction.",
+        "D": "An emitter follower is a single-device stage giving voltage gain near unity, not a two-transistor half-cycle arrangement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-043",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In which class of amplification is the emitter-base circuit biased well beyond cutoff, so that only a small portion of the positive peaks of the signal is amplified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class A"
+      },
+      {
+        "id": "B",
+        "text": "Class C"
+      },
+      {
+        "id": "C",
+        "text": "Class B"
+      },
+      {
+        "id": "D",
+        "text": "Class AB"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Class C amplifiers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class C bias is set well beyond cutoff, so the transistor conducts only during a small portion of each positive peak of the signal.",
+      "whyOthersAreWrong": {
+        "A": "In class A the device is never driven to cutoff and conducts at all times.",
+        "C": "Class B is biased at approximately cutoff and conducts for about half of each cycle.",
+        "D": "Class AB conducts for more than half a cycle, far more than the small portion in class C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-044",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a microphone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To convert sound energy into electric energy"
+      },
+      {
+        "id": "B",
+        "text": "To convert electric energy into sound energy"
+      },
+      {
+        "id": "C",
+        "text": "To amplify the RF carrier wave"
+      },
+      {
+        "id": "D",
+        "text": "To radiate audio signals into the atmosphere"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Microphones",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A microphone converts sound energy into electric energy, producing the audio signal that the transmitter or interphone amplifier then uses.",
+      "whyOthersAreWrong": {
+        "B": "Converting electric energy into sound is the job of a speaker or headphone, the reverse of a microphone.",
+        "C": "Carrier amplification is done by RF amplifier stages; a microphone handles only audio input.",
+        "D": "Radiating signals into the atmosphere is the antenna's function, and it radiates RF, not audio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-045",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which type of microphone contains tiny carbon granules compressed in a sealed chamber?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamic mic"
+      },
+      {
+        "id": "B",
+        "text": "Electret mic"
+      },
+      {
+        "id": "C",
+        "text": "Crystal mic"
+      },
+      {
+        "id": "D",
+        "text": "Carbon mic"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Carbon microphone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The carbon mic holds tiny carbon granules in a sealed chamber; sound pressure varies their compression and so varies the resistance and current through them.",
+      "whyOthersAreWrong": {
+        "A": "A dynamic mic generates its signal by electromagnetic induction in a moving coil, with no carbon granules.",
+        "B": "An electret mic uses two charged plates like a capacitor, not loose granules.",
+        "C": "A crystal mic uses a piezoelectric crystal that generates voltage when flexed by sound."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-046",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which type of microphone uses the process of electromagnetic induction to produce the electrical signal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon mic"
+      },
+      {
+        "id": "B",
+        "text": "Electret mic"
+      },
+      {
+        "id": "C",
+        "text": "Dynamic mic"
+      },
+      {
+        "id": "D",
+        "text": "Crystal mic"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Dynamic microphone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The dynamic mic moves a coil in a magnetic field as sound strikes its diaphragm, so electromagnetic induction generates the electrical signal.",
+      "whyOthersAreWrong": {
+        "A": "A carbon mic varies resistance through compressed carbon granules; it uses no induction.",
+        "B": "An electret mic varies the capacitance between two plates to produce its signal.",
+        "D": "A crystal mic relies on the piezoelectric effect in a crystal, not on electromagnetic induction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-047",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which type of microphone uses two plates, similar to a capacitor, to produce the electric current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon mic"
+      },
+      {
+        "id": "B",
+        "text": "Electret mic"
+      },
+      {
+        "id": "C",
+        "text": "Dynamic mic"
+      },
+      {
+        "id": "D",
+        "text": "Crystal mic"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio waves and radio signals – Theory and application",
+        "locator": "Ch. 14 – Radio Theory · Electret microphone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The electret mic works like a capacitor: sound moves one of two plates, changing the capacitance and producing the electrical signal.",
+      "whyOthersAreWrong": {
+        "A": "A carbon mic produces its signal by varying resistance through carbon granules, not by plates.",
+        "C": "A dynamic mic generates its signal by electromagnetic induction in a moving coil.",
+        "D": "A crystal mic generates voltage by the piezoelectric effect when its crystal is flexed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-023",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What navigation radio enables the pilot to determine the headings to radio stations and operates on a frequency range of 90 to 1800 kHz?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VOR"
+      },
+      {
+        "id": "B",
+        "text": "NDB"
+      },
+      {
+        "id": "C",
+        "text": "ILS"
+      },
+      {
+        "id": "D",
+        "text": "ADF"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ADF / NDB reception",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ADF receiver works with NDB signals in the LF/MF band and points its needle toward the tuned station, giving the heading to fly to that station.",
+      "whyOthersAreWrong": {
+        "A": "VOR gives azimuth from a VHF station, not headings to LF/MF stations in this band.",
+        "B": "The NDB is the ground beacon transmitted; the airborne heading-finding radio is the ADF.",
+        "C": "ILS provides localizer and glide slope guidance for approach, not en-route station headings."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is ARINC Incorporated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An agency of the FAA"
+      },
+      {
+        "id": "B",
+        "text": "A navigation radio manufacturer"
+      },
+      {
+        "id": "C",
+        "text": "A standardization agency for aircraft systems"
+      },
+      {
+        "id": "D",
+        "text": "A data bus system manufacturer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ARINC",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC develops and publishes the standards that define aircraft avionics interfaces, data buses and system characteristics used across manufacturers.",
+      "whyOthersAreWrong": {
+        "A": "ARINC is an industry body, not a government agency of the FAA.",
+        "B": "ARINC writes standards; it does not manufacture navigation radios.",
+        "D": "It standardizes data buses such as ARINC 429 but does not manufacture them."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-017",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What frequency group is used for air traffic control in the United States?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VHF"
+      },
+      {
+        "id": "B",
+        "text": "HF"
+      },
+      {
+        "id": "C",
+        "text": "UHF"
+      },
+      {
+        "id": "D",
+        "text": "LF"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ATC frequency band",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Civil air traffic control voice communication uses the VHF band, which gives clear line-of-sight communication between aircraft and ground stations.",
+      "whyOthersAreWrong": {
+        "B": "HF serves long-range oceanic communication, not routine domestic ATC control.",
+        "C": "UHF is used mainly by military aircraft for ATC communication.",
+        "D": "LF is used by navigation beacons such as NDBs, not ATC voice."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-024",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of a glide slope system is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide for automatic altitude reporting to air traffic control."
+      },
+      {
+        "id": "B",
+        "text": "indicate the distance the airplane is from the end of the runway."
+      },
+      {
+        "id": "C",
+        "text": "assist the pilot in making the correct angle-of-incidence approach to the runway."
+      },
+      {
+        "id": "D",
+        "text": "assist the pilot in making a correct angle of descent to the runway."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · Glide slope",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The glide slope radiates a vertical guidance beam that the pilot follows to hold the correct descent angle to the runway threshold.",
+      "whyOthersAreWrong": {
+        "A": "Altitude reporting to ATC is a transponder Mode C/S function, not glide slope.",
+        "B": "Distance to the runway is given by DME or marker beacons, not glide slope.",
+        "C": "It guides descent angle, not the wing's angle of incidence."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-242-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.2",
+    "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.2",
+        "title": "Antennas – Theory, construction, installation and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following are part of the ADF systems used on aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VHF transmitters"
+      },
+      {
+        "id": "B",
+        "text": "UHF transmitters"
+      },
+      {
+        "id": "C",
+        "text": "Marker beacons"
+      },
+      {
+        "id": "D",
+        "text": "Sense and loop antennas"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Antennas – Theory, construction, installation and inspection",
+        "locator": "TP 14038E AV 24.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Antennas – Theory, construction, installation and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ADF antennas",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An ADF installation uses a loop antenna for direction finding and a sense antenna to resolve the loop's 180-degree ambiguity.",
+      "whyOthersAreWrong": {
+        "A": "ADF is a receiver system in LF/MF; it uses no VHF transmitter.",
+        "B": "ADF does not use UHF transmitters; that band serves other systems.",
+        "C": "Marker beacons belong to the ILS approach system, not ADF."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-025",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the relationship between the two signals radiated from a VOR ground station on the radial due north of the station?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are in phase."
+      },
+      {
+        "id": "B",
+        "text": "They are 90° out of phase."
+      },
+      {
+        "id": "C",
+        "text": "They are 180° out of phase."
+      },
+      {
+        "id": "D",
+        "text": "They are 270° out of phase."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · VOR signal phase",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "VOR bearing comes from the phase difference between reference and variable 30 Hz signals; due north of the station that difference is zero, so they are in phase.",
+      "whyOthersAreWrong": {
+        "B": "A 90-degree difference corresponds to the radial due east of the station.",
+        "C": "A 180-degree difference corresponds to the radial due south.",
+        "D": "A 270-degree difference corresponds to the radial due west."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-026",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What aircraft system uses a specially designed transponder integrated with onboard GPS to transmit position information to ground controllers and also directly to other aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCAS"
+      },
+      {
+        "id": "B",
+        "text": "ADS-B"
+      },
+      {
+        "id": "C",
+        "text": "ELTs"
+      },
+      {
+        "id": "D",
+        "text": "RNAV"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · ADS-B",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "ADS-B broadcasts the aircraft's GPS-derived position automatically through its transponder link, for ground surveillance and for reception by other equipped aircraft.",
+      "whyOthersAreWrong": {
+        "A": "TCAS interrogates transponders for collision avoidance; it does not broadcast GPS position for surveillance.",
+        "C": "ELTs transmit distress signals after an accident, not routine position reports.",
+        "D": "RNAV is a navigation capability, not a position-broadcast surveillance system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-2410-006",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.10",
+    "tcTopicTitle": "TCAS – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.10",
+        "title": "TCAS – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What mode of transponder is required to operate TCAS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mode C"
+      },
+      {
+        "id": "B",
+        "text": "Mode A"
+      },
+      {
+        "id": "C",
+        "text": "Mode X"
+      },
+      {
+        "id": "D",
+        "text": "Mode S"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "TP 14038E AV 24.10",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · Mode S and TCAS",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "TCAS II coordination and selective interrogation require Mode S transponders, each with a unique address for air-to-air data exchange.",
+      "whyOthersAreWrong": {
+        "A": "Mode C reports altitude but cannot support TCAS selective coordination.",
+        "B": "Mode A reports only the assigned identity code.",
+        "C": "Mode X is not an ATC transponder mode used by TCAS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-027",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How often must a VOR receiver be tested for accuracy according to FAR Part 91?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every 120 days"
+      },
+      {
+        "id": "B",
+        "text": "Every year"
+      },
+      {
+        "id": "C",
+        "text": "Every 30 days"
+      },
+      {
+        "id": "D",
+        "text": "Every 2 years"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · VOR receiver accuracy check",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Under FAR Part 91, a VOR receiver used for IFR flight must have passed an accuracy check within the preceding 30 days.",
+      "whyOthersAreWrong": {
+        "A": "120 days is not the VOR check interval in Part 91.",
+        "B": "The yearly interval applies to other inspections, not the VOR accuracy check.",
+        "D": "Two years exceeds the permitted interval for IFR use."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-018",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the maximum number of VHF channels available for aircraft communications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "90"
+      },
+      {
+        "id": "B",
+        "text": "360"
+      },
+      {
+        "id": "C",
+        "text": "720"
+      },
+      {
+        "id": "D",
+        "text": "2280"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · VHF channel capacity",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "With current channel spacing, the VHF airband provides up to 2280 assignable communication channels.",
+      "whyOthersAreWrong": {
+        "A": "90 channels reflects only a small early portion of the band.",
+        "B": "360 channels corresponds to an older, coarser channel plan.",
+        "C": "720 channels corresponds to 25 kHz spacing, before narrower spacing was added."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-019",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In what frequency range do HF radios operate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 to 300 MHz"
+      },
+      {
+        "id": "B",
+        "text": "30 to 200 MHz"
+      },
+      {
+        "id": "C",
+        "text": "2 to 30 MHz"
+      },
+      {
+        "id": "D",
+        "text": "2 to 300 kHz"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · HF frequency range",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Aircraft HF radios operate from 2 to 30 MHz, the high-frequency band whose sky waves refract off the ionosphere for long-range communication.",
+      "whyOthersAreWrong": {
+        "A": "300 MHz reaches into UHF, far above the HF band.",
+        "B": "30 to 200 MHz is the VHF range, not HF.",
+        "D": "2 to 300 kHz is the LF range, below HF."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-020",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the maximum range of a typical VHF communication radio at an altitude of 10,000 ft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 mi"
+      },
+      {
+        "id": "B",
+        "text": "135 mi"
+      },
+      {
+        "id": "C",
+        "text": "315 mi"
+      },
+      {
+        "id": "D",
+        "text": "500 mi"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · VHF range",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "VHF range is limited by line of sight; at 10,000 ft the radio horizon gives a typical maximum range of about 135 miles.",
+      "whyOthersAreWrong": {
+        "A": "50 miles understates the radio horizon at 10,000 ft.",
+        "C": "315 miles would require a much higher altitude for line-of-sight VHF.",
+        "D": "500 miles is beyond VHF line-of-sight range at this altitude."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-028",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What navigation system makes it possible to fly between VOR stations without following a dogleg course?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DME"
+      },
+      {
+        "id": "B",
+        "text": "LOC"
+      },
+      {
+        "id": "C",
+        "text": "GS"
+      },
+      {
+        "id": "D",
+        "text": "RNAV"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · RNAV direct routing",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "RNAV computes position continuously and defines waypoints anywhere, so the aircraft can fly a direct course instead of tracking from one VOR to the next.",
+      "whyOthersAreWrong": {
+        "A": "DME measures distance to a station; it does not create direct routes.",
+        "B": "The localizer gives runway alignment guidance only.",
+        "C": "The glide slope gives vertical approach guidance only."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-029",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is used in the strapdown inertial navigation system to detect aircraft motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doppler transmitter"
+      },
+      {
+        "id": "B",
+        "text": "A radio signal frequency shift"
+      },
+      {
+        "id": "C",
+        "text": "Laser gyro"
+      },
+      {
+        "id": "D",
+        "text": "Phase detector"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · Strapdown inertial navigation",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A strapdown system fixes its sensors to the airframe; laser gyros sense rotation and accelerometers sense linear motion, with the computer resolving attitude and position.",
+      "whyOthersAreWrong": {
+        "A": "Doppler systems measure groundspeed by radar shift; they are not strapdown inertial sensors.",
+        "B": "A radio frequency shift is the Doppler principle, external to the aircraft.",
+        "D": "A phase detector is a VOR receiver component, not a motion sensor."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-243-021",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.3",
+    "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.3",
+        "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aircraft-to-satellite-to-ground communications operate on which of the following frequencies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 to 300 GHz"
+      },
+      {
+        "id": "B",
+        "text": "30 to 300 MHz"
+      },
+      {
+        "id": "C",
+        "text": "30 to 300 KHz"
+      },
+      {
+        "id": "D",
+        "text": "30 to 300 Hz"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · SATCOM frequencies",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Per the study guide key, aircraft-to-satellite-to-ground communications are placed in the 30 to 300 GHz extremely high frequency range.",
+      "whyOthersAreWrong": {
+        "B": "30 to 300 MHz is the VHF band used for line-of-sight communication.",
+        "C": "30 to 300 kHz is the LF band, used by beacons, not satellite links.",
+        "D": "30 to 300 Hz is an audio-range frequency, not a radio link band."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-244-030",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.4",
+    "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.4",
+        "title": "Radio-Navigation systems – Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the name of the technology used to create modern accelerometers, which consists of extremely small cantilever beams capable of measuring a change of position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gimbal technology"
+      },
+      {
+        "id": "B",
+        "text": "Inertial navigation"
+      },
+      {
+        "id": "C",
+        "text": "RNAV"
+      },
+      {
+        "id": "D",
+        "text": "MEMS"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "TP 14038E AV 24.4",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Radio-Navigation systems – Theory, components and inspection",
+        "locator": "Ch. 15 – Communication and Navigation Systems · MEMS accelerometers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "MEMS — micro-electromechanical systems — fabricate microscopic cantilever beams whose deflection is sensed electrically to measure acceleration in modern solid-state units.",
+      "whyOthersAreWrong": {
+        "A": "Gimbal technology belongs to older mechanical gyro platforms, not micromachined sensors.",
+        "B": "Inertial navigation is the system that uses accelerometers, not the sensor technology itself.",
+        "C": "RNAV is an area-navigation method based on position fixing, unrelated to accelerometer construction."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-002",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On modern color radar systems, what color is used to indicate turbulence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Red"
+      },
+      {
+        "id": "B",
+        "text": "Green"
+      },
+      {
+        "id": "C",
+        "text": "Blue"
+      },
+      {
+        "id": "D",
+        "text": "Magenta"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Doppler turbulence display",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Magenta is reserved on colour weather radar for turbulence, so the crew can avoid the area rather than just the heaviest rain.",
+      "whyOthersAreWrong": {
+        "A": "Red marks the heaviest precipitation, not turbulence.",
+        "B": "Green marks light precipitation, the lowest storm level.",
+        "C": "Blue is not a standard colour on these radar displays."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On what frequency range does X-band radar transmit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2000 to 4000 MHz"
+      },
+      {
+        "id": "B",
+        "text": "4000 to 8000 MHz"
+      },
+      {
+        "id": "C",
+        "text": "8000 to 12000 MHz"
+      },
+      {
+        "id": "D",
+        "text": "12000 to 16000 MHz"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · X-band frequency range",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "X-band radar transmits between 8,000 and 12,000 MHz, the band used by most airborne weather radars.",
+      "whyOthersAreWrong": {
+        "A": "2,000 to 4,000 MHz is below X-band, in the lower microwave bands.",
+        "B": "4,000 to 8,000 MHz is C-band, the other weather radar band.",
+        "D": "12,000 to 16,000 MHz is above X-band."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-004",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is used to protect an antenna system from rain, dirt, and other elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A radome"
+      },
+      {
+        "id": "B",
+        "text": "A waveguide"
+      },
+      {
+        "id": "C",
+        "text": "A phased-array plate"
+      },
+      {
+        "id": "D",
+        "text": "A duplexer"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radome function",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The radome is the nonmetallic cover over the antenna; it shields it from rain and dirt while letting radar energy pass.",
+      "whyOthersAreWrong": {
+        "B": "A waveguide carries the radar signal to the antenna; it gives no weather protection.",
+        "C": "A phased-array plate is the antenna itself, not its protective cover.",
+        "D": "A duplexer switches the antenna between transmitter and receiver."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-005",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit may be used to carry the high-energy radar signal to the radar antenna?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waveguide"
+      },
+      {
+        "id": "B",
+        "text": "Duplexer"
+      },
+      {
+        "id": "C",
+        "text": "Magnetron"
+      },
+      {
+        "id": "D",
+        "text": "Coaxial cable"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Waveguide function",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A waveguide carries the high-energy radar signal between the transceiver and the antenna with low loss at radar frequencies.",
+      "whyOthersAreWrong": {
+        "B": "A duplexer switches the antenna between transmit and receive; it does not carry the signal run.",
+        "C": "A magnetron generates the transmitted pulse; it does not carry it to the antenna.",
+        "D": "Coaxial cable losses are too high for this high-energy radar run; waveguide is used."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-006",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the value of the intermediate frequency produced by the receiver section of the weather radar as it converts the incoming RF wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 MHz"
+      },
+      {
+        "id": "B",
+        "text": "5400 MHz"
+      },
+      {
+        "id": "C",
+        "text": "60 Hz"
+      },
+      {
+        "id": "D",
+        "text": "5400 kHz"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Receiver intermediate frequency",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The receiver converts the incoming RF down to a 60 MHz intermediate frequency, where the weak return can be amplified and processed.",
+      "whyOthersAreWrong": {
+        "B": "5,400 MHz is in the transmitted RF range, not the intermediate frequency.",
+        "C": "60 Hz is a power-supply frequency, far below any receiver IF.",
+        "D": "5,400 kHz is 5.4 MHz, not the 60 MHz IF used."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-2410-007",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.10",
+    "tcTopicTitle": "TCAS – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.10",
+        "title": "TCAS – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For operation of a traffic collision avoidance system, what additional navigation equipment must be installed in an aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A VHF navigation radio"
+      },
+      {
+        "id": "B",
+        "text": "Satellite radio weather (XM)"
+      },
+      {
+        "id": "C",
+        "text": "Color weather radar"
+      },
+      {
+        "id": "D",
+        "text": "ATC transponder"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "TP 14038E AV 24.10",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · TCAS equipment requirement",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "TCAS works by interrogating other aircraft's ATC transponders and using their replies, so a transponder installation is required for the system to operate.",
+      "whyOthersAreWrong": {
+        "A": "A VHF navigation radio plays no part in TCAS interrogation or replies.",
+        "B": "XM satellite weather is a weather data service, unrelated to collision avoidance.",
+        "C": "Colour weather radar detects precipitation, not other aircraft."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-007",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The pulse system used for radar energy transmission allows the unit to have a relatively low input power of approximately 10 W, while the radar pulse is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "250 W."
+      },
+      {
+        "id": "B",
+        "text": "25,000 W."
+      },
+      {
+        "id": "C",
+        "text": "100 W."
+      },
+      {
+        "id": "D",
+        "text": "10,000 W."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radar pulse power",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Pulsed operation concentrates the energy: about 10 W average input produces short transmitted pulses of roughly 25,000 W peak power.",
+      "whyOthersAreWrong": {
+        "A": "250 W is far below the peak pulse power produced.",
+        "C": "100 W is close to the average input level, not the pulse peak.",
+        "D": "10,000 W understates the peak pulse power of about 25,000 W."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-008",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which unit provides coordination of the various radar units to ensure correct timing of the various systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mixer"
+      },
+      {
+        "id": "B",
+        "text": "Magnetron"
+      },
+      {
+        "id": "C",
+        "text": "Synchronizer"
+      },
+      {
+        "id": "D",
+        "text": "Duplexer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Synchronizer function",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The synchronizer times and coordinates the transmitter, receiver and display so each pulse, listening period and sweep occur in the correct sequence.",
+      "whyOthersAreWrong": {
+        "A": "A mixer combines signals to produce the intermediate frequency; it does not time the system.",
+        "B": "A magnetron generates the transmitted pulse when triggered; it does not coordinate timing.",
+        "D": "A duplexer only switches the antenna between transmitter and receiver."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the receiver of a Doppler radar measure to detect wind shear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The amplitude of the reflected signal"
+      },
+      {
+        "id": "B",
+        "text": "The modulation of the returned signal"
+      },
+      {
+        "id": "C",
+        "text": "The frequency of the returned signal"
+      },
+      {
+        "id": "D",
+        "text": "The wavelength of the returned signal"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Doppler wind shear detection",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Doppler radar compares the frequency of the returned signal with the transmitted frequency; the shift reveals movement of precipitation and wind shear.",
+      "whyOthersAreWrong": {
+        "A": "Amplitude shows return strength, not the motion Doppler radar needs.",
+        "B": "Modulation of the return is not the quantity measured for wind shear.",
+        "D": "Wavelength is not directly measured; the frequency shift is."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static discharge damage on a radome will typically appear as which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon traces on the radome"
+      },
+      {
+        "id": "B",
+        "text": "Cracks in the radome"
+      },
+      {
+        "id": "C",
+        "text": "Moisture trapped in the radome laminae"
+      },
+      {
+        "id": "D",
+        "text": "Corrosion on the radome fasteners"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radome static discharge damage",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Static discharge burns leave carbon traces on the radome surface, a sign the dome's conductive paths need inspection and repair.",
+      "whyOthersAreWrong": {
+        "B": "Cracks point to impact or structural damage, not static discharge.",
+        "C": "Trapped moisture is a delamination or sealing problem, not discharge damage.",
+        "D": "Fastener corrosion is an environmental problem, not a discharge mark."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is not a color used to indicate one of the three levels of storm activity on a typical color weather radar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Green"
+      },
+      {
+        "id": "B",
+        "text": "Blue"
+      },
+      {
+        "id": "C",
+        "text": "Yellow"
+      },
+      {
+        "id": "D",
+        "text": "Red"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radar storm level colours",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The three storm levels are shown in green, yellow and red, in rising intensity; blue is not one of them.",
+      "whyOthersAreWrong": {
+        "A": "Green is used, for the lightest level of storm activity.",
+        "C": "Yellow is used, for the middle level of storm activity.",
+        "D": "Red is used, for the heaviest level of storm activity."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-2410-008",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.10",
+    "tcTopicTitle": "TCAS – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.10",
+        "title": "TCAS – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the most critical (closest to a potential collision) TCAS warning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Traffic advisory"
+      },
+      {
+        "id": "B",
+        "text": "Intruder alert"
+      },
+      {
+        "id": "C",
+        "text": "Resolution advisory"
+      },
+      {
+        "id": "D",
+        "text": "Target aircraft alert"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "TP 14038E AV 24.10",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · TCAS advisory levels",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A resolution advisory is the most critical TCAS warning: it commands a specific vertical manoeuvre to avoid a predicted collision.",
+      "whyOthersAreWrong": {
+        "A": "A traffic advisory only warns the crew to look for nearby traffic.",
+        "B": "Intruder alert is not the highest TCAS warning level.",
+        "D": "Target aircraft alert is not a TCAS advisory commanding an avoidance manoeuvre."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-012",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What device is used to ensure that radar equipment does not transmit dangerous RF while on the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The radar interlock switch"
+      },
+      {
+        "id": "B",
+        "text": "The weight-on-wheels switch"
+      },
+      {
+        "id": "C",
+        "text": "The radar waveguide circuit"
+      },
+      {
+        "id": "D",
+        "text": "The aircraft ignition circuit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Ground transmission protection",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The weight-on-wheels switch senses the aircraft on the ground and inhibits radar transmission, protecting ground personnel from dangerous RF energy.",
+      "whyOthersAreWrong": {
+        "A": "The stated protective device is the weight-on-wheels switch, not a radar interlock switch.",
+        "C": "The waveguide carries RF energy; it cannot inhibit transmission on the ground.",
+        "D": "The ignition circuit is unrelated to radar transmission safety."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-013",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is part of the airborne XM WX weather system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radome"
+      },
+      {
+        "id": "B",
+        "text": "Phased-array antenna"
+      },
+      {
+        "id": "C",
+        "text": "Magnetron"
+      },
+      {
+        "id": "D",
+        "text": "Satellite antenna"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · XM WX system components",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The XM WX system receives weather data broadcast by satellite, so its airborne equipment includes a satellite antenna and receiver, not a radar transmitter.",
+      "whyOthersAreWrong": {
+        "A": "A radome covers a radar antenna; XM WX transmits no radar pulses.",
+        "B": "A phased-array antenna belongs to onboard weather radar, not XM WX.",
+        "C": "A magnetron generates radar pulses; the XM system only receives data."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-2410-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.10",
+    "tcTopicTitle": "TCAS – Theory, construction and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.10",
+        "title": "TCAS – Theory, construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following TCAS is the latest version and provides the most information of a potential midair collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCAS I"
+      },
+      {
+        "id": "B",
+        "text": "TCAS I, version 7.0"
+      },
+      {
+        "id": "C",
+        "text": "TCAS II"
+      },
+      {
+        "id": "D",
+        "text": "TCAS II, version 7.0"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "TP 14038E AV 24.10",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "TCAS – Theory, construction and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · TCAS versions",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "TCAS II, version 7.0 is the latest version listed; TCAS II adds resolution advisories to traffic advisories, giving the most collision information.",
+      "whyOthersAreWrong": {
+        "A": "TCAS I gives traffic advisories only, with no resolution advisories.",
+        "B": "No TCAS I version 7.0 provides TCAS II resolution advisory capability.",
+        "C": "TCAS II without version 7.0 is an earlier standard than version 7.0."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-014",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "From what expression is the word \"radar\" derived?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rapid detection and ranging"
+      },
+      {
+        "id": "B",
+        "text": "Radio detecting and ranging"
+      },
+      {
+        "id": "C",
+        "text": "Radio direction and reflection"
+      },
+      {
+        "id": "D",
+        "text": "Ranging and direction by radio"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Origin of the term radar",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Radar is formed from \"radio detecting and ranging\": the set detects targets and measures their range using radio energy.",
+      "whyOthersAreWrong": {
+        "A": "\"Rapid\" is not part of the expression the word was formed from.",
+        "C": "The expression uses detecting and ranging, not direction and reflection.",
+        "D": "The word order and terms do not match the original expression."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-015",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the principal element of a radar transmitter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A klystron tube"
+      },
+      {
+        "id": "B",
+        "text": "A duplexer"
+      },
+      {
+        "id": "C",
+        "text": "A magnetron tube"
+      },
+      {
+        "id": "D",
+        "text": "A mixer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radar transmitter",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The magnetron tube is the principal element of the radar transmitter; it generates the high-power pulses the radar transmits.",
+      "whyOthersAreWrong": {
+        "A": "The transmitter's principal element here is the magnetron, not a klystron.",
+        "B": "A duplexer switches the antenna between transmitter and receiver; it generates nothing.",
+        "D": "A mixer works in the receiver, converting RF to the intermediate frequency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the magnetron use to generate the correct frequency for the transmitted pulse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resonant cavities"
+      },
+      {
+        "id": "B",
+        "text": "A crystal oscillator"
+      },
+      {
+        "id": "C",
+        "text": "A phased-array plate"
+      },
+      {
+        "id": "D",
+        "text": "A waveguide tuner"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Magnetron frequency generation",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The magnetron's resonant cavities set its operating frequency, so the transmitted pulse is generated at the correct radar frequency.",
+      "whyOthersAreWrong": {
+        "B": "The magnetron does not rely on a crystal oscillator to set its frequency.",
+        "C": "A phased-array plate is an antenna form, not part of frequency generation.",
+        "D": "A waveguide carries the pulse; it does not generate its frequency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-017",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At which pair of frequency bands does airborne weather radar typically operate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "L-band or S-band"
+      },
+      {
+        "id": "B",
+        "text": "UHF or VHF"
+      },
+      {
+        "id": "C",
+        "text": "Ku-band or Ka-band"
+      },
+      {
+        "id": "D",
+        "text": "C-band or X-band"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Weather radar frequency bands",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Airborne weather radar typically operates in either the C-band or the X-band, the two bands suited to airborne weather detection.",
+      "whyOthersAreWrong": {
+        "A": "L-band and S-band are not the typical airborne weather radar bands.",
+        "B": "UHF and VHF are far too low for weather radar operation.",
+        "C": "Ku-band and Ka-band are not the typical pair used."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-018",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What characteristic of the transmitted signal determines a radar's ability to resolve targets at various distances?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulse repetition rate"
+      },
+      {
+        "id": "B",
+        "text": "Pulse width"
+      },
+      {
+        "id": "C",
+        "text": "Antenna scan rate"
+      },
+      {
+        "id": "D",
+        "text": "Receiver gain"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Pulse width and range resolution",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Pulse width sets range resolution: a shorter pulse lets the radar separate returns from targets at different distances.",
+      "whyOthersAreWrong": {
+        "A": "Pulse repetition rate affects maximum range and update, not distance resolution.",
+        "C": "Scan rate affects how often the picture updates, not target separation in range.",
+        "D": "Receiver gain affects sensitivity to weak returns, not range resolution."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-019",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What characteristic of a radar system defines its ability to accurately display the various levels of storm activity it scans?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resolution"
+      },
+      {
+        "id": "B",
+        "text": "Maximum range"
+      },
+      {
+        "id": "C",
+        "text": "Pulse power"
+      },
+      {
+        "id": "D",
+        "text": "Antenna size"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radar resolution and storm levels",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Resolution defines how accurately the radar can distinguish and display the different levels of storm activity within the scanned area.",
+      "whyOthersAreWrong": {
+        "B": "Maximum range only states how far the radar can see.",
+        "C": "Pulse power affects detection strength and range, not display accuracy of levels.",
+        "D": "Antenna size influences beam width, not the defined display of storm levels."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-020",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is used to adjust the IF receiver gain to the proper operating point, assuring reception of even the weakest reflected signals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The synchronizer"
+      },
+      {
+        "id": "B",
+        "text": "The stabilization control"
+      },
+      {
+        "id": "C",
+        "text": "The gain control"
+      },
+      {
+        "id": "D",
+        "text": "The duplexer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Receiver gain control",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The gain control sets IF receiver gain at its proper operating point, so even the weakest reflected signals are received and displayed.",
+      "whyOthersAreWrong": {
+        "A": "The synchronizer coordinates system timing; it does not set receiver gain.",
+        "B": "Stabilization keeps the scan level with the earth, not receiver gain.",
+        "D": "The duplexer switches the antenna between transmitter and receiver."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-021",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When which control is turned on will the transmitted radar signal scan parallel to the earth, regardless of the aircraft's pitch and roll?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The gain control"
+      },
+      {
+        "id": "B",
+        "text": "The range control"
+      },
+      {
+        "id": "C",
+        "text": "The tilt control"
+      },
+      {
+        "id": "D",
+        "text": "The stabilization control"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Antenna stabilization",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "With the stabilization control on, antenna stabilization uses aircraft attitude so the radar scan stays parallel to the earth in pitch and roll.",
+      "whyOthersAreWrong": {
+        "A": "Gain control sets receiver sensitivity; it does not level the scan.",
+        "B": "Range control selects display range; it does not stabilize the antenna.",
+        "C": "Tilt control aims the beam up or down manually; it is not automatic stabilization."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-022",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of radar antenna do most modern radar systems employ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flat-plate (phased array)"
+      },
+      {
+        "id": "B",
+        "text": "Parabolic dish"
+      },
+      {
+        "id": "C",
+        "text": "Dipole array"
+      },
+      {
+        "id": "D",
+        "text": "Slotted waveguide horn"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Modern radar antenna type",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Most modern systems use a flat-plate, phased-array antenna: it gives a narrower, better-shaped beam with lower sidelobes than older dish antennas.",
+      "whyOthersAreWrong": {
+        "B": "Parabolic dish antennas are the older design modern flat plates replaced.",
+        "C": "A dipole array is not the antenna type used in modern weather radar.",
+        "D": "A slotted horn is not the standard modern weather radar antenna."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-023",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The efficiency of any radar system can be greatly reduced by improper maintenance of what?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The magnetron"
+      },
+      {
+        "id": "B",
+        "text": "The radome"
+      },
+      {
+        "id": "C",
+        "text": "The waveguide"
+      },
+      {
+        "id": "D",
+        "text": "The display"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Radome maintenance",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Improper radome maintenance — wrong repairs, paint or surface condition — absorbs and distorts radar energy, greatly reducing system efficiency.",
+      "whyOthersAreWrong": {
+        "A": "Magnetron condition affects output power, but the stated maintenance item is the radome.",
+        "C": "Waveguide faults cause losses, but the radome is the maintenance item cited.",
+        "D": "Display faults affect presentation only, not radar efficiency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-024",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A weather-mapping system is basically a radio receiver designed to detect what type of activity and display a map of it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Precipitation rate activity"
+      },
+      {
+        "id": "B",
+        "text": "Wind shear activity"
+      },
+      {
+        "id": "C",
+        "text": "Thunderstorm activity"
+      },
+      {
+        "id": "D",
+        "text": "Icing activity"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Weather-mapping systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A weather-mapping system receives and maps thunderstorm activity, showing where electrical storm activity is occurring so crews can avoid it.",
+      "whyOthersAreWrong": {
+        "A": "Mapping precipitation rates is the role of weather radar, not this receiver.",
+        "B": "Wind shear detection is a Doppler radar function.",
+        "D": "The system detects thunderstorm electrical activity, not icing."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-246-025",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.6",
+    "tcTopicTitle": "Weather radar - Theory, components and inspection",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.6",
+        "title": "Weather radar - Theory, components and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What alternative to an onboard weather radar system is fitted to many modern aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A weather-mapping receiver"
+      },
+      {
+        "id": "B",
+        "text": "A Doppler radar"
+      },
+      {
+        "id": "C",
+        "text": "A second X-band radar"
+      },
+      {
+        "id": "D",
+        "text": "XM satellite radio"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "TP 14038E AV 24.6",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Weather radar - Theory, components and inspection",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · XM satellite weather",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "XM satellite radio delivers weather data to the aircraft by satellite, giving many modern aircraft an alternative to an onboard weather radar.",
+      "whyOthersAreWrong": {
+        "A": "A weather-mapping receiver detects thunderstorms only; it is not the named alternative.",
+        "B": "Doppler radar is a form of onboard weather radar, not an alternative to it.",
+        "C": "A second radar is still onboard radar, not an alternative system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-248-002",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.8",
+    "tcTopicTitle": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.8",
+        "title": "Ground Proximity Warning System - Theory, components and inspection/calibration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is it called when a fully capable pilot, with no aircraft malfunctions, still flies the aircraft into the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Controlled flight into terrain (CFIT)"
+      },
+      {
+        "id": "B",
+        "text": "Spatial disorientation"
+      },
+      {
+        "id": "C",
+        "text": "Terrain masking"
+      },
+      {
+        "id": "D",
+        "text": "Uncontrolled descent"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+        "locator": "TP 14038E AV 24.8",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · Controlled flight into terrain",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "That accident type is controlled flight into terrain (CFIT): the aircraft is flyable and under control, yet is flown into the ground.",
+      "whyOthersAreWrong": {
+        "B": "Spatial disorientation is a pilot perception problem, not the name of this accident type.",
+        "C": "Terrain masking concerns radar or signal shadowing by terrain.",
+        "D": "In CFIT the aircraft remains controlled, so the descent is not uncontrolled."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-248-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+    "tcTopicCode": "24.8",
+    "tcTopicTitle": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+      },
+      {
+        "code": "24.8",
+        "title": "Ground Proximity Warning System - Theory, components and inspection/calibration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which pair correctly names the two variations of terrain awareness warning system (TAWS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ground proximity warning system (GPWS) and terrain display system (TDS)"
+      },
+      {
+        "id": "B",
+        "text": "Ground proximity warning system (GPWS) and enhanced ground proximity warning system (EGPWS)"
+      },
+      {
+        "id": "C",
+        "text": "Enhanced ground proximity warning system (EGPWS) and traffic alert system (TAS)"
+      },
+      {
+        "id": "D",
+        "text": "Ground proximity warning system (GPWS) and radio altimeter system (RAS)"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+        "locator": "TP 14038E AV 24.8",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+        "locator": "Ch. 16 – Weather Warning and Other Safety Systems · TAWS variations",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "TAWS exists in two forms: the ground proximity warning system (GPWS) and its more advanced version, the enhanced ground proximity warning system (EGPWS).",
+      "whyOthersAreWrong": {
+        "A": "A terrain display system is not the second TAWS variation.",
+        "C": "A traffic alert system deals with other aircraft, not terrain warning.",
+        "D": "The radio altimeter is an input sensor, not a TAWS variation."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]
