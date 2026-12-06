@@ -6611,5 +6611,685 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-241-021",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the range of frequencies assigned to be used in various types of radio systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 Hz to 300 MHz"
+      },
+      {
+        "id": "B",
+        "text": "3 Hz to 30 kHz"
+      },
+      {
+        "id": "C",
+        "text": "3 MHz to 30 GHz"
+      },
+      {
+        "id": "D",
+        "text": "3 kHz to 300 GHZ"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Radio frequency spectrum",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The radio spectrum used by the various radio systems runs from 3 kHz to 300 GHz.",
+      "whyOthersAreWrong": {
+        "A": "3 Hz to 300 MHz starts too low and ends far short of the radio spectrum's top.",
+        "B": "3 Hz to 30 kHz covers only the lowest sliver of the spectrum.",
+        "C": "3 MHz to 30 GHz omits both ends of the assigned radio range."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-022",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is used to produce an AC signal for radio equipment?",
+    "options": [
+      {
+        "id": "B",
+        "text": "An oscillator"
+      },
+      {
+        "id": "C",
+        "text": "A modulator"
+      },
+      {
+        "id": "D",
+        "text": "An amplifier"
+      },
+      {
+        "id": "A",
+        "text": "A transistor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Oscillators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An oscillator is the unit that generates an AC signal (the carrier or local-oscillator signal) for radio equipment.",
+      "whyOthersAreWrong": {
+        "A": "A transistor is a component used inside oscillators and amplifiers, not the signal-producing unit itself.",
+        "C": "A modulator combines the information signal with the carrier; it does not originate the AC signal.",
+        "D": "An amplifier increases a signal's amplitude; it does not produce the original AC signal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-023",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which phrase best describes a low-pass filter?",
+    "options": [
+      {
+        "id": "C",
+        "text": "A capacitor in parallel and in series"
+      },
+      {
+        "id": "D",
+        "text": "An inductor in parallel and in series"
+      },
+      {
+        "id": "A",
+        "text": "An inductor in series and a capacitor in parallel"
+      },
+      {
+        "id": "B",
+        "text": "A capacitor in parallel and an inductor in parallel"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Low-pass filters",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A low-pass filter is classically an inductor in series with the line and a capacitor in parallel (shunt): the inductor blocks high frequencies while the capacitor shunts them away, passing the lows.",
+      "whyOthersAreWrong": {
+        "B": "Two components both in parallel do not form the series/shunt low-pass arrangement.",
+        "C": "The description omits the series inductor that defines the low-pass network.",
+        "D": "An inductor in parallel with the line would not give the low-pass series-arm behaviour."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-024",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Radio waves that tend to bend with the curvature of the earth are called",
+    "options": [
+      {
+        "id": "A",
+        "text": "earth waves."
+      },
+      {
+        "id": "B",
+        "text": "sky waves."
+      },
+      {
+        "id": "C",
+        "text": "gravity waves."
+      },
+      {
+        "id": "D",
+        "text": "ground waves."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Ground waves",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Radio waves that follow the curvature of the earth along its surface are ground waves.",
+      "whyOthersAreWrong": {
+        "A": "'Earth waves' is not the term used for this propagation mode.",
+        "B": "Sky waves are reflected by the ionosphere back to earth, not bent along the surface.",
+        "C": "'Gravity waves' are not a radio propagation mode."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-025",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which type of amplifier produces a minimum amount of distortion?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Class B amplifier"
+      },
+      {
+        "id": "C",
+        "text": "Class C amplifier"
+      },
+      {
+        "id": "D",
+        "text": "Class D amplifier"
+      },
+      {
+        "id": "A",
+        "text": "Class A amplifier"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Amplifier classes",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A class A amplifier, biased so the device conducts for the whole cycle, produces the least distortion of the amplifier classes listed.",
+      "whyOthersAreWrong": {
+        "B": "Class B introduces crossover distortion at the push-pull handover.",
+        "C": "Class C is highly efficient but very distorted, used for RF power stages with tuned loads.",
+        "D": "Class D switching operation is not the minimum-distortion class in this comparison."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-026",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of wave emanates from the antenna of a radio transmitter?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Ferromagnetic wave"
+      },
+      {
+        "id": "D",
+        "text": "Induced wave"
+      },
+      {
+        "id": "A",
+        "text": "Ionized radio wave"
+      },
+      {
+        "id": "B",
+        "text": "Electromagnetic wave"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Electromagnetic waves",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A transmitting antenna radiates an electromagnetic wave, the coupled electric and magnetic fields that carry radio energy through space.",
+      "whyOthersAreWrong": {
+        "A": "'Ionized radio wave' is not a wave type; ionization is a property of the propagation medium.",
+        "C": "'Ferromagnetic wave' is not a radio wave type.",
+        "D": "'Induced wave' is not the name of the radiated wave."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-027",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The distance from the crest of one radio wave to the crest of the next is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "frequency."
+      },
+      {
+        "id": "B",
+        "text": "amplitude."
+      },
+      {
+        "id": "C",
+        "text": "wavelength."
+      },
+      {
+        "id": "D",
+        "text": "modulation."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Wavelength",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The distance between the crest of one wave and the crest of the next is the wavelength.",
+      "whyOthersAreWrong": {
+        "A": "Frequency is the number of cycles per second, not a distance.",
+        "B": "Amplitude is the height (strength) of the wave, not the crest-to-crest distance.",
+        "D": "Modulation is the impressing of information on a carrier, not a distance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-028",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the process of separating the RF carrier wave from the AF wave?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Amplitude modulation"
+      },
+      {
+        "id": "C",
+        "text": "Demodulation"
+      },
+      {
+        "id": "D",
+        "text": "Filtering"
+      },
+      {
+        "id": "A",
+        "text": "Frequency modulation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Demodulation",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Separating the audio (AF) signal from the RF carrier in a receiver is demodulation, also called detection.",
+      "whyOthersAreWrong": {
+        "A": "Frequency modulation is a way of impressing information on a carrier at the transmitter.",
+        "B": "Amplitude modulation is likewise a transmitting process, not the receiver's separation process.",
+        "D": "Filtering selects frequency bands; the recovery of AF from the carrier is demodulation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-029",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is a true statement concerning space waves?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Space waves travel best above the ionosphere."
+      },
+      {
+        "id": "D",
+        "text": "Space waves have frequencies below 30 kHz."
+      },
+      {
+        "id": "A",
+        "text": "Space waves are limited to line-of-sight reception."
+      },
+      {
+        "id": "B",
+        "text": "Space waves travel only where there is no atmosphere."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Space waves",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Space waves travel in straight lines, so space-wave reception is limited to line-of-sight distances.",
+      "whyOthersAreWrong": {
+        "B": "Space waves travel through the atmosphere along the line of sight; they are not confined to airless space.",
+        "C": "Space waves pass through the ionosphere rather than travelling above it.",
+        "D": "Space waves are the high-frequency (VHF and above) mode, not below 30 kHz."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-241-030",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "24.0",
+    "tcSectionTitle": "Navigation and Communication Systems",
+    "tcTopicCode": "24.1",
+    "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+    "topicPath": [
+      {
+        "code": "24.0",
+        "title": "Navigation and Communication Systems"
+      },
+      {
+        "code": "24.1",
+        "title": "Radio waves and radio signals – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is used to receive a signal of a certain amplitude and produce a signal of greater amplitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An amplifier"
+      },
+      {
+        "id": "B",
+        "text": "An antenna"
+      },
+      {
+        "id": "C",
+        "text": "A modulator"
+      },
+      {
+        "id": "D",
+        "text": "A demodulator"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "TP 14038E AV 24.1",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "24.1",
+        "locator": "Ch. 14 – Radio Theory · Amplifiers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An amplifier takes in a signal of a given amplitude and delivers a signal of greater amplitude.",
+      "whyOthersAreWrong": {
+        "B": "An antenna radiates or collects radio waves; it does not amplify.",
+        "C": "A modulator impresses information onto a carrier; it is not defined by amplitude gain.",
+        "D": "A demodulator recovers the information from a modulated wave."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]

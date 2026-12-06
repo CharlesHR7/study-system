@@ -34,7 +34,8 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
-// Corpus counts (audited state, 2026-12-03): 6,399 draft + 15 approved.
+// Corpus counts (audited state, 2026-12-06): 6,493 draft + 15 approved.
+// (2026-12-03: 6,399 draft; +94 on 2026-12-06 — Eismin Study Guide package, bank E.)
 let draft = 0, approved = 0, other = 0;
 function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -54,7 +55,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 6399, `draft count is 6,399 (got ${draft})`);
+check(draft === 6493, `draft count is 6,493 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

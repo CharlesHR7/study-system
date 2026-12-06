@@ -3292,5 +3292,5969 @@
     "tags": [],
     "status": "draft",
     "version": 1
+  },
+  {
+    "id": "AV-262-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is true concerning a thermal protector for a motor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The thermal protector replaces the circuit breaker for the motor."
+      },
+      {
+        "id": "B",
+        "text": "The thermal protector will open the motor's circuit during an overload condition."
+      },
+      {
+        "id": "C",
+        "text": "A thermal protector is used only on a DC motor."
+      },
+      {
+        "id": "D",
+        "text": "A thermal protector is used only on an AC motor."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Thermal protectors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A thermal protector is a heat-sensitive device in or on the motor that opens the motor's circuit when an overload heats the motor beyond its safe limit.",
+      "whyOthersAreWrong": {
+        "A": "The protector does not replace the circuit breaker; the two protect against different conditions.",
+        "C": "Thermal protectors are used on AC motors as well, not only on DC motors.",
+        "D": "Thermal protectors are used on DC motors as well, not only on AC motors."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is a true statement concerning split-phase motors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are DC motors."
+      },
+      {
+        "id": "B",
+        "text": "They are commonly used for starter motors."
+      },
+      {
+        "id": "C",
+        "text": "They are AC motors."
+      },
+      {
+        "id": "D",
+        "text": "They are reversible motors."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 9 – Electric Motors · Split-phase motors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Split-phase motors are AC motors: single-phase AC machines that use a starting winding displaced in phase to get the motor turning. (Chave oficial: c.)",
+      "whyOthersAreWrong": {
+        "A": "They run on alternating current, not DC.",
+        "B": "Starter motors on aircraft are DC series machines, not split-phase motors.",
+        "D": "Although a split-phase motor can be reversed by swapping its starting-winding leads, the statement the question keys on is its classification as an AC motor."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-004",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Some electric motors have two sets of field windings wound in opposite directions so that the",
+    "options": [
+      {
+        "id": "B",
+        "text": "power output of the motor can be more closely controlled."
+      },
+      {
+        "id": "C",
+        "text": "motor can be operated at any speed within its rated range without a change in power output."
+      },
+      {
+        "id": "D",
+        "text": "motor can be operated in either direction."
+      },
+      {
+        "id": "A",
+        "text": "speed of the motor can be more closely controlled."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Split-field (reversing) motors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Motors wound with two field sets in opposite directions (split-field motors) can be run in either direction by energizing one field set or the other, which is how reversible aircraft actuators are driven.",
+      "whyOthersAreWrong": {
+        "A": "The opposed windings exist for reversing, not for closer speed control.",
+        "B": "They do not provide closer control of power output.",
+        "C": "Running at any speed with unchanged power output is not the purpose of the opposed windings."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-005",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of DC motor is commonly referred to as a constant-speed motor?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Shunt-wound motor"
+      },
+      {
+        "id": "D",
+        "text": "Universal motor"
+      },
+      {
+        "id": "A",
+        "text": "Series-wound motor"
+      },
+      {
+        "id": "B",
+        "text": "Synchronous motor"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Shunt-wound motor – constant speed",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The shunt-wound DC motor holds an almost constant speed as its load changes, so it is known as the constant-speed motor.",
+      "whyOthersAreWrong": {
+        "A": "A series-wound motor's speed varies greatly with load, the opposite behaviour.",
+        "B": "A synchronous motor is an AC machine, not a DC motor type.",
+        "D": "A universal motor runs on AC or DC and does not hold the shunt motor's constant-speed characteristic."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-006",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "One purpose of a growler test is to determine the presence of",
+    "options": [
+      {
+        "id": "A",
+        "text": "an out-of-round commutator."
+      },
+      {
+        "id": "B",
+        "text": "a broken field lead."
+      },
+      {
+        "id": "C",
+        "text": "a shorted armature."
+      },
+      {
+        "id": "D",
+        "text": "a short from F+ to A–."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Growler test",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A growler induces alternating flux in the armature placed on it; a shorted armature coil betrays itself by the growler's action (a hacksaw blade/feeler over the slot vibrates and chatters).",
+      "whyOthersAreWrong": {
+        "A": "An out-of-round commutator is found by measurement and runout checks, not by the growler.",
+        "B": "A broken field lead is a field-circuit fault; the growler tests the armature.",
+        "D": "The growler test described in the text detects shorted (and open/grounded) armature windings, not an F+ to A– short."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-004",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the general types of AC motors used in aircraft systems?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Shaded pole and universal"
+      },
+      {
+        "id": "C",
+        "text": "AC series and capacitor start"
+      },
+      {
+        "id": "D",
+        "text": "Rheostat series and condenser start"
+      },
+      {
+        "id": "A",
+        "text": "Induction and synchronous"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 9 – Electric Motors · Induction and synchronous motors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The two general types of AC motors used in aircraft systems are the induction motor and the synchronous motor.",
+      "whyOthersAreWrong": {
+        "B": "Shaded-pole and universal motors are small special types, not the two general aircraft AC motor classes.",
+        "C": "AC series and capacitor-start describe single-phase starting arrangements, not the two general types.",
+        "D": "Rheostat-series and condenser-start are not the general AC motor classification used."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-005",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The speed of a synchronous AC motor is determined by what characteristic of the motor circuit?",
+    "options": [
+      {
+        "id": "C",
+        "text": "The frequency of the applied voltage"
+      },
+      {
+        "id": "D",
+        "text": "The resistance of the motor circuit"
+      },
+      {
+        "id": "A",
+        "text": "The voltage of the circuit"
+      },
+      {
+        "id": "B",
+        "text": "The current flow of the circuit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 9 – Electric Motors · Synchronous motor speed",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A synchronous motor turns in step with the applied AC frequency (and its pole count), so its speed is determined by the frequency of the applied voltage.",
+      "whyOthersAreWrong": {
+        "A": "Voltage level does not set synchronous speed.",
+        "B": "Current flow follows the load; it does not determine the synchronous speed.",
+        "D": "Circuit resistance does not determine synchronous speed."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-006",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of aircraft utilizes three-phase AC motors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Light single-engine aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Light twin-engine aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Large transport-category aircraft"
+      },
+      {
+        "id": "D",
+        "text": "Turboprop commuter aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 9 – Electric Motors · Three-phase AC motors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Three-phase AC motors, fed from the aircraft's three-phase AC system, are used on large transport-category aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Light single-engine aircraft have no three-phase AC system to feed such motors.",
+        "B": "Light twins likewise normally have only DC and small inverter power.",
+        "D": "Turboprop commuters is not the class named; three-phase motors belong with the full AC systems of large transports."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-007",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of sensor is used for proximity switching, positioning, speed detection, and current sensing applications of brushless DC motors?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Proximity sensors"
+      },
+      {
+        "id": "C",
+        "text": "Split-phase sensors"
+      },
+      {
+        "id": "D",
+        "text": "Hall effect sensors"
+      },
+      {
+        "id": "A",
+        "text": "Limit switches"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Brushless DC motors – Hall effect sensors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Brushless DC motors use Hall effect sensors to detect rotor position for commutation, and the same sensor family serves proximity switching, positioning, speed detection and current sensing.",
+      "whyOthersAreWrong": {
+        "A": "Limit switches are mechanical devices, not the electronic sensors used with brushless DC motors.",
+        "B": "Proximity sensors are one application of the technology, but the sensor type named for these brushless-motor functions is the Hall effect sensor.",
+        "C": "There is no 'split-phase sensor' in this role."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-008",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A certain DC series motor mounted within an aircraft draws more amperes during start than when it is running under its rated load. The most logical conclusion that may be drawn is that",
+    "options": [
+      {
+        "id": "C",
+        "text": "the condition is normal for this type of motor."
+      },
+      {
+        "id": "D",
+        "text": "hysteresis losses have become excessive through armature bushing (or bearing) wear."
+      },
+      {
+        "id": "A",
+        "text": "the starting winding is shorted."
+      },
+      {
+        "id": "B",
+        "text": "the brushes are floating at operating rpm because of weak brush springs."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Series motor starting current",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A DC series motor draws very heavy current at start because there is not yet any counter EMF to oppose the applied voltage; as speed builds, counter EMF rises and the current falls. High starting current is therefore normal for the type.",
+      "whyOthersAreWrong": {
+        "A": "A shorted starting winding is not needed to explain the behaviour; it follows from the absence of counter EMF at standstill.",
+        "B": "Floating brushes would cause sparking and poor running, not the normal start/run current pattern described.",
+        "D": "Bearing wear losses do not explain the normal, repeatable difference between starting and running current."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of electric motor is generally used to start the engine of a typical light aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DC shunt-wound motor"
+      },
+      {
+        "id": "B",
+        "text": "DC series-wound motor"
+      },
+      {
+        "id": "C",
+        "text": "DC compound-wound motor"
+      },
+      {
+        "id": "D",
+        "text": "Synchronous motor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Starter motors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Light-aircraft engine starters use DC series-wound motors because the series winding gives the very high starting torque needed to crank the engine.",
+      "whyOthersAreWrong": {
+        "A": "A shunt motor gives near-constant speed and low starting torque, unsuited to cranking.",
+        "C": "A compound motor is a compromise type and is not the standard starter motor.",
+        "D": "A synchronous motor is an AC machine and cannot serve as a DC starter motor."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What occurs when the like poles of two different magnets are brought close to each other?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The like poles repel."
+      },
+      {
+        "id": "C",
+        "text": "A voltage is produced."
+      },
+      {
+        "id": "D",
+        "text": "Eddy currents are produced."
+      },
+      {
+        "id": "A",
+        "text": "The like poles attract."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Magnetism – poles",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Like magnetic poles repel each other; it is unlike poles that attract.",
+      "whyOthersAreWrong": {
+        "A": "Attraction happens between unlike (north–south) poles, not like poles.",
+        "C": "Bringing magnets together does not by itself produce a voltage; that requires changing flux through a coil.",
+        "D": "Eddy currents are induced in conducting material by changing magnetic fields, not by two magnets approaching."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The direction in which a wire carrying current will move when acted on by a magnetic field is determined by which of the following?",
+    "options": [
+      {
+        "id": "C",
+        "text": "The left-hand motor rule"
+      },
+      {
+        "id": "D",
+        "text": "The magnetic motor rule"
+      },
+      {
+        "id": "A",
+        "text": "The electron theory"
+      },
+      {
+        "id": "B",
+        "text": "The right-hand motor rule"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Left-hand motor rule",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The direction of the force on a current-carrying conductor in a magnetic field is found with the left-hand motor rule (Fleming's left-hand rule).",
+      "whyOthersAreWrong": {
+        "A": "The electron theory explains charge flow; it is not the rule for force direction.",
+        "B": "The right-hand rule applies to generators (and to flux around a conductor), not to the motor force.",
+        "D": "There is no separate 'magnetic motor rule' for this."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-012",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the principal advantage of the series-wound DC motor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High starting torque"
+      },
+      {
+        "id": "B",
+        "text": "Suitable for constant-speed use"
+      },
+      {
+        "id": "C",
+        "text": "Low starting torque"
+      },
+      {
+        "id": "D",
+        "text": "Speed slightly higher when unloaded"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Series-wound motor – starting torque",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The series-wound DC motor's principal advantage is its high starting torque, which is why it is used for engine starters and other high-breakaway loads.",
+      "whyOthersAreWrong": {
+        "B": "Near-constant speed under load is the shunt motor's characteristic, not the series motor's.",
+        "C": "The series motor's torque at start is high, not low.",
+        "D": "A series motor's speed rises sharply when unloaded, which is a hazard of the type, not its advantage."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-013",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the effect of a counter EMF in a motor?",
+    "options": [
+      {
+        "id": "B",
+        "text": "It opposes the applied voltage."
+      },
+      {
+        "id": "C",
+        "text": "It strengthens the applied current."
+      },
+      {
+        "id": "D",
+        "text": "It increases the motor's speed of rotation."
+      },
+      {
+        "id": "A",
+        "text": "It strengthens the applied voltage."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Counter EMF",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Counter EMF is the voltage the motor generates as its armature turns, and by Lenz's law it opposes the applied voltage, limiting the armature current.",
+      "whyOthersAreWrong": {
+        "A": "It opposes, rather than strengthens, the applied voltage.",
+        "C": "By opposing the applied voltage it reduces, not strengthens, the current drawn.",
+        "D": "It does not drive the speed up; it is the self-regulating effect that stabilizes motor current."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-014",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a split field in a DC motor?",
+    "options": [
+      {
+        "id": "C",
+        "text": "To decrease the counter EMF of the motor"
+      },
+      {
+        "id": "D",
+        "text": "To increase the motor's speed of rotation"
+      },
+      {
+        "id": "A",
+        "text": "To reverse the motor's rotation"
+      },
+      {
+        "id": "B",
+        "text": "To increase the starting torque of the motor"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Split-field motors – reversing",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A split field has two oppositely wound field sections; energizing one or the other reverses the field polarity and so reverses the DC motor's rotation, as used in reversible actuators.",
+      "whyOthersAreWrong": {
+        "B": "The split field's purpose is reversing, not raising starting torque.",
+        "C": "It is not fitted to decrease counter EMF.",
+        "D": "It changes direction, not the motor's speed of rotation."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-015",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the most common type of electric motor found on modern light aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DC permanent magnet motors"
+      },
+      {
+        "id": "B",
+        "text": "AC permanent magnet motors"
+      },
+      {
+        "id": "C",
+        "text": "DC electromagnet motors"
+      },
+      {
+        "id": "D",
+        "text": "AC electromagnet motors"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Motor types on light aircraft",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Per Eismin's text, the motors most commonly found on modern light aircraft are DC motors with wound (electromagnet) fields, the long-standard construction for aircraft accessories such as starters, pumps and actuators. (Chave oficial da 7ª edição: c.)",
+      "whyOthersAreWrong": {
+        "A": "Permanent-magnet DC motors are increasingly common, but they are not the type the text identifies as the most common on modern light aircraft.",
+        "B": "AC permanent-magnet motors are not the most common motor type on light aircraft.",
+        "D": "AC electromagnet motors are not the most common motor type on light aircraft."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the typical efficiency of a common brushless DC motor?",
+    "options": [
+      {
+        "id": "B",
+        "text": "60 to 75 percent"
+      },
+      {
+        "id": "C",
+        "text": "85 to 90 percent"
+      },
+      {
+        "id": "D",
+        "text": "95 to 100 percent"
+      },
+      {
+        "id": "A",
+        "text": "40 to 50 percent"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Brushless DC motor efficiency",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A common brushless DC motor is typically 85 to 90 percent efficient, one reason the type is displacing brushed motors.",
+      "whyOthersAreWrong": {
+        "A": "40 to 50 percent is far below brushless DC efficiency.",
+        "B": "60 to 75 percent understates the efficiency of the type.",
+        "D": "95 to 100 percent overstates it; no practical motor approaches 100 percent."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-017",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What general classification of motor is a switched reluctance motor (SRM)?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Brushed DC motor"
+      },
+      {
+        "id": "D",
+        "text": "Brushless DC motor"
+      },
+      {
+        "id": "A",
+        "text": "Brushless AC motor"
+      },
+      {
+        "id": "B",
+        "text": "Induction AC motor"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · Switched reluctance motor (SRM)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The switched reluctance motor is electronically commutated and has neither brushes nor rotor windings, so Eismin classifies it with the brushless DC motors.",
+      "whyOthersAreWrong": {
+        "A": "It is not classed as a brushless AC motor in the text's classification.",
+        "B": "It has no induction rotor action of the induction-motor type.",
+        "C": "It has no brushes, so it cannot be a brushed DC motor."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-018",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of position sensor is used to detect linear position and contains one primary and two secondary wire coils?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A null sensor"
+      },
+      {
+        "id": "B",
+        "text": "A proximity sensor"
+      },
+      {
+        "id": "C",
+        "text": "An RVDT"
+      },
+      {
+        "id": "D",
+        "text": "An LVDT"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 9 – Electric Motors · LVDT position sensors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A linear variable differential transformer (LVDT) senses linear position with one primary coil and two secondary coils, the core's displacement unbalancing the secondaries' output.",
+      "whyOthersAreWrong": {
+        "A": "A 'null sensor' is not the one-primary/two-secondary linear position device described.",
+        "B": "A proximity sensor detects presence, not precise linear position with this coil arrangement.",
+        "C": "An RVDT is the rotary version; the linear device is the LVDT."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-019",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "To what depth is the mica insulation between the commutator bars of a DC generator undercut?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Approximately 0.25 in."
+      },
+      {
+        "id": "C",
+        "text": "Approximately 0.02 in."
+      },
+      {
+        "id": "D",
+        "text": "Never undercut"
+      },
+      {
+        "id": "A",
+        "text": "One-half the width of the mica"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Commutator – undercutting mica",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The mica between commutator bars is undercut to about 0.02 in. so that the mica, which wears more slowly than the copper bars, never stands proud of the bars and lifts the brushes.",
+      "whyOthersAreWrong": {
+        "A": "Half the width of the mica is far deeper than the specified undercut and would weaken the commutator.",
+        "B": "0.25 in. is an order of magnitude too deep for mica undercutting.",
+        "D": "Mica is always undercut on a serviced commutator, precisely because it wears slower than copper."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-020",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A voltage regulator controls generator output by",
+    "options": [
+      {
+        "id": "C",
+        "text": "varying current flow to the generator field coil."
+      },
+      {
+        "id": "D",
+        "text": "motorizing generator to oppose its action."
+      },
+      {
+        "id": "A",
+        "text": "introducing a resistance in generator-to-battery lead in the event of overload."
+      },
+      {
+        "id": "B",
+        "text": "shorting out field coil in the event of overload."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Voltage regulators – field control",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The regulator varies the current flowing in the generator's field coil; stronger field current produces a higher output voltage, weaker field current a lower one.",
+      "whyOthersAreWrong": {
+        "A": "Regulators do not insert resistance in the main generator-to-battery lead.",
+        "B": "Shorting the field coil would collapse the output, not regulate it.",
+        "D": "Motorizing the generator is what the reverse-current cutout exists to prevent, not a regulating method."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-021",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following are true concerning solid-state generator control units (GCUs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GCUs replace contact points with solid-state components."
+      },
+      {
+        "id": "B",
+        "text": "GCUs are considered more reliable than vibrating point-type regulators."
+      },
+      {
+        "id": "C",
+        "text": "GCUs are considered to control system voltage/current to a high degree of accuracy."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Generator control units (GCUs)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Solid-state GCUs do all three: they replace vibrating contact points with electronic components, are more reliable, and hold voltage and current to a high degree of accuracy.",
+      "whyOthersAreWrong": {
+        "A": "True, but it is only one of the three correct statements.",
+        "B": "True, but it is only one of the three correct statements.",
+        "C": "True, but it is only one of the three correct statements."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-022",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a method used for restoring generator field residual magnetism?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Demagnetize the commutator."
+      },
+      {
+        "id": "C",
+        "text": "Reseat the brushes."
+      },
+      {
+        "id": "D",
+        "text": "Energize the armature."
+      },
+      {
+        "id": "A",
+        "text": "Flash the field(s)."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Flashing the field",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Flashing the field means passing a momentary current from a battery through the field coils in the correct direction to restore the residual magnetism the generator needs to start generating.",
+      "whyOthersAreWrong": {
+        "B": "The commutator is not demagnetized to restore field magnetism.",
+        "C": "Reseating brushes restores contact, not residual magnetism.",
+        "D": "Energizing the armature does not re-magnetize the field poles."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-023",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A voltage regulator controls generator voltage by changing the",
+    "options": [
+      {
+        "id": "C",
+        "text": "current in the generator output circuit."
+      },
+      {
+        "id": "D",
+        "text": "resistance of the generator field circuit."
+      },
+      {
+        "id": "A",
+        "text": "resistance in the generator output circuit."
+      },
+      {
+        "id": "B",
+        "text": "residual magnetism of the generator."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Voltage regulation – field circuit",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The regulator inserts and removes resistance in the generator field circuit, changing field current and therefore output voltage.",
+      "whyOthersAreWrong": {
+        "A": "The output circuit carries the load current and is not where regulation is applied.",
+        "B": "Residual magnetism only starts the build-up; it is not the regulated quantity.",
+        "C": "Output current is the result of the load, not the regulator's control variable."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-269-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.9",
+    "tcTopicTitle": "Starter generator – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.9",
+        "title": "Starter generator – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Starter-generators are typically found on which of the following types of aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Piston-engine aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Large transport-category aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Turboprop and small, turbine-powered aircraft"
+      },
+      {
+        "id": "D",
+        "text": "Experimental aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.9",
+        "locator": "TP 14038E AV 26.9",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.9",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Starter-generators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Starter-generators, which crank the engine and then generate, are characteristic of turboprop and small turbine-powered aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Piston-engine aircraft use separate starter motors and alternators/generators.",
+        "B": "Large transports use pneumatic starters and separate engine-driven generators.",
+        "D": "The type is a standard certified installation, not an experimental-aircraft feature."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-024",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The poles of a generator are laminated to",
+    "options": [
+      {
+        "id": "A",
+        "text": "reduce hysteresis losses."
+      },
+      {
+        "id": "B",
+        "text": "reduce flux losses."
+      },
+      {
+        "id": "C",
+        "text": "increase flux concentration."
+      },
+      {
+        "id": "D",
+        "text": "reduce eddy current losses."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Laminated poles – eddy currents",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Laminating the pole pieces breaks up the paths of eddy currents induced in the iron, reducing eddy-current losses and heating.",
+      "whyOthersAreWrong": {
+        "A": "Hysteresis loss is set by the core material and flux cycle, not by laminating.",
+        "B": "Laminations do not reduce the useful flux; they control parasitic currents in the core.",
+        "C": "Flux concentration comes from the pole shape and core material, not from lamination."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-025",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A shunt-wound generator is also known as which of the following?",
+    "options": [
+      {
+        "id": "B",
+        "text": "A parallel-wound generator"
+      },
+      {
+        "id": "C",
+        "text": "A series-parallel generator"
+      },
+      {
+        "id": "D",
+        "text": "A starter generator"
+      },
+      {
+        "id": "A",
+        "text": "A series-wound generator"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Shunt (parallel-wound) generators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a shunt-wound generator the field winding is connected in parallel (shunt) with the armature, so it is also called a parallel-wound generator.",
+      "whyOthersAreWrong": {
+        "A": "A series-wound generator has its field in series with the armature, a different connection.",
+        "C": "Series-parallel describes a compound arrangement, not a plain shunt machine.",
+        "D": "A starter-generator is a machine that both cranks and generates, not a synonym for shunt winding."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-026",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What device is used to convert alternating current, which has been inducted into the loops of the rotating armature of a DC generator, into direct current?",
+    "options": [
+      {
+        "id": "C",
+        "text": "A commutator and brush assembly"
+      },
+      {
+        "id": "D",
+        "text": "An inverter circuit"
+      },
+      {
+        "id": "A",
+        "text": "An alternator stator coil"
+      },
+      {
+        "id": "B",
+        "text": "A rectifier diode assembly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Commutator and brushes",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The commutator, working with the brushes, mechanically rectifies the AC induced in the rotating armature loops into DC at the brushes.",
+      "whyOthersAreWrong": {
+        "A": "A stator coil belongs to an alternator, not to the DC generator's rectifying action.",
+        "B": "Rectifier diodes do this job in an alternator; the DC generator uses a commutator.",
+        "D": "An inverter converts DC to AC, the opposite conversion."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-027",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the points in a vibrator-type voltage regulator stick in the closed position while the generator is operating, what will be the probable result?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generator output voltage will decrease."
+      },
+      {
+        "id": "B",
+        "text": "Generator output voltage will not be affected."
+      },
+      {
+        "id": "C",
+        "text": "Generator output voltage will increase."
+      },
+      {
+        "id": "D",
+        "text": "The reverse-current cutout relay will remove the generator from the line."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Vibrator-type regulators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "With the vibrating points stuck closed, the field receives full current continuously, so the generator over-excites and its output voltage rises.",
+      "whyOthersAreWrong": {
+        "A": "Full field current raises, not lowers, the generated voltage.",
+        "B": "Continuous full field excitation cannot leave the output unaffected.",
+        "D": "The reverse-current cutout only opens when generator voltage falls below battery voltage, the opposite of this condition."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-028",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Assuming that all systems are operating normally, as the aircraft's electrical load is increased, the generator output voltage will",
+    "options": [
+      {
+        "id": "B",
+        "text": "increase and the amperage output will increase."
+      },
+      {
+        "id": "C",
+        "text": "remain constant and the amperage output will increase."
+      },
+      {
+        "id": "D",
+        "text": "remain constant and the amperage output will decrease."
+      },
+      {
+        "id": "A",
+        "text": "decrease and the amperage output will increase."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Generator behaviour under load",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The voltage regulator holds the bus voltage essentially constant; the generator meets a larger load by delivering more current.",
+      "whyOthersAreWrong": {
+        "A": "A working regulator does not let the voltage sag as load increases.",
+        "B": "The voltage is regulated to a set value, not allowed to climb with load.",
+        "D": "More load at constant voltage means more, not less, current."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-029",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If a generator is equipped with a vibrator-type three-unit regulator, the actual time the voltage regulator points remain open",
+    "options": [
+      {
+        "id": "C",
+        "text": "is controlled by the reverse-current cutout relay point clearance."
+      },
+      {
+        "id": "D",
+        "text": "is increased when the external load is greater than the generator output."
+      },
+      {
+        "id": "A",
+        "text": "depends on the load carried by the generator."
+      },
+      {
+        "id": "B",
+        "text": "is controlled by the current limiter point clearance."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Three-unit regulators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The voltage-regulator points of a three-unit regulator cycle open and closed; how long they stay open in each cycle is set by the load the generator is carrying.",
+      "whyOthersAreWrong": {
+        "B": "The points' open time is a regulating action, not a fixed clearance of the current limiter.",
+        "C": "The reverse-current cutout is a separate unit and does not time the voltage-regulator points.",
+        "D": "The open time follows the load demand cycle, not a simple comparison with generator output."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-262-030",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.2",
+    "tcTopicTitle": "DC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.2",
+        "title": "DC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The only practical method of maintaining a constant voltage output from an aircraft generator under varying conditions of speed and load is to vary the",
+    "options": [
+      {
+        "id": "A",
+        "text": "strength of the magnetic field."
+      },
+      {
+        "id": "B",
+        "text": "number of conductors in the armature."
+      },
+      {
+        "id": "C",
+        "text": "speed at which the armature rotates."
+      },
+      {
+        "id": "D",
+        "text": "brush pressure on the commutator segments."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "TP 14038E AV 26.2",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.2",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Voltage regulation – field strength",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Generated voltage depends on field strength, armature conductors and speed; of these, only the magnetic field strength can be varied readily in service, through the field current.",
+      "whyOthersAreWrong": {
+        "B": "The number of armature conductors is fixed by the machine's construction.",
+        "C": "Armature speed follows the engine and cannot be trimmed to hold voltage.",
+        "D": "Brush pressure affects commutation and wear, not the generated voltage level."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-269-004",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.9",
+    "tcTopicTitle": "Starter generator – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.9",
+        "title": "Starter generator – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What types of brushes can be replaced on a starter-generator without seating?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Instant seating brushes"
+      },
+      {
+        "id": "C",
+        "text": "Instant filming brushes"
+      },
+      {
+        "id": "D",
+        "text": "Copper brushes"
+      },
+      {
+        "id": "A",
+        "text": "Carbon brushes"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.9",
+        "locator": "TP 14038E AV 26.9",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.9",
+        "locator": "Ch. 10 – Generators and Related Control Circuits · Starter-generator brushes",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Instant filming brushes are made to form their film and seat almost immediately, so they can be fitted to a starter-generator without a separate seating (running-in) procedure.",
+      "whyOthersAreWrong": {
+        "A": "Plain carbon brushes require seating so the brush face matches the commutator.",
+        "B": "'Instant seating' is not the type that can be installed without seating.",
+        "D": "Copper brushes are not used as starter-generator brushes in this application."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-007",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The voltage output of an alternator may be regulated by controlling the",
+    "options": [
+      {
+        "id": "B",
+        "text": "current of the field circuit."
+      },
+      {
+        "id": "C",
+        "text": "resistance in the rotor windings."
+      },
+      {
+        "id": "D",
+        "text": "exciter frequency."
+      },
+      {
+        "id": "A",
+        "text": "speed of the alternator."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Alternator regulation – field control",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Alternator output is regulated by controlling the current in the field (rotor) circuit: more field current gives a stronger magnetic field and higher output.",
+      "whyOthersAreWrong": {
+        "A": "Alternator speed is set by the engine drive and is not the regulating variable.",
+        "C": "The rotor winding resistance is a fixed property of the winding.",
+        "D": "The exciter is not regulated by changing its frequency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-008",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A CSD is used to drive a typical AC alternator in order to maintain which of the following?",
+    "options": [
+      {
+        "id": "C",
+        "text": "A constant frequency"
+      },
+      {
+        "id": "D",
+        "text": "A constant wattage"
+      },
+      {
+        "id": "A",
+        "text": "A constant voltage"
+      },
+      {
+        "id": "B",
+        "text": "A constant current"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Constant-speed drive (CSD)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A constant-speed drive holds the alternator at the constant speed needed to keep the AC output frequency constant as engine speed varies.",
+      "whyOthersAreWrong": {
+        "A": "Voltage is held by the voltage regulator, not by the CSD.",
+        "B": "Current depends on the electrical load, not on the drive.",
+        "D": "Wattage is the product of voltage and load current; the CSD's job is frequency through constant speed."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An integrated drive generator (IDG) combines which of the following units into one housing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The generator and the voltage regulator"
+      },
+      {
+        "id": "B",
+        "text": "The generator and the constant-speed drive"
+      },
+      {
+        "id": "C",
+        "text": "The GCU and the constant-speed drive"
+      },
+      {
+        "id": "D",
+        "text": "The GCU and the alternator"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Integrated drive generator (IDG)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The IDG packages the constant-speed drive and the AC generator together in a single housing, driven from the engine gearbox.",
+      "whyOthersAreWrong": {
+        "A": "The voltage regulator is a separate control unit, not part of the IDG housing combination.",
+        "C": "The GCU is an electronic control box, not combined with the CSD in the IDG.",
+        "D": "The combination in one housing is generator plus CSD, not GCU plus alternator."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is typically used to cool an IDG?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Oil"
+      },
+      {
+        "id": "C",
+        "text": "Air"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulic fluid"
+      },
+      {
+        "id": "A",
+        "text": "Water"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · IDG cooling",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An IDG is cooled by oil, which also lubricates the drive; the oil is itself cooled in a fuel/oil or air/oil heat exchanger.",
+      "whyOthersAreWrong": {
+        "A": "Water is not used to cool an IDG.",
+        "C": "Air cooling is used on smaller alternators, not on the IDG.",
+        "D": "Hydraulic fluid serves the aircraft's hydraulic systems, not IDG cooling."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A VSCF alternator system uses which of the following to maintain a constant AC frequency?",
+    "options": [
+      {
+        "id": "C",
+        "text": "A generator control unit"
+      },
+      {
+        "id": "D",
+        "text": "A frequency control unit"
+      },
+      {
+        "id": "A",
+        "text": "Solid-state electronic circuits"
+      },
+      {
+        "id": "B",
+        "text": "A constant-speed drive"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · VSCF systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A VSCF system lets the generator run at variable speed and uses solid-state electronic circuits (a cycloconverter/inverter stage) to deliver constant-frequency AC.",
+      "whyOthersAreWrong": {
+        "B": "Using a constant-speed drive is the conventional IDG approach that VSCF eliminates.",
+        "C": "A GCU controls and protects the system but does not itself convert variable frequency to constant frequency.",
+        "D": "There is no separate 'frequency control unit' doing the conversion; the power electronics do it."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-012",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the frequency of an alternator dependent on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltage"
+      },
+      {
+        "id": "B",
+        "text": "RPM"
+      },
+      {
+        "id": "C",
+        "text": "Current"
+      },
+      {
+        "id": "D",
+        "text": "Wattage rating"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Alternator frequency",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Alternator frequency is proportional to the speed of rotation, so it depends on RPM (and the number of poles).",
+      "whyOthersAreWrong": {
+        "A": "Voltage depends on field strength and speed, but frequency is set by rotational speed.",
+        "C": "Current is determined by the load, not by the frequency relationship.",
+        "D": "The wattage rating is a capacity limit, not the determinant of frequency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-013",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What type of rectifier is employed on a DC alternator?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Three-phase, full-wave"
+      },
+      {
+        "id": "C",
+        "text": "Single-phase, half-wave"
+      },
+      {
+        "id": "D",
+        "text": "Single-phase, full-wave"
+      },
+      {
+        "id": "A",
+        "text": "Three-phase, half-wave"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Rectifiers – three-phase full-wave",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A DC alternator uses a three-phase, full-wave rectifier, giving smooth DC from all three stator phases.",
+      "whyOthersAreWrong": {
+        "A": "Half-wave rectification would waste half of each cycle and is not used.",
+        "C": "The alternator's stator is three-phase, not single-phase.",
+        "D": "Single-phase full-wave does not apply to a three-phase machine."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-014",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many diodes are used in the rectifier for a typical aircraft DC alternator?",
+    "options": [
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      },
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Rectifier diodes",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The three-phase full-wave bridge of a typical DC alternator uses six diodes, one pair for each phase.",
+      "whyOthersAreWrong": {
+        "A": "Three diodes would give only half-wave rectification.",
+        "C": "One diode cannot rectify a three-phase output.",
+        "D": "Four diodes form a single-phase bridge, not the three-phase bridge used."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-015",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the frequency of most aircraft alternating currents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 Hz"
+      },
+      {
+        "id": "B",
+        "text": "120 Hz"
+      },
+      {
+        "id": "C",
+        "text": "220 Hz"
+      },
+      {
+        "id": "D",
+        "text": "400 Hz"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · 400 Hz AC power",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Aircraft AC systems are standardized on 400 Hz, a frequency high enough to keep transformers and motors light for airborne use.",
+      "whyOthersAreWrong": {
+        "A": "15 Hz is far below any aircraft power frequency.",
+        "B": "120 Hz is not an aircraft standard frequency.",
+        "C": "220 Hz is not an aircraft standard frequency."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Most light-aircraft DC alternators contain which of the following?",
+    "options": [
+      {
+        "id": "B",
+        "text": "A permanent-magnet field"
+      },
+      {
+        "id": "C",
+        "text": "A rotating field"
+      },
+      {
+        "id": "D",
+        "text": "A three-phase field"
+      },
+      {
+        "id": "A",
+        "text": "A stationary field"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Rotating-field alternators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In the light-aircraft DC alternator the field winding rotates with the rotor and the output is taken from the stationary stator windings.",
+      "whyOthersAreWrong": {
+        "A": "A stationary field with a rotating output winding describes the older DC generator arrangement.",
+        "B": "The field is an electromagnet fed through slip rings, not a permanent magnet.",
+        "D": "'Three-phase' describes the stator output winding arrangement, not the field."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-017",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is not a component used in a DC alternator?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Brush"
+      },
+      {
+        "id": "D",
+        "text": "Armature"
+      },
+      {
+        "id": "A",
+        "text": "Commutator"
+      },
+      {
+        "id": "B",
+        "text": "Rectifier"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Alternator components – no commutator",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A DC alternator has no commutator: its AC is rectified electronically by diodes, and the brushes feed the rotating field through slip rings.",
+      "whyOthersAreWrong": {
+        "B": "The rectifier (diode assembly) is an essential part of the DC alternator.",
+        "C": "Brushes are used, feeding the rotor field through slip rings.",
+        "D": "The armature (stator) windings are where the output is generated."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-018",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After disassembly of the unit, which instrument would be used to test a field winding of a DC alternator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltmeter"
+      },
+      {
+        "id": "B",
+        "text": "Ammeter"
+      },
+      {
+        "id": "C",
+        "text": "Ohmmeter"
+      },
+      {
+        "id": "D",
+        "text": "Growler"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Testing alternator windings",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A disconnected field winding is checked with an ohmmeter for continuity and correct resistance.",
+      "whyOthersAreWrong": {
+        "A": "A voltmeter measures voltage on a live circuit, not the condition of a removed winding.",
+        "B": "An ammeter measures current flow, not winding continuity.",
+        "D": "A growler tests armatures of DC machines, not alternator field (rotor) windings."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-019",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does a voltage regulator control the output of a DC alternator?",
+    "options": [
+      {
+        "id": "B",
+        "text": "By varying the resistance of the rectifier circuit"
+      },
+      {
+        "id": "C",
+        "text": "By varying the resistance of the stator circuit"
+      },
+      {
+        "id": "D",
+        "text": "By varying the resistance of the field circuit"
+      },
+      {
+        "id": "A",
+        "text": "By varying the resistance of the armature circuit"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Alternator regulation – field circuit",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The regulator varies the resistance in the field circuit, which changes field current and so controls the alternator's output voltage.",
+      "whyOthersAreWrong": {
+        "A": "The armature (stator output) circuit is not throttled to regulate output.",
+        "B": "The rectifier circuit converts AC to DC and is not the regulating path.",
+        "C": "The stator circuit carries the output; regulation acts on the field."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-020",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What types of aircraft are most likely to employ an AC alternator?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Light single-engine aircraft"
+      },
+      {
+        "id": "D",
+        "text": "Light twin-engine aircraft"
+      },
+      {
+        "id": "A",
+        "text": "Transport-category aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Corporate aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · AC alternators – applications",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Full AC alternator systems with constant-frequency power are standard on transport-category aircraft.",
+      "whyOthersAreWrong": {
+        "B": "Corporate aircraft may use them, but the class most associated with AC alternators is transport category.",
+        "C": "Light single-engine aircraft normally use a DC alternator system.",
+        "D": "Light twins likewise normally use DC alternators."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-021",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the maximum power output of the B-787 starter generators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "120 kVA"
+      },
+      {
+        "id": "B",
+        "text": "150 kVA"
+      },
+      {
+        "id": "C",
+        "text": "180 kVA"
+      },
+      {
+        "id": "D",
+        "text": "250 kVA"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Boeing 787 starter generators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each of the four variable-frequency starter generators on the B-787 is rated at 250 kVA maximum output.",
+      "whyOthersAreWrong": {
+        "A": "120 kVA is below the B-787 starter-generator rating.",
+        "B": "150 kVA is below the B-787 starter-generator rating.",
+        "C": "180 kVA is below the B-787 starter-generator rating."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-022",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The part of a DC alternator power system that prevents the reverse flow of current from the battery to the alternator is the",
+    "options": [
+      {
+        "id": "B",
+        "text": "voltage regulator."
+      },
+      {
+        "id": "C",
+        "text": "differential reverse-current relay."
+      },
+      {
+        "id": "D",
+        "text": "rectifier."
+      },
+      {
+        "id": "A",
+        "text": "reverse-current cutout relay."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Reverse-current protection – rectifier",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a DC alternator system the rectifier diodes pass current in one direction only, so current cannot flow backward from the battery into the alternator.",
+      "whyOthersAreWrong": {
+        "A": "A reverse-current cutout relay is a DC generator component; the alternator's diodes make it unnecessary.",
+        "B": "The voltage regulator controls output level, not reverse flow.",
+        "C": "A differential reverse-current relay belongs to generator systems, not to the alternator's diode protection."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-023",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What device is used to change direct current to alternating current?",
+    "options": [
+      {
+        "id": "C",
+        "text": "An inverter"
+      },
+      {
+        "id": "D",
+        "text": "A transformer"
+      },
+      {
+        "id": "A",
+        "text": "An AC-DC alternator"
+      },
+      {
+        "id": "B",
+        "text": "A DC-AC alternator"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Inverters",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An inverter converts direct current from the battery or DC bus into alternating current for equipment that needs AC power.",
+      "whyOthersAreWrong": {
+        "A": "There is no unit called an AC-DC alternator performing this conversion.",
+        "B": "There is no unit called a DC-AC alternator performing this conversion.",
+        "D": "A transformer changes AC voltage levels but cannot work from a DC input."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-024",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many engine DC alternators are used on the Cirrus SR-20 aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Cirrus SR-20 alternators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The Cirrus SR-20 has two engine-driven DC alternators (a main alternator and a second, standby alternator).",
+      "whyOthersAreWrong": {
+        "A": "The type certificate design uses two alternators, not one.",
+        "C": "Three engine alternators are not fitted to the SR-20.",
+        "D": "Four engine alternators are not fitted to the SR-20."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-025",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the main voltage-sensitive control component found in the circuitry for a light single-engine solid-state ACU?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Variable resistor"
+      },
+      {
+        "id": "C",
+        "text": "Zener diode"
+      },
+      {
+        "id": "D",
+        "text": "Reverse bias transistor"
+      },
+      {
+        "id": "A",
+        "text": "Relay contact points"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Alternator control unit (ACU) – Zener diode",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The Zener diode is the voltage-sensitive reference element in the light-aircraft solid-state alternator control unit, breaking down at a set voltage to trigger regulation.",
+      "whyOthersAreWrong": {
+        "A": "Relay contact points belong to the older vibrating-point regulators the ACU replaces.",
+        "B": "A variable resistor is a passive adjustment, not the voltage-sensing trigger.",
+        "D": "Transistors switch in the ACU, but the voltage reference is the Zener diode."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-026",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What units are used as the main power generators on the B-787?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Integrated drive generators"
+      },
+      {
+        "id": "D",
+        "text": "Static inverters"
+      },
+      {
+        "id": "A",
+        "text": "Starter generators"
+      },
+      {
+        "id": "B",
+        "text": "VSCF generators"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Boeing 787 main generators",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The B-787's main engine generators are variable-frequency starter generators, which also crank the engines for starting.",
+      "whyOthersAreWrong": {
+        "B": "VSCF generators are a different system using power electronics to fix frequency; the 787 uses variable-frequency starter generators.",
+        "C": "IDGs, with an integral constant-speed drive, are used on conventional 400 Hz aircraft, not on the 787.",
+        "D": "Static inverters convert DC to AC for emergency loads; they are not the main generators."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-027",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the output frequency of the AC voltage of the B-787 starter generators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "400 Hz"
+      },
+      {
+        "id": "B",
+        "text": "800 Hz"
+      },
+      {
+        "id": "C",
+        "text": "180 to 400 Hz"
+      },
+      {
+        "id": "D",
+        "text": "360 to 800 Hz"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Boeing 787 variable frequency",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The B-787 starter generators produce variable-frequency AC from 360 to 800 Hz, following engine speed.",
+      "whyOthersAreWrong": {
+        "A": "400 Hz is the constant frequency of conventional systems, not the 787's variable output.",
+        "B": "800 Hz is only the top of the range, not the full output band.",
+        "C": "180 to 400 Hz is below the 787 starter-generator frequency band."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-028",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The brushes of a typical DC alternator connect to which of the following?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Commutator"
+      },
+      {
+        "id": "C",
+        "text": "Diodes"
+      },
+      {
+        "id": "D",
+        "text": "Armature"
+      },
+      {
+        "id": "A",
+        "text": "Slip rings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Brushes and slip rings",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The brushes of a DC alternator ride on slip rings, feeding DC excitation to the rotating field winding.",
+      "whyOthersAreWrong": {
+        "B": "A commutator belongs to a DC generator; the alternator has slip rings.",
+        "C": "The brushes do not connect to the rectifier diodes.",
+        "D": "The brushes feed the field circuit, not the armature output directly."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-029",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What component(s) inside a DC alternator changes the AC voltage produced by the armature winding into DC voltage?",
+    "options": [
+      {
+        "id": "C",
+        "text": "The diodes"
+      },
+      {
+        "id": "D",
+        "text": "The ACU"
+      },
+      {
+        "id": "A",
+        "text": "The field coil"
+      },
+      {
+        "id": "B",
+        "text": "The brushes"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Rectifier diodes",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The rectifier diodes inside the alternator convert the AC generated in the stator (armature) winding into the DC delivered to the aircraft.",
+      "whyOthersAreWrong": {
+        "A": "The field coil produces the magnetic field; it does not rectify.",
+        "B": "The brushes only carry field current to the slip rings.",
+        "D": "The ACU regulates the field; it does not perform the AC-to-DC conversion."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-263-030",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.3",
+    "tcTopicTitle": "AC generation – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.3",
+        "title": "AC generation – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What unit is often used on a transport-category aircraft to drive an emergency generator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The static inverter"
+      },
+      {
+        "id": "B",
+        "text": "The CSD"
+      },
+      {
+        "id": "C",
+        "text": "The IGD"
+      },
+      {
+        "id": "D",
+        "text": "The RAT"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "TP 14038E AV 26.3",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.3",
+        "locator": "Ch. 11 – Alternators, Inverters, and Related Controls · Ram air turbine (RAT)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "On transport-category aircraft an emergency generator is commonly driven by a ram air turbine (RAT), which deploys into the airstream after a total power failure.",
+      "whyOthersAreWrong": {
+        "A": "A static inverter converts battery DC to AC but does not generate the emergency power itself.",
+        "B": "A CSD drives a main alternator from an engine, which is unavailable after total engine failure.",
+        "C": "'IGD' is not the emergency drive unit (the IDG is an engine-driven main generator unit)."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-003",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the maximum current output of the two alternators employed in the power distribution system for the Cirrus SR-20 aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 A and 20 A"
+      },
+      {
+        "id": "B",
+        "text": "100 A and 20 A"
+      },
+      {
+        "id": "C",
+        "text": "250 A and 50 A"
+      },
+      {
+        "id": "D",
+        "text": "200 A and 100 A"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Cirrus SR-20 power distribution",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In the Cirrus SR-20 system described by Eismin, the two alternators are rated at 100 A (main) and 20 A (standby).",
+      "whyOthersAreWrong": {
+        "A": "50 A and 20 A understates the main alternator's rating.",
+        "C": "250 A and 50 A are far above the SR-20's alternator ratings.",
+        "D": "200 A and 100 A are far above the SR-20's alternator ratings."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-004",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How often must the two sealed lead-acid batteries in the aft portion of the fuselage of a Cirrus SR-20 be replaced?",
+    "options": [
+      {
+        "id": "B",
+        "text": "2 years of service or 500 flight hours"
+      },
+      {
+        "id": "C",
+        "text": "3 years of service or 1000 flight hours"
+      },
+      {
+        "id": "D",
+        "text": "4 years of service or 1000 flight hours"
+      },
+      {
+        "id": "A",
+        "text": "1 year of service or 200 flight hours"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Cirrus SR-20 batteries",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Eismin's description of the SR-20 gives a replacement limit of 2 years of service or 500 flight hours for the two sealed lead-acid batteries.",
+      "whyOthersAreWrong": {
+        "A": "1 year or 200 hours is shorter than the stated replacement interval.",
+        "C": "3 years or 1000 hours exceeds the stated replacement interval.",
+        "D": "4 years or 1000 hours exceeds the stated replacement interval."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-005",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following states the purpose of an electrical-load analysis?",
+    "options": [
+      {
+        "id": "C",
+        "text": "To determine that the aircraft's electric power system will not be overloaded"
+      },
+      {
+        "id": "D",
+        "text": "To determine the intermittent loads of the aircraft"
+      },
+      {
+        "id": "A",
+        "text": "To determine the output of the aircraft generators"
+      },
+      {
+        "id": "B",
+        "text": "To determine that the essential electrical loads will not discharge the aircraft's battery"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Electrical-load analysis",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An electrical-load analysis adds up all the aircraft's electrical loads to prove the power system (generators, batteries, buses) will not be overloaded in any operating condition.",
+      "whyOthersAreWrong": {
+        "A": "Generator output is a design rating; the analysis checks the loads against the system, not the output itself.",
+        "B": "Protecting essential loads is a design goal, but the analysis's stated purpose is to show the system will not be overloaded.",
+        "D": "Intermittent loads are one input to the analysis, not its purpose."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-006",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which units consist of an inductive pickup used to sense the current flow through the main power distribution leads of an aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relays"
+      },
+      {
+        "id": "B",
+        "text": "Contactors"
+      },
+      {
+        "id": "C",
+        "text": "Load controllers"
+      },
+      {
+        "id": "D",
+        "text": "Current transformers"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Current transformers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Current transformers use an inductive pickup around the main power leads to sense current flow without breaking into the circuit, feeding load indication and control.",
+      "whyOthersAreWrong": {
+        "A": "Relays switch circuits; they do not sense current by inductive pickup.",
+        "B": "Contactors are heavy-duty switches, not current-sensing pickups.",
+        "C": "Load controllers act on the sensed information; the inductive sensing unit itself is the current transformer."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-007",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is true concerning a single-wire electrical system?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The battery is only connected at the positive terminal."
+      },
+      {
+        "id": "C",
+        "text": "One wire is used to connect all electric components to the positive bus."
+      },
+      {
+        "id": "D",
+        "text": "The positive bus consists of one wire."
+      },
+      {
+        "id": "A",
+        "text": "The aircraft's metal structure is used to distribute the negative voltage signal."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Single-wire systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a single-wire system each load gets one (positive) wire and the return path is the aircraft's metal structure, which distributes the negative (ground) side.",
+      "whyOthersAreWrong": {
+        "B": "The battery is connected at both terminals; the structure forms the return path.",
+        "C": "Components are not all tied to the positive bus by one shared wire; each has its own feed wire.",
+        "D": "The positive side is a bus system of many wires, not a single wire."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-008",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which FAR specifies the general requirements for the electric power distribution system found on transport-category aircraft?",
+    "options": [
+      {
+        "id": "C",
+        "text": "FAR Part 43"
+      },
+      {
+        "id": "D",
+        "text": "FAR Part 25"
+      },
+      {
+        "id": "A",
+        "text": "FAR Part 23"
+      },
+      {
+        "id": "B",
+        "text": "FAR Part 65"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · FAR Part 25",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Transport-category electric power systems are specified under FAR Part 25 (airworthiness standards for transport category airplanes).",
+      "whyOthersAreWrong": {
+        "A": "Part 23 covers normal-category (light) aircraft, not transport category.",
+        "B": "Part 65 covers certification of airmen, not aircraft power systems.",
+        "C": "Part 43 covers maintenance and inspection rules, not design requirements."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On most large aircraft, which units are used to change the AC voltage produced by the generators to 28-V DC power?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rectifier units"
+      },
+      {
+        "id": "B",
+        "text": "DC couplers"
+      },
+      {
+        "id": "C",
+        "text": "R-T units"
+      },
+      {
+        "id": "D",
+        "text": "T-R units"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Transformer-rectifier units",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Transformer-rectifier (T-R) units convert generator AC into 28-V DC on most large aircraft.",
+      "whyOthersAreWrong": {
+        "A": "'Rectifier units' alone omits the transformer stage that defines the T-R unit named in the text.",
+        "B": "DC couplers are not the AC-to-DC conversion units described.",
+        "C": "'R-T units' reverses the accepted name of the transformer-rectifier unit."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which is a true statement concerning the split-bus power distribution system?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The aircraft generators are connected to the same bus only in emergency situations."
+      },
+      {
+        "id": "C",
+        "text": "There is no need for an emergency bus, since the system uses two independent buses."
+      },
+      {
+        "id": "D",
+        "text": "The aircraft generators typically operate connected to the same bus."
+      },
+      {
+        "id": "A",
+        "text": "The aircraft generators are never connected to the same distribution bus."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Split-bus systems",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In a split-bus system each generator feeds its own bus and the generators are never paralleled onto the same distribution bus.",
+      "whyOthersAreWrong": {
+        "B": "Split-bus generators are not combined onto one bus even in emergencies; a failed side is powered by bus ties under the split-bus logic described, not by paralleling the generators.",
+        "C": "Emergency/essential buses still exist in split-bus architectures.",
+        "D": "Operating both generators on one bus describes a parallel system, not a split-bus system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When is the hot battery bus on the Boeing 727 connected to the battery?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Only during emergency operations"
+      },
+      {
+        "id": "D",
+        "text": "Never"
+      },
+      {
+        "id": "A",
+        "text": "Only during flight"
+      },
+      {
+        "id": "B",
+        "text": "Always"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Hot battery bus",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The hot battery bus is connected directly to the battery at all times, so it stays powered even with every switch off, feeding items such as clocks and entry lights.",
+      "whyOthersAreWrong": {
+        "A": "It is not connected only in flight; it is permanently live.",
+        "C": "It is not limited to emergencies; it is always connected.",
+        "D": "'Never' is the opposite of the hot bus concept."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-012",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On most light single-engine aircraft, the master switch contains two independent poles and throws. These two independent poles and throws are used to control which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The battery master solenoid and the alternator voltage regulator"
+      },
+      {
+        "id": "B",
+        "text": "The battery master solenoid and the radio equipment master solenoid"
+      },
+      {
+        "id": "C",
+        "text": "The avionics master solenoid and the alternator voltage regulator"
+      },
+      {
+        "id": "D",
+        "text": "The battery master solenoid and the starter solenoid"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Master switch",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "On light single-engine aircraft the two sections of the master switch control the battery master solenoid and the alternator field through its voltage regulator.",
+      "whyOthersAreWrong": {
+        "B": "There is no radio equipment master solenoid controlled by the master switch sections.",
+        "C": "The avionics master is a separate switch; the master switch's second section controls the alternator side.",
+        "D": "The starter solenoid is controlled by the start switch, not by the master switch."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-013",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the voltage output of the four main engine starter generators on a Boeing B-787?",
+    "options": [
+      {
+        "id": "B",
+        "text": "220 V AC"
+      },
+      {
+        "id": "C",
+        "text": "235 V AC"
+      },
+      {
+        "id": "D",
+        "text": "400 V AC"
+      },
+      {
+        "id": "A",
+        "text": "115 V AC"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Boeing 787 starter generators – voltage",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The four B-787 starter generators each deliver 235 V AC, the higher voltage keeping currents (and cable weight) down for their 250 kVA rating.",
+      "whyOthersAreWrong": {
+        "A": "115 V AC is the conventional aircraft AC voltage, not the 787 starter-generator output.",
+        "B": "220 V AC is below the 787 starter-generator output voltage.",
+        "D": "400 V AC is not the 787 starter-generator output voltage."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-014",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the frequency output of the four main engine starter generators on a Boeing B-787?",
+    "options": [
+      {
+        "id": "C",
+        "text": "235 to 400 Hz"
+      },
+      {
+        "id": "D",
+        "text": "360 to 800 Hz"
+      },
+      {
+        "id": "A",
+        "text": "100 Hz"
+      },
+      {
+        "id": "B",
+        "text": "400 Hz"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Boeing 787 starter generators – frequency",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The B-787 starter generators output variable-frequency AC over the range of 360 to 800 Hz.",
+      "whyOthersAreWrong": {
+        "A": "100 Hz is far below the starter-generator band.",
+        "B": "400 Hz is the constant frequency of conventional systems, not the 787's variable range.",
+        "C": "235 to 400 Hz mixes the voltage figure (235 V) with a wrong frequency band."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-015",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When the power distribution system of a large aircraft automatically disconnects electrical loads in the event of a system failure, it is known as which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No-break power transfer"
+      },
+      {
+        "id": "B",
+        "text": "Load shedding"
+      },
+      {
+        "id": "C",
+        "text": "Bus power transfer"
+      },
+      {
+        "id": "D",
+        "text": "Load controlling"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Load shedding",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Automatically disconnecting (dropping) electrical loads to protect the remaining power system after a failure is load shedding.",
+      "whyOthersAreWrong": {
+        "A": "No-break power transfer is switching between sources without interrupting power, not dropping loads.",
+        "C": "Bus power transfer moves a bus from one source to another; it is not the shedding of loads.",
+        "D": "'Load controlling' is not the term for automatic load disconnection."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-265-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.5",
+    "tcTopicTitle": "Power distribution – Theory and application",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.5",
+        "title": "Power distribution – Theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many 50-Ah batteries are used on the Airbus A-380 aircraft for DC backup power?",
+    "options": [
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      },
+      {
+        "id": "A",
+        "text": "1"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "TP 14038E AV 26.5",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.5",
+        "locator": "Ch. 12 – Power Distribution Systems · Airbus A-380 batteries",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The Airbus A-380 uses three 50-Ah batteries for DC backup power, as described in Eismin's power distribution chapter.",
+      "whyOthersAreWrong": {
+        "A": "One battery is not the A-380's DC backup fit.",
+        "B": "Two batteries understates the A-380 installation described.",
+        "D": "Four batteries overstates the A-380 installation described."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-268-002",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.8",
+    "tcTopicTitle": "Aircraft electrical systems – Wiring diagram interpretation",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.8",
+        "title": "Aircraft electrical systems – Wiring diagram interpretation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On Beechcraft electrical schematics, the location of a component is identified by which of the following?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Location zone"
+      },
+      {
+        "id": "D",
+        "text": "Location code"
+      },
+      {
+        "id": "A",
+        "text": "Installation zone"
+      },
+      {
+        "id": "B",
+        "text": "Installation code"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.8",
+        "locator": "TP 14038E AV 26.8",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.8",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Beechcraft schematics – installation zones",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Beechcraft identifies component location on its electrical schematics by installation zone, the numbered airframe zone where the component sits.",
+      "whyOthersAreWrong": {
+        "B": "'Installation code' is not the Beechcraft schematic location method named in the text.",
+        "C": "'Location zone' is not the term Beechcraft uses on the schematics.",
+        "D": "'Location code' is not the term Beechcraft uses on the schematics."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-009",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If one switch is used to control all navigation lights, the lights are most likely connected",
+    "options": [
+      {
+        "id": "A",
+        "text": "in series with each other and in parallel with the switch."
+      },
+      {
+        "id": "B",
+        "text": "in series with each other and in series with the switch."
+      },
+      {
+        "id": "C",
+        "text": "in parallel with each other and in parallel with the switch."
+      },
+      {
+        "id": "D",
+        "text": "in parallel with each other and in series with the switch."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Lighting circuits",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Lamps fed from one switch are wired in parallel with each other, so each gets full voltage and one failure does not kill the rest, while the single switch sits in series with the group to control them all.",
+      "whyOthersAreWrong": {
+        "A": "Lamps in series would share voltage and all go out if one failed.",
+        "B": "Series lamps with a series switch has the same lamp problem and is not the arrangement used.",
+        "C": "A switch in parallel with the lamps would short the supply when closed instead of controlling them."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-010",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many lights are needed for the position light system found on modern aircraft?",
+    "options": [
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      },
+      {
+        "id": "A",
+        "text": "1"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Position lights",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The position (navigation) light system has three lights: red at the left wingtip, green at the right wingtip and white at the tail.",
+      "whyOthersAreWrong": {
+        "A": "One light cannot show the three required positions/colours.",
+        "B": "Two lights omit one of the three required positions.",
+        "D": "Four lights overstates the standard three-light position system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-011",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static dischargers are installed on aircraft to bleed off static electricity. Elimination of static electricity is desired in order to do which of the following?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Keep the passengers and/or the crew from experiencing static electricity shocks."
+      },
+      {
+        "id": "D",
+        "text": "Prevent false indications on the aircraft's instruments."
+      },
+      {
+        "id": "A",
+        "text": "Reduce radio receiver interference."
+      },
+      {
+        "id": "B",
+        "text": "Prevent opposition and surges in the aircraft's generated-power system."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Static dischargers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Static dischargers bleed built-up static charge off the airframe gradually, preventing the sudden discharges that cause radio receiver interference (static noise).",
+      "whyOthersAreWrong": {
+        "B": "Dischargers have nothing to do with the generated-power system's operation.",
+        "C": "Passenger shocks are a minor nuisance; the design purpose given is protecting radio reception.",
+        "D": "False instrument indications are not the stated purpose of static dischargers."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-012",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the mean time before failure of a common LED used for aircraft lighting systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 and 200 h of operation"
+      },
+      {
+        "id": "B",
+        "text": "1000 and 2000 h of operation"
+      },
+      {
+        "id": "C",
+        "text": "10,000 and 20,000 h of operation"
+      },
+      {
+        "id": "D",
+        "text": "100,000 and 200,000 h of operation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · LED lighting – MTBF",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Aircraft lighting LEDs have a mean time before failure in the 10,000 to 20,000 hour range, far beyond incandescent lamps.",
+      "whyOthersAreWrong": {
+        "A": "100–200 h is incandescent-lamp territory, not LED life.",
+        "B": "1,000–2,000 h understates LED service life.",
+        "D": "100,000–200,000 h overstates the figure given for aircraft lighting LEDs."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-013",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What color is the position light located on the right wing tip?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Blue"
+      },
+      {
+        "id": "C",
+        "text": "White"
+      },
+      {
+        "id": "D",
+        "text": "Green"
+      },
+      {
+        "id": "A",
+        "text": "Red"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Position light colours",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The right (starboard) wingtip position light is green; the left is red and the tail light is white.",
+      "whyOthersAreWrong": {
+        "A": "Red is the colour of the left (port) wingtip light.",
+        "B": "Blue is not a position light colour.",
+        "C": "White is the tail position light colour."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-014",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following units are replaced by proximity sensors on many state-of-the-art aircraft?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Limit switches"
+      },
+      {
+        "id": "D",
+        "text": "Temperature sensors"
+      },
+      {
+        "id": "A",
+        "text": "Landing-gear control units"
+      },
+      {
+        "id": "B",
+        "text": "Flap actuator switches"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Proximity sensors",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Proximity sensors have taken over the job of limit switches on many modern aircraft, sensing position without mechanical contact.",
+      "whyOthersAreWrong": {
+        "A": "Landing-gear control units are control electronics, not items replaced by proximity sensors.",
+        "B": "Flap actuator switches is not the general replacement named; the sensors replace limit switches wherever position must be sensed.",
+        "D": "Temperature sensors measure heat, a different function from position sensing."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-015",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the term for an unwanted circuit disconnection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A cross short"
+      },
+      {
+        "id": "B",
+        "text": "An open circuit"
+      },
+      {
+        "id": "C",
+        "text": "A short to ground"
+      },
+      {
+        "id": "D",
+        "text": "A completed circuit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Open circuits",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "An unwanted disconnection in a circuit is an open circuit: the current path is broken where it should be complete.",
+      "whyOthersAreWrong": {
+        "A": "A cross short is an unwanted connection between circuits, not a disconnection.",
+        "C": "A short to ground is an unwanted connection to structure, not a disconnection.",
+        "D": "A completed circuit is the normal, wanted condition."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-016",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the use of a maintenance control display unit, what is meant by the term flightdeck effects?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The action taken by the flight crew after a system failure"
+      },
+      {
+        "id": "C",
+        "text": "The maintenance action required after a system failure"
+      },
+      {
+        "id": "D",
+        "text": "The EICAS or annunciator display caused by a system failure"
+      },
+      {
+        "id": "A",
+        "text": "The effect on the aircraft of an in-flight fault"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Flight deck effects",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "'Flight deck effects' are the indications the crew actually sees on the flight deck (EICAS messages or annunciators) as a result of a system failure, which the maintenance system correlates with faults.",
+      "whyOthersAreWrong": {
+        "A": "The term names the displayed effect, not the physical effect of the fault on the aircraft.",
+        "B": "Crew actions after a failure are procedures, not 'flight deck effects'.",
+        "C": "The maintenance action is the response, not the flight deck effect itself."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-017",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What device has been installed on many new aircraft as a solid-state replacement for a limit switch and is used to monitor landing gear position?",
+    "options": [
+      {
+        "id": "C",
+        "text": "HID sensors"
+      },
+      {
+        "id": "D",
+        "text": "Limit sensors"
+      },
+      {
+        "id": "A",
+        "text": "Proximity sensors"
+      },
+      {
+        "id": "B",
+        "text": "Ballast transformers"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Proximity sensors – landing gear",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Solid-state proximity sensors are fitted in place of mechanical limit switches to monitor landing gear position (downlock/uplock) with no contacting parts to wear.",
+      "whyOthersAreWrong": {
+        "B": "Ballast transformers power discharge lighting; they do not sense gear position.",
+        "C": "HID sensors are not the limit-switch replacement described.",
+        "D": "'Limit sensors' is not the name of the solid-state device described."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-018",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the integrated central maintenance system used for diagnostics and maintenance on the Airbus A-380 aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data loading and configuration system"
+      },
+      {
+        "id": "B",
+        "text": "Integrated avionics unit"
+      },
+      {
+        "id": "C",
+        "text": "Integrated modular avionics (IMA)"
+      },
+      {
+        "id": "D",
+        "text": "Onboard maintenance system (OMS)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Airbus A-380 OMS",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The A-380's integrated central maintenance system is the Onboard Maintenance System (OMS), used for diagnostics and maintenance access.",
+      "whyOthersAreWrong": {
+        "A": "Data loading and configuration is one function available, not the name of the central maintenance system.",
+        "B": "'Integrated avionics unit' is not the name of the A-380 maintenance system.",
+        "C": "IMA is the A-380's modular avionics architecture, not its maintenance system."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AV-267-019",
+    "ratingCode": "E",
+    "examCode": "AV",
+    "tcSectionCode": "26.0",
+    "tcSectionTitle": "Electrical Systems",
+    "tcTopicCode": "26.7",
+    "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+    "topicPath": [
+      {
+        "code": "26.0",
+        "title": "Electrical Systems"
+      },
+      {
+        "code": "26.7",
+        "title": "Aircraft electrical systems – Troubleshooting and repair"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following instruments can be used to test fiber optical cable?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Optical digital multimeter"
+      },
+      {
+        "id": "C",
+        "text": "Fiber-optic signal meter"
+      },
+      {
+        "id": "D",
+        "text": "A optical light test unit"
+      },
+      {
+        "id": "A",
+        "text": "Optical time domain reflectometer"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "TP 14038E",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "TP 14038E AV 26.7",
+        "note": ""
+      },
+      {
+        "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+        "area": "Avionics",
+        "topic": "26.7",
+        "locator": "Ch. 13 – Design and Maintenance of Aircraft Electrical Systems · Fibre-optic testing – OTDR",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Fibre-optic cable is tested with an optical time domain reflectometer (OTDR), which launches light pulses and analyses the reflections to locate losses and faults.",
+      "whyOthersAreWrong": {
+        "B": "There is no standard 'optical digital multimeter' for fibre testing.",
+        "C": "A 'fiber-optic signal meter' is not the instrument named for this test.",
+        "D": "'A optical light test unit' is not the instrument named for fibre-optic testing."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   }
 ]
