@@ -98,8 +98,8 @@ export default async function HubAircraftPage({
     <div className="space-y-6">
       <div className="space-y-2">
         <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href="/app/hub-one">
-            <ArrowLeft className="h-4 w-4" /> <T k="hbBackToHubOne" />
+          <Link href={ROUTES.hubCases}>
+            <ArrowLeft className="h-4 w-4" /> <T k="hbBackToCases" />
           </Link>
         </Button>
         <div className="flex flex-wrap items-center justify-between gap-3">

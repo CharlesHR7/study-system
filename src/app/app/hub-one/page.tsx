@@ -1,21 +1,15 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine, ArrowLeft, DoorOpen, MessageCircleQuestion, Sparkles } from 'lucide-react';
+import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine, ArrowLeft, DoorOpen, MessageCircleQuestion } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { getForumUmbrella, getOpenForumFlags } from '@/lib/forum/server';
-import { isUnansweredLate } from '@/lib/rooms/core';
 import { getOpenRoomFlags, listCommunityRooms } from '@/lib/rooms/server';
 import { Plural, T } from '@/lib/i18n';
-import { hubSeedNoteKey, type HubPinDescriptor } from '@/lib/hub/constants';
-import {
-  getHubAircraftLabels,
-  getHubAircraftList,
-} from '@/lib/hub/aircraft';
+import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
-import HubAreaNav from '@/components/hub/HubAreaNav';
 import { LevelPins } from '@/components/hub/LevelPin';
 import {
   ModerationQueue,
@@ -27,7 +21,6 @@ import {
 } from '@/components/hub/ModerationQueue';
 import { ROUTES } from '@/lib/routes';
 
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -39,6 +32,19 @@ import {
 
 export const dynamic = 'force-dynamic';
 
+/**
+ * Home do Hub One — a porta da comunidade. Desde a decisão do dono
+ * de 5/dez/2026 ~21:23, o interior NÃO é uma página longa com as
+ * áreas empilhadas: são TRÊS CARTÕES DE ENTRADA, um por área, no
+ * mesmo jeito dos cartões das licenças no Lobby — o aluno escolhe o
+ * que quer ver e entra mais a fundo na página da área:
+ *   Hub (Casos e Soluções) → /app/hub-one/cases
+ *   Dúvidas e Respostas    → /app/hub-one/questions
+ *   Comunidades            → /app/hub-one/rooms
+ * Os cartões carregam os contadores vivos da casa. As âncoras
+ * antigas (#hub-cases/#hub-qa/#hub-rooms) vivem nos cartões, para
+ * links guardados continuarem a aterrar na área certa.
+ */
 export default async function HubOneIndexPage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
@@ -56,85 +62,21 @@ export default async function HubOneIndexPage() {
   const aircraftNames: Record<string, string> = {};
   for (const a of aircraftList) aircraftNames[a.slug] = a.name;
 
-  // Guarda-chuva (fase 1): dados das outras duas áreas + contadores.
+  // Contadores dos três cartões + faixa de actividade.
   const weekStart = (() => {
     const d = new Date();
     d.setHours(0, 0, 0, 0);
     d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); // segunda-feira
     return d;
   })();
-  const [forumUmbrella, communityRooms, foundingPost, validatedThisWeek] = await Promise.all([
+  const [forumUmbrella, communityRooms, totalCases, validatedThisWeek] = await Promise.all([
     getForumUmbrella(),
     listCommunityRooms(),
-    prisma.hubPost
-      .findFirst({
-        orderBy: { createdAt: 'asc' },
-        select: { id: true, title: true, aircraft: true, createdAt: true },
-      })
-      .catch(() => null),
+    prisma.hubPost.count().catch(() => 0),
     prisma.hubValidation
       .count({ where: { annulledAt: null, createdAt: { gte: weekStart } } })
       .catch(() => 0),
   ]);
-
-  const [postCounts, validatedCounts, recentValidated] = await Promise.all([
-    prisma.hubPost.groupBy({ by: ['aircraft'], _count: { _all: true } }),
-    prisma.hubValidation.groupBy({
-      by: ['postId'],
-      where: { annulledAt: null },
-      _count: { _all: true },
-    }),
-    prisma.hubValidation.findMany({
-      where: { annulledAt: null },
-      orderBy: { createdAt: 'desc' },
-      take: 5,
-      include: {
-        post: {
-          select: {
-            id: true,
-            title: true,
-            aircraft: true,
-            authorId: true,
-            author: { select: { email: true, username: true } },
-          },
-        },
-      },
-    }),
-  ]);
-
-  // Pins de nível dos autores das validações recentes (por aeronave do post).
-  const recentPinsByAuthor = new Map<string, HubPinDescriptor[]>();
-  {
-    const distinct = new Map<string, { email: string; username: string | null; aircraft: string }>();
-    for (const v of recentValidated) {
-      distinct.set(v.post.authorId, {
-        email: v.post.author.email,
-        username: v.post.author.username,
-        aircraft: v.post.aircraft,
-      });
-    }
-    await Promise.all(
-      [...distinct.entries()].map(async ([id, u]) => {
-        const prof = await getHubProfile({ id, email: u.email, username: u.username });
-        recentPinsByAuthor.set(id, hubPinDescriptors(prof, { aircraft: u.aircraft, labels: aircraftLabels }));
-      }),
-    );
-  }
-
-  // Validações por aeronave: resolve os posts validados.
-  const validatedPostIds = validatedCounts.map((v) => v.postId);
-  const validatedPosts = validatedPostIds.length
-    ? await prisma.hubPost.findMany({
-        where: { id: { in: validatedPostIds } },
-        select: { aircraft: true },
-      })
-    : [];
-  const validatedByAircraft: Record<string, number> = {};
-  for (const p of validatedPosts) {
-    validatedByAircraft[p.aircraft] = (validatedByAircraft[p.aircraft] ?? 0) + 1;
-  }
-  const postsByAircraft: Record<string, number> = {};
-  for (const c of postCounts) postsByAircraft[c.aircraft] = c._count._all;
 
   // Fila de moderação (só moderadores): sinalizações abertas, propostas
   // de fusão pendentes e moderadores nomeados. try/catch: as tabelas
@@ -276,9 +218,6 @@ export default async function HubOneIndexPage() {
       {/* Disclaimer */}
       <HubDisclaimer />
 
-      {/* Chips âncora fixos das três áreas (emenda aprovada 4/dez) */}
-      <HubAreaNav />
-
       {/* Faixa de actividade em CONTADORES — transversal em números,
           nunca em lista (desenho aprovado): perguntas sem resposta ·
           validados da semana · fila de validação de quem tem direitos. */}
@@ -414,253 +353,116 @@ export default async function HubOneIndexPage() {
         />
       )}
 
-      {/* ═══ ÁREA 1 — Casos e Soluções (listagem própria, nunca feed
-          misto com as outras áreas — condição do 07) ═══ */}
-      <section id="hub-cases" className="scroll-mt-32 space-y-6">
-        <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-          <T k="huChipCases" />
-        </h2>
+      {/* ═══ OS TRÊS CARTÕES DE ENTRADA — um por área (decisão do
+          dono, 5/dez/2026 ~21:23). Cada cartão abre a área em
+          profundidade na sua página; as listagens vivem lá dentro,
+          nunca empilhadas aqui. ═══ */}
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {/* Cartão 1 — Hub (Casos e Soluções) */}
+        <Link id="hub-cases" href={ROUTES.hubCases} className="block scroll-mt-32">
+          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                  <Plane className="h-5 w-5 text-white" />
+                </span>
+                <T k="huCardHubName" />
+              </CardTitle>
+              <CardDescription className="text-xs text-[#64748b]">
+                <T k="huChipCases" />
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="pt-0">
+              <p className="text-sm leading-relaxed text-[#334155]">
+                <T k="huCardHubDesc" />
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2 text-xs text-[#334155]">
+                <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1">
+                  <Plural count={totalCases} one="hbPostOne" many="hbPostMany" />
+                </span>
+                <span className="rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-2.5 py-1 text-[#15803d]">
+                  <Plural
+                    count={validatedThisWeek}
+                    one="huCountValidatedWeek1"
+                    many="huCountValidatedWeekN"
+                  />
+                </span>
+              </div>
+              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+                <T k="huCardEnter" /> →
+              </p>
+            </CardContent>
+          </Card>
+        </Link>
 
-        {/* O caso que abriu a casa — destaque único do post fundador */}
-        {foundingPost && (
-          <Link
-            href={`/app/hub-one/${foundingPost.aircraft}/${foundingPost.id}`}
-            className="block rounded-[26px] border border-[#f59e0b] bg-[#fffbeb] p-5 shadow-sm transition hover:-translate-y-0.5"
-          >
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#92400e]">
-              <Sparkles className="h-4 w-4" /> <T k="huFoundingCase" />
-            </div>
-            <div className="mt-1.5 text-base font-bold text-[#0d213f]">{foundingPost.title}</div>
-            <div className="text-xs text-[#64748b]">
-              {aircraftNames[foundingPost.aircraft] ?? foundingPost.aircraft}
-            </div>
-          </Link>
-        )}
+        {/* Cartão 2 — Dúvidas e Respostas */}
+        <Link id="hub-qa" href={ROUTES.hubQuestions} className="block scroll-mt-32">
+          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                  <MessageCircleQuestion className="h-5 w-5 text-white" />
+                </span>
+                <T k="huCardQAName" />
+              </CardTitle>
+              <CardDescription className="text-xs text-[#64748b]">
+                <T k="huChipQA" />
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="pt-0">
+              <p className="text-sm leading-relaxed text-[#334155]">
+                <T k="huCardQADesc" />
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2 text-xs text-[#334155]">
+                <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-[#92400e]">
+                  <Plural
+                    count={forumUmbrella.unansweredCount}
+                    one="huCountUnanswered1"
+                    many="huCountUnansweredN"
+                  />
+                </span>
+              </div>
+              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+                <T k="huCardEnter" /> →
+              </p>
+            </CardContent>
+          </Card>
+        </Link>
 
-      {/* Aircraft shelves */}
-      <div className="space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-            <T k="hbPickAircraft" />
-          </h2>
-          <Link
-            href="/app/hub-one/new-aircraft"
-            className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0d213f] hover:bg-[#f7f8fa]"
-          >
-            <Plane className="h-3.5 w-3.5" /> <T k="hbOpenAircraft" />
-          </Link>
-        </div>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {aircraftList.map((a) => {
-            const noteKey = hubSeedNoteKey(a.slug);
-            return (
-            <Link key={a.slug} href={`/app/hub-one/${a.slug}`} className="block">
-              <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
-                <CardHeader className="pb-2">
-                  <CardTitle className="flex items-center gap-2 text-sm text-[#0d213f]">
-                    <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
-                      <Plane className="h-4 w-4 text-white" />
-                    </span>
-                    {a.name}
-                    {!a.official && (
-                      <Badge className="border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
-                        <T k="hbCommunitySpace" />
-                      </Badge>
-                    )}
-                  </CardTitle>
-                  <CardDescription className="text-xs text-[#64748b]">
-                    {noteKey ? <T k={noteKey} /> : (a.note ?? '')}
-                  </CardDescription>
-                </CardHeader>
-                <CardContent className="pt-0">
-                  <div className="flex gap-2 text-xs text-[#334155]">
-                    <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1">
-                      <Plural count={postsByAircraft[a.slug] ?? 0} one="hbPostOne" many="hbPostMany" />
-                    </span>
-                    <span className="rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-2.5 py-1 text-[#15803d]">
-                      <Plural
-                        count={validatedByAircraft[a.slug] ?? 0}
-                        one="hbValidatedOneW"
-                        many="hbValidatedManyW"
-                      />
-                    </span>
-                  </div>
-                </CardContent>
-              </Card>
-            </Link>
-            );
-          })}
-        </div>
+        {/* Cartão 3 — Comunidades (Salas da Comunidade) */}
+        <Link id="hub-rooms" href={ROUTES.hubRooms} className="block scroll-mt-32">
+          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                  <DoorOpen className="h-5 w-5 text-white" />
+                </span>
+                <T k="huCardRoomsName" />
+              </CardTitle>
+              <CardDescription className="text-xs text-[#64748b]">
+                <T k="huChipRooms" />
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="pt-0">
+              <p className="text-sm leading-relaxed text-[#334155]">
+                <T k="huCardRoomsDesc" />
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2 text-xs text-[#334155]">
+                <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1">
+                  <Plural
+                    count={communityRooms.length}
+                    one="huCardRoomsCount1"
+                    many="huCardRoomsCountN"
+                  />
+                </span>
+              </div>
+              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+                <T k="huCardEnter" /> →
+              </p>
+            </CardContent>
+          </Card>
+        </Link>
       </div>
-
-      {/* Recently validated */}
-      {recentValidated.length > 0 && (
-        <div className="space-y-3">
-          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-            <T k="hbRecent" />
-          </h2>
-          <div className="space-y-2">
-            {recentValidated.map((v) => (
-              <Link
-                key={v.id}
-                href={`/app/hub-one/${v.post.aircraft}/${v.post.id}`}
-                className="block rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 hover:bg-[#f7f8fa]"
-              >
-                <div className="flex flex-wrap items-center gap-2">
-                  <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                    <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedBadge" />
-                  </Badge>
-                  <span className="text-sm font-semibold text-[#0d213f]">{v.post.title}</span>
-                </div>
-                <div className="mt-1 text-xs text-[#64748b]">
-                  {aircraftNames[v.post.aircraft] ?? v.post.aircraft} · <T k="hbBy" />{' '}
-                  {hubDisplayName(v.post.author)}{' '}
-                  <LevelPins pins={recentPinsByAuthor.get(v.post.authorId) ?? []} />
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      )}
-      </section>
-
-      {/* ═══ ÁREA 2 — Dúvidas e Respostas (listagem própria; os
-          carimbos são Sem resposta / Respondida / Resposta aceite —
-          NUNCA "solução": disciplina de vocabulário do 06) ═══ */}
-      <section id="hub-qa" className="scroll-mt-32 space-y-4">
-        <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-          <T k="huChipQA" />
-        </h2>
-
-        {forumUmbrella.unanswered.length > 0 && (
-          <div className="space-y-2">
-            <h3 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-              <T k="huUnansweredFirst" />
-            </h3>
-            {forumUmbrella.unanswered.map((topic) => {
-              const late = isUnansweredLate(topic.createdAt, new Date());
-              return (
-                <Link
-                  key={topic.id}
-                  href={`/app/forum/topic/${topic.id}`}
-                  className="block rounded-2xl border border-[#f59e0b] bg-[#fffbeb] px-4 py-3 hover:bg-[#fef3c7]"
-                >
-                  <div className="flex flex-wrap items-center gap-2">
-                    <Badge className="gap-1 bg-[#fef3c7] text-[#92400e] border border-[#f59e0b]" variant="secondary">
-                      <MessageCircleQuestion className="h-3 w-3" /> <T k="huStampUnanswered" />
-                    </Badge>
-                    <span className="text-sm font-semibold text-[#0d213f]">{topic.title}</span>
-                    {late && (
-                      <span className="rounded-full bg-[#b91c1c] px-2 py-0.5 text-[11px] font-bold text-white">
-                        <T k="huLateMark" />
-                      </span>
-                    )}
-                  </div>
-                  <div className="mt-1 text-xs text-[#64748b]">
-                    {topic.authorName} · {topic.createdAt.toLocaleDateString('en-CA')}
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        )}
-
-        {forumUmbrella.recent.length > 0 && (
-          <div className="space-y-2">
-            <h3 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-              <T k="huRecentQuestions" />
-            </h3>
-            {forumUmbrella.recent.map((topic) => (
-              <Link
-                key={topic.id}
-                href={`/app/forum/topic/${topic.id}`}
-                className="block rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 hover:bg-[#f7f8fa]"
-              >
-                <div className="flex flex-wrap items-center gap-2">
-                  {topic.hasAccepted ? (
-                    <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                      <BadgeCheck className="h-3 w-3" /> <T k="huStampAccepted" />
-                    </Badge>
-                  ) : topic.replyCount > 0 ? (
-                    <Badge className="gap-1 bg-[#e0e7ff] text-[#3730a3] border border-[#c7d2fe]" variant="secondary">
-                      <T k="huStampAnswered" />
-                    </Badge>
-                  ) : (
-                    <Badge className="gap-1 bg-[#fef3c7] text-[#92400e] border border-[#f59e0b]" variant="secondary">
-                      <T k="huStampUnanswered" />
-                    </Badge>
-                  )}
-                  <span className="text-sm font-semibold text-[#0d213f]">{topic.title}</span>
-                </div>
-                <div className="mt-1 text-xs text-[#64748b]">
-                  {topic.authorName} ·{' '}
-                  <Plural count={topic.replyCount} one="rmReplies1" many="rmRepliesN" />
-                </div>
-              </Link>
-            ))}
-          </div>
-        )}
-
-        <div>
-          <Button asChild variant="outline" className="btn-outline-light h-10">
-            <Link href={ROUTES.forum}>
-              <T k="huSeeForum" />
-            </Link>
-          </Button>
-        </div>
-      </section>
-
-      {/* ═══ ÁREA 3 — Salas da Comunidade (directório separado e
-          rotulado; as salas NUNCA entram nas listagens por aeronave) ═══ */}
-      <section id="hub-rooms" className="scroll-mt-32 space-y-4">
-        <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-          <T k="huChipRooms" />
-        </h2>
-        {communityRooms.length === 0 ? (
-          <p className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] px-5 py-4 text-sm text-[#64748b]">
-            <T k="huRoomsEmpty" />
-          </p>
-        ) : (
-          <>
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {communityRooms.slice(0, 3).map((room) => (
-                <Link key={room.id} href={`/app/hub-one/rooms/${room.slug}`} className="block">
-                  <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
-                    <CardHeader className="pb-2">
-                      <CardTitle className="flex items-center gap-2 text-sm text-[#0d213f]">
-                        <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
-                          <DoorOpen className="h-4 w-4 text-white" />
-                        </span>
-                        {room.name}
-                      </CardTitle>
-                      <CardDescription className="text-xs text-[#64748b]">
-                        <T k="rmMemberLabel" />
-                      </CardDescription>
-                    </CardHeader>
-                    <CardContent className="pt-0">
-                      <div className="flex gap-2 text-xs text-[#334155]">
-                        <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1">
-                          <Plural count={room.postCount} one="hbPostOne" many="hbPostMany" />
-                        </span>
-                        <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1 uppercase">
-                          {room.language}
-                        </span>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </Link>
-              ))}
-            </div>
-            <div>
-              <Button asChild variant="outline" className="btn-outline-light h-10">
-                <Link href={ROUTES.hubRooms}>
-                  <T k="rmTitle" />
-                </Link>
-              </Button>
-            </div>
-          </>
-        )}
-      </section>
 
       {/* Rodapé do guarda-chuva: como funciona + nota permanente de
           vocabulário (a diferença dos dois carimbos, sempre visível). */}

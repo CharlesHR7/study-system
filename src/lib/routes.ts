@@ -208,6 +208,10 @@ export const ROUTES = {
 
   // Hub One (comunidade por aeronave)
   hubOne: '/app/hub-one',
+  // Áreas do Hub One como páginas próprias (dono, 5/dez/2026 ~21:23):
+  // a home mostra três cartões de entrada — um por área.
+  hubCases: '/app/hub-one/cases',
+  hubQuestions: '/app/hub-one/questions',
 
   // Fórum da comunidade — Dúvidas & Respostas (geral, ao lado do Hub)
   forum: '/app/forum',

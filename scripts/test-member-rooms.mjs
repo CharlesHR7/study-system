@@ -164,8 +164,22 @@ const hubPage = read('src/app/app/hub-one/page.tsx');
 for (const anchor of ['id="hub-cases"', 'id="hub-qa"', 'id="hub-rooms"']) {
   check(`Hub One: âncora ${anchor}`, hubPage.includes(anchor));
 }
-check('Hub One: chips âncora presentes', hubPage.includes('HubAreaNav'));
+// Interior por cartões (decisão do dono, 5/dez/2026 ~21:23): a home
+// mostra três cartões de entrada — um por área — e cada área abre na
+// sua página. Sem chips âncora, sem listagens empilhadas na home.
+check('Hub One: sem chips âncora (desenho substituído)', !hubPage.includes('HubAreaNav'));
+check(
+  'Hub One: cartões ligam às três áreas',
+  hubPage.includes('ROUTES.hubCases') && hubPage.includes('ROUTES.hubQuestions') && hubPage.includes('ROUTES.hubRooms'),
+);
+check(
+  'Hub One: nomes dos cartões do dono',
+  hubPage.includes('huCardHubName') && hubPage.includes('huCardQAName') && hubPage.includes('huCardRoomsName'),
+);
+check('Hub One: listagens NÃO vivem na home', !hubPage.includes('forumUmbrella.unanswered.map') && !hubPage.includes('aircraftList.map'));
 check('Hub One: salas vêm do directório real', hubPage.includes('listCommunityRooms'));
+check('Casos: página própria com prateleiras', read('src/app/app/hub-one/cases/page.tsx').includes('getHubAircraftList'));
+check('Dúvidas: página própria com dados do fórum', read('src/app/app/hub-one/questions/page.tsx').includes('getForumUmbrella'));
 check('Fórum: dados do guarda-chuva existem', read('src/lib/forum/server.ts').includes('getForumUmbrella'));
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURE(S)`);
