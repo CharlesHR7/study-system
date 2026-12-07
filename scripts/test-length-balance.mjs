@@ -1,0 +1,58 @@
+/* Equilíbrio de comprimento das opções — cursos Training (tríade).
+   Achado do proprietário (2026-12-06 ~23:24, testado por ele próprio):
+   "se o cara escolhe sempre a resposta maior ele sempre passa" — nas
+   pools da tríade a chave era a opção unicamente mais longa em 89,2%
+   dos itens (acaso ≈ 25%) e excedia o distractor mais longo em >25%
+   em 82,1%: o comprimento da chave era um sinal de resposta.
+   Regra da casa (EQUIPE.md, "Regras da casa que se somam"): o
+   comprimento da chave não pode carregar sinal —
+   (1) NENHUM item com a chave > 1,25× o distractor mais longo;
+   (2) a taxa de itens com a chave unicamente mais longa, por curso,
+       fica em torno do acaso (~25%); esta guarda falha acima de 40%
+       (tecto de regressão, não a meta — a meta de produção é 20–35%).
+   Âmbito: pools dos cursos Training (hf1, dgr1, cs1), que alimentam
+   os testes rápidos de lição, as provas de módulo e as Provas Finais.
+   Run from the repo root:  node scripts/test-length-balance.mjs
+*/
+import fs from 'node:fs';
+import path from 'node:path';
+
+let failures = 0;
+let checks = 0;
+function check(label, cond, extra = '') {
+  checks += 1;
+  if (cond) console.log(`  ok  ${label}`);
+  else {
+    failures += 1;
+    console.log(`FAIL  ${label} ${extra}`);
+  }
+}
+
+const COURSES = ['hf1', 'dgr1', 'cs1'];
+const FLAG_RATIO = 1.25;
+const RATE_CEILING = 0.40;
+
+for (const slug of COURSES) {
+  const root = path.join('data', 'fam', slug);
+  const items = [];
+  for (const entry of fs.readdirSync(root).sort()) {
+    const qf = path.join(root, entry, 'questions.json');
+    if (fs.existsSync(qf)) items.push(...JSON.parse(fs.readFileSync(qf, 'utf8')));
+  }
+  let uniq = 0;
+  const flagged = [];
+  for (const q of items) {
+    const key = q.options.find((o) => o.id === q.correctOptionId);
+    const maxD = Math.max(...q.options.filter((o) => o.id !== q.correctOptionId).map((o) => o.text.trim().length));
+    const keyLen = key.text.trim().length;
+    if (keyLen > maxD) uniq += 1;
+    if (keyLen > FLAG_RATIO * maxD) flagged.push(`${q.id} (key ${keyLen} vs longest distractor ${maxD})`);
+  }
+  const rate = uniq / items.length;
+  console.log(`${slug}: ${items.length} items, key uniquely longest ${(100 * rate).toFixed(1)}%, flagged ${flagged.length}`);
+  check(`${slug}: no item with key >1.25x the longest distractor`, flagged.length === 0, flagged.slice(0, 10).join('; '));
+  check(`${slug}: key-uniquely-longest rate <= 40% regression ceiling`, rate <= RATE_CEILING, `got ${(100 * rate).toFixed(1)}%`);
+}
+
+console.log(failures === 0 ? `\nALL PASS (${checks} checks)` : `\n${failures} FAILURE(S)`);
+process.exit(failures === 0 ? 0 : 1);
