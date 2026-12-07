@@ -13,6 +13,7 @@ import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverA
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
+import FamLessonFlow, { type FlowSection } from '@/components/fam/FamLessonFlow';
 import FamLessonTracker from '@/components/fam/FamLessonTracker';
 
 import { Button } from '@/components/ui/button';
@@ -169,21 +170,50 @@ export default async function FamLessonsPage({
             .map((s) => ({ id: s.id, title: s.title! }))}
         />
 
-        {/* Lesson sections */}
-        <div className="space-y-6">
-          {displaySections.map((s) => (
-            <section
-              key={s.id}
-              id={s.id}
-              className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
-            >
-              <div
-                className="lesson-prose"
-                dangerouslySetInnerHTML={{ __html: s.html }}
-              />
-            </section>
-          ))}
-        </div>
+        {/* Lesson sections. Nos cursos Training, a progressão é por
+            lição com teste rápido (regra da tríade, 2026-12-06): o
+            FamLessonFlow monta a cadeia de desbloqueio. Nos cursos FAM,
+            a renderização é a de sempre, sem cadeia. */}
+        {isTrainingCourse(course) ? (
+          <FamLessonFlow
+            courseSlug={course.slug}
+            moduleId={mod.id}
+            sections={displaySections.map((s): FlowSection => {
+              const m = s.title?.match(/^Lesson\s+(\d+)\.(\d+)/);
+              return {
+                id: s.id,
+                title: s.title,
+                html: s.html,
+                topicCode: m ? `${Number(m[1])}.${Number(m[2])}` : null,
+              };
+            })}
+            prevRef={
+              prev
+                ? { moduleId: prev.id, topicCode: `${num - 1}.${prev.lessonCount}` }
+                : null
+            }
+            nextHref={
+              next
+                ? ROUTES.famCourseSub(course.slug, `${next.id}/lessons`)
+                : ROUTES.famCourse(course.slug)
+            }
+          />
+        ) : (
+          <div className="space-y-6">
+            {displaySections.map((s) => (
+              <section
+                key={s.id}
+                id={s.id}
+                className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+              >
+                <div
+                  className="lesson-prose"
+                  dangerouslySetInnerHTML={{ __html: s.html }}
+                />
+              </section>
+            ))}
+          </div>
+        )}
 
         {/* Prev / next */}
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">

@@ -38,15 +38,22 @@ export default function FamLessonTracker({
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const ids = new Set(sections.map((s) => s.id));
-    const rec = loadLessonsDone(courseSlug, moduleId);
-    const kept = rec.done.filter((id) => ids.has(id));
-    // A página é a fonte da verdade do total: regrava já saneado.
-    saveLessonsDone(courseSlug, moduleId, { total: sections.length, done: kept });
-    setDone(kept);
-    setBest(bestModuleTestPercentage(courseSlug, moduleId));
-    setPassed(hasPassedModuleTest(courseSlug, moduleId));
-    setReady(true);
+    const reload = () => {
+      const ids = new Set(sections.map((s) => s.id));
+      const rec = loadLessonsDone(courseSlug, moduleId);
+      const kept = rec.done.filter((id) => ids.has(id));
+      // A página é a fonte da verdade do total: regrava já saneado.
+      saveLessonsDone(courseSlug, moduleId, { total: sections.length, done: kept });
+      setDone(kept);
+      setBest(bestModuleTestPercentage(courseSlug, moduleId));
+      setPassed(hasPassedModuleTest(courseSlug, moduleId));
+      setReady(true);
+    };
+    reload();
+    // O teste rápido de lição (FamLessonFlow) marca lições como
+    // concluídas ao aprovar — este cartão relê quando isso acontece.
+    window.addEventListener('fam:lessonsDoneChanged', reload);
+    return () => window.removeEventListener('fam:lessonsDoneChanged', reload);
     // sections é estável por página (server render)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseSlug, moduleId]);

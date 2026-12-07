@@ -104,6 +104,85 @@ export function hasPassedModuleTest(courseSlug: string, moduleId: string): boole
   );
 }
 
+// ── Testes rápidos de lição (cursos Training — regra da tríade) ──────
+//
+// Regra do proprietário (2026-12-06 ~22:46, refinada ~22:47): nos cursos
+// da área Training, a progressão é por DESEMPENHO e por LIÇÃO — cada
+// lição termina num teste rápido com as perguntas da própria lição;
+// passar no mínimo da casa (≥70%, o FAM_PASS_MARK) destrava a lição
+// seguinte; sem passar, não avança. O motor é partilhado: vale para
+// hf1/dgr1/cs1 e para qualquer curso futuro com category 'training'
+// (a página de aulas só monta o fluxo nesses cursos — ver FamLessonFlow).
+// Tentativas ilimitadas: cada tentativa conta, fica o melhor resultado.
+// Conjuntos pequenos: a régua é a percentagem — num conjunto de 3
+// perguntas, 2/3 = 66,7% < 70%, logo a passagem pede as 3; num de 4,
+// 3/4 = 75% passa. A regra escala sem casos especiais.
+// Registro local, como todo o progresso FAM neste aparelho:
+// `fam-<curso>-m<mod>_lessonTests_v1` = { [topicCode]: {best, attempts, passed} }.
+
+export type LessonTestRecord = { best: number; attempts: number; passed: boolean };
+
+function lessonTestsKey(courseSlug: string, moduleId: string): string {
+  return `${modulePrefix(courseSlug, moduleId)}_lessonTests_v1`;
+}
+
+export function loadLessonTests(
+  courseSlug: string,
+  moduleId: string,
+): Record<string, LessonTestRecord> {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = window.localStorage.getItem(lessonTestsKey(courseSlug, moduleId));
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, Partial<LessonTestRecord>>;
+    const out: Record<string, LessonTestRecord> = {};
+    for (const [k, v] of Object.entries(parsed ?? {})) {
+      out[k] = {
+        best: typeof v?.best === 'number' ? v.best : 0,
+        attempts: typeof v?.attempts === 'number' ? v.attempts : 0,
+        passed: v?.passed === true,
+      };
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+
+/** Regista uma tentativa do teste rápido e devolve o registro actualizado. */
+export function recordLessonTest(
+  courseSlug: string,
+  moduleId: string,
+  topicCode: string,
+  percentage: number,
+): LessonTestRecord {
+  const all = loadLessonTests(courseSlug, moduleId);
+  const prev = all[topicCode] ?? { best: 0, attempts: 0, passed: false };
+  const rec: LessonTestRecord = {
+    best: Math.max(prev.best, percentage),
+    attempts: prev.attempts + 1,
+    passed: prev.passed || percentage >= FAM_PASS_MARK,
+  };
+  all[topicCode] = rec;
+  if (typeof window !== 'undefined') {
+    try {
+      window.localStorage.setItem(lessonTestsKey(courseSlug, moduleId), JSON.stringify(all));
+    } catch {
+      // storage indisponível — o progresso só não persiste
+    }
+  }
+  return rec;
+}
+
+/** Teste rápido da lição aprovado na régua da casa (≥70%). */
+export function hasPassedLessonTest(
+  courseSlug: string,
+  moduleId: string,
+  topicCode: string,
+): boolean {
+  return loadLessonTests(courseSlug, moduleId)[topicCode]?.passed === true;
+}
+
 // ── Regra de conclusão ────────────────────────────────────────────────
 
 /** Módulo concluído = todas as aulas marcadas + prova aprovada (≥70%). */
