@@ -505,6 +505,9 @@ export default async function InstructionsPage() {
               <Bullet>
                 <T k="insMerit4" />
               </Bullet>
+              <Bullet>
+                <T k="insMerit5" />
+              </Bullet>
             </ul>
           </CardContent>
         </Card>
