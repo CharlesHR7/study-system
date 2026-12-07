@@ -474,6 +474,7 @@ export async function getMyCourseMedals(userId: string): Promise<MyCourseMedals>
 
 const COURSE_EN_NAME: Record<string, string> = {
   hf1: 'Human Factors One',
+  dgr1: 'Dangerous Goods One',
 };
 
 const TIER_EN_NAME: Record<CourseTier, string> = {

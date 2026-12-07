@@ -1,6 +1,6 @@
 # Training · Dangerous Goods — Module 0: Welcome: The Most Regulated Box on the Aircraft
 
-*Every other load on the aircraft is weighed, balanced and secured. A dangerous-goods package is all of that, plus a legal object: it travels under a classification, a label, a packing standard and a law — and the law changes at every border. This module tells you exactly what dangerous goods are, why the maintenance technician meets them every working day, what this course is built from, and what it will never claim to be.*
+*Every other load on the aircraft is weighed, balanced and secured. A dangerous-goods package is all of that, plus a legal object: it travels under a classification, a label, a packing standard and a law — and the law changes at every border. This module tells you exactly what dangerous goods are, why the maintenance technician meets them every working day, what this course is built from, and what it will never claim to be. In Compass terms, this module teaches sheet C15 units 15.1 (the nine classes in one view) and 15.2 (what the classes do not decide) — the course's one-page map of the whole subject lives on the Compass, and every module of this course names the units it teaches.*
 
 ---
 

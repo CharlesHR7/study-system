@@ -1,6 +1,6 @@
 # Training · Dangerous Goods — Module 2: Labels, Marks and Placards
 
-*Before a dangerous-goods package is opened, read or scanned, it is seen. The diamond on its face is the fastest safety communication in transport: one shape, one colour, one symbol, one number — readable across every language on earth, in the rain, at arm's length, by someone who has never seen the contents. This module teaches you to read that language the way an inspector reads it — and to spot the packages that are speaking it badly.*
+*Before a dangerous-goods package is opened, read or scanned, it is seen. The diamond on its face is the fastest safety communication in transport: one shape, one colour, one symbol, one number — readable across every language on earth, in the rain, at arm's length, by someone who has never seen the contents. This module teaches you to read that language the way an inspector reads it — and to spot the packages that are speaking it badly. In Compass terms, this module teaches sheet C15 units 15.6 (the transport label), 15.7 (subsidiary risk; the Cargo Aircraft Only label) and 15.8 (identity and handling marks).*
 
 ---
 
@@ -48,6 +48,10 @@ Labels say what kind of danger; **marks** say which goods, in what packaging, fa
 
 **Handling marks.** Two black or red **arrows pointing up**, printed on opposite vertical faces, mean the package must travel and rest **that side up** — the closures of the liquid inside stay where gravity cannot defeat them. Beside them live the other handling marks of the system — keep dry, temperature limits — each a small instruction that costs nothing to obey and a great deal to ignore.
 
+<img src="/figures/dgr/mark-orientation-arrows.svg" alt="Orientation arrows mark: two upward arrows in a rectangle — this side up" width="170">
+
+*The orientation arrows — the package-orientation mark of the UN system (standard design; file: Wikimedia Commons, public domain).*
+
 **On the ramp:** name, number, arrows — check the three in one glance before a package moves. A label without its identity marks is a warning without an address.
 
 **Key terms:** *Proper shipping name* — the regulated name of the goods as listed in the dangerous-goods list. *UN number* — the four-digit identification number of a substance or article. *UN specification mark* — the coded mark certifying a packaging's tested performance.
@@ -81,6 +85,10 @@ Close the module where the system fails in practice. These are the classic findi
 - **The lone label.** The primary diamond present, the subsidiary-risk label missing (Lesson 2.2): half the hazard declared. Oxygen without its oxidiser label is the canonical case.
 - **The wrong aircraft.** A package bearing the Cargo Aircraft Only label routed toward a passenger flight. The label is an instruction to the system; overriding it is not a judgement call available to anyone in the chain — the package is removed.
 - **The naked package.** No identity marks (Lesson 2.3): a correct label, no proper shipping name, no UN number. The responder has a warning and no address; acceptance has nothing to verify.
+
+<img src="/figures/dgr/photo-drum-label-check.jpg" alt="A worker in protective equipment verifying the labelling on a hazardous-waste drum" width="420">
+
+*The reading, in real work: a worker verifies the labelling on a hazardous-waste drum before it moves — colour, symbol, number, name, condition. Photo: U.S. Air Force photo by C. Arce, via DVIDS (public domain).*
 
 The professional response to every finding on this list is the same, and it is the sentence this module exists to teach: **stop, do not accept or move the package as identified, and escalate to the person trained and authorised under your operator's procedures.** Finding the error is the skill; fixing regulated paperwork and labels is a trained act with a name attached — and until your employer's regulated training gives you that name, it is not yours. That boundary is not bureaucracy. It is the difference between the course you are reading and the certification it never claimed to be (Lesson 0.2).
 

@@ -179,6 +179,21 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     perModule: 5,
     boundaryKey: 'cmBoundaryTraining',
   },
+  {
+    // Dangerous Goods One (K-18, produção integral 6/dez/2026): o
+    // segundo curso Training entra no mesmo sistema — Prova Final da
+    // casa (40 questões, 5/módulo), corte 70, acumulação — com a sua
+    // variante de fronteira (cmBoundaryTrainingDgr: não substitui o
+    // treinamento regulatório de mercadorias perigosas, ex. CBTA, que
+    // o empregador/operador deve fornecer + o aviso regional).
+    slug: 'dgr1',
+    shortLabel: 'DGR',
+    nameKey: 'cmCourseDgr1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingDgr',
+  },
   // Fase 2 (frota FAM One) e Fase 3 (licenças, padrão da agência)
   // entram como novas linhas deste registro — sem retrabalho.
 ];
