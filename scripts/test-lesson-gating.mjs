@@ -57,6 +57,18 @@ check('non-training rendering preserved', /displaySections\.map\(\(s\) => \(/.te
 const testBody = read('src/components/fam/FamTestContent.tsx');
 check('module test is NOT lesson-gated (unchanged layer)', !/lessonTests|FamLessonQuickTest/.test(testBody));
 
+console.log('anti-cheat blur (owner 2026-12-06 ~23:09):');
+check('quick test reports its active phase to the flow',
+  /onActiveChange\?\.\(phase === 'active'\)/.test(quick) && /onActiveChange\?: \(active: boolean\) => void/.test(quick));
+check('quick test clears the active flag on unmount',
+  /return \(\) => onActiveChange\?\.\(false\)/.test(quick));
+check('flow blurs the lesson body while its quick test is active',
+  /testing\s*\?/.test(flow) && /blur-md/.test(flow) && /pointer-events-none/.test(flow) && /select-none/.test(flow));
+check('blurred body is hidden from assistive tech and inert',
+  /aria-hidden=\{testing \|\| undefined\}/.test(flow) && /inert=\{testing \|\| undefined\}/.test(flow));
+check('blur is driven by the active topic of the shared flow',
+  /activeTopic === s\.topicCode/.test(flow) && /setActiveTopic\(a \? s\.topicCode : null\)/.test(flow));
+
 console.log('i18n (EN/PT/ES):');
 const i18n = read('src/lib/i18n.tsx');
 for (const k of ['ltQuickTest', 'ltQuickTestIntro', 'ltTakeQuickTest', 'ltCheckAnswers', 'ltPassed', 'ltGoNextTopic', 'ltNotYet', 'ltTryAgain', 'ltLocked', 'ltLockedBody', 'ltYourBest', 'ltNoQuickTest', 'ltCorrect', 'ltWrong']) {
