@@ -145,6 +145,15 @@ export const COMPASS_SHEETS: CompassSheetMeta[] = [
     "agency": "ALL"
   },
   {
+    "id": "C15",
+    "slug": "c15",
+    "file": "C15-dangerous-goods.md",
+    "title": "Dangerous Goods",
+    "layer": 1,
+    "group": "general",
+    "agency": "ALL"
+  },
+  {
     "id": "A01",
     "slug": "a01",
     "file": "A01-aircraft-structures.md",

@@ -92,6 +92,18 @@ export default async function FamLessonsPage({
         .fam-lessons .lesson-prose code {
           font-family: 'IBM Plex Mono', ui-monospace, monospace;
         }
+        /* Figuras de lição (K-18: os rótulos/marcas regulados do
+           Dangerous Goods One e fotografias creditadas): azulejo
+           branco próprio — os rótulos são objectos físicos claros e
+           têm de se ler iguais nos dois temas; largura contida. */
+        .fam-lessons .lesson-prose img {
+          background: #ffffff;
+          border: 1px solid #d7dee8;
+          border-radius: 10px;
+          padding: 6px;
+          max-width: 100%;
+          height: auto;
+        }
       `}</style>
       <div className="fam-lessons space-y-6">
         {/* Header */}
