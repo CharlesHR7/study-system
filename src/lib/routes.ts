@@ -82,8 +82,9 @@ type LicenseWithModules = Exclude<LicenseId, 'regs'>;
 // treinamento vivem em /app/training/<slug> (nunca /app/fam/<slug>);
 // os de familiarização continuam em /app/fam/<slug>. Fonte de verdade
 // para "é treinamento": isTrainingCourse() em lib/fam/courses.ts —
-// manter as duas listas sincronizadas (hoje: só 'hf1').
-const TRAINING_COURSE_SLUGS = new Set(['hf1']);
+// manter as duas listas sincronizadas (hf1 em produção; cs1 no
+// par-piloto da branch `cs-one-pilot-preview`, K-19).
+const TRAINING_COURSE_SLUGS = new Set(['hf1', 'cs1']);
 
 function famCourseHome(slug: string): string {
   return TRAINING_COURSE_SLUGS.has(slug)

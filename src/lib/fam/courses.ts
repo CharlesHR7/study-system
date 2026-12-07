@@ -16,6 +16,7 @@ import a330Meta from '../../../data/fam/a330/metadata.json';
 import b727Meta from '../../../data/fam/b727/metadata.json';
 import a350Meta from '../../../data/fam/a350/metadata.json';
 import hf1Meta from '../../../data/fam/hf1/metadata.json';
+import cs1Meta from '../../../data/fam/cs1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -98,6 +99,16 @@ export const FAM_COURSES: FamCourse[] = [
   // NOT purchasable — no Stripe price mapping exists for 'fam-hf1'.
   // See src/lib/fam/foundingAccess.ts.
   toCourse('hf1', hf1Meta),
+  // Chemical Safety One — PILOT PAIR on the preview branch
+  // `cs-one-pilot-preview` (6 Dec 2026, owner approval of the K-19
+  // design + commercial Alternative F). Modules 0 and 2 at full course
+  // standard; Modules 1, 3–7 as honest skeletons. Third course of the
+  // Training triad (HF1 · DGR · CS1). Same Alternative F access model
+  // as hf1: free for registered accounts during the founding period.
+  // NOT purchasable — no Stripe price mapping exists for 'fam-cs1'.
+  // See src/lib/fam/foundingAccess.ts. Production merge waits for the
+  // owner's verdict on this pilot pair.
+  toCourse('cs1', cs1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {
