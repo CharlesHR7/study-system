@@ -194,6 +194,21 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     perModule: 5,
     boundaryKey: 'cmBoundaryTrainingDgr',
   },
+  {
+    // Chemical Safety One (K-19, produção integral 6/dez/2026): o
+    // terceiro curso Training entra no mesmo sistema — Prova Final da
+    // casa (40 questões, 5/módulo), corte 70, acumulação — com a sua
+    // variante de fronteira (cmBoundaryTrainingCs1: não substitui o
+    // treinamento de produtos perigosos que a lei exige do empregador,
+    // específico aos produtos reais, às suas FDS reais e à área real).
+    slug: 'cs1',
+    shortLabel: 'CS1',
+    nameKey: 'cmCourseCs1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingCs1',
+  },
   // Fase 2 (frota FAM One) e Fase 3 (licenças, padrão da agência)
   // entram como novas linhas deste registro — sem retrabalho.
 ];

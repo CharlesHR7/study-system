@@ -23,6 +23,10 @@ export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set([
   // Alternative F for it exactly as for hf1, and the January 2027
   // checkpoint judges F vs A for both Training courses together.
   'fam-dgr1',
+  // Chemical Safety One (K-19) — full production 6 Dec 2026; Alternative
+  // F exactly as for hf1/dgr1; the January 2027 checkpoint judges F vs A
+  // for the whole Training triad together.
+  'fam-cs1',
 ]);
 
 /**

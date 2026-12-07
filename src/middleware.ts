@@ -56,6 +56,14 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 O mesmo para o Chemical Safety One (K-19, produção integral
+  // 6/dez/2026): a casa canónica é /app/training/cs1.
+  if (pathname === '/app/fam/cs1' || pathname.startsWith('/app/fam/cs1/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/training/cs1${pathname.slice('/app/fam/cs1'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   const isPrivate = pathname.startsWith('/app') || pathname.startsWith('/admin');
   const isAuth = pathname.startsWith('/auth');
 

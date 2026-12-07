@@ -34,8 +34,9 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
-// Corpus counts (audited state, 2026-12-06): 7,038 draft + 15 approved
-// (Dangerous Goods One FULL production merged to main, 2026-12-06).
+// Corpus counts (audited state, 2026-12-06): 7,155 draft + 15 approved
+// (Dangerous Goods One FULL production merged to main, 2026-12-06;
+//  Chemical Safety One FULL production merged on top, 2026-12-06).
 // (2026-12-03: 6,399 draft; +94 on 2026-12-06 — Eismin Study Guide package, bank E;
 //  +191 later on 2026-12-06 — Eismin Study Guide package batch 2, bank E;
 //  +27 later on 2026-12-06 — Human Factors One pilot pair, FAM course questions
@@ -48,7 +49,13 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
 //  on the preview branch dgr-one-pilot-preview, NOT in production;
 //  +90 on 2026-12-06 — Dangerous Goods One FULL production (K-18, owner
 //  approval): the remaining six modules (1, 3–7) at 15 questions each,
-//  merged to main — course complete at 117 questions.)
+//  merged to main — course complete at 117 questions;
+//  +27 later on 2026-12-06 — Chemical Safety One PILOT PAIR (K-19, owner
+//  approval of design + Alternative F): 27 course questions (Modules 0 + 2)
+//  on the preview branch cs-one-pilot-preview, NOT in production;
+//  +90 on 2026-12-06 — Chemical Safety One FULL production (K-19, owner
+//  approval of the pilot pair): the remaining six modules (1, 3–7) at 15
+//  questions each — course complete at 117 questions, merged to main.)
 let draft = 0, approved = 0, other = 0;
 function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -68,7 +75,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 7038, `draft count is 7,038 (got ${draft})`);
+check(draft === 7155, `draft count is 7,155 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

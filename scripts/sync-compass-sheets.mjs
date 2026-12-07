@@ -48,6 +48,10 @@ const SHEETS = {
   // referência do curso Dangerous Goods One, no papel que a C14 tem
   // para o Human Factors One. Fora da listagem v2 (a casa cresceu).
   C15: [1, 'general', 'ALL'],
+  // C16 (Chemical Safety) — extensão de 6/dez/2026 (K-19): a ficha de
+  // referência do curso Chemical Safety One, no papel que a C14 tem
+  // para o Human Factors One. Fora da listagem v2 (a casa cresceu).
+  C16: [1, 'general', 'ALL'],
   A01: [1, 'airframe', 'ALL'], A02: [1, 'airframe', 'ALL'], A03: [1, 'airframe', 'ALL'],
   A04: [1, 'airframe', 'ALL'], A05: [1, 'airframe', 'ALL'], A06: [1, 'airframe', 'ALL'],
   A07: [1, 'airframe', 'ALL'], A08: [1, 'airframe', 'ALL'], A09: [1, 'airframe', 'ALL'],

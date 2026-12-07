@@ -171,6 +171,8 @@ check('registry: hf1 present with the house final (40 q, 5/module, cut 70)',
   (() => { const c = M.courseMedalCourse('hf1'); return !!c && c.finalSize === 40 && c.perModule === 5 && c.passMark === 70; })());
 check('registry: dgr1 present with the house final (40 q, 5/module, cut 70)',
   (() => { const c = M.courseMedalCourse('dgr1'); return !!c && c.finalSize === 40 && c.perModule === 5 && c.passMark === 70; })());
+check('registry: cs1 present with the house final (40 q, 5/module, cut 70, own boundary)',
+  (() => { const c = M.courseMedalCourse('cs1'); return !!c && c.finalSize === 40 && c.perModule === 5 && c.passMark === 70 && c.boundaryKey === 'cmBoundaryTrainingCs1'; })());
 check('registry: unknown course → null', M.courseMedalCourse('a220') === null);
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURE(S)`);

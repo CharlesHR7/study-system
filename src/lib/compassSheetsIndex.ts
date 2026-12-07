@@ -154,6 +154,15 @@ export const COMPASS_SHEETS: CompassSheetMeta[] = [
     "agency": "ALL"
   },
   {
+    "id": "C16",
+    "slug": "c16",
+    "file": "C16-chemical-safety.md",
+    "title": "Chemical Safety",
+    "layer": 1,
+    "group": "general",
+    "agency": "ALL"
+  },
+  {
     "id": "A01",
     "slug": "a01",
     "file": "A01-aircraft-structures.md",
