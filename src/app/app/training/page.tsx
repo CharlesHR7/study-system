@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { GraduationCap } from 'lucide-react';
+import Image from 'next/image';
 
 import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
 import { isFamCourseComplete } from '@/lib/fam/completion';
@@ -48,7 +48,16 @@ export default function TrainingIndexPage() {
       {/* Header */}
       <div className="space-y-2">
         <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-          <GraduationCap className="h-3 w-3" />
+          {/* Moeda da área (arte aprovada pelo proprietário,
+              6/dez/2026 ~23:19) no lugar do ícone provisório. */}
+          <Image
+            src="/emblems/training.png"
+            alt=""
+            width={16}
+            height={16}
+            className="h-4 w-4 shrink-0"
+            aria-hidden
+          />
           <span>{t('trChip')}</span>
         </div>
 
