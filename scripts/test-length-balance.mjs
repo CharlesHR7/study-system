@@ -11,7 +11,10 @@
        fica em torno do acaso (~25%); esta guarda falha acima de 40%
        (tecto de regressão, não a meta — a meta de produção é 20–35%).
    Âmbito: pools dos cursos Training (hf1, dgr1, cs1), que alimentam
-   os testes rápidos de lição, as provas de módulo e as Provas Finais.
+   os testes rápidos de lição, as provas de módulo e as Provas Finais;
+   e os bancos de licenças já reequilibrados no programa autorizado
+   a 7/dez/2026 (lista BANKS abaixo — um banco entra quando o lote
+   dele fecha, a começar pelo ANAC-CEL).
    Run from the repo root:  node scripts/test-length-balance.mjs
 */
 import fs from 'node:fs';
@@ -32,13 +35,7 @@ const COURSES = ['hf1', 'dgr1', 'cs1'];
 const FLAG_RATIO = 1.25;
 const RATE_CEILING = 0.40;
 
-for (const slug of COURSES) {
-  const root = path.join('data', 'fam', slug);
-  const items = [];
-  for (const entry of fs.readdirSync(root).sort()) {
-    const qf = path.join(root, entry, 'questions.json');
-    if (fs.existsSync(qf)) items.push(...JSON.parse(fs.readFileSync(qf, 'utf8')));
-  }
+function measure(label, items) {
   let uniq = 0;
   const flagged = [];
   for (const q of items) {
@@ -49,9 +46,36 @@ for (const slug of COURSES) {
     if (keyLen > FLAG_RATIO * maxD) flagged.push(`${q.id} (key ${keyLen} vs longest distractor ${maxD})`);
   }
   const rate = uniq / items.length;
-  console.log(`${slug}: ${items.length} items, key uniquely longest ${(100 * rate).toFixed(1)}%, flagged ${flagged.length}`);
-  check(`${slug}: no item with key >1.25x the longest distractor`, flagged.length === 0, flagged.slice(0, 10).join('; '));
-  check(`${slug}: key-uniquely-longest rate <= 40% regression ceiling`, rate <= RATE_CEILING, `got ${(100 * rate).toFixed(1)}%`);
+  console.log(`${label}: ${items.length} items, key uniquely longest ${(100 * rate).toFixed(1)}%, flagged ${flagged.length}`);
+  check(`${label}: no item with key >1.25x the longest distractor`, flagged.length === 0, flagged.slice(0, 10).join('; '));
+  check(`${label}: key-uniquely-longest rate <= 40% regression ceiling`, rate <= RATE_CEILING, `got ${(100 * rate).toFixed(1)}%`);
+}
+
+for (const slug of COURSES) {
+  const root = path.join('data', 'fam', slug);
+  const items = [];
+  for (const entry of fs.readdirSync(root).sort()) {
+    const qf = path.join(root, entry, 'questions.json');
+    if (fs.existsSync(qf)) items.push(...JSON.parse(fs.readFileSync(qf, 'utf8')));
+  }
+  measure(slug, items);
+}
+
+// Bancos de licenças — programa de reequilíbrio autorizado pelo
+// proprietário a 7/dez/2026, por lotes auditados (o mesmo método e
+// a mesma guarda; cada banco entra aqui quando o seu lote fecha).
+// Ficheiros servidos = *.json da raiz do banco (sem metadata.json;
+// drafts/ não é servido e fica fora).
+const BANKS = ['anac-cel'];
+for (const bank of BANKS) {
+  const root = path.join('data', bank);
+  const items = [];
+  for (const entry of fs.readdirSync(root).sort()) {
+    if (!entry.endsWith('.json') || entry === 'metadata.json') continue;
+    const parsed = JSON.parse(fs.readFileSync(path.join(root, entry), 'utf8'));
+    if (Array.isArray(parsed)) items.push(...parsed);
+  }
+  measure(bank, items);
 }
 
 console.log(failures === 0 ? `\nALL PASS (${checks} checks)` : `\n${failures} FAILURE(S)`);
