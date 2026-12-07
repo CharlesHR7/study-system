@@ -13,6 +13,7 @@ import { loadLogbookEntries } from '@/lib/logbookStorage';
 import { LevelPins } from '@/components/hub/LevelPin';
 import PlansSection from '@/components/student/PlansSection';
 import MeritCard from '@/components/merit/MeritCard';
+import CourseMedalsCard from '@/components/merit/CourseMedalsCard';
 import ProgressCard from '@/components/progress/ProgressCard';
 
 import { Button } from '@/components/ui/button';
@@ -601,6 +602,13 @@ export default function MyAccountPage() {
               opt-out dos quadros públicos. Componente próprio: os
               dados são de servidor (/api/merit/me). */}
           <MeritCard />
+
+          {/* ── MEDALHAS DE CURSO (K-17) ──────────────────────────
+              Vitrine própria, distinta do mérito das licenças: por
+              curso, os quatro escalões (Latão→Ouro) com a coleção
+              acumulada do aluno. Dados de servidor
+              (/api/course-medals/me). */}
+          <CourseMedalsCard />
 
           {/* ── MEU PROGRESSO (servidor; local = cache/fallback) ──
               Evolução da antiga seção Study Progress (30/nov/2026):

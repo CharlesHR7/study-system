@@ -16,6 +16,7 @@ import { useFamCourseComplete } from '@/lib/fam/completion';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
+import FinalTestCard from '@/components/fam/FinalTestCard';
 import { LevelPin } from '@/components/hub/LevelPin';
 
 import { Badge } from '@/components/ui/badge';
@@ -121,6 +122,12 @@ export default function CoursePageClient({ slug }: { slug: string }) {
       <div className="callout-amber text-sm" role="note">
         {isTrainingCourse(course) ? t('trNotCertFull') : t('fmNotCertFull')}
       </div>
+
+      {/* Medalhas de Curso — a Prova Final (K-17): só nos cursos do
+          registro (Fase 1: Human Factors One); o cartão devolve null
+          nos outros. Visível desde o primeiro dia: é a montra do
+          sistema (conclusão → Prova Final → medalha → Mural). */}
+      <FinalTestCard course={course} />
 
       {/* Modules */}
       <div className="space-y-4">

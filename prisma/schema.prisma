@@ -318,6 +318,64 @@ model MeritVisibility {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
+// Medalhas de Curso (K-17, aprovado 6/dez/2026): a PROVA FINAL de um
+// curso corre com sessão sorteada e gravada NO SERVIDOR; o score é
+// recomputado das respostas contra o banco (o cliente nunca declara
+// nota). status: 'open' | 'submitted' | 'expired'. tier = o escalão
+// daquela tentativa (null = não aprovou). O acesso em código é RAW
+// SQL (lib/courseMedalsServer.ts, padrão MeritEvent) e as tabelas
+// são criadas por ~/workspace/hangar101/course-medals-prod.sql; estes
+// models são a declaração pra regeneração futura do client.
+model CourseFinalSession {
+  id          String    @id @default(cuid())
+  userId      String
+  course      String // slug do curso: 'hf1' (Fase 1)
+  questionIds String // JSON: ids sorteados (sorteio estratificado)
+  answers     String? // JSON: respostas submetidas
+  total       Int?
+  correct     Int?
+  pct         Int?
+  tier        String? // 'latao' | 'bronze' | 'prata' | 'ouro'
+  status      String    @default("open")
+  createdAt   DateTime  @default(now())
+  submittedAt DateTime?
+
+  @@index([userId, course, status])
+}
+
+// Uma linha por medalha GANHA. ACUMULAÇÃO (regra do proprietário,
+// 6/dez/2026): atingir um escalão superior concede automaticamente
+// todos os inferiores — a coleção guarda a subida inteira; o índice
+// único impede duplicar a mesma medalha.
+model CourseMedal {
+  id        String   @id @default(cuid())
+  userId    String
+  course    String
+  tier      String // 'latao' | 'bronze' | 'prata' | 'ouro'
+  createdAt DateTime @default(now())
+
+  @@unique([userId, course, tier])
+  @@index([course, userId])
+}
+
+// Standing por (usuário, curso): a melhor nota governa o Mural;
+// attemptsToBest regista em que tentativa ela foi alcançada (exibido
+// no Mural); lastSubmittedAt ancora o intervalo de 24 h.
+model CourseFinalStanding {
+  userId          String
+  course          String
+  bestPct         Int      @default(0)
+  bestTier        String?
+  attemptsToBest  Int      @default(0)
+  totalAttempts   Int      @default(0)
+  bestAt          DateTime?
+  lastSubmittedAt DateTime?
+  updatedAt       DateTime @updatedAt
+
+  @@id([userId, course])
+  @@index([course])
+}
+
 // Progresso do aluno no servidor (Charles, 30/nov/2026): espelho do
 // mapa de score por questão que antes morava só no localStorage do
 // aparelho. A chave do tracking é (AGÊNCIA, LICENÇA): agency
