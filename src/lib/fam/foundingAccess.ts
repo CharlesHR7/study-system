@@ -16,7 +16,14 @@
 export const FOUNDING_ACCESS_CUTOFF = new Date('2027-06-01T00:00:00.000Z');
 
 /** Products governed by the founding-free access model. */
-export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set(['fam-hf1']);
+export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set([
+  'fam-hf1',
+  // Dangerous Goods One (K-18) — pilot pair on the preview branch
+  // `dgr-one-pilot-preview` (6 Dec 2026); the owner approved commercial
+  // Alternative F for it exactly as for hf1, and the January 2027
+  // checkpoint judges F vs A for both Training courses together.
+  'fam-dgr1',
+]);
 
 /**
  * True when the account qualifies for founding-period free access:
