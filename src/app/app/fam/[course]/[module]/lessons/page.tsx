@@ -124,7 +124,7 @@ export default async function FamLessonsPage({
               size="sm"
               className="shrink-0 border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={`/app/fam/${course.slug}/${mod.id}/test`}>
+              <Link href={ROUTES.famCourseSub(course.slug, `${mod.id}/test`)}>
                 <ClipboardCheck className="h-4 w-4 mr-2" />
                 <T k="fmTakeTest" /> ({mod.questionCount} <T k="fmQuestions" />)
               </Link>
@@ -181,7 +181,7 @@ export default async function FamLessonsPage({
               variant="outline"
               className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
             >
-              <Link href={`/app/fam/${course.slug}/${prev.id}/lessons`}>
+              <Link href={ROUTES.famCourseSub(course.slug, `${prev.id}/lessons`)}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
                 <T k="fmModule" /> {prev.id} — {prev.title}
               </Link>
@@ -205,7 +205,7 @@ export default async function FamLessonsPage({
               asChild
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={`/app/fam/${course.slug}/${next.id}/lessons`}>
+              <Link href={ROUTES.famCourseSub(course.slug, `${next.id}/lessons`)}>
                 <T k="fmModule" /> {next.id} — {next.title}
                 <ArrowRight className="h-4 w-4 ml-2" />
               </Link>

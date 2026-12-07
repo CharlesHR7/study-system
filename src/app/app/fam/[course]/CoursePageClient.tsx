@@ -15,6 +15,7 @@ import { getFamCourse, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/
 import { useFamCourseComplete } from '@/lib/fam/completion';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
+import { ROUTES } from '@/lib/routes';
 import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
 import FinalTestCard from '@/components/fam/FinalTestCard';
 import { LevelPin } from '@/components/hub/LevelPin';
@@ -197,7 +198,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                     asChild
                     className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                   >
-                    <Link href={`/app/fam/${course.slug}/${m.id}/lessons`}>
+                    <Link href={ROUTES.famCourseSub(course.slug, `${m.id}/lessons`)}>
                       <BookOpen className="h-4 w-4 mr-2" />
                       {t('fmReadLessons')}
                     </Link>
@@ -208,7 +209,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                     variant="outline"
                     className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
                   >
-                    <Link href={`/app/fam/${course.slug}/${m.id}/test`}>
+                    <Link href={ROUTES.famCourseSub(course.slug, `${m.id}/test`)}>
                       <ClipboardCheck className="h-4 w-4 mr-2" />
                       {t('fmTakeTest')} ({m.questionCount} {t('fmQuestions')})
                     </Link>

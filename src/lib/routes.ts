@@ -78,6 +78,19 @@ export type ModuleIdByLicense = {
 
 type LicenseWithModules = Exclude<LicenseId, 'regs'>;
 
+// Casa canónica de um curso FAM (6/dez/2026): os cursos de
+// treinamento vivem em /app/training/<slug> (nunca /app/fam/<slug>);
+// os de familiarização continuam em /app/fam/<slug>. Fonte de verdade
+// para "é treinamento": isTrainingCourse() em lib/fam/courses.ts —
+// manter as duas listas sincronizadas (hoje: só 'hf1').
+const TRAINING_COURSE_SLUGS = new Set(['hf1']);
+
+function famCourseHome(slug: string): string {
+  return TRAINING_COURSE_SLUGS.has(slug)
+    ? `/app/training/${slug}`
+    : `/app/fam/${slug}`;
+}
+
 export const ROUTES = {
   // -----------------------------
   // Public
@@ -206,6 +219,13 @@ export const ROUTES = {
   fam: '/app/fam',
   famA220: '/app/fam/a220',
 
+  // Treinamento (cursos de treinamento, não familiarização — decisão
+  // do proprietário, 6/dez/2026): a casa canónica do Human Factors
+  // One é /app/training/hf1; /app/fam/hf1 redireciona para lá
+  // (middleware, 308 permanente).
+  training: '/app/training',
+  trainingHf1: '/app/training/hf1',
+
   // Hub One (comunidade por aeronave)
   hubOne: '/app/hub-one',
   // Áreas do Hub One como páginas próprias (dono, 5/dez/2026 ~21:23):
@@ -252,7 +272,10 @@ export const ROUTES = {
   licenseLogbook: (licenseId: LicenseWithModules) =>
     `/app/${licenseId}/logbook` as const,
 
-  famCourse: (slug: string) => `/app/fam/${slug}` as const,
+  famCourse: (slug: string) => famCourseHome(slug),
+
+  famCourseSub: (slug: string, sub: string) =>
+    `${famCourseHome(slug)}/${sub}`,
 } as const;
 
 /**

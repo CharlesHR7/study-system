@@ -11,6 +11,7 @@ import {
   type CourseTier,
 } from '@/lib/courseMedals';
 import { useLang } from '@/lib/i18n';
+import { ROUTES } from '@/lib/routes';
 import { CourseMedalPin } from '@/components/fam/CourseMedalPin';
 
 import { Button } from '@/components/ui/button';
@@ -105,7 +106,7 @@ export default function CourseMedalsCard() {
                   variant="outline"
                   className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
                 >
-                  <Link href={`/app/fam/${m.course}/mural`}>{t('cmSeeMural')}</Link>
+                  <Link href={ROUTES.famCourseSub(m.course, 'mural')}>{t('cmSeeMural')}</Link>
                 </Button>
               </div>
             );
