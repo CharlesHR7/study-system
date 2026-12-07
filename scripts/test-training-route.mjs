@@ -108,6 +108,49 @@ check('training layout renders the Training shell',
 check("app layout maps /app/training to the 'hangar' area",
   /startsWith\('\/app\/training'\)/.test(read('src/app/app/layout.tsx')));
 
+// A área de Treinamento tem índice próprio e porta própria no Lobby;
+// o Human Factors One SAIU do catálogo FAM One (ordem expressa do
+// proprietário, 6/dez/2026 ~22:02–22:03: "Sim, tira ele de dentro do
+// FAM One" + porta própria no Lobby, a fechar o bloco de estudo).
+console.log('training area (index, lobby door, fam removal):');
+check('training index page exists', exists('src/app/app/training/page.tsx'));
+const trIndex = read('src/app/app/training/page.tsx');
+check('training index lists training courses from the registry',
+  /isTrainingCourse/.test(trIndex) && /TrainingCourseCard/.test(trIndex));
+check('training index carries the training notice (trNotCertFull)',
+  /trNotCertFull/.test(trIndex));
+check('training card lives in its own component',
+  exists('src/components/fam/TrainingCourseCard.tsx') &&
+  /ROUTES\.famCourse\(course\.slug\)/.test(read('src/components/fam/TrainingCourseCard.tsx')));
+
+const famPage = read('src/app/app/fam/page.tsx');
+check('fam catalogue has NO training section or card',
+  !/TrainingCourseCard/.test(famPage) && !/trCatalogTitle/.test(famPage) && !/trNotCertFull/.test(famPage));
+check('fam catalogue still filters training courses out of the list',
+  /!isTrainingCourse\(c\)/.test(famPage));
+
+const doors = read('src/components/chooser/ChooserDoors.tsx');
+check('lobby has a Training door to ROUTES.training',
+  /href=\{ROUTES\.training\}/.test(doors) && /chTrainingDesc/.test(doors) && /chTrainingState/.test(doors));
+check('training door closes the study block (after EASA, before Community section)',
+  doors.indexOf('ROUTES.training') > doors.indexOf('EASA') &&
+  doors.indexOf('ROUTES.training') < doors.indexOf('chGroupCommunity'));
+check('fam door state excludes training courses',
+  /!isTrainingCourse\(c\) && state\.products/.test(doors));
+
+const i18nAll = read('src/lib/i18n.tsx');
+for (const k of ['chTrainingDesc', 'chTrainingState', 'pvSeeAllTrainingCourses']) {
+  check(`i18n key ${k} present in 3 languages`,
+    (i18nAll.match(new RegExp(`${k}:`, 'g')) ?? []).length === 3);
+}
+
+const pricing = read('src/app/pricing/page.tsx');
+check('pricing TrainingPanel button leads to the Training area',
+  /ROUTES\.training\}>\{t\('pvSeeAllTrainingCourses'\)\}/.test(pricing));
+const plans = read('src/components/student/PlansSection.tsx');
+check('my-plans training group footer leads to the Training area',
+  /ROUTES\.training/.test(plans) && /pvSeeAllTrainingCourses/.test(plans));
+
 // /instructions: insFamP não nomeia URL nenhum (verificado, não editado).
 console.log('/instructions check:');
 const i18n = read('src/lib/i18n.tsx');

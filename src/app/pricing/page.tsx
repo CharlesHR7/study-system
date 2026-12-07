@@ -815,7 +815,7 @@ function TrainingPanel() {
       </div>
       <div className="text-center">
         <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.fam}>{t('pvSeeAllCourses')}</Link>
+          <Link href={ROUTES.training}>{t('pvSeeAllTrainingCourses')}</Link>
         </Button>
       </div>
     </div>

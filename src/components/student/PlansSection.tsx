@@ -653,10 +653,10 @@ export default function PlansSection() {
       footer: (
         <div className="px-5 pt-2">
           <Link
-            href={ROUTES.fam}
+            href={ROUTES.training}
             className="text-sm font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
           >
-            {t('pvSeeAllCourses')}
+            {t('pvSeeAllTrainingCourses')}
           </Link>
         </div>
       ),
