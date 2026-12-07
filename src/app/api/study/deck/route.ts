@@ -42,10 +42,18 @@ export async function GET(req: Request) {
   // Contagem indisponível (tabela por criar) = fail-closed pros
   // planos com teto: study-usage-prod.sql tem de correr no Neon
   // antes/com este deploy.
+  // HIGH-2 (7/dez/2026): a contagem é POR LICENÇA — esgotados os
+  // tetos da licença (20/2/1 somando todos os módulos), nenhum deck
+  // da licença é servido. O deck continua a não consumir por si: ele
+  // é buscado uma vez por página, antes de o aluno escolher o modo;
+  // o medidor é o arranque da sessão (POST /api/study/start, por
+  // uso = sessão iniciada, regra do dono de 3/dez/2026). Com os
+  // tetos por licença, a superfície de extracção de um basic fica
+  // limitada ao que a sua licença gratuita permite estudar.
   const plan = access.licenseEntitlements[license]?.plan ?? 'basic';
   const allCapped = STUDY_MODES.every((m) => Number.isFinite(capForMode(plan, m)));
   if (allCapped) {
-    const counts = await getUsageCounts({ userId: user.id, licenseId: license, moduleId: module });
+    const counts = await getUsageCounts({ userId: user.id, licenseId: license });
     if (!counts) {
       return NextResponse.json({ ok: false, error: 'usage_unavailable' }, { status: 503 });
     }

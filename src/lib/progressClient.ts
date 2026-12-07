@@ -28,6 +28,10 @@ type SessionPayload = {
   total: number;
   correct: number;
   sessionKey: string;
+  /** HIGH-1 (7/dez/2026): folha de respostas da prova (uma entrada
+   *  por questão servida; chosen null = não respondida). O servidor
+   *  recomputa total/correct dela — os declarados são ignorados. */
+  answers?: { questionId: string; chosen: string | null }[];
 };
 
 const OUTBOX_KEY = 'progress_outbox_v1';
@@ -127,6 +131,7 @@ export function queueProgressSession(args: {
   mode: 'practice' | 'test';
   total: number;
   correct: number;
+  answers?: { questionId: string; chosen: string | null }[];
 }): string {
   const sessionKey = newSessionKey();
   const items = loadOutbox();
@@ -138,6 +143,7 @@ export function queueProgressSession(args: {
     total: args.total,
     correct: args.correct,
     sessionKey,
+    ...(args.answers && args.answers.length > 0 ? { answers: args.answers } : {}),
   });
   saveOutbox(items);
   void flushProgressOutbox();

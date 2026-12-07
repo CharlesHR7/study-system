@@ -16,6 +16,7 @@ import {
   type ProgressWorldSummary,
 } from '@/lib/progress';
 import { getDeckBuilder } from '@/lib/study/decks.server';
+import { scoreAnswerSheet, type AnswerSheetEntry, type AnswerSheetScore } from '@/lib/meritEligibility';
 
 // src/lib/progressServer.ts
 //
@@ -133,7 +134,72 @@ export type SessionReport = {
   total: number;
   correct: number;
   sessionKey: string;
+  /** HIGH-1 (7/dez/2026): folha de respostas da prova — quando vem
+   *  e o deck do módulo é conhecido do servidor, total/correct são
+   *  RECOMPUTADOS dela e os valores declarados são ignorados. */
+  answers?: AnswerSheetEntry[];
 };
+
+// ---------------------------------------------------------------------
+// HIGH-1 — chaves de resposta dos decks, no servidor
+// ---------------------------------------------------------------------
+
+const answerKeyCache = new Map<string, Map<string, string> | null>();
+
+/**
+ * Mapa questionId → correctOptionId do deck de um módulo do registro
+ * de progresso (via decks.server.ts, cacheado como moduleTotal).
+ * null = módulo fora do registro ou deck ilegível.
+ */
+export async function deckAnswerKeysForProgressModule(
+  world: string,
+  moduleId: string,
+): Promise<Map<string, string> | null> {
+  const mod = progressModule(world, moduleId);
+  if (!mod) return null;
+  const cacheKey = `${mod.deckLicense}/${mod.deckModule}`;
+  const hit = answerKeyCache.get(cacheKey);
+  if (hit !== undefined) return hit;
+  let map: Map<string, string> | null = null;
+  try {
+    const entry = getDeckBuilder(mod.deckLicense, mod.deckModule);
+    if (entry) {
+      const deck = await entry.build();
+      map = new Map<string, string>();
+      for (const section of deck.sections) {
+        for (const q of section.questions ?? []) {
+          const id = (q as any)?.id;
+          const key = (q as any)?.correctOptionId;
+          if (typeof id === 'string' && id && typeof key === 'string' && key && !map.has(id)) {
+            map.set(id, key);
+          }
+        }
+      }
+      if (map.size === 0) map = null;
+    }
+  } catch {
+    map = null;
+  }
+  answerKeyCache.set(cacheKey, map);
+  return map;
+}
+
+/**
+ * HIGH-1: recomputa total/correct de uma folha de respostas contra
+ * o deck do servidor. null = sem folha utilizável ou deck
+ * desconhecido (sem prova — o chamador decide o que isso significa;
+ * no mérito, significa sem medalha).
+ */
+export async function recomputeSessionScore(
+  world: string,
+  moduleId: string,
+  answers: readonly AnswerSheetEntry[] | undefined,
+): Promise<AnswerSheetScore | null> {
+  if (!answers || answers.length === 0) return null;
+  const keys = await deckAnswerKeysForProgressModule(world, moduleId);
+  if (!keys) return null;
+  return scoreAnswerSheet(keys, answers);
+}
 
 /**
  * Grava uma sessão fechada. Retorna 'stored' | 'duplicate' |
@@ -146,8 +212,20 @@ export async function recordSession(
   s: SessionReport,
 ): Promise<'stored' | 'duplicate' | 'unavailable'> {
   if (!isProgressTarget(s.agency, s.world)) return 'unavailable';
-  const total = Math.round(Number(s.total));
-  const correct = Math.round(Number(s.correct));
+  let total = Math.round(Number(s.total));
+  let correct = Math.round(Number(s.correct));
+  // HIGH-1: com folha de respostas e deck conhecido, os números
+  // gravados são os RECOMPUTADOS — uma sessão fabricada por API
+  // grava os zeros que a folha vale, não os 100% que declara. Sem
+  // folha (clientes antigos/fila offline anterior), grava como
+  // sempre — mas o mérito exige a folha no seu próprio reporte.
+  if (s.answers && s.answers.length > 0) {
+    const recomputed = await recomputeSessionScore(s.world, s.moduleId, s.answers);
+    if (recomputed) {
+      total = recomputed.total;
+      correct = recomputed.correct;
+    }
+  }
   if (!Number.isFinite(total) || !Number.isFinite(correct) || total <= 0 || correct < 0 || correct > total) {
     return 'unavailable';
   }

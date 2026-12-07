@@ -65,6 +65,56 @@ check('unknown deck total → deck_unknown (no proof, no medal)',
 check('expectedFullDeckTestTotal = min(format, deck)',
   lib.expectedFullDeckTestTotal(90, 259) === 90 && lib.expectedFullDeckTestTotal(50, 40) === 40);
 
+console.log('HIGH-1 answer sheet recompute (scoreAnswerSheet / parseAnswerSheet):');
+const keys = new Map([['Q1', 'A'], ['Q2', 'B'], ['Q3', 'C'], ['Q4', 'D']]);
+let sc = lib.scoreAnswerSheet(keys, [
+  { questionId: 'Q1', chosen: 'A' },
+  { questionId: 'Q2', chosen: 'A' },
+  { questionId: 'Q3', chosen: null },
+  { questionId: 'Q4', chosen: 'D' },
+]);
+check('sheet recompute: 4 recognized, unanswered counts in total only → 4/2',
+  sc !== null && sc.total === 4 && sc.correct === 2, JSON.stringify(sc));
+sc = lib.scoreAnswerSheet(keys, [
+  { questionId: 'Q1', chosen: 'B' },
+  { questionId: 'Q1', chosen: 'A' },
+]);
+check('duplicate questionId: first entry wins → 1/0',
+  sc !== null && sc.total === 1 && sc.correct === 0, JSON.stringify(sc));
+sc = lib.scoreAnswerSheet(keys, [
+  { questionId: 'FORGED-1', chosen: 'A' },
+  { questionId: 'Q2', chosen: 'B' },
+]);
+check('ids outside the deck are ignored (no total inflation) → 1/1',
+  sc !== null && sc.total === 1 && sc.correct === 1, JSON.stringify(sc));
+check('empty sheet → null (no proof)',
+  lib.scoreAnswerSheet(keys, []) === null);
+check('sheet with zero recognized ids → null (no proof)',
+  lib.scoreAnswerSheet(keys, [{ questionId: 'NOPE', chosen: 'A' }]) === null);
+// The HIGH-1 attack, end to end at the pure level: a fabricated
+// session claims 90/90, but the sheet only proves what it proves.
+const forgedSheet = lib.scoreAnswerSheet(keys, [
+  { questionId: 'Q1', chosen: 'A' },
+  { questionId: 'Q2', chosen: 'B' },
+]);
+v = lib.evaluateMeritSession({
+  session: { world: 'm', moduleId: 'airframe', mode: 'test', total: forgedSheet.total, correct: forgedSheet.correct },
+  ...M,
+});
+check('fabricated 90/90 session + thin sheet → verdict on recomputed numbers (partial_deck)',
+  v.ok === false && v.reason === 'partial_deck', JSON.stringify(v));
+const parsed = lib.parseAnswerSheet([
+  { questionId: 'Q1', chosen: 'A' },
+  { questionId: '', chosen: 'A' },
+  { questionId: 'Q2', chosen: 42 },
+  'garbage',
+]);
+check('parseAnswerSheet: drops id-less/garbage, non-string chosen → null',
+  Array.isArray(parsed) && parsed.length === 2 && parsed[0].chosen === 'A' && parsed[1].chosen === null,
+  JSON.stringify(parsed));
+check('parseAnswerSheet: non-array → undefined', lib.parseAnswerSheet('x') === undefined);
+check('parseAnswerSheet: empty array → undefined', lib.parseAnswerSheet([]) === undefined);
+
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);
