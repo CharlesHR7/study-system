@@ -14,6 +14,7 @@ import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
 import FamLessonTracker from '@/components/fam/FamLessonTracker';
+import GatedLessonSections from '@/components/fam/GatedLessonSections';
 
 import { Button } from '@/components/ui/button';
 
@@ -152,26 +153,40 @@ export default async function FamLessonsPage({
         <FamLessonTracker
           courseSlug={course.slug}
           moduleId={mod.id}
+          readOnly={isTrainingCourse(course)}
           sections={displaySections
             .filter((s) => s.title)
             .map((s) => ({ id: s.id, title: s.title! }))}
         />
 
-        {/* Lesson sections */}
-        <div className="space-y-6">
-          {displaySections.map((s) => (
-            <section
-              key={s.id}
-              id={s.id}
-              className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
-            >
-              <div
-                className="lesson-prose"
-                dangerouslySetInnerHTML={{ __html: s.html }}
-              />
-            </section>
-          ))}
-        </div>
+        {/* Lesson sections. Nos cursos Training, a progressão é por
+            desempenho (regra do proprietário, 6/dez/2026): cada lição
+            termina no seu teste rápido e a seguinte só abre ao
+            aprovar — GatedLessonSections aplica a porta uma vez para
+            a tríade inteira. Nos cursos de familiarização, o fluxo
+            livre actual fica intocado. */}
+        {isTrainingCourse(course) ? (
+          <GatedLessonSections
+            courseSlug={course.slug}
+            moduleNum={num}
+            sections={displaySections}
+          />
+        ) : (
+          <div className="space-y-6">
+            {displaySections.map((s) => (
+              <section
+                key={s.id}
+                id={s.id}
+                className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+              >
+                <div
+                  className="lesson-prose"
+                  dangerouslySetInnerHTML={{ __html: s.html }}
+                />
+              </section>
+            ))}
+          </div>
+        )}
 
         {/* Prev / next */}
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">

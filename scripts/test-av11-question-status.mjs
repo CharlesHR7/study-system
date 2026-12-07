@@ -34,8 +34,11 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
-// Corpus counts (audited state, 2026-12-06): 6,948 draft + 15 approved
-// on the cs-one-pilot-preview branch (production main remains 6,921).
+// Corpus counts (audited state, 2026-12-06): 7,038 draft + 15 approved
+// on the cs-one-full-production branch (production main remains 6,921
+// until this branch merges; the merge recomputes against whatever the
+// DGR production (K-18) has landed — the count below is this branch's
+// own audited state).
 // (2026-12-03: 6,399 draft; +94 on 2026-12-06 — Eismin Study Guide package, bank E;
 //  +191 later on 2026-12-06 — Eismin Study Guide package batch 2, bank E;
 //  +27 later on 2026-12-06 — Human Factors One pilot pair, FAM course questions
@@ -45,7 +48,10 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
 //  (ANAC BAS.15 +15, FAA AMG.I.L +45, TC M/E/S +20 each);
 //  +27 later on 2026-12-06 — Chemical Safety One PILOT PAIR (K-19, owner
 //  approval of design + Alternative F): 27 course questions (Modules 0 + 2)
-//  on the preview branch cs-one-pilot-preview, NOT in production.)
+//  on the preview branch cs-one-pilot-preview, NOT in production;
+//  +90 on 2026-12-06 — Chemical Safety One FULL production (K-19, owner
+//  approval of the pilot pair): the remaining 90 course questions
+//  (Modules 1, 3–7) on branch cs-one-full-production.)
 let draft = 0, approved = 0, other = 0;
 function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -65,7 +71,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 6948, `draft count is 6,948 (got ${draft})`);
+check(draft === 7038, `draft count is 7,038 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 
