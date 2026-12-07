@@ -55,6 +55,7 @@ export default function FamLessonQuickTest({
   topicCode,
   onPassed,
   onNext,
+  onActiveChange,
 }: {
   courseSlug: string;
   moduleId: string;
@@ -63,6 +64,10 @@ export default function FamLessonQuickTest({
   onPassed?: () => void;
   /** CTA pós-aprovação: avançar para o próximo tópico. */
   onNext?: () => void;
+  /** Avisa o fluxo quando uma tentativa está a decorrer (fase 'active'),
+   *  para o corpo da lição ficar desfocado durante a tentativa —
+   *  "prova sem cola" (proprietário 2026-12-06 ~23:09). */
+  onActiveChange?: (active: boolean) => void;
 }) {
   const { t } = useLang();
   const [all, setAll] = useState<RawQuestion[] | null>(null);
@@ -100,6 +105,20 @@ export default function FamLessonQuickTest({
     if (all !== null && set_.length === 0) onPassed?.();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [all, set_.length]);
+
+  // Durante a tentativa ('active'), o corpo da lição fica desfocado no
+  // fluxo (anti-cola): o aluno responde de memória. Ao terminar a
+  // tentativa (passar ou falhar) o aviso desfaz o desfoque — quem falhou
+  // revê as explicações e pode reler a lição antes de tentar outra vez.
+  useEffect(() => {
+    onActiveChange?.(phase === 'active');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
+
+  useEffect(() => {
+    return () => onActiveChange?.(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function start() {
     setRound(shuffle(set_));

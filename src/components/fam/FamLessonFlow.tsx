@@ -32,6 +32,14 @@ export type FlowSection = {
 // O progresso é o registro local do aparelho (completion.ts), o mesmo
 // modelo documentado de todo o progresso FAM; a protecção de CONTEÚDO
 // pago continua a ser a porta de entitlement no servidor, intocada.
+// Anti-cola (proprietário 2026-12-06 ~23:09): enquanto o aluno faz o
+// teste rápido de uma lição, o corpo DESSA lição fica desfocado e
+// inerte (blur + pointer-events-none + select-none + aria-hidden +
+// inert) — responde-se de memória, não a ler a resposta na página.
+// Terminada a tentativa, o corpo volta ao normal: quem falhou revê as
+// explicações e pode reler antes de repetir (o ciclo de mestria fica).
+// É um dissuasor visual do lado do cliente, dentro do modelo de
+// progresso por aparelho — não é uma barreira de segurança de conteúdo.
 export default function FamLessonFlow({
   courseSlug,
   moduleId,
@@ -52,6 +60,8 @@ export default function FamLessonFlow({
   const [ready, setReady] = useState(false);
   const [passedMap, setPassedMap] = useState<Record<string, boolean>>({});
   const [prevPassed, setPrevPassed] = useState(false);
+  /** topicCode da lição cujo teste rápido está a decorrer (corpo desfocado). */
+  const [activeTopic, setActiveTopic] = useState<string | null>(null);
 
   const lessons = useMemo(
     () => sections.filter((s) => s.topicCode !== null),
@@ -152,6 +162,7 @@ export default function FamLessonFlow({
           );
         }
 
+        const testing = isLesson && activeTopic === s.topicCode;
         return (
           <section
             key={s.id}
@@ -159,7 +170,13 @@ export default function FamLessonFlow({
             className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
           >
             <div
-              className="lesson-prose"
+              className={
+                testing
+                  ? 'lesson-prose pointer-events-none blur-md select-none transition-[filter] duration-300'
+                  : 'lesson-prose transition-[filter] duration-300'
+              }
+              aria-hidden={testing || undefined}
+              inert={testing || undefined}
               dangerouslySetInnerHTML={{ __html: s.html }}
             />
             {isLesson && (
@@ -169,6 +186,9 @@ export default function FamLessonFlow({
                 topicCode={s.topicCode!}
                 onPassed={() => handlePassed(s)}
                 onNext={() => goNext(s.topicCode)}
+                onActiveChange={(a) =>
+                  setActiveTopic(a ? s.topicCode : null)
+                }
               />
             )}
           </section>
