@@ -639,10 +639,13 @@ export default function PlansSection() {
     };
 
     // Grupo de TREINAMENTO: estatuto próprio (decisão do proprietário,
-    // 6/dez/2026) — o Human Factors One não é um curso FAM One.
+    // 6/dez/2026) — o Human Factors One não é um curso FAM One. O
+    // medalhão é a moeda própria da área (arte aprovada pelo
+    // proprietário, 6/dez/2026 ~23:19); até ela existir, o grupo
+    // tomava emprestado o emblema da família FAM.
     const trainingGroup = {
       key: 'training',
-      emblem: famFamily.emblem,
+      emblem: '/emblems/training.png',
       title: t('trChip'),
       summary: fill(t('plGroupSummary'), {
         active: trainingRows.filter((r) => r.active).length,

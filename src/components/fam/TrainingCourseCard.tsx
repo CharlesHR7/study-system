@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowRight, BookOpen, ClipboardCheck, Sparkles, GraduationCap } from 'lucide-react';
+import Image from 'next/image';
+import { ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
 
 import { isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
@@ -38,9 +39,17 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
         <CardHeader className="px-5 pt-5 pb-1">
           <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
             <span className="flex items-center gap-2">
-              <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
-                <GraduationCap className="h-4 w-4 text-white" />
-              </span>
+              {/* Moeda própria da área de Treinamento (arte aprovada
+                  pelo proprietário, 6/dez/2026 ~23:19) — substitui o
+                  selo provisório do boné de graduação. */}
+              <Image
+                src="/emblems/training.png"
+                alt=""
+                width={36}
+                height={36}
+                className="h-9 w-9 shrink-0"
+                aria-hidden
+              />
               <span className="leading-tight">
                 {course.title}
               </span>

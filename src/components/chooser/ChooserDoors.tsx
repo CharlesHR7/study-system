@@ -2,8 +2,6 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { GraduationCap } from 'lucide-react';
-
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -376,17 +374,16 @@ export default function ChooserDoors({
           proprietário, 6/dez/2026 ~22:02): fecha o bloco de estudo,
           depois das licenças e antes da Comunidade — o Human Factors
           One saiu de dentro do FAM One e a área tem porta e índice
-          próprios (/app/training). O medalhão é o selo da área (o
-          boné de graduação dos cartões de curso de treinamento) numa
-          moeda navy do tamanho dos medalhões das outras portas. */}
+          próprios (/app/training). O medalhão é a moeda própria da
+          área (arte aprovada pelo proprietário, 6/dez/2026 ~23:19 —
+          engrenagem dourada, livro aberto e chave navy, "TRAINING /
+          AIRCRAFT MAINTENANCE"), extraída como os medalhões das
+          outras portas; substitui o selo provisório (moeda navy com
+          o boné de graduação) que destoava do conjunto. */}
       <Link href={ROUTES.training} className="card-link-focus block transition hover:-translate-y-0.5">
         <DoorShell>
           <DoorHead
-            emblem={
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--h101-navy)]" aria-hidden>
-                <GraduationCap className="h-6 w-6 text-white" />
-              </span>
-            }
+            emblem={<Medallion src="/emblems/training.png" alt={t('trChip')} />}
             name={t('trChip')}
           />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chTrainingDesc')}</p>
