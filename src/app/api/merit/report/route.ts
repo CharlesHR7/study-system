@@ -3,9 +3,13 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getHubUser } from '@/lib/hub/server';
 import { meritWorld } from '@/lib/merit';
 import { getMeritStanding, notifyMeritBadge, recordMeritEvent } from '@/lib/meritServer';
-import { evaluateMeritSession } from '@/lib/meritEligibility';
+import { evaluateMeritSession, parseAnswerSheet } from '@/lib/meritEligibility';
 import { progressModule, progressWorld } from '@/lib/progress';
-import { deckTotalForProgressModule, getStudySessionByKey } from '@/lib/progressServer';
+import {
+  deckTotalForProgressModule,
+  getStudySessionByKey,
+  recomputeSessionScore,
+} from '@/lib/progressServer';
 
 export const runtime = 'nodejs';
 
@@ -27,6 +31,16 @@ export const runtime = 'nodejs';
 // — repetir não farma nem duplica. Medalhas legítimas já gravadas
 // não são tocadas. Fail-soft como antes: sem as tabelas, nada grava
 // e a resposta é recorded:false, sem erro pro aluno.
+//
+// HIGH-1 (trilho P1, 7/dez/2026): a StudySession deixou de bastar —
+// ela própria nascia de total/correct declarados em
+// /api/progress/report. O cliente agora apresenta TAMBÉM a folha de
+// respostas da prova ({ answers: [{questionId, chosen}] }) e o
+// veredicto corre sobre total/correct RECOMPUTADOS pelo servidor
+// contra o deck (lib/meritEligibility.scoreAnswerSheet). Sem folha
+// utilizável ou sem deck conhecido: recorded:false — sem prova,
+// sem medalha. A sessão gravada continua a ser exigida (existência,
+// dono, mundo/módulo/modo e deduplicação).
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
   if (!user) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
@@ -52,8 +66,24 @@ export async function POST(req: NextRequest) {
   const deckTotal =
     worldReg && mod ? await deckTotalForProgressModule(world, examKey) : null;
 
+  // HIGH-1: sem folha de respostas utilizável, não há veredicto —
+  // a sessão sozinha (números declarados na origem) já não prova
+  // nada. Com folha, o veredicto corre sobre os números
+  // RECOMPUTADOS; a sessão continua a provar existência/dono/modo.
+  const answers = parseAnswerSheet(body?.answers);
+  if (!answers) {
+    return NextResponse.json({ ok: true, recorded: false, reason: 'answers_required' });
+  }
+  const recomputed = await recomputeSessionScore(world, examKey, answers);
+  if (!recomputed) {
+    return NextResponse.json({ ok: true, recorded: false, reason: 'answers_unverifiable' });
+  }
+  const provenSession = session
+    ? { ...session, total: recomputed.total, correct: recomputed.correct }
+    : null;
+
   const verdict = evaluateMeritSession({
-    session,
+    session: provenSession,
     world,
     examKey,
     testQuestions: mod?.testQuestions ?? null,

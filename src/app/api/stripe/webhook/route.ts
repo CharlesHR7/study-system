@@ -78,10 +78,14 @@ async function retrievePeriodEnd(stripe: any, subscriptionId: unknown): Promise<
 // scripts/test-dispute-policy.mjs). Abrir a disputa SUSPENDE o passe
 // (fotografia em Dispute.snapshot); fechar em "won" restaura +
 // estende pelos dias suspensos; fechar em "lost" revoga como um
-// reembolso total + cancela a assinatura. TODOS os ramos são
-// fail-safe: qualquer falha (incl. a tabela Dispute ainda não existir
-// em produção — o SQL é passo manual do dono no Neon) é registada e
-// engolida; os 4 eventos antigos nunca são afectados.
+// reembolso total + cancela a assinatura. A leitura/registo é
+// fail-safe (a tabela Dispute pode ainda não existir em produção —
+// o SQL é passo manual do dono no Neon); desde o HIGH-3
+// (7/dez/2026), aplicar a suspensão e fechar a disputa PROPAGAM
+// falhas pro POST — o claim do evento é libertado e o retry do
+// Stripe completa o trabalho, em vez de a falha ser engolida com a
+// disputa aberta e o passe activo. Os 4 eventos antigos nunca são
+// afectados.
 // NOTA: o endpoint do webhook no dashboard do Stripe precisa ter os
 // eventos charge.dispute.created / .updated / .closed habilitados
 // pra estes ramos dispararem (passo do dono no dashboard).
@@ -837,17 +841,37 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     // Disputa ABERTA (política do dono, 4/dez/2026): cria a linha
     // Dispute com a fotografia do acesso e SUSPENDE o passe — o aluno
     // fica no free tier, com dados/logbook/progresso intocados, até o
-    // banco decidir. Idempotente pelo stripeDisputeId: reprocessar é
-    // no-op. Fail-safe no todo (try/catch com log): a tabela Dispute
-    // pode ainda não existir em produção e NADA aqui pode partir os
-    // outros eventos.
+    // banco decidir. Idempotente pelo stripeDisputeId.
+    //
+    // HIGH-3 (trilho P1, autorizado 7/dez/2026): a suspensão passou a
+    // ser RECUPERÁVEL. Antes, registo da disputa → applyDowngrade →
+    // estado da compra corriam dentro de um try/catch que engolia
+    // qualquer falha: se o downgrade falhasse depois do registo, a
+    // linha já existia, o claim do evento completava, e nenhum retry
+    // voltava a suspender — a disputa ficava aberta e o passe activo,
+    // em silêncio. Agora o ramo tem duas fases:
+    //   Fase 1 (fail-safe, como antes): ler ou criar a linha Dispute.
+    //     Se a tabela ainda não existir em produção, nada pode ser
+    //     registado nem suspenso — log e retorno, sem partir os
+    //     outros eventos.
+    //   Fase 2 (propaga falhas): com a linha gravada e ainda 'open',
+    //     GARANTIR a suspensão a partir da fotografia guardada —
+    //     na primeira entrega e em qualquer reentrega/retry. Uma
+    //     falha aqui sobe pro POST, que liberta o claim do evento e
+    //     responde 500: o Stripe tenta outra vez e a nova entrega
+    //     encontra a linha e completa a suspensão. Cada passo é
+    //     idempotente (applyDowngrade reaplicado é no-op sobre linhas
+    //     já suspensas; o estado da compra só transita de 'active';
+    //     o aviso tem id determinístico por disputa).
     const dispute: any = event.data.object;
-    try {
-      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
-      if (stripeDisputeId) {
-        const existing = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
-        if (!existing) {
-          const purchase = await matchPurchaseForDispute(dispute);
+    const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+    if (stripeDisputeId) {
+      let row: any = null;
+      let purchase: PurchaseRow | null = null;
+      try {
+        row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        if (!row) {
+          purchase = await matchPurchaseForDispute(dispute);
           if (!purchase) {
             // Sem compra casada não há utilizador a suspender nem a
             // avisar (Dispute.userId é obrigatório): fica registado
@@ -866,7 +890,7 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
               typeof dispute?.created === 'number' && Number.isFinite(dispute.created)
                 ? new Date(dispute.created * 1000)
                 : new Date();
-            await prisma.dispute.create({
+            row = await prisma.dispute.create({
               data: {
                 stripeDisputeId,
                 userId: purchase.userId,
@@ -883,14 +907,26 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
                 snapshot: entries.length > 0 ? serializeSnapshot(entries) : null,
               },
             });
-            await applyDowngrade(purchase.userId, entries);
-            await setPurchaseStatus(purchase, purchaseStatusOnDisputeOpened(purchase.status));
-            await notifyDispute(purchase.userId, DISPUTE_OPENED_KIND, stripeDisputeId);
           }
         }
+      } catch (e) {
+        console.error('[dispute] created branch failed:', e);
+        row = null;
       }
-    } catch (e) {
-      console.error('[dispute] created branch failed:', e);
+      // Fase 2 — fora do try/catch de propósito (ver o desenho acima).
+      if (row && row.status === 'open') {
+        if (!purchase && row.purchaseId) {
+          purchase = (await prisma.purchase.findUnique({
+            where: { id: row.purchaseId },
+          })) as PurchaseRow | null;
+        }
+        const entries = parseSnapshot(row.snapshot);
+        if (entries.length > 0) await applyDowngrade(row.userId, entries);
+        if (purchase) {
+          await setPurchaseStatus(purchase, purchaseStatusOnDisputeOpened(purchase.status));
+        }
+        await notifyDispute(row.userId, DISPUTE_OPENED_KIND, stripeDisputeId);
+      }
     }
   }
 
@@ -898,26 +934,31 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     // Actualização intermédia: actualiza o MOTIVO no registo, sem
     // mudança de acesso. Se o evento já trouxer o estado final
     // (won/lost), o fecho corre pelo mesmo caminho idempotente do
-    // charge.dispute.closed. Fail-safe como os outros ramos.
+    // charge.dispute.closed. HIGH-3 (7/dez/2026): a leitura é
+    // fail-safe como antes, mas com a linha lida o fecho PROPAGA
+    // falhas — o retry do Stripe volta a correr closeDispute sobre
+    // a disputa ainda 'open' e completa o fecho (a restauração é
+    // absoluta a partir da fotografia e a revogação é no-op sobre
+    // linhas já rebaixadas: reprocessar é seguro).
     const dispute: any = event.data.object;
-    try {
-      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
-      if (stripeDisputeId) {
-        const row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
-        if (row) {
-          if (typeof dispute?.reason === 'string' && dispute.reason !== row.reason) {
-            await prisma.dispute.update({
-              where: { id: row.id },
-              data: { reason: dispute.reason },
-            });
-          }
-          if (dispute?.status === 'won' || dispute?.status === 'lost') {
-            await closeDispute(stripe, dispute, row);
-          }
+    const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+    if (stripeDisputeId) {
+      let row: any = null;
+      try {
+        row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        if (row && typeof dispute?.reason === 'string' && dispute.reason !== row.reason) {
+          await prisma.dispute.update({
+            where: { id: row.id },
+            data: { reason: dispute.reason },
+          });
         }
+      } catch (e) {
+        console.error('[dispute] updated branch failed:', e);
+        row = null;
       }
-    } catch (e) {
-      console.error('[dispute] updated branch failed:', e);
+      if (row && (dispute?.status === 'won' || dispute?.status === 'lost')) {
+        await closeDispute(stripe, dispute, row);
+      }
     }
   }
 
@@ -927,15 +968,25 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     // abertura chegou antes da tabela existir, ou nunca casou na
     // abertura), a DERROTA cai no comportamento do reembolso total
     // (desenho, secção 7.3): revoga pela compra casada agora.
-    // Fail-safe como os outros ramos.
+    // HIGH-3 (7/dez/2026): com a linha lida, closeDispute PROPAGA
+    // falhas pro POST (claim libertado, retry completa o fecho —
+    // idempotente, ver o ramo updated); a leitura e o fallback sem
+    // linha continuam fail-safe como antes.
     const dispute: any = event.data.object;
-    try {
-      const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
-      if (stripeDisputeId) {
-        const row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
-        if (row) {
-          await closeDispute(stripe, dispute, row);
-        } else if (dispute?.status === 'lost') {
+    const stripeDisputeId = typeof dispute?.id === 'string' ? dispute.id : '';
+    if (stripeDisputeId) {
+      let row: any = null;
+      let rowRead = false;
+      try {
+        row = await prisma.dispute.findUnique({ where: { stripeDisputeId } });
+        rowRead = true;
+      } catch (e) {
+        console.error('[dispute] closed branch lookup failed:', e);
+      }
+      if (rowRead && row) {
+        await closeDispute(stripe, dispute, row);
+      } else if (rowRead && !row && dispute?.status === 'lost') {
+        try {
           const purchase = await matchPurchaseForDispute(dispute);
           if (purchase) {
             await applyDowngrade(purchase.userId, await planDowngradeForPurchase(purchase));
@@ -948,10 +999,10 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
               stripeDisputeId,
             );
           }
+        } catch (e) {
+          console.error('[dispute] closed branch failed:', e);
         }
       }
-    } catch (e) {
-      console.error('[dispute] closed branch failed:', e);
     }
   }
 

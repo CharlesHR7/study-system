@@ -3,8 +3,13 @@
 // Missão 4 · F1 — régua de uso do free tier, LÓGICA PURA partilhada
 // (cliente + servidor + testes). Os tetos vêm de planCaps
 // (lib/planEntitlements.ts:112-120 — basic 20/2/1, standard ∞/∞/3,
-// premium ∞/∞/∞), a contagem é POR USO (sessão iniciada), por
-// (utilizador, licença, módulo, modo) — decisão do dono, 3/dez/2026.
+// premium ∞/∞/∞), a contagem é POR USO (sessão iniciada) — decisão
+// do dono, 3/dez/2026. HIGH-2 (trilho P2, 7/dez/2026): o ÂMBITO da
+// contagem é a LICENÇA — por (utilizador, licença, modo) — que é o
+// modelo publicado (hero/instructions: "por licença"); a chave por
+// módulo fazia o free tier efectivo ser N× o publicado. A
+// persistência com a sentinela de âmbito vive em
+// lib/studyUsageServer.ts.
 //
 // Janelas (calculadas no SERVIDOR, em UTC — o servidor é a fonte
 // autoritativa; o relógio do aparelho já não decide nada):

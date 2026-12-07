@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
+import { parseAnswerSheet } from '@/lib/meritEligibility';
 import { isProgressTarget } from '@/lib/progress';
 import { recordSession, upsertScores } from '@/lib/progressServer';
 
@@ -11,9 +12,11 @@ export const runtime = 'nodejs';
 //   { agency, world, moduleId, scores: [{questionId, score}] }
 //     → delta de scores do módulo (servidor grava com GREATEST).
 //   { session: { agency, world, moduleId, mode, total, correct,
-//                sessionKey } }
+//                sessionKey, answers?: [{questionId, chosen}] } }
 //     → uma sessão fechada (prática/teste); a sessionKey deduplica
-//       reenvios da fila offline do cliente.
+//       reenvios da fila offline do cliente. HIGH-1 (7/dez/2026):
+//       com a folha de respostas (answers), o servidor recomputa
+//       total/correct contra o deck — os declarados são ignorados.
 // Fail-soft: sem as tabelas em produção, nada grava e a resposta é
 // ok:true com os contadores zerados — o estudo nunca depende disso.
 export async function POST(req: NextRequest) {
@@ -56,6 +59,7 @@ export async function POST(req: NextRequest) {
         total: Number(s.total),
         correct: Number(s.correct),
         sessionKey,
+        answers: parseAnswerSheet(s.answers),
       });
       sessionStored = r === 'stored';
       sessionDuplicate = r === 'duplicate';

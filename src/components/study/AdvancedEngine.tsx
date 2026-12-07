@@ -1608,6 +1608,15 @@ function AdvancedEngine({
     // agora ou numa próxima abertura; ver lib/progressClient.ts).
     // A sessionKey fica guardada: é ELA que o reporte de mérito
     // apresenta ao servidor (Missão 4 · F3).
+    // HIGH-1 (7/dez/2026): a folha de respostas acompanha — uma
+    // entrada por questão SERVIDA (não respondida = chosen null).
+    // O servidor recomputa total/correct dela, na sessão gravada e
+    // no veredicto de mérito; os números declarados já não provam
+    // nada sozinhos.
+    const answerSheet = questions.map((q) => {
+      const ua = userAnswers.find((a) => a.questionId === q.id);
+      return { questionId: q.id, chosen: ua ? ua.selectedAnswer : null };
+    });
     let testSessionKey: string | null = null;
     if (progressCtx) {
       testSessionKey = queueProgressSession({
@@ -1616,6 +1625,7 @@ function AdvancedEngine({
         mode: 'test',
         total,
         correct,
+        answers: answerSheet,
       });
     }
 
@@ -1634,7 +1644,10 @@ function AdvancedEngine({
     // Missão 4 · F3: o cliente já NÃO declara score nem fullDeck —
     // apresenta a sessionKey da sessão que acabou de gravar e o
     // SERVIDOR recomputa score e completude a partir da StudySession
-    // (sem sessão verificável, sem medalha). A fila de progresso é
+    // (sem sessão verificável, sem medalha). HIGH-1 (7/dez/2026):
+    // apresenta TAMBÉM a folha de respostas — o veredicto corre
+    // sobre os números recomputados dela contra o deck do servidor.
+    // A fila de progresso é
     // escoada antes do reporte pra sessão já existir no servidor.
     if (
       licenseId &&
@@ -1654,6 +1667,9 @@ function AdvancedEngine({
               world: licenseId,
               examKey: moduleId,
               sessionKey: testSessionKey,
+              // HIGH-1: a folha vai TAMBÉM no reporte de mérito — o
+              // veredicto recomputa-se dela, não da sessão declarada.
+              answers: answerSheet,
             }),
           });
           const j = await res.json().catch(() => null);

@@ -75,6 +75,18 @@ check('deck gate: fully spent basic has none', lib.anyUsageAvailable('basic', sp
 check('deck gate: one mode left is enough', lib.anyUsageAvailable('basic', { flashcards: 20, practice: 2, test: 0 }) === true);
 check('deck gate: standard always available (∞ modes)', lib.anyUsageAvailable('standard', spent) === true);
 
+/* ---- HIGH-2 (7/dez/2026): counting scope is the LICENCE ----
+   The published model is per licence; the server persistence must
+   key rows by the licence-scope sentinel, never by the caller's
+   module (per-module rows made the effective free tier N× the
+   published caps). Source-level guard on studyUsageServer.ts. */
+console.log('HIGH-2 licence-scope guard (source):');
+const serverSrc = fs.readFileSync('src/lib/studyUsageServer.ts', 'utf8');
+check('licence-scope sentinel defined', serverSrc.includes("export const LICENCE_SCOPE_MODULE_ID = '*';"));
+check('reads key on the sentinel', serverSrc.includes('AND "moduleId" = ${LICENCE_SCOPE_MODULE_ID}'));
+check('consumption writes the sentinel', serverSrc.includes('${LICENCE_SCOPE_MODULE_ID}, ${args.mode}, ${windowKey}, 1, ${now})'));
+check('no caller-module keying remains', !serverSrc.includes('${args.moduleId}'));
+
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);

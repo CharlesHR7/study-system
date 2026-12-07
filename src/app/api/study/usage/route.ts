@@ -12,7 +12,10 @@ export const runtime = 'nodejs';
 // Missão 4 · F1: o saldo do free tier vem do SERVIDOR (o cliente mostra
 // estes números; limpar o localStorage já não repõe nada). Resposta:
 // { ok, plan, usage, remaining } — remaining[modo] = null significa
-// ilimitado. Se a tabela StudyUsage ainda não existir em produção,
+// ilimitado. HIGH-2 (7/dez/2026): o saldo é o da LICENÇA inteira
+// (o parâmetro module continua a identificar a página, mas a
+// contagem soma todos os módulos da licença — é o modelo publicado).
+// Se a tabela StudyUsage ainda não existir em produção,
 // usage/remaining vêm null com authoritative:false (o arranque de
 // sessão continua a ser imposto por POST /api/study/start, que é
 // fail-closed pros modos com teto).
@@ -40,7 +43,7 @@ export async function GET(req: Request) {
   }
 
   const plan = access.licenseEntitlements[license]?.plan ?? 'basic';
-  const counts = await getUsageCounts({ userId: user.id, licenseId: license, moduleId: module });
+  const counts = await getUsageCounts({ userId: user.id, licenseId: license });
   if (!counts) {
     return NextResponse.json({
       ok: true,

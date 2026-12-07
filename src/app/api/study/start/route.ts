@@ -12,7 +12,8 @@ export const runtime = 'nodejs';
 // Missão 4 · F1: o arranque de uma sessão de estudo é AUTORIZADO e
 // CONTADO no servidor. É aqui que o teto do free tier (planCaps:
 // basic 20 flashcards/dia, 2 practice/dia, 1 test/semana; standard
-// ∞/∞/3; premium ∞/∞/∞) é imposto de verdade:
+// ∞/∞/3; premium ∞/∞/∞) é imposto de verdade — POR LICENÇA desde o
+// HIGH-2 (7/dez/2026), como a casa publica:
 //   - modo ilimitado → ok imediato, sem tocar na contagem;
 //   - modo com teto → consumo ATÓMICO (INSERT ... ON CONFLICT ...
 //     WHERE count < cap): pedidos concorrentes não furam o teto, e
@@ -56,7 +57,6 @@ export async function POST(req: NextRequest) {
   const consumed = await consumeUsage({
     userId: user.id,
     licenseId: license,
-    moduleId: module,
     mode,
     cap,
   });
@@ -67,7 +67,7 @@ export async function POST(req: NextRequest) {
         { status: 503 },
       );
     }
-    const counts = await getUsageCounts({ userId: user.id, licenseId: license, moduleId: module });
+    const counts = await getUsageCounts({ userId: user.id, licenseId: license });
     return NextResponse.json(
       {
         ok: false,
@@ -81,7 +81,7 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const counts = await getUsageCounts({ userId: user.id, licenseId: license, moduleId: module });
+  const counts = await getUsageCounts({ userId: user.id, licenseId: license });
   return NextResponse.json({
     ok: true,
     plan,
