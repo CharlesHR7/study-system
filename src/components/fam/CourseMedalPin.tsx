@@ -10,7 +10,9 @@ import { TIER_METAL, type CourseTier } from '@/lib/courseMedals';
  * da casa a ecoar os pins de conclusão FAM, medalhão na cor do metal
  * (Latão/Bronze/Prata/Ouro). SVG inline, sem raster.
  * `dim` = escalão ainda não ganho (vitrine da coleção: mostra a
- * subida que falta, nunca finge posse).
+ * subida que falta, nunca finge posse) — tons pálidos DO PRÓPRIO
+ * metal (TIER_METAL.dim*), para os quatro escalões se distinguirem
+ * mesmo apagados; nunca um cinzento único.
  */
 export function CourseMedalPin({
   tier,
@@ -25,9 +27,9 @@ export function CourseMedalPin({
 }) {
   const metal = TIER_METAL[tier];
   const px = size === 'lg' ? 84 : size === 'sm' ? 34 : 52;
-  const face = dim ? '#e8edf2' : metal.face;
-  const rim = dim ? '#b6c0ca' : metal.rim;
-  const ink = dim ? '#8494a3' : metal.ink;
+  const face = dim ? metal.dimFace : metal.face;
+  const rim = dim ? metal.dimRim : metal.rim;
+  const ink = dim ? metal.dimInk : metal.ink;
   return (
     <svg
       width={px}
