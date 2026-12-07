@@ -48,6 +48,13 @@ export type NotificationParams =
       first: boolean;
       pos: number | null;
     }
+  | {
+      tpl: 'course_medal';
+      course: string;
+      tier: 'latao' | 'bronze' | 'prata' | 'ouro';
+      first: boolean;
+      pos: number | null;
+    }
   | { tpl: 'forum_new'; board: string; title: string; topicId: string }
   | { tpl: 'feedback_handled'; questionId?: string; resolution?: string }
   | { tpl: 'dispute_opened' }
@@ -75,6 +82,19 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
         tpl: 'merit',
         world: v.world,
         mk: v.mk,
+        first: v.first === true,
+        pos: typeof v.pos === 'number' && Number.isFinite(v.pos) ? v.pos : null,
+      };
+    }
+    if (
+      v.tpl === 'course_medal' &&
+      typeof v.course === 'string' &&
+      (v.tier === 'latao' || v.tier === 'bronze' || v.tier === 'prata' || v.tier === 'ouro')
+    ) {
+      return {
+        tpl: 'course_medal',
+        course: v.course,
+        tier: v.tier,
         first: v.first === true,
         pos: typeof v.pos === 'number' && Number.isFinite(v.pos) ? v.pos : null,
       };

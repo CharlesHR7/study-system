@@ -7,6 +7,7 @@ import { ArrowRight, Bell, ClipboardCheck, Mail, Megaphone, MessageCircle, Scale
 import { useLang, type DictKey } from '@/lib/i18n';
 import { forumBoardBySlug } from '@/lib/forum/constants';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
+import { COURSE_TIER_NAME_KEYS, courseMedalCourse } from '@/lib/courseMedals';
 import type { NotificationParams } from '@/lib/notifications';
 
 export type NotificationRow = {
@@ -66,6 +67,24 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
           t('ntMeritPosition')
             .replace('{position}', String(p.pos))
             .replace('{world}', world);
+      }
+      return s;
+    }
+    if (p.tpl === 'course_medal') {
+      // Medalhas de Curso (K-17): moldura da casa no idioma do leitor;
+      // curso fora do registro → cai no snapshot, nunca inventa.
+      const reg = courseMedalCourse(p.course);
+      if (!reg) return n.title;
+      const course = t(reg.nameKey);
+      let s = t(p.first ? 'ntCourseMedalFirst' : 'ntCourseMedalNew')
+        .replace('{course}', course)
+        .replace('{tier}', t(COURSE_TIER_NAME_KEYS[p.tier]));
+      if (p.pos) {
+        s +=
+          ' ' +
+          t('ntCourseMedalPosition')
+            .replace('{position}', String(p.pos))
+            .replace('{course}', course);
       }
       return s;
     }
