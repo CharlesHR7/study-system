@@ -399,7 +399,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
                 variant="outline"
                 className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
               >
-                <Link href={`/app/fam/${slug}/mural`}>{t('cmSeeMural')}</Link>
+                <Link href={ROUTES.famCourseSub(slug, 'mural')}>{t('cmSeeMural')}</Link>
               </Button>
             </div>
             <p className="border-t border-[#e6ebf1] pt-3 text-xs text-[#64748b]">{boundary}</p>

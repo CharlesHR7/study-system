@@ -36,6 +36,18 @@ export async function middleware(req: NextRequest) {
   const cookie = req.cookies.get('ameone_session')?.value;
   const hasValidSession = await verifySignedCookie(cookie);
 
+  // 🔀 Casa canónica do Human Factors One (decisão do proprietário,
+  // 6/dez/2026): /app/fam/hf1 → /app/training/hf1, redirect
+  // permanente (308) com a query preservada — links partilhados, o
+  // Instagram e as notas de caixa já disparadas continuam válidos.
+  // Corre ANTES da porta de autenticação, para o anónimo ser
+  // canonicizado primeiro e o login o devolver à rota nova (next=).
+  if (pathname === '/app/fam/hf1' || pathname.startsWith('/app/fam/hf1/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/training/hf1${pathname.slice('/app/fam/hf1'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   const isPrivate = pathname.startsWith('/app') || pathname.startsWith('/admin');
   const isAuth = pathname.startsWith('/auth');
 

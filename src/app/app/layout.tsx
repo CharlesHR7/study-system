@@ -150,6 +150,10 @@ export default function AppLayout({
   //   /app (a ante-sala), /app/admin, /app/account, /app/news e
   //   /app/history (vida editorial) → HANGAR 101 (a casa e os serviços
   //   da família inteira)
+  //   /app/training/* → HANGAR 101 também (6/dez/2026): os cursos de
+  //   treinamento têm casca própria por dentro (Training), mas não são
+  //   um mundo do menu — a moldura exterior é a da casa, nunca a FAM
+  //   One nem a AME One.
   //   o resto        → AME ONE (as áreas de estudo das licenças)
   const area = pathname?.startsWith('/app/hub-one')
     ? 'hub'
@@ -166,7 +170,8 @@ export default function AppLayout({
           pathname?.startsWith('/app/news') ||
           pathname?.startsWith('/app/history') ||
           pathname?.startsWith('/app/ranking') ||
-          pathname?.startsWith('/app/library')
+          pathname?.startsWith('/app/library') ||
+          pathname?.startsWith('/app/training')
         ? 'hangar'
         : 'ame';
   const brand =

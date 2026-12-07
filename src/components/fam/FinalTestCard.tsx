@@ -14,6 +14,7 @@ import {
   type CourseTier,
 } from '@/lib/courseMedals';
 import { useLang } from '@/lib/i18n';
+import { ROUTES } from '@/lib/routes';
 import { useFamAccess } from '@/components/fam/FamGate';
 import { CourseMedalPin } from '@/components/fam/CourseMedalPin';
 
@@ -144,7 +145,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
               asChild
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={`/app/fam/${course.slug}/final`}>
+              <Link href={ROUTES.famCourseSub(course.slug, 'final')}>
                 {st?.hasOpenSession ? t('cmResumeFinal') : t('cmStartFinal')}
               </Link>
             </Button>
@@ -154,7 +155,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
             variant="outline"
             className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
           >
-            <Link href={`/app/fam/${course.slug}/mural`}>{t('cmSeeMural')}</Link>
+            <Link href={ROUTES.famCourseSub(course.slug, 'mural')}>{t('cmSeeMural')}</Link>
           </Button>
         </div>
 
