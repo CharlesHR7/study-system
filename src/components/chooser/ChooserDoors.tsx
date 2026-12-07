@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { GraduationCap } from 'lucide-react';
 
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
 import { bundleProduct, getFamily, licenceProducts } from '@/lib/families';
 
 // Famílias do registro único (lib/families) — estágio 0 do Esqueleto
@@ -208,8 +209,12 @@ export default function ChooserDoors({
       : t('chAmeFree');
 
   // Estado real da porta FAM: cursos com premium no mapa de produtos.
+  // Os cursos de TREINAMENTO não contam aqui (decisão do proprietário,
+  // 6/dez/2026): o Human Factors One saiu do FAM One — sem este filtro,
+  // o acesso fundador dele ('fam-hf1' premium em /api/me/student)
+  // fazia a porta FAM anunciar um curso que já não é dela.
   const famOwned = state
-    ? FAM_COURSES.filter((c) => state.products?.[c.product] === 'premium').length
+    ? FAM_COURSES.filter((c) => !isTrainingCourse(c) && state.products?.[c.product] === 'premium').length
     : 0;
   const famState = !state
     ? ' '
@@ -366,6 +371,28 @@ export default function ChooserDoors({
           </DoorShell>
         </Link>
       )}
+
+      {/* Training — porta própria da área de treinamento (decisão do
+          proprietário, 6/dez/2026 ~22:02): fecha o bloco de estudo,
+          depois das licenças e antes da Comunidade — o Human Factors
+          One saiu de dentro do FAM One e a área tem porta e índice
+          próprios (/app/training). O medalhão é o selo da área (o
+          boné de graduação dos cartões de curso de treinamento) numa
+          moeda navy do tamanho dos medalhões das outras portas. */}
+      <Link href={ROUTES.training} className="card-link-focus block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead
+            emblem={
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--h101-navy)]" aria-hidden>
+                <GraduationCap className="h-6 w-6 text-white" />
+              </span>
+            }
+            name={t('trChip')}
+          />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chTrainingDesc')}</p>
+          <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{t('chTrainingState')}</p>
+        </DoorShell>
+      </Link>
 
         </div>
       </section>
