@@ -158,5 +158,32 @@ const insFamP = [...i18n.matchAll(/insFamP: '((?:[^'\\]|\\.)*)'/g)].map((m) => m
 check('insFamP present in 3 languages', insFamP.length === 3);
 check('insFamP names no URL', insFamP.every((s) => !s.includes('/app/') && !s.includes('http')));
 
+// Dangerous Goods One (K-18, produção completa 6/dez/2026): a mesma
+// casa canónica e a mesma delegação única que o hf1.
+console.log('dgr1 canonical home:');
+for (const p of [
+  'src/app/app/training/dgr1/layout.tsx',
+  'src/app/app/training/dgr1/page.tsx',
+  'src/app/app/training/dgr1/final/page.tsx',
+  'src/app/app/training/dgr1/mural/page.tsx',
+  'src/app/app/training/dgr1/[module]/lessons/page.tsx',
+  'src/app/app/training/dgr1/[module]/test/page.tsx',
+]) check(`${p} exists`, exists(p));
+check('dgr1 page delegates to fam course page',
+  /from '@\/app\/app\/fam\/\[course\]\/page'/.test(read('src/app/app/training/dgr1/page.tsx')));
+check('dgr1 final delegates to fam final page',
+  /from '@\/app\/app\/fam\/\[course\]\/final\/page'/.test(read('src/app/app/training/dgr1/final/page.tsx')));
+check('dgr1 mural delegates to fam mural page',
+  /from '@\/app\/app\/fam\/\[course\]\/mural\/page'/.test(read('src/app/app/training/dgr1/mural/page.tsx')));
+check('dgr1 lessons delegates to fam lessons page',
+  /from '@\/app\/app\/fam\/\[course\]\/\[module\]\/lessons\/page'/.test(read('src/app/app/training/dgr1/[module]/lessons/page.tsx')));
+check('training test page passes dgr1 by prop',
+  /courseSlug="dgr1"/.test(read('src/app/app/training/dgr1/[module]/test/page.tsx')));
+check("famCourse('dgr1') → /app/training/dgr1", ROUTES.famCourse('dgr1') === '/app/training/dgr1');
+check("famCourseSub('dgr1','final') → /app/training/dgr1/final",
+  ROUTES.famCourseSub('dgr1', 'final') === '/app/training/dgr1/final');
+check('redirect block present for /app/fam/dgr1',
+  /pathname === '\/app\/fam\/dgr1'/.test(mw) && /startsWith\('\/app\/fam\/dgr1\/'\)/.test(mw));
+
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURE(S)`);
 process.exit(failures === 0 ? 0 : 1);

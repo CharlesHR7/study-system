@@ -26,14 +26,10 @@ export default function FamLessonTracker({
   courseSlug,
   moduleId,
   sections,
-  readOnly = false,
 }: {
   courseSlug: string;
   moduleId: string;
   sections: FamTrackerSection[];
-  /** Cursos Training: a conclusão da lição GANHA-SE no teste rápido
-   *  (progressão por desempenho) — o tracker só mostra o estado. */
-  readOnly?: boolean;
 }) {
   const { t } = useLang();
   const [done, setDone] = useState<string[]>([]);
@@ -42,7 +38,7 @@ export default function FamLessonTracker({
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    function load() {
+    const reload = () => {
       const ids = new Set(sections.map((s) => s.id));
       const rec = loadLessonsDone(courseSlug, moduleId);
       const kept = rec.done.filter((id) => ids.has(id));
@@ -52,12 +48,12 @@ export default function FamLessonTracker({
       setBest(bestModuleTestPercentage(courseSlug, moduleId));
       setPassed(hasPassedModuleTest(courseSlug, moduleId));
       setReady(true);
-    }
-    load();
-    // Os testes rápidos (progressão) gravam conclusões nesta mesma
-    // página — reler quando eles avisam.
-    window.addEventListener('fam-progress-changed', load);
-    return () => window.removeEventListener('fam-progress-changed', load);
+    };
+    reload();
+    // O teste rápido de lição (FamLessonFlow) marca lições como
+    // concluídas ao aprovar — este cartão relê quando isso acontece.
+    window.addEventListener('fam:lessonsDoneChanged', reload);
+    return () => window.removeEventListener('fam:lessonsDoneChanged', reload);
     // sections é estável por página (server render)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseSlug, moduleId]);
@@ -95,32 +91,19 @@ export default function FamLessonTracker({
                 >
                   {s.title.replace(/^Lesson\s+/, '')}
                 </a>
-                {readOnly ? (
-                  <span
-                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold ${
-                      isDone
-                        ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                        : 'border-[#d7dee8] bg-white text-[#64748b]'
-                    }`}
-                  >
-                    {isDone ? <Check className="h-3 w-3" /> : <Circle className="h-3 w-3" />}
-                    {isDone ? t('fmCompletedWord') : t('qtTitle')}
-                  </span>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => toggle(s.id)}
-                    aria-pressed={isDone}
-                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold ${
-                      isDone
-                        ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                        : 'border-[#d7dee8] bg-white text-[#64748b] hover:bg-[#f7f8fa]'
-                    }`}
-                  >
-                    {isDone ? <Check className="h-3 w-3" /> : <Circle className="h-3 w-3" />}
-                    {isDone ? t('fmCompletedWord') : t('fmMarkComplete')}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => toggle(s.id)}
+                  aria-pressed={isDone}
+                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold ${
+                    isDone
+                      ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                      : 'border-[#d7dee8] bg-white text-[#64748b] hover:bg-[#f7f8fa]'
+                  }`}
+                >
+                  {isDone ? <Check className="h-3 w-3" /> : <Circle className="h-3 w-3" />}
+                  {isDone ? t('fmCompletedWord') : t('fmMarkComplete')}
+                </button>
               </li>
             );
           })}

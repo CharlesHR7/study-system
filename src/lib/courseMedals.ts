@@ -78,15 +78,36 @@ export const COURSE_TIER_NAME_KEYS: Record<CourseTier, DictKey> = {
   ouro: 'cmTierOuro',
 };
 
-/** Cores dos metais (medalhão SVG + chips): fundo / aro / texto. */
+/**
+ * Cores dos metais (medalhão SVG + chips): fundo / aro / texto.
+ * Os tons `dim*` são a versão APAGADA (escalão ainda não ganho) de
+ * CADA metal — pálidos e dessaturados, mas com a MATIZ do próprio
+ * metal preservada: os quatro escalões leem-se distintos mesmo por
+ * ganhar (achado do proprietário, 6/dez/2026 ~22:23 — antes o estado
+ * apagado era um cinzento único para os quatro e a escada de metais
+ * desaparecia da vitrine).
+ */
 export const TIER_METAL: Record<
   CourseTier,
-  { face: string; rim: string; ink: string; chipBg: string; chipBorder: string; chipInk: string }
+  {
+    face: string;
+    rim: string;
+    ink: string;
+    dimFace: string;
+    dimRim: string;
+    dimInk: string;
+    chipBg: string;
+    chipBorder: string;
+    chipInk: string;
+  }
 > = {
   latao: {
     face: '#c9a86a',
     rim: '#8f713f',
     ink: '#3d2f14',
+    dimFace: '#e7dab9',
+    dimRim: '#b3a077',
+    dimInk: '#7d6c44',
     chipBg: '#f7efdb',
     chipBorder: '#c9a86a',
     chipInk: '#6b5626',
@@ -95,6 +116,9 @@ export const TIER_METAL: Record<
     face: '#cf8a4e',
     rim: '#8c5a24',
     ink: '#3d2410',
+    dimFace: '#eed2b4',
+    dimRim: '#bd9a76',
+    dimInk: '#87663f',
     chipBg: '#f9ecdd',
     chipBorder: '#cf8a4e',
     chipInk: '#7c4a1e',
@@ -103,6 +127,9 @@ export const TIER_METAL: Record<
     face: '#d7dde3',
     rim: '#8d99a5',
     ink: '#2c3844',
+    dimFace: '#e8edf2',
+    dimRim: '#b6c0ca',
+    dimInk: '#8494a3',
     chipBg: '#eef1f4',
     chipBorder: '#aeb9c2',
     chipInk: '#4a5a68',
@@ -111,6 +138,9 @@ export const TIER_METAL: Record<
     face: '#f2c230',
     rim: '#b8860b',
     ink: '#4a3205',
+    dimFace: '#f8e8ac',
+    dimRim: '#c9ab54',
+    dimInk: '#8c701f',
     chipBg: '#fdf3d0',
     chipBorder: '#e3b505',
     chipInk: '#7a5b06',
@@ -150,12 +180,27 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     boundaryKey: 'cmBoundaryTraining',
   },
   {
+    // Dangerous Goods One (K-18, produção integral 6/dez/2026): o
+    // segundo curso Training entra no mesmo sistema — Prova Final da
+    // casa (40 questões, 5/módulo), corte 70, acumulação — com a sua
+    // variante de fronteira (cmBoundaryTrainingDgr: não substitui o
+    // treinamento regulatório de mercadorias perigosas, ex. CBTA, que
+    // o empregador/operador deve fornecer + o aviso regional).
+    slug: 'dgr1',
+    shortLabel: 'DGR',
+    nameKey: 'cmCourseDgr1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingDgr',
+  },
+  {
     // Chemical Safety One (K-19, produção integral 6/dez/2026): o
-    // terceiro curso Training fecha a tríade no mesmo sistema — Prova
-    // Final da casa (40 questões, 5/módulo), corte 70, acumulação —
-    // com a sua variante de fronteira (cmBoundaryTrainingCs1: não
-    // substitui a formação sobre produtos perigosos que a lei exige
-    // ao empregador, específica aos produtos, às SDS e à área reais).
+    // terceiro curso Training entra no mesmo sistema — Prova Final da
+    // casa (40 questões, 5/módulo), corte 70, acumulação — com a sua
+    // variante de fronteira (cmBoundaryTrainingCs1: não substitui o
+    // treinamento de produtos perigosos que a lei exige do empregador,
+    // específico aos produtos reais, às suas FDS reais e à área real).
     slug: 'cs1',
     shortLabel: 'CS1',
     nameKey: 'cmCourseCs1',

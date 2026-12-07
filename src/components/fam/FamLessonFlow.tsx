@@ -1,0 +1,179 @@
+'use client';
+
+import React, { useEffect, useMemo, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { Lock } from 'lucide-react';
+
+import { useLang } from '@/lib/i18n';
+import {
+  hasPassedLessonTest,
+  loadLessonTests,
+  loadLessonsDone,
+  saveLessonsDone,
+} from '@/lib/fam/completion';
+
+import FamLessonQuickTest from './FamLessonQuickTest';
+
+export type FlowSection = {
+  id: string;
+  title: string | null;
+  html: string;
+  /** Código do tópico da lição ("3.1"); null = secção que não é lição. */
+  topicCode: string | null;
+};
+
+// Fluxo de progressão por lição dos cursos Training (regra da tríade,
+// proprietário 2026-12-06): as lições do módulo renderizam em cadeia —
+// a primeira lição da página abre se o teste rápido da ÚLTIMA lição do
+// módulo anterior estiver aprovado (ou se for o primeiro módulo); cada
+// lição seguinte abre quando a anterior passa no teste rápido (≥70%).
+// Secções que não são lições (introdução, glossário) nunca trancam.
+// A lição trancada mostra só o título e o aviso — o corpo não renderiza.
+// O progresso é o registro local do aparelho (completion.ts), o mesmo
+// modelo documentado de todo o progresso FAM; a protecção de CONTEÚDO
+// pago continua a ser a porta de entitlement no servidor, intocada.
+export default function FamLessonFlow({
+  courseSlug,
+  moduleId,
+  sections,
+  prevRef,
+  nextHref,
+}: {
+  courseSlug: string;
+  moduleId: string;
+  sections: FlowSection[];
+  /** Última lição do módulo anterior (a chave desta página). */
+  prevRef: { moduleId: string; topicCode: string } | null;
+  /** Para onde vai o CTA depois da última lição do módulo. */
+  nextHref: string;
+}) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [ready, setReady] = useState(false);
+  const [passedMap, setPassedMap] = useState<Record<string, boolean>>({});
+  const [prevPassed, setPrevPassed] = useState(false);
+
+  const lessons = useMemo(
+    () => sections.filter((s) => s.topicCode !== null),
+    [sections],
+  );
+  const titledIds = useMemo(
+    () => sections.filter((s) => s.title).map((s) => s.id),
+    [sections],
+  );
+
+  useEffect(() => {
+    const rec = loadLessonTests(courseSlug, moduleId);
+    const map: Record<string, boolean> = {};
+    for (const l of lessons) map[l.topicCode!] = rec[l.topicCode!]?.passed === true;
+    setPassedMap(map);
+    setPrevPassed(
+      prevRef === null
+        ? true
+        : hasPassedLessonTest(courseSlug, prevRef.moduleId, prevRef.topicCode),
+    );
+    setReady(true);
+    // lessons/prevRef são estáveis por página (server render)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [courseSlug, moduleId]);
+
+  function handlePassed(section: FlowSection) {
+    if (section.topicCode) {
+      setPassedMap((m) => ({ ...m, [section.topicCode!]: true }));
+    }
+    // Passar no teste rápido marca a lição como concluída no registro
+    // que o cartão de progresso e a regra de conclusão lêem.
+    const rec = loadLessonsDone(courseSlug, moduleId);
+    const done = new Set(rec.done);
+    done.add(section.id);
+    saveLessonsDone(courseSlug, moduleId, {
+      total: titledIds.length,
+      done: [...done].filter((id) => titledIds.includes(id)),
+    });
+    window.dispatchEvent(new CustomEvent('fam:lessonsDoneChanged'));
+  }
+
+  function goNext(fromTopic: string | null) {
+    const idx = lessons.findIndex((l) => l.topicCode === fromTopic);
+    const next = idx >= 0 ? lessons[idx + 1] : undefined;
+    if (next) {
+      document
+        .getElementById(next.id)
+        ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      router.push(nextHref);
+    }
+  }
+
+  if (!ready) {
+    return (
+      <div className="space-y-6">
+        {sections.map((s) => (
+          <section
+            key={s.id}
+            id={s.id}
+            className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+          >
+            {s.title && (
+              <h2 className="text-lg font-semibold text-[#0d213f]">{s.title}</h2>
+            )}
+          </section>
+        ))}
+      </div>
+    );
+  }
+
+  let lessonIdx = -1;
+  return (
+    <div className="space-y-6">
+      {sections.map((s) => {
+        const isLesson = s.topicCode !== null;
+        if (isLesson) lessonIdx += 1;
+        const idx = lessonIdx;
+        const unlocked =
+          !isLesson ||
+          (idx === 0
+            ? prevPassed
+            : passedMap[lessons[idx - 1].topicCode!] === true);
+
+        if (isLesson && !unlocked) {
+          return (
+            <section
+              key={s.id}
+              id={s.id}
+              className="scroll-mt-24 rounded-[30px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 md:p-7"
+            >
+              <h2 className="flex items-center gap-2 text-lg font-semibold text-[#0d213f]">
+                <Lock className="h-5 w-5 text-[#64748b]" /> {s.title}
+              </h2>
+              <p className="mt-2 text-sm font-medium text-[#334155]">{t('ltLocked')}</p>
+              <p className="mt-1 text-sm text-[#64748b]">{t('ltLockedBody')}</p>
+            </section>
+          );
+        }
+
+        return (
+          <section
+            key={s.id}
+            id={s.id}
+            className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+          >
+            <div
+              className="lesson-prose"
+              dangerouslySetInnerHTML={{ __html: s.html }}
+            />
+            {isLesson && (
+              <FamLessonQuickTest
+                courseSlug={courseSlug}
+                moduleId={moduleId}
+                topicCode={s.topicCode!}
+                onPassed={() => handlePassed(s)}
+                onNext={() => goNext(s.topicCode)}
+              />
+            )}
+          </section>
+        );
+      })}
+    </div>
+  );
+}

@@ -13,8 +13,8 @@ import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverA
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
+import FamLessonFlow, { type FlowSection } from '@/components/fam/FamLessonFlow';
 import FamLessonTracker from '@/components/fam/FamLessonTracker';
-import GatedLessonSections from '@/components/fam/GatedLessonSections';
 
 import { Button } from '@/components/ui/button';
 
@@ -93,6 +93,18 @@ export default async function FamLessonsPage({
         .fam-lessons .lesson-prose code {
           font-family: 'IBM Plex Mono', ui-monospace, monospace;
         }
+        /* Figuras de lição (K-18: os rótulos/marcas regulados do
+           Dangerous Goods One e fotografias creditadas): azulejo
+           branco próprio — os rótulos são objectos físicos claros e
+           têm de se ler iguais nos dois temas; largura contida. */
+        .fam-lessons .lesson-prose img {
+          background: #ffffff;
+          border: 1px solid #d7dee8;
+          border-radius: 10px;
+          padding: 6px;
+          max-width: 100%;
+          height: auto;
+        }
       `}</style>
       <div className="fam-lessons space-y-6">
         {/* Header */}
@@ -153,23 +165,38 @@ export default async function FamLessonsPage({
         <FamLessonTracker
           courseSlug={course.slug}
           moduleId={mod.id}
-          readOnly={isTrainingCourse(course)}
           sections={displaySections
             .filter((s) => s.title)
             .map((s) => ({ id: s.id, title: s.title! }))}
         />
 
         {/* Lesson sections. Nos cursos Training, a progressão é por
-            desempenho (regra do proprietário, 6/dez/2026): cada lição
-            termina no seu teste rápido e a seguinte só abre ao
-            aprovar — GatedLessonSections aplica a porta uma vez para
-            a tríade inteira. Nos cursos de familiarização, o fluxo
-            livre actual fica intocado. */}
+            lição com teste rápido (regra da tríade, 2026-12-06): o
+            FamLessonFlow monta a cadeia de desbloqueio. Nos cursos FAM,
+            a renderização é a de sempre, sem cadeia. */}
         {isTrainingCourse(course) ? (
-          <GatedLessonSections
+          <FamLessonFlow
             courseSlug={course.slug}
-            moduleNum={num}
-            sections={displaySections}
+            moduleId={mod.id}
+            sections={displaySections.map((s): FlowSection => {
+              const m = s.title?.match(/^Lesson\s+(\d+)\.(\d+)/);
+              return {
+                id: s.id,
+                title: s.title,
+                html: s.html,
+                topicCode: m ? `${Number(m[1])}.${Number(m[2])}` : null,
+              };
+            })}
+            prevRef={
+              prev
+                ? { moduleId: prev.id, topicCode: `${num - 1}.${prev.lessonCount}` }
+                : null
+            }
+            nextHref={
+              next
+                ? ROUTES.famCourseSub(course.slug, `${next.id}/lessons`)
+                : ROUTES.famCourse(course.slug)
+            }
           />
         ) : (
           <div className="space-y-6">
