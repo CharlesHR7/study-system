@@ -71,9 +71,10 @@ export default function FaaLicenceHomePage() {
             </CardHeader>
             <CardContent className="text-xs text-[#334155] space-y-2">
               <p>
-                The real FAA written exam has 100 questions and a 70% pass
-                mark. The mock exams here mirror it exactly: 100 questions,
-                70% to pass, 1 minute per question.
+                The real FAA written exam has 60 questions and a 70% pass
+                mark, with 2 hours to complete it. The mock exams here use
+                the house training format: 100 questions, 70% to pass,
+                1 minute per question.
               </p>
               <p>
                 Eligibility, the experience requirements of 14 CFR Part 65 and
