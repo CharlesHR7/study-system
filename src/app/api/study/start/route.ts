@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 
 import { getSessionUser, getUserAccess, canAccessModule } from '@/lib/serverAuth';
 import { getDeckBuilder } from '@/lib/study/decks.server';
+import { getEffectiveFlag, flagAllowsOpen } from '@/lib/moduleFlags';
 import { capForMode, isStudyMode, remainingFor } from '@/lib/studyUsage';
 import { consumeUsage, getUsageCounts } from '@/lib/studyUsageServer';
 
@@ -46,6 +47,21 @@ export async function POST(req: NextRequest) {
   const access = await getUserAccess(user);
   if (!canAccessModule(access, entry.guardModuleKey)) {
     return NextResponse.json({ ok: false, error: 'Locked for your current plan' }, { status: 403 });
+  }
+
+  // Flag do módulo (12/dez/2026): mesma regra do deck e do cliente
+  // (flagAllowsOpen) — coming_soon só abre sessão para admins do site
+  // (preview); maintenance para ninguém. Sem isto, o arranque contado
+  // furava o cadeado que o deck passou a impor. O preview de admin
+  // NÃO consome quotas: o plano efectivo do admin é premium (override
+  // de getUserAccess), por isso o ramo de teto infinito abaixo
+  // responde sem tocar na contagem.
+  const flag = getEffectiveFlag(license as any, module as any);
+  if (!flagAllowsOpen(flag, access.isAdmin)) {
+    return NextResponse.json(
+      { ok: false, error: flag.status === 'maintenance' ? 'maintenance' : 'coming_soon' },
+      { status: 403 },
+    );
   }
 
   const plan = access.licenseEntitlements[license]?.plan ?? 'basic';

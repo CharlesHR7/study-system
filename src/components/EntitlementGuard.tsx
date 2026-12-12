@@ -141,6 +141,14 @@ export default function EntitlementGuard({
     return keys.some((k) => canAccessModuleFromState(student, k));
   }, [ready, student, keys]);
 
+  // 3) Preview do dono (12/dez/2026): módulo coming_soon abre para
+  // admins do site (isAdmin vem do servidor, via /api/me/student) —
+  // com faixa discreta a dizer que pros alunos continua fechado.
+  // Maintenance NÃO tem preview: fecha para todos, como no servidor
+  // (flagAllowsOpen). Para não-admins, nada muda.
+  const adminPreview =
+    !!flagInfo && flagInfo.status === 'coming_soon' && student?.isAdmin === true;
+
   if (!ready) {
     return (
       <div className="p-4 md:p-8">
@@ -154,7 +162,7 @@ export default function EntitlementGuard({
     );
   }
 
-  if (flagInfo && flagInfo.status !== 'active') {
+  if (flagInfo && flagInfo.status !== 'active' && !adminPreview) {
     return (
       <div className="p-4 md:p-8">
         <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
@@ -258,6 +266,19 @@ export default function EntitlementGuard({
           </CardContent>
         </Card>
       </div>
+    );
+  }
+
+  if (adminPreview) {
+    return (
+      <>
+        <div className="px-4 pt-4 md:px-8 md:pt-8">
+          <div className="inline-flex w-fit items-center rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs font-medium text-[#92400e]">
+            {t('egAdminPreview')}
+          </div>
+        </div>
+        {children}
+      </>
     );
   }
 
