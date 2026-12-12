@@ -228,3 +228,20 @@ export function getEffectiveFlag<L extends LicenseId>(
   if (!module) return lic;
   return getModuleFlag(license, module);
 }
+
+/**
+ * Quem pode ABRIR um módulo com esta flag (preview do dono,
+ * 12/dez/2026 — o proprietário fundiu o conteúdo EASA atrás do
+ * coming_soon e não conseguia vê-lo na própria conta):
+ * - 'active'      → qualquer conta (o entitlement decide o resto);
+ * - 'coming_soon' → SÓ admins do site (isSiteAdmin: dono ou admin
+ *   concedido), em pré-visualização;
+ * - 'maintenance' → NINGUÉM, nem admins — manutenção é paragem real.
+ * Função pura, partilhada pelo cliente (EntitlementGuard/ModuleGate)
+ * e pelo servidor (rotas /api/study/*) para a regra ser UMA só.
+ */
+export function flagAllowsOpen(flag: Flag, isAdmin: boolean): boolean {
+  if (flag.status === 'active') return true;
+  if (flag.status === 'coming_soon') return isAdmin;
+  return false;
+}

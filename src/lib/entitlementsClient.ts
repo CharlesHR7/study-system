@@ -10,6 +10,13 @@ import { defaultLicenseExperience, type LicenseExperience } from '@/lib/planEnti
  * - licenseEntitlements: map by licenseId -> experience object
  */
 export type StudentState = {
+  /**
+   * Admin do site (dono ou admin concedido), derivado no SERVIDOR
+   * por isSiteAdmin — nunca afirmado pelo cliente. Destrava só a
+   * PRÉ-VISUALIZAÇÃO de módulos coming_soon; a imposição real é das
+   * rotas /api/study/* (12/dez/2026).
+   */
+  isAdmin: boolean;
   entitlements: string[];
   licenseEntitlements: Record<string, LicenseExperience>;
   /** Product-line tiers for non-licence products (ex.: "fam-a220"). */
@@ -79,6 +86,7 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
         : [];
 
       const next: StudentState = {
+        isAdmin: data?.isAdmin === true,
         entitlements,
         licenseEntitlements,
         products,

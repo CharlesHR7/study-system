@@ -194,7 +194,13 @@ export async function GET() {
     select: { email: true, createdAt: true },
   });
   let reviewer: { active: boolean; expiresAt?: string } = { active: false };
-  let hasOverride = await isSiteAdmin(me?.email);
+  // isAdmin EXPOSTO ao cliente (12/dez/2026): é o isSiteAdmin PURO
+  // (dono ou admin concedido), derivado no servidor — nunca o
+  // hasOverride, que também liga com grants de validador. Serve para
+  // o preview de módulos coming_soon (EntitlementGuard/ChooserDoors);
+  // a imposição a sério é sempre no servidor (rotas /api/study/*).
+  const siteAdmin = await isSiteAdmin(me?.email);
+  let hasOverride = siteAdmin;
   // Concessão de validador com ESCOPO por produto (extensão 3 do painel):
   // plena (legado) = override total, como sempre; com escopo = só os
   // produtos escolhidos, sintetizados abaixo sem ligar o override global.
@@ -314,6 +320,7 @@ export async function GET() {
 
   return NextResponse.json({
     ok: true,
+    isAdmin: siteAdmin,
     entitlements,
     licenseEntitlements,
     products,

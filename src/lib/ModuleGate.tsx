@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 
 import type { LicenseId } from '@/lib/routes';
 import { getEffectiveFlag } from '@/lib/moduleFlags';
+import { getAdminUser } from '@/lib/serverAuth';
 import { Button } from '@/components/ui/button';
 
 type Props = {
@@ -30,7 +31,7 @@ const BACK_LABEL_BY_HREF: Record<string, string> = {
   '/app/anac': 'Voltar ao ANAC One',
 };
 
-export default function ModuleGate({
+export default async function ModuleGate({
   licenseId,
   moduleId,
   title,
@@ -41,6 +42,18 @@ export default function ModuleGate({
   const flag = getEffectiveFlag(licenseId as any, moduleId as any);
 
   if (flag.status === 'active') return <>{children}</>;
+
+  // Preview do dono (12/dez/2026): módulo coming_soon abre para
+  // admins do site (dono ou admin concedido) — o proprietário fundiu
+  // o conteúdo EASA atrás da flag e não conseguia vê-lo na própria
+  // conta. Maintenance continua a fechar para TODOS. A sessão só é
+  // resolvida quando a flag não é 'active' (o caminho comum não paga
+  // nenhuma consulta nova). A faixa discreta de preview é renderizada
+  // pelo EntitlementGuard dentro da página; aqui só se abre a porta.
+  if (flag.status === 'coming_soon') {
+    const admin = await getAdminUser();
+    if (admin) return <>{children}</>;
+  }
 
   return (
     <div className="mx-auto w-full max-w-3xl py-10">

@@ -180,6 +180,11 @@ export default function ChooserDoors({
       ? fill(t('chAmeActive'), { list: premiumLicences.map((id) => LICENCE_LABEL[id]).join(', ') })
       : t('chAmeFree');
 
+  // Preview do dono (12/dez/2026): admins do site (isAdmin vem do
+  // servidor via /api/me/student) entram nas famílias 'coming'; para
+  // todos os outros, o cartão continua exactamente como hoje.
+  const adminPreview = state?.isAdmin === true;
+
   // Estado real da porta FAA: provas com plano pago, mesma fonte.
   const faaPremium = state
     ? FAA_PRODUCT_IDS.filter((id) => {
@@ -347,7 +352,20 @@ export default function ChooserDoors({
       </Link>
 
       {/* EASA One — idem, o último da fila */}
-      {EASA.status === 'coming' ? (
+      {EASA.status === 'coming' && adminPreview ? (
+        // Preview do dono (12/dez/2026): a família continua 'coming'
+        // (o selo fica visível), mas o admin ENTRA — a porta leva à
+        // home EASA e os módulos abrem em preview (ModuleGate /
+        // EntitlementGuard / rotas /api/study). Para não-admins, os
+        // ramos abaixo são byte-idênticos aos de hoje.
+        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="card-link-focus block transition hover:-translate-y-0.5">
+          <DoorShell dashed>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[var(--h101-on-navy-soft)] px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#64748b]" />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+            <p className="mt-auto pt-3 text-sm font-semibold text-[var(--h101-ink)]">{t('chAdminPreview')}</p>
+          </DoorShell>
+        </Link>
+      ) : EASA.status === 'coming' ? (
         <div aria-disabled="true">
           {/* AD-04 (Missão 4): tratamento "coming" ÚNICO da casa —
               o da landing (DoorCard ramo `coming`): casca tracejada,

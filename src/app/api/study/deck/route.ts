@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 
 import { getSessionUser, getUserAccess, canAccessModule } from '@/lib/serverAuth';
 import { getDeckBuilder } from '@/lib/study/decks.server';
+import { getEffectiveFlag, flagAllowsOpen } from '@/lib/moduleFlags';
 import { anyUsageAvailable, capForMode, STUDY_MODES } from '@/lib/studyUsage';
 import { getUsageCounts } from '@/lib/studyUsageServer';
 
@@ -32,6 +33,20 @@ export async function GET(req: Request) {
   const access = await getUserAccess(user);
   if (!canAccessModule(access, entry.guardModuleKey)) {
     return NextResponse.json({ ok: false, error: 'Locked for your current plan' }, { status: 403 });
+  }
+
+  // Flag do módulo (12/dez/2026): até hoje o coming_soon só existia no
+  // cliente (EntitlementGuard/ModuleGate) — o deck, COM RESPOSTAS, era
+  // servido a qualquer conta com entitlement que chamasse a rota
+  // directamente. A regra passa a ser imposta AQUI também, e é a mesma
+  // do cliente (flagAllowsOpen): coming_soon abre só para admins do
+  // site (preview do dono); maintenance não abre para ninguém.
+  const flag = getEffectiveFlag(license as any, module as any);
+  if (!flagAllowsOpen(flag, access.isAdmin)) {
+    return NextResponse.json(
+      { ok: false, error: flag.status === 'maintenance' ? 'maintenance' : 'coming_soon' },
+      { status: 403 },
+    );
   }
 
   // Missão 4 · F1 (protecção contra extracção em massa): um plano com
