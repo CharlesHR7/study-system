@@ -39,6 +39,7 @@ import {
   type FamilyId,
 } from '@/lib/families';
 import { FAM_COURSES, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { EASA_TRACKS, trackAvailability } from '@/lib/easa';
 import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -55,8 +56,11 @@ import { GlassCard, GlassPanel } from '@/components/ui/glass';
  * canônico (seletor de irmãos, fundador grande + regular riscado +
  * selo do corte EXATO, forma dentro do cartão, bundle por último e
  * destacado, Buy com o preço no rótulo carregando a seleção EXATA pra
- * revisão de compra). ANAC/EASA têm painel informativo que não vende
- * nada; FAM é grade de cursos; Logbook é faixa transversal (sem aba).
+ * revisão de compra). Família 'coming' tem painel informativo que
+ * não vende nada; o EASA ganha o painel de venda (EasaPanel) no dia
+ * em que o registro virar 'live' — a troca é por ESTADO do registro,
+ * sem código novo nesse dia (fiação comercial, 12/dez/2026). FAM é
+ * grade de cursos; Logbook é faixa transversal (sem aba).
  * Âncora profunda: /pricing#faa abre direto no painel do FAA.
  */
 
@@ -676,6 +680,109 @@ function AnacPanel() {
   );
 }
 
+/**
+ * Disponibilidade ANTES da compra (condição do lançamento pago,
+ * 12/dez/2026): por trilha, os módulos disponíveis agora vs os que
+ * abrem depois — TUDO derivado das flags via lib/easa
+ * (trackAvailability), nunca texto escrito à mão. O passe inclui os
+ * módulos futuros sem custo extra (é o que a linha-resumo diz).
+ */
+function EasaAvailability() {
+  const { t } = useLang();
+  return (
+    <div className="space-y-3">
+      <h3 className="text-base font-bold tracking-tight text-[#0d213f]">
+        {t('pvEasaAvailTitle')}
+      </h3>
+      <div className="grid gap-4 md:grid-cols-2">
+        {EASA_TRACKS.map((track) => {
+          const avail = trackAvailability(track.licenceId);
+          return (
+            <GlassCard key={track.licenceId}>
+              <div className="space-y-3 p-5">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {track.name} · {track.subcategories}
+                </div>
+                <p className="text-sm text-[#334155]">
+                  {fill(t('easaAvailSummary'), {
+                    available: avail.available.length,
+                    total: avail.total,
+                  })}
+                </p>
+                <ul className="space-y-1.5">
+                  {track.modules.map((m) => {
+                    const isAvailable = avail.available.some((a) => a.id === m.id);
+                    return (
+                      <li
+                        key={m.id}
+                        className="flex items-center justify-between gap-3 text-sm"
+                      >
+                        <span className="text-[#334155]">
+                          M{m.number} · {m.title}
+                        </span>
+                        <span
+                          className={
+                            isAvailable
+                              ? 'shrink-0 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-800'
+                              : 'shrink-0 rounded-full border border-dashed border-[#cbd5e1] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]'
+                          }
+                        >
+                          {isAvailable ? t('pvLive') : t('hmComingSoon')}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            </GlassCard>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Painel de VENDA do EASA One — só renderiza quando a família está
+ * 'live' no registro (o flip é do dono; ver PricingPage). Espelha o
+ * FAA/ANAC: cartão de trilhas (com mensal em CADA trilha, decisão do
+ * dono de 12/dez/2026), pacote destacado, tier gratuito — e a
+ * disponibilidade por módulo ANTES da compra (EasaAvailability).
+ */
+function EasaPanel() {
+  const { t } = useLang();
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('prEasaHeading')}
+      </h2>
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
+        <BuyPlanCard
+          products={['easa-a', 'easa-b1', 'easa-b2', 'easa-b3']}
+          selectorLabels={['A', 'B1', 'B2', 'B3']}
+          title={t('hmPlanEasaLicence')}
+          subtitle={t('prSub99')}
+          monthlyHint={t('prOrMonthlyEasaTrack')}
+          features={[t('prEasaF1'), t('prEasaF2'), t('prEasaF3'), t('prEasaF4')]}
+        />
+        <BuyPlanCard
+          products={['easa-bundle']}
+          title={t('hmPlanEasaBundle')}
+          subtitle={t('prSub199')}
+          monthlyHint={t('prOrMonthlyEasaBundle')}
+          highlight
+          features={[t('prEasaB1'), t('prEasaF1'), t('prEasaF3'), t('prEasaF4')]}
+        />
+        <FreeCard />
+      </div>
+
+      <EasaAvailability />
+
+      <LogbookLine />
+    </div>
+  );
+}
+
 function FamPanel() {
   const { t, lang } = useLang();
   return (
@@ -975,7 +1082,12 @@ export default function PricingPage() {
         {panel === 'ame' && <AmePanel />}
         {panel === 'faa' && <FaaPanel />}
         {panel === 'anac' && <AnacPanel />}
-        {panel === 'easa' && <ComingPanel family={getFamily('easa')} />}
+        {panel === 'easa' &&
+          (getFamily('easa').status === 'live' ? (
+            <EasaPanel />
+          ) : (
+            <ComingPanel family={getFamily('easa')} />
+          ))}
         {panel === 'fam' && <FamPanel />}
         {panel === 'fam' && <TrainingPanel />}
 

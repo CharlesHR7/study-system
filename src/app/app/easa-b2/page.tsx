@@ -11,9 +11,16 @@ import {
 } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
-import { getEasaTrack } from '@/lib/easa';
+import {
+  getEasaTrack,
+  easaModuleStatus,
+  trackAvailability,
+  type EasaModuleId,
+} from '@/lib/easa';
+import { getFamily } from '@/lib/families';
 
 function fill(template: string, vars: Record<string, string | number>): string {
   let s = template;
@@ -23,12 +30,24 @@ function fill(template: string, vars: Record<string, string | number>): string {
 
 // EASA One — home da trilha Category B2 (estrutura, 12/dez/2026): os
 // módulos Part-66 da categoria, cada um no tamanho real do Appendix II.
-// Todos coming_soon até o banco de cada um passar o pipeline de
-// qualidade (lançamento 10/fev/2027). Sem cartão de desbloqueio: os
-// produtos da família nascem na decisão comercial do proprietário.
+// Os módulos abrem um a um, conforme as flags (moduleFlags).
+// Fiação comercial (12/dez/2026): os produtos da família existem
+// no registro (lib/families) e o cartão de desbloqueio aparece
+// quando a família virar 'live' — flip do proprietário.
 export default function EasaLicenceHomePage() {
   const { t } = useLang();
   const track = getEasaTrack('easa-b2')!;
+
+  // Fiação comercial (12/dez/2026): a família só vende quando o
+  // registro virar 'live' (flip do dono) — até lá fica o cartão
+  // "Em construção". A disponibilidade e o estado de cada módulo
+  // lêem-se das flags via lib/easa, nunca de texto escrito aqui.
+  const familyLive = getFamily('easa').status === 'live';
+  const avail = trackAvailability('easa-b2');
+  const statusBadge = (moduleId: string) =>
+    easaModuleStatus('easa-b2', moduleId as EasaModuleId) === 'active'
+      ? t('pvLive')
+      : t('hmComingSoon');
 
   return (
     <div className="space-y-6">
@@ -47,15 +66,19 @@ export default function EasaLicenceHomePage() {
         </p>
       </div>
 
-      {/* Em construção */}
-      <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-        <CardHeader>
-          <CardTitle className="text-base text-[#0d213f]">{t('easaBuildingTitle')}</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <p className="text-sm text-[#334155]">{t('easaBuildingBody')}</p>
-        </CardContent>
-      </Card>
+      {/* Desbloqueio (família 'live') ou Em construção ('coming') */}
+      {familyLive ? (
+        <UnlockCard productId="easa-b2" />
+      ) : (
+        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
+          <CardHeader>
+            <CardTitle className="text-base text-[#0d213f]">{t('easaBuildingTitle')}</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-sm text-[#334155]">{t('easaBuildingBody')}</p>
+          </CardContent>
+        </Card>
+      )}
 
       {/* Os módulos da trilha */}
       <section className="space-y-2">
@@ -63,12 +86,20 @@ export default function EasaLicenceHomePage() {
           {t('easaModulesHeading')}
         </h2>
 
+        <p className="text-sm text-[#334155]">
+          {fill(t('easaAvailSummary'), {
+            available: avail.available.length,
+            total: avail.total,
+          })}
+        </p>
+
         <div className="grid gap-3 md:grid-cols-2">
           <ModuleShortcutCard
             title={t(('easaM' + 1 + 'Name') as DictKey)}
             description={fill(t('easaModuleLine'), { q: 32, min: 40 })}
             href={ROUTES.module('easa-b2', 'm1')}
             moduleKey="easa-b2.m1"
+            badgeText={statusBadge('m1')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -76,6 +107,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 52, min: 65 })}
             href={ROUTES.module('easa-b2', 'm2')}
             moduleKey="easa-b2.m2"
+            badgeText={statusBadge('m2')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -83,6 +115,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 52, min: 65 })}
             href={ROUTES.module('easa-b2', 'm3')}
             moduleKey="easa-b2.m3"
+            badgeText={statusBadge('m3')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -90,6 +123,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 40, min: 50 })}
             href={ROUTES.module('easa-b2', 'm4')}
             moduleKey="easa-b2.m4"
+            badgeText={statusBadge('m4')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -97,6 +131,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 72, min: 90 })}
             href={ROUTES.module('easa-b2', 'm5')}
             moduleKey="easa-b2.m5"
+            badgeText={statusBadge('m5')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -104,6 +139,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 60, min: 75 })}
             href={ROUTES.module('easa-b2', 'm6')}
             moduleKey="easa-b2.m6"
+            badgeText={statusBadge('m6')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -111,6 +147,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 60, min: 75 }) + ' Plus 2 essay questions (20 min each) in the real exam.'}
             href={ROUTES.module('easa-b2', 'm7')}
             moduleKey="easa-b2.m7"
+            badgeText={statusBadge('m7')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -118,6 +155,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 24, min: 30 })}
             href={ROUTES.module('easa-b2', 'm8')}
             moduleKey="easa-b2.m8"
+            badgeText={statusBadge('m8')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -125,6 +163,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 28, min: 35 })}
             href={ROUTES.module('easa-b2', 'm9')}
             moduleKey="easa-b2.m9"
+            badgeText={statusBadge('m9')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -132,6 +171,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 44, min: 55 })}
             href={ROUTES.module('easa-b2', 'm10')}
             moduleKey="easa-b2.m10"
+            badgeText={statusBadge('m10')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -139,6 +179,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 188, min: 235 }) + ' B2L sits this module per system rating (Appendix II table by rating).'}
             href={ROUTES.module('easa-b2', 'm13')}
             moduleKey="easa-b2.m13"
+            badgeText={statusBadge('m13')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
           <ModuleShortcutCard
@@ -146,6 +187,7 @@ export default function EasaLicenceHomePage() {
             description={fill(t('easaModuleLine'), { q: 32, min: 40 })}
             href={ROUTES.module('easa-b2', 'm14')}
             moduleKey="easa-b2.m14"
+            badgeText={statusBadge('m14')}
             icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
           />
         </div>

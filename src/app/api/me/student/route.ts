@@ -311,7 +311,7 @@ export async function GET() {
       where: {
         userId,
         status: 'active',
-        productKey: { in: ['bundle', 'faa-bundle', 'anac-bundle'] },
+        productKey: { in: ['bundle', 'faa-bundle', 'anac-bundle', 'easa-bundle'] },
       },
       select: { productKey: true },
     });

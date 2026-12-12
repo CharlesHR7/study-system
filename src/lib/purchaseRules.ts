@@ -48,23 +48,26 @@
 // scripts/test-purchase-rules.mjs exercita tudo com dados fabricados.
 //
 // As listas de licenças espelham lib/stripe.ts (ALL_LICENCES,
-// ALL_FAA_LICENCES, ALL_ANAC_LICENCES) e os alvos espelham o
+// ALL_FAA_LICENCES, ALL_ANAC_LICENCES, ALL_EASA_LICENCES) e os alvos espelham o
 // grantTargets do webhook — se um dia mudarem lá, mudam aqui também
 // (o teste de sanidade abaixo fixa os alvos dos pacotes).
 
 export const AME_LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
 export const FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 export const ANAC_LICENCES = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];
+export const EASA_LICENCES = ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'];
 
 /**
  * Alvos de concessão de um produto de checkout: o pacote AME libera
- * as 5 licenças; o A&P as 3 provas; o MMA os 4 módulos; cada
+ * as 5 licenças; o A&P as 3 provas; o MMA os 4 módulos; o pacote
+ * EASA as 4 trilhas Part-66 (fiação comercial, 12/dez/2026); cada
  * habilitação ANAC inclui o Básico; o resto concede só a si próprio.
  */
 export function grantTargetsFor(product: string): string[] {
   if (product === 'bundle') return [...AME_LICENCES];
   if (product === 'faa-bundle') return [...FAA_LICENCES];
   if (product === 'anac-bundle') return [...ANAC_LICENCES];
+  if (product === 'easa-bundle') return [...EASA_LICENCES];
   if (product === 'anac-cel' || product === 'anac-gmp' || product === 'anac-avi') {
     return [product, 'anac-basico'];
   }

@@ -143,21 +143,42 @@ export const FAMILIES: Family[] = [
     ],
   },
   {
-    // EASA One: idem — os 18 módulos são matriz de estudo, não produtos;
-    // os produtos (passes por categoria + completo) nascem no DESIGN
-    // próprio da família, no lançamento. DESIGN entregue a 12/dez/2026
-    // (auditoria/desenho-easa-one-2026-12-12.md): quatro trilhas
-    // (easa-a/b1/b2/b3) + bundle propostos; os PRODUTOS só nascem na
-    // decisão comercial do proprietário (porta de 4/jan/2027) — até lá
-    // products fica vazio e a família 'coming', embora a ÁREA já exista
-    // (estrutura de 12/dez/2026, módulos coming_soon).
+    // EASA One — FIAÇÃO COMERCIAL do lançamento antecipado PAGO
+    // (decisão do proprietário, 12/dez/2026 ~15:21; preços APROVADOS
+    // por ele nesse dia — especificação imutável): passe por trilha
+    // (A/B1/B2/B3) único fundador C$61,20 / regular C$79,20, mensal
+    // fundador C$13,20 / regular C$17,20; pacote das 4 trilhas único
+    // fundador C$94,40 / regular C$122,40, mensal fundador C$17,20 /
+    // regular C$22,40. Fundador até 31/mai/2027, como toda a casa. O
+    // passe único INCLUI os módulos que abrirem depois (sem custo
+    // extra) — a disponibilidade por módulo lê-se das flags
+    // (lib/moduleFlags), nunca daqui. A família MANTÉM-SE 'coming': o
+    // flip pra 'live' é passo posterior, aprovado pelo dono — com
+    // 'coming', o /pricing mostra o cartão tracejado e nada se vende.
+    // Contagens de questões = questões SERVIDAS no lançamento
+    // (contagem honesta de 12/dez/2026: M1 120 + M2 200 + M3 220 +
+    // M8 100 + M9 120 + M10 180 = 940, + M11 612 nas trilhas A/B1/B3
+    // — a B2 não tem M11); actualizar quando mais módulos abrirem.
     id: 'easa',
     name: 'EASA One',
     emblem: '/emblems/easa.png',
     status: 'coming',
     locale: 'site',
     homeRoute: '/app/easa',
-    products: [],
+    products: [
+      { id: 'easa-a', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b1', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b2', questions: 940, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b3', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      {
+        id: 'easa-bundle',
+        oneTime: { founding: 'C$94.40', regular: 'C$122.40' },
+        monthly: { founding: 'C$17.20', regular: 'C$22.40' },
+        validityMonths: 12,
+        includesLogbook: true,
+        bundleOf: ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'],
+      },
+    ],
   },
   {
     id: 'fam',

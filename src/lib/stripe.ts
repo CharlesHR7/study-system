@@ -47,6 +47,20 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'anac-gmp': 'STRIPE_PRICE_ANAC_GMP',
   'anac-avi': 'STRIPE_PRICE_ANAC_AVIONICOS',
   'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE',
+  // EASA One (fiação comercial 12/dez/2026, lançamento antecipado
+  // PAGO — decisão do proprietário de 12/dez/2026): um passe por
+  // trilha Part-66 (A/B1/B2/B3) + o pacote das 4 trilhas. Preços
+  // APROVADOS pelo Charles em 12/dez/2026, cobrados em CAD: trilha
+  // avulsa fundador C$61,20 / regular C$79,20; pacote fundador
+  // C$94,40 / regular C$122,40. Sem a env definida, o checkout
+  // responde "price not configured" (degrada bem, padrão FAM/FAA/
+  // ANAC) — os produtos/preços LIVE no Stripe são criados pelo dono,
+  // como no FAA/ANAC.
+  'easa-a': 'STRIPE_PRICE_EASA_A',
+  'easa-b1': 'STRIPE_PRICE_EASA_B1',
+  'easa-b2': 'STRIPE_PRICE_EASA_B2',
+  'easa-b3': 'STRIPE_PRICE_EASA_B3',
+  'easa-bundle': 'STRIPE_PRICE_EASA_BUNDLE',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
@@ -74,6 +88,15 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   // regular C$7,20) — os módulos avulsos são compra única, sem env
   // mensal (decisão do Charles, 30/nov/2026, mesmo padrão do FAA).
   'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE_MONTHLY',
+  // EASA One: ao contrário do FAA/ANAC, o mensal existe em CADA
+  // trilha E no pacote (decisão do proprietário, 12/dez/2026):
+  // trilha fundador C$13,20 / regular C$17,20; pacote fundador
+  // C$17,20 / regular C$22,40.
+  'easa-a': 'STRIPE_PRICE_EASA_A_MONTHLY',
+  'easa-b1': 'STRIPE_PRICE_EASA_B1_MONTHLY',
+  'easa-b2': 'STRIPE_PRICE_EASA_B2_MONTHLY',
+  'easa-b3': 'STRIPE_PRICE_EASA_B3_MONTHLY',
+  'easa-bundle': 'STRIPE_PRICE_EASA_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:
@@ -98,3 +121,12 @@ export const ALL_FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'
 // configured", como o FAA antes dos preços existirem. Gateway é o
 // Stripe em CAD (decisão dele de 30/nov/2026 — Hotmart superada).
 export const ALL_ANAC_LICENCES = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];
+
+// EASA One (fiação comercial 12/dez/2026): as quatro trilhas Part-66
+// (A, B1, B2, B3). O pacote EASA (licence 'easa-bundle' no checkout)
+// concede as quatro — o webhook usa esta lista como alvo do pacote.
+// Os produtos/preços LIVE no Stripe são criados pelo dono (a chave
+// live mora só na Vercel) — sem as envs STRIPE_PRICE_EASA_*, o
+// checkout degrada pra "price not configured", como o FAA/ANAC antes
+// dos preços existirem.
+export const ALL_EASA_LICENCES = ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'];

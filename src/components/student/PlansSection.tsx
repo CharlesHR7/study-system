@@ -35,6 +35,7 @@ import { Badge } from '@/components/ui/badge';
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
 type FaaLicenseId = 'faa-general' | 'faa-airframe' | 'faa-powerplant';
 type AnacLicenseId = 'anac-basico' | 'anac-cel' | 'anac-gmp' | 'anac-avi';
+type EasaLicenseId = 'easa-a' | 'easa-b1' | 'easa-b2' | 'easa-b3';
 
 // Ordem de exibição das licenças AME é apresentação; QUEM existe (e os
 // preços, via checkoutClient) vem do registro único (lib/families).
@@ -47,6 +48,9 @@ const FAA_LICENSE_IDS: FaaLicenseId[] = licenceProducts(getFamily('faa')).map(
 );
 const ANAC_LICENSE_IDS: AnacLicenseId[] = licenceProducts(getFamily('anac')).map(
   (p) => p.id as AnacLicenseId,
+);
+const EASA_LICENSE_IDS: EasaLicenseId[] = licenceProducts(getFamily('easa')).map(
+  (p) => p.id as EasaLicenseId,
 );
 
 function fill(template: string, vars: Record<string, string | number>): string {
@@ -346,6 +350,10 @@ const LICENCE_TITLE_KEY: Record<string, DictKey> = {
   'anac-cel': 'apAnacCelName',
   'anac-gmp': 'apAnacGmpName',
   'anac-avi': 'apAnacAviName',
+  'easa-a': 'apEasaAName',
+  'easa-b1': 'apEasaB1Name',
+  'easa-b2': 'apEasaB2Name',
+  'easa-b3': 'apEasaB3Name',
 };
 const LICENCE_DESC_KEY: Record<string, DictKey> = {
   m: 'apMDesc',
@@ -360,11 +368,16 @@ const LICENCE_DESC_KEY: Record<string, DictKey> = {
   'anac-cel': 'apAnacCelDesc',
   'anac-gmp': 'apAnacGmpDesc',
   'anac-avi': 'apAnacAviDesc',
+  'easa-a': 'apEasaADesc',
+  'easa-b1': 'apEasaB1Desc',
+  'easa-b2': 'apEasaB2Desc',
+  'easa-b3': 'apEasaB3Desc',
 };
 const BUNDLE_NAME_KEY: Record<string, DictKey> = {
   ame: 'hmPlanBundle',
   faa: 'apFaaBundleName',
   anac: 'apAnacBundleName',
+  easa: 'apEasaBundleName',
 };
 
 /**
@@ -513,7 +526,9 @@ export default function PlansSection() {
           ? `${t('prF5')} • ${t('prF7')}`
           : family.id === 'anac'
             ? t('apAnacBundleDesc')
-            : t('apFaaBundleDesc');
+            : family.id === 'easa'
+              ? t('apEasaBundleDesc')
+              : t('apFaaBundleDesc');
 
       return {
         key: bundle.id,
@@ -530,7 +545,9 @@ export default function PlansSection() {
               ? t('plBundleOwned')
               : family.id === 'anac'
                 ? t('plAnacBundleOwned')
-                : t('plFaaBundleOwned')
+                : family.id === 'easa'
+                  ? t('plEasaBundleOwned')
+                  : t('plFaaBundleOwned')
           : subtitle,
         detail:
           !allPremium && save
@@ -671,8 +688,9 @@ export default function PlansSection() {
     const ame = getFamily('ame');
     const faa = getFamily('faa');
     const anac = getFamily('anac');
+    const easa = getFamily('easa');
     let includedIn: string | null = null;
-    for (const family of [ame, faa, anac]) {
+    for (const family of [ame, faa, anac, easa]) {
       const bundle = bundleProduct(family);
       for (const p of licenceProducts(family)) {
         const exp = getLicenseExperience(student, p.id);
@@ -753,10 +771,16 @@ export default function PlansSection() {
     };
 
     // Ordem do registro; família `coming` não aparece (nada a gerir).
+    // EASA (fiação comercial, 12/dez/2026): o grupo entra SOZINHO no
+    // dia do flip — enquanto a família estiver 'coming', Meus Planos
+    // não mostra nem vende nada dela.
     return [
       licenceGroup(ame, AME_DISPLAY_ORDER as string[]),
       licenceGroup(faa, FAA_LICENSE_IDS as string[]),
       licenceGroup(anac, ANAC_LICENSE_IDS as string[]),
+      ...(easa.status === 'live'
+        ? [licenceGroup(easa, EASA_LICENSE_IDS as string[])]
+        : []),
       famGroup,
       trainingGroup,
       toolsGroup,

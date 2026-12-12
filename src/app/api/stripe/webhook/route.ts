@@ -1,6 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES, ALL_ANAC_LICENCES } from '@/lib/stripe';
+import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES, ALL_ANAC_LICENCES, ALL_EASA_LICENCES } from '@/lib/stripe';
 import {
   classifyRefund,
   revokedEntitlementUpdate,
@@ -37,13 +37,15 @@ import {
 // Alvos de concessão de um produto de checkout (lib/purchaseRules.ts,
 // partilhado com as guardas F17 do checkout): o pacote AME libera as
 // 5 licenças; o pacote A&P (FAA One) libera as 3 provas; o pacote MMA
-// (ANAC One) libera os 4 módulos. No ANAC, cada habilitação inclui o
-// módulo Básico (pré-requisito das três), então a compra dela concede
-// [a habilitação, o Básico]; o Básico avulso concede só ele.
+// (ANAC One) libera os 4 módulos; o pacote EASA (fiação comercial,
+// 12/dez/2026) libera as 4 trilhas Part-66. No ANAC, cada habilitação
+// inclui o módulo Básico (pré-requisito das três), então a compra
+// dela concede [a habilitação, o Básico]; o Básico avulso concede só
+// ele.
 const grantTargets = grantTargetsFor;
 
 function isBundleLicence(licence: string | null | undefined): boolean {
-  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle';
+  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle';
 }
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
@@ -652,7 +654,8 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
         (isBundleLicence(licence) ||
           ALL_LICENCES.includes(licence) ||
           ALL_FAA_LICENCES.includes(licence) ||
-          ALL_ANAC_LICENCES.includes(licence))
+          ALL_ANAC_LICENCES.includes(licence) ||
+          ALL_EASA_LICENCES.includes(licence))
       ) {
         const targets = grantTargets(licence);
         await prisma.licenseEntitlement.updateMany({
@@ -682,11 +685,12 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
       (isBundleLicence(licence) ||
         ALL_LICENCES.includes(licence) ||
         ALL_FAA_LICENCES.includes(licence) ||
-        ALL_ANAC_LICENCES.includes(licence))
+        ALL_ANAC_LICENCES.includes(licence) ||
+        ALL_EASA_LICENCES.includes(licence))
     ) {
       // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
       // pra basic (bundle → as 5; faa-bundle → as 3 provas; anac-bundle
-      // → os 4 módulos). Só o `plan`
+      // → os 4 módulos; easa-bundle → as 4 trilhas). Só o `plan`
       // muda: o logbook NÃO é tocado aqui (o conteúdo do logbook é
       // permanente e o acesso avulso dele tem o ramo próprio abaixo).
       // F17 (3/dez/2026): o rebaixamento só toca linhas que AINDA são

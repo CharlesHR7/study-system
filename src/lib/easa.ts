@@ -18,6 +18,8 @@
 // e subcategoria. As QUESTÕES são sempre em inglês (regra do dono,
 // 12/dez/2026); só a interface se localiza.
 
+import { getModuleFlag, type ModuleStatus } from './moduleFlags';
+
 export type EasaLicenceId = 'easa-a' | 'easa-b1' | 'easa-b2' | 'easa-b3';
 
 export type EasaModuleId =
@@ -166,6 +168,38 @@ export const EASA_TRACKS: EasaTrack[] = [
 
 export function getEasaTrack(licenceId: string): EasaTrack | undefined {
   return EASA_TRACKS.find((t) => t.licenceId === licenceId);
+}
+
+export interface EasaTrackAvailability {
+  /** Módulos com flag 'active' — servidos AGORA. */
+  available: EasaModuleInfo[];
+  /** Módulos ainda fechados (coming_soon/manutenção) — abrem depois. */
+  pending: EasaModuleInfo[];
+  total: number;
+}
+
+/**
+ * Estado REAL de um módulo, lido da flag (lib/moduleFlags) — a ÚNICA
+ * fonte de disponibilidade (fiação comercial, 12/dez/2026).
+ */
+export function easaModuleStatus(
+  licenceId: EasaLicenceId,
+  moduleId: EasaModuleId,
+): ModuleStatus {
+  return getModuleFlag(licenceId, moduleId as never).status;
+}
+
+/**
+ * Disponibilidade REAL de uma trilha, derivada das flags: nenhuma
+ * superfície escreve disponibilidade à mão — o /pricing e as homes
+ * das trilhas lêem daqui, por isso o dia em que os módulos virarem
+ * 'active' nas flags acende a disponibilidade certa sem código novo.
+ */
+export function trackAvailability(licenceId: EasaLicenceId): EasaTrackAvailability {
+  const modules = getEasaTrack(licenceId)?.modules ?? [];
+  const available = modules.filter((m) => easaModuleStatus(licenceId, m.id) === 'active');
+  const pending = modules.filter((m) => easaModuleStatus(licenceId, m.id) !== 'active');
+  return { available, pending, total: modules.length };
 }
 
 /** Chave de guarda canónica de um módulo EASA ('easa-b1.m7'). */

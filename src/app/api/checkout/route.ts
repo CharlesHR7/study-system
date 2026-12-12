@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
+import { getProduct } from '@/lib/families';
 import { resolveUpgrade } from '@/lib/upgradeServer';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
@@ -20,6 +21,25 @@ export async function POST(req: NextRequest) {
 
   const body = await req.json().catch(() => ({} as any));
   const licence = String(body?.licence ?? '');
+
+  // Guarda de família 'coming' (auditoria do Agente 05, 12/dez/2026 —
+  // P4, MÉDIA CONFIRMADA): a protecção de uma família por lançar NÃO
+  // pode ser só "ainda não há preços". Se as envs STRIPE_PRICE_* de
+  // uma família 'coming' forem definidas ANTES do flip (ordem normal
+  // de lançamento: preços primeiro, flip depois), um POST directo
+  // autenticado venderia passes de módulos fechados — pago mas
+  // trancado, receita de chargeback. Por isso a rota resolve o
+  // produto no REGISTRO (lib/families) e recusa qualquer produto cuja
+  // família esteja 'coming': a venda só abre com o flip da família,
+  // por construção. Produto desconhecido segue o caminho de sempre
+  // ("Invalid licence or price not configured" abaixo).
+  const registryEntry = getProduct(licence);
+  if (registryEntry && registryEntry.family.status === 'coming') {
+    return NextResponse.json(
+      { ok: false, error: 'This product is not available yet' },
+      { status: 400 },
+    );
+  }
   // Plano: sem o campo `plan` (ou 'one-time') o comportamento é o de hoje —
   // passe único, ou assinatura no caso do logbook. 'monthly' é a opção
   // mensal dos passes de licença (assinatura com o preço mensal).

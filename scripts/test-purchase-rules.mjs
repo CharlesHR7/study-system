@@ -64,6 +64,8 @@ console.log('grantTargetsFor:');
 check('bundle → 5 AME licences', JSON.stringify(lib.grantTargetsFor('bundle')) === JSON.stringify(['m', 'e', 's', 'balloons', 'regs']));
 check('faa-bundle → 3 exams', lib.grantTargetsFor('faa-bundle').length === 3);
 check('anac-bundle → 4 modules', lib.grantTargetsFor('anac-bundle').length === 4);
+check('easa-bundle → 4 tracks', JSON.stringify(lib.grantTargetsFor('easa-bundle')) === JSON.stringify(['easa-a', 'easa-b1', 'easa-b2', 'easa-b3']));
+check('easa track → itself', JSON.stringify(lib.grantTargetsFor('easa-b1')) === JSON.stringify(['easa-b1']));
 check('anac-cel → [cel, basico]', JSON.stringify(lib.grantTargetsFor('anac-cel')) === JSON.stringify(['anac-cel', 'anac-basico']));
 check('single licence → itself', JSON.stringify(lib.grantTargetsFor('m')) === JSON.stringify(['m']));
 
@@ -171,6 +173,7 @@ check(
 console.log('computeExtendedExpiryMs:');
 check('addMonthsMs: 15 Jan 2026 + 12 months → 15 Jan 2027', lib.addMonthsMs(Date.UTC(2026, 0, 15), 12) === Date.UTC(2027, 0, 15));
 check('passDurationMonths: licences 12, FAM 6', lib.passDurationMonths('m') === 12 && lib.passDurationMonths('bundle') === 12 && lib.passDurationMonths('fam-a320') === 6);
+check('passDurationMonths: EASA passes 12', lib.passDurationMonths('easa-a') === 12 && lib.passDurationMonths('easa-bundle') === 12);
 const endM = T0 + 300 * DAY;
 check(
   'active pass extends FROM ITS OWN END (+12 months)',
@@ -343,6 +346,65 @@ check(
   'past_due monthly is still selected (it can still charge)',
   JSON.stringify(lib.selectMonthlyCancellations([sub('sub_m', 'm', 'monthly', 'past_due')], 'm')) === JSON.stringify(['sub_m']),
 );
+
+/* ---- EASA One (fiação comercial, 12/dez/2026): F17 vale igual ---- */
+console.log('EASA F17:');
+const monthlyB1 = [row('easa-b1', 'monthly', T0 + 20 * DAY)];
+const oneTimeA = [row('easa-a', 'one-time', T0 + 300 * DAY)];
+check(
+  'monthly B1 + one-time B1 → upgrade',
+  lib.evaluatePurchase({ rows: monthlyB1, product: 'easa-b1', plan: 'one-time', nowMs: T0 }).kind === 'upgrade',
+);
+check(
+  'monthly B1 + one-time easa-bundle → upgrade (bundle covers B1)',
+  lib.evaluatePurchase({ rows: monthlyB1, product: 'easa-bundle', plan: 'one-time', nowMs: T0 }).kind === 'upgrade',
+);
+check(
+  'one-time A + monthly easa-bundle → blocked (pass covers a target)',
+  lib.evaluatePurchase({ rows: oneTimeA, product: 'easa-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly',
+);
+check(
+  'monthly B1 + monthly B1 again → duplicate blocked',
+  lib.evaluatePurchase({ rows: monthlyB1, product: 'easa-b1', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate',
+);
+check(
+  'monthly B1 sub is cancelled by the easa-bundle upgrade (fully replaced)',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_eb1', 'easa-b1')], 'easa-bundle')) === JSON.stringify(['sub_eb1']),
+);
+check(
+  'monthly easa-bundle sub is NOT cancelled by a single-track upgrade',
+  lib.selectMonthlyCancellations([sub('sub_ebundle', 'easa-bundle')], 'easa-b1').length === 0,
+);
+check(
+  'monthly easa-bundle sub is cancelled by the easa-bundle upgrade',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_ebundle', 'easa-bundle')], 'easa-bundle')) === JSON.stringify(['sub_ebundle']),
+);
+
+/* ---- Guarda de família 'coming' no checkout (P4, Agente 05) ---- */
+console.log('checkout coming-family guard (source):');
+{
+  const routeSrc = fs.readFileSync('src/app/api/checkout/route.ts', 'utf8');
+  check(
+    'checkout route resolves the product in the families registry',
+    routeSrc.includes("from '@/lib/families'") && routeSrc.includes('getProduct(licence)'),
+  );
+  check(
+    "checkout route refuses products whose family is 'coming'",
+    routeSrc.includes("registryEntry.family.status === 'coming'") &&
+      routeSrc.includes('This product is not available yet'),
+  );
+  const familiesSrc = fs.readFileSync('src/lib/families.ts', 'utf8');
+  check(
+    "EASA family stays 'coming' in the registry (flip is the owner's step)",
+    /id: 'easa',[\s\S]{0,400}?status: 'coming'/.test(familiesSrc),
+  );
+  check(
+    'EASA products exist in the registry (4 tracks + bundle)',
+    ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3', 'easa-bundle'].every((id) =>
+      familiesSrc.includes(`id: '${id}'`),
+    ),
+  );
+}
 
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
