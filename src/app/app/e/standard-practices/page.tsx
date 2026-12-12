@@ -33,15 +33,7 @@ export default function EStandardPracticesPage() {
   const title = deck?.title ?? 'Standard Practices – Avionics (E)';
 
   return (
-    <EntitlementGuard
-      // compat: atual + futuro (durante migração)
-      moduleKey={[
-        'avionics.stdp',
-        'avionics.standard-practices',
-        'e.standard-practices',
-      ]}
-      title={title}
-    >
+    <EntitlementGuard moduleKey="e.standard-practices" title={title}>
       {deck ? (
         <AdvancedEngine
           licenseId="e"
