@@ -132,7 +132,7 @@ function foundingActive(): boolean {
 
 /** Menor passe avulso da família (só produtos-licença: sem bundle,
  *  sem logbook), ao preço vigente (fundador ou regular). */
-function familyFromPrice(family: Family, lang: 'en' | 'pt' | 'es'): string {
+function familyFromPrice(family: Family, lang: 'en' | 'pt' | 'es' | 'fr'): string {
   const active = foundingActive();
   const values = licenceProducts(family)
     .filter((p) => p.oneTime)
@@ -166,7 +166,7 @@ const DOOR_SUB_KEY: Partial<Record<FamilyId, DictKey>> = {
 function FamilyStrip({ family }: { family: Family }) {
   const { t, lang } = useLang();
   const fmtNum = (n: number) =>
-    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
   const licences = licenceProducts(family);
   const counts = `${licences.length} ${t(family.id === 'faa' ? 'pvExams' : 'pvLicences')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`;
   const regKey = REG_KEY[family.id];
@@ -218,7 +218,7 @@ export default function HomePage() {
   const licenceCount = licenceFamilies.reduce((s, f) => s + licenceProducts(f).length, 0);
   const famQuestions = familyQuestions(getFamily('fam'));
   const fmtNum = (n: number) =>
-    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
 
   // Linha-âncora de preço (design 3.5): o menor passe avulso das
   // famílias no ar, computado do registro ao preço vigente. Mora

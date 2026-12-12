@@ -13,31 +13,35 @@ import { useLang, type Lang } from '@/lib/i18n';
 type L3 = Record<Lang, string>;
 
 const LB = {
-  tension: { en: 'TENSION', pt: 'TRAÇÃO', es: 'TRACCIÓN' },
-  compression: { en: 'COMPRESSION', pt: 'COMPRESSÃO', es: 'COMPRESIÓN' },
-  bending: { en: 'BENDING', pt: 'FLEXÃO', es: 'FLEXIÓN' },
-  torsion: { en: 'TORSION', pt: 'TORÇÃO', es: 'TORSIÓN' },
-  shear: { en: 'SHEAR', pt: 'CISALHAMENTO', es: 'CIZALLAMIENTO' },
+  tension: { en: 'TENSION', pt: 'TRAÇÃO', es: 'TRACCIÓN', fr: 'TRACTION' },
+  compression: { en: 'COMPRESSION', pt: 'COMPRESSÃO', es: 'COMPRESIÓN', fr: 'COMPRESSION' },
+  bending: { en: 'BENDING', pt: 'FLEXÃO', es: 'FLEXIÓN', fr: 'FLEXION' },
+  torsion: { en: 'TORSION', pt: 'TORÇÃO', es: 'TORSIÓN', fr: 'TORSION' },
+  shear: { en: 'SHEAR', pt: 'CISALHAMENTO', es: 'CIZALLAMIENTO', fr: 'CISAILLEMENT' },
   compressionInside: {
     en: 'COMPRESSION (inside of bend)',
     pt: 'COMPRESSÃO (lado interno da curva)',
     es: 'COMPRESIÓN (lado interior de la curva)',
+    fr: 'COMPRESSION (côté intérieur du coude)',
   },
   tensionOutside: {
     en: 'TENSION (outside of bend)',
     pt: 'TRAÇÃO (lado externo da curva)',
     es: 'TRACCIÓN (lado exterior de la curva)',
+    fr: 'TRACTION (côté extérieur du coude)',
   },
-  neutralAxis: { en: 'NEUTRAL AXIS', pt: 'EIXO NEUTRO', es: 'EJE NEUTRO' },
+  neutralAxis: { en: 'NEUTRAL AXIS', pt: 'EIXO NEUTRO', es: 'EJE NEUTRO', fr: 'AXE NEUTRE' },
   caption: {
     en: 'Bending is tension and compression at once — the other four act on every member too, often combined.',
     pt: 'Flexão é tração e compressão ao mesmo tempo — os outros quatro também agem em todo membro, muitas vezes combinados.',
     es: 'La flexión es tracción y compresión a la vez — los otros cuatro también actúan en todo miembro, a menudo combinados.',
+    fr: 'La flexion est à la fois traction et compression — les quatre autres agissent aussi sur chaque élément, souvent combinées.',
   },
   aria: {
     en: 'Diagram: the five basic stresses — tension pulls a member longer, compression shortens and thickens it, bending combines compression on the inside of the bend with tension on the outside and a neutral axis between, torsion twists it along its length, and shear slides one part past another',
     pt: 'Diagrama: os cinco esforços básicos — a tração alonga o membro, a compressão o encurta e engrossa, a flexão combina compressão no lado interno da curva com tração no lado externo e um eixo neutro entre eles, a torção o torce ao longo do comprimento, e o cisalhamento desliza uma parte sobre a outra',
     es: 'Diagrama: los cinco esfuerzos básicos — la tracción alarga el miembro, la compresión lo acorta y engrosa, la flexión combina compresión en el lado interior de la curva con tracción en el exterior y un eje neutro entre ellos, la torsión lo retuerce a lo largo, y el cizallamiento desliza una parte sobre otra',
+    fr: 'Diagramme : les cinq contraintes de base — la traction allonge un élément, la compression le raccourcit et l’épaissit, la flexion combine la compression du côté intérieur du coude avec la traction du côté extérieur et un axe neutre entre les deux, la torsion le tord sur sa longueur, et le cisaillement fait glisser une partie par rapport à l’autre',
   },
 } satisfies Record<string, L3>;
 

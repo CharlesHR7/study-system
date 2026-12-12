@@ -176,7 +176,7 @@ export default function MyAccountPage() {
         const d = new Date(iso);
         if (Number.isNaN(d.getTime())) return null;
         return new Intl.DateTimeFormat(
-          lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+          lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA',
           { year: 'numeric', month: 'short', day: 'numeric' },
         ).format(d);
       },
@@ -242,7 +242,7 @@ export default function MyAccountPage() {
   const fmtMoney = (cents: number | null, currency: string | null): string | null => {
     if (cents === null || cents === undefined) return null;
     try {
-      return new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA', {
+      return new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA', {
         style: 'currency',
         currency: (currency || 'cad').toUpperCase(),
       }).format(cents / 100);

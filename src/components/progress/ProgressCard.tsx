@@ -78,7 +78,7 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
       (iso: string): string => {
         const d = new Date(iso);
         if (Number.isNaN(d.getTime())) return '';
-        return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA', {
+        return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA', {
           year: 'numeric',
           month: 'short',
           day: 'numeric',

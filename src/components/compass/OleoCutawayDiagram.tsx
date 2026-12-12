@@ -57,6 +57,21 @@ const L = {
     axle: 'Eje / muñón de rueda',
     compress: 'compresión',
   },
+  fr: {
+    aria: 'Diagramme : coupe d’un amortisseur oléopneumatique de train d’atterrissage — cylindre extérieur, piston et cylindre intérieur coulissant, chambre d’air (azote) jouant le rôle de ressort, chambre d’huile, tige de dosage et plaque à orifice assurant l’amortissement, clapet de recul, joints d’étanchéité, et l’essieu avec le tourillon de roue',
+    outer: 'Cylindre extérieur',
+    air: 'Chambre d’air (azote)',
+    gasSpring: 'gaz = ressort',
+    oil: 'Chambre d’huile',
+    pin: 'Tige de dosage',
+    piston: 'Piston / cylindre intérieur',
+    orifice: 'Plaque à orifice',
+    damping: 'huile par l’orifice = amortissement',
+    recoil: 'Clapet de recul',
+    seals: 'Joints d’étanchéité',
+    axle: 'Essieu / tourillon de roue',
+    compress: 'compression',
+  },
 } as const;
 
 export default function OleoCutawayDiagram({ className }: { className?: string }) {

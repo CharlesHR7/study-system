@@ -74,11 +74,11 @@ export function onlineKey(n: number): CommunityStatKey {
   return pluralForm(n) === 'One' ? 'cmOnlineOne' : 'cmOnlineMany';
 }
 
-const LOCALES: Record<string, string> = { pt: 'pt-BR', es: 'es', en: 'en-CA' };
+const LOCALES: Record<string, string> = { pt: 'pt-BR', es: 'es', fr: 'fr-CA', en: 'en-CA' };
 
 /** Preenche `{n}` de um template i18n com o número formatado na
  *  locale da língua (a mesma convenção da landing: pt→pt-BR,
- *  es→es, en→en-CA). O número em si nunca é alterado — só agrupado. */
+ *  es→es, fr→fr-CA, en→en-CA). O número em si nunca é alterado — só agrupado. */
 export function fillCount(template: string, n: number, lang: string): string {
   const formatted = new Intl.NumberFormat(LOCALES[lang] ?? 'en-CA').format(n);
   return template.split('{n}').join(formatted);

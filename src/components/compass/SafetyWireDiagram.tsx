@@ -53,6 +53,19 @@ const L = {
     step2: '2 · Par retorcido, de orificio a orificio',
     step3: '3 · Lazo, coleta (pigtail) doblada hacia atrás',
   },
+  fr: {
+    aria: 'Diagramme en deux panneaux : installation correcte du fil de freinage entre deux boulons — fil par le trou du premier boulon, boucle basse autour de sa tête, paire torsadée de trou à trou, boucle sur le second boulon et extrémité (pigtail) repliée vers l’arrière, tirant chaque boulon vers le serrage — et l’installation incorrecte, où le fil tire vers le desserrage',
+    boltA: 'Boulon A',
+    boltB: 'Boulon B',
+    wire: 'Fil de freinage',
+    tighten: 'serrer (sens horaire, filetage à droite)',
+    loosen: 'desserrer (sens antihoraire)',
+    correct: '✓ CORRECT — le fil tire vers le serrage',
+    wrong: '✗ INCORRECT — le fil tire vers le desserrage',
+    step1: '1 · Par le trou, boucle basse autour de la tête',
+    step2: '2 · Paire torsadée, de trou à trou',
+    step3: '3 · Boucle, extrémité (pigtail) repliée vers l’arrière',
+  },
 } as const;
 
 export default function SafetyWireDiagram({ className }: { className?: string }) {

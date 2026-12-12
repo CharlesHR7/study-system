@@ -68,11 +68,11 @@ cache.clear();
 check('cache cleared → null', cache.get(5_002) === null);
 check('TTL constant is 60s', lib.COMMUNITY_STATS_TTL_MS === 60_000);
 
-// --- i18n keys exist in all three languages ------------------------------
+// --- i18n keys exist in all four languages -------------------------------
 const i18n = fs.readFileSync('src/lib/i18n.tsx', 'utf8');
 for (const key of ['cmRegisteredOne', 'cmRegisteredMany', 'cmOnlineOne', 'cmOnlineMany']) {
   const count = (i18n.match(new RegExp(`${key}:`, 'g')) || []).length;
-  check(`i18n key ${key} present ×3 (en/pt/es)`, count === 3, `found ${count}`);
+  check(`i18n key ${key} present ×4 (en/pt/es/fr)`, count === 4, `found ${count}`);
 }
 for (const text of [
   '{n} aviator registered', '{n} aviators registered', '{n} active session',

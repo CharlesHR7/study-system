@@ -35,6 +35,14 @@ const L = {
     airIn: 'entra aire',
     airOut: 'salen los gases',
   },
+  fr: {
+    aria: 'Diagramme : l’écoulement interne d’un moteur à turbine de gauche à droite — admission, compresseur, section de combustion, turbine et échappement — sur un seul arbre continu, le spool, montrant que la turbine entraîne le compresseur',
+    zones: ['Admission', 'Compresseur', 'Section de combustion', 'Turbine', 'Échappement'],
+    notes: ['', 'air comprimé', 'le carburant brûle — énergie ajoutée', 'la turbine prélève une partie de l’énergie', 'le reste devient poussée ou puissance d’arbre'],
+    shaft: 'Arbre commun (spool) : la turbine entraîne le compresseur',
+    airIn: 'entrée d’air',
+    airOut: 'sortie des gaz',
+  },
 } as const;
 
 export default function TurbineFlowDiagram({ className }: { className?: string }) {

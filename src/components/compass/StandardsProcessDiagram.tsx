@@ -8,7 +8,7 @@ import { useLang } from '@/lib/i18n';
 
 type Node = { title: string[]; role: string[] };
 
-const L: Record<'en' | 'pt' | 'es', { aria: string; nodes: Node[]; becomes: string; provenBy: string; caption: string }> = {
+const L: Record<'en' | 'pt' | 'es' | 'fr', { aria: string; nodes: Node[]; becomes: string; provenBy: string; caption: string }> = {
   en: {
     aria: 'Diagram: the standards process flow in six steps — regulation states the duty, standard states the method, AMO procedure puts it on the shop floor, work is performed to the standard, the technical record shows what was done and by whom, and the maintenance release is the signed certification that lets the aircraft fly',
     nodes: [
@@ -50,6 +50,20 @@ const L: Record<'en' | 'pt' | 'es', { aria: string; nodes: Node[]; becomes: stri
     becomes: 'se convierte',
     provenBy: 'se prueba con',
     caption: 'Hacer el trabajo son los pasos 1–4. Hacer trabajo certificable son los seis.',
+  },
+  fr: {
+    aria: 'Diagramme : le flux du processus des normes en six étapes — le règlement énonce le devoir, la norme énonce la méthode, la procédure de l’AMO la met en place à l’atelier, le travail est exécuté selon la norme, le dossier technique montre ce qui a été fait et par qui, et la certification de remise en service est la signature qui permet à l’aéronef de voler',
+    nodes: [
+      { title: ['1 · Règlement'], role: ['énonce le devoir'] },
+      { title: ['2 · Norme', '(Standard)'], role: ['énonce la méthode'] },
+      { title: ['3 · Procédure', 'de l’AMO'], role: ['la met en place', 'à l’atelier'] },
+      { title: ['4 · Travail'], role: ['exécuté selon', 'la norme'] },
+      { title: ['5 · Dossier', 'technique'], role: ['ce qui a été fait,', 'par qui'] },
+      { title: ['6 · Certification', 'de remise en service'], role: ['certification signée ;', 'l’aéronef peut voler'] },
+    ],
+    becomes: 'devient',
+    provenBy: 'est prouvé par',
+    caption: 'Faire le travail, ce sont les étapes 1 à 4. Faire un travail certifiable, ce sont les six.',
   },
 };
 

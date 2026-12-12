@@ -12,34 +12,39 @@ import { useLang, type Lang } from '@/lib/i18n';
 type L3 = Record<Lang, string>;
 
 const LB = {
-  source: { en: 'SOURCE', pt: 'FONTE', es: 'FUENTE' },
+  source: { en: 'SOURCE', pt: 'FONTE', es: 'FUENTE', fr: 'SOURCE' },
   terminal: {
     en: 'HIGH-RESISTANCE TERMINAL',
     pt: 'TERMINAL DE ALTA RESISTÊNCIA',
     es: 'TERMINAL DE ALTA RESISTENCIA',
+    fr: 'BORNE À HAUTE RÉSISTANCE',
   },
-  load: { en: 'LOAD', pt: 'CARGA', es: 'CARGA' },
-  voltageLost: { en: 'VOLTAGE LOST HERE', pt: 'TENSÃO PERDIDA AQUI', es: 'TENSIÓN PERDIDA AQUÍ' },
-  loadUnderFed: { en: 'LOAD UNDER-FED', pt: 'CARGA SUBALIMENTADA', es: 'CARGA SUBALIMENTADA' },
+  load: { en: 'LOAD', pt: 'CARGA', es: 'CARGA', fr: 'CHARGE' },
+  voltageLost: { en: 'VOLTAGE LOST HERE', pt: 'TENSÃO PERDIDA AQUI', es: 'TENSIÓN PERDIDA AQUÍ', fr: 'TENSION PERDUE ICI' },
+  loadUnderFed: { en: 'LOAD UNDER-FED', pt: 'CARGA SUBALIMENTADA', es: 'CARGA SUBALIMENTADA', fr: 'CHARGE SOUS-ALIMENTÉE' },
   branchOpen: {
     en: 'ONE BRANCH OPEN — THE REST STAY ALIVE',
     pt: 'UM RAMAL ABERTO — OS DEMAIS FICAM VIVOS',
     es: 'UNA RAMA ABIERTA — LAS DEMÁS SIGUEN VIVAS',
+    fr: 'UNE BRANCHE OUVERTE — LES AUTRES RESTENT ALIMENTÉES',
   },
   seriesOpen: {
     en: 'OPEN IN SERIES — EVERYTHING DOWNSTREAM DIES',
     pt: 'ABERTO EM SÉRIE — TUDO A JUSANTE MORRE',
     es: 'ABIERTO EN SERIE — TODO LO DE AGUAS ABAJO MUERE',
+    fr: 'OUVERT EN SÉRIE — TOUT CE QUI EST EN AVAL S’ARRÊTE',
   },
   caption: {
     en: 'A connection is a component: resistance that grows at one terminal drops voltage there — and the load, not the terminal, shows the symptom.',
     pt: 'Uma conexão é um componente: a resistência que cresce num terminal derruba a tensão nele — e quem mostra o sintoma é a carga, não o terminal.',
     es: 'Una conexión es un componente: la resistencia que crece en un terminal hace caer la tensión en él — y quien muestra el síntoma es la carga, no el terminal.',
+    fr: 'Une connexion est un composant : une résistance qui augmente à une borne y fait chuter la tension — et c’est la charge, pas la borne, qui montre le symptôme.',
   },
   aria: {
     en: 'Diagram in two panels: a series circuit where one corroded high-resistance terminal loses voltage and leaves the load under-fed; and two parallel branches with one open, showing the other branch stays alive, contrasted with an open in series killing everything downstream',
     pt: 'Diagrama em dois painéis: um circuito série onde um terminal corroído de alta resistência perde tensão e deixa a carga subalimentada; e dois ramais em paralelo com um aberto, mostrando que o outro ramal fica vivo, em contraste com um aberto em série que mata tudo a jusante',
     es: 'Diagrama en dos paneles: un circuito serie donde un terminal corroído de alta resistencia pierde tensión y deja la carga subalimentada; y dos ramas en paralelo con una abierta, mostrando que la otra rama sigue viva, en contraste con un abierto en serie que mata todo lo de aguas abajo',
+    fr: 'Diagramme en deux panneaux : un circuit série où une borne corrodée à haute résistance perd de la tension et laisse la charge sous-alimentée ; et deux branches en parallèle dont une est ouverte, montrant que l’autre branche reste alimentée, par contraste avec une ouverture en série qui arrête tout ce qui est en aval',
   },
 } satisfies Record<string, L3>;
 

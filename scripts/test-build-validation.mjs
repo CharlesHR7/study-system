@@ -32,10 +32,10 @@ check('F8 headers() still present', /async headers\(\)/.test(cfg));
 const i18n = fs.readFileSync('src/lib/i18n.tsx', 'utf8');
 for (const key of ['hbQueueTitle', 'hbQueueEmpty', 'hbQueueDismiss']) {
   const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) || []).length;
-  check(`i18n key '${key}' appears exactly once per language (3)`, n === 3, `got ${n}`);
+  check(`i18n key '${key}' appears exactly once per language (4)`, n === 4, `got ${n}`);
 }
-check("i18n gained the missing 'fmQueueReplyBadge' key (×3 languages)",
-  (i18n.match(/fmQueueReplyBadge:/g) || []).length === 3);
+check("i18n gained the missing 'fmQueueReplyBadge' key (×4 languages)",
+  (i18n.match(/fmQueueReplyBadge:/g) || []).length === 4);
 
 check('moderators page orders HubModerator by appointedAt (schema field)',
   /orderBy: \{ appointedAt: 'desc' \}/.test(fs.readFileSync('src/app/app/admin/moderators/page.tsx', 'utf8')));

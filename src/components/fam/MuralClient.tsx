@@ -23,7 +23,7 @@ type Board = {
 
 function formatDate(iso: string, lang: string): string {
   try {
-    return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en', {
+    return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en', {
       dateStyle: 'medium',
     }).format(new Date(iso));
   } catch {

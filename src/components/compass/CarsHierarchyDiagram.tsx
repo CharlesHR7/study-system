@@ -50,6 +50,19 @@ const L = {
     advisory: 'Material consultivo — orientación, no obligatorio, sin fuerza de ley',
     footer: 'Un estándar nombrado en un reglamento tiene la misma fuerza que el propio reglamento.',
   },
+  fr: {
+    aria: 'Diagramme : la pile réglementaire canadienne — la Loi sur l’aéronautique, adoptée par le Parlement, habilite le Règlement de l’aviation canadien, pris par le gouverneur en conseil, qui incorpore les normes par renvoi ; sous la pile, le matériel consultatif n’est qu’une orientation, non obligatoire et sans force de loi',
+    act: 'LOI SUR L’AÉRONAUTIQUE — Parlement',
+    actSub: 'la loi — crée le pouvoir de réglementer',
+    enables: 'habilite',
+    cars: 'RÈGLEMENT DE L’AVIATION CANADIEN (RAC) — gouverneur en conseil',
+    carsSub: 'les règlements — CE qui doit être fait · QUI est responsable',
+    incorporates: 'incorpore par renvoi',
+    std: 'NORMES — incorporées par renvoi',
+    stdSub: 'la méthode — COMMENT la conformité est atteinte · également obligatoire',
+    advisory: 'Matériel consultatif — orientation seulement, non obligatoire, sans force de loi',
+    footer: 'Une norme nommée dans un règlement a la même force que le règlement lui-même.',
+  },
 } as const;
 
 export default function CarsHierarchyDiagram({ className }: { className?: string }) {

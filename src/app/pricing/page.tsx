@@ -406,7 +406,7 @@ function OverviewFamilyCard({
 }) {
   const { t, lang } = useLang();
   const fmtNum = (n: number) =>
-    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
   const regKey = REG_KEY[family.id];
 
   if (family.status === 'coming') {

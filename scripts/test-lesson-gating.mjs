@@ -69,11 +69,11 @@ check('blurred body is hidden from assistive tech and inert',
 check('blur is driven by the active topic of the shared flow',
   /activeTopic === s\.topicCode/.test(flow) && /setActiveTopic\(a \? s\.topicCode : null\)/.test(flow));
 
-console.log('i18n (EN/PT/ES):');
+console.log('i18n (EN/PT/ES/FR):');
 const i18n = read('src/lib/i18n.tsx');
 for (const k of ['ltQuickTest', 'ltQuickTestIntro', 'ltTakeQuickTest', 'ltCheckAnswers', 'ltPassed', 'ltGoNextTopic', 'ltNotYet', 'ltTryAgain', 'ltLocked', 'ltLockedBody', 'ltYourBest', 'ltNoQuickTest', 'ltCorrect', 'ltWrong']) {
   const n = (i18n.match(new RegExp(`^\\s+${k}:`, 'gm')) ?? []).length;
-  check(`${k} present in all 3 languages`, n === 3, `(got ${n})`);
+  check(`${k} present in all 4 languages`, n === 4, `(got ${n})`);
 }
 
 console.log('data: every triad lesson has a quick-test set:');

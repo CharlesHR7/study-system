@@ -148,7 +148,7 @@ type RenewalQuote = {
 
 function fmtMoney(cents: number, currency: string, lang: string): string {
   return new Intl.NumberFormat(
-    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA',
     { style: 'currency', currency: (currency || 'cad').toUpperCase() },
   ).format(cents / 100);
 }
@@ -157,7 +157,7 @@ function fmtDate(iso: string, lang: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
   return new Intl.DateTimeFormat(
-    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+    lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA',
     { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' },
   ).format(d);
 }

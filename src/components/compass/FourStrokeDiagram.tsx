@@ -33,6 +33,13 @@ const L = {
     legend: ['Mezcla fresca', 'Carga comprimida', 'Gases en combustión', 'Gases de escape'],
     ruler: 'dos vueltas completas = un ciclo',
   },
+  fr: {
+    aria: 'Diagramme : les quatre temps d’un moteur à pistons — admission, compression, détente et échappement — avec l’étincelle se produisant piston en haut dans le panneau du temps moteur, soupapes d’admission et d’échappement étiquetées, un cercle de vilebrequin sous chaque panneau et une règle de rotation du vilebrequin de 0 à 720 degrés montrant deux tours complets par cycle',
+    titles: ['1 · Admission', '2 · Compression', '3 · Détente', '4 · Échappement'],
+    plug: 'bougie',
+    legend: ['Mélange frais', 'Charge comprimée', 'Gaz en combustion', 'Gaz d’échappement'],
+    ruler: 'deux tours complets = un cycle',
+  },
 } as const;
 
 export default function FourStrokeDiagram({ className }: { className?: string }) {
