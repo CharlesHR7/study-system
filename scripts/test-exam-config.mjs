@@ -37,7 +37,17 @@ function check(label, cond, extra = '') {
 }
 
 const cfg = loadTsLib('src/lib/examConfig.ts', '/tmp/examConfig.cjs');
-const easa = loadTsLib('src/lib/easa.ts', '/tmp/easa.cjs');
+// easa.ts importa moduleFlags (trackAvailability, branch comercial
+// 12/dez/2026): transpila a dependência para /tmp e reescreve o
+// require relativo do easa.cjs para o caminho absoluto — neste Node,
+// require('./x') sem extensão não resolve ficheiros .cjs.
+loadTsLib('src/lib/moduleFlags.ts', '/tmp/moduleFlags.cjs');
+const easaSrc = fs.readFileSync('src/lib/easa.ts', 'utf8');
+const easaOut = ts.transpileModule(easaSrc, {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+}).outputText.replace('require("./moduleFlags")', 'require("/tmp/moduleFlags.cjs")');
+fs.writeFileSync('/tmp/easa.cjs', easaOut);
+const easa = require('/tmp/easa.cjs');
 
 console.log('matriz de getExamConfig:');
 for (const id of ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3']) {
