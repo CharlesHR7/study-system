@@ -53,6 +53,14 @@ check('easa-* → null', lib.scopeForRel('easa-m01/questions.json') === null);
 check('compass-sheets → null', lib.scopeForRel('compass-sheets/A01.json') === null);
 check('faa-unknown part → null', lib.scopeForRel('faa-rotorcraft/x.json') === null);
 check('anac-unknown part → null', lib.scopeForRel('anac-heli/x.json') === null);
+
+// EASA One (estrutura, 12/dez/2026): os ficheiros das trilhas Part-66
+// mapeiam para o âmbito da própria licença, como FAA/ANAC.
+check('easa-a → easa-a.core', lic('easa-a/m1/01_aritmetica.json') === 'easa-a.core');
+check('easa-b1 → easa-b1.core', lic('easa-b1/m7/01_praticas.json') === 'easa-b1.core');
+check('easa-b2 → easa-b2.core', lic('easa-b2/m13/01_sistemas.json') === 'easa-b2.core');
+check('easa-b3 → easa-b3.core', lic('easa-b3/m16/01_motor.json') === 'easa-b3.core');
+check('easa-unknown track → null', lib.scopeForRel('easa-c/x.json') === null);
 check('prefix lookalike (faa-generalx) → null', lib.scopeForRel('faa-generalx/x.json') === null);
 
 // The mapped licence ids must be real entitlement keys: serverAuth keys

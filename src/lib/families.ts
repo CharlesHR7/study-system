@@ -145,12 +145,18 @@ export const FAMILIES: Family[] = [
   {
     // EASA One: idem — os 18 módulos são matriz de estudo, não produtos;
     // os produtos (passes por categoria + completo) nascem no DESIGN
-    // próprio da família, no lançamento.
+    // próprio da família, no lançamento. DESIGN entregue a 12/dez/2026
+    // (auditoria/desenho-easa-one-2026-12-12.md): quatro trilhas
+    // (easa-a/b1/b2/b3) + bundle propostos; os PRODUTOS só nascem na
+    // decisão comercial do proprietário (porta de 4/jan/2027) — até lá
+    // products fica vazio e a família 'coming', embora a ÁREA já exista
+    // (estrutura de 12/dez/2026, módulos coming_soon).
     id: 'easa',
     name: 'EASA One',
     emblem: '/emblems/easa.png',
     status: 'coming',
     locale: 'site',
+    homeRoute: '/app/easa',
     products: [],
   },
   {

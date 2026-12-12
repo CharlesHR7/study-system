@@ -26,8 +26,11 @@ const IDS = [
   'm', 'e', 's', 'balloons', 'regs',
   'faa-general', 'faa-airframe', 'faa-powerplant',
   'anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi',
+  // EASA One (estrutura, 12/dez/2026): o modelo basic-por-omissão
+  // cobre também as quatro trilhas Part-66 desde o primeiro dia.
+  'easa-a', 'easa-b1', 'easa-b2', 'easa-b3',
 ];
-check('ALL_LICENCE_IDS lists the 12 licences', IDS.every((id) => plan.includes(`'${id}'`)) && /export const ALL_LICENCE_IDS/.test(plan));
+check('ALL_LICENCE_IDS lists the 16 licences', IDS.every((id) => plan.includes(`'${id}'`)) && /export const ALL_LICENCE_IDS/.test(plan));
 check('basic caps stay 20/2/1', /flashcardsPerDay: 20, practicePerDay: 2, testsPerWeek: 1/.test(plan));
 
 check('getUserAccess synthesizes basic for missing rows', /for \(const lic of ALL_LICENCE_IDS\) \{[\s\S]*?licenseEntitlements\[lic\] = \{ plan: 'basic', logbook: false \};/.test(serverAuth));

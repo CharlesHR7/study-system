@@ -5,11 +5,14 @@ import type {
   PlanTier,
 } from '@prisma/client';
 
-// As 12 licenças/provas da casa (AME + FAA + ANAC). Modelo publicado:
+// As 16 licenças/provas da casa (AME + FAA + ANAC + EASA). Modelo publicado:
 // TODA conta registada começa no gratuito (basic) em todas elas — as
 // linhas nascem no registo, e uma linha AUSENTE (conta antiga) vale
 // basic, nunca "sem acesso" (decisão do dono, 12/dez/2026, caso
 // Cleiton: "não aparece a versão gratuita").
+// EASA One (estrutura, 12/dez/2026): as quatro trilhas Part-66 entram
+// já na espinha de direitos — nascem basic como as outras; os módulos
+// ficam coming_soon (moduleFlags) até haver banco.
 export const ALL_LICENCE_IDS = [
   'm',
   'e',
@@ -23,6 +26,10 @@ export const ALL_LICENCE_IDS = [
   'anac-cel',
   'anac-gmp',
   'anac-avi',
+  'easa-a',
+  'easa-b1',
+  'easa-b2',
+  'easa-b3',
 ] as const;
 
 export type LicenseId = (typeof ALL_LICENCE_IDS)[number];

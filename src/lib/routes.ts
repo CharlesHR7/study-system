@@ -19,7 +19,15 @@ export type LicenseId =
   | 'anac-basico'
   | 'anac-cel'
   | 'anac-gmp'
-  | 'anac-avi';
+  | 'anac-avi'
+  // EASA One — ESTRUTURA (12/dez/2026): quatro trilhas Part-66 (A, B1,
+  // B2, B3), módulos coming_soon até haver banco; desenho em
+  // ~/workspace/hangar101/auditoria/desenho-easa-one-2026-12-12.md.
+  // A matriz de módulos vive em lib/easa.ts.
+  | 'easa-a'
+  | 'easa-b1'
+  | 'easa-b2'
+  | 'easa-b3';
 
 // Submódulos por licença (modelo definitivo)
 export type MModuleId =
@@ -60,6 +68,23 @@ export type AnacCelModuleId = 'cel';
 export type AnacGmpModuleId = 'gmp';
 export type AnacAviModuleId = 'avi';
 
+// EASA One — os módulos de cada trilha são os módulos Part-66 que a
+// categoria examina (Appendix I, modularização). A fonte tipada da
+// matriz (com a configuração de exame do Appendix II) é lib/easa.ts;
+// estas uniões espelham-na para o sistema de rotas/guardas.
+export type EasaAModuleId =
+  | 'm1' | 'm2' | 'm3' | 'm5' | 'm6' | 'm7' | 'm8' | 'm9' | 'm10'
+  | 'm11' | 'm12' | 'm15' | 'm16' | 'm17';
+export type EasaB1ModuleId =
+  | 'm1' | 'm2' | 'm3' | 'm4' | 'm5' | 'm6' | 'm7' | 'm8' | 'm9' | 'm10'
+  | 'm11' | 'm12' | 'm15' | 'm16' | 'm17';
+export type EasaB2ModuleId =
+  | 'm1' | 'm2' | 'm3' | 'm4' | 'm5' | 'm6' | 'm7' | 'm8' | 'm9' | 'm10'
+  | 'm13' | 'm14';
+export type EasaB3ModuleId =
+  | 'm1' | 'm2' | 'm3' | 'm4' | 'm5' | 'm6' | 'm7' | 'm8' | 'm9' | 'm10'
+  | 'm11' | 'm16' | 'm17';
+
 // União geral (helper tipado)
 export type ModuleIdByLicense = {
   m: MModuleId;
@@ -74,6 +99,10 @@ export type ModuleIdByLicense = {
   'anac-cel': AnacCelModuleId;
   'anac-gmp': AnacGmpModuleId;
   'anac-avi': AnacAviModuleId;
+  'easa-a': EasaAModuleId;
+  'easa-b1': EasaB1ModuleId;
+  'easa-b2': EasaB2ModuleId;
+  'easa-b3': EasaB3ModuleId;
 };
 
 type LicenseWithModules = Exclude<LicenseId, 'regs'>;
@@ -216,6 +245,15 @@ export const ROUTES = {
   anacGmpModule: '/app/anac-gmp/gmp',
   anacAviModule: '/app/anac-avi/avi',
 
+  // EASA One (estrutura, 12/dez/2026): a home da família e as quatro
+  // trilhas Part-66. As rotas dos módulos derivam do helper genérico
+  // ROUTES.module(licenceId, moduleId) — /app/easa-b1/m7 etc.
+  easa: '/app/easa',
+  easaA: '/app/easa-a',
+  easaB1: '/app/easa-b1',
+  easaB2: '/app/easa-b2',
+  easaB3: '/app/easa-b3',
+
   // FAM One (linha separada das licenças)
   fam: '/app/fam',
   famA220: '/app/fam/a220',
@@ -300,6 +338,10 @@ const LICENCE_HOME: Partial<Record<string, string>> = {
   'anac-cel': ROUTES.anacCel,
   'anac-gmp': ROUTES.anacGmp,
   'anac-avi': ROUTES.anacAvi,
+  'easa-a': ROUTES.easaA,
+  'easa-b1': ROUTES.easaB1,
+  'easa-b2': ROUTES.easaB2,
+  'easa-b3': ROUTES.easaB3,
 };
 
 export function licenceUnlockHref(licenceId?: string | null): string {

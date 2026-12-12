@@ -1,0 +1,67 @@
+'use client';
+
+import React, { useEffect, useState } from 'react';
+import EntitlementGuard from '@/components/EntitlementGuard';
+
+import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
+
+type Deck = { title: string; description: string; sections: DeckSection[] };
+
+// EASA Part-66 Module 9 (Category B3): a prova real tem 28 questões
+// de escolha múltipla em 35 minutos, aprovação a 75% (Appendix II).
+// As questões são servidas por /api/study/deck (sessão + direito
+// verificados no servidor) — o banco nunca vai no bundle do cliente.
+export default function EasaStudyPage() {
+  const [deck, setDeck] = useState<Deck | null>(null);
+  const [loadError, setLoadError] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch('/api/study/deck?license=easa-b3&module=m9');
+        const data = await res.json().catch(() => null);
+        if (alive && res.ok && data?.ok) setDeck(data.deck as Deck);
+        else if (alive) setLoadError(true);
+      } catch {
+        if (alive) setLoadError(true);
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const title = deck?.title ?? 'Module 9 – Human Factors (Category B3)';
+
+  return (
+    <EntitlementGuard moduleKey="easa-b3.m9" title={title}>
+      {deck ? (
+        <AdvancedEngine
+          licenseId="easa-b3"
+          moduleId="m9"
+          moduleTitle={title}
+          moduleDescription={deck.description}
+          sections={deck.sections}
+          defaultTestQuestionCount={28}
+        />
+      ) : loadError ? (
+        <div className="p-4 md:p-8 space-y-3">
+          <p className="text-sm text-[#334155]">
+            The questions could not be loaded. Please check your connection
+            and try again.
+          </p>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white hover:bg-[#122e56]"
+          >
+            Reload
+          </button>
+        </div>
+      ) : (
+        <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
+      )}
+    </EntitlementGuard>
+  );
+}

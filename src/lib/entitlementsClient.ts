@@ -125,10 +125,12 @@ export function hasLicenseFromState(state: StudentState | null, licenseId: strin
 
 /**
  * IDs de licença cujo PASSE conta como "passe de licença" da casa —
- * AME (m/e/s/balloons/regs), FAA (as 3 provas) e ANAC (os 4 módulos).
- * EASA entra nesta lista quando existir. FAM (linhas fam-*) e o
- * logbook avulso NÃO são passes de licença: são linhas de produto
- * separadas e não contam aqui.
+ * AME (m/e/s/balloons/regs), FAA (as 3 provas), ANAC (os 4 módulos) e
+ * EASA (as 4 trilhas Part-66, estrutura de 12/dez/2026 — os passes
+ * nascem na decisão comercial do proprietário; a lista já as conhece
+ * para a síntese basic do lado do cliente valer também para elas).
+ * FAM (linhas fam-*) e o logbook avulso NÃO são passes de licença:
+ * são linhas de produto separadas e não contam aqui.
  */
 export const LICENCE_PASS_IDS = [
   'm',
@@ -143,6 +145,10 @@ export const LICENCE_PASS_IDS = [
   'anac-cel',
   'anac-gmp',
   'anac-avi',
+  'easa-a',
+  'easa-b1',
+  'easa-b2',
+  'easa-b3',
 ] as const;
 
 /**
