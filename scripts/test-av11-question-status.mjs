@@ -83,7 +83,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 10915, `draft count is 10,915 (got ${draft})`);
+check(draft === 12751, `draft count is 12,751 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

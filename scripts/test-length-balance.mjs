@@ -79,11 +79,12 @@ for (const bank of BANKS) {
 }
 
 // Bancos EASA One — Lote 1 (núcleo comum), fechado a 12/dez/2026 com
-// auditoria independente por módulo. O banco é partilhado por módulo e
+// auditoria independente por módulo; o lote do Módulo 11 (antecipado a
+// pedido do proprietário, 12/dez/2026) entra na mesma medição. O banco é partilhado por módulo e
 // materializado identicamente nas 4 trilhas; mede-se a cópia canónica
 // data/easa-b1/<módulo>/ (3 opções por item — o acaso da chave ser a
 // unicamente mais longa é ≈33%, dentro do tecto de regressão de 40%).
-const EASA_LOT1 = ['m1', 'm2', 'm3', 'm8', 'm9', 'm10'];
+const EASA_LOT1 = ['m1', 'm2', 'm3', 'm8', 'm9', 'm10', 'm11'];
 for (const mod of EASA_LOT1) {
   const root = path.join('data', 'easa-b1', mod);
   const items = [];

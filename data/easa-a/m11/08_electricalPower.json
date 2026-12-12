@@ -1,0 +1,2554 @@
+[
+  {
+    "id": "EASA-M11-227",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the nominal voltage of a single nickel-cadmium aircraft battery cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.0 volts per cell, the same value as a lead-acid cell"
+      },
+      {
+        "id": "B",
+        "text": "1.5 volts per cell, the same value as a dry torch cell"
+      },
+      {
+        "id": "C",
+        "text": "1.2 volts per cell, regardless of the size of the cell plates"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A NiCd cell has a nominal voltage of 1.2 V; a nominal 24 V battery therefore contains 20 cells connected in series.",
+      "whyOthersAreWrong": {
+        "A": "2.0 V is the nominal value of a lead-acid cell, not a nickel-cadmium cell.",
+        "B": "1.5 V is typical of a small primary dry cell, not of a rechargeable NiCd aircraft cell."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-228",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many cells are connected in series in a nominal 24 V nickel-cadmium battery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 cells, because each NiCd cell contributes a nominal 2 volts, at all times"
+      },
+      {
+        "id": "B",
+        "text": "20 cells, because each NiCd cell contributes a nominal 1.2 volts"
+      },
+      {
+        "id": "C",
+        "text": "24 cells, because one cell is needed for every volt of output"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "24 V divided by the NiCd cell voltage of 1.2 V gives 20 cells in series; series connection adds the cell voltages together.",
+      "whyOthersAreWrong": {
+        "A": "12 cells would be correct for 2 V lead-acid cells, but NiCd cells are 1.2 V each, so 12 cells would give only 14.4 V.",
+        "C": "Cell count is found by dividing the battery voltage by the cell voltage; 24 cells of 1.2 V would give 28.8 V."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-229",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What electrolyte is used in a nickel-cadmium battery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diluted sulphuric acid held in absorbent separators, at all times"
+      },
+      {
+        "id": "B",
+        "text": "A solution of potassium hydroxide in distilled water"
+      },
+      {
+        "id": "C",
+        "text": "A strong solution of sodium chloride in plain water"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "NiCd cells use an alkaline electrolyte, potassium hydroxide solution; it takes part in carrying charge but its concentration stays roughly constant.",
+      "whyOthersAreWrong": {
+        "A": "Diluted sulphuric acid is the electrolyte of the lead-acid battery, not of NiCd.",
+        "C": "Sodium chloride solution is not used as an aircraft battery electrolyte."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-230",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to the electrolyte of a lead-acid battery as the battery discharges?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its specific gravity rises steadily until the battery is fully discharged"
+      },
+      {
+        "id": "B",
+        "text": "Its specific gravity falls as sulphuric acid is absorbed into the plates"
+      },
+      {
+        "id": "C",
+        "text": "Its level rises above the plates and must be drained off regularly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "During discharge, acid from the electrolyte combines with the plate material, so the remaining electrolyte becomes weaker and its specific gravity falls — which is why specific gravity indicates state of charge.",
+      "whyOthersAreWrong": {
+        "A": "The trend is the opposite: specific gravity falls on discharge and rises again on charge.",
+        "C": "Electrolyte level tends to fall slightly with use and is topped up with distilled water, not drained off."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-231",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which condition is a known hazard of nickel-cadmium batteries under heavy charge or discharge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Freezing of the electrolyte whenever the battery is charged at a high rate, at all times"
+      },
+      {
+        "id": "B",
+        "text": "Sudden reversal of the battery's terminal polarity during normal charging"
+      },
+      {
+        "id": "C",
+        "text": "Thermal runaway, in which cell temperature and current rise together uncontrollably"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "In thermal runaway a hot NiCd cell draws more current, gets hotter still, and can destroy the battery; temperature monitoring and correct charging control guard against it.",
+      "whyOthersAreWrong": {
+        "A": "High-rate charging heats a NiCd battery rather than freezing its electrolyte.",
+        "B": "Polarity does not reverse during normal charging; reversal is a fault of individual weak cells under deep discharge, not the classic NiCd hazard."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-232",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must lithium aircraft batteries be handled and charged under strict controls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because damaged or overcharged lithium cells can overheat and catch fire"
+      },
+      {
+        "id": "B",
+        "text": "Because lithium cells produce large volumes of hydrogen during charging"
+      },
+      {
+        "id": "C",
+        "text": "Because lithium electrolyte will freeze solid at normal hangar temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Lithium cells store a great deal of energy in flammable chemistry; overcharge, damage or internal faults can trigger a self-sustaining overheating and fire, so charging is electronically controlled and monitored.",
+      "whyOthersAreWrong": {
+        "B": "Significant hydrogen production during charging is a feature of lead-acid batteries, not lithium cells.",
+        "C": "Freezing electrolyte is not the lithium hazard; the dominant risk is overheating and fire."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-233",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A battery is rated at 40 ampere-hours. Ideally, how long can it supply a steady 10 amperes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 4 hours, because capacity in ampere-hours equals current multiplied by time"
+      },
+      {
+        "id": "B",
+        "text": "About 40 hours, because the rating is given directly in hours of use"
+      },
+      {
+        "id": "C",
+        "text": "About 400 hours, because ampere-hours are multiplied by the load current"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Capacity (Ah) = current (A) x time (h), so time = 40 Ah / 10 A = 4 hours under ideal conditions; real endurance is less at high discharge rates and low temperatures.",
+      "whyOthersAreWrong": {
+        "B": "The 40 in the rating is ampere-hours, not hours; the time depends on the current drawn.",
+        "C": "Multiplying 40 by 10 reverses the relationship; time is capacity divided by current."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-234",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a starter-generator do on a turbine aeroplane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It generates AC power for starting and then converts itself into a battery, at all times"
+      },
+      {
+        "id": "B",
+        "text": "It cranks the engine for starting, then generates DC power once the engine runs"
+      },
+      {
+        "id": "C",
+        "text": "It starts the APU only and plays no part in the main electrical system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A starter-generator is a DC machine used first as a starter motor to turn the engine, then driven by the engine as a generator supplying the DC bus — saving the weight of two separate machines.",
+      "whyOthersAreWrong": {
+        "A": "A starter-generator is a DC machine; it does not generate AC, and it does not become a battery.",
+        "C": "Starter-generators are fitted to main engines as well as APUs and are central to DC generation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-235",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is the output voltage of a DC generator kept at the required value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By a voltage regulator controlling the current in the generator field winding"
+      },
+      {
+        "id": "B",
+        "text": "By changing the speed at which the engine drives the generator shaft, at all times"
+      },
+      {
+        "id": "C",
+        "text": "By switching battery cells in and out of circuit as the load changes"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Generator output depends on field strength; the voltage regulator senses bus voltage and adjusts field current to hold the output steady despite speed and load changes.",
+      "whyOthersAreWrong": {
+        "B": "Engine speed varies with power demand and cannot be used to regulate voltage; the field regulator does that job.",
+        "C": "Battery cells are not switched to regulate generator voltage; the battery is a separate source on the bus."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-236",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the standard AC supply on a large transport aeroplane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 volts, 60 hertz, single-phase alternating current"
+      },
+      {
+        "id": "B",
+        "text": "115 volts, 400 hertz, three-phase alternating current"
+      },
+      {
+        "id": "C",
+        "text": "200 volts, 50 hertz, two-phase alternating current"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Large aeroplanes standardise on 115 V / 400 Hz three-phase AC; the high frequency keeps transformers and motors small and light for the power delivered.",
+      "whyOthersAreWrong": {
+        "A": "28 V is the DC bus voltage, and 60 Hz is a domestic mains frequency, not the aircraft AC standard.",
+        "C": "Neither 200 V nor 50 Hz matches the aircraft standard of 115 V at 400 Hz."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-237",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is meant by a 'frequency-wild' AC generator system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Output frequency cannot be measured by any instrument fitted to the aeroplane, at all times"
+      },
+      {
+        "id": "B",
+        "text": "Output frequency varies with engine speed because the generator is driven directly"
+      },
+      {
+        "id": "C",
+        "text": "Output voltage rises without limit whenever the engine speed is increased"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A frequency-wild (variable-frequency) generator has no constant-speed drive, so its frequency follows engine rpm; it suits loads such as heating and some motors that tolerate frequency change.",
+      "whyOthersAreWrong": {
+        "A": "Frequency-wild output is perfectly measurable; 'wild' simply means it is not held constant.",
+        "C": "Voltage is still regulated in a wild-frequency system; it is the frequency that varies with speed."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-238",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the function of an integrated drive generator (IDG)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To convert AC electrical power into DC power for the battery bus system"
+      },
+      {
+        "id": "B",
+        "text": "To drive an AC generator at constant speed so it delivers a constant frequency"
+      },
+      {
+        "id": "C",
+        "text": "To provide emergency hydraulic pressure if an engine-driven pump should fail, at all times"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The IDG combines a constant-speed drive and a generator in one unit: the drive holds generator speed constant despite engine speed changes, giving a steady 400 Hz output.",
+      "whyOthersAreWrong": {
+        "A": "AC-to-DC conversion is performed by transformer rectifier units, not by the IDG.",
+        "C": "The IDG is an electrical machine; emergency hydraulic pressure is the role of devices such as the RAT-driven pump on some types."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-239",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is there a disconnect device on an IDG drive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "So the generator can be used as a starter motor for the engine instead"
+      },
+      {
+        "id": "B",
+        "text": "So passengers can be prevented from using too much electrical power"
+      },
+      {
+        "id": "C",
+        "text": "So the crew can disconnect a faulty drive and protect it and the engine gearbox"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The disconnect lets the crew isolate an IDG suffering a mechanical or oil-system fault, stopping the drive before further damage occurs; reconnection is normally a ground maintenance action.",
+      "whyOthersAreWrong": {
+        "A": "The IDG is not used as a starter; starting is done by a separate starter or starter-generator.",
+        "B": "Load control is done by load management and shedding, not by disconnecting the IDG."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-240",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a generator control unit (GCU) typically protect against?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low oil pressure, high oil temperature and vibration in the engine gearbox, at all times"
+      },
+      {
+        "id": "B",
+        "text": "Excessive cabin altitude and rapid decompression of the passenger cabin"
+      },
+      {
+        "id": "C",
+        "text": "Overvoltage, undervoltage, overcurrent and feeder faults on its generator channel"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The GCU regulates voltage and also provides protective functions — tripping the generator relay and field if voltage or current go out of limits or a feeder fault is detected.",
+      "whyOthersAreWrong": {
+        "A": "Engine oil and gearbox conditions are monitored by engine indicating and protection systems, not the GCU.",
+        "B": "Cabin pressurisation protection belongs to the pressurisation system, not the electrical GCU."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-241",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a ram air turbine (RAT)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To cool the electrical equipment bay by blowing air over the avionics racks, at all times"
+      },
+      {
+        "id": "B",
+        "text": "To generate emergency electrical and/or hydraulic power from the airstream in flight"
+      },
+      {
+        "id": "C",
+        "text": "To drive the air conditioning packs when the aeroplane is on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The RAT is a small windmilling turbine deployed into the airflow after major power loss; it drives a generator and/or hydraulic pump to power essential services.",
+      "whyOthersAreWrong": {
+        "A": "Equipment cooling fans move bay air; the RAT is a power-generation device deployed outside the fuselage.",
+        "C": "The RAT works only in flight from airflow; it cannot drive ground air conditioning."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-242",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If all normal AC generation is lost in flight, what supplies the essential electrical loads?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The batteries, through inverters and the DC essential system, for a limited time"
+      },
+      {
+        "id": "B",
+        "text": "The external power receptacle, once the ground crew connects a GPU in flight"
+      },
+      {
+        "id": "C",
+        "text": "The cabin reading lights circuit, which feeds power back into the main buses"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "With no generator source, the batteries become the last source: they feed the essential DC bus directly and AC essentials through a static inverter, but only for a limited endurance.",
+      "whyOthersAreWrong": {
+        "B": "External power can only be connected on the ground; it is unavailable in flight.",
+        "C": "Lighting circuits consume power; they cannot feed power back into the bus system."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-243",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a transformer rectifier unit (TRU) do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts 115 V AC into 28 V DC for the DC bus system"
+      },
+      {
+        "id": "B",
+        "text": "Converts 28 V DC into 115 V AC for the AC bus system"
+      },
+      {
+        "id": "C",
+        "text": "Converts battery power into high-voltage power for engine ignition"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A TRU steps down and rectifies AC from the AC buses to provide the normal 28 V DC supply, taking over the DC role that engine-driven DC generators had on older types.",
+      "whyOthersAreWrong": {
+        "B": "DC-to-AC conversion is the job of an inverter, the opposite conversion to a TRU.",
+        "C": "Ignition exciters produce ignition high voltage; a TRU supplies ordinary DC bus power."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-244",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does an inverter do in an aircraft electrical system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It changes AC power into DC power for charging the aircraft batteries, at all times"
+      },
+      {
+        "id": "B",
+        "text": "It changes DC power into AC power for loads that need alternating current"
+      },
+      {
+        "id": "C",
+        "text": "It increases the DC voltage so that the battery can start the engines"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "An inverter converts DC (for example from the battery) into AC — a static inverter commonly supplies standby instruments with 115 V / 400 Hz AC when normal AC is lost.",
+      "whyOthersAreWrong": {
+        "A": "AC-to-DC conversion for battery charging and DC buses is done by TRUs or battery chargers.",
+        "C": "Inverters output AC; engine starting uses starter motors supplied from DC or pneumatic sources, not raised DC voltage."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-245",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are AC generators that are paralleled required to share the load correctly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "So that no single generator is overloaded while another carries too little"
+      },
+      {
+        "id": "B",
+        "text": "So that the aeroplane can fly with all of its generators switched off"
+      },
+      {
+        "id": "C",
+        "text": "So that the frequency of the supply can be allowed to drift freely"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Paralleled generators must share both real and reactive load evenly; unequal sharing can overload one machine, cause circulating currents and trip generators off line.",
+      "whyOthersAreWrong": {
+        "B": "Paralleling is about operating generators together on line, not about switching them all off.",
+        "C": "Paralleled constant-frequency machines must stay synchronised; frequency is controlled, not free to drift."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-246",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before two constant-frequency AC generators can be paralleled, their outputs must match in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltage, frequency and phase relationship with each other"
+      },
+      {
+        "id": "B",
+        "text": "Physical size, weight and position on the engine gearbox, at all times"
+      },
+      {
+        "id": "C",
+        "text": "Oil pressure, oil temperature and cooling airflow rate"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Safe paralleling requires the incoming generator to match the bus in voltage, frequency and phase (sequence and angle); the GCU and synchronising circuits enforce this before the breaker closes.",
+      "whyOthersAreWrong": {
+        "B": "Mechanical size and mounting do not decide whether generators can be paralleled electrically.",
+        "C": "Oil conditions matter for drive health but are not the synchronising conditions for paralleling."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-247",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the essential bus in an aircraft electrical system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bus that supplies only the galley ovens and passenger reading lights"
+      },
+      {
+        "id": "B",
+        "text": "A bus that keeps supplying the loads needed for safe flight after failures"
+      },
+      {
+        "id": "C",
+        "text": "A spare bus bar kept in the hold and fitted only during base maintenance, at all times"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The essential bus is arranged to be fed from whatever sources remain — generators, APU or batteries — so that flight-critical instruments, communications and controls stay powered.",
+      "whyOthersAreWrong": {
+        "A": "Galley and reading-light loads are non-essential and are among the first to be shed, not fed from the essential bus.",
+        "C": "The essential bus is a permanently installed part of the distribution system, not a spare part."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-248",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the 'hot bus' (hot battery bus) connected to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To the external power contactor, so it is live only on the ground"
+      },
+      {
+        "id": "B",
+        "text": "To the galley power supply, so it is live only in the cruise phase"
+      },
+      {
+        "id": "C",
+        "text": "Directly to the battery, so it remains live even with battery master off"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The hot bus is wired straight to the battery and is always live; it feeds items such as clocks, fire extinguishing circuits and refuelling panel functions that must work with the aircraft otherwise shut down.",
+      "whyOthersAreWrong": {
+        "A": "The hot bus is battery-fed and live in flight as well; it does not depend on external power.",
+        "B": "Galley power is a non-essential load switched through the normal system, not the hot bus."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-249",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a split-bus distribution system, how do the main AC buses normally operate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All generators are permanently bolted together onto one single unprotected bus bar, on every flight, at all times"
+      },
+      {
+        "id": "B",
+        "text": "Each bus is supplied from the batteries only, and generators feed just the galleys"
+      },
+      {
+        "id": "C",
+        "text": "Each generator supplies its own bus, with bus tie breakers allowing reconfiguration after a failure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "In a split system each generator normally feeds its own AC bus and loads are divided between them; bus tie breakers close automatically or manually to let a remaining source pick up a failed side.",
+      "whyOthersAreWrong": {
+        "A": "Generators are connected through controlled breakers with protection, never bolted together unprotected.",
+        "B": "The main buses are generator-fed; batteries supply essential and standby services, not the whole aircraft."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-250",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a bus tie breaker?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To connect two bus systems together so one source can feed both after a failure"
+      },
+      {
+        "id": "B",
+        "text": "To disconnect the battery from the system whenever the engines are running, at all times"
+      },
+      {
+        "id": "C",
+        "text": "To protect a single small instrument circuit against short-circuit faults"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Bus tie breakers join bus sections when needed — for example letting the APU generator or the opposite engine generator supply a bus whose own generator has failed.",
+      "whyOthersAreWrong": {
+        "B": "Battery connection is controlled by the battery relay/contactor, not by a bus tie breaker.",
+        "C": "Individual small circuits are protected by circuit breakers or fuses, not by bus tie breakers."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-251",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a thermal circuit breaker do when its circuit is overloaded?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It opens the circuit as a heated bimetal strip bends, and can be reset after cooling"
+      },
+      {
+        "id": "B",
+        "text": "It melts a wire link which must then be replaced before power is restored"
+      },
+      {
+        "id": "C",
+        "text": "It increases the current so that the faulty component burns out more quickly"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A thermal breaker uses the heating effect of excess current on a bimetal element to trip open; once cooled and the fault cleared, it can be reset — unlike a fuse it is reusable.",
+      "whyOthersAreWrong": {
+        "B": "Melting a sacrificial link describes a fuse, not a resettable circuit breaker.",
+        "C": "A protective device limits and interrupts current; it never deliberately increases it."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-252",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are 'trip-free' circuit breakers specified for aircraft use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because they open on fault even if the reset button is held in by hand"
+      },
+      {
+        "id": "B",
+        "text": "Because they never trip at all, which keeps every circuit powered always"
+      },
+      {
+        "id": "C",
+        "text": "Because they are free of charge when ordered as replacement spare parts"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "A trip-free breaker cannot be held closed against a fault current: even with the button held, its internal mechanism still opens the contacts, preventing a crew member from defeating the protection.",
+      "whyOthersAreWrong": {
+        "B": "Trip-free breakers do trip — that is their purpose; they simply cannot be prevented from tripping.",
+        "C": "'Trip-free' is a functional term about the mechanism, not about price."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-253",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the role of a current limiter in a heavy power feeder?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To limit the aeroplane's speed whenever the electrical load becomes high, at all times"
+      },
+      {
+        "id": "B",
+        "text": "To keep the generator voltage exactly at 28 volts under all conditions"
+      },
+      {
+        "id": "C",
+        "text": "To act as a very high-capacity fuse protecting a major distribution feeder"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Current limiters are fuse-type devices rated at high currents, used to protect main feeders and bus interconnections where an ordinary circuit breaker would be impractical.",
+      "whyOthersAreWrong": {
+        "A": "Current limiters are electrical protective devices; they have no connection with airspeed.",
+        "B": "Voltage regulation is the job of the voltage regulator/GCU, not of a current limiter."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-254",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When is a fuse the preferred protection for a circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Where a simple, fast-acting, one-time protective device is acceptable and reset is not needed"
+      },
+      {
+        "id": "B",
+        "text": "Where the crew must be able to reset the protection repeatedly during flight"
+      },
+      {
+        "id": "C",
+        "text": "Where the circuit carries the full output current of a main engine generator"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Fuses are cheap, light and fast, suiting circuits that should not be reset in flight; once blown they must be replaced, which is acceptable where in-flight reset is unnecessary or undesirable.",
+      "whyOthersAreWrong": {
+        "B": "Repeated in-flight resetting requires a circuit breaker, since a blown fuse cannot be reset.",
+        "C": "Main generator feeders use generator breakers and current limiters under GCU control, not simple fuses."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-255",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must be checked before external (ground) power is connected and selected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "That its voltage and frequency are within limits, monitored before the contactor closes"
+      },
+      {
+        "id": "B",
+        "text": "That all passenger seats are occupied and the cabin doors are fully closed"
+      },
+      {
+        "id": "C",
+        "text": "That the external power cable is long enough to reach the next parking stand, at all times"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Ground power quality is monitored: only if voltage and frequency are within tolerance will the external power contactor close, protecting aircraft systems from a faulty GPU supply.",
+      "whyOthersAreWrong": {
+        "B": "Passenger and door states have no bearing on accepting external electrical power.",
+        "C": "Cable reach is a handling matter, not an electrical acceptance check performed by the system."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-256",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is external power normally prevented from paralleling with an aircraft generator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because external power cables are too thin to carry any generator current at all, at all times"
+      },
+      {
+        "id": "B",
+        "text": "Because ground power units are legally forbidden from running near aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Because unsynchronised sources connected together could damage equipment and cause faults"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Interlocking ensures a break-before-make changeover: the GPU and an aircraft generator are not synchronised, so connecting them together could produce damaging currents and voltage disturbances.",
+      "whyOthersAreWrong": {
+        "A": "Cable size is chosen for the GPU's own output; the prohibition is about unsynchronised paralleling, not cable thickness.",
+        "B": "GPUs routinely operate beside aircraft; there is no such legal ban."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-257",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A DC load draws 50 amperes from a 28 volt bus. What power does it consume?",
+    "options": [
+      {
+        "id": "A",
+        "text": "78 watts, from voltage added to the current that it draws"
+      },
+      {
+        "id": "B",
+        "text": "1,400 watts, from power equals voltage multiplied by current"
+      },
+      {
+        "id": "C",
+        "text": "0.56 watts, from voltage divided by the current that it draws"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "P = V x I = 28 V x 50 A = 1,400 W. Adding or dividing the values does not give electrical power.",
+      "whyOthersAreWrong": {
+        "A": "78 is 28 + 50; addition of volts and amperes has no physical meaning for power.",
+        "C": "0.56 is 28 / 50, which is not the power formula; division gives a resistance-like value only with the right quantities."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-258",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is automatic load shedding designed to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase the generator output beyond its rating for as long as required"
+      },
+      {
+        "id": "B",
+        "text": "Remove non-essential loads so a reduced power source is not overloaded"
+      },
+      {
+        "id": "C",
+        "text": "Disconnect the flight instruments first whenever a generator fails"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "When generation capacity falls — for example one generator lost — load management automatically sheds preset non-essential loads such as galleys so the remaining source stays within its rating.",
+      "whyOthersAreWrong": {
+        "A": "Generators must not be run beyond rating; shedding reduces demand instead of raising output.",
+        "C": "Flight instruments are essential loads and are protected, not shed first."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-259",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a loadmeter showing generator output as a percentage, what does 100% indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The generator battery is fully charged and can be disconnected safely, at all times, at all times"
+      },
+      {
+        "id": "B",
+        "text": "The generator is delivering its full rated output and should not be loaded further"
+      },
+      {
+        "id": "C",
+        "text": "The generator has failed and is producing no output at all whatsoever"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Loadmeters (ammeters scaled in percent) show how much of the generator's rated capacity is in use; at 100% the machine is at its limit and additional load would overload it.",
+      "whyOthersAreWrong": {
+        "A": "The loadmeter reads generator output, not battery state of charge.",
+        "C": "100% means full output, the opposite of a failed generator producing nothing."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-260",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A TRU is rated at 100 amperes. It feeds loads of 40 A, 35 A and 15 A. What is the total load, and is it within rating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "110 amperes total, which exceeds the rating by 10 amperes overall"
+      },
+      {
+        "id": "B",
+        "text": "90 amperes total, which is within the 100 ampere rating of the unit"
+      },
+      {
+        "id": "C",
+        "text": "75 amperes total, because only the two largest loads are counted"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "40 + 35 + 15 = 90 A, which is below the 100 A rating, leaving 10 A of margin; all connected loads count toward the total.",
+      "whyOthersAreWrong": {
+        "A": "The sum is 90 A, not 110 A; the stated loads add to less than the rating.",
+        "C": "Every load fed by the TRU counts; the 15 A load cannot be ignored."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-261",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is battery charging on the aircraft usually by the constant-voltage method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forces the maximum current into the battery at all states of charge"
+      },
+      {
+        "id": "B",
+        "text": "It requires the battery to be removed from the aeroplane for every charge, at all times"
+      },
+      {
+        "id": "C",
+        "text": "Charge current tapers off automatically as the battery approaches full charge"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "With constant-voltage charging (bus held at about 28–29 V for a 24 V battery), a discharged battery takes a high initial current that naturally falls as battery voltage rises, preventing sustained overcharge.",
+      "whyOthersAreWrong": {
+        "A": "Maximum current at all times would overheat and damage the battery; the tapering current is the point of the method.",
+        "B": "Constant-voltage charging is done on board through the normal bus system; removal is not required."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-262",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does reverse current protection do in a DC generator system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It disconnects the generator if current tries to flow backwards from the bus into it"
+      },
+      {
+        "id": "B",
+        "text": "It reverses the battery connections automatically when they are fitted wrongly, at all times"
+      },
+      {
+        "id": "C",
+        "text": "It prevents the aeroplane from being pushed backwards while on the ground"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "If generator voltage falls below bus voltage, current would flow from the battery into the generator and motor it; the reverse current relay/cutout opens the generator contactor to prevent this.",
+      "whyOthersAreWrong": {
+        "B": "The device senses current direction in the generator feeder; it does not correct wrongly fitted batteries.",
+        "C": "Reverse current is an electrical flow direction, unrelated to aircraft ground movement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-263",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does a brushless AC generator maintain its output without slip rings for the main field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permanent magnets alone provide all of the field for the main generator"
+      },
+      {
+        "id": "B",
+        "text": "An exciter and rotating rectifiers feed the main field winding on the rotor"
+      },
+      {
+        "id": "C",
+        "text": "The main field winding is mounted on the stator and never rotates at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "In a brushless machine a pilot exciter drives a rotating exciter whose AC output is rectified by rotor-mounted diodes to supply the main rotating field — eliminating brushes and slip rings for the main field.",
+      "whyOthersAreWrong": {
+        "A": "Permanent magnets serve only the small pilot exciter stage; the main field is an electromagnet fed through the rotating rectifiers.",
+        "C": "The main field rotates with the rotor; a stationary field describes an inductor-type machine, not the standard brushless generator."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-264",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What indication would suggest an IDG oil system problem in flight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A gradual increase in cabin altitude shown on the cabin rate indicator, at all times"
+      },
+      {
+        "id": "B",
+        "text": "A flickering passenger reading light in the centre of the cabin area"
+      },
+      {
+        "id": "C",
+        "text": "A rising IDG oil temperature or low oil pressure warning for that drive"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "IDG health is monitored through its oil: high oil temperature or low oil pressure warnings tell the crew the drive is in trouble and may need to be disconnected before it fails.",
+      "whyOthersAreWrong": {
+        "A": "Cabin altitude indications belong to the pressurisation system and say nothing about IDG oil.",
+        "B": "A single flickering cabin light is a local lamp or wiring issue, not an IDG monitoring indication."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-265",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the generator breaker (GCB) in an AC channel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To step the generator voltage down to a level suitable for the galleys, at all times"
+      },
+      {
+        "id": "B",
+        "text": "To convert the generator's AC output into DC for the battery charger"
+      },
+      {
+        "id": "C",
+        "text": "To connect or disconnect the generator output from its bus under GCU control"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The GCB is the power contactor in the generator feeder: the GCU opens it for faults or when the generator is not ready, and closes it when output is within limits and the generator can take load.",
+      "whyOthersAreWrong": {
+        "A": "Voltage step-down for any load is done by transformers, not by the generator breaker.",
+        "B": "AC-to-DC conversion is done by TRUs, not by the GCB."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-266",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are some electrical loads classed as 'shed first' in the load management design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because losing them does not affect safety, so they protect essential services when power is scarce"
+      },
+      {
+        "id": "B",
+        "text": "Because they are the most expensive items of equipment fitted to the aeroplane, at all times"
+      },
+      {
+        "id": "C",
+        "text": "Because they are physically located nearest to the generators in the airframe"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "Load management ranks loads by importance: comfort and catering loads can be sacrificed immediately, preserving limited generation for flight-critical systems.",
+      "whyOthersAreWrong": {
+        "B": "Cost of the equipment does not decide shedding order; operational importance does.",
+        "C": "Physical position in the airframe is irrelevant to the shedding priority logic."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-267",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to a constant-speed drive if its oil charge is lost?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It automatically converts the generator into a frequency-wild machine safely"
+      },
+      {
+        "id": "B",
+        "text": "Nothing changes, because the drive unit is completely sealed for its whole life"
+      },
+      {
+        "id": "C",
+        "text": "It can no longer hold the generator at constant speed and may overheat or fail"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The CSD transmits and controls speed through its oil system; loss of oil removes drive control and lubrication, so output frequency is lost and the unit can rapidly overheat — a reason to disconnect the IDG.",
+      "whyOthersAreWrong": {
+        "A": "Losing the oil does not create a safe alternative mode; the drive simply cannot function correctly.",
+        "B": "Although the unit is enclosed, its oil can be lost through leaks and failures, with serious effects."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-268",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is the battery normally connected so it can both receive charge and supply the bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through a battery contactor to the battery bus, which is tied to the DC bus system"
+      },
+      {
+        "id": "B",
+        "text": "By a cable that ground crew plug in by hand before every single flight"
+      },
+      {
+        "id": "C",
+        "text": "Through the external power receptacle, using the GPU as an intermediary, at all times"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The battery connects via its contactor to the battery bus; in normal operation the DC system (TRUs or generators) holds the bus above battery voltage to charge it, and the battery feeds the bus when those sources are absent.",
+      "whyOthersAreWrong": {
+        "B": "The battery connection is an installed, switch-controlled system, not a hand-plugged cable each flight.",
+        "C": "The battery feeds the bus directly through its own contactor; the GPU is not part of the battery path."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-269",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What frequency would a frequency-wild generator produce if engine speed doubles from idle to cruise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its output frequency would stay locked at exactly 400 hertz at all times"
+      },
+      {
+        "id": "B",
+        "text": "Its output frequency would fall to half of the value it had at idle"
+      },
+      {
+        "id": "C",
+        "text": "Its output frequency would also rise in proportion to the speed increase"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "With no constant-speed drive, generator frequency is directly proportional to shaft speed, so doubling the speed doubles the frequency — the defining behaviour of a wild-frequency system.",
+      "whyOthersAreWrong": {
+        "A": "Staying at exactly 400 Hz is the behaviour of a constant-frequency (IDG/CSD) system, not a wild one.",
+        "B": "Frequency rises with speed in a directly driven generator; it does not fall."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-270",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.6",
+        "title": "Electrical Power (ATA 24)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which loads are typically supplied by a static inverter on battery power alone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The full galley system including ovens, chillers and water boilers"
+      },
+      {
+        "id": "B",
+        "text": "All cabin entertainment screens and every passenger reading light fitted, at all times"
+      },
+      {
+        "id": "C",
+        "text": "Standby attitude and essential AC instrument services needed to fly safely"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Appendix I, 11.6",
+        "note": "Syllabus point tested: electrical power generation, distribution and protection."
+      },
+      {
+        "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+        "area": "Aircraft systems — standard handbook substance",
+        "topic": "11.6 Electrical Power (ATA 24)",
+        "locator": "Relevant systems chapter",
+        "note": "Standard handbook description of this system or component."
+      }
+    ],
+    "explanation": {
+      "correct": "The standby inverter is small and battery-fed, so it supplies only the minimum AC essentials — typically standby instruments and a few critical services — for the limited battery endurance.",
+      "whyOthersAreWrong": {
+        "A": "Galley equipment is a heavy non-essential load and is never fed from the standby inverter.",
+        "B": "Entertainment and all reading lights are non-essential loads, far beyond standby inverter capacity."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

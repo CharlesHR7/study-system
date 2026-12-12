@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "EASA-M11-181",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pitot tube fitted to an aeroplane senses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "static pressure only, through small holes drilled around the sides of the tube"
+      },
+      {
+        "id": "B",
+        "text": "total (pitot) pressure, from the open end facing into the airflow"
+      },
+      {
+        "id": "C",
+        "text": "cabin pressure, through a connection to the pressurisation system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Pitot-static system components and the pressures they sense."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Pitot-static system operation",
+        "locator": "Chapter 10",
+        "note": "The pitot tube presents total pressure to the airspeed indicator."
+      }
+    ],
+    "explanation": {
+      "correct": "The pitot tube faces forward into the airflow and senses total pressure — static pressure plus the dynamic pressure due to motion.",
+      "whyOthersAreWrong": {
+        "A": "Side holes belong to combined pitot-static probes or static ports; the pitot opening itself senses total pressure.",
+        "C": "Cabin pressure plays no part in the pitot-static flight instrument system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-182",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static ports are designed to sense ambient pressure accurately by being:",
+    "options": [
+      {
+        "id": "A",
+        "text": "flush openings in the fuselage skin, located where the airflow is undisturbed"
+      },
+      {
+        "id": "B",
+        "text": "forward-facing tubes projecting well ahead of the aeroplane's nose structure"
+      },
+      {
+        "id": "C",
+        "text": "openings inside the engine intake, where the pressure is steady in all conditions"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Static ports in the pitot-static system."
+      }
+    ],
+    "explanation": {
+      "correct": "Static ports are flush with the skin in carefully chosen positions so they sense true ambient (static) pressure without dynamic effects from the airflow.",
+      "whyOthersAreWrong": {
+        "B": "A forward-facing tube senses total pressure — that describes a pitot tube, not a static port.",
+        "C": "Intake pressure varies strongly with engine power and is not ambient static pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-183",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The airspeed indicator operates by measuring the difference between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cabin pressure and the pressure sensed at the static port openings"
+      },
+      {
+        "id": "B",
+        "text": "the pressure in the left static system and the right static system"
+      },
+      {
+        "id": "C",
+        "text": "total (pitot) pressure and static pressure, which gives dynamic pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Operating principle of the airspeed indicator."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Airspeed indicator operation",
+        "locator": "Chapter 10",
+        "note": "The ASI capsule responds to pitot minus static, i.e. dynamic pressure."
+      }
+    ],
+    "explanation": {
+      "correct": "Dynamic pressure equals total pressure minus static pressure, and it is dynamic pressure that the ASI capsule measures to indicate airspeed.",
+      "whyOthersAreWrong": {
+        "A": "Cabin pressure is not connected to the airspeed indicator.",
+        "B": "Comparing the two static systems would show no speed-related difference at all."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-184",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the alternate static source inside an unpressurised cabin is selected, the altimeter and ASI will tend to read high because the cabin static pressure is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "slightly lower than the outside static pressure, due to airflow around the fuselage"
+      },
+      {
+        "id": "B",
+        "text": "slightly higher than the outside static pressure, due to heating of the cabin air supply"
+      },
+      {
+        "id": "C",
+        "text": "exactly equal to total pressure, because the cabin is vented to the pitot system lines"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Effect of using the alternate static source."
+      }
+    ],
+    "explanation": {
+      "correct": "Airflow around the fuselage lowers the pressure inside an unpressurised cabin slightly below ambient; instruments fed from it therefore sense a lower static pressure and over-read altitude and speed.",
+      "whyOthersAreWrong": {
+        "B": "The error arises from lower, not higher, cabin pressure; cabin heating does not set static pressure.",
+        "C": "The cabin is not vented to the pitot lines, and its pressure is nowhere near total pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-185",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Indicated airspeed (IAS) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the true speed of the aeroplane through the air, corrected for air density effects"
+      },
+      {
+        "id": "B",
+        "text": "the speed read directly from the ASI, uncorrected for instrument and position errors"
+      },
+      {
+        "id": "C",
+        "text": "the speed of the aeroplane over the ground, measured by the inertial reference system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Definition of indicated airspeed."
+      }
+    ],
+    "explanation": {
+      "correct": "IAS is simply what the indicator shows, before any correction for instrument error, position (pressure) error or air density.",
+      "whyOthersAreWrong": {
+        "A": "Speed corrected for density is true airspeed, not indicated airspeed.",
+        "C": "Speed over the ground is groundspeed, a different quantity affected by wind."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-186",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Calibrated airspeed (CAS) is IAS corrected for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "wind speed and wind direction relative to the aeroplane's planned track"
+      },
+      {
+        "id": "B",
+        "text": "air temperature only, using the outside air temperature gauge reading in flight"
+      },
+      {
+        "id": "C",
+        "text": "instrument error and position (pressure) error in the pitot-static system"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Definition of calibrated airspeed."
+      }
+    ],
+    "explanation": {
+      "correct": "CAS is obtained from IAS by applying the corrections for the instrument's own error and for position error caused by the static port sensing a slightly wrong pressure.",
+      "whyOthersAreWrong": {
+        "A": "Wind correction leads toward groundspeed/track calculations, not calibrated airspeed.",
+        "B": "Temperature (density) correction is applied later, when converting CAS to TAS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-187",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "True airspeed (TAS) is best described as CAS corrected for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "altitude and temperature, that is, for the actual density of the air"
+      },
+      {
+        "id": "B",
+        "text": "the aeroplane's rate of climb and its angle of bank in a turn"
+      },
+      {
+        "id": "C",
+        "text": "magnetic variation and the deviation of the compass system fitted"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Definition of true airspeed."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Airspeed types and corrections",
+        "locator": "Chapter 10",
+        "note": "TAS is CAS corrected for density, which depends on altitude and temperature."
+      }
+    ],
+    "explanation": {
+      "correct": "At altitude the air is less dense, so the aeroplane travels faster than the dynamic pressure alone suggests; correcting CAS for density (altitude and temperature) gives TAS.",
+      "whyOthersAreWrong": {
+        "B": "Climb rate and bank angle do not enter the IAS–CAS–TAS correction chain.",
+        "C": "Variation and deviation are compass corrections applied to headings, not to airspeed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-188",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Mach number is the ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "indicated airspeed to the aeroplane's maximum operating speed limit"
+      },
+      {
+        "id": "B",
+        "text": "true airspeed to the local speed of sound at that altitude and temperature"
+      },
+      {
+        "id": "C",
+        "text": "groundspeed to true airspeed, expressed as a decimal fraction of unity"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Definition of Mach number."
+      }
+    ],
+    "explanation": {
+      "correct": "Mach number = TAS ÷ local speed of sound; the speed of sound varies with air temperature, so Mach depends on TAS and temperature.",
+      "whyOthersAreWrong": {
+        "A": "A ratio to a speed limit is not Mach number; limits are expressed as VMO/MMO themselves.",
+        "C": "Groundspeed/TAS depends on wind and has nothing to do with compressibility or Mach."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-189",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a conventional altimeter, the indication is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a gyroscope that precesses at a rate proportional to the altitude flown by the aeroplane"
+      },
+      {
+        "id": "B",
+        "text": "a barometric capsule stack connected to the pitot pressure line only"
+      },
+      {
+        "id": "C",
+        "text": "sealed aneroid capsules that expand and contract as static pressure changes"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Operating principle of the pressure altimeter."
+      }
+    ],
+    "explanation": {
+      "correct": "Static pressure surrounds evacuated aneroid capsules inside the altimeter case; as the aeroplane climbs the pressure falls, the capsules expand, and the linkage drives the pointers.",
+      "whyOthersAreWrong": {
+        "A": "Altimeters are pressure instruments and contain no gyroscope.",
+        "B": "The altimeter is fed with static pressure, not pitot pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-190",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With QNH set on the altimeter subscale, on the ground at an airfield the altimeter indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the airfield elevation above mean sea level"
+      },
+      {
+        "id": "B",
+        "text": "zero, because QNH always reduces the reading to field level"
+      },
+      {
+        "id": "C",
+        "text": "the height of the aeroplane above the airfield's threshold only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Altimeter subscale setting QNH."
+      }
+    ],
+    "explanation": {
+      "correct": "QNH is the pressure that makes the altimeter read altitude above mean sea level, so on the ground it reads the airfield elevation.",
+      "whyOthersAreWrong": {
+        "B": "Reading zero on the ground is the effect of setting QFE, not QNH.",
+        "C": "QNH gives altitude above sea level generally, not height above a specific threshold."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-191",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With QFE set on the altimeter subscale, on the ground at the airfield the altimeter indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the airfield elevation above mean sea level in feet"
+      },
+      {
+        "id": "B",
+        "text": "zero, and in flight it shows height above that airfield"
+      },
+      {
+        "id": "C",
+        "text": "the standard pressure altitude of the aeroplane's cruising level"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Altimeter subscale setting QFE."
+      }
+    ],
+    "explanation": {
+      "correct": "QFE is the actual pressure at the airfield; setting it makes the altimeter read height above the field, hence zero when on the ground there.",
+      "whyOthersAreWrong": {
+        "A": "Reading airfield elevation on the ground is the result of setting QNH.",
+        "C": "Pressure altitude results from setting the standard value 1013.25 hPa, not QFE."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-192",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Above the transition altitude, altimeters are set to 1013.25 hPa so that they indicate:",
+    "options": [
+      {
+        "id": "A",
+        "text": "height above the departure airfield for the remainder of the whole flight sector"
+      },
+      {
+        "id": "B",
+        "text": "altitude above mean sea level corrected for the local sea level pressure"
+      },
+      {
+        "id": "C",
+        "text": "flight levels, giving all aeroplanes a common pressure reference for separation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Standard altimeter setting and flight levels."
+      }
+    ],
+    "explanation": {
+      "correct": "With the standard setting, every altimeter references the same datum, so indicated levels (flight levels) guarantee consistent vertical separation between aeroplanes.",
+      "whyOthersAreWrong": {
+        "A": "Height above the departure field (QFE) is not used for en-route cruise separation.",
+        "B": "That describes QNH operation, used below the transition altitude."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-193",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Standby flight instruments are fitted in a glass cockpit so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "attitude, airspeed and altitude remain available, on independent power, if the main displays fail"
+      },
+      {
+        "id": "B",
+        "text": "the crew can compare two identical electronic displays driven by the same power source and computer"
+      },
+      {
+        "id": "C",
+        "text": "passengers can follow the flight progress on instruments repeated in the passenger cabin display system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Standby instruments and their independent operation."
+      }
+    ],
+    "explanation": {
+      "correct": "A standby attitude indicator and standby airspeed/altimeter (often combined in one standby instrument) use independent sensing and an emergency power source, so essential flight data survives a failure of the main EFIS displays.",
+      "whyOthersAreWrong": {
+        "B": "Standby instruments are deliberately independent of the main display system and its power source; identical dependent displays would fail with it.",
+        "C": "Standby instruments are flight deck safety equipment, not passenger information displays."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-194",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A vertical speed indicator (VSI) indicates rate of climb or descent by comparing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pitot pressure with static pressure across a capsule fitted with a jet pump"
+      },
+      {
+        "id": "B",
+        "text": "capsule pressure, fed directly from static, with case pressure fed through a calibrated leak"
+      },
+      {
+        "id": "C",
+        "text": "cabin pressure with outside pressure across the outflow valve position sensor assembly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Operating principle of the vertical speed indicator."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Vertical speed indicator operation",
+        "locator": "Chapter 10",
+        "note": "The VSI capsule senses static pressure directly while the case pressure lags through a calibrated leak."
+      }
+    ],
+    "explanation": {
+      "correct": "The capsule receives static pressure immediately while the case pressure changes slowly through the calibrated leak; the resulting differential is proportional to the rate of change of altitude.",
+      "whyOthersAreWrong": {
+        "A": "The VSI uses static pressure only; pitot pressure is not connected to it.",
+        "C": "Cabin/outflow sensing belongs to pressurisation, not to the VSI."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-195",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An instantaneous VSI (IVSI) reduces the lag of a conventional VSI by using:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an electrical tachogenerator driven from the aeroplane's landing gear struts and steering sensor assembly"
+      },
+      {
+        "id": "B",
+        "text": "a radio altimeter signal that directly measures the height change with time"
+      },
+      {
+        "id": "C",
+        "text": "accelerometer-operated pumps that change capsule/case pressure as soon as a climb or descent begins"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Instantaneous vertical speed indicator principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Inertia/accelerometer pumps in the IVSI react the moment vertical acceleration occurs, pumping air into or out of the capsule so the needle moves almost immediately instead of waiting for the calibrated leak.",
+      "whyOthersAreWrong": {
+        "A": "Gear strut signals have no connection with vertical speed sensing.",
+        "B": "The IVSI remains a barometric instrument; it does not use radio altimeter data."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-196",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The attitude indicator (artificial horizon) presents pitch and roll information using a gyroscope whose useful property is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rigidity in space, keeping its spin axis fixed relative to the earth reference"
+      },
+      {
+        "id": "B",
+        "text": "precession, causing its spin axis to follow the nose of the aeroplane in turns"
+      },
+      {
+        "id": "C",
+        "text": "magnetic attraction, aligning its spin axis with the earth's magnetic field lines"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Gyroscopic attitude indicator and rigidity."
+      }
+    ],
+    "explanation": {
+      "correct": "The attitude gyro is mounted with its axis vertical and, by rigidity in space (with an erection system keeping it vertical), provides the stable reference against which pitch and roll are displayed.",
+      "whyOthersAreWrong": {
+        "B": "Precession is an error/limiting effect in gyros, not the property the attitude display relies on.",
+        "C": "Gyroscopes are not aligned by magnetism; magnetic alignment is a compass property."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-197",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A heading indicator (directional gyro) must be periodically realigned with the compass in flight because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "its gyro is affected by the aeroplane's pitot-static pressure changes in a climb"
+      },
+      {
+        "id": "B",
+        "text": "apparent and real precession (drift) slowly move its indication away from the true heading"
+      },
+      {
+        "id": "C",
+        "text": "its indication is disturbed by every change of engine power made by the pilot in flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Heading indicator drift and realignment."
+      }
+    ],
+    "explanation": {
+      "correct": "A free directional gyro has no north-seeking property, and precession — including apparent precession due to earth rotation — makes it drift, so the pilot resets it against the magnetic compass in steady flight.",
+      "whyOthersAreWrong": {
+        "A": "The heading gyro is not connected to the pitot-static system.",
+        "C": "Engine power changes do not systematically disturb a gyro heading indication."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-198",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a turn coordinator, the inclinometer (slip ball) shows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rate at which the aeroplane is turning about its vertical axis in degrees per second in a turn"
+      },
+      {
+        "id": "B",
+        "text": "the angle of bank selected by the pilot for a standard rate turn manoeuvre"
+      },
+      {
+        "id": "C",
+        "text": "whether the turn is balanced, by the ball's displacement under gravity and centrifugal effects"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Turn coordinator and inclinometer functions."
+      }
+    ],
+    "explanation": {
+      "correct": "The ball sits in a curved, fluid-damped tube and stays centred only when the turn is coordinated; displacement to one side shows slip or skid, while the gyro element of the instrument shows turn rate/roll.",
+      "whyOthersAreWrong": {
+        "A": "Rate of turn is shown by the gyro-driven needle/miniature aeroplane, not by the ball.",
+        "B": "The ball gives no bank angle information; bank is read from the attitude indicator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-199",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Gyroscopic precession means that when a force is applied to a spinning gyro, the resulting movement occurs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at a point 90 degrees from the point of application, in the direction of rotation"
+      },
+      {
+        "id": "B",
+        "text": "at the exact point where the force is applied, and in the same direction as the force"
+      },
+      {
+        "id": "C",
+        "text": "only after the gyro rotor has slowed to half of its normal operating rotational speed"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Definition of gyroscopic precession."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Gyroscopic principles: rigidity and precession",
+        "locator": "Chapter 10",
+        "note": "An applied force on a gyro acts 90 degrees ahead in the direction of rotation."
+      }
+    ],
+    "explanation": {
+      "correct": "Precession displaces the effect of an applied force by 90° in the direction of rotor rotation — the behaviour used (and corrected for) in gyroscopic flight instruments.",
+      "whyOthersAreWrong": {
+        "B": "That would be ordinary rigid-body behaviour; a spinning gyro responds 90° away from the applied force.",
+        "C": "Precession occurs at normal rotor speed whenever a deflecting force is applied; it is not a low-speed effect."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-200",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A direct reading magnetic compass is subject to errors during acceleration and turning mainly because of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "precession of the compass card gyro whenever the aeroplane changes its heading"
+      },
+      {
+        "id": "B",
+        "text": "magnetic dip, which tilts the compass magnet system away from the horizontal plane"
+      },
+      {
+        "id": "C",
+        "text": "static pressure changes acting on the sealed compass capsule during the manoeuvre"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Direct reading compass errors."
+      }
+    ],
+    "explanation": {
+      "correct": "Except near the magnetic equator, the earth's field dips toward the earth; the compass magnet tilts with it, so accelerations and turns swing the card and produce the well-known acceleration and turning errors.",
+      "whyOthersAreWrong": {
+        "A": "A direct reading compass has no gyroscope; its errors are magnetic, not gyroscopic.",
+        "C": "The compass is a sealed liquid-filled unit unaffected by static pressure changes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-201",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a remote reading compass system, the flux valve (flux detector) is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "generate the electrical power needed to drive the gyro of the heading indicator system in flight"
+      },
+      {
+        "id": "B",
+        "text": "measure the strength of the aeroplane's own magnetic field for compass swinging"
+      },
+      {
+        "id": "C",
+        "text": "sense the direction of the earth's magnetic field and supply heading data to the indicator"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Flux valve in remote reading compass systems."
+      }
+    ],
+    "explanation": {
+      "correct": "The flux valve, mounted away from magnetic disturbances (often in a wingtip), detects the horizontal component of the earth's field and provides the magnetic heading reference that slaving uses to keep the gyro heading indicator aligned.",
+      "whyOthersAreWrong": {
+        "A": "The flux valve is a sensor producing signals, not a power generator for the gyro.",
+        "B": "Compass swinging uses ground equipment/procedures; the flux valve's in-flight role is heading sensing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-202",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a turbine engine, the EGT indication is important because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "shows a limiting temperature for the turbine section, used to protect it from overheating"
+      },
+      {
+        "id": "B",
+        "text": "shows the temperature of the oil leaving the engine's main bearing compartments in flight"
+      },
+      {
+        "id": "C",
+        "text": "shows the temperature of the air entering the compressor for anti-icing control purposes only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Engine gas temperature as an engine instrument."
+      }
+    ],
+    "explanation": {
+      "correct": "Exhaust gas temperature, measured by thermocouples at the turbine outlet, is a primary limit on turbine engines — especially at start and take-off — and a key health-monitoring parameter.",
+      "whyOthersAreWrong": {
+        "B": "Oil temperature is a separate instrument with its own sensor in the oil system.",
+        "C": "Compressor inlet temperature is used in engine control computations, but EGT is measured at the turbine exhaust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-203",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a turboprop aeroplane, the torquemeter indication represents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the twisting force applied to the airframe by the slipstream of the propeller"
+      },
+      {
+        "id": "B",
+        "text": "the shaft power being delivered to the propeller, sensed from the reaction torque in the reduction gearbox"
+      },
+      {
+        "id": "C",
+        "text": "the rotational speed of the propeller expressed as a percentage of its maximum governed operating speed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Torque as the primary power indication on turboprops."
+      }
+    ],
+    "explanation": {
+      "correct": "The torquemeter measures the torque reaction in the propeller reduction gearbox (commonly via oil pressure acting against the twisting of a shaft or gear mounting), giving the crew the engine's power output indication.",
+      "whyOthersAreWrong": {
+        "A": "The instrument measures shaft/gearbox torque inside the engine, not aerodynamic forces on the airframe.",
+        "C": "Propeller speed as a percentage is the RPM (Np) indication, a separate instrument."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-204",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fuel flow meter in an aeroplane fuel system indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the total quantity of fuel remaining in all of the aeroplane's tanks combined"
+      },
+      {
+        "id": "B",
+        "text": "the pressure of the fuel delivered by the engine-driven fuel pump to the engine in flight"
+      },
+      {
+        "id": "C",
+        "text": "the rate at which fuel is being delivered to an engine, for example in kg per hour"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Fuel flow as an engine instrument."
+      }
+    ],
+    "explanation": {
+      "correct": "A flow meter (typically a turbine/transmitter in the fuel line to the engine) measures the rate of fuel consumption, displayed as mass or volume per hour, and often totalised as fuel used.",
+      "whyOthersAreWrong": {
+        "A": "Fuel remaining is shown by the quantity indicating system, using tank probes/sensors.",
+        "B": "Fuel pressure is a separate indication with its own pressure transmitter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-205",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical master warning/caution system, a red warning and an amber caution differ in that a red warning indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a condition requiring immediate crew action, while a caution requires awareness and less urgent action"
+      },
+      {
+        "id": "B",
+        "text": "a fault in the electrical generating system only, while cautions cover all of the remaining aeroplane systems"
+      },
+      {
+        "id": "C",
+        "text": "a condition that has already been corrected automatically, recorded only for later maintenance investigation work"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Alerting philosophy: warnings versus cautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Alerting is prioritised by urgency: red warnings (with aural alerts and master warning lights) demand immediate action; amber cautions indicate abnormal conditions the crew must be aware of and deal with in due course.",
+      "whyOthersAreWrong": {
+        "B": "Warnings and cautions exist across all systems; colour denotes urgency, not the system involved.",
+        "C": "A red warning denotes an active serious condition, not a self-corrected historical event."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-206",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.5.1",
+        "title": "Instrument Systems (ATA 31)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a glass cockpit, the primary flight display (PFD) and the engine indicating/crew alerting system (EICAS or ECAM) are distinguished by the fact that the PFD presents flight parameters while EICAS/ECAM presents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only navigation chart and terrain mapping data for the en-route phase of flight operations"
+      },
+      {
+        "id": "B",
+        "text": "engine parameters and system indications together with warning, caution and advisory messages"
+      },
+      {
+        "id": "C",
+        "text": "only the standby attitude, airspeed and altitude data used after a total electrical power failure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.5.1 Instrument Systems (ATA 31)",
+        "locator": "Appendix I, 11.5.1",
+        "note": "Glass cockpit displays: PFD versus EICAS/ECAM."
+      },
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe Handbook, instrument systems",
+        "topic": "Electronic flight instrument and engine indicating systems",
+        "locator": "Chapter 10",
+        "note": "EFIS presents flight data; EICAS/ECAM centralises engine and systems alerting."
+      }
+    ],
+    "explanation": {
+      "correct": "EFIS divides the display task: the PFD shows attitude, speed, altitude and heading, the ND shows navigation, and EICAS/ECAM concentrates engine indications and crew alerting/system pages.",
+      "whyOthersAreWrong": {
+        "A": "Charts and terrain are navigation display/MFD functions, not the role of EICAS/ECAM.",
+        "C": "Standby data comes from dedicated standby instruments with independent power, not from EICAS/ECAM."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
