@@ -125,6 +125,13 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
       // ANAC One (30/nov/2026): idem — mesma régua de vigência.
       const eff = effectiveEntitlement(r);
       licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
+    } else if (key.startsWith('easa-')) {
+      // EASA One (12/dez/2026, achado P2 da auditoria independente do
+      // Agente 05): as linhas easa-* caíam no else final e devolviam o
+      // plan cru, SEM verificar expiresAt — um passe EASA vencido
+      // ficaria premium para sempre. Mesma régua faa-/anac-.
+      const eff = effectiveEntitlement(r);
+      licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
     } else {
       licenseEntitlements[key] = { plan: r.plan, logbook: !!r.logbook };
     }

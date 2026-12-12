@@ -245,3 +245,70 @@ export function flagAllowsOpen(flag: Flag, isAdmin: boolean): boolean {
   if (flag.status === 'coming_soon') return isAdmin;
   return false;
 }
+
+/**
+ * Derivação path→(licença, módulo) para ficheiros de questões em data/
+ * (12/dez/2026, achado P1 da auditoria independente do Agente 05):
+ * /api/question-by-id só verificava o entitlement e servia questões —
+ * respostas incluídas — de módulos coming_soon a qualquer conta
+ * registada. Esta derivação permite à rota aplicar a MESMA regra das
+ * rotas /api/study/* (getEffectiveFlag + flagAllowsOpen).
+ *
+ * Regras de segurança da derivação:
+ * - a licença vem do 1.º segmento (bregs = pasta física da licença
+ *   balloons, como em questionScope.ts);
+ * - o módulo vem do 2.º segmento SÓ quando ele é uma pasta (path com
+ *   ≥3 segmentos), normalizado (minúsculas, '_'→'-') e é uma chave REAL
+ *   de moduleFlags[licença] — validado contra a matriz acima, nunca
+ *   confiado cegamente;
+ * - famílias com ficheiros soltos na raiz da licença (faa-*, anac-*,
+ *   regs, bregs) não derivam módulo: devolve-se só a licença e a rota
+ *   aplica a flag da licença;
+ * - aliases de pasta confirmados em study/decks.server.ts (a pasta
+ *   física nem sempre é o id do módulo): standardpractices →
+ *   standard-practices, e-rating → rating-avionics (licença e),
+ *   s-rating → rating-structures (licença s);
+ * - fam/* e famílias desconhecidas devolvem null (escopo FAM intocado).
+ */
+const FLAG_PATH_LICENCES: Record<string, LicenseId> = {
+  m: 'm',
+  e: 'e',
+  s: 's',
+  regs: 'regs',
+  bregs: 'balloons',
+  'faa-general': 'faa-general',
+  'faa-airframe': 'faa-airframe',
+  'faa-powerplant': 'faa-powerplant',
+  'anac-basico': 'anac-basico',
+  'anac-cel': 'anac-cel',
+  'anac-gmp': 'anac-gmp',
+  'anac-avi': 'anac-avi',
+  'easa-a': 'easa-a',
+  'easa-b1': 'easa-b1',
+  'easa-b2': 'easa-b2',
+  'easa-b3': 'easa-b3',
+};
+
+const FLAG_FOLDER_ALIASES: Record<string, string> = {
+  standardpractices: 'standard-practices',
+  'e-rating': 'rating-avionics',
+  's-rating': 'rating-structures',
+};
+
+export function flagScopeForRel(
+  rel: string,
+): { license: LicenseId; module?: string } | null {
+  const parts = rel.split('/');
+  const license = FLAG_PATH_LICENCES[parts[0] ?? ''];
+  if (!license) return null;
+  let module: string | undefined;
+  if (parts.length >= 3) {
+    const normalized = (parts[1] ?? '').trim().toLowerCase().replace(/_/g, '-');
+    const candidate = FLAG_FOLDER_ALIASES[normalized] ?? normalized;
+    const licModules = moduleFlags[license] as Record<string, Flag>;
+    if (candidate && Object.prototype.hasOwnProperty.call(licModules, candidate)) {
+      module = candidate;
+    }
+  }
+  return module ? { license, module } : { license };
+}

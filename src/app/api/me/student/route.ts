@@ -147,6 +147,21 @@ export async function GET() {
         logbook: eff.logbook,
         ...meta,
       };
+    } else if (key.startsWith('easa-')) {
+      // EASA One (12/dez/2026, achado P2 da auditoria independente do
+      // Agente 05): as linhas easa-* caíam no else final e devolviam o
+      // plan cru, SEM verificar expiresAt — um passe EASA vencido
+      // ficaria premium para sempre. Mesma régua faa-/anac-.
+      const eff = effectiveEntitlement(r);
+      const exp = experienceForPlan(eff.plan);
+      licenseEntitlements[key] = {
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: eff.logbook,
+        ...meta,
+      };
     } else {
       licenseEntitlements[key] = {
         plan: r.plan,
