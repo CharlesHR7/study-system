@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M11-589",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The basic concept of Integrated Modular Avionics (IMA) is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "each aircraft function keeps its own dedicated computer and wiring loom"
+      },
+      {
+        "id": "B",
+        "text": "many avionics functions share common computing and input/output resources"
+      },
+      {
+        "id": "C",
+        "text": "all avionics functions are moved into a single display unit in the cockpit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: the IMA concept of shared computing resources."
+      }
+    ],
+    "explanation": {
+      "correct": "IMA hosts multiple functions on shared processing modules instead of one dedicated box per function.",
+      "whyOthersAreWrong": {
+        "A": "Dedicated boxes per function describe the older federated architecture.",
+        "C": "Functions are hosted on shared modules, not inside a display unit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-590",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a federated avionics architecture, IMA generally offers:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reduced weight, volume and power use through shared hardware resources"
+      },
+      {
+        "id": "B",
+        "text": "simpler certification because functions no longer need any segregation"
+      },
+      {
+        "id": "C",
+        "text": "complete independence from software, since all logic is hard-wired in"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: advantages of IMA over federated avionics."
+      }
+    ],
+    "explanation": {
+      "correct": "Sharing cabinets, processors and power supplies cuts the number of boxes, saving weight, space and power.",
+      "whyOthersAreWrong": {
+        "B": "Segregation between functions is still required and is enforced by partitioning.",
+        "C": "IMA depends heavily on controlled, loadable software."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-591",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "ARINC 653 partitioning in an IMA system ensures that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "every hosted function is allowed to use the whole memory at any time"
+      },
+      {
+        "id": "B",
+        "text": "the crew can reprogram the partitions freely during a normal flight"
+      },
+      {
+        "id": "C",
+        "text": "functions are separated in time and memory space so faults stay contained"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: ARINC 653 time and space partitioning."
+      }
+    ],
+    "explanation": {
+      "correct": "Partitioning gives each application protected time windows and memory, so one fault cannot corrupt another function.",
+      "whyOthersAreWrong": {
+        "A": "Unrestricted shared memory would defeat the purpose of partitioning.",
+        "B": "Partitions are defined by controlled configuration data, not by the crew."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-592",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In IMA terminology, a Line Replaceable Module (LRM) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a software file that can only be loaded at the manufacturer's factory site"
+      },
+      {
+        "id": "B",
+        "text": "a module within a cabinet that can be removed and replaced on the line"
+      },
+      {
+        "id": "C",
+        "text": "a complete cabinet that must be returned to the shop for any module fault"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: line replaceable modules in IMA cabinets."
+      }
+    ],
+    "explanation": {
+      "correct": "LRMs slide into the IMA cabinet and can be exchanged at line maintenance without removing the whole cabinet.",
+      "whyOthersAreWrong": {
+        "A": "An LRM is a hardware module, not a software file.",
+        "C": "The point of the LRM concept is line replacement of the faulty module only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-593",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Software in an IMA system is controlled because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "each loadable software part has an identified part number and configuration status"
+      },
+      {
+        "id": "B",
+        "text": "any version may be loaded provided the file size matches the old software exactly"
+      },
+      {
+        "id": "C",
+        "text": "software changes are not recorded once the aircraft has entered revenue service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: IMA software configuration control and loading."
+      }
+    ],
+    "explanation": {
+      "correct": "Loadable software parts are configuration items; only approved, identified versions may be installed.",
+      "whyOthersAreWrong": {
+        "B": "File size is not a valid check; part number and approval status are what matter.",
+        "C": "Software configuration must be recorded throughout the aircraft's life."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-594",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(a)",
+        "title": "Integrated Modular Avionics (ATA 42) — Overall System Description and Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A key benefit of shared IMA resources for fault tolerance is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failed module stops all hosted functions until the aircraft lands safely"
+      },
+      {
+        "id": "B",
+        "text": "processing capacity can never be reassigned once it has been configured"
+      },
+      {
+        "id": "C",
+        "text": "functions can be re-hosted on spare capacity if a computing module fails"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(a) Integrated Modular Avionics (ATA 42) — Overall System Description and Theory",
+        "locator": "Appendix I, 11.19(a)",
+        "note": "Syllabus point: IMA redundancy and reconfiguration."
+      }
+    ],
+    "explanation": {
+      "correct": "Common resources allow critical functions to be moved or duplicated, improving availability after a failure.",
+      "whyOthersAreWrong": {
+        "A": "The architecture is designed so one module failure does not stop everything.",
+        "B": "Reconfiguration of resources is a designed feature of IMA systems."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-595",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical IMA layout, the core processing modules are responsible for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "running the hosted application software for several aircraft functions"
+      },
+      {
+        "id": "B",
+        "text": "converting all sensor signals into hydraulic power for the actuators"
+      },
+      {
+        "id": "C",
+        "text": "displaying the primary flight information directly on the cockpit screens"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: function of core processing modules."
+      }
+    ],
+    "explanation": {
+      "correct": "Core processing modules provide the computing power on which the hosted applications run.",
+      "whyOthersAreWrong": {
+        "B": "Processing modules handle data, not hydraulic power conversion.",
+        "C": "Displays are separate units; core modules host the applications."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-596",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Input/output (I/O) modules in an IMA cabinet typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "store the aircraft's fuel in small tanks distributed around the avionics bay"
+      },
+      {
+        "id": "B",
+        "text": "generate the electrical power that is used by all the other cabinet modules"
+      },
+      {
+        "id": "C",
+        "text": "interface the processing modules with aircraft sensors, buses and actuators"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: function of IMA input/output modules."
+      }
+    ],
+    "explanation": {
+      "correct": "I/O modules handle the signals between the shared processors and the aircraft's systems and data buses.",
+      "whyOthersAreWrong": {
+        "A": "I/O modules carry data signals, not fuel.",
+        "B": "Power supply modules provide power; that is not the I/O function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-597",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Remote data concentrators are used in IMA installations to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "replace the flight data recorder as the legal record of the flight parameters"
+      },
+      {
+        "id": "B",
+        "text": "collect signals from sensors near the systems and pass them on digitally"
+      },
+      {
+        "id": "C",
+        "text": "concentrate the cabin air data so the packs can work with less bleed air"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: role of remote data concentrators."
+      }
+    ],
+    "explanation": {
+      "correct": "Concentrators digitise local analogue/discrete signals and send them over the network, reducing wiring runs.",
+      "whyOthersAreWrong": {
+        "A": "The flight data recorder remains a separate, dedicated unit.",
+        "C": "Data concentrators handle signals, not air conditioning air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-598",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "ARINC 664 (AFDX) networks used with IMA differ from basic Ethernet in that they:",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide deterministic, controlled data delivery using virtual links"
+      },
+      {
+        "id": "B",
+        "text": "allow any unit to transmit at any time with no bandwidth management"
+      },
+      {
+        "id": "C",
+        "text": "carry analogue signals instead of digital data between the modules"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: ARINC 664 / AFDX deterministic networking."
+      }
+    ],
+    "explanation": {
+      "correct": "AFDX uses switched Ethernet with defined virtual links and bandwidth control, giving predictable timing.",
+      "whyOthersAreWrong": {
+        "B": "Uncontrolled transmission would make delivery times unpredictable.",
+        "C": "AFDX is a digital network, like the Ethernet it is based on."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-599",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ARINC 429 data bus is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "many transmitters sharing one bus with no priority rules between them"
+      },
+      {
+        "id": "B",
+        "text": "data flowing equally in both directions on the same pair of wires"
+      },
+      {
+        "id": "C",
+        "text": "one transmitter sending data to up to several receivers, one way only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: ARINC 429 bus characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC 429 is a unidirectional bus: a single source broadcasts labelled data words to multiple sinks.",
+      "whyOthersAreWrong": {
+        "A": "ARINC 429 permits only one transmitter on each bus.",
+        "B": "Each ARINC 429 bus carries data in one direction only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-600",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.19(b)",
+        "title": "Integrated Modular Avionics (ATA 42) — Typical System Layouts"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "IMA cabinets are normally installed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "inside the wing fuel tanks, cooled by the fuel surrounding the modules"
+      },
+      {
+        "id": "B",
+        "text": "in the avionics (electrical and electronic) bay of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "behind the passenger cabin ceiling panels, spread along the fuselage"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.19(b) Integrated Modular Avionics (ATA 42) — Typical System Layouts",
+        "locator": "Appendix I, 11.19(b)",
+        "note": "Syllabus point: typical IMA cabinet location and layout."
+      }
+    ],
+    "explanation": {
+      "correct": "The cabinets sit in the avionics bay with the other electronic equipment, with cooling and power provided there.",
+      "whyOthersAreWrong": {
+        "A": "Avionics are never installed inside fuel tanks.",
+        "C": "Cabin ceiling space houses cabin systems, not the IMA cabinets."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-601",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A cabin management system typically allows the cabin crew to control:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cabin lighting, passenger address and in-flight entertainment functions"
+      },
+      {
+        "id": "B",
+        "text": "the aircraft's flight controls whenever the flight crew leaves the deck"
+      },
+      {
+        "id": "C",
+        "text": "fuel transfer between the wing tanks during long-haul cruise flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: functions of the cabin management system."
+      }
+    ],
+    "explanation": {
+      "correct": "The cabin management system centralises control of lighting, PA, entertainment and attendant call functions.",
+      "whyOthersAreWrong": {
+        "B": "Cabin systems never control the flight controls.",
+        "C": "Fuel management is a flight deck function, not a cabin system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-602",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The in-flight entertainment (IFE) system provides passengers with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "oxygen and smoke protection in the event of a cabin decompression"
+      },
+      {
+        "id": "B",
+        "text": "direct control of the reading lights and the attendant call buttons"
+      },
+      {
+        "id": "C",
+        "text": "audio and video entertainment, and on many types connectivity services"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: purpose of the in-flight entertainment system."
+      }
+    ],
+    "explanation": {
+      "correct": "IFE delivers movies, music and increasingly passenger connectivity through seat or wireless distribution.",
+      "whyOthersAreWrong": {
+        "A": "Oxygen and smoke protection are separate safety systems.",
+        "B": "Reading lights and call buttons belong to the passenger service system, not IFE content."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-603",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cabin lighting control through the attendant panel or cabin system lets the crew:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dim the runway lights at the destination airport before the landing"
+      },
+      {
+        "id": "B",
+        "text": "select lighting scenarios such as boarding, meal service and night modes"
+      },
+      {
+        "id": "C",
+        "text": "switch off the emergency exit signs whenever the cabin is fully boarded"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: cabin lighting control functions."
+      }
+    ],
+    "explanation": {
+      "correct": "Pre-set lighting scenarios support the different phases of the flight and passenger comfort.",
+      "whyOthersAreWrong": {
+        "A": "Airport lighting is controlled by the airport, not from the cabin panel.",
+        "C": "Exit signs are safety items and are not switched off by lighting scenarios."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-604",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Passenger communication systems in the cabin include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the passenger address system and the cabin interphone between crew stations"
+      },
+      {
+        "id": "B",
+        "text": "the VHF radios used by the pilots for air traffic control communications"
+      },
+      {
+        "id": "C",
+        "text": "the transponder replies that identify the aircraft to ground radar stations"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: cabin passenger communication systems."
+      }
+    ],
+    "explanation": {
+      "correct": "PA announcements and the cabin interphone are the crew-to-passenger and crew-to-crew cabin communication means.",
+      "whyOthersAreWrong": {
+        "B": "VHF radios are flight deck communication systems, not cabin systems.",
+        "C": "The transponder is a surveillance system, not a cabin communication system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-605",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cabin monitoring systems, where fitted, help the crew by providing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "continuous measurement of the tyre pressures on all the landing gears"
+      },
+      {
+        "id": "B",
+        "text": "automatic control of the cargo hold temperatures during the whole flight"
+      },
+      {
+        "id": "C",
+        "text": "camera views of areas such as the cockpit door and the cabin aisles"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: cabin monitoring (surveillance) systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Cabin surveillance cameras let the crew monitor the door area and cabin without leaving their stations.",
+      "whyOthersAreWrong": {
+        "A": "Tyre pressure monitoring is a landing gear system, not cabin monitoring.",
+        "B": "Cargo temperature control belongs to the cargo/air conditioning systems."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-606",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.20",
+        "title": "Cabin Systems (ATA 44)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A cabin wireless network for passenger devices must be arranged so that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "shares the same unrestricted network as the flight control computers"
+      },
+      {
+        "id": "B",
+        "text": "is segregated from the aircraft control and airline operational domains"
+      },
+      {
+        "id": "C",
+        "text": "can be used by passengers to update the navigation database in flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.20 Cabin Systems (ATA 44)",
+        "locator": "Appendix I, 11.20",
+        "note": "Syllabus point: segregation of cabin networks from control domains."
+      }
+    ],
+    "explanation": {
+      "correct": "Network domains are separated so passenger connectivity can never interfere with aircraft control systems.",
+      "whyOthersAreWrong": {
+        "A": "Passenger networks are never connected directly to control domains.",
+        "C": "Navigation database loading is a controlled maintenance/operations task."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-607",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "ACARS is an information system used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "exchange operational messages and data between the aircraft and the ground"
+      },
+      {
+        "id": "B",
+        "text": "replace the voice radios for all air traffic control clearances in flight"
+      },
+      {
+        "id": "C",
+        "text": "record cockpit voice conversations for later accident investigation use"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: purpose of ACARS datalink."
+      }
+    ],
+    "explanation": {
+      "correct": "ACARS sends and receives text-based operational data such as times, weather and maintenance messages.",
+      "whyOthersAreWrong": {
+        "B": "ATC voice communication remains on the radio systems; ACARS is a data link for operations.",
+        "C": "Voice recording is the job of the cockpit voice recorder, not ACARS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-608",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An Electronic Flight Bag (EFB) is used by the flight crew to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "steer the aircraft automatically during the approach and landing phases"
+      },
+      {
+        "id": "B",
+        "text": "store the passengers' electronic tickets and boarding pass information"
+      },
+      {
+        "id": "C",
+        "text": "access charts, manuals and performance applications electronically"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: purpose of the electronic flight bag."
+      }
+    ],
+    "explanation": {
+      "correct": "The EFB replaces paper documentation with electronic charts, manuals and calculation applications.",
+      "whyOthersAreWrong": {
+        "A": "The EFB is an information tool; it does not fly the aircraft.",
+        "B": "Ticketing data is an airline ground system function, not an EFB function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-609",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aircraft information systems are divided into security domains in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allow passengers to access the maintenance data from their seat screens"
+      },
+      {
+        "id": "B",
+        "text": "protect safety-critical control functions from less trusted networks"
+      },
+      {
+        "id": "C",
+        "text": "make the in-flight entertainment content load faster for the passengers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: information system security domains."
+      }
+    ],
+    "explanation": {
+      "correct": "Domain separation (control, airline information, passenger) keeps untrusted traffic away from critical systems.",
+      "whyOthersAreWrong": {
+        "A": "Maintenance data is restricted, not offered to passengers.",
+        "C": "Domain separation is a security measure, not a speed improvement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-610",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The navigation database used by the flight management system is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "loaded under configuration control and updated on a regular cycle basis"
+      },
+      {
+        "id": "B",
+        "text": "edited freely by the crew during flight whenever a waypoint is missing"
+      },
+      {
+        "id": "C",
+        "text": "permanently fixed in the computer and never changed during the aircraft life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: navigation database loading and update cycle."
+      }
+    ],
+    "explanation": {
+      "correct": "Navigation data follows the AIRAC cycle and is loaded as a controlled database with an identified validity period.",
+      "whyOthersAreWrong": {
+        "B": "Crews cannot freely edit the stored navigation database.",
+        "C": "The database must be updated regularly as airspace data changes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-611",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft onboard server in the information system typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "provides the hydraulic pressure needed by the flight control actuators"
+      },
+      {
+        "id": "B",
+        "text": "replaces the need for any data loading equipment during line maintenance"
+      },
+      {
+        "id": "C",
+        "text": "hosts data, applications and network services for crew and cabin systems"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: role of onboard servers in information systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Servers store and distribute data and host applications such as EFB and cabin network services.",
+      "whyOthersAreWrong": {
+        "A": "Servers handle data, not hydraulic power.",
+        "B": "Controlled loading equipment and procedures are still required."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-612",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.21",
+        "title": "Information Systems (ATA 46)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before a software or database load is accepted, maintenance should verify:",
+    "options": [
+      {
+        "id": "A",
+        "text": "that the aircraft is painted in the colours of the current operator only"
+      },
+      {
+        "id": "B",
+        "text": "the part number and effectivity of the load against the aircraft configuration"
+      },
+      {
+        "id": "C",
+        "text": "that the load was received from any public internet site offering the file"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.21 Information Systems (ATA 46)",
+        "locator": "Appendix I, 11.21",
+        "note": "Syllabus point: verification of software/database loads."
+      }
+    ],
+    "explanation": {
+      "correct": "Only approved loads with the correct part number for that aircraft's configuration may be installed.",
+      "whyOthersAreWrong": {
+        "A": "Livery has no bearing on software or database loading.",
+        "C": "Loads must come from controlled, approved sources, never public sites."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

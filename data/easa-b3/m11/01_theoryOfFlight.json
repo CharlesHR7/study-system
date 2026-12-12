@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "EASA-M11-001",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the International Standard Atmosphere, the sea-level values used as the reference for aerodynamic calculations are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a pressure of 1013.25 hPa, a temperature of 0 °C and a density of 1.225 kg/m³"
+      },
+      {
+        "id": "B",
+        "text": "a pressure of 1013.25 hPa, a temperature of 15 °C and a density of 1.225 kg/m³"
+      },
+      {
+        "id": "C",
+        "text": "a pressure of 1000.00 hPa, a temperature of 15 °C and a density of 1.000 kg/m³"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "ISA sea-level reference values applied to aerodynamics."
+      }
+    ],
+    "explanation": {
+      "correct": "The ISA defines sea level as 1013.25 hPa, 15 °C and 1.225 kg/m³; performance and aerodynamic data are corrected to this datum.",
+      "whyOthersAreWrong": {
+        "A": "0 °C is not the ISA sea-level temperature; the standard value is 15 °C.",
+        "C": "1000 hPa and 1.000 kg/m³ are rounded figures, not the defined ISA values."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-002",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bernoulli's principle, applied to subsonic airflow in a stream tube, states that as the velocity of the flow increases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "static pressure decreases, so that total pressure remains constant in the flow"
+      },
+      {
+        "id": "B",
+        "text": "static pressure increases, so that total pressure remains constant"
+      },
+      {
+        "id": "C",
+        "text": "total pressure increases in direct proportion to the square of velocity"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Bernoulli and subsonic airflow."
+      }
+    ],
+    "explanation": {
+      "correct": "For incompressible subsonic flow, an increase in velocity is accompanied by a fall in static pressure, keeping total (static plus dynamic) pressure constant, losses aside.",
+      "whyOthersAreWrong": {
+        "B": "Static pressure falls, not rises, when velocity increases in a venturi-type flow.",
+        "C": "Total pressure stays essentially constant; it is dynamic pressure that varies with velocity squared."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-003",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a turbulent boundary layer, a laminar boundary layer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "has more skin-friction drag but resists separation from the surface better"
+      },
+      {
+        "id": "B",
+        "text": "is much thicker and contains a completely random, mixing pattern of flow"
+      },
+      {
+        "id": "C",
+        "text": "has less skin-friction drag but separates from the surface more easily"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Boundary layer: laminar and turbulent flow."
+      }
+    ],
+    "explanation": {
+      "correct": "Laminar flow gives lower skin friction, but its low energy near the surface makes it separate more readily than a turbulent layer under an adverse pressure gradient.",
+      "whyOthersAreWrong": {
+        "A": "Lower friction and easier separation are the laminar characteristics; this option reverses both properties.",
+        "B": "Greater thickness and strong mixing describe the turbulent layer, not the laminar one."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-004",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The relative airflow (relative wind) experienced by a wing in flight is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "parallel to the flight path and opposite in direction to the motion"
+      },
+      {
+        "id": "B",
+        "text": "parallel to the chord line and opposite in direction to the motion"
+      },
+      {
+        "id": "C",
+        "text": "perpendicular to the upper surface and directed away from the wing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Relative airflow and free stream flow."
+      }
+    ],
+    "explanation": {
+      "correct": "Relative airflow is aligned with the flight path, approaching the wing from ahead and opposite to the direction of travel.",
+      "whyOthersAreWrong": {
+        "B": "It is referenced to the flight path, not to the chord line; the angle between them is the angle of attack.",
+        "C": "The relative airflow is a stream direction, not a force normal to the surface."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-005",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the angle of attack of a wing is increased while airspeed is held constant, the lift produced will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase steadily without limit as long as the airspeed remains unchanged"
+      },
+      {
+        "id": "B",
+        "text": "decrease, because the airflow is deflected through a progressively smaller angle"
+      },
+      {
+        "id": "C",
+        "text": "increase, until the critical angle is reached, after which it falls sharply"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Lift generation and angle of attack."
+      }
+    ],
+    "explanation": {
+      "correct": "Lift rises with angle of attack up to the critical (stalling) angle; beyond it the flow separates and lift drops sharply.",
+      "whyOthersAreWrong": {
+        "A": "The increase is not unlimited; separation at the critical angle ends the rise in lift.",
+        "B": "Lift increases, not decreases, as angle of attack grows toward the critical angle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-006",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Spoilers deployed symmetrically on both wings in flight act primarily to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase lift and reduce drag, improving the glide range in flight"
+      },
+      {
+        "id": "B",
+        "text": "reduce lift and increase drag, functioning as speed brakes in flight"
+      },
+      {
+        "id": "C",
+        "text": "deflect the rudder automatically, correcting any yaw in the descent"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Secondary controls and drag devices: spoilers, lift dumpers, speed brakes."
+      }
+    ],
+    "explanation": {
+      "correct": "Spoilers spoil the upper-surface flow, dumping lift and adding drag, so they work as speed brakes in flight; fully deployed on the ground as lift dumpers they transfer weight onto the wheels to improve braking.",
+      "whyOthersAreWrong": {
+        "A": "Spoilers do the opposite: they destroy lift and add drag rather than improving the glide.",
+        "C": "Spoilers are wing panels; they do not deflect the rudder or correct yaw."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-007",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Extending trailing-edge flaps (such as slotted or Fowler flaps) for landing generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases lift and drag, allowing a faster, shallower approach path"
+      },
+      {
+        "id": "B",
+        "text": "increases lift only, with no change in the drag or approach angle"
+      },
+      {
+        "id": "C",
+        "text": "increases lift and drag, allowing a slower, steeper approach path"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Secondary controls: flap types and their effects; slats."
+      }
+    ],
+    "explanation": {
+      "correct": "Flaps increase camber (Fowler flaps also increase wing area), raising lift at low speed; the extra drag permits a steeper, slower approach. Leading-edge slats complement flaps by delaying the stall to a higher angle of attack.",
+      "whyOthersAreWrong": {
+        "A": "Flaps raise, not lower, lift and drag — the opposite of this statement.",
+        "B": "Drag rises markedly with flap extension; it is not unchanged."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-008",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Parasite (profile) drag of an aeroplane in flight varies approximately with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the airspeed itself, doubling speed giving about twice the parasite drag"
+      },
+      {
+        "id": "B",
+        "text": "the square of the airspeed, doubling speed giving about four times the drag"
+      },
+      {
+        "id": "C",
+        "text": "the inverse of the airspeed, doubling speed giving about half the drag value"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Drag: parasite drag."
+      }
+    ],
+    "explanation": {
+      "correct": "Parasite drag is proportional to dynamic pressure, which varies with velocity squared, so doubling speed quadruples it.",
+      "whyOthersAreWrong": {
+        "A": "The relationship is with the square of speed, not a simple linear one.",
+        "C": "Parasite drag rises with speed; it is induced drag that falls as speed increases."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-009",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Washout built into a wing (a decrease in incidence toward the tip) is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ensure the root stalls before the tip, keeping ailerons effective"
+      },
+      {
+        "id": "B",
+        "text": "ensure the tip stalls before the root, improving the roll control"
+      },
+      {
+        "id": "C",
+        "text": "increase the tip incidence so the tips produce most of the total lift"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Wing planforms: washout."
+      }
+    ],
+    "explanation": {
+      "correct": "With washout the tip flies at a lower angle of attack than the root, so the root stalls first; the ailerons, near the tips, remain in unstalled flow and stay effective, and the stall is more gentle.",
+      "whyOthersAreWrong": {
+        "B": "Tip-first stall is what washout is designed to avoid; it would degrade roll control.",
+        "C": "Washout decreases tip incidence; the tips do not take over lift production."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-010",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When an aeroplane flies in ground effect, close to the surface, the main change is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "parasite drag is reduced and the stalling speed falls considerably"
+      },
+      {
+        "id": "B",
+        "text": "induced drag is reduced and the aeroplane may float on landing"
+      },
+      {
+        "id": "C",
+        "text": "induced drag is increased and the aeroplane tends to sink on landing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Ground effect and drag."
+      }
+    ],
+    "explanation": {
+      "correct": "The ground restricts the downwash and weakens the trailing vortices, reducing induced drag; the resulting float is a familiar landing effect.",
+      "whyOthersAreWrong": {
+        "A": "Ground effect acts on induced drag, and it does not considerably change the stalling speed.",
+        "C": "Induced drag decreases in ground effect, producing float rather than a tendency to sink."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-011",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The maximum lift-to-drag ratio of an aeroplane is achieved at the angle of attack where:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lift is at its maximum, just before the critical stalling angle"
+      },
+      {
+        "id": "B",
+        "text": "parasite drag is at its minimum, at the highest cruising airspeed"
+      },
+      {
+        "id": "C",
+        "text": "total drag is at its minimum, with induced and parasite drag equal"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Lift/drag ratio and polar diagram."
+      }
+    ],
+    "explanation": {
+      "correct": "Total drag is minimum where the induced and parasite drag curves cross; that angle of attack gives the best L/D ratio and best glide performance.",
+      "whyOthersAreWrong": {
+        "A": "Maximum lift occurs near the stall, where drag is high and the L/D ratio is poor.",
+        "B": "Parasite drag grows with speed, so it is not minimum at high cruising speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-012",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vortex generators fitted to a wing upper surface work by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "re-energising the boundary layer so it resists separation longer"
+      },
+      {
+        "id": "B",
+        "text": "smoothing the boundary layer so it becomes fully laminar in flight"
+      },
+      {
+        "id": "C",
+        "text": "blocking the spanwise flow toward the tip, like a wing fence does"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Boundary layer control: vortex generators, stall strips, wing fences."
+      }
+    ],
+    "explanation": {
+      "correct": "The small vanes shed vortices that mix high-energy air from outside the boundary layer down toward the surface, delaying separation. Related devices: stall strips trip the root flow to give warning, and wing fences guide spanwise flow on swept wings.",
+      "whyOthersAreWrong": {
+        "B": "Vortex generators deliberately make the local flow turbulent and energetic; they do not laminarise it.",
+        "C": "Guiding spanwise flow is the job of a wing fence, not of vortex generators."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-013",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aeroplane wing stalls when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the airspeed falls below a fixed value marked on the airspeed indicator"
+      },
+      {
+        "id": "B",
+        "text": "the critical angle of attack is exceeded and the airflow separates"
+      },
+      {
+        "id": "C",
+        "text": "the load factor exceeds the structural limit for the current configuration"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Stalling: stall angle and speed."
+      }
+    ],
+    "explanation": {
+      "correct": "A stall is an aerodynamic event defined by exceeding the critical angle of attack; it can occur at any speed, attitude or load factor.",
+      "whyOthersAreWrong": {
+        "A": "Stall speed varies with weight, load factor and configuration, so it is not a single fixed value.",
+        "C": "A stall is not a structural limit exceedance, although manoeuvring near limits may provoke one."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-014",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A common stall warning device fitted to light and transport aeroplanes works by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "sensing the airflow change near the leading edge as the stall approaches"
+      },
+      {
+        "id": "B",
+        "text": "measuring the exact airspeed and comparing it with a stored stalling speed"
+      },
+      {
+        "id": "C",
+        "text": "sensing wing bending and activating a warning when the load limit is near"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Stall warning systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Lift transducers and stall strips/vanes react to the movement of the stagnation point and airflow changes at the leading edge shortly before the stall.",
+      "whyOthersAreWrong": {
+        "B": "Warning is triggered aerodynamically, not by comparison with a stored speed value.",
+        "C": "Wing bending is not the sensed parameter for a stall warning device."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-015",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A coating of frost or ice on a wing before take-off is dangerous mainly because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases lift, reduces drag and raises the angle at which the wing stalls"
+      },
+      {
+        "id": "B",
+        "text": "adds so much weight that the aeroplane cannot become airborne at any speed"
+      },
+      {
+        "id": "C",
+        "text": "reduces lift, increases drag and lowers the angle at which the wing stalls"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Contamination effects on lift and stall (ice, frost, rain, insects)."
+      }
+    ],
+    "explanation": {
+      "correct": "Even a thin rough contamination disrupts the boundary layer, reducing maximum lift, adding drag and causing the stall at a lower angle of attack and higher speed.",
+      "whyOthersAreWrong": {
+        "A": "Contamination degrades performance in the opposite sense to that described here.",
+        "B": "The weight of a light frost layer is small; the hazard is aerodynamic, not primarily weight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-016",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static stability describes an aeroplane's:",
+    "options": [
+      {
+        "id": "A",
+        "text": "initial tendency to return toward its original state after a disturbance"
+      },
+      {
+        "id": "B",
+        "text": "behaviour of the oscillations over a long period after a disturbance"
+      },
+      {
+        "id": "C",
+        "text": "ability to stay in any new attitude without any pilot input at all"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Stability: static and dynamic."
+      }
+    ],
+    "explanation": {
+      "correct": "Static stability is the initial tendency to return after a disturbance. What happens over time — whether the resulting oscillations are damped — is dynamic stability.",
+      "whyOthersAreWrong": {
+        "B": "Behaviour over time is dynamic stability, not static stability.",
+        "C": "Remaining in any new attitude describes neutral stability, not positive static stability."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-017",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Longitudinal (pitching) stability of a conventional aeroplane is provided mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the vertical fin acting at a distance above the centre of gravity"
+      },
+      {
+        "id": "B",
+        "text": "the wing dihedral acting on each side of the centre of gravity"
+      },
+      {
+        "id": "C",
+        "text": "the horizontal tailplane acting at a distance behind the centre of gravity"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Longitudinal stability."
+      }
+    ],
+    "explanation": {
+      "correct": "The tailplane, on its long moment arm about the CG, produces the restoring pitching moments that give longitudinal stability.",
+      "whyOthersAreWrong": {
+        "A": "The fin provides directional (yaw) stability, not pitching stability.",
+        "B": "Dihedral contributes to lateral (roll) stability, not longitudinal stability."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-018",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Wing dihedral contributes mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "directional stability, producing a restoring yawing moment in sideslip"
+      },
+      {
+        "id": "B",
+        "text": "lateral stability, producing a restoring rolling moment in a sideslip"
+      },
+      {
+        "id": "C",
+        "text": "longitudinal stability, producing a restoring pitching moment overall"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Lateral stability and wing dihedral."
+      }
+    ],
+    "explanation": {
+      "correct": "In a sideslip, dihedral makes the lower wing produce more lift, rolling the aeroplane back toward wings level — lateral stability. By contrast, the fin gives directional stability and the tailplane longitudinal stability.",
+      "whyOthersAreWrong": {
+        "A": "Yaw restoration comes from the fin and keel area, not from dihedral.",
+        "C": "Pitch restoration comes from the tailplane, not from dihedral."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-019",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A wing has a span of 36 m and a planform area of 90 m². Its aspect ratio is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "4.0, calculated as the wing area divided by the mean chord value"
+      },
+      {
+        "id": "B",
+        "text": "0.4, calculated as the wing chord divided by the wing span value"
+      },
+      {
+        "id": "C",
+        "text": "14.4, calculated as span squared divided by the wing area value"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Wing planforms: aspect ratio (calculation)."
+      }
+    ],
+    "explanation": {
+      "correct": "Aspect ratio = span² / area = 36² / 90 = 1296 / 90 = 14.4.",
+      "whyOthersAreWrong": {
+        "A": "Area divided by chord gives span, not aspect ratio; the value 4.0 does not follow from the data.",
+        "B": "Chord divided by span gives the inverse ratio, not the aspect ratio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-020",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A servo tab on a primary control surface is a small hinged panel that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "moves with the surface so as to lock it rigidly in the set position"
+      },
+      {
+        "id": "B",
+        "text": "moves opposite to the surface and creates a force that helps move it"
+      },
+      {
+        "id": "C",
+        "text": "can only be adjusted on the ground and cannot move in normal flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Secondary controls: trim, balance, anti-balance, servo and spring tabs."
+      }
+    ],
+    "explanation": {
+      "correct": "The servo tab deflects opposite to the main surface; the aerodynamic force on the tab then drives the surface to its new position, reducing the pilot's control force. Related devices: trim tabs hold a trimmed position, anti-balance tabs add control feel, and spring tabs assist at high hinge loads.",
+      "whyOthersAreWrong": {
+        "A": "A servo tab moves opposite to the surface, and nothing locks the surface rigidly.",
+        "C": "Servo tabs move in flight whenever the control is operated; ground-only adjustment describes a fixed ground-adjustable tab."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-021",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aeroplane has a level-flight stalling speed of 100 kt. Its stalling speed in a 60° banked level turn (load factor 2) will be approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "141 kt, because stalling speed increases with the square root of load factor"
+      },
+      {
+        "id": "B",
+        "text": "200 kt, because stalling speed increases in direct proportion to load factor"
+      },
+      {
+        "id": "C",
+        "text": "120 kt, because stalling speed increases with the cube root of load factor"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Stall speed variation with load factor (calculation)."
+      }
+    ],
+    "explanation": {
+      "correct": "Stalling speed varies with √n: 100 × √2 = 100 × 1.41 ≈ 141 kt.",
+      "whyOthersAreWrong": {
+        "B": "The increase follows the square root of load factor, not a direct proportion, which would overstate it.",
+        "C": "The correct exponent is the square root (power 0.5), not the cube root."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-022",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(a)",
+        "title": "Theory of Flight — Aeroplane Aerodynamics and Flight Controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The primary flight controls and the axes about which they move the aeroplane are correctly matched in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ailerons — pitching about the lateral axis; elevators — rolling; rudder — yawing axis"
+      },
+      {
+        "id": "B",
+        "text": "ailerons — rolling about the longitudinal axis; elevators — pitching; rudder — yawing"
+      },
+      {
+        "id": "C",
+        "text": "ailerons — rolling about the longitudinal axis; elevators — yawing; rudder — pitching"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(a) Theory of Flight — Aeroplane Aerodynamics and Flight Controls",
+        "locator": "Appendix I, 11.1(a)",
+        "note": "Primary controls: operation and effects about the three axes."
+      }
+    ],
+    "explanation": {
+      "correct": "Ailerons control roll about the longitudinal axis, elevators pitch about the lateral axis and the rudder yaws about the normal axis.",
+      "whyOthersAreWrong": {
+        "A": "Ailerons do not pitch and elevators do not roll; the first two pairings are interchanged.",
+        "C": "Elevators do not yaw and the rudder does not pitch; those pairings are interchanged."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-023",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The speed of sound in air depends primarily on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure of the air, increasing as the pressure rises alone"
+      },
+      {
+        "id": "B",
+        "text": "the temperature of the air, increasing as the temperature rises"
+      },
+      {
+        "id": "C",
+        "text": "the humidity of the air, increasing as the humidity falls alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Speed of sound and Mach number."
+      }
+    ],
+    "explanation": {
+      "correct": "The speed of sound in a gas is a function of its temperature; warmer air transmits sound faster.",
+      "whyOthersAreWrong": {
+        "A": "At a given temperature, pressure changes alone (with density changing in proportion) do not change the speed of sound.",
+        "C": "Humidity has only a very small effect and is not the primary factor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-024",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aeroplane flies at a true airspeed of 240 m/s where the local speed of sound is 300 m/s. Its Mach number is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.80, found by dividing the true airspeed by the local speed of sound"
+      },
+      {
+        "id": "B",
+        "text": "1.25, found by dividing the local speed of sound by the true airspeed"
+      },
+      {
+        "id": "C",
+        "text": "0.60, found by dividing the true airspeed by the standard sea-level sound"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Mach number (calculation)."
+      }
+    ],
+    "explanation": {
+      "correct": "Mach = TAS / local speed of sound = 240 / 300 = 0.80.",
+      "whyOthersAreWrong": {
+        "B": "That division is inverted; 300/240 = 1.25 would wrongly imply supersonic flight.",
+        "C": "Mach must use the local speed of sound at altitude, not the sea-level standard value."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-025",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The critical Mach number of an aerofoil is the free-stream Mach number at which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the entire airflow over the wing becomes supersonic in every region"
+      },
+      {
+        "id": "B",
+        "text": "a normal shock wave first appears at the trailing edge of the wing"
+      },
+      {
+        "id": "C",
+        "text": "the local airflow over the wing first reaches Mach 1 at some point"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Critical Mach number."
+      }
+    ],
+    "explanation": {
+      "correct": "Critical Mach is reached when the fastest local flow, over the upper surface, first becomes sonic; a supersonic pocket then develops.",
+      "whyOthersAreWrong": {
+        "A": "Only a local point needs to reach Mach 1; the whole flow is still largely subsonic.",
+        "B": "A shock forms later, within the supersonic region, not as the defining first event at the trailing edge."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-026",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When airflow passes through a normal shock wave, it changes so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "velocity decreases, while static pressure and temperature both increase"
+      },
+      {
+        "id": "B",
+        "text": "velocity increases, while static pressure and temperature both decrease"
+      },
+      {
+        "id": "C",
+        "text": "velocity decreases, while static pressure and temperature both decrease"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Compressibility: shock waves."
+      }
+    ],
+    "explanation": {
+      "correct": "A normal shock decelerates supersonic flow to subsonic speed, with a rise in static pressure, temperature and density across the wave.",
+      "whyOthersAreWrong": {
+        "B": "That describes an expansion, the opposite of a shock compression.",
+        "C": "Pressure and temperature rise across a shock; they do not both fall."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-027",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aerodynamic heating of the airframe becomes a significant design consideration when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "flying at high altitudes, where outside air temperature is always lowest"
+      },
+      {
+        "id": "B",
+        "text": "flying in heavy rain, where friction from the rain heats the skin surface"
+      },
+      {
+        "id": "C",
+        "text": "flying at high Mach numbers, where skin temperature rises with speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Aerodynamic heating at high speed."
+      }
+    ],
+    "explanation": {
+      "correct": "Kinetic heating grows roughly with the square of Mach number and limits materials and structure at high supersonic speeds.",
+      "whyOthersAreWrong": {
+        "A": "Cold ambient air at altitude does not cause heating; the effect is due to speed, not altitude itself.",
+        "B": "Rain does not heat the skin; aerodynamic heating is a compressibility/speed effect."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-028",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Mach tuck, experienced by some aeroplanes at high Mach numbers, is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a nose-up pitching tendency caused by forward movement of lift"
+      },
+      {
+        "id": "B",
+        "text": "a nose-down pitching tendency caused by rearward movement of lift"
+      },
+      {
+        "id": "C",
+        "text": "a rolling tendency caused by unequal shock formation on the wings"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Mach tuck."
+      }
+    ],
+    "explanation": {
+      "correct": "As shock waves develop, the centre of lift moves rearward and downwash at the tail changes, producing a nose-down (tuck) tendency corrected by trim systems such as a Mach trimmer.",
+      "whyOthersAreWrong": {
+        "A": "The tendency is nose-down, not nose-up.",
+        "C": "Mach tuck is a pitching phenomenon, not a rolling one."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-029",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Shock-induced buffet at high Mach number is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ice accretion forming rapidly on the wing at high cruising levels"
+      },
+      {
+        "id": "B",
+        "text": "flutter of the control surfaces beginning at the buffet boundary"
+      },
+      {
+        "id": "C",
+        "text": "shock-induced separation of the airflow behind the shock wave"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Buffet at high speed."
+      }
+    ],
+    "explanation": {
+      "correct": "When the shock strengthens, its pressure rise separates the boundary layer behind it, and the unsteady separated flow buffets the structure.",
+      "whyOthersAreWrong": {
+        "A": "Buffet of this type is aerodynamic separation, not an icing effect.",
+        "B": "Flutter is a distinct aeroelastic instability, not the cause of shock buffet."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-030",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The principal advantage of sweeping a wing is that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases the lift at low speeds by increasing the effective camber"
+      },
+      {
+        "id": "B",
+        "text": "delays the rise in drag by increasing the critical Mach number"
+      },
+      {
+        "id": "C",
+        "text": "eliminates the need for high-lift devices on the trailing edge"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Swept wing advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Only the component of flow normal to the leading edge matters for the section behaviour; sweep reduces that component, raising the critical and drag-divergence Mach numbers.",
+      "whyOthersAreWrong": {
+        "A": "Sweep reduces low-speed lift effectiveness; it does not improve it.",
+        "C": "Swept wings still need flaps and slats — indeed they need them more, because of poorer low-speed lift."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-031",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A known limitation of a swept wing at low speeds is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a tendency to tip-stall, causing pitch-up and aileron problems"
+      },
+      {
+        "id": "B",
+        "text": "a tendency to root-stall, causing a gentle nose-down at the stall"
+      },
+      {
+        "id": "C",
+        "text": "an inability to fit any form of leading-edge high-lift device"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Swept wing limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Spanwise flow toward the tip thickens the tip boundary layer, so the tips stall first; losing tip lift on a swept wing shifts lift forward and causes pitch-up.",
+      "whyOthersAreWrong": {
+        "B": "Root-first stall is the desirable behaviour designers aim for; it is not the swept-wing defect.",
+        "C": "Slats and other leading-edge devices are routinely fitted to swept wings."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-032",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The area rule, applied to transonic aeroplane design, requires that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuselage cross-section is constant from nose to tail throughout"
+      },
+      {
+        "id": "B",
+        "text": "the total cross-sectional area changes smoothly along the aeroplane"
+      },
+      {
+        "id": "C",
+        "text": "the wing area is equal to the fuselage area at the wing position"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Area rule."
+      }
+    ],
+    "explanation": {
+      "correct": "Smooth variation of the combined cross-sectional area (fuselage plus wing) along the length minimises transonic wave drag, leading to features such as a waisted fuselage.",
+      "whyOthersAreWrong": {
+        "A": "A constant fuselage section where the wing is added would create an abrupt area jump and high wave drag.",
+        "C": "The rule concerns the distribution of total area along the length, not equality of wing and fuselage areas."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-033",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a high-speed jet aeroplane, the engine intake must deliver air to the compressor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at the highest possible velocity, to maximise the mass of air captured"
+      },
+      {
+        "id": "B",
+        "text": "at supersonic velocity throughout, to match the speed of the aeroplane"
+      },
+      {
+        "id": "C",
+        "text": "slowed to a suitable subsonic speed, at a uniform pressure distribution"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Factors affecting airflow in engine intakes at high speed."
+      }
+    ],
+    "explanation": {
+      "correct": "The compressor can only accept subsonic, evenly distributed flow, so the intake diffuses and slows the air, recovering pressure before the compressor face.",
+      "whyOthersAreWrong": {
+        "A": "Excess velocity at the compressor face would stall the blades; the intake's job is to slow the flow.",
+        "B": "Flow must be subsonic at the compressor face even when the aeroplane flies supersonically."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-034",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Drag divergence Mach number is the Mach number at which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drag begins to rise rapidly because of shock-induced effects"
+      },
+      {
+        "id": "B",
+        "text": "total drag reaches its absolute maximum value in level flight"
+      },
+      {
+        "id": "C",
+        "text": "the aeroplane can no longer accelerate in a straight line at all"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Compressibility and drag rise."
+      }
+    ],
+    "explanation": {
+      "correct": "Beyond drag-divergence Mach, shock formation and separation cause a steep increase in drag coefficient.",
+      "whyOthersAreWrong": {
+        "B": "Drag continues to rise beyond this point; it is the onset of rapid rise, not a maximum.",
+        "C": "The aeroplane may still accelerate, for example in a descent; the term defines the drag rise onset."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-035",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At transonic speeds, a shock wave forming on the wing upper surface causes the aerodynamic centre / centre of pressure to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "move forward, increasing nose-up pitching moment effects"
+      },
+      {
+        "id": "B",
+        "text": "move rearward, increasing nose-down pitching moment effects"
+      },
+      {
+        "id": "C",
+        "text": "stay exactly at the quarter chord, with no pitching change"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Compressibility effects on lift distribution."
+      }
+    ],
+    "explanation": {
+      "correct": "As the supersonic region grows, lift is generated further aft and the centre of pressure moves rearward, contributing to Mach tuck.",
+      "whyOthersAreWrong": {
+        "A": "The movement is rearward, not forward.",
+        "C": "The centre of pressure does move in the transonic regime; the fixed point is the aerodynamic centre in subsonic flow only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-036",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a swept wing, the Mach number that governs the section's compressibility behaviour is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the free-stream Mach number multiplied by the cosine of sweep angle"
+      },
+      {
+        "id": "B",
+        "text": "the free-stream Mach number divided by the cosine of the sweep angle"
+      },
+      {
+        "id": "C",
+        "text": "the free-stream Mach number multiplied by the tangent of sweep angle"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Sweep and effective Mach number."
+      }
+    ],
+    "explanation": {
+      "correct": "Only the flow component normal to the leading edge affects the section, and that component is M × cos(sweep).",
+      "whyOthersAreWrong": {
+        "B": "Dividing by cos would increase the value, the opposite of the sweep effect.",
+        "C": "The relevant function is the cosine of the sweep angle, not the tangent."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-037",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a supersonic intake using a normal shock in the duct entry, the purpose of the shock is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "accelerate the air to a higher Mach number before compression"
+      },
+      {
+        "id": "B",
+        "text": "cool the air so that the compressor blades are not overheated"
+      },
+      {
+        "id": "C",
+        "text": "slow the air to subsonic speed with a rise in static pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Intake airflow at high (supersonic) speed."
+      }
+    ],
+    "explanation": {
+      "correct": "The normal shock decelerates the flow to subsonic speed and raises its pressure, making it acceptable to the compressor.",
+      "whyOthersAreWrong": {
+        "A": "The intake must decelerate, not accelerate, supersonic flow.",
+        "B": "The shock raises air temperature; cooling is not its purpose."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-038",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Buffet onset at high altitude can limit an aeroplane's cruise because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "low-speed and high-speed buffet margins converge as altitude increases further"
+      },
+      {
+        "id": "B",
+        "text": "the engines cannot produce any thrust at the tropopause cruising levels"
+      },
+      {
+        "id": "C",
+        "text": "the wings lose all lift in the thinner air found at cruising altitude"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Buffet boundaries and altitude (coffin corner concept)."
+      }
+    ],
+    "explanation": {
+      "correct": "With altitude, the low-speed (stall) buffet speed rises and the high-speed (shock) buffet Mach falls in IAS terms, narrowing the margin between them — sometimes called coffin corner.",
+      "whyOthersAreWrong": {
+        "B": "Jet engines are designed to operate at these altitudes and do produce thrust there.",
+        "C": "Lift is maintained by flying faster; the wings do not lose all lift at altitude."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-039",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When a transport aeroplane accelerates through the transonic range, the first significant effect of compressibility on the controls may be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "greatly increased control effectiveness at all cruising speeds"
+      },
+      {
+        "id": "B",
+        "text": "complete loss of all hydraulic power to the flying control units"
+      },
+      {
+        "id": "C",
+        "text": "reduced control effectiveness and possible shock-induced buzzing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Compressibility effects on flight controls."
+      }
+    ],
+    "explanation": {
+      "correct": "Shock-induced separation over control surfaces reduces their effectiveness and can cause buzz; this is a recognised transonic effect.",
+      "whyOthersAreWrong": {
+        "A": "Effectiveness generally falls, not rises, when shocks separate the flow over surfaces.",
+        "B": "Compressibility is an aerodynamic effect; it does not remove hydraulic power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-040",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.1(b)",
+        "title": "Theory of Flight — Aeroplane, Other Aerodynamic Devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pitot-static system on a high-speed aeroplane can give errors at high Mach numbers mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pitot tube melts under the aerodynamic heating found at Mach 0.8"
+      },
+      {
+        "id": "B",
+        "text": "compressibility affects the pressure sensed, requiring position correction"
+      },
+      {
+        "id": "C",
+        "text": "the static ports become blocked by ice on every high-altitude flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.1(b) Theory of Flight — Aeroplane, Other Aerodynamic Devices",
+        "locator": "Appendix I, 11.1(b)",
+        "note": "Factors affecting airflow / instrumentation at high speed."
+      }
+    ],
+    "explanation": {
+      "correct": "At high subsonic speeds the air is compressed in the pitot system, so indicated values need compressibility and position-error correction (e.g. in the air data computer).",
+      "whyOthersAreWrong": {
+        "A": "Pitot tubes are heated metal components and do not melt at Mach 0.8.",
+        "C": "Icing is possible but is prevented by heating and is not the inherent high-Mach error source."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

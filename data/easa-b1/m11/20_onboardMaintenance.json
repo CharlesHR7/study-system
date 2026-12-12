@@ -1,0 +1,602 @@
+[
+  {
+    "id": "EASA-M11-577",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The central maintenance computer (CMC) on a modern aeroplane is provided to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "collect and present fault information from the aeroplane systems"
+      },
+      {
+        "id": "B",
+        "text": "fly the aeroplane automatically during cruise flight"
+      },
+      {
+        "id": "C",
+        "text": "replace the flight data and cockpit voice recorders"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: purpose of central maintenance computers."
+      }
+    ],
+    "explanation": {
+      "correct": "The CMC gathers fault reports from connected systems, stores them with flight context, and presents them to maintenance personnel to support troubleshooting and rectification.",
+      "whyOthersAreWrong": {
+        "B": "Automatic flight is the function of the flight guidance/autopilot systems, not the maintenance computer.",
+        "C": "Recorders are separate mandated equipment; the CMC does not replace their recording functions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-578",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "BITE (built-in test equipment) within a line replaceable unit is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "test the unit only after it has been removed to a workshop bench"
+      },
+      {
+        "id": "B",
+        "text": "detect and report faults from inside the unit while installed"
+      },
+      {
+        "id": "C",
+        "text": "increase the electrical power available to the unit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: BITE function in on-board maintenance systems."
+      }
+    ],
+    "explanation": {
+      "correct": "BITE continuously monitors the unit and runs tests on demand, identifying internal faults and reporting them to the central maintenance system without removing the unit.",
+      "whyOthersAreWrong": {
+        "A": "BITE works with the unit installed on the aeroplane; workshop testing uses separate bench equipment.",
+        "C": "BITE is a monitoring and test function and has no role in power supply."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-579",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A centralised fault display system (CFDS) presents system fault information to the crew and maintenance through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "warning lights wired directly to each sensor"
+      },
+      {
+        "id": "B",
+        "text": "printed placards attached inside each electronic equipment bay"
+      },
+      {
+        "id": "C",
+        "text": "display units showing fault messages and system pages"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: centralised fault display system awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "The CFDS, through its interface unit, collects BITE reports from member systems and displays fault messages, post-flight reports and test menus on cockpit display/control units.",
+      "whyOthersAreWrong": {
+        "A": "Individual hard-wired lights are the older annunciator approach, not a centralised fault display system.",
+        "B": "Labels carry no dynamic fault information; the system is electronic and interactive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-580",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fault messages stored by the maintenance system are normally correlated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the names of the crew members on duty"
+      },
+      {
+        "id": "B",
+        "text": "the flight leg and phase in which the fault occurred"
+      },
+      {
+        "id": "C",
+        "text": "the fuel uplift recorded at the departure station"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: maintenance data recording and fault history."
+      }
+    ],
+    "explanation": {
+      "correct": "Each fault is time-stamped and linked to the flight leg and phase, which lets maintenance judge whether faults are related and reproduce the conditions during troubleshooting.",
+      "whyOthersAreWrong": {
+        "A": "Crew identity is not part of a fault record; the technical context is what matters.",
+        "C": "Fuel uplift is commercial/operational data and is not correlated with system fault messages."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-581",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A data loading system is used during maintenance to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "transfer software and databases into aeroplane systems"
+      },
+      {
+        "id": "B",
+        "text": "load passenger baggage weight data into the manifest"
+      },
+      {
+        "id": "C",
+        "text": "replenish the aeroplane's hydraulic and oil reservoirs"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: data loading systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Portable or built-in data loaders install approved software parts and navigation/operational databases into avionics and maintenance computers under controlled procedures.",
+      "whyOthersAreWrong": {
+        "B": "Loadsheet and manifest data are handled by operational systems, not the maintenance data loader.",
+        "C": "Fluid replenishment is a physical servicing task unrelated to data loading."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-582",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An electronic flight bag (EFB) integrated with the aeroplane systems can give the crew access to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "direct control of the central maintenance computer tests"
+      },
+      {
+        "id": "B",
+        "text": "authority to clear faults without maintenance action"
+      },
+      {
+        "id": "C",
+        "text": "operational documentation, charts and performance data"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: EFB integration awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "The EFB hosts manuals, charts, checklists and performance applications and may exchange data with aircraft systems; it supports operations but does not itself perform maintenance functions.",
+      "whyOthersAreWrong": {
+        "A": "Maintenance tests are run through the maintenance system interfaces by authorised personnel, not from the EFB.",
+        "B": "Fault clearance always requires the prescribed maintenance action and documentation; an EFB grants no such authority."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-583",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a flight, recorded maintenance data can typically be retrieved as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a verbal report from the flight crew only"
+      },
+      {
+        "id": "B",
+        "text": "a magnetic tape that must be sent to the manufacturer"
+      },
+      {
+        "id": "C",
+        "text": "a post-flight report displayed, printed or downlinked"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: maintenance data retrieval."
+      }
+    ],
+    "explanation": {
+      "correct": "The maintenance system compiles a post-flight report of faults and status that can be viewed on a display, printed on board, or transmitted to the operator's maintenance control.",
+      "whyOthersAreWrong": {
+        "A": "Crew reports supplement, but do not replace, the recorded electronic fault data.",
+        "B": "Modern systems provide the report directly on the aeroplane or by datalink; no tape is sent away."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-584",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Through the central maintenance system, maintenance personnel can typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "initiate tests of connected systems and read their results"
+      },
+      {
+        "id": "B",
+        "text": "dispatch the aeroplane with any fault automatically cleared"
+      },
+      {
+        "id": "C",
+        "text": "update the aeroplane's certificate of airworthiness"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: interactive functions of central maintenance systems."
+      }
+    ],
+    "explanation": {
+      "correct": "The CMC offers interactive menus to run ground tests on member systems and view the outcomes, supporting fault confirmation before components are replaced.",
+      "whyOthersAreWrong": {
+        "B": "Dispatch decisions follow the MEL and human certification; the CMC cannot clear faults for dispatch by itself.",
+        "C": "Airworthiness certification is an organisational/authority process outside the maintenance computer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-585",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When a CMC fault message is received, fault isolation is carried out by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "replacing every unit named in the message at once"
+      },
+      {
+        "id": "B",
+        "text": "using the message to select the applicable fault isolation procedure"
+      },
+      {
+        "id": "C",
+        "text": "ignoring the message until the fault appears three times"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: fault isolation using CMC messages (awareness)."
+      }
+    ],
+    "explanation": {
+      "correct": "The message identifies the suspect system and failure; the fault isolation manual procedure for that message then steps the technician through checks to confirm the faulty item before replacement.",
+      "whyOthersAreWrong": {
+        "A": "Shotgun replacement wastes serviceable units and is contrary to proper fault isolation practice.",
+        "C": "A single recorded fault already requires assessment; there is no rule to wait for three occurrences."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-586",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Member systems report their faults to the central maintenance computer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "through their own BITE over the aeroplane data buses"
+      },
+      {
+        "id": "B",
+        "text": "by post-flight telephone report from the crew"
+      },
+      {
+        "id": "C",
+        "text": "only when a mechanic connects a test set to each unit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: BITE reporting to the CMC."
+      }
+    ],
+    "explanation": {
+      "correct": "Each member system's BITE monitors its health and sends fault reports digitally to the CMC over the aircraft data buses, in flight and on the ground.",
+      "whyOthersAreWrong": {
+        "B": "Crew reports are separate logbook entries; the CMC receives electronic reports directly from the systems.",
+        "C": "Automatic bus reporting is the normal path; individual test sets are for deeper workshop or ramp checks."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-587",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A limitation of the central maintenance computer is that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "can only record faults while the aeroplane is on the ground"
+      },
+      {
+        "id": "B",
+        "text": "prevents the crew from seeing any cockpit warnings"
+      },
+      {
+        "id": "C",
+        "text": "monitors and reports faults but cannot repair them"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: scope and limitations of on-board maintenance systems."
+      }
+    ],
+    "explanation": {
+      "correct": "The CMC is a monitoring, recording and test aid; physical rectification still requires maintenance action on the affected hardware, followed by the prescribed tests and documentation.",
+      "whyOthersAreWrong": {
+        "A": "Faults are recorded in flight as they occur and stored for later retrieval.",
+        "B": "Cockpit warning systems operate independently and are not inhibited by the CMC."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M11-588",
+    "examCode": "EASA-M11",
+    "topicPath": [
+      {
+        "code": "11.18",
+        "title": "On-Board Maintenance Systems (ATA 45)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'last leg report' from the maintenance system shows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel and oil uplift figures for the previous flight sector"
+      },
+      {
+        "id": "B",
+        "text": "the faults recorded during the most recent flight"
+      },
+      {
+        "id": "C",
+        "text": "the passenger load and baggage distribution"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 11: Aeroplane Aerodynamics, Structures and Systems",
+        "topic": "11.18 On-Board Maintenance Systems (ATA 45)",
+        "locator": "Appendix I, 11.18",
+        "note": "Syllabus point: maintenance reports — last leg / flight history."
+      }
+    ],
+    "explanation": {
+      "correct": "The last leg report lists the faults and messages recorded on the most recent flight, and a flight history function extends this over previous legs to reveal intermittent faults.",
+      "whyOthersAreWrong": {
+        "A": "Uplift figures are operational records kept in the technical log, not CMC leg reports.",
+        "C": "Load data belongs to the loadsheet process and is not part of the maintenance fault report."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
