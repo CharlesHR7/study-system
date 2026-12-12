@@ -5,23 +5,27 @@ import type {
   PlanTier,
 } from '@prisma/client';
 
-export type LicenseId =
-  | 'm'
-  | 'e'
-  | 's'
-  | 'balloons'
-  | 'regs'
-  // FAA One (hidden skeleton): recognized so entitlement math never
-  // misbehaves on the id — nothing grants these ids anywhere yet.
-  | 'faa-general'
-  | 'faa-airframe'
-  | 'faa-powerplant'
-  // ANAC One (hidden skeleton): recognized so entitlement math never
-  // misbehaves on the id — nothing grants these ids anywhere yet.
-  | 'anac-basico'
-  | 'anac-cel'
-  | 'anac-gmp'
-  | 'anac-avi';
+// As 12 licenças/provas da casa (AME + FAA + ANAC). Modelo publicado:
+// TODA conta registada começa no gratuito (basic) em todas elas — as
+// linhas nascem no registo, e uma linha AUSENTE (conta antiga) vale
+// basic, nunca "sem acesso" (decisão do dono, 12/dez/2026, caso
+// Cleiton: "não aparece a versão gratuita").
+export const ALL_LICENCE_IDS = [
+  'm',
+  'e',
+  's',
+  'balloons',
+  'regs',
+  'faa-general',
+  'faa-airframe',
+  'faa-powerplant',
+  'anac-basico',
+  'anac-cel',
+  'anac-gmp',
+  'anac-avi',
+] as const;
+
+export type LicenseId = (typeof ALL_LICENCE_IDS)[number];
 
 export type LicenseExperience = {
   plan: PlanTier;

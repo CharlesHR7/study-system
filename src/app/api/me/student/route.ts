@@ -9,7 +9,7 @@ import {
   GRANT_LOGBOOK_KEY,
   getReviewerGrantScope,
 } from '@/lib/grants';
-import { effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
+import { ALL_LICENCE_IDS, effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
 import { FAM_COURSES, isFoundingFreeCourse } from '@/lib/fam/courses';
 import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
 
@@ -159,8 +159,31 @@ export async function GET() {
     }
   }
 
-  // IMPORTANT: do NOT auto-grant default access.
-  // Missing licenseEntitlements means the user has not purchased that license/plan yet.
+  // Linha ausente = basic (decisão do dono, 12/dez/2026 — caso Cleiton):
+  // o modelo publicado é "toda a licença começa no gratuito", e contas
+  // antigas podem não ter a linha de licenças criadas depois do registo
+  // delas. Sintetizamos a experiência basic (20/2/1, logbook fechado)
+  // para o cliente mostrar o gratuito em vez de "trancado". Isto NÃO
+  // concede plano pago nenhum: premium continua a vir só do webhook do
+  // Stripe, de admin ou de grant de validador (abaixo).
+  for (const lic of ALL_LICENCE_IDS) {
+    if (!licenseEntitlements[lic]) {
+      const exp = experienceForPlan('basic');
+      licenseEntitlements[lic] = {
+        plan: 'basic',
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: false,
+        grantedAt: null,
+        planType: null,
+        expiresAt: null,
+        amountCents: null,
+        currency: null,
+        logbookExpiresAt: null,
+      };
+    }
+  }
 
   // Acesso temporário de validador: grant ativo (por e-mail, sem revogação,
   // dentro do prazo) eleva todas as licenças a premium enquanto durar.
