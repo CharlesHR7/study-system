@@ -34,6 +34,14 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
+// Corpus counts (audited state, 2026-12-12): 10,915 draft + 15 approved
+// (2026-12-12: +3,760 draft — EASA One Lot 1, common-core banks produced
+//  from official public sources only (owner decision 2026-12-12, "dá pra
+//  lançar com o que já temos"): 940 unique questions (M1 120, M2 200,
+//  M3 220, M8 100, M9 120, M10 180), each materialised identically in the
+//  four track folders data/easa-{a,b1,b2,b3}/<module>/ — the shared bank
+//  per module, so the walk counts 940 × 4. Modules stay coming_soon;
+//  audited per module (independent audit pass) before assembly.)
 // Corpus counts (audited state, 2026-12-06): 7,155 draft + 15 approved
 // (Dangerous Goods One FULL production merged to main, 2026-12-06;
 //  Chemical Safety One FULL production merged on top, 2026-12-06).
@@ -75,7 +83,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 7155, `draft count is 7,155 (got ${draft})`);
+check(draft === 10915, `draft count is 10,915 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

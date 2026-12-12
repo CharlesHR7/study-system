@@ -1,0 +1,716 @@
+[
+  {
+    "id": "EASA-M3-147",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A DC generator produces an EMF in its armature because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the armature conductors cut magnetic flux as they rotate, inducing an EMF in them"
+      },
+      {
+        "id": "B",
+        "text": "the commutator creates an EMF by friction with the carbon brushes pressing on it"
+      },
+      {
+        "id": "C",
+        "text": "the field windings are heated by the current flowing through them during operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "As the armature rotates, its conductors cut the field flux, so an EMF is induced in them in accordance with Faraday's and Lenz's laws.",
+      "whyOthersAreWrong": {
+        "B": "The commutator only rectifies the induced EMF; friction with the brushes produces no useful EMF.",
+        "C": "Heating of the field windings is a loss, not the source of the generated EMF."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-148",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of the commutator in a DC generator is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the speed at which the armature can rotate when driven by the prime mover"
+      },
+      {
+        "id": "B",
+        "text": "provide the magnetic field in which the armature rotates and the conductors cut flux at speed"
+      },
+      {
+        "id": "C",
+        "text": "convert the alternating EMF induced in the armature into a unidirectional (DC) output"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The EMF induced in each armature coil is alternating; the commutator reverses each coil's connection to the brushes every half turn, so the external output keeps one polarity — mechanical rectification.",
+      "whyOthersAreWrong": {
+        "A": "The commutator does not govern speed; speed is set by the prime mover.",
+        "B": "The field is produced by the field windings and pole pieces, not by the commutator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-149",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a DC machine, the field system (stator poles and field windings) has the purpose of",
+    "options": [
+      {
+        "id": "A",
+        "text": "collecting the current from the rotating armature and delivering it to the external circuit outside"
+      },
+      {
+        "id": "B",
+        "text": "producing the main magnetic flux in which the armature rotates or through which it is driven"
+      },
+      {
+        "id": "C",
+        "text": "converting the alternating armature EMF into direct current at the terminals"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The field windings, excited by a DC supply, set up the main flux across the air gap that the armature conductors cut (generator) or interact with (motor).",
+      "whyOthersAreWrong": {
+        "A": "Collecting current from the armature is the job of the brushes bearing on the commutator.",
+        "C": "Rectification of the armature EMF is the job of the commutator, not the field system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-150",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The EMF generated by a DC generator can be increased by",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreasing the speed of rotation, the field flux, or the number of armature conductors"
+      },
+      {
+        "id": "B",
+        "text": "increasing the speed of rotation, the field flux, or the number of armature conductors"
+      },
+      {
+        "id": "C",
+        "text": "increasing the resistance of the external load circuit connected to the generator"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Generated EMF is proportional to flux, speed and the number of active conductors, so increasing any of them raises the EMF.",
+      "whyOthersAreWrong": {
+        "A": "Reducing speed, flux or conductor numbers reduces the rate of flux cutting and therefore the EMF.",
+        "C": "Load resistance affects the current drawn and the terminal voltage through internal drops, not the EMF generated."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-151",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The polarity of the output of a DC generator is reversed by",
+    "options": [
+      {
+        "id": "A",
+        "text": "reversing either the direction of rotation or the direction of the field flux"
+      },
+      {
+        "id": "B",
+        "text": "reversing both the direction of rotation and the direction of the field flux together"
+      },
+      {
+        "id": "C",
+        "text": "increasing the speed of rotation until the output changes sign"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Output polarity depends on the direction of flux and the direction of rotation; reversing one of them reverses the induced EMF.",
+      "whyOthersAreWrong": {
+        "B": "Reversing both together gives two reversals, so the output polarity is unchanged.",
+        "C": "Speed changes only the magnitude of the EMF, never its polarity."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-152",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A DC motor develops torque because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the commutator pushes the armature round by mechanical contact with the brushes under spring pressure"
+      },
+      {
+        "id": "B",
+        "text": "current-carrying armature conductors in a magnetic field each experience a force, producing rotation"
+      },
+      {
+        "id": "C",
+        "text": "the back EMF induced in the armature attracts the field poles towards it and pulls the armature round"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "By the motor principle, a conductor carrying current in a magnetic field experiences a force (left-hand rule); applied to all armature conductors this produces the driving torque.",
+      "whyOthersAreWrong": {
+        "A": "The brushes and commutator only transfer and switch current; they exert no driving push on the armature.",
+        "C": "Back EMF opposes the supply voltage and limits current; it does not produce the torque."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-153",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a DC motor, the torque developed is proportional to",
+    "options": [
+      {
+        "id": "A",
+        "text": "the product of the field flux and the armature current"
+      },
+      {
+        "id": "B",
+        "text": "the ratio of the field flux to the armature current"
+      },
+      {
+        "id": "C",
+        "text": "the square of the supply voltage applied to the motor"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque T is proportional to Phi x Ia: more flux or more armature current means a greater force on each conductor and more torque.",
+      "whyOthersAreWrong": {
+        "B": "Torque follows the product, not the ratio, of flux and armature current.",
+        "C": "Voltage affects torque only indirectly, through the current it drives against the back EMF."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-154",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a DC motor running on load, the back EMF",
+    "options": [
+      {
+        "id": "A",
+        "text": "adds to the applied voltage and increases the armature current"
+      },
+      {
+        "id": "B",
+        "text": "is present only at the instant of switching on, before the motor starts to turn"
+      },
+      {
+        "id": "C",
+        "text": "opposes the applied voltage and limits the armature current to a safe value"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "As the motor speeds up, the rotating armature generates a back EMF opposing the supply; the small difference (V - E) drives the armature current through the low armature resistance.",
+      "whyOthersAreWrong": {
+        "A": "Back EMF subtracts from the applied voltage; if it added, the current would increase without limit.",
+        "B": "Back EMF grows with speed and is present whenever the armature rotates, not only at switch-on."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-155",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 28 V DC motor has an armature resistance of 0.2 ohm and takes an armature current of 10 A at a given speed. The back EMF at that speed is",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 V"
+      },
+      {
+        "id": "B",
+        "text": "26 V"
+      },
+      {
+        "id": "C",
+        "text": "2 V"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "E = V - Ia x Ra = 28 - (10 x 0.2) = 28 - 2 = 26 V.",
+      "whyOthersAreWrong": {
+        "A": "30 V adds the resistance drop instead of subtracting it; back EMF is always less than the applied voltage in a motor.",
+        "C": "2 V is only the resistance drop Ia x Ra, not the back EMF itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-156",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A series-wound DC motor is characterised by",
+    "options": [
+      {
+        "id": "A",
+        "text": "very high starting torque, but a speed that rises dangerously if the load is removed"
+      },
+      {
+        "id": "B",
+        "text": "an almost constant speed from no load to full load, with modest starting torque"
+      },
+      {
+        "id": "C",
+        "text": "a speed that is fixed by the supply frequency, independent of load"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In a series motor the field flux is produced by the armature current itself, so torque is very high at starting; on no load the current and flux fall and the speed climbs to a dangerous value.",
+      "whyOthersAreWrong": {
+        "B": "Near-constant speed with modest starting torque describes a shunt-wound motor.",
+        "C": "A DC motor's speed is not set by supply frequency; that applies to AC synchronous machines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-157",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A shunt-wound DC motor is characterised by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a speed that falls to zero whenever the load increases slightly"
+      },
+      {
+        "id": "B",
+        "text": "an approximately constant speed over its normal load range"
+      },
+      {
+        "id": "C",
+        "text": "the highest starting torque of all DC motor types"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The shunt field is connected across the supply, so its flux is nearly constant; speed therefore stays nearly constant as load changes, falling only slightly.",
+      "whyOthersAreWrong": {
+        "A": "Speed falls only slightly with load in a shunt motor; it does not collapse.",
+        "C": "The highest starting torque belongs to the series-wound motor, whose flux rises with armature current."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-158",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compound-wound DC motor combines series and shunt field windings in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "combine series-motor starting torque with shunt-motor speed regulation"
+      },
+      {
+        "id": "B",
+        "text": "allow the motor to run on either AC or DC supplies without modification of any kind"
+      },
+      {
+        "id": "C",
+        "text": "eliminate the need for a commutator and brushes in the machine during normal running"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Cumulative compounding adds a series winding (starting torque) to a shunt winding (speed regulation), giving characteristics between the two basic types.",
+      "whyOthersAreWrong": {
+        "B": "Compound winding does not make a DC machine suitable for AC operation.",
+        "C": "A compound DC motor still needs a commutator and brushes to feed its armature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-159",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an aircraft starter-generator, the same machine acts as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a generator only, with engine starting performed by a separate electric motor in all cases on all aircraft types"
+      },
+      {
+        "id": "B",
+        "text": "a transformer, stepping the battery voltage up to crank the engine"
+      },
+      {
+        "id": "C",
+        "text": "a motor, using a series winding to crank the engine for starting, and then as a generator driven by the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "For starting, the unit is motored from the battery through its heavy series winding to give high cranking torque; once the engine runs, the engine drives it and it operates as a shunt generator supplying the DC bus.",
+      "whyOthersAreWrong": {
+        "A": "Combined starter-generators exist precisely to avoid a separate starter motor on many turbine engines.",
+        "B": "A starter-generator is a rotating DC machine, not a transformer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-160",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.12",
+        "title": "DC Motor/Generator Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The direction of rotation of a DC motor is reversed by",
+    "options": [
+      {
+        "id": "A",
+        "text": "reversing the current through both the armature and the field winding together"
+      },
+      {
+        "id": "B",
+        "text": "reducing the supply voltage until the motor stops and restarts backwards"
+      },
+      {
+        "id": "C",
+        "text": "reversing the current through either the armature or the field winding, but not both"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.12 DC Motor / Generator Theory",
+        "locator": "Appendix I, 3.12",
+        "note": "Syllabus point tested: DC Motor / Generator Theory — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque direction depends on the directions of flux and armature current; reversing one reverses the force, while reversing both leaves the torque direction unchanged.",
+      "whyOthersAreWrong": {
+        "A": "Reversing both flux and current gives two reversals, so the motor keeps turning the same way.",
+        "B": "Lowering the voltage only slows the motor; it cannot reverse its direction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "EASA-M10-176",
+    "examCode": "EASA-M10",
+    "topicPath": [
+      {
+        "code": "10.10",
+        "title": "Cybersecurity in Aviation Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Part-IS, introduced by Regulation (EU) 2023/203, requires organisations such as Part-145 and Part-CAMO to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Establish an information security management system (ISMS) to manage information security risks"
+      },
+      {
+        "id": "B",
+        "text": "Replace all paper records with a single public website in full, subject to competent authority approval"
+      },
+      {
+        "id": "C",
+        "text": "Stop using any electronic maintenance data systems"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) 2023/203 (Part-IS)",
+        "area": "Appendix I — Module 10: Aviation Legislation",
+        "topic": "10.10 Cybersecurity in Aviation Maintenance",
+        "locator": "IS.I.OR.200",
+        "note": "Part-IS organisation requirements are Annex II (Part-IS.I.OR) to Regulation (EU) 2023/203, applicable from 22 February 2026; IS.I.OR.200 requires the ISMS."
+      }
+    ],
+    "explanation": {
+      "correct": "Part-IS requires in-scope organisations to identify and manage information security risks that could affect aviation safety, through an information security management system.",
+      "whyOthersAreWrong": {
+        "B": "Part-IS does not require publishing records publicly — the opposite of security.",
+        "C": "Electronic systems remain in use, but must be secured."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B2:1",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M10-177",
+    "examCode": "EASA-M10",
+    "topicPath": [
+      {
+        "code": "10.10",
+        "title": "Cybersecurity in Aviation Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is cybersecurity directly relevant to aircraft maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aircraft maintenance uses no computers, so the risk is theoretical only in full, as applicable"
+      },
+      {
+        "id": "B",
+        "text": "Maintenance depends on digital data and systems whose corruption could affect airworthiness"
+      },
+      {
+        "id": "C",
+        "text": "Cyber threats affect only airline ticket sales systems"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) 2023/203 (Part-IS)",
+        "area": "Appendix I — Module 10: Aviation Legislation",
+        "topic": "10.10 Cybersecurity in Aviation Maintenance",
+        "locator": "Appendix I, 10.10",
+        "note": "Compromised maintenance data/systems are an airworthiness risk."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronic maintenance data, electronic signatures, networked test equipment and record systems are all part of maintenance; tampering or ransomware could corrupt data used to release aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Modern maintenance is heavily computerised.",
+        "C": "Operational and maintenance systems are in scope, not only sales."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B2:1",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M10-178",
+    "examCode": "EASA-M10",
+    "topicPath": [
+      {
+        "code": "10.10",
+        "title": "Cybersecurity in Aviation Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Under Part-IS, an information security incident that could affect aviation safety must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kept confidential inside the IT department permanently, as set out in the approved exposition"
+      },
+      {
+        "id": "B",
+        "text": "Deleted from the system logs to remove the evidence before anyone investigates"
+      },
+      {
+        "id": "C",
+        "text": "Reported through the organisation's reporting scheme, in line with occurrence reporting requirements"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) 2023/203 (Part-IS)",
+        "area": "Appendix I — Module 10: Aviation Legislation",
+        "topic": "10.10 Cybersecurity in Aviation Maintenance",
+        "locator": "IS.I.OR.230",
+        "note": "IS.I.OR.230 sets the external reporting scheme: report to the competent authority as soon as possible and no later than 72 hours after becoming aware, unless exceptional circumstances prevent it. IS.I.OR.215 covers internal reporting."
+      }
+    ],
+    "explanation": {
+      "correct": "Organisations must detect and respond to information security incidents, report them internally (IS.I.OR.215), and report incidents or vulnerabilities that may be a significant risk to aviation safety to the competent authority as soon as possible and no later than 72 hours after becoming aware of them (IS.I.OR.230).",
+      "whyOthersAreWrong": {
+        "A": "Safety-relevant incidents must be reported, not hidden.",
+        "B": "Logs are evidence and must be preserved, not deleted."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B2:1",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M10-179",
+    "examCode": "EASA-M10",
+    "topicPath": [
+      {
+        "code": "10.10",
+        "title": "Cybersecurity in Aviation Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A common cyber threat to maintenance personnel is phishing, which aims to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trick staff into revealing credentials or installing malware through deceptive messages"
+      },
+      {
+        "id": "B",
+        "text": "Improve the speed of the organisation's email system"
+      },
+      {
+        "id": "C",
+        "text": "Provide staff with legitimate software updates by email, under the applicable requirements"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) 2023/203 (Part-IS)",
+        "area": "Appendix I — Module 10: Aviation Legislation",
+        "topic": "10.10 Cybersecurity in Aviation Maintenance",
+        "locator": "Appendix I, 10.10",
+        "note": "Phishing/social engineering is a primary entry route for attackers."
+      }
+    ],
+    "explanation": {
+      "correct": "Phishing uses deceptive emails or messages to steal passwords or deliver malware; staff awareness, verification of unexpected messages and reporting suspicious mail are key defences.",
+      "whyOthersAreWrong": {
+        "B": "Phishing degrades security; it does not improve email.",
+        "C": "Updates come through controlled IT channels, not unexpected email links."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B2:1",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M10-180",
+    "examCode": "EASA-M10",
+    "topicPath": [
+      {
+        "code": "10.10",
+        "title": "Cybersecurity in Aviation Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Good information security practice for certifying staff using electronic records includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sharing one team password so anyone can sign records quickly during shift handovers and night shifts"
+      },
+      {
+        "id": "B",
+        "text": "Protecting personal credentials, locking devices, and using only approved systems for records"
+      },
+      {
+        "id": "C",
+        "text": "Downloading maintenance data from any website that offers it free of charge"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) 2023/203 (Part-IS)",
+        "area": "Appendix I — Module 10: Aviation Legislation",
+        "topic": "10.10 Cybersecurity in Aviation Maintenance",
+        "locator": "IS.I.OR.240",
+        "note": "Awareness and competence duties flow from IS.I.OR.240 (personnel requirements) and the organisation's ISMS."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronic release and record systems rely on individual credentials and controlled access; sharing passwords destroys traceability, and data must come from controlled, approved sources.",
+      "whyOthersAreWrong": {
+        "A": "Shared passwords break the personal accountability of certification.",
+        "C": "Uncontrolled data sources are both a security and an airworthiness risk."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B2:1",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 2
+  }
+]

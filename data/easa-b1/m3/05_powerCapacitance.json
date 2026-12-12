@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "EASA-M3-091",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electrical power in a DC circuit is calculated from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "P = V ÷ I"
+      },
+      {
+        "id": "B",
+        "text": "P = I ÷ R"
+      },
+      {
+        "id": "C",
+        "text": "P = V × I"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Power is the product of voltage and current: P = V × I, giving watts when V is in volts and I in amperes.",
+      "whyOthersAreWrong": {
+        "A": "Dividing voltage by current gives resistance, not power.",
+        "B": "Current divided by resistance is not a power formula; the alternatives are P = I²R and P = V²/R."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-092",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft bus supplies 28 V to a load drawing 5 A. The power consumed is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "140 W"
+      },
+      {
+        "id": "B",
+        "text": "5.6 W"
+      },
+      {
+        "id": "C",
+        "text": "33 W"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "P = V × I = 28 × 5 = 140 W.",
+      "whyOthersAreWrong": {
+        "B": "5.6 W comes from calculating V ÷ I instead of V × I.",
+        "C": "33 W comes from adding V and I instead of multiplying."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-093",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A current of 2 A flows through a 10 Ω resistor. The power dissipated is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 W"
+      },
+      {
+        "id": "B",
+        "text": "40 W"
+      },
+      {
+        "id": "C",
+        "text": "5 W"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "P = I²R = 2² × 10 = 4 × 10 = 40 W.",
+      "whyOthersAreWrong": {
+        "A": "20 W comes from using I × R (= V) and calling it power.",
+        "C": "5 W comes from calculating R ÷ I, which is not a power formula."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-094",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A voltage of 24 V is applied across a 12 Ω resistor. The power dissipated is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 W"
+      },
+      {
+        "id": "B",
+        "text": "48 W"
+      },
+      {
+        "id": "C",
+        "text": "288 W"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "P = V²/R = 24² ÷ 12 = 576 ÷ 12 = 48 W. (Check: I = 24 ÷ 12 = 2 A, P = V × I = 24 × 2 = 48 W.)",
+      "whyOthersAreWrong": {
+        "A": "2 A is the current, not the power; the units give it away.",
+        "C": "288 W comes from using V × R ÷ ... i.e. multiplying where division is required (24 × 12)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-095",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 100 W lamp is switched on for 2 hours. The energy consumed is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 Wh"
+      },
+      {
+        "id": "B",
+        "text": "0.2 J"
+      },
+      {
+        "id": "C",
+        "text": "200 Wh"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Energy = power × time = 100 W × 2 h = 200 Wh (= 0.2 kWh = 720 000 J).",
+      "whyOthersAreWrong": {
+        "A": "50 Wh comes from dividing power by time instead of multiplying.",
+        "B": "0.2 is the figure in kWh, not in joules; 200 Wh equals 720 000 J."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-096",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A motor takes 100 W of electrical power and delivers 80 W of mechanical power. Its efficiency is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "80 %"
+      },
+      {
+        "id": "B",
+        "text": "125 %"
+      },
+      {
+        "id": "C",
+        "text": "20 %"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Efficiency = useful output ÷ total input × 100 = 80 ÷ 100 × 100 = 80 %.",
+      "whyOthersAreWrong": {
+        "B": "125 % comes from inverting the ratio; efficiency can never exceed 100 %.",
+        "C": "20 % is the proportion of power lost (wasted as heat), not the efficiency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-097",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Maximum power is transferred from a source to a load when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The load resistance is infinitely large (open circuit)"
+      },
+      {
+        "id": "B",
+        "text": "The load resistance is zero"
+      },
+      {
+        "id": "C",
+        "text": "Load resistance equals the source internal resistance"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The maximum power transfer theorem: the load receives maximum power when its resistance matches the internal resistance of the source (at which point efficiency is 50 %).",
+      "whyOthersAreWrong": {
+        "A": "An infinite load resistance (open circuit) draws no current, so no power is transferred.",
+        "B": "A zero load resistance (short circuit) has no voltage across it, so the load receives no power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-098",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The power dissipated in a resistor appears as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat"
+      },
+      {
+        "id": "B",
+        "text": "Light only"
+      },
+      {
+        "id": "C",
+        "text": "Stored charge"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A resistor converts electrical energy into heat; this is why resistors have power ratings and can overheat if overloaded.",
+      "whyOthersAreWrong": {
+        "B": "Only devices designed as lamps convert a significant part of the energy to light.",
+        "C": "A resistor does not store charge; storage is the function of a capacitor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-099",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A heater dissipates 50 W for 10 s. The energy converted is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 J"
+      },
+      {
+        "id": "B",
+        "text": "500 J"
+      },
+      {
+        "id": "C",
+        "text": "60 J"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Energy = power × time = 50 W × 10 s = 500 J, since one watt is one joule per second.",
+      "whyOthersAreWrong": {
+        "A": "5 J comes from dividing power by time instead of multiplying.",
+        "C": "60 J comes from adding power and time instead of multiplying."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-100",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.8",
+        "title": "Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A load consumes 120 W from a 24 V supply. The current drawn is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.2 A"
+      },
+      {
+        "id": "B",
+        "text": "2 880 A"
+      },
+      {
+        "id": "C",
+        "text": "5 A"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.8 Power",
+        "locator": "Appendix I, 3.8",
+        "note": "Syllabus point tested: power at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "I = P ÷ V = 120 ÷ 24 = 5 A.",
+      "whyOthersAreWrong": {
+        "A": "0.2 A comes from calculating V ÷ P instead of P ÷ V.",
+        "B": "2 880 A comes from multiplying P by V instead of dividing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-101",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A capacitor stores energy in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A magnetic field around its plates"
+      },
+      {
+        "id": "B",
+        "text": "An electric field between its plates"
+      },
+      {
+        "id": "C",
+        "text": "Chemical bonds in its dielectric"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A capacitor stores energy in the electric field set up between its charged plates by the potential difference across them.",
+      "whyOthersAreWrong": {
+        "A": "A magnetic field is where an inductor stores its energy.",
+        "C": "A capacitor involves no chemical reaction; that is how a battery stores energy."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-102",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The unit of capacitance is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Farad"
+      },
+      {
+        "id": "B",
+        "text": "Henry"
+      },
+      {
+        "id": "C",
+        "text": "Ohm"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Capacitance is measured in farads; practical capacitors are usually rated in microfarads (µF) or picofarads (pF) because one farad is a very large capacitance.",
+      "whyOthersAreWrong": {
+        "B": "The henry is the unit of inductance.",
+        "C": "The ohm is the unit of resistance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-103",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 10 µF capacitor is connected to a 12 V supply. The charge stored is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.2 µC"
+      },
+      {
+        "id": "B",
+        "text": "22 µC"
+      },
+      {
+        "id": "C",
+        "text": "120 µC"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Q = C × V = 10 µF × 12 V = 120 µC.",
+      "whyOthersAreWrong": {
+        "A": "1.2 µC comes from dividing C by V (with unit slips) instead of multiplying.",
+        "B": "22 µC comes from adding the two numbers instead of multiplying."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-104",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The capacitance of a parallel-plate capacitor increases when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The plate area is increased"
+      },
+      {
+        "id": "B",
+        "text": "The plate separation is increased"
+      },
+      {
+        "id": "C",
+        "text": "The plate area is decreased"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Capacitance is directly proportional to plate area: C ∝ A/d, so a larger plate area stores more charge at the same voltage.",
+      "whyOthersAreWrong": {
+        "B": "Capacitance is inversely proportional to separation, so increasing the gap decreases capacitance.",
+        "C": "Decreasing the area decreases the capacitance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-105",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the distance between the plates of a capacitor is increased, its capacitance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases"
+      },
+      {
+        "id": "B",
+        "text": "Decreases"
+      },
+      {
+        "id": "C",
+        "text": "Stays the same"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "C ∝ A/d: increasing the plate separation d reduces the capacitance.",
+      "whyOthersAreWrong": {
+        "A": "The relationship is inverse, so capacitance cannot increase with greater separation.",
+        "C": "Separation is one of the three factors (with area and dielectric) that set capacitance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-106",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inserting a dielectric material between the plates of a capacitor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreases its capacitance"
+      },
+      {
+        "id": "B",
+        "text": "Has no effect on capacitance"
+      },
+      {
+        "id": "C",
+        "text": "Increases its capacitance"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A dielectric increases capacitance by the factor of its relative permittivity, because the material polarises and allows more charge to be stored at the same voltage.",
+      "whyOthersAreWrong": {
+        "A": "A dielectric raises, not lowers, the capacitance compared with air or vacuum.",
+        "B": "The choice of dielectric is one of the main factors determining capacitance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-107",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Capacitors connected in series have a total capacitance that is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less than the smallest individual capacitance"
+      },
+      {
+        "id": "B",
+        "text": "Equal to the sum of the capacitances"
+      },
+      {
+        "id": "C",
+        "text": "Equal to the largest capacitance"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Series capacitors combine by the reciprocal rule, like resistors in parallel, so the total is always less than the smallest individual value.",
+      "whyOthersAreWrong": {
+        "B": "Summing the values is the rule for capacitors in parallel.",
+        "C": "The series total is smaller than any single capacitor, including the largest."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-108",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Capacitors connected in parallel have a total capacitance equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The product of the capacitances"
+      },
+      {
+        "id": "B",
+        "text": "The sum of the individual capacitances"
+      },
+      {
+        "id": "C",
+        "text": "Less than the smallest capacitance"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In parallel the effective plate area is increased, so capacitances simply add: C total = C1 + C2 + …",
+      "whyOthersAreWrong": {
+        "A": "A product of capacitances is not the rule for either connection.",
+        "C": "A total less than the smallest value describes capacitors in series."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-109",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 10 µF and a 22 µF capacitor are connected in parallel. The total capacitance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "6.9 µF"
+      },
+      {
+        "id": "B",
+        "text": "220 µF"
+      },
+      {
+        "id": "C",
+        "text": "32 µF"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In parallel, C total = 10 + 22 = 32 µF.",
+      "whyOthersAreWrong": {
+        "A": "6.9 µF is the series combination of the two values (10 × 22 ÷ 32).",
+        "B": "220 µF comes from multiplying the two values, which is not the parallel rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-110",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Two 10 µF capacitors are connected in series. The total capacitance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 µF"
+      },
+      {
+        "id": "B",
+        "text": "5 µF"
+      },
+      {
+        "id": "C",
+        "text": "10 µF"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "For two equal capacitors in series, C total = C ÷ 2 = 10 ÷ 2 = 5 µF. (Reciprocal check: 1/10 + 1/10 = 2/10, so C = 5 µF.)",
+      "whyOthersAreWrong": {
+        "A": "20 µF is the total if the two capacitors were in parallel.",
+        "C": "Series connection always reduces the total below the single value."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-111",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 100 µF capacitor is charged to 10 V. The energy stored is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 mJ"
+      },
+      {
+        "id": "B",
+        "text": "0.5 J"
+      },
+      {
+        "id": "C",
+        "text": "5 mJ"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Energy = ½CV² = 0.5 × 100 × 10⁻⁶ F × 10² V² = 0.5 × 100 × 10⁻⁶ × 100 = 0.005 J = 5 mJ.",
+      "whyOthersAreWrong": {
+        "A": "50 mJ is ten times too large — a power-of-ten slip in converting microfarads.",
+        "B": "0.5 J comes from omitting the ½ factor and also slipping a power of ten."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-112",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 100 µF capacitor charges through a 10 kΩ resistor. The time constant of the circuit is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 s"
+      },
+      {
+        "id": "B",
+        "text": "0.1 s"
+      },
+      {
+        "id": "C",
+        "text": "10 s"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "τ = R × C = 10 000 Ω × 100 × 10⁻⁶ F = 10 000 × 0.0001 = 1 s.",
+      "whyOthersAreWrong": {
+        "B": "0.1 s would result from using 1 kΩ instead of 10 kΩ.",
+        "C": "10 s would result from using 1 000 µF instead of 100 µF."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-113",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During charging, after a time equal to one time constant (τ), a capacitor has charged to approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 % of its final charge"
+      },
+      {
+        "id": "B",
+        "text": "100 % of its final charge"
+      },
+      {
+        "id": "C",
+        "text": "63 % of its final charge"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The charge rises exponentially; after one time constant it reaches about 63 % of the final value, after which the rate of charging falls.",
+      "whyOthersAreWrong": {
+        "A": "The exponential curve is not linear, so the half-way point is not at one time constant.",
+        "B": "Full charge is approached only after about five time constants."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-114",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A charging capacitor is considered fully charged after approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Five time constants"
+      },
+      {
+        "id": "B",
+        "text": "One time constant"
+      },
+      {
+        "id": "C",
+        "text": "Half a time constant"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "After 5τ the charge has reached over 99 % of its final value, so for practical purposes the capacitor is fully charged.",
+      "whyOthersAreWrong": {
+        "B": "After one time constant the charge is only about 63 % of final.",
+        "C": "After half a time constant the charge is only about 39 % of final."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-115",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Once fully charged, a capacitor in a DC circuit behaves as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A short circuit path"
+      },
+      {
+        "id": "B",
+        "text": "An open circuit, blocking steady DC"
+      },
+      {
+        "id": "C",
+        "text": "A resistor of fixed ohmic value"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "When charging is complete, no more current flows in that branch: the capacitor blocks steady DC, although it passes the transient charging current.",
+      "whyOthersAreWrong": {
+        "A": "A discharged capacitor initially behaves more like a low resistance; a charged one blocks current.",
+        "C": "A capacitor's opposition is not a fixed resistance; it depends on the rate of change of voltage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-116",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.9",
+        "title": "Capacitance/Capacitor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The dielectric strength of a capacitor's insulation determines:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The maximum voltage it can withstand before breakdown"
+      },
+      {
+        "id": "B",
+        "text": "The capacitance value of the component in farads"
+      },
+      {
+        "id": "C",
+        "text": "The time constant of the charging circuit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.9 Capacitance and Capacitor",
+        "locator": "Appendix I, 3.9",
+        "note": "Syllabus point tested: capacitance and capacitor at the level shown in the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Dielectric strength is the maximum electric field/voltage the insulating material can withstand; exceeding the rated working voltage can puncture the dielectric and destroy the capacitor.",
+      "whyOthersAreWrong": {
+        "B": "Capacitance is set by plate area, separation and permittivity, not by dielectric strength.",
+        "C": "The time constant is set by R × C, not by the dielectric strength."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

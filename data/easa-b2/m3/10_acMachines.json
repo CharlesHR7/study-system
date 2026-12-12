@@ -1,0 +1,716 @@
+[
+  {
+    "id": "EASA-M3-207",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A loop rotating at constant speed in a uniform magnetic field produces a sinusoidal EMF. The induced EMF is at its maximum when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the plane of the loop is at right angles to the field, so the flux linking the loop is at its maximum value"
+      },
+      {
+        "id": "B",
+        "text": "the plane of the loop is parallel to the field, so the conductors are cutting flux at the greatest rate"
+      },
+      {
+        "id": "C",
+        "text": "the loop is stationary at the neutral position between the poles"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "EMF depends on the rate of change of flux linkage, not on the flux itself; with the loop plane parallel to the field the flux linkage is zero but changing fastest, giving peak EMF.",
+      "whyOthersAreWrong": {
+        "A": "At right angles to the field the flux linkage is maximum but momentarily not changing, so the induced EMF is zero at that instant.",
+        "C": "A stationary loop has no change of flux linkage and therefore no induced EMF."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-208",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Most large AC generators (alternators) are of the revolving-field type, in which",
+    "options": [
+      {
+        "id": "A",
+        "text": "the armature rotates inside a stationary field, and the full output current passes through slip rings"
+      },
+      {
+        "id": "B",
+        "text": "both the armature and the field rotate together on the same shaft"
+      },
+      {
+        "id": "C",
+        "text": "the field rotates inside a stationary armature, so the output is taken from fixed stator windings"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "With a revolving field, only the small DC excitation passes through the slip rings, and the heavy output current is taken from stationary stator windings that are easier to insulate and cool.",
+      "whyOthersAreWrong": {
+        "A": "That describes the revolving-armature type, limited to small machines because the full output must pass through sliding contacts.",
+        "B": "If both rotated together there would be no relative motion and no generation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-209",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a three-phase alternator, the three stator windings are displaced from each other by",
+    "options": [
+      {
+        "id": "A",
+        "text": "90 electrical degrees, producing three voltages mutually displaced by 90 degrees in time"
+      },
+      {
+        "id": "B",
+        "text": "60 electrical degrees, producing three voltages mutually displaced by 60 degrees"
+      },
+      {
+        "id": "C",
+        "text": "120 electrical degrees, producing three voltages mutually displaced by 120 degrees"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Three-phase windings are spaced at 120 electrical degrees so that the generated voltages form a balanced three-phase set.",
+      "whyOthersAreWrong": {
+        "A": "90-degree spacing gives a two-phase system, not three-phase.",
+        "B": "60-degree spacing does not produce a balanced three-phase voltage set."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-210",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft three-phase alternator is normally star connected to give 115 V phase / 200 V line because in star connection",
+    "options": [
+      {
+        "id": "A",
+        "text": "the line voltage equals the phase voltage and the line current is sqrt(3) times the phase current"
+      },
+      {
+        "id": "B",
+        "text": "line voltage is sqrt(3) times phase voltage and line current equals phase current, with a neutral available"
+      },
+      {
+        "id": "C",
+        "text": "both the line voltage and the line current are sqrt(3) times their phase values"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Star connection gives VL = sqrt(3) x Vph (1.732 x 115 = 200 V) and IL = Iph, and provides a neutral for single-phase 115 V loads.",
+      "whyOthersAreWrong": {
+        "A": "Line voltage equal to phase voltage with the sqrt(3) factor on current is the delta connection, not star.",
+        "C": "The sqrt(3) factor applies to voltage only in star; it never applies to both quantities in either connection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-211",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A delta connected alternator or load has the characteristic that",
+    "options": [
+      {
+        "id": "A",
+        "text": "line voltage is sqrt(3) times phase voltage, and line current equals phase current"
+      },
+      {
+        "id": "B",
+        "text": "line voltage and line current both equal their phase values"
+      },
+      {
+        "id": "C",
+        "text": "line voltage equals phase voltage, and line current is sqrt(3) times the phase current"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In delta the windings are connected across the lines, so each phase sees the full line voltage, while each line current is the phasor combination of two phase currents, giving IL = sqrt(3) x Iph.",
+      "whyOthersAreWrong": {
+        "A": "That pairing of relationships describes the star connection, not delta.",
+        "B": "In neither connection are both line quantities simply equal to the phase quantities."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-212",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A permanent magnet generator (PMG) produces its excitation by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a separate battery supply feeding the rotor field winding through slip rings and carbon brushes"
+      },
+      {
+        "id": "B",
+        "text": "the residual magnetism of the stator core alone, with a stationary rotor"
+      },
+      {
+        "id": "C",
+        "text": "permanent magnets on the rotor, so no external excitation supply is needed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In a PMG the rotor carries permanent magnets; rotation induces the output directly, making the PMG a reliable excitation source (e.g. for the main alternator's regulator) whose voltage and frequency follow shaft speed.",
+      "whyOthersAreWrong": {
+        "A": "Battery-fed field windings through slip rings describe a conventionally excited machine, not a PMG.",
+        "B": "Residual magnetism alone is not a PMG, and a stationary rotor generates nothing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-213",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The frequency of the output of an AC generator is determined by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the output voltage and the load current drawn from the generator"
+      },
+      {
+        "id": "B",
+        "text": "the number of poles and the speed of rotation, through f = (P/2) x (N/60)"
+      },
+      {
+        "id": "C",
+        "text": "the strength of the field excitation applied to the rotor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Each pole pair produces one cycle per revolution, so f = (P/2) x (N/60); constant frequency in aircraft systems is maintained by controlling drive speed.",
+      "whyOthersAreWrong": {
+        "A": "Voltage and load current do not set the frequency of the machine.",
+        "C": "Excitation strength controls the output voltage, not the frequency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-214",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.17",
+        "title": "AC Generators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a two-phase alternator system, the two phase voltages are displaced from each other by",
+    "options": [
+      {
+        "id": "A",
+        "text": "90 degrees"
+      },
+      {
+        "id": "B",
+        "text": "120 degrees"
+      },
+      {
+        "id": "C",
+        "text": "60 degrees"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.17 AC Generators",
+        "locator": "Appendix I, 3.17",
+        "note": "Syllabus point tested: AC Generators — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A two-phase system uses two windings displaced by 90 electrical degrees, giving two voltages in quadrature.",
+      "whyOthersAreWrong": {
+        "B": "120 degrees is the displacement of a three-phase system.",
+        "C": "60 degrees is not the standard displacement for either the two-phase or three-phase system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-215",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A synchronous motor runs at",
+    "options": [
+      {
+        "id": "A",
+        "text": "synchronous speed, locked to the supply frequency and pole number, with DC rotor excitation"
+      },
+      {
+        "id": "B",
+        "text": "a speed slightly below synchronous speed, the difference from synchronous speed being the slip"
+      },
+      {
+        "id": "C",
+        "text": "whatever speed the load demands, independent of the supply frequency"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The rotor of a synchronous motor locks in step with the rotating stator field, running at Ns = 120f / P exactly, with its rotor poles excited by DC.",
+      "whyOthersAreWrong": {
+        "B": "Running below synchronous speed by the slip is the behaviour of an induction motor, not a synchronous motor.",
+        "C": "Its speed is fixed by frequency and pole number, not chosen by the load."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-216",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An induction motor develops torque because",
+    "options": [
+      {
+        "id": "A",
+        "text": "direct current is fed to the rotor through slip rings from an external supply"
+      },
+      {
+        "id": "B",
+        "text": "the rotating field induces currents in the rotor that interact with the field to give torque"
+      },
+      {
+        "id": "C",
+        "text": "the rotor locks magnetically onto the stator field and rotates in exact step with it at all loads"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The rotating field cuts the rotor conductors and induces currents in them; the force on those current-carrying conductors in the field drives the rotor in the direction of the field.",
+      "whyOthersAreWrong": {
+        "A": "In a squirrel-cage induction motor the rotor has no external supply or slip rings for excitation.",
+        "C": "Locking in step with the field describes a synchronous motor; an induction rotor must slip behind the field to have currents induced."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-217",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 4-pole induction motor on a 50 Hz supply has a synchronous speed of 1 500 rev/min and runs at 1 440 rev/min on load. Its slip is",
+    "options": [
+      {
+        "id": "A",
+        "text": "6%"
+      },
+      {
+        "id": "B",
+        "text": "4%"
+      },
+      {
+        "id": "C",
+        "text": "96%"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Slip = (Ns - Nr) / Ns x 100 = (1 500 - 1 440) / 1 500 x 100 = 60 / 1 500 x 100 = 4%.",
+      "whyOthersAreWrong": {
+        "A": "6% would need a speed difference of 90 rev/min; the actual difference is 60 rev/min.",
+        "C": "96% is the rotor speed expressed as a percentage of synchronous speed, not the slip."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-218",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A capacitor-start single-phase induction motor produces a rotating field by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a capacitor in series with a starting winding, giving its current a phase shift"
+      },
+      {
+        "id": "B",
+        "text": "a shading ring on part of each pole, which delays the flux through the shaded part of the pole face"
+      },
+      {
+        "id": "C",
+        "text": "feeding the single winding from two phases of a three-phase supply"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The capacitor gives the auxiliary winding current a phase lead, so the two winding currents are out of phase and together set up a rotating field that starts the motor.",
+      "whyOthersAreWrong": {
+        "B": "A shading ring is the shaded-pole method, a different (and weaker) way of producing a rotating field.",
+        "C": "The motor runs from a single-phase supply; no second supply phase is used."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-219",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A shaded-pole motor is characterised by",
+    "options": [
+      {
+        "id": "A",
+        "text": "low starting torque, with rotation from the unshaded to the shaded part of the pole"
+      },
+      {
+        "id": "B",
+        "text": "high starting torque and a direction of rotation easily reversed by swapping any two supply leads"
+      },
+      {
+        "id": "C",
+        "text": "constant speed locked to the supply frequency regardless of load"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The shading coil delays the flux in the shaded part of the pole, sweeping the field across the pole face from unshaded to shaded and dragging the rotor that way; starting torque is small.",
+      "whyOthersAreWrong": {
+        "B": "Shaded-pole motors have low, not high, starting torque, and their direction is fixed by construction.",
+        "C": "A shaded-pole motor is an induction motor and slips with load; it is not a synchronous machine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-220",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.18",
+        "title": "AC Motors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The speed of a squirrel-cage induction motor is most effectively controlled by",
+    "options": [
+      {
+        "id": "A",
+        "text": "varying the supply frequency; reversing any two supply phases reverses the rotation"
+      },
+      {
+        "id": "B",
+        "text": "inserting variable resistance in the rotor circuit through slip rings fitted on the rotor shaft"
+      },
+      {
+        "id": "C",
+        "text": "varying the DC excitation applied to the rotor field winding"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.18 AC Motors",
+        "locator": "Appendix I, 3.18",
+        "note": "Syllabus point tested: AC Motors — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Induction motor speed follows the rotating field speed Ns = 120f / P, so frequency control (or pole changing) controls speed; swapping two phases reverses the field's rotation and hence the motor. Reversal is by phase swapping, not by reversing the whole supply.",
+      "whyOthersAreWrong": {
+        "B": "A squirrel-cage rotor has no slip rings or external rotor circuit in which to insert resistance; that applies to wound-rotor machines.",
+        "C": "A squirrel-cage rotor has no field winding and receives no DC excitation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

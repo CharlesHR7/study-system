@@ -1,0 +1,814 @@
+[
+  {
+    "id": "EASA-M3-191",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transformer works on the principle of mutual induction and therefore requires",
+    "options": [
+      {
+        "id": "A",
+        "text": "a changing (alternating) flux linking both windings, so it operates on AC and not on steady DC"
+      },
+      {
+        "id": "B",
+        "text": "a steady direct current in the primary, which sets up a constant flux in the core"
+      },
+      {
+        "id": "C",
+        "text": "direct electrical connection between the primary and secondary windings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "The primary current's alternating flux links the secondary and induces its EMF by mutual induction; a steady DC flux does not change and induces nothing after switch-on.",
+      "whyOthersAreWrong": {
+        "B": "A constant flux induces no secondary EMF; on steady DC a transformer gives no output and the primary may overheat.",
+        "C": "In a standard transformer the windings are electrically separate and coupled only magnetically; that isolation is a key feature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-192",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transformer has 1 000 primary turns and 100 secondary turns, and is supplied at 115 V AC. Neglecting losses, the secondary voltage is",
+    "options": [
+      {
+        "id": "A",
+        "text": "115 V"
+      },
+      {
+        "id": "B",
+        "text": "11.5 V"
+      },
+      {
+        "id": "C",
+        "text": "1 150 V"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Vs / Vp = Ns / Np, so Vs = 115 x (100 / 1 000) = 115 x 0.1 = 11.5 V.",
+      "whyOthersAreWrong": {
+        "A": "115 V would need a 1:1 turns ratio; here the secondary has one tenth of the primary turns.",
+        "C": "1 150 V inverts the turns ratio; with fewer secondary turns the transformer steps down, not up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-193",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The secondary of an ideal transformer delivers 5 A at 24 V from a 115 V supply. Neglecting losses, the primary current is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.04 A"
+      },
+      {
+        "id": "B",
+        "text": "5.00 A"
+      },
+      {
+        "id": "C",
+        "text": "24.0 A"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "For an ideal transformer, input power = output power: Ip = (Vs x Is) / Vp = (24 x 5) / 115 = 120 / 115 = 1.04 A.",
+      "whyOthersAreWrong": {
+        "B": "5 A ignores the voltage ratio; stepping voltage down steps current up on the secondary side, so the primary current is smaller.",
+        "C": "24 A simply copies the secondary voltage figure; current must be found from the power balance."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-194",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Eddy-current losses in a transformer core are reduced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "building the core from a single solid block of high-grade steel"
+      },
+      {
+        "id": "B",
+        "text": "increasing the thickness of the core laminations as much as possible"
+      },
+      {
+        "id": "C",
+        "text": "building the core from thin laminations insulated from each other"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Laminating the core breaks the eddy-current paths into thin, insulated sections, greatly increasing their resistance and reducing the circulating currents and their heating loss.",
+      "whyOthersAreWrong": {
+        "A": "A solid core offers wide, low-resistance paths in which large eddy currents circulate and overheat the core.",
+        "B": "Thicker laminations widen the eddy-current paths and increase the loss; the laminations are made as thin as practicable."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-195",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transformer is energised with its secondary on open circuit (no load). In this condition the primary current is",
+    "options": [
+      {
+        "id": "A",
+        "text": "at its maximum value, because no load current is being drawn from the secondary winding at all"
+      },
+      {
+        "id": "B",
+        "text": "small, consisting mainly of the magnetising current that sets up the flux in the core"
+      },
+      {
+        "id": "C",
+        "text": "exactly zero, because no current can flow in the primary until a load is connected to the secondary"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "On no load the primary draws only the small no-load current: a magnetising component creating the flux and a small in-phase component covering hysteresis and eddy-current losses.",
+      "whyOthersAreWrong": {
+        "A": "Maximum primary current occurs at full load, not on open circuit.",
+        "C": "The magnetising current must flow to establish the core flux, so the primary current is small but not zero."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-196",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When a load is connected to the secondary of a transformer and draws current, the primary current increases because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the secondary flux opposes the core flux, and the primary draws more current to restore the flux"
+      },
+      {
+        "id": "B",
+        "text": "the load is connected directly across the primary winding through the core"
+      },
+      {
+        "id": "C",
+        "text": "the resistance of the primary winding falls steadily as the secondary load rises during operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "By Lenz's law the secondary ampere-turns oppose the core flux; the primary responds by drawing additional current whose ampere-turns balance the secondary's, keeping the core flux almost constant.",
+      "whyOthersAreWrong": {
+        "B": "The windings are not electrically connected; energy transfers through the magnetic circuit, not through the core as a conductor.",
+        "C": "Winding resistance does not fall with load; if anything it rises slightly as the windings warm."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-197",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transformer delivers an output of 450 W for an input of 500 W. Its efficiency is",
+    "options": [
+      {
+        "id": "A",
+        "text": "90%"
+      },
+      {
+        "id": "B",
+        "text": "95%"
+      },
+      {
+        "id": "C",
+        "text": "111%"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Efficiency = output / input x 100 = 450 / 500 x 100 = 90%. The missing 50 W is lost as copper and iron losses.",
+      "whyOthersAreWrong": {
+        "B": "95% would need losses of only 25 W on a 500 W input; here the loss is 500 - 450 = 50 W.",
+        "C": "Efficiency cannot exceed 100%; 111% comes from inverting the ratio (500 / 450)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-198",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The dot markings on transformer windings indicate terminals that",
+    "options": [
+      {
+        "id": "A",
+        "text": "must always be connected together whenever the transformer is installed in the aircraft electrical system"
+      },
+      {
+        "id": "B",
+        "text": "terminals of the same instantaneous polarity, which matters when windings are paralleled or series-connected"
+      },
+      {
+        "id": "C",
+        "text": "identify the high-voltage winding, the undotted terminals identifying the low-voltage winding of the unit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Dots mark corresponding ends of windings: when current enters a dotted primary terminal, the dotted secondary terminal is positive with respect to its undotted end, defining the winding polarity.",
+      "whyOthersAreWrong": {
+        "A": "Dotted terminals are reference marks, not terminals to be joined together as a rule.",
+        "C": "Dots can appear on any winding; they indicate relative polarity, not voltage level."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-199",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A balanced three-phase load is supplied at a line voltage of 200 V, takes a line current of 10 A at a power factor of 0.85. The total true power is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.70 kW"
+      },
+      {
+        "id": "B",
+        "text": "2.94 kW"
+      },
+      {
+        "id": "C",
+        "text": "2.00 kW"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "P = sqrt(3) x VL x IL x cos(phi) = 1.732 x 200 x 10 x 0.85 = 2 944 W, approximately 2.94 kW.",
+      "whyOthersAreWrong": {
+        "A": "1.70 kW is VL x IL x cos(phi) without the sqrt(3) factor for three phases (200 x 10 x 0.85).",
+        "C": "2.00 kW is VL x IL without either the sqrt(3) factor or the power factor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-200",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a star (wye) connected three-phase system with a phase voltage of 115 V, the line voltage is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "200 V"
+      },
+      {
+        "id": "B",
+        "text": "115 V"
+      },
+      {
+        "id": "C",
+        "text": "345 V"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In star, VL = sqrt(3) x Vphase = 1.732 x 115 = 199 V, approximately 200 V — the basis of the aircraft 115/200 V system. Line current equals phase current in star.",
+      "whyOthersAreWrong": {
+        "B": "115 V is the phase voltage itself; line voltage in star is greater by the sqrt(3) factor.",
+        "C": "345 V is 3 x 115; the star relationship uses sqrt(3), not 3."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-201",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a delta connected three-phase load, each phase winding carries 10 A. The line current is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "10.0 A"
+      },
+      {
+        "id": "B",
+        "text": "30.0 A"
+      },
+      {
+        "id": "C",
+        "text": "17.3 A"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "In delta, IL = sqrt(3) x Iphase = 1.732 x 10 = 17.3 A, while line voltage equals phase voltage.",
+      "whyOthersAreWrong": {
+        "A": "10 A is the phase current; in delta the line current is the phasor sum of two phase currents, giving the sqrt(3) factor.",
+        "B": "30 A adds the three phase currents arithmetically, ignoring their 120-degree phase displacement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-202",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.15",
+        "title": "Transformers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An autotransformer differs from a two-winding transformer in that it",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses two completely separate windings, giving full electrical isolation between input and output"
+      },
+      {
+        "id": "B",
+        "text": "can operate on steady direct current as well as on alternating current"
+      },
+      {
+        "id": "C",
+        "text": "uses a single winding, part of which is common to both primary and secondary, giving no electrical isolation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.15 Transformers",
+        "locator": "Appendix I, 3.15",
+        "note": "Syllabus point tested: Transformers — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "An autotransformer has one tapped winding shared by input and output, saving copper and giving good regulation, but the output is not electrically isolated from the input.",
+      "whyOthersAreWrong": {
+        "A": "Separate, isolated windings describe the conventional two-winding transformer, not the autotransformer.",
+        "B": "Like any transformer it needs a changing flux, so it cannot transform steady DC."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-203",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.16",
+        "title": "Filters"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A low-pass filter is a network that",
+    "options": [
+      {
+        "id": "A",
+        "text": "passes frequencies above its cut-off frequency and attenuates frequencies below it, for example a series capacitor with a shunt inductor"
+      },
+      {
+        "id": "B",
+        "text": "passes frequencies below its cut-off frequency and attenuates frequencies above it, for example a series inductor with a shunt capacitor"
+      },
+      {
+        "id": "C",
+        "text": "passes only a narrow band of frequencies around its resonant frequency and rejects all others"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.16 Filters",
+        "locator": "Appendix I, 3.16",
+        "note": "Syllabus point tested: Filters — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "Below cut-off, the series inductor offers little reactance and the shunt capacitor little diversion, so the signal passes; above cut-off the inductor blocks and the capacitor shunts the signal away.",
+      "whyOthersAreWrong": {
+        "A": "That behaviour and arrangement describe a high-pass filter, the opposite of low-pass.",
+        "C": "Passing only a narrow band around resonance describes a band-pass filter, not a low-pass filter."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-204",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.16",
+        "title": "Filters"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A high-pass filter is used in a circuit when it is required to",
+    "options": [
+      {
+        "id": "A",
+        "text": "smooth the output of a rectifier by removing the AC ripple from the DC"
+      },
+      {
+        "id": "B",
+        "text": "reject a specific interfering frequency band while passing frequencies on both sides of it"
+      },
+      {
+        "id": "C",
+        "text": "remove low-frequency components and interference while passing the higher frequencies of the wanted signal"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.16 Filters",
+        "locator": "Appendix I, 3.16",
+        "note": "Syllabus point tested: Filters — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A high-pass filter attenuates frequencies below its cut-off and passes those above it, so it strips low-frequency components from a signal.",
+      "whyOthersAreWrong": {
+        "A": "Removing ripple from a rectified output is smoothing, done with a low-pass filter.",
+        "B": "Rejecting one band while passing both sides describes a band-stop (notch) filter."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-205",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.16",
+        "title": "Filters"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A band-pass filter",
+    "options": [
+      {
+        "id": "A",
+        "text": "passes a band of frequencies between two cut-off frequencies and attenuates frequencies outside the band"
+      },
+      {
+        "id": "B",
+        "text": "passes all frequencies below one cut-off frequency and attenuates all frequencies above it, with no upper limit"
+      },
+      {
+        "id": "C",
+        "text": "attenuates a band of frequencies and passes frequencies both below and above that band"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.16 Filters",
+        "locator": "Appendix I, 3.16",
+        "note": "Syllabus point tested: Filters — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A band-pass filter (typically resonant LC sections) selects the wanted channel band and rejects signals at frequencies outside it.",
+      "whyOthersAreWrong": {
+        "B": "Passing everything below a cut-off is the definition of a low-pass filter.",
+        "C": "Attenuating a band while passing both sides is the definition of a band-stop filter."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M3-206",
+    "examCode": "EASA-M3",
+    "topicPath": [
+      {
+        "code": "3.16",
+        "title": "Filters"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A band-stop (notch) filter would be used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "pass a narrow band of wanted frequencies, such as one radio channel, and reject everything else"
+      },
+      {
+        "id": "B",
+        "text": "remove all frequencies above the audio range from a power supply output"
+      },
+      {
+        "id": "C",
+        "text": "reject a narrow band of unwanted frequencies, such as an interference tone, while passing frequencies either side"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 3: Electrical Fundamentals",
+        "topic": "3.16 Filters",
+        "locator": "Appendix I, 3.16",
+        "note": "Syllabus point tested: Filters — knowledge level per the tags."
+      }
+    ],
+    "explanation": {
+      "correct": "A band-stop filter has maximum attenuation in its stop band and passes lower and higher frequencies, making it suitable for removing a specific interfering frequency.",
+      "whyOthersAreWrong": {
+        "A": "Selecting one channel and rejecting everything else is the job of a band-pass filter, the inverse characteristic.",
+        "B": "Removing high frequencies from a supply output is low-pass filtering (smoothing)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,834 @@
+[
+  {
+    "id": "EASA-M8-001",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the International Standard Atmosphere (ISA), the sea-level pressure is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1000.00 hPa"
+      },
+      {
+        "id": "B",
+        "text": "1013.25 hPa"
+      },
+      {
+        "id": "C",
+        "text": "1013.25 Pa"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "ISA sea-level pressure is defined as 1013.25 hPa (equivalent to 29.92 inHg).",
+      "whyOthersAreWrong": {
+        "A": "A round figure close to, but not, the ISA sea-level value of 1013.25 hPa.",
+        "C": "1013.25 is correct as a number, but the unit is hectopascals; 1013.25 Pa would be about one hundredth of the real pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-002",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the ISA, the sea-level temperature is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 °C"
+      },
+      {
+        "id": "B",
+        "text": "20 °C"
+      },
+      {
+        "id": "C",
+        "text": "15 °C"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "ISA sea level is defined at 15 °C (288.15 K) with pressure 1013.25 hPa.",
+      "whyOthersAreWrong": {
+        "A": "0 °C is the freezing point of water, not the ISA sea-level reference temperature.",
+        "B": "20 °C is a common room temperature, not the ISA sea-level reference of 15 °C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-003",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the ISA, the sea-level air density is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.225 kg/m³"
+      },
+      {
+        "id": "B",
+        "text": "0.612 kg/m³"
+      },
+      {
+        "id": "C",
+        "text": "12.25 kg/m³"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "At 15 °C and 1013.25 hPa, ISA sea-level density is 1.225 kg/m³.",
+      "whyOthersAreWrong": {
+        "B": "That is roughly half the sea-level value; density of about 0.6 kg/m³ occurs only at high altitude.",
+        "C": "That is ten times too large — a decimal-place error; air at sea level is about 1.225 kg/m³."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-004",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Using the ISA lapse rate of 1.98 °C per 1 000 ft, the ISA temperature at 10 000 ft is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "−15 °C"
+      },
+      {
+        "id": "B",
+        "text": "−5 °C"
+      },
+      {
+        "id": "C",
+        "text": "+5 °C"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Temperature drop = 1.98 °C/1 000 ft × 10 = 19.8 °C. ISA temperature = 15 − 19.8 = −4.8 °C ≈ −5 °C.",
+      "whyOthersAreWrong": {
+        "A": "That would need a lapse rate of 3 °C per 1 000 ft: 15 − (3 × 10) = −15 °C, which is too steep.",
+        "C": "That subtracts only 10 °C in total; the drop over 10 000 ft is 1.98 × 10 = 19.8 °C, not 10 °C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-005",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Using the ISA lapse rate, the ISA temperature at 5 000 ft is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "+5 °C"
+      },
+      {
+        "id": "B",
+        "text": "−5 °C"
+      },
+      {
+        "id": "C",
+        "text": "+10 °C"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Temperature drop = 1.98 × 5 = 9.9 °C. ISA temperature = 15 − 9.9 = 5.1 °C ≈ +5 °C.",
+      "whyOthersAreWrong": {
+        "B": "That is the value at 10 000 ft; at 5 000 ft the drop is only 1.98 × 5 = 9.9 °C.",
+        "C": "That drops only 5 °C in total; the correct drop is 1.98 × 5 = 9.9 °C, giving 15 − 9.9 = 5.1 °C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-006",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Using the ISA lapse rate of 6.5 °C per kilometre, the ISA temperature at 2 000 m is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "−2 °C"
+      },
+      {
+        "id": "B",
+        "text": "+9 °C"
+      },
+      {
+        "id": "C",
+        "text": "+2 °C"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Temperature drop = 6.5 °C/km × 2 km = 13 °C. ISA temperature = 15 − 13 = +2 °C.",
+      "whyOthersAreWrong": {
+        "A": "The drop is 6.5 × 2 = 13 °C, and 15 − 13 = +2 °C, not −2 °C.",
+        "B": "That drops only 6.5 °C in total, as if the altitude were 1 000 m rather than 2 000 m."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-007",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Atmospheric pressure decreases with increasing altitude mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "there is less air above, so its weight pressing down is less"
+      },
+      {
+        "id": "B",
+        "text": "gravity decreases so much with altitude that it can no longer hold the air down"
+      },
+      {
+        "id": "C",
+        "text": "the air becomes completely incompressible at higher altitudes"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure at a level equals the weight of the column of air above it; as altitude increases, that column is shorter and less dense, so pressure falls.",
+      "whyOthersAreWrong": {
+        "B": "Gravity decreases only slightly with altitude and is never negligible within the atmosphere; the pressure fall is caused by the reduced weight of air above.",
+        "C": "Air remains compressible at all altitudes — compressibility is why density is greatest near the surface; pressure falls because there is less air above."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-008",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the troposphere, as altitude increases, temperature normally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases at about 1.98 °C per 1 000 ft"
+      },
+      {
+        "id": "B",
+        "text": "decreases at about 1.98 °C per 1 000 ft"
+      },
+      {
+        "id": "C",
+        "text": "stays constant at 15 °C at all heights"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "The troposphere is characterised by a temperature decrease with altitude of about 1.98 °C/1 000 ft (≈ 6.5 °C/km) in the ISA.",
+      "whyOthersAreWrong": {
+        "A": "The sign is reversed: in the troposphere temperature falls with height at the lapse rate.",
+        "C": "A constant temperature describes the lower stratosphere, not the troposphere, and 15 °C applies only at sea level."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-009",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Most weather, and almost all normal aircraft operations in the lower atmosphere, occur in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "stratosphere"
+      },
+      {
+        "id": "B",
+        "text": "thermosphere"
+      },
+      {
+        "id": "C",
+        "text": "troposphere"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "The troposphere extends from the surface to the tropopause and contains most of the atmosphere's mass and weather.",
+      "whyOthersAreWrong": {
+        "A": "The stratosphere lies above the tropopause, is very stable and contains little weather; normal operations are mainly below it.",
+        "B": "The thermosphere is far above the altitudes of aviation, at heights of tens to hundreds of kilometres."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-010",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The tropopause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the boundary between the troposphere and the stratosphere"
+      },
+      {
+        "id": "B",
+        "text": "the layer in which the temperature is highest"
+      },
+      {
+        "id": "C",
+        "text": "the boundary between the stratosphere and the ionosphere"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "The tropopause separates the troposphere below from the stratosphere above; above it, temperature stops falling with height.",
+      "whyOthersAreWrong": {
+        "B": "Temperature at the tropopause is among the lowest in the lower atmosphere, about −56.5 °C in the ISA.",
+        "C": "That boundary is far higher; the tropopause is the first boundary above the surface layers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-011",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the lower stratosphere, temperature with increasing altitude is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreasing at 6.5 °C per kilometre"
+      },
+      {
+        "id": "B",
+        "text": "increasing rapidly to +15 °C"
+      },
+      {
+        "id": "C",
+        "text": "constant, at about −56.5 °C"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "In the ISA the temperature falls to −56.5 °C at the tropopause and stays about constant through the lower stratosphere.",
+      "whyOthersAreWrong": {
+        "A": "That lapse rate applies in the troposphere; it stops at the tropopause.",
+        "B": "Temperature does rise in the upper stratosphere, but only slowly and it does not return to +15 °C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-012",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As altitude increases, air density decreases, and one operational effect is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "take-off performance improves because the thinner air removes most of the drag"
+      },
+      {
+        "id": "B",
+        "text": "take-off performance gets worse and the take-off run gets longer"
+      },
+      {
+        "id": "C",
+        "text": "true airspeed for a given indicated speed becomes lower"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Lift and engine thrust both depend on air density; lower density means less lift at a given speed and less thrust, so longer take-off runs and poorer climb.",
+      "whyOthersAreWrong": {
+        "A": "Drag reduces, but lift and engine thrust fall with density by more, so overall take-off performance deteriorates.",
+        "C": "The opposite occurs: at lower density the true airspeed for a given indicated airspeed is higher."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-013",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with dry air at the same pressure and temperature, humid (moist) air is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "less dense, because water vapour is lighter than dry air"
+      },
+      {
+        "id": "B",
+        "text": "more dense, because water vapour adds extra mass"
+      },
+      {
+        "id": "C",
+        "text": "exactly the same density in all conditions"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Water vapour has a lower molecular weight than the nitrogen and oxygen it replaces, so humid air is less dense and reduces aircraft performance.",
+      "whyOthersAreWrong": {
+        "B": "Water vapour displaces dry air and has a lower molecular mass, so moist air is less dense, not more.",
+        "C": "Density does change with humidity; moist air is measurably less dense than dry air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-014",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a hot day at a high-altitude airfield, the density altitude will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lower than the pressure altitude, and performance will improve"
+      },
+      {
+        "id": "B",
+        "text": "equal to the pressure altitude in all temperatures"
+      },
+      {
+        "id": "C",
+        "text": "higher than the pressure altitude, and performance will be reduced"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "High temperature reduces air density, so the air 'feels' like a higher altitude — a high density altitude — and performance is reduced.",
+      "whyOthersAreWrong": {
+        "A": "Heat lowers density, which raises density altitude; performance gets worse, not better.",
+        "B": "Density altitude equals pressure altitude only at the ISA temperature for that level; heat makes it higher."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-015",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A temperature inversion is a layer in which temperature:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases twice as fast as the normal lapse rate"
+      },
+      {
+        "id": "B",
+        "text": "increases with altitude, contrary to the normal lapse"
+      },
+      {
+        "id": "C",
+        "text": "remains exactly at 0 °C throughout the layer"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Normally temperature falls with height; where it instead rises with height, the layer is called an inversion and is very stable.",
+      "whyOthersAreWrong": {
+        "A": "A faster decrease is a steep lapse, not an inversion; an inversion is defined by the sign of the change.",
+        "C": "A constant-temperature layer is isothermal; an inversion requires temperature to rise with height."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-016",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.1",
+        "title": "Physics of the Atmosphere"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Atmospheric pressure with increasing altitude decreases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rapidly at first, then more slowly as the air gets thinner"
+      },
+      {
+        "id": "B",
+        "text": "at a constant rate of 1 hPa per foot all the way up"
+      },
+      {
+        "id": "C",
+        "text": "only after the aircraft passes the tropopause"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.1 Physics of the Atmosphere",
+        "locator": "Appendix I, 8.1",
+        "note": "Syllabus point tested: Physics of the Atmosphere (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Because air is compressible, density and pressure are greatest near the surface, so pressure falls steeply at low level and progressively more gently above.",
+      "whyOthersAreWrong": {
+        "B": "The rate is not constant and not 1 hPa per foot; near sea level it is roughly 1 hPa per 27 ft and it decreases with height.",
+        "C": "Pressure falls continuously from the surface upward, most rapidly in the lowest layers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
