@@ -5,6 +5,7 @@ import path from 'path';
 import { getSessionUser, getUserAccess, canAccessModule, canAccessFamModule } from '@/lib/serverAuth';
 import { getFamCourse } from '@/lib/fam/courses';
 import { scopeForRel } from '@/lib/questionScope';
+import { flagScopeForRel, getEffectiveFlag, flagAllowsOpen } from '@/lib/moduleFlags';
 
 type Normalized = {
   qid: string;
@@ -201,6 +202,28 @@ export async function GET(req: Request) {
     : access.hasOverride;
   if (!allowed) {
     return NextResponse.json({ ok: false, error: 'Locked for your current plan' }, { status: 403 });
+  }
+
+  // Flag do módulo (12/dez/2026, achado P1 da auditoria independente
+  // do Agente 05): esta rota só verificava o entitlement e servia
+  // questões — correctAnswer e explanation incluídos — de módulos
+  // coming_soon a qualquer conta registada. As rotas /api/study/*
+  // impõem a flag desde o merge 37d0ee9; aqui aplica-se a MESMA regra
+  // (getEffectiveFlag + flagAllowsOpen): coming_soon abre só para
+  // admins do site (preview), maintenance não abre para ninguém.
+  // (licença, módulo) derivam do path indexado (flagScopeForRel);
+  // módulo não derivável com segurança → só a flag da licença.
+  // Escopo FAM fica intocado, como até aqui.
+  if (scope?.kind === 'licence') {
+    const flagScope = flagScopeForRel(found.rel);
+    const flagLicense = flagScope?.license ?? scope.moduleKey.split('.')[0];
+    const flag = getEffectiveFlag(flagLicense as any, flagScope?.module as any);
+    if (!flagAllowsOpen(flag, access.isAdmin)) {
+      return NextResponse.json(
+        { ok: false, error: flag.status === 'maintenance' ? 'maintenance' : 'coming_soon' },
+        { status: 403 },
+      );
+    }
   }
 
   return NextResponse.json({ ok: true, question: found.q });
