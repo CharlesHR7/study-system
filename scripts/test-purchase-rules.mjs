@@ -394,9 +394,14 @@ console.log('checkout coming-family guard (source):');
       routeSrc.includes('This product is not available yet'),
   );
   const familiesSrc = fs.readFileSync('src/lib/families.ts', 'utf8');
+  // Flip executado a 12/dez/2026 (~17:32) com as aprovações do
+  // proprietário (textos, 12 meses, P3): o pin pré-lançamento
+  // ("stays 'coming'") foi substituído pela verificação do estado
+  // 'live' — a guarda do checkout acima continua a recusar qualquer
+  // família que volte a 'coming'.
   check(
-    "EASA family stays 'coming' in the registry (flip is the owner's step)",
-    /id: 'easa',[\s\S]{0,400}?status: 'coming'/.test(familiesSrc),
+    "EASA family is 'live' in the registry (flip executed 2026-12-12)",
+    /id: 'easa',[\s\S]{0,400}?status: 'live'/.test(familiesSrc),
   );
   check(
     'EASA products exist in the registry (4 tracks + bundle)',
