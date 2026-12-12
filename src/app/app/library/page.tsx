@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { redirect } from 'next/navigation';
-import { ArrowLeft, Download } from 'lucide-react';
+import { ArrowLeft, BookOpen, Download, ExternalLink } from 'lucide-react';
 
 import { getHubUser } from '@/lib/hub/server';
 import {
@@ -10,6 +10,7 @@ import {
   getPublishedReferenceDocs,
   groupIntoShelves,
 } from '@/lib/library';
+import { REFERENCE_FAMILIES } from '@/lib/referenceMaterials';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
@@ -132,6 +133,64 @@ export default async function LibraryPage() {
           </section>
         ))
       )}
+
+      {/* Materiais de referência consultados (Charles, 2026-12-12):
+          a bibliografia real dos bancos, com o caminho legítimo para
+          o aluno comprar a sua cópia original — fonte oficial gratuita
+          para publicações oficiais, editora/livraria para os livros.
+          Dados em src/lib/referenceMaterials.ts. */}
+      <section className="space-y-4 border-t border-[#d7dee8] pt-8">
+        <div className="flex items-center gap-3">
+          <BookOpen className="h-6 w-6 shrink-0 text-[#d97706]" aria-hidden />
+          <div>
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+              <T k="libRefTitle" />
+            </h2>
+            <p className="text-sm text-[#64748b]">
+              <T k="libRefSub" />
+            </p>
+          </div>
+        </div>
+
+        {REFERENCE_FAMILIES.map((fam) => (
+          <div key={fam.id} className="space-y-3">
+            <h3 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+              <T k={fam.titleKey} />
+            </h3>
+            {fam.items.map((m) => (
+              <article
+                key={m.id}
+                className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="min-w-0 flex-1">
+                    <h4 className="font-display text-base font-bold leading-snug text-[#0d213f]">
+                      {m.title}
+                    </h4>
+                    <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+                      {m.byline}
+                    </div>
+                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                      <T k="libRefSupports" />
+                      {': '}
+                      {m.supports}
+                    </p>
+                  </div>
+                  <a
+                    href={m.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
+                  >
+                    <ExternalLink className="h-4 w-4 text-[#f59e0b]" />
+                    <T k={m.kind === 'buy' ? 'libRefBuy' : 'libRefFree'} />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        ))}
+      </section>
     </div>
   );
 }
