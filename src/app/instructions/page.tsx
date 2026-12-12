@@ -16,6 +16,7 @@ import {
   Users,
   Newspaper,
   DoorOpen,
+  Plane,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -193,6 +194,75 @@ export default async function InstructionsPage() {
               </div>
               <p className="text-sm text-[#334155] mt-1">
                 <T k="insTestP" />
+              </p>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* EASA ONE — secção própria do lançamento (12/dez/2026):
+            texto aprovado pelo proprietário nesse dia (rascunho em
+            ~/workspace/hangar101/instrucoes-easa-one-draft-2026-12-12.md),
+            publicado no flip da família para 'live'. Os módulos abrem
+            progressivamente; os preços são os aprovados a 12/dez/2026. */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Plane className="h-5 w-5" />
+              <T k="insEasaT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insEasaD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-3">
+            <p className="text-sm text-[#334155]">
+              <T k="insEasa1" />
+            </p>
+
+            <div className="grid gap-3 md:grid-cols-2">
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  <T k="insEasaOpenT" />
+                </div>
+                <p className="text-sm text-[#334155] mt-1">
+                  <T k="insEasaOpenP" />
+                </p>
+              </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  <T k="insEasaPriceT" />
+                </div>
+                <p className="text-sm text-[#334155] mt-1">
+                  <T k="insEasaPriceP" />
+                </p>
+              </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  <T k="insEasaFormatT" />
+                </div>
+                <p className="text-sm text-[#334155] mt-1">
+                  <T k="insEasaFormatP" />
+                </p>
+              </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  <T k="insEasaLangT" />
+                </div>
+                <p className="text-sm text-[#334155] mt-1">
+                  <T k="insEasaLangP" />
+                </p>
+              </div>
+            </div>
+
+            <div className="inset-panel">
+              <div className="text-sm font-semibold text-[#0d213f]">
+                <T k="insEasaCertT" />
+              </div>
+              <p className="text-sm text-[#334155] mt-1">
+                <T k="insEasaCertP" />
               </p>
             </div>
           </CardContent>

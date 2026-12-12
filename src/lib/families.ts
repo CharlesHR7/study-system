@@ -152,9 +152,15 @@ export const FAMILIES: Family[] = [
     // regular C$22,40. Fundador até 31/mai/2027, como toda a casa. O
     // passe único INCLUI os módulos que abrirem depois (sem custo
     // extra) — a disponibilidade por módulo lê-se das flags
-    // (lib/moduleFlags), nunca daqui. A família MANTÉM-SE 'coming': o
-    // flip pra 'live' é passo posterior, aprovado pelo dono — com
-    // 'coming', o /pricing mostra o cartão tracejado e nada se vende.
+    // (lib/moduleFlags), nunca daqui. FLIP EXECUTADO a 12/dez/2026
+    // (~17:32, aprovações do proprietário: textos /instructions,
+    // duração de 12 meses do passe único e decisão P3 — M11 abre na
+    // Categoria A com o aviso de nível): a família está 'live'; com
+    // 'live', o /pricing mostra o painel completo com a
+    // disponibilidade por módulo e os cartões de desbloqueio acendem.
+    // Os preços no Stripe (20 preços + 10 envs na Vercel) são o passo
+    // do proprietário em curso — sem envs, o checkout degrada para
+    // "price not configured", nunca vende o que não existe.
     // Contagens de questões = questões SERVIDAS no lançamento
     // (contagem honesta de 12/dez/2026: M1 120 + M2 200 + M3 220 +
     // M8 100 + M9 120 + M10 180 = 940, + M11 612 nas trilhas A/B1/B3
@@ -162,7 +168,7 @@ export const FAMILIES: Family[] = [
     id: 'easa',
     name: 'EASA One',
     emblem: '/emblems/easa.png',
-    status: 'coming',
+    status: 'live',
     locale: 'site',
     homeRoute: '/app/easa',
     products: [

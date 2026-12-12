@@ -84,13 +84,19 @@ check('módulo inexistente na matriz (easa-a/m99) → só licença', scope('easa
 check('pasta drafts (m) → só licença', scope('m/drafts/x.json')?.license === 'm' && scope('m/drafts/x.json')?.module === undefined);
 
 console.log('(a) EASA coming_soon: não-admin recusado, admin abre:');
-for (const rel of ['easa-a/m11/01_aeronaves.json', 'easa-b1/m1/01_aritmetica.json', 'easa-b2/m13/01_sistemas.json', 'easa-b3/m16/01_motor.json']) {
+// Flip EASA (12/dez/2026 ~17:32): easa-a/m11 e easa-b1/m1 foram
+// ACTIVADOS no lançamento — os exemplares coming_soon desta secção
+// passaram a ser m12 (A e B1); m13 (B2) e m16 (B3) continuam
+// fechados. Os dois módulos activados mudaram-se para a secção (b).
+for (const rel of ['easa-a/m12/01_aerodinamica.json', 'easa-b1/m12/01_aerodinamica.json', 'easa-b2/m13/01_sistemas.json', 'easa-b3/m16/01_motor.json']) {
   check(`${rel} → não-admin NEGADO`, routeFlagAllows(rel, false) === false);
   check(`${rel} → admin permitido (preview)`, routeFlagAllows(rel, true) === true);
 }
 
 console.log('(b) módulos activos das outras famílias: não-admin continua permitido (não-regressão):');
 for (const rel of [
+  'easa-a/m11/01_aeronaves.json',
+  'easa-b1/m1/01_aritmetica.json',
   'm/standard_practices/01.json',
   'm/airframe/01.json',
   'm/powerplant/01.json',

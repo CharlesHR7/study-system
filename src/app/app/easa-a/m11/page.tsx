@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
+import { useLang } from '@/lib/i18n';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 
@@ -11,7 +12,12 @@ type Deck = { title: string; description: string; sections: DeckSection[] };
 // de escolha múltipla em 135 minutos, aprovação a 75% (Appendix II).
 // As questões são servidas por /api/study/deck (sessão + direito
 // verificados no servidor) — o banco nunca vai no bundle do cliente.
+// AVISO DE NÍVEL (decisão P3 do proprietário, 12/dez/2026): o banco
+// do M11 é único para A/B1/B3, calibrado à profundidade B1; na
+// Categoria A o módulo abre COM o aviso visível ao aluno
+// (easaM11ALevelNote) até existir um suplemento de nível A.
 export default function EasaStudyPage() {
+  const { t } = useLang();
   const [deck, setDeck] = useState<Deck | null>(null);
   const [loadError, setLoadError] = useState(false);
 
@@ -36,6 +42,12 @@ export default function EasaStudyPage() {
 
   return (
     <EntitlementGuard moduleKey="easa-a.m11" title={title}>
+      {/* Aviso de nível P3 (12/dez/2026): banco calibrado a B1. */}
+      <div className="px-4 pt-4 md:px-8 md:pt-8">
+        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
+          {t('easaM11ALevelNote')}
+        </div>
+      </div>
       {deck ? (
         <AdvancedEngine
           licenseId="easa-a"

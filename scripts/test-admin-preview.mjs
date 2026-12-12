@@ -11,6 +11,11 @@
    3. as superfícies cliente (ModuleGate, EntitlementGuard,
       ChooserDoors) ligadas ao isAdmin DERIVADO NO SERVIDOR
       (/api/me/student → StudentState), nunca afirmado pelo cliente.
+   ACTUALIZAÇÃO (flip EASA, 12/dez/2026 ~17:32): o módulo
+   easa-b1.m11, usado aqui como exemplar coming_soon, foi ACTIVADO
+   no lançamento; o pin do estado coming_soon passou para o
+   easa-b1.m12 (continua fechado) e o m11 passou a ser verificado
+   como activo — a matriz flagAllowsOpen não mudou.
    Run from the repo root:  node scripts/test-admin-preview.mjs
 */
 import fs from 'node:fs';
@@ -41,9 +46,11 @@ console.log('flagAllowsOpen matrix:');
   check('active abre para todos', lib.flagAllowsOpen({ status: 'active' }, false) === true && lib.flagAllowsOpen({ status: 'active' }, true) === true);
   check('coming_soon abre SÓ para admin', lib.flagAllowsOpen({ status: 'coming_soon' }, true) === true && lib.flagAllowsOpen({ status: 'coming_soon' }, false) === false);
   check('maintenance fecha para todos', lib.flagAllowsOpen({ status: 'maintenance' }, true) === false && lib.flagAllowsOpen({ status: 'maintenance' }, false) === false);
+  const m12 = lib.getEffectiveFlag('easa-b1', 'm12');
+  check('easa-b1.m12 está coming_soon', m12.status === 'coming_soon');
+  check('easa-b1.m12 fechado p/ aluno, aberto p/ admin', lib.flagAllowsOpen(m12, false) === false && lib.flagAllowsOpen(m12, true) === true);
   const m11 = lib.getEffectiveFlag('easa-b1', 'm11');
-  check('easa-b1.m11 está coming_soon', m11.status === 'coming_soon');
-  check('easa-b1.m11 fechado p/ aluno, aberto p/ admin', lib.flagAllowsOpen(m11, false) === false && lib.flagAllowsOpen(m11, true) === true);
+  check('easa-b1.m11 activo desde o flip (12/dez/2026)', m11.status === 'active' && lib.flagAllowsOpen(m11, false) === true);
 }
 
 /* ---- 2. imposição no servidor ---- */

@@ -17,6 +17,7 @@ import { Button } from '@/components/ui/button';
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
 import { EASA_TRACKS, type EasaLicenceId } from '@/lib/easa';
+import { getFamily } from '@/lib/families';
 
 const TRACK_NAME_KEY: Record<EasaLicenceId, DictKey> = {
   'easa-a': 'apEasaAName',
@@ -40,13 +41,19 @@ const TRACK_ROUTE: Record<EasaLicenceId, string> = {
 /**
  * EASA One — home (a "portaria" da família EASA, irmã do FAA One).
  * Quatro trilhas de categoria Part-66 (A, B1, B2, B3), cada uma uma
- * licença com os seus módulos de estudo. ESTRUTURA (12/dez/2026): os
- * módulos estão coming_soon até o banco de cada um passar o pipeline
- * de qualidade; lançamento 10/fev/2027. Desenho em
+ * licença com os seus módulos de estudo. ESTRUTURA (12/dez/2026) e
+ * LANÇAMENTO no mesmo dia (flip aprovado pelo proprietário): os
+ * módulos de lançamento estão activos; os restantes ficam
+ * coming_soon até o banco de cada um passar o pipeline de qualidade.
+ * Desenho em
  * ~/workspace/hangar101/auditoria/desenho-easa-one-2026-12-12.md.
  */
 export default function EasaHomePage() {
   const { t } = useLang();
+  // Flip (12/dez/2026): com a família 'live', o cartão "Em
+  // construção" dá lugar ao cartão "Aberto" — os módulos continuam a
+  // abrir progressivamente, um a um, pelas flags.
+  const familyLive = getFamily('easa').status === 'live';
 
   return (
     <div className="space-y-6">
@@ -79,13 +86,13 @@ export default function EasaHomePage() {
         </div>
       </div>
 
-      {/* Em construção */}
+      {/* Em construção ('coming') ou Aberto ('live', flip 12/dez/2026) */}
       <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
         <CardHeader>
-          <CardTitle className="text-base text-[#0d213f]">{t('easaBuildingTitle')}</CardTitle>
+          <CardTitle className="text-base text-[#0d213f]">{t(familyLive ? 'easaOpenTitle' : 'easaBuildingTitle')}</CardTitle>
         </CardHeader>
         <CardContent>
-          <p className="text-sm text-[#334155]">{t('easaBuildingBody')}</p>
+          <p className="text-sm text-[#334155]">{t(familyLive ? 'easaOpenBody' : 'easaBuildingBody')}</p>
         </CardContent>
       </Card>
 

@@ -168,7 +168,7 @@ export default function EasaLicenceHomePage() {
           />
           <ModuleShortcutCard
             title={t(('easaM' + 11 + 'Name') as DictKey)}
-            description={fill(t('easaModuleLine'), { q: 108, min: 135 }) + ' A1/A2 only. Paper sizes: 11A (turbine) 108 questions, 11B (piston) 72 questions — variants become deck sections.'}
+            description={fill(t('easaModuleLine'), { q: 108, min: 135 }) + ' A1/A2 only. Paper sizes: 11A (turbine) 108 questions, 11B (piston) 72 questions — variants become deck sections. ' + t('easaM11ALevelNote')}
             href={ROUTES.module('easa-a', 'm11')}
             moduleKey="easa-a.m11"
             badgeText={statusBadge('m11')}
