@@ -2,7 +2,13 @@ import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { generateRawToken, hashToken } from '@/lib/token';
 import { resend } from '@/lib/resend';
-import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
+import {
+  getSessionUser,
+  getOwnedLogbook,
+  getUserAccess,
+  canUseLogbookFeatures,
+  LOGBOOK_FEATURES_LOCKED_ERROR,
+} from '@/lib/serverAuth';
 
 // Pre-launch audit A3: sending a verification invite requires a session
 // AND ownership of the signatory's logbook, and the token is now stored
@@ -24,9 +30,19 @@ export async function POST(req: Request) {
   const signatory = await prisma.signatory.findUnique({ where: { id: signatoryId } });
   if (!signatory) return NextResponse.json({ error: 'Signatory not found' }, { status: 404 });
 
-  const { owned } = await getOwnedLogbook(user.id, signatory.logbookId);
+  const { logbook, owned } = await getOwnedLogbook(user.id, signatory.logbookId);
   if (!owned) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
+  // Modelo do dono (12/dez/2026): verificar signatário faz parte da
+  // gestão de signatários — exige passe. Gate no servidor.
+  const access = await getUserAccess(user);
+  if (!canUseLogbookFeatures(access, logbook?.licenceKey)) {
+    return NextResponse.json(
+      { error: LOGBOOK_FEATURES_LOCKED_ERROR },
+      { status: 403 },
+    );
   }
 
   const email = (signatory.email || '').trim();

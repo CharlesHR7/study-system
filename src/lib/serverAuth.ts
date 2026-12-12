@@ -217,9 +217,36 @@ export function canAccessModule(access: UserAccess, moduleKey: string): boolean 
       ? { plan: 'basic', logbook: false }
       : undefined);
   if (!exp) return false;
-  if (moduleId === 'logbook') return !!exp.logbook;
+  // Logbook module (correção do dono, 12/dez/2026): a PÁGINA e os
+  // REGISTOS são do gratuito — toda a conta registada abre o logbook
+  // e regista tarefas. A flag `logbook` já NÃO abre a porta; ela
+  // destrava as FUNÇÕES do passe (impressão, signatários e pedidos
+  // de assinatura) — ver canUseLogbookFeatures abaixo.
+  if (moduleId === 'logbook') return true;
   return true;
 }
+
+/**
+ * Funções do logbook que exigem passe (correção do dono, 12/dez/2026):
+ * imprimir, adicionar o mecânico signatário (endorser) e pedir
+ * assinaturas. Vale a flag `logbook` da licença do logbook OU de
+ * qualquer licença (a compra avulsa do logbook acende a flag em
+ * todas) OU a linha de produto 'logbook' de um grant com escopo.
+ * Registar tarefas NÃO passa por aqui — é do gratuito.
+ */
+export function canUseLogbookFeatures(
+  access: UserAccess,
+  licenceId?: string | null,
+): boolean {
+  const key = String(licenceId ?? '').trim().toLowerCase();
+  if (key && access.licenseEntitlements[key]?.logbook) return true;
+  if (access.licenseEntitlements[GRANT_LOGBOOK_KEY]?.logbook) return true;
+  return Object.values(access.licenseEntitlements).some((e) => e.logbook);
+}
+
+/** Mensagem única das rotas quando o basic tenta uma função do passe. */
+export const LOGBOOK_FEATURES_LOCKED_ERROR =
+  'Printing, signatories and signature requests are included with a pass (or the standalone Logbook plan) — the free tier records entries only';
 
 export function canAccessFamModule(
   access: UserAccess,

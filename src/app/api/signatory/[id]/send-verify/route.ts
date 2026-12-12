@@ -2,7 +2,13 @@ import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
 import { addDays, generateRawToken, hashToken } from '@/lib/token';
 import { resend } from '@/lib/resend';
-import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
+import {
+  getSessionUser,
+  getOwnedLogbook,
+  getUserAccess,
+  canUseLogbookFeatures,
+  LOGBOOK_FEATURES_LOCKED_ERROR,
+} from '@/lib/serverAuth';
 
 // Pre-launch audit A3: owner-only (the token itself was already stored
 // hashed and single-use — that part of the legacy family was correct).
@@ -31,9 +37,19 @@ export async function POST(
   const signatory = await prisma.signatory.findUnique({ where: { id } });
   if (!signatory) return NextResponse.json({ error: 'Not found' }, { status: 404 });
 
-  const { owned } = await getOwnedLogbook(user.id, signatory.logbookId);
+  const { logbook, owned } = await getOwnedLogbook(user.id, signatory.logbookId);
   if (!owned) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
+  // Modelo do dono (12/dez/2026): verificar signatário exige passe —
+  // gate no servidor, igual à rota viva /api/signatories/send-verify.
+  const access = await getUserAccess(user);
+  if (!canUseLogbookFeatures(access, logbook?.licenceKey)) {
+    return NextResponse.json(
+      { error: LOGBOOK_FEATURES_LOCKED_ERROR },
+      { status: 403 },
+    );
   }
 
   const raw = generateRawToken();

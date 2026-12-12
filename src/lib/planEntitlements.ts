@@ -32,6 +32,12 @@ export type LicenseExperience = {
   flashcards: FlashcardsAccess;
   practice: PracticeAccess;
   test: TestAccess;
+  /**
+   * Funções do logbook que exigem passe (correção do dono,
+   * 12/dez/2026): imprimir, signatários e pedidos de assinatura.
+   * Abrir o logbook e REGISTAR tarefas é do gratuito (basic) — esta
+   * flag nunca mais fecha a página nem os registos.
+   */
   logbook: boolean;
   /** ISO date the current row was granted (API payload only). */
   grantedAt?: string | null;

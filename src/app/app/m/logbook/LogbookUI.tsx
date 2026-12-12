@@ -1,7 +1,13 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  getStudentState,
+  hasLogbookFeaturesFromState,
+} from '@/lib/entitlementsClient';
+import { licenceUnlockHref } from '@/lib/routes';
 import {
   getLogbookTaskGroups,
   groupRanges,
@@ -222,6 +228,29 @@ export default function LogbookUI({
   const localBlobPresentRef = useRef(false);
   const mirrorAttemptRef = useRef<string | null>(null);
   const mirrorTimerRef = useRef<number | null>(null);
+  /* ---- Funções do passe no logbook (modelo do dono, 12/dez/2026) ----
+     Abrir o logbook e registar tarefas é do GRATUITO. Imprimir,
+     adicionar o mecânico signatário e pedir assinaturas exigem passe
+     (flag `logbook` da licença, do avulso ou de grant). null = ainda
+     a carregar: a UI não tranca até saber — e o gate que VALE é o do
+     servidor (signatories/*, signatory/*, sign-request/create). */
+  const [logbookFeatures, setLogbookFeatures] = useState<boolean | null>(
+    null,
+  );
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      const s = await getStudentState();
+      if (alive) {
+        setLogbookFeatures(hasLogbookFeaturesFromState(s, licenceKey));
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [licenceKey]);
+  const featuresLocked = logbookFeatures === false;
+
   const [dbSignatoriesLoaded, setDbSignatoriesLoaded] = useState(false);
   // Step 4.3 outcome, recorded SEPARATELY for success vs failure:
   // dbSignatoriesLoaded flips ONLY on success. On failure the mirror
@@ -892,6 +921,16 @@ export default function LogbookUI({
   // the signatory confirms and the server records TASKS_SIGNED.
   const requestSignature = async (rowIndex: number) => {
     const taskId = TASK_IDS[rowIndex];
+    if (featuresLocked) {
+      // Defesa em profundidade: o botão nem é renderizado sem passe,
+      // e o servidor recusa de qualquer forma (sign-request/create).
+      setSignRequestMsg((prev) => ({
+        ...prev,
+        [taskId]:
+          'Signature requests are included with a pass — the free tier records entries only.',
+      }));
+      return;
+    }
     const selIdx = selectedSignatoryIndex[rowIndex];
     const sigIdx =
       selIdx >= 0 ? selIdx : signedBySignatoryIndex[rowIndex];
@@ -944,6 +983,10 @@ export default function LogbookUI({
   };
 
   const saveSignatoryRow = async (idx: number) => {
+    // Sem passe, os campos de signatário estão disabled e esta função
+    // não é chamada; se for, devolve a linha local sem tocar na API
+    // (o servidor recusaria com 403 de qualquer forma).
+    if (featuresLocked) return signatories[idx];
     const s = signatories[idx];
     const payload = {
       logbookId,
@@ -1065,7 +1108,25 @@ export default function LogbookUI({
 
   return (
     <div className="p-4 md:p-8 flex justify-center">
-      <div className="w-full max-w-5xl bg-white text-[11px] leading-snug border border-black">
+      {featuresLocked && (
+        <>
+          {/* Sem passe, nem o Ctrl+P imprime o logbook: a folha
+              inteira some na media print e só o aviso aparece. */}
+          <style jsx global>{`
+            @media print {
+              .logbook-root {
+                display: none !important;
+              }
+            }
+          `}</style>
+          <div className="print-only border border-black px-3 py-2 text-[11px]">
+            Printing is included with a pass (or the standalone Logbook
+            plan). On the free tier, your entries stay recorded in the
+            app — open this logbook on screen any time.
+          </div>
+        </>
+      )}
+      <div className="logbook-root w-full max-w-5xl bg-white text-[11px] leading-snug border border-black">
         <style jsx global>{`
           @media print {
             .screen-only {
@@ -1130,13 +1191,23 @@ export default function LogbookUI({
               >
                 Collapse all
               </button>
-              <button
-                type="button"
-                onClick={() => window.print()}
-                className="px-3 py-1 rounded border border-gray-500 bg-gray-800 text-white hover:bg-gray-900"
-              >
-                Print logbook
-              </button>
+              {featuresLocked ? (
+                <Link
+                  href={licenceUnlockHref(licenceKey)}
+                  className="px-3 py-1 rounded border border-gray-300 bg-gray-100 text-gray-500 hover:bg-gray-200"
+                  title="Printing is included with a pass"
+                >
+                  Print logbook — with a pass
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="px-3 py-1 rounded border border-gray-500 bg-gray-800 text-white hover:bg-gray-900"
+                >
+                  Print logbook
+                </button>
+              )}
             </div>
           </div>
 
@@ -1308,6 +1379,25 @@ export default function LogbookUI({
           </button>
         </div>
 
+        {/* Cadeado do passe (12/dez/2026): sem as funções do logbook,
+            a tabela de signatários é só de leitura e o aviso aponta
+            pro passe — mesmo estilo do painel do EntitlementGuard. */}
+        {featuresLocked && (
+          <div className="screen-only px-2 py-2 border-b border-black bg-amber-50 text-gray-800">
+            <strong>Signatories are included with a pass.</strong> On
+            the free tier you can record your tasks below — your
+            entries stay saved here. Adding the mechanic who will sign
+            for you, and requesting signatures, unlocks with any pass
+            for this licence (or the standalone Logbook plan).{' '}
+            <Link
+              href={licenceUnlockHref(licenceKey)}
+              className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+            >
+              See the pass that unlocks this module
+            </Link>
+          </div>
+        )}
+
         {/* Signatory table */}
         {signatoriesExpanded && (
         <table className="w-full border-b border-black border-collapse">
@@ -1349,6 +1439,7 @@ export default function LogbookUI({
                     <input
                       type="text"
                       value={s.name}
+                      disabled={featuresLocked}
                       onChange={(e) =>
                         updateSignatory(idx, { name: e.target.value })
                       }
@@ -1359,7 +1450,7 @@ export default function LogbookUI({
                           // ignore
                         }
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100"
+                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
                     />
 
                     {/* UI-only: email + verify */}
@@ -1367,6 +1458,7 @@ export default function LogbookUI({
                       <input
                         type="email"
                         value={s.email}
+                        disabled={featuresLocked}
                         onChange={(e) =>
                           updateSignatory(idx, { email: e.target.value })
                         }
@@ -1381,6 +1473,7 @@ export default function LogbookUI({
 
                       <button
                         type="button"
+                        disabled={featuresLocked}
                         onClick={async () => {
                           try {
                             const saved = await saveSignatoryRow(idx);
@@ -1429,7 +1522,9 @@ export default function LogbookUI({
                       </span>
                     </div>
 
-                    {/* Supporting docs upload */}
+                    {/* Supporting docs upload — parte da gestão de
+                        signatários: some sem passe (12/dez/2026). */}
+                    {!featuresLocked && (
                     <div className="screen-only mt-2">
                       <label
                         className={uploadBtn}
@@ -1474,12 +1569,14 @@ export default function LogbookUI({
                         </div>
                       )}
                     </div>
+                    )}
                   </td>
 
                   <td className="border-t border-l border-black px-1 py-1">
                     <input
                       type="text"
                       value={s.licenceNumber}
+                      disabled={featuresLocked}
                       onChange={(e) =>
                         updateSignatory(idx, { licenceNumber: e.target.value })
                       }
@@ -1488,7 +1585,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100"
+                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
 
@@ -1496,6 +1593,7 @@ export default function LogbookUI({
                     <input
                       type="text"
                       value={s.initials}
+                      disabled={featuresLocked}
                       onChange={(e) =>
                         updateSignatory(idx, { initials: e.target.value })
                       }
@@ -1504,7 +1602,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100"
+                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
 
@@ -1543,6 +1641,7 @@ export default function LogbookUI({
                     <input
                       type="date"
                       value={s.dateSigned}
+                      disabled={featuresLocked}
                       onChange={(e) =>
                         updateSignatory(idx, { dateSigned: e.target.value })
                       }
@@ -1551,7 +1650,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100 text-[10px]"
+                      className="w-full h-6 border border-gray-300 bg-blue-100 text-[10px] disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
                 </tr>
@@ -1954,6 +2053,7 @@ export default function LogbookUI({
 
                             <div className="screen-only mt-1 flex flex-col gap-1">
                               <div className="flex gap-1">
+                                {!featuresLocked && (
                                 <select
                                   disabled={locked}
                                   className={cx(
@@ -1975,6 +2075,7 @@ export default function LogbookUI({
                                     </option>
                                   ))}
                                 </select>
+                                )}
 
                                 {/* CRIT-3 full fix (Block 3, 4 Dec 2026):
                                     this button used to set the row status
@@ -1989,6 +2090,7 @@ export default function LogbookUI({
                                     While a request is open the button
                                     becomes "Resend request" (a fresh
                                     request; older ones simply expire). */}
+                                {!featuresLocked && (
                                 <button
                                   type="button"
                                   disabled={!canRequest || requestBusy}
@@ -2012,6 +2114,7 @@ export default function LogbookUI({
                                       ? 'Resend request'
                                       : 'Request signature'}
                                 </button>
+                                )}
 
                                 <button
                                   type="button"
@@ -2067,10 +2170,9 @@ export default function LogbookUI({
                               </div>
 
                               <div className="text-[10px] text-gray-500">
-                                Signing happens by request: choose a
-                                signatory and use “Request signature” — the
-                                signatory signs through the link emailed to
-                                them, and the task then shows as Signed here.
+                                {featuresLocked
+                                  ? 'Signature requests are included with a pass — on the free tier, record the task and its details here.'
+                                  : 'Signing happens by request: choose a signatory and use “Request signature” — the signatory signs through the link emailed to them, and the task then shows as Signed here.'}
                               </div>
 
                               {isPendingRequest && (

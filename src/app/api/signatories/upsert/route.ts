@@ -1,6 +1,12 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
-import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
+import {
+  getSessionUser,
+  getOwnedLogbook,
+  getUserAccess,
+  canUseLogbookFeatures,
+  LOGBOOK_FEATURES_LOCKED_ERROR,
+} from '@/lib/serverAuth';
 
 // Pre-launch audit A3: writing a signatory slot requires a session AND
 // ownership of the logbook. (This was the first link in the takeover
@@ -28,6 +34,18 @@ export async function POST(req: Request) {
   }
   if (!owned) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
+  // Modelo do dono (12/dez/2026): adicionar/editar o mecânico
+  // signatário exige passe — o gratuito regista tarefas, não gere
+  // signatários. Gate no SERVIDOR (a UI também mostra a função
+  // trancada, mas é aqui que vale).
+  const access = await getUserAccess(user);
+  if (!canUseLogbookFeatures(access, logbook.licenceKey)) {
+    return NextResponse.json(
+      { error: LOGBOOK_FEATURES_LOCKED_ERROR },
+      { status: 403 },
+    );
   }
 
   const data = {
