@@ -20,42 +20,48 @@ const LB = {
     en: 'CLASSIC BUS — ONE TRANSMITTER PER BUS',
     pt: 'BARRAMENTO CLÁSSICO — UM TRANSMISSOR POR BARRAMENTO',
     es: 'BUS CLÁSICO — UN TRANSMISOR POR BUS',
+    fr: 'BUS CLASSIQUE — UN ÉMETTEUR PAR BUS',
   },
-  pattern429: { en: 'ARINC 429 PATTERN', pt: 'PADRÃO ARINC 429', es: 'PATRÓN ARINC 429' },
-  source: { en: 'SOURCE', pt: 'FONTE', es: 'FUENTE' },
-  airData: { en: 'AIR DATA COMPUTER', pt: 'COMPUTADOR DE DADOS DO AR', es: 'COMPUTADORA DE DATOS DEL AIRE' },
-  airDataShort: { en: 'AIR DATA', pt: 'DADOS DO AR', es: 'DATOS DEL AIRE' },
-  receivers: { en: 'RECEIVERS', pt: 'RECEPTORES', es: 'RECEPTORES' },
+  pattern429: { en: 'ARINC 429 PATTERN', pt: 'PADRÃO ARINC 429', es: 'PATRÓN ARINC 429', fr: 'MODÈLE ARINC 429' },
+  source: { en: 'SOURCE', pt: 'FONTE', es: 'FUENTE', fr: 'SOURCE' },
+  airData: { en: 'AIR DATA COMPUTER', pt: 'COMPUTADOR DE DADOS DO AR', es: 'COMPUTADORA DE DATOS DEL AIRE', fr: 'CALCULATEUR DE DONNÉES AIR' },
+  airDataShort: { en: 'AIR DATA', pt: 'DADOS DO AR', es: 'DATOS DEL AIRE', fr: 'DONNÉES AIR' },
+  receivers: { en: 'RECEIVERS', pt: 'RECEPTORES', es: 'RECEPTORES', fr: 'RÉCEPTEURS' },
   upTo20: {
     en: '1 TRANSMITTER · UP TO 20 RECEIVERS',
     pt: '1 TRANSMISSOR · ATÉ 20 RECEPTORES',
     es: '1 TRANSMISOR · HASTA 20 RECEPTORES',
+    fr: '1 ÉMETTEUR · JUSQU’À 20 RÉCEPTEURS',
   },
-  display: { en: 'DISPLAY', pt: 'TELA (DISPLAY)', es: 'PANTALLA (DISPLAY)' },
-  autopilot: { en: 'AUTOPILOT', pt: 'PILOTO AUTOMÁTICO', es: 'PILOTO AUTOMÁTICO' },
-  reply: { en: 'REPLY — SEPARATE BUS', pt: 'RESPOSTA — BARRAMENTO SEPARADO', es: 'RESPUESTA — BUS SEPARADO' },
+  display: { en: 'DISPLAY', pt: 'TELA (DISPLAY)', es: 'PANTALLA (DISPLAY)', fr: 'AFFICHAGE (DISPLAY)' },
+  autopilot: { en: 'AUTOPILOT', pt: 'PILOTO AUTOMÁTICO', es: 'PILOTO AUTOMÁTICO', fr: 'PILOTE AUTOMATIQUE' },
+  reply: { en: 'REPLY — SEPARATE BUS', pt: 'RESPOSTA — BARRAMENTO SEPARADO', es: 'RESPUESTA — BUS SEPARADO', fr: 'RÉPONSE — BUS SÉPARÉ' },
   modesOut: {
     en: 'MODES / BITE REPORTS OUT',
     pt: 'MODOS / RELATOS BITE SAINDO',
     es: 'MODOS / REPORTES BITE SALIENTES',
+    fr: 'MODES / COMPTES RENDUS BITE EN SORTIE',
   },
   panelB: {
     en: 'SWITCHED NETWORK — MANY SOURCES, MANY USERS',
     pt: 'REDE COMUTADA — MUITAS FONTES, MUITOS USUÁRIOS',
     es: 'RED CONMUTADA — MUCHAS FUENTES, MUCHOS USUARIOS',
+    fr: 'RÉSEAU COMMUTÉ — NOMBREUSES SOURCES, NOMBREUX UTILISATEURS',
   },
-  pattern664: { en: 'ARINC 664 / AFDX PATTERN', pt: 'PADRÃO ARINC 664 / AFDX', es: 'PATRÓN ARINC 664 / AFDX' },
-  switchLabel: { en: 'SWITCH', pt: 'SWITCH', es: 'SWITCH' },
-  attitude: { en: 'ATTITUDE', pt: 'ATITUDE', es: 'ACTITUD' },
+  pattern664: { en: 'ARINC 664 / AFDX PATTERN', pt: 'PADRÃO ARINC 664 / AFDX', es: 'PATRÓN ARINC 664 / AFDX', fr: 'MODÈLE ARINC 664 / AFDX' },
+  switchLabel: { en: 'SWITCH', pt: 'SWITCH', es: 'SWITCH', fr: 'SWITCH' },
+  attitude: { en: 'ATTITUDE', pt: 'ATITUDE', es: 'ACTITUD', fr: 'ASSIETTE' },
   caption: {
     en: 'Two architectures: on the classic bus one source transmits and many listen; on the switched network, sources and users meet through a switch.',
     pt: 'Duas arquiteturas: no barramento clássico uma fonte transmite e muitos escutam; na rede comutada, fontes e usuários se encontram por um switch.',
     es: 'Dos arquitecturas: en el bus clásico una fuente transmite y muchos escuchan; en la red conmutada, fuentes y usuarios se encuentran por un switch.',
+    fr: 'Deux architectures : sur le bus classique, une source émet et beaucoup écoutent ; sur le réseau commuté, sources et utilisateurs se rejoignent par un switch.',
   },
   aria: {
     en: 'Diagram in two panels: panel A, the classic ARINC 429 bus — one air data computer transmits on its own bus to a display, the autopilot and an FDAU feeding the flight recorder, with a reply travelling back on a physically separate bus; panel B, a switched ARINC 664 network where several sources and users connect two-way through a central switch',
     pt: 'Diagrama em dois painéis: painel A, o barramento clássico ARINC 429 — um computador de dados do ar transmite no seu próprio barramento para uma tela, o piloto automático e uma FDAU que alimenta o gravador de voo, com uma resposta voltando por um barramento fisicamente separado; painel B, uma rede comutada ARINC 664 onde várias fontes e usuários se conectam nos dois sentidos por um switch central',
     es: 'Diagrama en dos paneles: panel A, el bus clásico ARINC 429 — una computadora de datos del aire transmite en su propio bus a una pantalla, el piloto automático y una FDAU que alimenta el grabador de vuelo, con una respuesta que vuelve por un bus físicamente separado; panel B, una red conmutada ARINC 664 donde varias fuentes y usuarios se conectan en ambos sentidos por un switch central',
+    fr: 'Diagramme en deux panneaux : panneau A, le bus classique ARINC 429 — un calculateur de données air émet sur son propre bus vers un affichage, le pilote automatique et une FDAU alimentant l’enregistreur de vol, avec une réponse qui revient par un bus physiquement séparé ; panneau B, un réseau commuté ARINC 664 où plusieurs sources et utilisateurs se connectent dans les deux sens par un switch central',
   },
 } satisfies Record<string, L3>;
 
@@ -70,7 +76,7 @@ export default function DataBusDiagram({ className }: { className?: string }) {
   const receivers: { y: number; rec: L3 }[] = [
     { y: 96, rec: LB.display },
     { y: 140, rec: LB.autopilot },
-    { y: 184, rec: { en: 'FDAU', pt: 'FDAU', es: 'FDAU' } },
+    { y: 184, rec: { en: 'FDAU', pt: 'FDAU', es: 'FDAU', fr: 'FDAU' } },
   ];
 
   return (

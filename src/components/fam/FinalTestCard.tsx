@@ -38,7 +38,7 @@ type StatusResponse = {
 
 function formatWhen(iso: string, lang: string): string {
   try {
-    return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en', {
+    return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en', {
       dateStyle: 'medium',
       timeStyle: 'short',
     }).format(new Date(iso));

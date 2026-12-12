@@ -216,8 +216,8 @@ export function parsePrice(s: string): number {
   return Number(String(s).replace(/[^0-9.]/g, ''));
 }
 
-/** 173.2 → 'C$173.20' (en) ou 'C$173,20' (pt/es, como os selos atuais). */
-export function fmtPrice(v: number, lang: 'en' | 'pt' | 'es' = 'en'): string {
+/** 173.2 → 'C$173.20' (en) ou 'C$173,20' (pt/es/fr, como os selos atuais). */
+export function fmtPrice(v: number, lang: 'en' | 'pt' | 'es' | 'fr' = 'en'): string {
   const fixed = v.toFixed(2);
   return `C$${lang === 'en' ? fixed : fixed.replace('.', ',')}`;
 }
@@ -225,7 +225,7 @@ export function fmtPrice(v: number, lang: 'en' | 'pt' | 'es' = 'en'): string {
 /** Corte EXATO fundador × regular do passe único ('C$29.80'), ou null. */
 export function oneTimeCut(
   product: RegistryProduct,
-  lang: 'en' | 'pt' | 'es' = 'en',
+  lang: 'en' | 'pt' | 'es' | 'fr' = 'en',
 ): string | null {
   if (!product.oneTime?.regular) return null;
   return fmtPrice(
@@ -241,7 +241,7 @@ export function oneTimeCut(
  */
 export function bundleSaveVsSeparately(
   bundle: RegistryProduct,
-  lang: 'en' | 'pt' | 'es' = 'en',
+  lang: 'en' | 'pt' | 'es' | 'fr' = 'en',
 ): string | null {
   if (!bundle.bundleOf || !bundle.oneTime) return null;
   let sum = 0;

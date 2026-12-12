@@ -92,7 +92,7 @@ export default function ChooserDoors({
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return null;
     return new Intl.DateTimeFormat(
-      lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+      lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA',
       { year: 'numeric', month: 'short', day: 'numeric' },
     ).format(d);
   };

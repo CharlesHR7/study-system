@@ -44,6 +44,17 @@ const L = {
     cg: 'CG',
     caption: 'CG — los tres ejes pasan por el centro de gravedad',
   },
+  fr: {
+    aria: 'Diagramme : un avion simple en vue trois-quarts, avec les axes longitudinal, latéral et vertical passant tous par un seul point marqué — le centre de gravité (CG) —, des flèches courbes de rotation autour de chaque axe et des mises en évidence seulement sur les surfaces mobiles du bord de fuite — aileron, gouverne de profondeur et gouverne de direction — chacune séparée par une ligne de charnière',
+    aileron: 'Aileron — roulis',
+    elevator: 'Gouverne de profondeur — tangage',
+    rudder: 'Gouverne de direction — lacet',
+    longitudinal: 'Axe longitudinal',
+    lateral: 'Axe latéral',
+    vertical: 'Axe vertical',
+    cg: 'CG',
+    caption: 'CG — les trois axes passent par le centre de gravité',
+  },
 } as const;
 
 export default function FlightControlsDiagram({ className }: { className?: string }) {

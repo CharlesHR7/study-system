@@ -140,8 +140,8 @@ check('fam door state excludes training courses',
 
 const i18nAll = read('src/lib/i18n.tsx');
 for (const k of ['chTrainingDesc', 'chTrainingState', 'pvSeeAllTrainingCourses']) {
-  check(`i18n key ${k} present in 3 languages`,
-    (i18nAll.match(new RegExp(`${k}:`, 'g')) ?? []).length === 3);
+  check(`i18n key ${k} present in 4 languages`,
+    (i18nAll.match(new RegExp(`${k}:`, 'g')) ?? []).length === 4);
 }
 
 const pricing = read('src/app/pricing/page.tsx');
@@ -155,7 +155,7 @@ check('my-plans training group footer leads to the Training area',
 console.log('/instructions check:');
 const i18n = read('src/lib/i18n.tsx');
 const insFamP = [...i18n.matchAll(/insFamP: '((?:[^'\\]|\\.)*)'/g)].map((m) => m[1]);
-check('insFamP present in 3 languages', insFamP.length === 3);
+check('insFamP present in 4 languages', insFamP.length === 4);
 check('insFamP names no URL', insFamP.every((s) => !s.includes('/app/') && !s.includes('http')));
 
 // Dangerous Goods One (K-18, produção completa 6/dez/2026): a mesma

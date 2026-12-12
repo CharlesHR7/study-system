@@ -13,35 +13,39 @@ import { useLang, type Lang } from '@/lib/i18n';
 type L3 = Record<Lang, string>;
 
 const LB = {
-  generator: { en: 'GENERATOR', pt: 'GERADOR', es: 'GENERADOR' },
-  acGeneration: { en: 'AC GENERATION', pt: 'GERAÇÃO AC', es: 'GENERACIÓN AC' },
-  battery: { en: 'BATTERY', pt: 'BATERIA', es: 'BATERÍA' },
-  batteryBus: { en: 'BATTERY BUS', pt: 'BARRA DA BATERIA', es: 'BARRA DE BATERÍA' },
-  regulation: { en: 'REGULATION', pt: 'REGULAÇÃO', es: 'REGULACIÓN' },
-  contactor: { en: 'CONTACTOR', pt: 'CONTATOR', es: 'CONTACTOR' },
-  mainBus: { en: 'MAIN BUS', pt: 'BARRA PRINCIPAL', es: 'BARRA PRINCIPAL' },
-  avionicsBus: { en: 'AVIONICS BUS', pt: 'BARRA DE AVIÔNICA', es: 'BARRA DE AVIÓNICA' },
-  nonEssentialBus: { en: 'NON-ESSENTIAL BUS', pt: 'BARRA NÃO ESSENCIAL', es: 'BARRA NO ESENCIAL' },
-  essentialBus: { en: 'ESSENTIAL BUS', pt: 'BARRA ESSENCIAL', es: 'BARRA ESENCIAL' },
+  generator: { en: 'GENERATOR', pt: 'GERADOR', es: 'GENERADOR', fr: 'GÉNÉRATEUR' },
+  acGeneration: { en: 'AC GENERATION', pt: 'GERAÇÃO AC', es: 'GENERACIÓN AC', fr: 'GÉNÉRATION AC' },
+  battery: { en: 'BATTERY', pt: 'BATERIA', es: 'BATERÍA', fr: 'BATTERIE' },
+  batteryBus: { en: 'BATTERY BUS', pt: 'BARRA DA BATERIA', es: 'BARRA DE BATERÍA', fr: 'BARRE BATTERIE' },
+  regulation: { en: 'REGULATION', pt: 'REGULAÇÃO', es: 'REGULACIÓN', fr: 'RÉGULATION' },
+  contactor: { en: 'CONTACTOR', pt: 'CONTATOR', es: 'CONTACTOR', fr: 'CONTACTEUR' },
+  mainBus: { en: 'MAIN BUS', pt: 'BARRA PRINCIPAL', es: 'BARRA PRINCIPAL', fr: 'BARRE PRINCIPALE' },
+  avionicsBus: { en: 'AVIONICS BUS', pt: 'BARRA DE AVIÔNICA', es: 'BARRA DE AVIÓNICA', fr: 'BARRE AVIONIQUE' },
+  nonEssentialBus: { en: 'NON-ESSENTIAL BUS', pt: 'BARRA NÃO ESSENCIAL', es: 'BARRA NO ESENCIAL', fr: 'BARRE NON ESSENTIELLE' },
+  essentialBus: { en: 'ESSENTIAL BUS', pt: 'BARRA ESSENCIAL', es: 'BARRA ESENCIAL', fr: 'BARRE ESSENTIELLE' },
   breaker: {
     en: 'CIRCUIT BREAKER (TYPICAL — EVERY BRANCH PROTECTED)',
     pt: 'DISJUNTOR (TÍPICO — TODO RAMAL PROTEGIDO)',
     es: 'DISYUNTOR (TÍPICO — TODA RAMA PROTEGIDA)',
+    fr: 'DISJONCTEUR (TYPE — CHAQUE BRANCHE PROTÉGÉE)',
   },
   groundReturn: {
     en: 'GROUND RETURN (AIRFRAME)',
     pt: 'RETORNO À MASSA (ESTRUTURA)',
     es: 'RETORNO A MASA (ESTRUCTURA)',
+    fr: 'RETOUR À LA MASSE (CELLULE)',
   },
   caption: {
     en: 'Generation reaches the main bus through regulation and contactors, the battery feeds its own path — and every circuit returns to the airframe.',
     pt: 'A geração chega à barra principal por regulação e contatores, a bateria alimenta pelo seu caminho — e todo circuito retorna à estrutura.',
     es: 'La generación llega a la barra principal por regulación y contactores, la batería alimenta por su ruta — y todo circuito retorna a la estructura.',
+    fr: 'La génération atteint la barre principale par la régulation et les contacteurs, la batterie alimente par son propre chemin — et chaque circuit retourne à la cellule.',
   },
   aria: {
     en: 'Diagram: DC electrical distribution, simplified — the generator and AC generation reach the main bus through regulation and contactor blocks, the battery feeds through the battery bus with the essential bus traceable from it, each sub-bus branch carries a circuit breaker, and a ground return line runs back to the airframe',
     pt: 'Diagrama: distribuição elétrica DC, simplificada — o gerador e a geração AC chegam à barra principal por blocos de regulação e contator, a bateria alimenta pela barra da bateria com a barra essencial rastreável a partir dela, cada ramal de sub-barra tem um disjuntor, e uma linha de retorno à massa volta à estrutura',
     es: 'Diagrama: distribución eléctrica DC, simplificada — el generador y la generación AC llegan a la barra principal por bloques de regulación y contactor, la batería alimenta por la barra de batería con la barra esencial trazable desde ella, cada rama de sub-barra lleva un disyuntor, y una línea de retorno a masa vuelve a la estructura',
+    fr: 'Diagramme : distribution électrique DC, simplifiée — le générateur et la génération AC atteignent la barre principale par des blocs de régulation et de contacteur, la batterie alimente par la barre batterie, la barre essentielle pouvant être retracée depuis celle-ci, chaque branche de sous-barre porte un disjoncteur, et une ligne de retour à la masse revient à la cellule',
   },
 } satisfies Record<string, L3>;
 

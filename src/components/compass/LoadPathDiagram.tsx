@@ -12,36 +12,40 @@ import { useLang, type Lang } from '@/lib/i18n';
 type L3 = Record<Lang, string>;
 
 const LB = {
-  skin: { en: 'SKIN', pt: 'REVESTIMENTO', es: 'REVESTIMIENTO' },
-  skinSub: { en: '', pt: '(SKIN)', es: '(SKIN)' },
-  stringer: { en: 'STRINGER', pt: 'REFORÇADOR LONGITUDINAL', es: 'LARGUERILLO' },
-  stringerSub: { en: '', pt: '(STRINGER)', es: '(STRINGER)' },
-  frame: { en: 'FRAME', pt: 'CAVERNA', es: 'CUADERNA' },
-  frameSub: { en: '', pt: '(FRAME)', es: '(FRAME)' },
-  spar: { en: 'SPAR', pt: 'LONGARINA', es: 'LARGUERO' },
-  sparSub: { en: '', pt: '(SPAR)', es: '(SPAR)' },
-  loadPath: { en: 'LOAD PATH', pt: 'CAMINHO DE CARGA', es: 'RUTA DE CARGA' },
-  loadPathSub: { en: '', pt: '', es: '' },
+  skin: { en: 'SKIN', pt: 'REVESTIMENTO', es: 'REVESTIMIENTO', fr: 'REVÊTEMENT' },
+  skinSub: { en: '', pt: '(SKIN)', es: '(SKIN)', fr: '(SKIN)' },
+  stringer: { en: 'STRINGER', pt: 'REFORÇADOR LONGITUDINAL', es: 'LARGUERILLO', fr: 'LISSE' },
+  stringerSub: { en: '', pt: '(STRINGER)', es: '(STRINGER)', fr: '(STRINGER)' },
+  frame: { en: 'FRAME', pt: 'CAVERNA', es: 'CUADERNA', fr: 'CADRE' },
+  frameSub: { en: '', pt: '(FRAME)', es: '(FRAME)', fr: '(FRAME)' },
+  spar: { en: 'SPAR', pt: 'LONGARINA', es: 'LARGUERO', fr: 'LONGERON' },
+  sparSub: { en: '', pt: '(SPAR)', es: '(SPAR)', fr: '(SPAR)' },
+  loadPath: { en: 'LOAD PATH', pt: 'CAMINHO DE CARGA', es: 'RUTA DE CARGA', fr: 'CHEMIN DE CHARGE' },
+  loadPathSub: { en: '', pt: '', es: '', fr: '' },
   concentrated: {
     en: 'CONCENTRATED LOAD',
     pt: 'CARGA CONCENTRADA',
     es: 'CARGA CONCENTRADA',
+    fr: 'CHARGE CONCENTRÉE',
   },
   concentratedSub: {
     en: '(AT FITTING)',
     pt: '(NA FERRAGEM DE FIXAÇÃO)',
     es: '(EN EL HERRAJE)',
+    fr: '(À LA FERRURE)',
   },
-  airLoad: { en: 'AIR LOAD', pt: 'CARGA DO AR', es: 'CARGA DEL AIRE' },
+  airLoad: { en: 'AIR LOAD', pt: 'CARGA DO AR', es: 'CARGA DEL AIRE', fr: 'CHARGE D’AIR' },
   caption: {
     en: 'Distributed loads travel skin → stringers → frames and spars. Concentrated loads enter at their fittings, not through the skin.',
     pt: 'Cargas distribuídas viajam revestimento → reforçadores → cavernas e longarinas. Cargas concentradas entram pelas ferragens, não pelo revestimento.',
     es: 'Las cargas distribuidas viajan revestimiento → larguerillos → cuadernas y largueros. Las cargas concentradas entran por sus herrajes, no por el revestimiento.',
+    fr: 'Les charges réparties voyagent revêtement → lisses → cadres et longerons. Les charges concentrées entrent par leurs ferrures, pas par le revêtement.',
   },
   aria: {
     en: 'Diagram: load path in a semi-monocoque fuselage — distributed air-load arrows strike the skin and flow along stringers into frames and a spar, while one concentrated load arrow enters directly at a gear fitting, bypassing the skin',
     pt: 'Diagrama: caminho de carga numa fuselagem semimonocoque — setas de carga distribuída do ar atingem o revestimento e fluem pelos reforçadores longitudinais até cavernas e uma longarina, enquanto uma carga concentrada entra direto numa ferragem do trem, sem passar pelo revestimento',
     es: 'Diagrama: ruta de carga en un fuselaje semimonocasco — flechas de carga distribuida del aire golpean el revestimiento y fluyen por los larguerillos hasta las cuadernas y un larguero, mientras una carga concentrada entra directo en un herraje del tren, sin pasar por el revestimiento',
+    fr: 'Diagramme : chemin de charge dans un fuselage semi-monocoque — des flèches de charge d’air répartie frappent le revêtement et circulent le long des lisses jusqu’aux cadres et à un longeron, tandis qu’une charge concentrée entre directement à une ferrure de train, sans passer par le revêtement',
   },
 } satisfies Record<string, L3>;
 
