@@ -9,6 +9,7 @@ import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
 import { progressContextFor, progressModule } from '@/lib/progress';
+import { getExamConfig, isEasaLicenseId } from '@/lib/examConfig';
 import {
   fetchServerScoreMap,
   flushProgressOutbox,
@@ -701,6 +702,11 @@ function AdvancedEngine({
   defaultTestQuestionCount = 50,
 }: AdvancedEngineProps) {
   const { t } = useLang();
+  // Configuração de exame DESTA licença (12/dez/2026): EASA Part-66
+  // usa o molde real do Appendix II (corte 75%, 75 s/questão); as
+  // restantes famílias mantêm o molde da casa (70%, 60 s). Fonte
+  // única em lib/examConfig.ts — nada de 70/60 hardcoded no motor.
+  const examConfig = getExamConfig(licenseId);
   const sectionIds = useMemo(() => sections.map((s) => s.id), [sections]);
 
   const [selectedSections, setSelectedSections] = useState<string[]>(() =>
@@ -1235,8 +1241,10 @@ function AdvancedEngine({
       );
 
       setQuestions(testQuestions);
-      // Tempo proporcional ao nº de questões: 1 min/questão (decisão do dono, 29/nov/2026).
-      setTimeLeft(testQuestions.length * 60);
+      // Tempo proporcional ao nº de questões, ao ritmo da licença
+      // (casa: 1 min/questão, decisão do dono 29/nov/2026; EASA
+      // Part-66: 75 s/questão, Appendix II — 12/dez/2026).
+      setTimeLeft(testQuestions.length * examConfig.secondsPerQuestion);
       setIsTimerRunning(true);
     } else {
       // Practice entra na ordem inteligente (não vistas → já erradas →
@@ -1429,7 +1437,8 @@ function AdvancedEngine({
       );
 
       setQuestions(newTestQuestions);
-      setTimeLeft(newTestQuestions.length * 60);
+      // Repetir o teste usa o MESMO ritmo da licença (examConfig).
+      setTimeLeft(newTestQuestions.length * examConfig.secondsPerQuestion);
       setIsTimerRunning(true);
     } else {
       const deck = buildDeckForSections(selectedSections);
@@ -1584,7 +1593,8 @@ function AdvancedEngine({
     const { total, correct, answered, incorrect, unanswered, percentage } =
       calculateScore();
 
-    const passMark = 70;
+    // Corte da licença (examConfig): 75% EASA Part-66, 70% casa.
+    const passMark = examConfig.passMark;
     const pass = percentage >= passMark;
 
     const topicRows = calculateTopicBreakdown();
@@ -1963,7 +1973,12 @@ function AdvancedEngine({
                 <div>
                   <p className="font-semibold text-[#0d213f]">{t('stTest')}</p>
                   <p className="text-xs text-[#64748b]">
-                    {t('stTestDesc')}
+                    {/* A descrição do teste anuncia o molde CERTO da
+                        licença (12/dez/2026): EASA = 75 s/questão e
+                        corte 75% (stTestDescEasa); resto = molde da casa. */}
+                    {isEasaLicenseId(licenseId)
+                      ? t('stTestDescEasa')
+                      : t('stTestDesc')}
                   </p>
                   {/* Linha de estratégia no arranque do teste (Alternativa
                       A, 4/dez/2026): as duas dicas de estratégia do antigo
@@ -2535,7 +2550,7 @@ function AdvancedEngine({
     const { total, correct, incorrect, answered, unanswered, percentage } =
       calculateScore();
 
-    const passMark = 70; // ✅ TC-like
+    const passMark = examConfig.passMark; // casa 70% (TC-like); EASA Part-66 75%
     const pass = percentage >= passMark;
 
     const topicRows = calculateTopicBreakdown();
