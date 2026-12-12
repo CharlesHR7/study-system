@@ -1,0 +1,834 @@
+[
+  {
+    "id": "EASA-M8-071",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The speed of sound in air is given by a = √(γRT), which means it depends on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure of the air alone"
+      },
+      {
+        "id": "B",
+        "text": "the absolute temperature of the air"
+      },
+      {
+        "id": "C",
+        "text": "the density of the air alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "With γ (ratio of specific heats) and R (gas constant) fixed for air, a varies with the square root of absolute temperature T only.",
+      "whyOthersAreWrong": {
+        "A": "Pressure does not appear independently in the formula; for an ideal gas the speed of sound depends on temperature (γ and R are constants for air).",
+        "C": "Density does not appear in a = √(γRT); temperature is the variable that sets the speed of sound."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-072",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At sea level in ISA conditions, the speed of sound is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "340 m/s (about 661 kt)"
+      },
+      {
+        "id": "B",
+        "text": "300 m/s (about 583 kt)"
+      },
+      {
+        "id": "C",
+        "text": "1 225 m/s (about 2 380 kt)"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "At 15 °C (288 K), a = √(1.4 × 287 × 288) ≈ 340 m/s, roughly 661 kt.",
+      "whyOthersAreWrong": {
+        "B": "300 m/s is approximately the speed of sound at high altitude where the temperature is much lower, not at sea level.",
+        "C": "1 225 echoes the sea-level density figure (1.225 kg/m³) with the decimal point moved; the speed of sound is about 340 m/s."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-073",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the troposphere, as an aircraft climbs, the speed of sound:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases, because the air becomes thinner"
+      },
+      {
+        "id": "B",
+        "text": "stays exactly constant up to the tropopause"
+      },
+      {
+        "id": "C",
+        "text": "decreases, because the air temperature decreases"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Since a = √(γRT) and temperature falls with altitude in the troposphere, the speed of sound falls too — so a given TAS corresponds to a higher Mach number at altitude.",
+      "whyOthersAreWrong": {
+        "A": "Thin air does not raise the speed of sound; it follows temperature, which falls with altitude in the troposphere.",
+        "B": "It falls continuously with the temperature lapse, from about 340 m/s at sea level to about 295 m/s at the tropopause."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-074",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft has a true airspeed of 255 m/s where the speed of sound is 300 m/s. Its Mach number is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.85"
+      },
+      {
+        "id": "B",
+        "text": "1.18"
+      },
+      {
+        "id": "C",
+        "text": "0.45"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Mach = TAS ÷ a = 255 ÷ 300 = 0.85 — in the transonic band.",
+      "whyOthersAreWrong": {
+        "B": "That is the inverted ratio, 300/255; Mach number is TAS divided by the speed of sound, 255/300.",
+        "C": "That would be roughly half the correct value; 255/300 = 0.85 exactly."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-075",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Flight in the transonic speed range is typically taken to be between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mach 0.5 and Mach 0.8"
+      },
+      {
+        "id": "B",
+        "text": "Mach 1.2 and Mach 5.0"
+      },
+      {
+        "id": "C",
+        "text": "Mach 0.8 and Mach 1.2"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Textbook bands: subsonic below ~M 0.8, transonic M 0.8–1.2 (mixed flow, shock waves forming), supersonic M 1.2–5, hypersonic above M 5.",
+      "whyOthersAreWrong": {
+        "A": "That band is high subsonic flight, where compressibility is present but no supersonic flow exists yet.",
+        "B": "That is the supersonic range; transonic flight straddles Mach 1, with mixed subsonic and supersonic flow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-076",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A speed of Mach 6, at which kinetic heating of the airframe becomes a dominant design problem, is in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "supersonic range"
+      },
+      {
+        "id": "B",
+        "text": "hypersonic range"
+      },
+      {
+        "id": "C",
+        "text": "transonic range"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Above about Mach 5 flight is hypersonic: shock waves lie close to the surface and kinetic heating — the temperature rise of air brought to rest against the skin — becomes a primary structural problem.",
+      "whyOthersAreWrong": {
+        "A": "The supersonic band is typically M 1.2–5; above M 5 the regime is called hypersonic, with severe kinetic (aerodynamic) heating.",
+        "C": "Transonic flight is around M 0.8–1.2; Mach 6 is far beyond it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-077",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The critical Mach number (Mcrit) of an aerofoil is the free-stream Mach number at which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft itself first reaches Mach 1 in level flight"
+      },
+      {
+        "id": "B",
+        "text": "drag suddenly becomes zero"
+      },
+      {
+        "id": "C",
+        "text": "the local airflow first reaches Mach 1 somewhere on the aerofoil"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the flow speeds up over the cambered upper surface, it reaches sonic velocity locally before the free stream does; that free-stream Mach number is Mcrit.",
+      "whyOthersAreWrong": {
+        "A": "Mcrit is lower than 1: the air accelerates over the upper surface, so local sonic flow occurs while the free stream is still subsonic.",
+        "B": "Drag rises sharply near Mcrit (drag divergence follows it); it never falls to zero."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-078",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Passing through a normal shock wave, the airflow (downstream compared with upstream):",
+    "options": [
+      {
+        "id": "A",
+        "text": "speeds up, while its pressure, density and temperature all decrease together"
+      },
+      {
+        "id": "B",
+        "text": "slows down, while pressure, density and temperature all increase"
+      },
+      {
+        "id": "C",
+        "text": "keeps the same velocity but changes direction"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "A normal shock is a compression: Mach number drops to below 1, and static pressure, density and temperature all rise across the wave.",
+      "whyOthersAreWrong": {
+        "A": "That describes expansion through a diverging section (or a Prandtl–Meyer fan), the opposite of a shock compression.",
+        "C": "A normal shock is perpendicular to the flow and does not turn it; it compresses it, reducing its Mach number to subsonic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-079",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An oblique shock wave differs from a normal shock in that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is inclined to the flow, turns the flow, and is weaker — the flow may remain supersonic behind it"
+      },
+      {
+        "id": "B",
+        "text": "is always stronger than a normal shock at the same Mach number, producing a greater pressure rise in every case"
+      },
+      {
+        "id": "C",
+        "text": "occurs only below the speed of sound"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Oblique shocks form at wedge and surface deflections in supersonic flow: they turn the flow towards the surface and produce a smaller pressure rise than a normal shock; downstream flow often stays supersonic.",
+      "whyOthersAreWrong": {
+        "B": "An oblique shock is weaker: only the velocity component normal to it is shocked, so the pressure rise is smaller.",
+        "C": "Shock waves exist only in supersonic flow; an oblique shock cannot occur in subsonic flow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-080",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Wave drag at transonic and supersonic speeds is drag caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the viscosity of the air in the boundary layer acting alone, with no other effect involved"
+      },
+      {
+        "id": "B",
+        "text": "the energy carried away by shock waves and the pressure changes they produce"
+      },
+      {
+        "id": "C",
+        "text": "the wing-tip vortices trailing behind the wing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Shock waves convert kinetic energy into heat and disturb the pressure distribution; the resulting additional drag is wave drag, a major component at high Mach numbers.",
+      "whyOthersAreWrong": {
+        "A": "Viscosity causes skin friction drag at any speed; wave drag is specifically a compressibility, shock-related effect.",
+        "C": "Tip vortices cause induced drag, which is unrelated to shock waves and is greatest at low speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-081",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The drag divergence Mach number is the Mach number at which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drag begins to decrease rapidly towards zero"
+      },
+      {
+        "id": "B",
+        "text": "the aircraft first becomes supersonic in level flight"
+      },
+      {
+        "id": "C",
+        "text": "drag begins to increase rapidly as shock waves strengthen"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Slightly above Mcrit, shock-induced effects make the drag coefficient climb steeply; that onset is the drag divergence Mach number, a key limit for transport aircraft cruising speed.",
+      "whyOthersAreWrong": {
+        "A": "Drag never diverges downwards; above drag divergence it rises steeply, limiting economical speed.",
+        "B": "Drag divergence typically occurs slightly above Mcrit but below Mach 1 for the free stream, before the aircraft is fully supersonic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-082",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vortex generators fitted on a wing at high subsonic speeds work by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "mixing high-energy air into the boundary layer, delaying shock-induced separation"
+      },
+      {
+        "id": "B",
+        "text": "creating large vortices that completely cancel out the wing-tip vortices behind the wing"
+      },
+      {
+        "id": "C",
+        "text": "reducing the speed of sound over the wing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Small vane vortex generators bring energetic free-stream air into the sluggish boundary layer, so it can withstand the adverse pressure jump at the shock foot, delaying separation and buffet.",
+      "whyOthersAreWrong": {
+        "B": "They are small vanes that energise the local boundary layer; they do not cancel the tip vortices, which form at the wing tips.",
+        "C": "They cannot change the speed of sound, which depends on temperature; they control the boundary layer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-083",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Mach tuck (tuck under) at high Mach numbers is a nose-down pitching tendency caused mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the centre of gravity moving steadily rearwards in flight"
+      },
+      {
+        "id": "B",
+        "text": "the centre of pressure moving rearwards as shock waves develop"
+      },
+      {
+        "id": "C",
+        "text": "ice forming on the tailplane at altitude"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "As Mach increases, the shock moves aft and the centre of pressure shifts rearwards (with reduced downwash at the tail), producing a nose-down moment — Mach tuck — often countered by a Mach trim system.",
+      "whyOthersAreWrong": {
+        "A": "The CG does not move appreciably in normal flight; Mach tuck is an aerodynamic effect of the rearward CP shift and changed tail downwash.",
+        "C": "Icing can affect stability but is not Mach tuck, which is a compressibility phenomenon at high Mach number."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-084",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sweeping a wing back delays the onset of compressibility effects mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a swept wing has a much larger lifting area than a straight wing of the same span and therefore produces considerably more lift at every speed"
+      },
+      {
+        "id": "B",
+        "text": "sweep moves the centre of gravity backwards"
+      },
+      {
+        "id": "C",
+        "text": "only the airflow component perpendicular to the leading edge governs the aerofoil's behaviour, and it is slower than the free stream"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "On a swept wing the section 'sees' the component of velocity normal to the leading edge, reduced by the cosine of the sweep angle, so local sonic flow and shock effects are delayed to a higher flight Mach number (thin sections help for the same reason).",
+      "whyOthersAreWrong": {
+        "A": "Sweep is not about area; its benefit is that the effective Mach number normal to the leading edge is reduced (M × cos sweep).",
+        "B": "Sweep is an aerodynamic design choice to raise Mcrit; any CG effect is secondary and is handled in the layout."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-085",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A supercritical aerofoil is designed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "delay drag divergence by keeping the upper-surface shock weaker and further aft"
+      },
+      {
+        "id": "B",
+        "text": "produce lift without any drag at all at supersonic and subsonic speeds alike in flight"
+      },
+      {
+        "id": "C",
+        "text": "make the aircraft able to cruise above Mach 2"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Its flattened upper surface keeps the local flow from accelerating as much, so the terminating shock is weaker and sits further aft, raising the drag divergence Mach number and allowing a thicker, lighter wing.",
+      "whyOthersAreWrong": {
+        "B": "No aerofoil is drag-free; the supercritical section manages shock strength and position at transonic speeds.",
+        "C": "Supercritical sections are a transonic, high-subsonic cruise technology (typical of airliners), not a Mach 2 design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M8-086",
+    "examCode": "EASA-M8",
+    "topicPath": [
+      {
+        "code": "8.4",
+        "title": "High Speed Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The area rule reduces transonic wave drag by requiring that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the wing area must be exactly twice the cross-sectional area of the fuselage at every station"
+      },
+      {
+        "id": "B",
+        "text": "the total cross-sectional area of the aircraft changes smoothly along its length"
+      },
+      {
+        "id": "C",
+        "text": "all cross-sections must be circular in shape"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 8: Basic Aerodynamics",
+        "topic": "8.4 High Speed Airflow",
+        "locator": "Appendix I, 8.4",
+        "note": "Syllabus point tested: High Speed Airflow (Module 8, Basic Aerodynamics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Per the area rule, wave drag depends on the longitudinal distribution of total cross-sectional area (fuselage + wing + tail); a smooth, Sears–Haack-like variation — classically a 'waisted' fuselage at the wing — minimises transonic wave drag.",
+      "whyOthersAreWrong": {
+        "A": "No such fixed ratio exists; the rule concerns the smoothness of the combined area distribution, e.g. narrowing the fuselage where the wing adds area.",
+        "C": "The rule is about the distribution of total area along the body, not about the shape of individual sections."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B2:2",
+      "B3:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
