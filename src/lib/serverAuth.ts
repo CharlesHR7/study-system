@@ -24,7 +24,7 @@ import {
   GRANT_LOGBOOK_KEY,
   getReviewerGrantScope,
 } from '@/lib/grants';
-import { effectiveEntitlement } from '@/lib/planEntitlements';
+import { ALL_LICENCE_IDS, effectiveEntitlement } from '@/lib/planEntitlements';
 import { FAM_COURSES, isFamModuleFree, isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
 import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
 
@@ -130,6 +130,17 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     }
   }
 
+  // Linha ausente = basic (12/dez/2026): contas antigas podem não ter a
+  // linha de uma licença criada depois do registo delas. O modelo
+  // publicado é "toda a licença começa no gratuito", por isso a
+  // ausência sintetiza basic (logbook fechado) em vez de trancar o
+  // módulo. Compras/planos existentes nunca são tocados.
+  for (const lic of ALL_LICENCE_IDS) {
+    if (!licenseEntitlements[lic]) {
+      licenseEntitlements[lic] = { plan: 'basic', logbook: false };
+    }
+  }
+
   const isAdmin = await isSiteAdmin(user.email);
   let hasOverride = isAdmin;
   // Concessão de validador com ESCOPO por produto (extensão 3 do painel):
@@ -200,7 +211,11 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
 export function canAccessModule(access: UserAccess, moduleKey: string): boolean {
   const raw = String(moduleKey ?? '').trim().toLowerCase().replace(/_/g, '-');
   const [licenseId, moduleId] = raw.includes('.') ? raw.split('.') : [raw, ''];
-  const exp = access.licenseEntitlements[licenseId];
+  const exp =
+    access.licenseEntitlements[licenseId] ??
+    ((ALL_LICENCE_IDS as readonly string[]).includes(licenseId)
+      ? { plan: 'basic', logbook: false }
+      : undefined);
   if (!exp) return false;
   if (moduleId === 'logbook') return !!exp.logbook;
   return true;

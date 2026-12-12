@@ -1,6 +1,6 @@
 // src/lib/entitlementsClient.ts
 
-import type { LicenseExperience } from '@/lib/planEntitlements';
+import { defaultLicenseExperience, type LicenseExperience } from '@/lib/planEntitlements';
 
 /**
  * Client-side student snapshot
@@ -185,7 +185,14 @@ export function canAccessModuleFromState(state: StudentState | null, moduleKey: 
   const key = normalizeModuleKey(moduleKey);
   const [licenseId, moduleId] = key.includes('.') ? key.split('.') : [key, ''];
 
-  const exp = state.licenseEntitlements?.[licenseId];
+  // Linha ausente numa licença conhecida = basic (12/dez/2026): o
+  // gratuito existe para toda a conta registada; só o logbook exige
+  // linha/plano. Espelho de serverAuth.canAccessModule.
+  const exp =
+    state.licenseEntitlements?.[licenseId] ??
+    ((LICENCE_PASS_IDS as readonly string[]).includes(licenseId)
+      ? defaultLicenseExperience('basic')
+      : undefined);
   if (!exp) return false;
 
   // Logbook requires the logbook flag in the plan.
@@ -208,7 +215,13 @@ export function clearStudentCache() {
 
 export function getLicenseExperience(state: StudentState | null, licenseId: string) {
   if (!state) return null;
-  return state.licenseEntitlements?.[licenseId] ?? null;
+  const exp = state.licenseEntitlements?.[licenseId];
+  if (exp) return exp;
+  // Sem linha numa licença conhecida, a experiência é a basic
+  // (gratuito) — nunca "sem plano" (12/dez/2026).
+  return (LICENCE_PASS_IDS as readonly string[]).includes(normKey(licenseId))
+    ? defaultLicenseExperience('basic')
+    : null;
 }
 
 /**
