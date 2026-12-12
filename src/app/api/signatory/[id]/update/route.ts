@@ -1,6 +1,12 @@
 import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
-import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
+import {
+  getSessionUser,
+  getOwnedLogbook,
+  getUserAccess,
+  canUseLogbookFeatures,
+  LOGBOOK_FEATURES_LOCKED_ERROR,
+} from '@/lib/serverAuth';
 
 // Pre-launch audit A3: editing a signatory (including changing the email
 // that receives verification links) is owner-only.
@@ -21,9 +27,19 @@ export async function POST(
   const existing = await prisma.signatory.findUnique({ where: { id } });
   if (!existing) return NextResponse.json({ error: 'Not found' }, { status: 404 });
 
-  const { owned } = await getOwnedLogbook(user.id, existing.logbookId);
+  const { logbook, owned } = await getOwnedLogbook(user.id, existing.logbookId);
   if (!owned) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
+  // Modelo do dono (12/dez/2026): editar signatário exige passe —
+  // gate no servidor via canUseLogbookFeatures.
+  const access = await getUserAccess(user);
+  if (!canUseLogbookFeatures(access, logbook?.licenceKey)) {
+    return NextResponse.json(
+      { error: LOGBOOK_FEATURES_LOCKED_ERROR },
+      { status: 403 },
+    );
   }
 
   const signatory = await prisma.signatory.update({

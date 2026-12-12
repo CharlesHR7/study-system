@@ -1,6 +1,12 @@
 import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
-import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
+import {
+  getSessionUser,
+  getOwnedLogbook,
+  getUserAccess,
+  canUseLogbookFeatures,
+  LOGBOOK_FEATURES_LOCKED_ERROR,
+} from '@/lib/serverAuth';
 
 // Pre-launch audit A3: creating a signatory requires a session AND
 // ownership of the logbook.
@@ -24,6 +30,16 @@ export async function POST(req: Request) {
   }
   if (!owned) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
+  // Modelo do dono (12/dez/2026): criar signatário exige passe —
+  // gate no servidor via canUseLogbookFeatures.
+  const access = await getUserAccess(user);
+  if (!canUseLogbookFeatures(access, logbook.licenceKey)) {
+    return NextResponse.json(
+      { error: LOGBOOK_FEATURES_LOCKED_ERROR },
+      { status: 403 },
+    );
   }
 
   // slotNumber is required by the schema (unique per logbook): honour an

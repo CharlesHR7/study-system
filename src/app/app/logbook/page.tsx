@@ -13,12 +13,14 @@ import { useLang } from '@/lib/i18n';
 // Não existe UMA página de logbook — os logbooks moram dentro de cada
 // licença AME (/app/m/logbook, /app/e/logbook, ...). Esta rota é a
 // ENTRADA transversal (a porta do Logbook no saguão aponta pra cá):
-// ela resolve o logbook do próprio usuário e o leva DIRETO pra ele —
-// incluído no passe da licença ou avulso (a compra avulsa liga a flag
-// em todas as licenças), a MESMA checagem do EntitlementGuard de cada
-// página de logbook decide. Quem não tem logbook em licença nenhuma
-// cai em Meus Planos, onde o acesso é listado e vendido (o destino
-// antigo desta rota, mantido como fallback).
+// ela resolve o logbook do próprio usuário e o leva DIRETO pra ele.
+// Modelo do dono (12/dez/2026): abrir o logbook e registar tarefas é
+// do GRATUITO — canAccessModuleFromState('<lic>.logbook') é verdade
+// para qualquer conta registada, por isso a entrada leva sempre à
+// primeira licença AME; o fallback de Meus Planos fica só para o
+// caso (hoje impossível) de nenhuma licença resolver. O passe só
+// destrava imprimir, signatários e pedidos de assinatura, dentro da
+// própria página do logbook.
 const LOGBOOK_LICENCES: Array<Exclude<LicenseId, 'regs'>> = [
   'm',
   'e',

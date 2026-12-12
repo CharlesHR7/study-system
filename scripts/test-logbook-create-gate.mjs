@@ -1,9 +1,15 @@
-/* Mission 4 · F5 regression guard: POST /api/logbook/create must gate
-   logbook CREATION on the server-side logbook entitlement (the house
-   pattern: getUserAccess + canAccessModule(access, '<lic>.logbook')),
-   returning 403 without it — while preserving the session check and
-   the "existing logbook is returned" ownership behaviour.
-   Source-level guard (the route needs a live session + DB to run).
+/* Logbook creation gate — modelo do dono (correção 12/dez/2026).
+   Histórico: a Missão 4 · F5 exigia o entitlement de logbook na
+   CRIAÇÃO (403 sem passe), o que trancava o basic fora do módulo
+   inteiro. O dono corrigiu o modelo: criar o logbook e REGISTAR
+   tarefas é do GRATUITO; o passe só destrava imprimir, adicionar o
+   mecânico signatário e pedir assinaturas — gated nas rotas próprias
+   via canUseLogbookFeatures (ver test-logbook-free-tier.mjs).
+   Este guard fixa o lado da criação: sessão obrigatória, logbook
+   existente devolvido (propriedade preservada — quem cancelou
+   mantém o logbook), criação amarrada ao utilizador da sessão e
+   NENHUM gate de plano nesta rota.
+   Source-level guard (a rota precisa de sessão + BD para correr).
    Run from the repo root:  node scripts/test-logbook-create-gate.mjs
 */
 import fs from 'node:fs';
@@ -18,25 +24,17 @@ function check(label, cond, extra = '') {
 }
 
 const route = fs.readFileSync('src/app/api/logbook/create/route.ts', 'utf8');
-const serverAuth = fs.readFileSync('src/lib/serverAuth.ts', 'utf8');
 
 check('route still requires a session first (401)', /getSessionUser\(\)/.test(route) && /status: 401/.test(route));
-check('route resolves server access via getUserAccess', /getUserAccess\(user\)/.test(route));
-check("per-licence gate uses canAccessModule '<licenceKey>.logbook'", /canAccessModule\(access, `\$\{licenceKey\}\.logbook`\)/.test(route));
-check('gate failure returns 403', /status: 403/.test(route));
-check('no-licence path requires logbook on ANY licence', /Object\.values\(access\.licenseEntitlements\)\.some\(\(e\) => e\.logbook\)/.test(route));
-check('existing logbook is still returned before the gate (ownership preserved)', route.indexOf('prisma.logbook.findFirst') < route.indexOf('canAccessModule(access'));
-check('creation still binds the logbook to the session user', /data: \{ userId: user\.id, licenceKey \}/.test(route));
+check('existing logbook is still returned (ownership preserved)', /prisma\.logbook\.findFirst/.test(route) && /bound: true/.test(route));
+check('creation still binds the logbook to the session user', /data: \{ userId: user\.id, licenceKey \}/.test(route) && /data: \{ userId: user\.id, licenceKey: null \}/.test(route));
 
-// The reused pattern itself: canAccessModule maps '<lic>.logbook' to
-// the entitlement's logbook flag (and nothing else grants it here).
-check(
-  "serverAuth.canAccessModule: moduleId 'logbook' → exp.logbook",
-  /if \(moduleId === 'logbook'\) return !!exp\.logbook;/.test(serverAuth),
-);
+// O modelo novo: NENHUM gate de plano na criação — o basic cria o
+// logbook dele. As funções do passe vivem gated nas OUTRAS rotas.
+check('no plan gate on creation (owner model 12/dez/2026)', !/canAccessModule\(access/.test(route) && !/canUseLogbookFeatures\(access/.test(route) && !/not included in your current plan/.test(route));
 
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);
 }
-console.log('\nAll F5 checks passed.');
+console.log('\nAll logbook-create checks passed.');

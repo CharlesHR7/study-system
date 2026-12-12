@@ -113,7 +113,9 @@ export function hasModuleFromState(state: StudentState | null, moduleKey: string
  * AME ONE sells access per LICENCE (product). A user "has access" to a module
  * when they own a plan for that licence.
  *
- * Logbook is special: only accessible when the licence experience includes logbook.
+ * Logbook is special: the page and the entries are free for every
+ * registered account; the experience's `logbook` flag gates only the
+ * pass features (print, signatories, signature requests).
  */
 export function hasLicenseFromState(state: StudentState | null, licenseId: string): boolean {
   if (!state) return false;
@@ -186,8 +188,8 @@ export function canAccessModuleFromState(state: StudentState | null, moduleKey: 
   const [licenseId, moduleId] = key.includes('.') ? key.split('.') : [key, ''];
 
   // Linha ausente numa licença conhecida = basic (12/dez/2026): o
-  // gratuito existe para toda a conta registada; só o logbook exige
-  // linha/plano. Espelho de serverAuth.canAccessModule.
+  // gratuito existe para toda a conta registada. Espelho de
+  // serverAuth.canAccessModule.
   const exp =
     state.licenseEntitlements?.[licenseId] ??
     ((LICENCE_PASS_IDS as readonly string[]).includes(licenseId)
@@ -195,11 +197,35 @@ export function canAccessModuleFromState(state: StudentState | null, moduleKey: 
       : undefined);
   if (!exp) return false;
 
-  // Logbook requires the logbook flag in the plan.
-  if (moduleId === 'logbook') return !!exp.logbook;
+  // Logbook module (correção do dono, 12/dez/2026): a página e os
+  // registos são do gratuito — qualquer conta registada abre o
+  // logbook. A flag `logbook` destrava só as funções do passe
+  // (impressão, signatários, pedidos de assinatura) — ver
+  // hasLogbookFeaturesFromState. Espelho de serverAuth.canAccessModule.
+  if (moduleId === 'logbook') return true;
 
   // Everything else is unlocked by owning the licence plan.
   return true;
+}
+
+/**
+ * Funções do logbook que exigem passe (12/dez/2026): imprimir,
+ * adicionar o mecânico signatário e pedir assinaturas. Espelho de
+ * serverAuth.canUseLogbookFeatures — vale a flag da licença pedida,
+ * a de qualquer licença (o avulso acende todas) ou a linha de
+ * produto 'logbook' de um grant. Linha ausente = basic = sem funções.
+ */
+export function hasLogbookFeaturesFromState(
+  state: StudentState | null,
+  licenceId?: string | null,
+): boolean {
+  if (!state) return false;
+  const key = String(licenceId ?? '').trim().toLowerCase();
+  if (key && state.licenseEntitlements?.[key]?.logbook) return true;
+  if (state.licenseEntitlements?.['logbook']?.logbook) return true;
+  return Object.values(state.licenseEntitlements ?? {}).some(
+    (e) => !!e?.logbook,
+  );
 }
 
 export async function hasModule(moduleKey: string): Promise<boolean> {
