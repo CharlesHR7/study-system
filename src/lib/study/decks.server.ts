@@ -17,6 +17,7 @@ import fs from 'fs/promises';
 import path from 'path';
 
 import type { DeckSection, RawQuestion } from '@/components/study/AdvancedEngine';
+import { EASA_TRACKS } from '@/lib/easa';
 
 export type DeckPayload = {
   title: string;
@@ -600,6 +601,52 @@ async function buildAnacAvi(): Promise<DeckPayload> {
   );
 }
 
+// --- EASA One · trilhas Part-66 A/B1/B2/B3 (estrutura, 12/dez/2026) --------
+// Os módulos Part-66 de cada trilha vêm da matriz em lib/easa.ts (fonte
+// única, com a configuração de exame do Appendix II). Os bancos ainda
+// NÃO existem: os construtores seguem o molde tolerante do FAA/ANAC —
+// metadata/sets em falta devolvem secções vazias, nunca erro — e os
+// módulos estão coming_soon em moduleFlags até o banco de cada um
+// passar o pipeline de qualidade. Dados: data/easa-<trilha>/<módulo>/
+// metadata.json (config de exame já preenchida; sets vazios).
+async function buildEasaDeck(
+  dir: string,
+  fallbackTitle: string,
+  fallbackDescription: string,
+): Promise<DeckPayload> {
+  let m: ModuleMetadata;
+  try {
+    m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  } catch {
+    return { title: fallbackTitle, description: fallbackDescription, sections: [] };
+  }
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] = [];
+  for (const set of sub?.sets ?? []) {
+    let questions: RawQuestion[] = [];
+    try {
+      questions = await readJson<RawQuestion[]>(`${dir}/${set.file}`);
+    } catch {
+      questions = [];
+    }
+    sections.push({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle ?? set.id,
+      subtitle: buildSubtitle(set),
+      weight: set.weight ?? 1,
+      questions,
+    });
+  }
+
+  return {
+    title: m.moduleTitle ?? fallbackTitle,
+    description: m.moduleDescription ?? fallbackDescription,
+    sections,
+  };
+}
+
 // --- Registry ---------------------------------------------------------------
 export type DeckKey = { license: string; module: string; guardModuleKey: string };
 
@@ -630,6 +677,23 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   'anac-gmp/gmp': { guardModuleKey: 'anac-gmp.gmp', build: buildAnacGmp },
   'anac-avi/avi': { guardModuleKey: 'anac-avi.avi', build: buildAnacAvi },
 };
+
+// EASA One (estrutura, 12/dez/2026): o registo dos decks nasce da
+// matriz lib/easa.ts — uma entrada por trilha×módulo, com a chave de
+// guarda canónica '<licença>.<módulo>' (nunca aliases).
+for (const track of EASA_TRACKS) {
+  for (const mod of track.modules) {
+    BUILDERS[`${track.licenceId}/${mod.id}`] = {
+      guardModuleKey: `${track.licenceId}.${mod.id}`,
+      build: () =>
+        buildEasaDeck(
+          `${track.licenceId}/${mod.id}`,
+          `Module ${mod.number} – ${mod.title} (${track.name})`,
+          `EASA Part-66 Module ${mod.number} (${mod.title}) for ${track.name}: ${mod.examQuestions} multiple-choice questions in ${mod.examMinutes} minutes in the real exam, pass mark 75%. Question bank in production.`,
+        ),
+    };
+  }
+}
 
 export function getDeckBuilder(license: string, module: string) {
   return BUILDERS[`${license}/${module}`] ?? null;

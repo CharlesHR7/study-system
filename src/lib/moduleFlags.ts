@@ -14,6 +14,10 @@ import type {
   AnacCelModuleId,
   AnacGmpModuleId,
   AnacAviModuleId,
+  EasaAModuleId,
+  EasaB1ModuleId,
+  EasaB2ModuleId,
+  EasaB3ModuleId,
 } from '@/lib/routes';
 
 export type ModuleStatus = 'active' | 'coming_soon' | 'maintenance';
@@ -41,6 +45,13 @@ export const licenseFlags: Record<LicenseId, Flag> = {
   'anac-cel': { status: 'active' },
   'anac-gmp': { status: 'active' },
   'anac-avi': { status: 'active' },
+  // EASA One — ESTRUTURA (12/dez/2026): as licenças existem e as homes
+  // abrem; TODOS os módulos ficam coming_soon até o banco de cada um
+  // passar o pipeline de qualidade (lançamento 10/fev/2027).
+  'easa-a': { status: 'active' },
+  'easa-b1': { status: 'active' },
+  'easa-b2': { status: 'active' },
+  'easa-b3': { status: 'active' },
 };
 
 export const moduleFlags: {
@@ -56,6 +67,10 @@ export const moduleFlags: {
   'anac-cel': Record<AnacCelModuleId, Flag>;
   'anac-gmp': Record<AnacGmpModuleId, Flag>;
   'anac-avi': Record<AnacAviModuleId, Flag>;
+  'easa-a': Record<EasaAModuleId, Flag>;
+  'easa-b1': Record<EasaB1ModuleId, Flag>;
+  'easa-b2': Record<EasaB2ModuleId, Flag>;
+  'easa-b3': Record<EasaB3ModuleId, Flag>;
 } = {
   m: {
     hub: { status: 'active' },
@@ -115,6 +130,71 @@ export const moduleFlags: {
   },
   'anac-avi': {
     avi: { status: 'active' },
+  },
+
+  // EASA One — ESTRUTURA (12/dez/2026): todos os módulos coming_soon
+  // até o banco de cada um existir e passar o pipeline de qualidade.
+  'easa-a': {
+    m1: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m2: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m3: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m5: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m6: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m7: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m8: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m9: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m10: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m11: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m12: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m15: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+  },
+  'easa-b1': {
+    m1: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m2: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m3: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m4: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m5: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m6: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m7: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m8: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m9: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m10: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m11: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m12: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m15: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+  },
+  'easa-b2': {
+    m1: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m2: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m3: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m4: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m5: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m6: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m7: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m8: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m9: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m10: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m13: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m14: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+  },
+  'easa-b3': {
+    m1: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m2: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m3: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m4: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m5: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m6: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m7: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m8: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m9: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m10: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m11: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
   },
 };
 

@@ -11,6 +11,7 @@
 // - (m|e|s|regs|bregs)/*          -> licence '<id>.core' (bregs = balloons)
 // - faa-(general|airframe|powerplant)/*   -> licence 'faa-<part>.core'
 // - anac-(basico|cel|gmp|avi)/*           -> licence 'anac-<part>.core'
+// - easa-(a|b1|b2|b3)/*                   -> licence 'easa-<track>.core'
 //
 // The FAA/ANAC licence ids are the real entitlement keys (see
 // families.ts products and serverAuth.getUserAccess, which keys
@@ -41,6 +42,10 @@ export function scopeForRel(rel: string): QuestionScope {
   const anac = rel.match(/^anac-(basico|cel|gmp|avi)\//);
   if (anac) {
     return { kind: 'licence', moduleKey: `anac-${anac[1]}.core` };
+  }
+  const easa = rel.match(/^easa-(a|b1|b2|b3)\//);
+  if (easa) {
+    return { kind: 'licence', moduleKey: `easa-${easa[1]}.core` };
   }
   return null;
 }

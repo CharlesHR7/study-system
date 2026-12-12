@@ -66,6 +66,11 @@ export async function GET(req: NextRequest) {
               { licenseId: 'anac-cel', plan: 'basic' },
               { licenseId: 'anac-gmp', plan: 'basic' },
               { licenseId: 'anac-avi', plan: 'basic' },
+              // EASA One (estrutura, 12/dez/2026): idem, quatro trilhas.
+              { licenseId: 'easa-a', plan: 'basic' },
+              { licenseId: 'easa-b1', plan: 'basic' },
+              { licenseId: 'easa-b2', plan: 'basic' },
+              { licenseId: 'easa-b3', plan: 'basic' },
             ],
           },
         },

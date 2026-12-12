@@ -237,6 +237,7 @@ export async function GET() {
       'm', 'e', 's', 'balloons', 'regs',
       'faa-general', 'faa-airframe', 'faa-powerplant',
       'anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi',
+      'easa-a', 'easa-b1', 'easa-b2', 'easa-b3',
       ...FAM_COURSES.map((c) => c.product),
     ]) {
       licenseEntitlements[lic] = premiumEntry(true);

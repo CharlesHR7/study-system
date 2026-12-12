@@ -177,7 +177,13 @@ interface AdvancedEngineProps {
     | 'anac-basico'
     | 'anac-cel'
     | 'anac-gmp'
-    | 'anac-avi';
+    | 'anac-avi'
+    // EASA One (estrutura, 12/dez/2026): cada trilha Part-66 é uma
+    // licença e cada módulo Part-66 um deck dentro dela.
+    | 'easa-a'
+    | 'easa-b1'
+    | 'easa-b2'
+    | 'easa-b3';
   backHref?: string;
   backLabel?: string;
 

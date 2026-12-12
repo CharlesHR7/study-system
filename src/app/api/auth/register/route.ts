@@ -77,6 +77,12 @@ export async function POST(req: Request) {
             { licenseId: 'anac-cel', plan: 'basic' },
             { licenseId: 'anac-gmp', plan: 'basic' },
             { licenseId: 'anac-avi', plan: 'basic' },
+            // EASA One (estrutura, 12/dez/2026): tier gratuito das quatro
+            // trilhas Part-66 desde o nascimento da conta.
+            { licenseId: 'easa-a', plan: 'basic' },
+            { licenseId: 'easa-b1', plan: 'basic' },
+            { licenseId: 'easa-b2', plan: 'basic' },
+            { licenseId: 'easa-b3', plan: 'basic' },
           ],
         },
       },

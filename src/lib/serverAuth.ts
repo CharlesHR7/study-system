@@ -151,7 +151,7 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
   if (grantScope.kind === 'blanket') hasOverride = true;
 
   if (hasOverride) {
-    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'faa-general', 'faa-airframe', 'faa-powerplant', 'anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi']) {
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'faa-general', 'faa-airframe', 'faa-powerplant', 'anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi', 'easa-a', 'easa-b1', 'easa-b2', 'easa-b3']) {
       licenseEntitlements[lic] = { plan: 'premium', logbook: true };
     }
     for (const course of FAM_COURSES) {
