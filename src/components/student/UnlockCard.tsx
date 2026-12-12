@@ -69,6 +69,10 @@ const TITLE_KEY: Partial<Record<CheckoutProduct, DictKey>> = {
   'anac-cel': 'apAnacCelName',
   'anac-gmp': 'apAnacGmpName',
   'anac-avi': 'apAnacAviName',
+  'easa-a': 'apEasaAName',
+  'easa-b1': 'apEasaB1Name',
+  'easa-b2': 'apEasaB2Name',
+  'easa-b3': 'apEasaB3Name',
 };
 
 // Nome curto pro rótulo do botão ("Unlock M — C$98.40", design 6.1).
@@ -86,6 +90,10 @@ const SHORT_NAME: Partial<Record<CheckoutProduct, string>> = {
   'anac-cel': 'Célula',
   'anac-gmp': 'GMP',
   'anac-avi': 'Aviônicos',
+  'easa-a': 'A',
+  'easa-b1': 'B1',
+  'easa-b2': 'B2',
+  'easa-b3': 'B3',
 };
 
 // Nome do bundle da família (linha de texto sob o cartão).
@@ -93,6 +101,7 @@ const BUNDLE_NAME_KEY: Partial<Record<string, DictKey>> = {
   ame: 'hmPlanBundle',
   faa: 'apFaaBundleName',
   anac: 'apAnacBundleName',
+  easa: 'apEasaBundleName',
 };
 
 export default function UnlockCard({ productId }: { productId: CheckoutProduct }) {

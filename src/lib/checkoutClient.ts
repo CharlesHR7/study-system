@@ -40,7 +40,22 @@ export type CheckoutProduct =
   | 'anac-cel'
   | 'anac-gmp'
   | 'anac-avi'
-  | 'anac-bundle';
+  | 'anac-bundle'
+  // EASA One (fiação comercial 12/dez/2026, lançamento antecipado
+  // PAGO — decisão do proprietário): um passe por trilha Part-66
+  // (A, B1, B2, B3) + o pacote das 4 trilhas. Preços APROVADOS pelo
+  // Charles, cobrados em CAD: trilha avulsa fundador C$61,20 /
+  // regular C$79,20, mensal fundador C$13,20 / regular C$17,20;
+  // pacote fundador C$94,40 / regular C$122,40, mensal fundador
+  // C$17,20 / regular C$22,40. Ao contrário do FAA/ANAC, o mensal
+  // existe em CADA trilha e no pacote. A família fica 'coming' no
+  // registro até ao flip do dono — estes ids só vendem quando ela
+  // estiver 'live' E as envs STRIPE_PRICE_EASA_* existirem.
+  | 'easa-a'
+  | 'easa-b1'
+  | 'easa-b2'
+  | 'easa-b3'
+  | 'easa-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -61,6 +76,11 @@ export const CHECKOUT_PRODUCTS: CheckoutProduct[] = [
   'anac-gmp',
   'anac-avi',
   'anac-bundle',
+  'easa-a',
+  'easa-b1',
+  'easa-b2',
+  'easa-b3',
+  'easa-bundle',
 ];
 
 function registryOneTime(
@@ -89,7 +109,9 @@ export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> =
 // mensal (o /api/checkout rejeita 'monthly' pra eles). FAA One: o
 // mensal é SÓ o pacote A&P — as provas avulsas NÃO têm mensal (decisão
 // do Charles, 30/nov/2026): sem entrada no mapa, hasMonthly() falso
-// esconde a opção na UI e o servidor rejeita.
+// esconde a opção na UI e o servidor rejeita. EASA One (12/dez/2026):
+// o mensal existe em CADA trilha e no pacote — entra no mapa pelo
+// registro, como tudo o resto.
 export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
   const out: Partial<Record<CheckoutProduct, string>> = {};
   for (const id of CHECKOUT_PRODUCTS) {

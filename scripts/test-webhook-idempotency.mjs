@@ -36,8 +36,14 @@
       outer catch releases the claim and answers 500; success marks
       the claim done; the checkout grant cycle + the Purchase upsert
       run inside ONE prisma.$transaction with NO Stripe API call
-      inside it; lib/purchaseRules.ts is byte-identical to main
-      @ b6cc323 (sha256).
+      inside it. (Até 12/dez/2026 esta suite também fixava
+      lib/purchaseRules.ts byte-idêntico a main @ b6cc323 — guarda da
+      Missão Bloco 1, que não podia tocar nas regras. A fiação
+      comercial EASA, aprovada pelo proprietário a 12/dez/2026,
+      estende grantTargetsFor ao 'easa-bundle' de propósito: o pin foi
+      aposentado e substituído pela verificação semântica da API F17
+      abaixo; o comportamento das regras vive em
+      scripts/test-purchase-rules.mjs.)
    4. BEHAVIOUR: the REAL claim functions run against an in-memory
       claim store, driving a simulated transactional grant cycle:
       (a) same event twice → duplicate, extended exactly once;
@@ -248,17 +254,24 @@ console.log('route source — Block 1 event registry + atomic grant:');
   );
 }
 
-// purchaseRules.ts must be byte-identical to main @ b6cc323.
+// purchaseRules.ts: o pin byte-idêntico a main @ b6cc323 foi
+// aposentado a 12/dez/2026 (ver o cabeçalho) — a fiação comercial
+// EASA estende o ficheiro legitimamente. O que esta suite precisa de
+// garantir é que a API F17 que a simulação abaixo exercita continua
+// exportada e funcional; o comportamento completo das regras é
+// coberto por scripts/test-purchase-rules.mjs.
 {
-  const { createHash } = await import('node:crypto');
-  const { execFileSync } = await import('node:child_process');
-  const hash = (buf) => createHash('sha256').update(buf).digest('hex');
-  const onMain = execFileSync('git', ['show', 'b6cc323:src/lib/purchaseRules.ts']);
-  const inTree = fs.readFileSync('src/lib/purchaseRules.ts');
   check(
-    'purchaseRules.ts unmodified vs main @ b6cc323 (sha256)',
-    hash(onMain) === hash(inTree),
-    `tree=${hash(inTree)} main=${hash(onMain)}`,
+    'purchaseRules still exports the F17 API the simulation drives',
+    ['grantTargetsFor', 'grantOriginFor', 'computeExtendedExpiryMs', 'passDurationMonths'].every(
+      (name) => typeof rules[name] === 'function',
+    ),
+  );
+  check(
+    'grant cycle maths unchanged for AME (bundle → 5 licences, 12 months)',
+    JSON.stringify(rules.grantTargetsFor('bundle')) ===
+      JSON.stringify(['m', 'e', 's', 'balloons', 'regs']) &&
+      rules.passDurationMonths('bundle') === 12,
   );
 }
 
