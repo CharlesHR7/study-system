@@ -153,6 +153,9 @@ export default async function InstructionsPage() {
                 <p className="mt-2 text-sm text-[#334155]">
                   <T k="insFamP" />
                 </p>
+                <p className="mt-2 text-sm text-[#334155]">
+                  <T k="insFamAtr" />
+                </p>
               </div>
             </CardContent>
           </Card>
