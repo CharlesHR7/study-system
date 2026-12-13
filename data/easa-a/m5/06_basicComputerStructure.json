@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "EASA-M5-123",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the main function of the central processing unit (CPU) in a computer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It carries out the instructions of a program by performing calculations and controlling the other parts of the system"
+      },
+      {
+        "id": "B",
+        "text": "It stores all of the computer's data and programs permanently, including when the electrical power is switched off"
+      },
+      {
+        "id": "C",
+        "text": "It converts the computer's internal digital signals into the picture that is shown on the operator's display screen"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "The CPU is the 'brain' of the computer: it fetches program instructions, performs arithmetic and logic operations, and controls data flow.",
+      "whyOthersAreWrong": {
+        "B": "Permanent storage is the job of mass-storage devices such as disks; the CPU does not store the system's data.",
+        "C": "Producing the display picture is the job of the display/graphics interface, not of the CPU itself."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-124",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Random access memory (RAM) is described as volatile because",
+    "options": [
+      {
+        "id": "A",
+        "text": "its contents can only ever be read, never written or changed"
+      },
+      {
+        "id": "B",
+        "text": "its contents are lost when the electrical power is removed"
+      },
+      {
+        "id": "C",
+        "text": "it is damaged if data is written to it more than a few times"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "RAM needs power to retain its stored charge/state; switching off erases everything in it.",
+      "whyOthersAreWrong": {
+        "A": "Read-only behaviour describes ROM, not RAM; RAM is read/write memory.",
+        "C": "RAM is designed for constant reading and writing throughout normal operation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-125",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Read only memory (ROM) is mainly used in a computer to hold",
+    "options": [
+      {
+        "id": "A",
+        "text": "the data files that the user creates and edits most frequently during normal daily operation"
+      },
+      {
+        "id": "B",
+        "text": "temporary working data that changes many times per second while a program is running"
+      },
+      {
+        "id": "C",
+        "text": "fixed programs such as the start-up (boot) firmware that must not be lost when power is removed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "ROM is non-volatile and holds fixed firmware, e.g. the start-up program the computer runs first.",
+      "whyOthersAreWrong": {
+        "A": "User files are kept on mass storage (disk/SSD), not in ROM.",
+        "B": "Rapidly changing working data belongs in RAM, which is fast and writable."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-126",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A PROM (programmable read only memory) differs from a mask-programmed ROM in that a PROM",
+    "options": [
+      {
+        "id": "A",
+        "text": "is supplied blank and is programmed once by the user with special equipment"
+      },
+      {
+        "id": "B",
+        "text": "can be erased with ultraviolet light and then reprogrammed many times over"
+      },
+      {
+        "id": "C",
+        "text": "loses its contents whenever the power supply to the device is switched off"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "A PROM is a one-time programmable device: the user 'burns' the data into it once with a programmer.",
+      "whyOthersAreWrong": {
+        "B": "UV erasability is the property of an EPROM, not a PROM.",
+        "C": "A PROM is non-volatile; losing data at power-off describes RAM."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-127",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An EPROM is erased by",
+    "options": [
+      {
+        "id": "A",
+        "text": "applying a higher-than-normal programming voltage to its pins alone"
+      },
+      {
+        "id": "B",
+        "text": "exposing its chip window to ultraviolet light for several minutes"
+      },
+      {
+        "id": "C",
+        "text": "placing the chip close to a strong permanent magnet for a short time"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "EPROM cells store charge that ultraviolet light through the quartz window discharges, erasing the whole device.",
+      "whyOthersAreWrong": {
+        "A": "Electrical erasure describes EEPROM/flash; an EPROM is not erased electrically in circuit.",
+        "C": "Magnetic fields do not erase EPROMs; that idea belongs to magnetic media."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-128",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "EEPROM and flash memory have the practical advantage over EPROM that they",
+    "options": [
+      {
+        "id": "A",
+        "text": "never wear out, so they can be rewritten an unlimited number of times in service"
+      },
+      {
+        "id": "B",
+        "text": "retain their data without any stored charge, making them faster than RAM memory"
+      },
+      {
+        "id": "C",
+        "text": "can be erased and rewritten electrically, in circuit, without removing the device"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "EEPROM/flash devices are erased and programmed electrically, so equipment software can be updated in place.",
+      "whyOthersAreWrong": {
+        "A": "EEPROM/flash cells have a finite erase/write endurance (typically many thousands of cycles).",
+        "B": "They store data as trapped charge and are slower than RAM; RAM is the fast working memory."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-129",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In computer terminology, one byte consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 bits"
+      },
+      {
+        "id": "B",
+        "text": "16 bits"
+      },
+      {
+        "id": "C",
+        "text": "4 bits"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "A byte is a group of 8 bits, the standard unit for storing one character.",
+      "whyOthersAreWrong": {
+        "B": "16 bits is a common word length (two bytes), not one byte.",
+        "C": "4 bits is a nibble, half a byte."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-130",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A computer has a 16-bit address bus. How many memory locations can it address directly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 384 locations"
+      },
+      {
+        "id": "B",
+        "text": "65 536 locations"
+      },
+      {
+        "id": "C",
+        "text": "32 768 locations"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "Each address line doubles the count: 2^16 = 65 536 distinct addresses.",
+      "whyOthersAreWrong": {
+        "A": "16 384 is 2^14, two address lines too few.",
+        "C": "32 768 is 2^15, one address line too few."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-131",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The address bus of a typical computer is",
+    "options": [
+      {
+        "id": "A",
+        "text": "bidirectional: it carries addresses from the CPU and returns data from memory on the same lines"
+      },
+      {
+        "id": "B",
+        "text": "used only during start-up, after which the CPU finds its instructions by scanning all of memory"
+      },
+      {
+        "id": "C",
+        "text": "unidirectional: it carries addresses from the CPU out to memory and the input/output devices"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "Addresses originate in the CPU, so the address bus carries information in one direction only: CPU to memory/IO.",
+      "whyOthersAreWrong": {
+        "A": "Data returns on the separate, bidirectional data bus, not on the address bus.",
+        "B": "The address bus is used for every memory access throughout operation, not only at start-up."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M5-132",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The data bus of a computer is bidirectional because",
+    "options": [
+      {
+        "id": "A",
+        "text": "data must be able to travel both from the CPU to memory and from memory back to the CPU"
+      },
+      {
+        "id": "B",
+        "text": "addresses must be able to travel both from the CPU to memory and back again to the CPU"
+      },
+      {
+        "id": "C",
+        "text": "the clock signal must reach every device in both directions to keep them synchronised"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "The CPU both writes data to and reads data from memory, so the shared data path must work in both directions.",
+      "whyOthersAreWrong": {
+        "B": "Addresses travel only one way, on the address bus.",
+        "C": "The clock is distributed one way from the clock generator; it does not use the data bus."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-133",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The control bus of a computer carries signals such as",
+    "options": [
+      {
+        "id": "A",
+        "text": "the actual data values being transferred between the processor, the memory and the input/output units"
+      },
+      {
+        "id": "B",
+        "text": "read, write and timing signals that coordinate the transfer of data between the CPU and other devices"
+      },
+      {
+        "id": "C",
+        "text": "the addresses of the memory locations that the processor intends to read from or to write data into"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "Control lines (e.g. memory read, memory write, IO read/write) tell devices when and how to use the data bus.",
+      "whyOthersAreWrong": {
+        "A": "Data values travel on the data bus, not the control bus.",
+        "C": "Addresses travel on the address bus, not the control bus."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M5-134",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is a mass-storage (backing storage) device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cache memory fitted inside the processor package itself for fast access"
+      },
+      {
+        "id": "B",
+        "text": "The set of working registers located within the central processing unit die"
+      },
+      {
+        "id": "C",
+        "text": "A solid-state drive (SSD) used to hold the operating system and data files"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "An SSD is non-volatile mass storage holding programs and files permanently until they are loaded into RAM.",
+      "whyOthersAreWrong": {
+        "A": "Cache is fast temporary memory for data in current use, not mass storage.",
+        "B": "Registers are the CPU's tiny internal working storage, not mass storage."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-135",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which pairing correctly identifies an input device and an output device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Input: keyboard. Output: display monitor"
+      },
+      {
+        "id": "B",
+        "text": "Input: display monitor. Output: keyboard"
+      },
+      {
+        "id": "C",
+        "text": "Input: hard disk drive. Output: printer unit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "A keyboard sends data into the computer (input); a monitor presents information from the computer (output).",
+      "whyOthersAreWrong": {
+        "B": "The pairing is reversed: a monitor is an output and a keyboard an input.",
+        "C": "A hard disk is a storage device, not an input device in this sense (the printer is correctly an output)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-136",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The clock of a computer is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "keep a permanent record of the date and time even while the power is off"
+      },
+      {
+        "id": "B",
+        "text": "synchronise the operations of the CPU and the other circuits of the system"
+      },
+      {
+        "id": "C",
+        "text": "measure the temperature of the processor and control its cooling fan speed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "The system clock produces the regular pulses that step the CPU and buses through their operations in time with each other.",
+      "whyOthersAreWrong": {
+        "A": "Date and time are kept by a separate real-time clock circuit with its own battery.",
+        "C": "Temperature measurement and fan control are monitoring functions, not the system clock's role."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-137",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cache memory is used in a computer because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "provides a very large amount of cheap storage so that complete programs never need to use the disk"
+      },
+      {
+        "id": "B",
+        "text": "keeps a permanent copy of all data so that nothing is lost if the main memory device fails in use"
+      },
+      {
+        "id": "C",
+        "text": "is a small, very fast memory that keeps frequently used data close to the CPU, reducing waiting time"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "Cache bridges the speed gap between the fast CPU and slower main memory by holding the data and instructions most likely to be needed next.",
+      "whyOthersAreWrong": {
+        "A": "Cache is small and expensive per bit; large cheap storage is the disk's role.",
+        "B": "Cache is volatile and holds only copies of current data; it is not a backup device."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-138",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(a)",
+        "title": "Basic computer structure — Computer terminology and technology"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The registers inside a CPU are best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "small, very fast storage locations that hold the data and addresses the CPU is working on at that moment"
+      },
+      {
+        "id": "B",
+        "text": "the permanent record of every instruction the CPU has executed since the computer was first switched on"
+      },
+      {
+        "id": "C",
+        "text": "external memory modules plugged into the motherboard that can be removed and replaced during servicing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(a)",
+        "note": "Computer terminology and technology: CPU, memory types, buses, storage, input/output."
+      }
+    ],
+    "explanation": {
+      "correct": "Registers are the CPU's internal one-word stores for operands, results and addresses during processing.",
+      "whyOthersAreWrong": {
+        "B": "No such permanent execution record exists inside the CPU.",
+        "C": "Removable motherboard modules are RAM (DIMM) modules, not CPU registers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-139",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fetch–execute cycle of a CPU begins with the fetch phase, in which",
+    "options": [
+      {
+        "id": "A",
+        "text": "the next instruction is read from memory into the CPU, using the address held in the program counter"
+      },
+      {
+        "id": "B",
+        "text": "the result of the previous calculation is written from the CPU back into the main memory of the system"
+      },
+      {
+        "id": "C",
+        "text": "the arithmetic and logic unit performs the operation that the instruction currently being held specifies"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "Fetch comes first: the CPU places the program counter's address on the address bus and reads the instruction from memory.",
+      "whyOthersAreWrong": {
+        "B": "Writing results back belongs to the execute phase (or later), not to the fetch phase.",
+        "C": "Performing the operation is the execute phase, which follows decode."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-140",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The function of the program counter (instruction pointer) is to hold",
+    "options": [
+      {
+        "id": "A",
+        "text": "the instruction that the CPU is executing at the present moment"
+      },
+      {
+        "id": "B",
+        "text": "the address of the next instruction to be fetched from memory"
+      },
+      {
+        "id": "C",
+        "text": "the final result produced by the arithmetic and logic unit (ALU)"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "The program counter always points to the next instruction; after each fetch it is incremented to point to the following one.",
+      "whyOthersAreWrong": {
+        "A": "The current instruction is held in the instruction register, not the program counter.",
+        "C": "ALU results are held in the accumulator or general registers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-141",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the decode phase of the cycle, the CPU",
+    "options": [
+      {
+        "id": "A",
+        "text": "reads the next instruction from the memory location whose address is stored in the program counter at that moment"
+      },
+      {
+        "id": "B",
+        "text": "transfers the data requested by the program from the input device into the main memory ready for later processing"
+      },
+      {
+        "id": "C",
+        "text": "interprets the instruction held in the instruction register and sets up the control signals needed to carry it out"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "Decoding means the control unit works out what the opcode demands and prepares the signals for the execute phase.",
+      "whyOthersAreWrong": {
+        "A": "Reading the next instruction is the fetch phase, which precedes decode.",
+        "B": "Input transfers are IO operations, not the decode phase of an instruction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-142",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the execute phase of an instruction that adds two numbers,",
+    "options": [
+      {
+        "id": "A",
+        "text": "the ALU performs the addition and the result is placed in a register"
+      },
+      {
+        "id": "B",
+        "text": "the instruction itself is copied from main memory into the cache unit"
+      },
+      {
+        "id": "C",
+        "text": "the program counter is loaded with the result of the addition operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "Execution carries out the decoded operation: the ALU adds the operands and the result goes to the accumulator/register.",
+      "whyOthersAreWrong": {
+        "B": "Copying instructions into cache is a memory-management action, not the execute phase.",
+        "C": "The program counter holds addresses, not arithmetic results."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-143",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When an interrupt occurs, the CPU",
+    "options": [
+      {
+        "id": "A",
+        "text": "stops permanently and must be restarted by the operator before any further processing of any program can take place again"
+      },
+      {
+        "id": "B",
+        "text": "finishes the current instruction, saves its place, services the interrupting device, then resumes the interrupted program"
+      },
+      {
+        "id": "C",
+        "text": "ignores the signal completely until the running program has finished, since interrupts are only checked at program end"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "Interrupts let the CPU respond to devices promptly: context is saved, an interrupt service routine runs, and the original program continues.",
+      "whyOthersAreWrong": {
+        "A": "An interrupt is a temporary diversion, not a halt requiring restart.",
+        "C": "Interrupts are recognised between instructions, precisely so the CPU does not wait until program end."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-144",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Direct memory access (DMA) improves a computer's performance because it allows",
+    "options": [
+      {
+        "id": "A",
+        "text": "the CPU to access two memory locations at exactly the same instant, which doubles the effective speed of every program running"
+      },
+      {
+        "id": "B",
+        "text": "data stored in the memory to bypass the address bus entirely, so that memory locations no longer need addresses to be accessed"
+      },
+      {
+        "id": "C",
+        "text": "a peripheral controller to transfer blocks of data directly between memory and a device without involving the CPU in each byte"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "With DMA, the CPU only sets up the transfer; the DMA controller moves the whole block, freeing the CPU for other work.",
+      "whyOthersAreWrong": {
+        "A": "DMA does not give the CPU simultaneous dual access; the controller and CPU share the buses.",
+        "B": "All memory accesses, DMA included, still use addresses on the address bus."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-145",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Machine code (machine language) is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "the binary instructions, made up of operation codes and operands, that the CPU can execute directly"
+      },
+      {
+        "id": "B",
+        "text": "a plain-English description of the program that the computer translates into pictures for the operator"
+      },
+      {
+        "id": "C",
+        "text": "the set of wiring diagrams that shows how the processor is connected to the memory and the peripherals"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "Machine code is the low-level binary pattern of instructions the CPU hardware is built to decode and execute.",
+      "whyOthersAreWrong": {
+        "B": "Programs written in English-like high-level languages must first be compiled or interpreted into machine code.",
+        "C": "Wiring diagrams are hardware documentation, not a programming language."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-146",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.6(b)",
+        "title": "Basic computer structure — Computer operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a memory read operation, the correct sequence is that the CPU",
+    "options": [
+      {
+        "id": "A",
+        "text": "places the data on the data bus first, then asserts the write control signal, and finally sends the address out on the address bus last"
+      },
+      {
+        "id": "B",
+        "text": "places the address on the address bus, asserts the read control signal, and then accepts the data that memory places on the data bus"
+      },
+      {
+        "id": "C",
+        "text": "asserts the write control signal, waits for memory to place the address on the data bus, and then reads the program counter value as data"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.6 Basic computer structure",
+        "locator": "Appendix I, 5.6(b)",
+        "note": "Computer operation: fetch-execute cycle, registers, interrupts, DMA, machine code."
+      }
+    ],
+    "explanation": {
+      "correct": "A read cycle is: address out → read signal asserted → memory responds with data on the data bus → CPU takes the data in.",
+      "whyOthersAreWrong": {
+        "A": "That sequence describes a confused write cycle; in a read, the CPU sends no data out.",
+        "C": "Memory never supplies the address, and the program counter is an internal register, not read data."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

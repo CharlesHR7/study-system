@@ -1,0 +1,702 @@
+[
+  {
+    "id": "EASA-M5-189",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Light is guided along an optical fibre by",
+    "options": [
+      {
+        "id": "A",
+        "text": "electrical conduction along a thin copper strand inside the glass"
+      },
+      {
+        "id": "B",
+        "text": "total internal reflection at the boundary between core and cladding"
+      },
+      {
+        "id": "C",
+        "text": "magnetic attraction between the light beam and the fibre coating"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "When light in the higher-index core meets the cladding boundary above the critical angle, it is reflected completely back into the core, zig-zagging along the fibre.",
+      "whyOthersAreWrong": {
+        "A": "An optical fibre carries light, not electric current; there is no copper conductor.",
+        "C": "Guidance is an optical effect of refractive indices, not magnetism."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-190",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For total internal reflection to occur, the refractive index of the core must be",
+    "options": [
+      {
+        "id": "A",
+        "text": "lower than the refractive index of the cladding"
+      },
+      {
+        "id": "B",
+        "text": "exactly equal to the refractive index of the cladding"
+      },
+      {
+        "id": "C",
+        "text": "higher than the refractive index of the cladding"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Reflection at the boundary only becomes total when light travels from a denser (higher-index) medium toward a lower-index medium at a shallow enough angle.",
+      "whyOthersAreWrong": {
+        "A": "With a lower-index core, light would refract out into the cladding and be lost.",
+        "B": "Equal indices would give no boundary effect at all, so no guiding would occur."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-191",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The light source normally used at the transmitting end of an aircraft fibre-optic link is",
+    "options": [
+      {
+        "id": "A",
+        "text": "an LED or a laser diode"
+      },
+      {
+        "id": "B",
+        "text": "a small incandescent lamp"
+      },
+      {
+        "id": "C",
+        "text": "a fluorescent tube"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "LEDs and laser diodes convert the electrical data signal into light pulses matched to the fibre, are small, fast and long-lived.",
+      "whyOthersAreWrong": {
+        "B": "Incandescent lamps are far too slow to modulate and are not used as data sources.",
+        "C": "Fluorescent tubes are lighting devices, wholly unsuited to data transmission."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-192",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the receiving end of a fibre-optic link, the light signal is converted back to an electrical signal by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a loudspeaker element"
+      },
+      {
+        "id": "B",
+        "text": "a heating element"
+      },
+      {
+        "id": "C",
+        "text": "a photodiode detector"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "The photodiode produces a current proportional to the light falling on it, recovering the transmitted data in electrical form.",
+      "whyOthersAreWrong": {
+        "A": "A loudspeaker converts electrical signals to sound, not light to electricity.",
+        "B": "A heating element converts electricity to heat; it cannot detect light data."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-193",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A major advantage of fibre-optic transmission over copper wiring is that it is",
+    "options": [
+      {
+        "id": "A",
+        "text": "immune to electromagnetic interference"
+      },
+      {
+        "id": "B",
+        "text": "able to carry heavy electrical power"
+      },
+      {
+        "id": "C",
+        "text": "simpler to join using soldered splices"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Light in a glass fibre neither picks up nor radiates electromagnetic interference, a key benefit in an electrically noisy aircraft environment.",
+      "whyOthersAreWrong": {
+        "B": "Fibre carries signals only; it cannot deliver power to equipment.",
+        "C": "Fibres are joined by fusion splicing or connectors, never by soldering."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-194",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Attenuation in an optical fibre refers to",
+    "options": [
+      {
+        "id": "A",
+        "text": "the increase in light power caused by bends in the fibre run"
+      },
+      {
+        "id": "B",
+        "text": "the loss of light power as the signal travels along the fibre"
+      },
+      {
+        "id": "C",
+        "text": "the delay added to the signal by the receiving photodiode"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Absorption and scattering in the glass reduce optical power with distance; attenuation is expressed in decibels per kilometre (dB/km).",
+      "whyOthersAreWrong": {
+        "A": "Bends cause loss, never an increase in power.",
+        "C": "Attenuation is a power loss in the fibre itself, not a receiver delay."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-195",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bending an optical fibre more sharply than its minimum bend radius will",
+    "options": [
+      {
+        "id": "A",
+        "text": "cause light loss and may permanently damage the fibre"
+      },
+      {
+        "id": "B",
+        "text": "improve the signal by tightening the reflections inside"
+      },
+      {
+        "id": "C",
+        "text": "have no effect at all on the signal or on the fibre"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Too tight a bend lets light escape at the boundary and can crack the glass; installation rules specify the minimum bend radius to be observed.",
+      "whyOthersAreWrong": {
+        "B": "Sharper bends degrade, rather than improve, transmission.",
+        "C": "Bend radius limits exist precisely because tight bends do affect the fibre."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-196",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before mating a fibre-optic connector, the connector end faces must be",
+    "options": [
+      {
+        "id": "A",
+        "text": "coated with a layer of conductive grease to improve contact quality"
+      },
+      {
+        "id": "B",
+        "text": "cleaned and inspected, because contamination causes large losses"
+      },
+      {
+        "id": "C",
+        "text": "heated to operating temperature to soften the glass ferrule"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "A dust particle or fingerprint on the tiny end face blocks or scatters a significant part of the light; cleaning and inspection are mandatory before connection.",
+      "whyOthersAreWrong": {
+        "A": "Optical connections need no electrical contact; grease would block the light path.",
+        "C": "Heating the ferrule would damage the connector and the fibre."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-197",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Single-mode fibre differs from multimode fibre in that single-mode fibre has",
+    "options": [
+      {
+        "id": "A",
+        "text": "a much larger core and is limited to very short distances only"
+      },
+      {
+        "id": "B",
+        "text": "several cores twisted together inside one common outer jacket"
+      },
+      {
+        "id": "C",
+        "text": "a much smaller core and can carry signals over greater distances"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "The very fine core passes a single path (mode) of light, avoiding modal dispersion and allowing long-distance, high-bandwidth links.",
+      "whyOthersAreWrong": {
+        "A": "That description fits multimode fibre, whose larger core supports many light paths.",
+        "B": "Multiple fibres in one cable do not make it multimode; 'mode' refers to light paths within one core."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-198",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The acceptance cone of an optical fibre defines",
+    "options": [
+      {
+        "id": "A",
+        "text": "the physical shape of the connector used to terminate the fibre end assembly"
+      },
+      {
+        "id": "B",
+        "text": "the range of entry angles within which light will be guided by the fibre"
+      },
+      {
+        "id": "C",
+        "text": "the maximum mechanical load the fibre cable can safely withstand"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Light entering at too steep an angle fails the total-internal-reflection condition and leaks away; the acceptance cone (from the numerical aperture) states the usable entry angles.",
+      "whyOthersAreWrong": {
+        "A": "Connector shape is a hardware detail unrelated to the optical acceptance cone.",
+        "C": "Mechanical load limits are cable specifications, not optical ones."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-199",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a mechanical connector, a fusion splice in an optical fibre generally gives",
+    "options": [
+      {
+        "id": "A",
+        "text": "a joint that can be separated by hand easily"
+      },
+      {
+        "id": "B",
+        "text": "higher optical loss but a much cheaper joint"
+      },
+      {
+        "id": "C",
+        "text": "a permanent joint with lower optical loss"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Fusion splicing welds the two glass ends into a continuous path, giving the lowest-loss permanent repair or joint.",
+      "whyOthersAreWrong": {
+        "A": "A splice is permanent; easy separation is the property of a connector.",
+        "B": "The splice's advantage is precisely its lower loss."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-200",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An optical time-domain reflectometer (OTDR) is used on a fibre-optic installation to",
+    "options": [
+      {
+        "id": "A",
+        "text": "locate faults and measure losses along the fibre from one end"
+      },
+      {
+        "id": "B",
+        "text": "amplify the light signal so that it can travel further distances"
+      },
+      {
+        "id": "C",
+        "text": "convert the optical signal into an electrical signal for display"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "The OTDR sends light pulses and analyses the reflections, showing the position and size of splices, bends and breaks along the fibre.",
+      "whyOthersAreWrong": {
+        "B": "Amplification is done by optical amplifiers/repeaters, not by test equipment.",
+        "C": "Conversion to electrical form is the receiver photodiode's task."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-201",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A safety precaution when working on an energised fibre-optic system is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "always look into the fibre end to check that light is present"
+      },
+      {
+        "id": "B",
+        "text": "wear an earthed wrist strap to protect the light source diode"
+      },
+      {
+        "id": "C",
+        "text": "never look directly into the end of a fibre or connector"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Laser sources can emit invisible infrared light powerful enough to damage the eye; fibre ends must never be viewed directly.",
+      "whyOthersAreWrong": {
+        "A": "Looking into the end to check for light is exactly the hazardous practice to avoid — use a power meter.",
+        "B": "A wrist strap is an ESD precaution for electronic devices; it does not protect the eyes from laser light."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-202",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.10",
+        "title": "Fibre optics"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with an equivalent copper data cable, a fibre-optic cable is generally",
+    "options": [
+      {
+        "id": "A",
+        "text": "heavier in weight and prone to corrosion"
+      },
+      {
+        "id": "B",
+        "text": "lighter in weight and free from sparking risk"
+      },
+      {
+        "id": "C",
+        "text": "able to supply power to the units it connects"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.10 Fibre optics",
+        "locator": "Appendix I, 5.10",
+        "note": "Syllabus point 5.10 (Fibre optics) of Module 5, Digital Techniques / Electronic Instrument Systems: fibre-optic principles, connectors and terminations, losses, testing and advantages over copper."
+      }
+    ],
+    "explanation": {
+      "correct": "Glass fibre cable weighs less than copper and carries no current, so it cannot spark or corrode — attractive properties in fuel-vapour areas.",
+      "whyOthersAreWrong": {
+        "A": "Fibre is lighter than copper and glass does not corrode.",
+        "C": "Fibre cannot supply power; connected units need separate power wiring."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

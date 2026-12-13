@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "EASA-M4-129",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an open-loop control system, what happens to the output if the load on the system changes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The output is automatically corrected back to the demanded value"
+   },
+   {
+    "id": "B",
+    "text": "The output changes, because there is no feedback to correct it"
+   },
+   {
+    "id": "C",
+    "text": "The system shuts down until the demand is re-entered"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "An open-loop system has no measurement of its own output, so a change of load or conditions simply changes the output and the error remains uncorrected.",
+   "whyOthersAreWrong": {
+    "A": "Automatic correction of the output is the defining feature of a closed-loop system, not an open-loop one.",
+    "C": "An open-loop system keeps running with the changed output; it does not detect the change or shut down."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-130",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the error signal in a closed-loop servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The difference between the demanded position and the actual position"
+   },
+   {
+    "id": "B",
+    "text": "The supply voltage applied to the servo amplifier"
+   },
+   {
+    "id": "C",
+    "text": "The total travel of the output shaft between its two mechanical end stops"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "The error detector compares the demand (input) signal with the feedback signal from the output, and the difference between them is the error signal that drives the servo.",
+   "whyOthersAreWrong": {
+    "B": "The supply voltage powers the amplifier; it carries no information about position error.",
+    "C": "Total travel is a mechanical limit of the actuator, unrelated to the instantaneous error signal."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-131",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is negative feedback used in a servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase the gain of the amplifier until the output begins to oscillate continuously"
+   },
+   {
+    "id": "B",
+    "text": "To make the output independent of the input signal"
+   },
+   {
+    "id": "C",
+    "text": "To reduce the error between demand and output and stabilise the system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Negative feedback subtracts a portion of the output from the demand, so the servo acts to drive the error towards zero and the system remains stable.",
+   "whyOthersAreWrong": {
+    "A": "Oscillation is the result of instability, the opposite of what negative feedback is intended to achieve.",
+    "B": "The output must follow the input; feedback that made the output independent of the input would defeat the purpose of the servo."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-132",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A servomechanism is at its 'null' when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the error signal is zero and the output is at the demanded position"
+   },
+   {
+    "id": "B",
+    "text": "the servo motor is turning steadily at its maximum rated continuous speed"
+   },
+   {
+    "id": "C",
+    "text": "the feedback device has failed and gives no signal at all"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "At the null, demand and feedback are equal, the error signal falls to zero, and the servo stops with its output at the demanded position.",
+   "whyOthersAreWrong": {
+    "B": "At maximum motor speed the error is large; at the null the motor is at rest.",
+    "C": "A failed feedback device produces a large false error and the servo would drive hard over, not rest at a null."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-133",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by 'hunting' in a servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The servo fails to respond to small input changes"
+   },
+   {
+    "id": "B",
+    "text": "The output oscillates repeatedly about the demanded position"
+   },
+   {
+    "id": "C",
+    "text": "The servo drives slowly to one end stop and stays there"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Hunting is a continuous oscillation of the output around the demanded position, caused by too much gain or too little damping in the loop.",
+   "whyOthersAreWrong": {
+    "A": "Failure to respond to small inputs describes dead band or backlash, not hunting.",
+    "C": "Driving to an end stop and staying there indicates a runaway or failed loop, not an oscillation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-134",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of damping in a servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To prevent overshoot and oscillation as the output reaches the demanded position"
+   },
+   {
+    "id": "B",
+    "text": "To increase the maximum speed at which the servo output can follow a rapidly changing input demand"
+   },
+   {
+    "id": "C",
+    "text": "To reduce the electrical power consumed by the servo motor"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Damping opposes rapid movement, so the output settles on the demanded position without overshooting or oscillating about it.",
+   "whyOthersAreWrong": {
+    "B": "Damping actually limits how fast the output can move; speed is set by the motor and amplifier capability.",
+    "C": "Power consumption is not the purpose of damping, which is a stability feature of the loop."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-135",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which sequence correctly describes the main elements of a closed-loop servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Demand only — the output follows without measurement"
+   },
+   {
+    "id": "B",
+    "text": "Error detector, amplifier, motor, and a feedback device sensing the output"
+   },
+   {
+    "id": "C",
+    "text": "Motor, gearbox and output shaft only, with no electrical or electronic elements in the system at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "The loop consists of an error detector comparing demand with feedback, an amplifier, a motor or actuator moving the output, and a feedback device that senses the actual output position.",
+   "whyOthersAreWrong": {
+    "A": "A demand with no measurement of the output is an open-loop arrangement.",
+    "C": "The motor and gearing are only the power element; the error detector, amplifier and feedback device are essential parts of the loop."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-136",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the feedback device in a servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To sense the actual output position and return a signal representing it"
+   },
+   {
+    "id": "B",
+    "text": "To amplify the error signal before it is passed on to the servo motor drive stage"
+   },
+   {
+    "id": "C",
+    "text": "To limit the travel of the output shaft at its end stops"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "The feedback device (for example a synchro, resolver or potentiometer) converts the actual output position into a signal that is compared with the demand.",
+   "whyOthersAreWrong": {
+    "B": "Amplification is the job of the servo amplifier, a separate element in the loop.",
+    "C": "Travel limiting is done by mechanical stops or limit switches, not by the feedback device."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-137",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What effect does increasing the gain of a servo amplifier have on the system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases the dead band and backlash present in the mechanical part of the system"
+   },
+   {
+    "id": "B",
+    "text": "It removes the need for a feedback device"
+   },
+   {
+    "id": "C",
+    "text": "It reduces the steady-state error but can make the system unstable"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Higher gain makes the servo respond to smaller errors, reducing the residual (steady-state) error, but excessive gain causes overshoot and oscillation.",
+   "whyOthersAreWrong": {
+    "A": "Gain does not create dead band; dead band comes from backlash, friction and insensitivity in the loop elements.",
+    "B": "The feedback device is essential at any gain; without it there is no closed loop."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-138",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by the 'dead band' (dead zone) of a servomechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small range of input change that produces no output response"
+   },
+   {
+    "id": "B",
+    "text": "The band of frequencies, from zero up to its cut-off, that the servo amplifier is able to pass"
+   },
+   {
+    "id": "C",
+    "text": "The region of travel protected by the end stops"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Dead band is the small amount by which the input can change, due to backlash, friction or insensitivity, before the output begins to respond.",
+   "whyOthersAreWrong": {
+    "B": "Frequency response is described as bandwidth, a different term from dead band.",
+    "C": "End-stop regions limit total travel; dead band is about insensitivity to small changes anywhere in the range."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-139",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If positive feedback is applied in a servomechanism loop, what is the likely result?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The error is reduced much more quickly and accurately than with negative feedback applied"
+   },
+   {
+    "id": "B",
+    "text": "The servo consumes less power for the same output"
+   },
+   {
+    "id": "C",
+    "text": "The output is driven further from the demand, causing instability or runaway"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "Positive feedback adds to the demand instead of opposing it, so any small error grows and the output runs away or oscillates uncontrollably.",
+   "whyOthersAreWrong": {
+    "A": "Only negative feedback reduces error; positive feedback increases it.",
+    "B": "Power consumption is not reduced; the runaway output usually increases the load on the drive."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-140",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the servo amplifier?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To compare the demand signal directly with the feedback signal from the output"
+   },
+   {
+    "id": "B",
+    "text": "To sense the position of the output shaft"
+   },
+   {
+    "id": "C",
+    "text": "To raise the error signal to a level able to drive the servo motor"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "The error signal from the detector is very small, so the servo amplifier increases its power to the level needed to drive the motor in the correct sense.",
+   "whyOthersAreWrong": {
+    "A": "Comparison of demand and feedback is done by the error detector, before amplification.",
+    "B": "Position sensing is done by the feedback device, not by the amplifier."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-141",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Velocity (rate) feedback is sometimes added to a servo loop in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the steady-state position error"
+   },
+   {
+    "id": "B",
+    "text": "provide damping and improve stability"
+   },
+   {
+    "id": "C",
+    "text": "eliminate the need for a position feedback device"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "A signal proportional to output speed, fed back in opposition to the error, acts as damping and helps the servo settle without oscillation.",
+   "whyOthersAreWrong": {
+    "A": "Rate feedback is used to improve performance; increasing position error would be a defect, not a purpose.",
+    "C": "Position feedback is still required to define where the output must stop; rate feedback only supplements it."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-142",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a step demand is applied, a correctly adjusted servomechanism will:",
+  "options": [
+   {
+    "id": "A",
+    "text": "move the output smoothly to the new position and stop there"
+   },
+   {
+    "id": "B",
+    "text": "move the output past the new position and stay beyond it"
+   },
+   {
+    "id": "C",
+    "text": "oscillate about the new position with increasing amplitude"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "With correct gain and damping, the error drives the output to the demanded position, the error falls to zero, and the output stops at the null.",
+   "whyOthersAreWrong": {
+    "B": "Stopping beyond the demanded position would leave a permanent error, showing the loop is not working correctly.",
+    "C": "Oscillation of increasing amplitude indicates instability, the opposite of correct adjustment."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-143",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the error detector of an AC synchro servo system, the null is reached when the feedback signal:",
+  "options": [
+   {
+    "id": "A",
+    "text": "adds in phase to the demand signal, giving the maximum resultant error voltage"
+   },
+   {
+    "id": "B",
+    "text": "cancels the demand signal, giving zero resultant error voltage"
+   },
+   {
+    "id": "C",
+    "text": "is exactly twice the value of the demand signal"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "The demand and feedback signals are opposed at the detector, so when the output reaches the demanded position they cancel and the error voltage falls to zero.",
+   "whyOthersAreWrong": {
+    "A": "A maximum, in-phase feedback would add to the demand and produce the largest error signal, driving the servo away.",
+    "C": "Cancellation requires equal and opposite signals, not one twice the other."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 2
+ },
+ {
+  "id": "EASA-M4-144",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(a)",
+    "title": "Servomechanisms — Principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In follow-up terms, a servomechanism is described as a system in which:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the output is free to take any position regardless of the input"
+   },
+   {
+    "id": "B",
+    "text": "the input is generated by the output shaft movement"
+   },
+   {
+    "id": "C",
+    "text": "the output follows and is controlled by the input demand"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(a)",
+    "note": "Syllabus point 4.3(a) covers the principles of servomechanisms: open and closed loops, feedback, error signals and associated terms."
+   }
+  ],
+  "explanation": {
+   "correct": "A servomechanism is a follow-up system: a small input demand controls a larger output movement so that the output faithfully follows the input.",
+   "whyOthersAreWrong": {
+    "A": "An output uncontrolled by the input is not a servo system at all.",
+    "B": "The input is the external demand; the output generates only the feedback signal used for comparison."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-145",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a torque synchro system, what does the torque receiver (TR) do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It generates the AC reference supply voltage for the transmitter and the receiver of the system"
+   },
+   {
+    "id": "B",
+    "text": "Its rotor turns to the same angular position as the transmitter rotor, giving a remote indication"
+   },
+   {
+    "id": "C",
+    "text": "It amplifies the stator currents so that a heavy load can be driven directly, with no servo amplifier fitted"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "In a torque synchro pair, the receiver rotor is free to turn and aligns itself with the transmitter rotor angle, so a pointer or dial at a remote position repeats the transmitted angle.",
+   "whyOthersAreWrong": {
+    "A": "The rotors are supplied from a common AC excitation source; the receiver generates no supply.",
+    "C": "A torque synchro moves only light loads such as pointers; driving heavy loads requires a control synchro with a servo amplifier and motor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-146",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many stator windings does a standard synchro have, and how are they arranged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two windings at right angles to each other"
+   },
+   {
+    "id": "B",
+    "text": "Four windings spaced at 90 degrees to each other around the stator core"
+   },
+   {
+    "id": "C",
+    "text": "Three windings spaced at 120 degrees around the stator"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "A synchro stator carries three windings spaced 120° apart, interconnected in star, so the stator voltages define the rotor angle uniquely over 360°.",
+   "whyOthersAreWrong": {
+    "A": "Two windings at right angles describe a resolver, not a synchro.",
+    "B": "Four windings at 90° are not used in synchros; the three-phase 120° arrangement is standard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-147",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the output of a control transformer (control synchro, CT) in a servo system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A voltage across its rotor proportional to the misalignment between its rotor and the transmitter rotor"
+   },
+   {
+    "id": "B",
+    "text": "A DC voltage proportional to the speed at which the output shaft of the system is rotating"
+   },
+   {
+    "id": "C",
+    "text": "A three-phase voltage identical in every respect to the transmitter stator voltages"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "The control transformer's stator is fed from the transmitter, and its rotor picks off a voltage whose magnitude is proportional to the angular error between the two rotors — the servo error signal.",
+   "whyOthersAreWrong": {
+    "B": "A speed-proportional voltage is produced by a tachogenerator, not by a control transformer.",
+    "C": "The CT stator receives the transmitter voltages; its single rotor output is the error voltage, not a three-phase copy."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-148",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a differential synchro (transmitter type, TDX) in a synchro chain?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To isolate the transmitter electrically from all of the receivers connected in the chain"
+   },
+   {
+    "id": "B",
+    "text": "To add or subtract a second angular input from the transmitted angle"
+   },
+   {
+    "id": "C",
+    "text": "To convert the synchro signals into a digital code"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "A differential synchro inserted between transmitter and receiver has a rotatable rotor that adds its own angle to, or subtracts it from, the angle being transmitted.",
+   "whyOthersAreWrong": {
+    "A": "Electrical isolation is not its function; its stator and rotor windings are part of the signal chain.",
+    "C": "Conversion to digital code is done by a synchro-to-digital converter, a separate electronic unit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-149",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the outputs of a resolver whose rotor is excited with an AC reference?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two voltages proportional to the sine and the cosine of the shaft angle"
+   },
+   {
+    "id": "B",
+    "text": "Three voltages proportional to the angles of three separate shafts"
+   },
+   {
+    "id": "C",
+    "text": "One voltage whose frequency is proportional to shaft speed"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "A resolver has two stator windings at right angles, giving outputs proportional to sin θ and cos θ of the rotor angle, from which the angle can be computed.",
+   "whyOthersAreWrong": {
+    "B": "A resolver senses one shaft only; three stator voltages at 120° describe a synchro.",
+    "C": "Frequency proportional to speed is characteristic of some pulse/speed sensors, not of a resolver."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-150",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a linear variable differential transformer (LVDT), what happens to the output as the core moves from the central (null) position?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The output frequency changes steadily in proportion to the movement of the core from the null"
+   },
+   {
+    "id": "B",
+    "text": "The output stays exactly at zero until the core reaches the very end of its travel range"
+   },
+   {
+    "id": "C",
+    "text": "An AC output appears whose amplitude grows with displacement and whose phase shows the direction"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "The LVDT has a primary and two opposed secondaries; at the null the secondary voltages cancel, and as the core moves the differential output grows in amplitude, with phase relative to the excitation showing the direction of movement.",
+   "whyOthersAreWrong": {
+    "A": "The output is at the excitation frequency; it is the amplitude and phase that vary, not the frequency.",
+    "B": "The output begins to grow as soon as the core leaves the null; it does not wait until full travel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-151",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is an LVDT particularly reliable as a position sensor in aircraft systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because its core is not in mechanical contact with the windings, so there is no friction or wear"
+   },
+   {
+    "id": "B",
+    "text": "Because it can operate continuously without any electrical excitation supply connected to it"
+   },
+   {
+    "id": "C",
+    "text": "Because it produces a digital output signal that needs no conditioning or demodulation at all"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "The moving core of an LVDT floats inside the coil assembly without touching it, so there is no friction, wear or backlash, giving long life and repeatable readings.",
+   "whyOthersAreWrong": {
+    "B": "An LVDT requires an AC excitation supply for its primary winding.",
+    "C": "Its output is an analogue AC voltage that must be demodulated and conditioned before use."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-152",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an RVDT measure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Linear displacement of the ram of a hydraulic actuator over its full working stroke"
+   },
+   {
+    "id": "B",
+    "text": "Angular (rotary) displacement of a shaft or surface"
+   },
+   {
+    "id": "C",
+    "text": "The rate of flow of fuel through a pipeline"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "An RVDT is the rotary form of the LVDT: its output amplitude and phase represent the angular position of a shaft, such as a control surface or valve.",
+   "whyOthersAreWrong": {
+    "A": "Linear displacement is measured by an LVDT; the RVDT is the rotary equivalent.",
+    "C": "Fuel flow is measured by flow transmitters, not by displacement transformers."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-153",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the output characteristic of a tachogenerator coupled to a rotating shaft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A voltage whose magnitude is proportional to the shaft speed"
+   },
+   {
+    "id": "B",
+    "text": "A voltage whose phase is proportional to the shaft angle"
+   },
+   {
+    "id": "C",
+    "text": "A fixed voltage output that switches on suddenly above one particular set speed"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "A tachogenerator is a small generator whose output voltage rises in direct proportion to rotational speed, making it suitable for speed indication and rate feedback in servos.",
+   "whyOthersAreWrong": {
+    "B": "Phase proportional to angle is a property of synchro/resolver error signals, not of a tachogenerator.",
+    "C": "A device that only switches at a set speed is a speed switch; a tachogenerator gives a continuous proportional output."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-154",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical AC servomotor used with a servo amplifier, how is the direction of rotation controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By reversing the polarity of the voltage applied to the fixed reference phase winding"
+   },
+   {
+    "id": "B",
+    "text": "By changing the frequency of the supply to both phases"
+   },
+   {
+    "id": "C",
+    "text": "By the phase of the control-phase voltage relative to the reference phase"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "The two-phase servomotor has a fixed reference winding and a control winding fed by the amplified error signal; shifting the control voltage 180° in phase reverses the torque and thus the direction of rotation.",
+   "whyOthersAreWrong": {
+    "A": "The reference phase is kept fixed; it is the control phase that is varied by the error signal.",
+    "B": "The supply frequency is fixed (typically 400 Hz); direction is controlled by phase, not frequency."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-155",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by 'nulling' a servo system during rigging or adjustment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adjusting the system so that, with zero demand, the error signal is zero and the output rests at its datum"
+   },
+   {
+    "id": "B",
+    "text": "Disconnecting the feedback device completely so that the servo is unable to move the load"
+   },
+   {
+    "id": "C",
+    "text": "Setting the gain of the servo amplifier to the maximum value obtainable from the unit"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "Nulling aligns the electrical zero of the feedback device with the mechanical datum of the output, so the servo rests at the correct position with no residual error signal.",
+   "whyOthersAreWrong": {
+    "B": "Disconnecting the feedback would destroy the closed loop and let the servo run away, not null it.",
+    "C": "Maximum gain causes oscillation; nulling is an alignment of zeros, not a gain adjustment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-156",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A synchro transmitter rotor is normally excited with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A DC supply taken from the aircraft battery bus"
+   },
+   {
+    "id": "B",
+    "text": "A single-phase AC reference supply, typically 400 Hz"
+   },
+   {
+    "id": "C",
+    "text": "A three-phase AC supply that is generated by the receiver at the far end of the system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "The transmitter rotor is fed with a single-phase AC reference (commonly 26 V or 115 V at 400 Hz), which induces the angle-dependent voltages in the three stator windings.",
+   "whyOthersAreWrong": {
+    "A": "Synchros are AC devices; DC excitation would give no induced stator voltages.",
+    "C": "The receiver is a passive follower; it does not generate a supply for the transmitter."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-157",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For moving a heavy load such as a flight control surface, a synchro is used as a control synchro together with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a torque receiver coupled directly to the load through a long flexible drive shaft"
+   },
+   {
+    "id": "B",
+    "text": "a second transmitter connected back-to-back with the first"
+   },
+   {
+    "id": "C",
+    "text": "a servo amplifier and servomotor that provide the driving power"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "A control synchro produces only a small error voltage; the servo amplifier and servomotor supply the power to move the load, with the control synchro providing position feedback.",
+   "whyOthersAreWrong": {
+    "A": "A torque receiver can move only light indicating loads, not a control surface.",
+    "B": "Two transmitters back to back produce no power amplification and no follow-up action."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-158",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An E-transformer (E/I) pick-off, used as a feedback or sensing device, produces an output that depends on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the displacement of its movable armature from the central position"
+   },
+   {
+    "id": "B",
+    "text": "the temperature of the coil windings, which changes as the unit warms up during service"
+   },
+   {
+    "id": "C",
+    "text": "the speed at which the armature rotates continuously"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "In the E/I pick-off, movement of the armature unbalances the magnetic paths between the E-core limbs, producing an output whose amplitude reflects displacement and whose phase shows its direction.",
+   "whyOthersAreWrong": {
+    "B": "Winding temperature affects resistance slightly but is not the measured quantity of the device.",
+    "C": "The armature of an E/I pick-off moves over a limited range; it does not rotate continuously."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-159",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A synchro system is to transmit the position of a flap to a cockpit indicator over several metres of airframe. The synchro is suitable for this because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "it converts the position into hydraulic pressure at the transmitter"
+   },
+   {
+    "id": "B",
+    "text": "it transmits angular position electrically, with the receiver repeating the angle remotely"
+   },
+   {
+    "id": "C",
+    "text": "it stores the position mechanically in a clutch until the indicator unit is switched on again"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "Synchros transmit shaft angle as electrical signals along ordinary wiring, and the receiver at the far end repeats the angle, so remote indication needs no mechanical linkage.",
+   "whyOthersAreWrong": {
+    "A": "Synchros are purely electrical devices; no hydraulic conversion is involved.",
+    "C": "The transmission is continuous and live; nothing is stored in the synchro itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-160",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.3(b)",
+    "title": "Servomechanisms — Construction, operation and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens in a torque synchro system if the transmitter rotor is held and the receiver rotor is forced away from the transmitter angle?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing at all, because the receiver rotor is free and has no restoring force acting on it"
+   },
+   {
+    "id": "B",
+    "text": "The receiver is destroyed instantly by the stator currents"
+   },
+   {
+    "id": "C",
+    "text": "A restoring torque acts on the receiver rotor, tending to return it to alignment"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.3 Servomechanisms",
+    "locator": "Appendix I, 4.3(b)",
+    "note": "Syllabus point 4.3(b) covers the construction, operation and use of synchros, resolvers, LVDT/RVDT, tachogenerators and servo components."
+   }
+  ],
+  "explanation": {
+   "correct": "Misalignment produces stator currents that create a torque in the receiver pulling its rotor back into correspondence with the transmitter; this synchronising torque is what makes the receiver follow.",
+   "whyOthersAreWrong": {
+    "A": "The restoring (synchronising) torque is the working principle of the torque synchro; it is always present when the rotors are misaligned.",
+    "B": "Moderate misalignment produces only the normal synchronising torque; destruction is not the expected result."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

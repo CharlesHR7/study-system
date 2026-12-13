@@ -1,0 +1,512 @@
+[
+  {
+    "id": "EASA-M5-233",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A loadable software part (LSAP) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a software copy that any user may modify freely before loading it into a unit at any time"
+      },
+      {
+        "id": "B",
+        "text": "software that can be loaded into a unit without removing or opening the hardware"
+      },
+      {
+        "id": "C",
+        "text": "the hardware module inside a computer into which software disks are inserted"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Loadable software parts are identified by part number and transferred into the installed computer via a data loader, the hardware remaining in place.",
+      "whyOthersAreWrong": {
+        "A": "LSAPs are controlled configuration items; unauthorised modification is prohibited.",
+        "C": "An LSAP is the software itself, not a hardware module."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-234",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Software configuration control in aircraft maintenance ensures that",
+    "options": [
+      {
+        "id": "A",
+        "text": "every aircraft in the fleet is loaded with new software on the same calendar day"
+      },
+      {
+        "id": "B",
+        "text": "software part numbers can be changed locally to suit the operator's preferences"
+      },
+      {
+        "id": "C",
+        "text": "the correct, approved software version is installed in each unit and is recorded"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Configuration records tie each airframe/unit to the exact software part numbers required by the approved type design and the maintenance documentation.",
+      "whyOthersAreWrong": {
+        "A": "Loading is driven by modification/maintenance requirements, not by a common calendar date.",
+        "B": "Software part numbers are controlled by the design approval holder, not changed locally."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-235",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "DO-178C / ED-12 is a document concerned with",
+    "options": [
+      {
+        "id": "A",
+        "text": "software design assurance for airborne systems — how software is developed and verified to an appropriate level"
+      },
+      {
+        "id": "B",
+        "text": "the physical dimensions and connector standards for aircraft data loading equipment used on the ramp and in the hangar"
+      },
+      {
+        "id": "C",
+        "text": "the training syllabus and examination standards for certifying staff who load software into aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "DO-178C (EUROCAE ED-12) gives guidance for producing airborne software with assurance objectives scaled by the software's criticality level.",
+      "whyOthersAreWrong": {
+        "B": "Data loader hardware standards are covered by data-loading specifications, not DO-178C.",
+        "C": "Certifying staff training is a Part-66 matter, not the subject of DO-178C."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-236",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Loading software into an aircraft system may only be carried out",
+    "options": [
+      {
+        "id": "A",
+        "text": "by authorised personnel using the approved procedure, media and data loader"
+      },
+      {
+        "id": "B",
+        "text": "by any person who has a copy of the software on a portable storage device"
+      },
+      {
+        "id": "C",
+        "text": "by the flight crew in flight whenever a system message requests an update"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Software loading is a maintenance task: trained/authorised staff, controlled media, the specified loader and the maintenance manual procedure, followed by the required checks.",
+      "whyOthersAreWrong": {
+        "B": "Possession of a copy confers no authority; media and personnel are both controlled.",
+        "C": "Loading is a ground maintenance activity with post-load testing, not an in-flight action."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-237",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After software has been loaded into an aircraft system, the technician must",
+    "options": [
+      {
+        "id": "A",
+        "text": "delete all records of the previous version so that only the new version can ever be traced"
+      },
+      {
+        "id": "B",
+        "text": "verify the installed part number/version and record the loading in the aircraft technical records"
+      },
+      {
+        "id": "C",
+        "text": "remove the data loader's verification function so that future loadings will be completed faster"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Post-load configuration verification (part number display/check) and a technical log entry close the task and preserve traceability.",
+      "whyOthersAreWrong": {
+        "A": "Previous configuration history must remain traceable, not deleted.",
+        "C": "Verification steps are part of the approved procedure and must never be bypassed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-238",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Software media supplied for aircraft loading are controlled items; this means that",
+    "options": [
+      {
+        "id": "A",
+        "text": "they may be copied freely onto personal devices for convenience of use"
+      },
+      {
+        "id": "B",
+        "text": "they need no identification because all software versions are interchangeable"
+      },
+      {
+        "id": "C",
+        "text": "their identity, integrity and revision status must be checked before use"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Controlled media are labelled, stored securely and checked (including integrity checks such as checksums where specified) so only the correct, uncorrupted software is loaded.",
+      "whyOthersAreWrong": {
+        "A": "Uncontrolled copying breaks configuration and integrity control.",
+        "B": "Versions are not interchangeable; the exact part number matters."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-239",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Field-loadable software is transferred to the aircraft system using",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft's passenger entertainment system network connection point"
+      },
+      {
+        "id": "B",
+        "text": "a direct cable from any office computer with the file copied onto it"
+      },
+      {
+        "id": "C",
+        "text": "a data loader, in accordance with the loading procedure for that system"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Portable or built-in data loaders (working to standards such as ARINC 615/603 practice) transfer the software under the control of the approved procedure.",
+      "whyOthersAreWrong": {
+        "A": "The entertainment network is not an approved path for loading controlled system software.",
+        "B": "An uncontrolled office computer copy defeats media integrity and configuration control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-240",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Loading an incorrect software version into a system can result in",
+    "options": [
+      {
+        "id": "A",
+        "text": "system malfunction or loss of function, because the software does not match the approved configuration"
+      },
+      {
+        "id": "B",
+        "text": "no consequence, because all versions of a system's software behave in exactly the same way in every respect"
+      },
+      {
+        "id": "C",
+        "text": "automatic correction, because the system always detects and replaces wrong software itself"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Software and hardware configurations are approved as a combination; a wrong version can disable functions or cause incompatibilities with other systems.",
+      "whyOthersAreWrong": {
+        "B": "Version changes exist precisely because behaviour changes between versions.",
+        "C": "Systems cannot be relied on to detect or correct a wrong load — hence verification after loading."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-241",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "User-modifiable software is that part of a system's software which",
+    "options": [
+      {
+        "id": "A",
+        "text": "any passenger with a suitable device is allowed to alter during the course of a flight"
+      },
+      {
+        "id": "B",
+        "text": "the operator is permitted to change within defined limits, under an approved procedure"
+      },
+      {
+        "id": "C",
+        "text": "the manufacturer has forgotten to protect and which therefore needs no control at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Some databases/options are designed to be operator-modifiable (for example certain airline-specific data), but only within the approved scope and process.",
+      "whyOthersAreWrong": {
+        "A": "Modification rights are limited to the operator's authorised staff, never passengers.",
+        "C": "User-modifiable software is deliberately designed and still controlled, not an oversight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-242",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.13",
+        "title": "Software management control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The software part number installed in a unit can normally be identified by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the unit's identification label and/or the part number displayed through the system's test/configuration pages"
+      },
+      {
+        "id": "B",
+        "text": "measuring the electrical resistance between the pins of the unit's main connector with a multimeter in the workshop"
+      },
+      {
+        "id": "C",
+        "text": "the colour of the unit's front panel, which is changed by the manufacturer for every software issue"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.13 Software management control",
+        "locator": "Appendix I, 5.13",
+        "note": "Syllabus point 5.13 (Software management control) of Module 5, Digital Techniques / Electronic Instrument Systems: loadable software parts, configuration control and software assurance awareness."
+      }
+    ],
+    "explanation": {
+      "correct": "Configuration is identified by records, labels and the built-in part-number reporting of the system — the means used for post-load verification.",
+      "whyOthersAreWrong": {
+        "B": "Connector resistance measurements cannot reveal a software part number.",
+        "C": "Panel colour is not a software identification method."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

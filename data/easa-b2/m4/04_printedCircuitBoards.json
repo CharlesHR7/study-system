@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "EASA-M4-109",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the base (substrate) material of a typical rigid printed circuit board used in aircraft equipment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Copper foil bonded to a paper backing sheet"
+   },
+   {
+    "id": "B",
+    "text": "Fibreglass cloth impregnated with epoxy resin"
+   },
+   {
+    "id": "C",
+    "text": "Solid phenolic resin with no reinforcement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Most rigid boards are made from fibreglass cloth impregnated with epoxy resin (the FR-4 type laminate), which gives mechanical strength and good electrical insulation.",
+   "whyOthersAreWrong": {
+    "A": "Copper foil is the conductive layer laminated onto the substrate; it is not the base material itself.",
+    "C": "Plain phenolic resin without fibreglass reinforcement is a cheaper, weaker laminate and is not the typical aircraft board material."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-110",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What forms the conductive tracks on a printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Copper foil etched to leave the required track pattern"
+   },
+   {
+    "id": "B",
+    "text": "Silver paint sprayed onto the finished board surface"
+   },
+   {
+    "id": "C",
+    "text": "Carbon ink printed onto both faces of the substrate"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "The board starts as a substrate fully clad with copper foil; unwanted copper is etched away so that only the required track pattern remains.",
+   "whyOthersAreWrong": {
+    "B": "Silver-loaded paints are used for some membrane and repair applications, not to form the tracks of a standard etched board.",
+    "C": "Carbon ink is used for printed resistors and keypad contacts, not for the main interconnection tracks."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-111",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a plated through-hole in a printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To allow cooling air to pass through the board and cool the components mounted on it"
+   },
+   {
+    "id": "B",
+    "text": "To lighten the board by removing material from the unused areas of the laminate"
+   },
+   {
+    "id": "C",
+    "text": "To connect tracks on opposite faces and mount leaded components"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "The walls of the hole are plated with copper, so the hole electrically connects the tracks on the two faces of the board and also receives the leads of through-hole components.",
+   "whyOthersAreWrong": {
+    "A": "Ventilation is provided by the equipment casing design; plated holes are far too small to act as cooling passages.",
+    "B": "Weight saving is not the function of the holes; unplated clearance holes would be used if that were the aim."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-112",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a via in a multilayer printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small plated hole connecting tracks on different layers"
+   },
+   {
+    "id": "B",
+    "text": "A test point used to measure the supply voltage at various stages of the circuit"
+   },
+   {
+    "id": "C",
+    "text": "A cut-out that separates the analogue and digital areas"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A via is a small plated hole whose only job is to carry a connection from a track on one layer to a track on another layer of the board.",
+   "whyOthersAreWrong": {
+    "B": "A test point is an accessible pad or pin provided for measurement; a via is an internal interconnection, not a test feature.",
+    "C": "Separation of board areas is done by track layout and spacing, not by vias."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-113",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is a multilayer printed circuit board constructed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Several single-sided boards bolted together in a stack with metal spacers between them"
+   },
+   {
+    "id": "B",
+    "text": "Layers of track pattern separated by insulating material, laminated into one board"
+   },
+   {
+    "id": "C",
+    "text": "One thick board with tracks milled deeply into both of its faces only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A multilayer board is built up from several etched layers separated by thin insulating sheets, all bonded together under heat and pressure into a single rigid board.",
+   "whyOthersAreWrong": {
+    "A": "Stacked separate boards connected by plugs and sockets form a modular assembly, not a multilayer board.",
+    "C": "Tracks on the two outer faces only describes an ordinary double-sided board."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-114",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main purpose of the solder mask (solder resist) on a printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To insulate the board against the full supply voltage"
+   },
+   {
+    "id": "B",
+    "text": "To colour-code the board for its modification state"
+   },
+   {
+    "id": "C",
+    "text": "To protect the tracks and prevent solder bridging during soldering"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "The solder mask covers the tracks, protecting them from oxidation and contamination, and leaves only the pads exposed so that solder cannot bridge between adjacent tracks.",
+   "whyOthersAreWrong": {
+    "A": "The mask is a thin protective coating, not a rated electrical insulation against supply voltages.",
+    "B": "Board modification state is shown by labels and part number markings, not by the colour of the mask."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-115",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What information is given by the silk-screen (legend) printed on a printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Component positions, outlines and reference designators"
+   },
+   {
+    "id": "B",
+    "text": "The resistance value of every track and the current each one is designed to carry"
+   },
+   {
+    "id": "C",
+    "text": "The test voltages to be applied at each test point"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "The silk-screen legend prints component outlines, polarities and reference designators (such as R12 or C5) on the board to aid assembly, inspection and fault finding.",
+   "whyOthersAreWrong": {
+    "B": "Track resistance is a design parameter of the copper pattern; it is not printed in the legend.",
+    "C": "Test voltages come from the maintenance or test documentation, not from markings printed on the board."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-116",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do surface-mounted components differ from through-hole components?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are soldered onto pads on the board surface, with no leads passing through the board"
+   },
+   {
+    "id": "B",
+    "text": "They are held in place only by the conformal coating that is applied over the whole finished board"
+   },
+   {
+    "id": "C",
+    "text": "They connect to the board only by means of plugs and sockets fitted at the edge of the board"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Surface-mounted devices have terminations or very short leads that are soldered directly to pads on the surface of the board, so no holes are needed for their leads.",
+   "whyOthersAreWrong": {
+    "B": "Conformal coating is applied after assembly for protection; it is never the means of attaching components.",
+    "C": "Some components are socketed, but surface mounting is defined by soldering to surface pads."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-117",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a correctly soldered joint on a printed circuit board look like?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dull, rough and grainy in appearance, standing proud of both the pad and the lead"
+   },
+   {
+    "id": "B",
+    "text": "Smooth and shiny, with the solder wetted onto both surfaces"
+   },
+   {
+    "id": "C",
+    "text": "A large rounded blob that covers the whole component lead"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A good joint is smooth and bright, with the solder flowed out (wetted) over the pad and the lead, forming a small concave fillet.",
+   "whyOthersAreWrong": {
+    "A": "A dull, grainy appearance indicates a disturbed or 'dry' joint made with insufficient heat or movement during cooling.",
+    "C": "Excess solder forming a blob hides the lead, adds stress and suggests poor wetting underneath; it is not acceptable."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-118",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the most likely cause of a dry (cold) soldered joint?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Using solder with too high a tin content"
+   },
+   {
+    "id": "B",
+    "text": "Keeping the joint perfectly still for too long after the soldering iron is removed"
+   },
+   {
+    "id": "C",
+    "text": "Insufficient heat, or movement of the joint while the solder solidified"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A dry joint results when the surfaces were not heated enough for the solder to wet them, or when the joint moved as the solder froze, giving a weak, high-resistance connection.",
+   "whyOthersAreWrong": {
+    "A": "Standard tin-lead or lead-free solders wet correctly when the joint is properly heated; tin content is not the cause.",
+    "B": "Holding the joint still while it cools is exactly what should be done; movement during cooling is the fault."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-119",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the conformal coating applied to an assembled printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To protect the board and components from moisture, dust and chemicals"
+   },
+   {
+    "id": "B",
+    "text": "To improve the electrical conductivity of the tracks"
+   },
+   {
+    "id": "C",
+    "text": "To hold surface-mounted components in place during flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Conformal coating is a thin protective film that follows the shape of the board and guards the assembly against moisture, dust, fungal growth and chemical contamination.",
+   "whyOthersAreWrong": {
+    "B": "The coating is an insulator; it does not improve track conductivity, which is set by the copper pattern.",
+    "C": "Components are held by their soldered joints; the coating is environmental protection only."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-120",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before a soldered repair is made on a conformally coated board, what must normally be done?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The whole board must be stripped and re-etched"
+   },
+   {
+    "id": "B",
+    "text": "The coating must be removed from the area to be worked on"
+   },
+   {
+    "id": "C",
+    "text": "The board must be baked at soldering temperature for one hour"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "The coating over the repair area must be removed first, otherwise a sound soldered joint cannot be made; the coating is then re-applied after the repair.",
+   "whyOthersAreWrong": {
+    "A": "Stripping and re-etching is part of board manufacture, never a maintenance action.",
+    "C": "Prolonged baking at soldering temperature would destroy components; controlled drying, when required, uses much lower temperatures."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-121",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which precaution is essential when handling a printed circuit board containing electrostatic sensitive devices?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The board must be kept inside a sealed metal box at all times, even while it is being worked on"
+   },
+   {
+    "id": "B",
+    "text": "The handler must wear gloves that have been soaked in de-ionised water before starting work"
+   },
+   {
+    "id": "C",
+    "text": "The handler should be earthed by a wrist strap and the board kept in antistatic packaging"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Static charges on the body can destroy sensitive devices, so the handler works earthed through a wrist strap at an ESD-protected workstation and the board travels in antistatic packaging.",
+   "whyOthersAreWrong": {
+    "A": "Boards are transported in antistatic bags or containers, not sealed metal boxes, and they must be accessible for work.",
+    "B": "Wet gloves are never used; protection is by earthing the handler and using dissipative materials."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-122",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A track on a printed circuit board is found cracked, giving an open circuit. What is the correct maintenance action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bridge the crack with a large blob of solder laid directly across the break in the track"
+   },
+   {
+    "id": "B",
+    "text": "Carry out an approved repair, such as a jumper wire, in accordance with the maintenance data"
+   },
+   {
+    "id": "C",
+    "text": "Return the board to service without repair, as a hairline crack can have no effect on operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Board repairs must follow the approved maintenance data, which may permit a hard-wired jumper link or a defined track repair; if the damage is beyond the approved limits, the board is replaced.",
+   "whyOthersAreWrong": {
+    "A": "A blob of solder across a crack is not an approved repair and will fail again as the board flexes and heats.",
+    "C": "A cracked track is an open circuit defect and cannot be returned to service unrepaired."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-123",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the most likely effect of moisture absorbed by a printed circuit board that is then heated rapidly during soldering?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tracks become more conductive and overheat"
+   },
+   {
+    "id": "B",
+    "text": "The board changes colour but is otherwise unaffected"
+   },
+   {
+    "id": "C",
+    "text": "Delamination or blistering of the laminate can occur"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Absorbed moisture turns to steam when the board is heated quickly, and the pressure can separate the layers (delamination) or raise blisters in the laminate.",
+   "whyOthersAreWrong": {
+    "A": "Moisture does not improve track conductivity; copper conductivity is unaffected by absorbed water in the laminate.",
+    "B": "Discoloration may occur, but the serious effect is physical damage to the laminate, not a harmless colour change."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-124",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are flexible printed circuit boards most likely to be used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Where the connection must bend or fit into a confined, shaped space"
+   },
+   {
+    "id": "B",
+    "text": "Where the board must carry the highest possible currents"
+   },
+   {
+    "id": "C",
+    "text": "Where the board forms part of the primary aircraft structure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Flexible boards use a thin bendable substrate, so they can fold into confined spaces and connect parts that move relative to each other, replacing bulky wire looms.",
+   "whyOthersAreWrong": {
+    "B": "Thin flexible tracks carry limited current; high currents are carried by thick copper on rigid boards or by cables.",
+    "C": "Printed boards are equipment items and never form part of the aircraft primary structure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-125",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the part number and modification (revision) state of a replacement printed circuit board be checked before fitment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because boards of different lengths and thicknesses cannot be fitted into the same equipment rack"
+   },
+   {
+    "id": "B",
+    "text": "To ensure the board is of the correct standard and interchangeable with the one removed"
+   },
+   {
+    "id": "C",
+    "text": "Because the colour of the board is changed by the manufacturer at each modification state"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Boards that look identical may be at different modification standards; checking the part number and revision ensures the replacement is the approved, interchangeable standard.",
+   "whyOthersAreWrong": {
+    "A": "Physical fit is only one part of interchangeability; electrical and functional standard is the real concern.",
+    "C": "Board colour is a property of the solder mask and does not indicate the modification state."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-126",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When cleaning an assembled printed circuit board, which statement is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any general-purpose solvent may be used if the board is dried afterwards"
+   },
+   {
+    "id": "B",
+    "text": "The board should be scrubbed with a wire brush to remove flux"
+   },
+   {
+    "id": "C",
+    "text": "Only cleaning agents approved for electronic assemblies may be used"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "Some solvents attack component bodies, markings, plastics and coatings, so only agents approved for electronic assemblies may be used, applied as the data specifies.",
+   "whyOthersAreWrong": {
+    "A": "Many general solvents damage plastics and remove component markings even if the board is dried afterwards.",
+    "B": "A wire brush would tear tracks and pads from the board; soft brushes and approved agents are used."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-127",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by a double-sided printed circuit board?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A board carrying components on one face and tracks on the other only"
+   },
+   {
+    "id": "B",
+    "text": "A board with track patterns on both faces, joined by plated holes"
+   },
+   {
+    "id": "C",
+    "text": "Two separate boards mounted back to back in the same frame"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A double-sided board has etched track patterns on both faces, with plated through-holes providing the connections between the two sides.",
+   "whyOthersAreWrong": {
+    "A": "That describes a single-sided board, which has tracks on one face only.",
+    "C": "Two boards back to back are simply two boards; the term describes one board with patterns on both faces."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-128",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.2",
+    "title": "Printed circuit boards"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During visual inspection of a printed circuit board, which finding is cause for rejection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A slight variation in the shade of the green solder mask"
+   },
+   {
+    "id": "B",
+    "text": "Silk-screen lettering that is faint but still readable"
+   },
+   {
+    "id": "C",
+    "text": "A lifted pad or a track peeling away from the substrate"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.2 Printed circuit boards",
+    "locator": "Appendix I, 4.2",
+    "note": "Syllabus point 4.2 covers the description and use of printed circuit boards."
+   }
+  ],
+  "explanation": {
+   "correct": "A lifted pad or peeling track means the copper is no longer bonded to the laminate; the connection is unreliable and the board is rejected or repaired to approved limits.",
+   "whyOthersAreWrong": {
+    "A": "Minor shade variation of the mask is cosmetic and does not affect the board's function.",
+    "B": "Faint but legible markings are acceptable; they do not affect electrical performance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

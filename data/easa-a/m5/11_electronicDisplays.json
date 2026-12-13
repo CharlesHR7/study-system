@@ -1,0 +1,834 @@
+[
+  {
+    "id": "EASA-M5-203",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On an EFIS installation, the primary flight display (PFD) principally presents",
+    "options": [
+      {
+        "id": "A",
+        "text": "attitude, airspeed, altitude and heading information to the pilot"
+      },
+      {
+        "id": "B",
+        "text": "a moving map of the route with weather radar returns overlaid on it"
+      },
+      {
+        "id": "C",
+        "text": "engine parameters and crew alerting messages for the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "The PFD concentrates the primary flight instruments — attitude indicator, speed, altitude and heading — in front of each pilot.",
+      "whyOthersAreWrong": {
+        "B": "Route map and weather are shown on the navigation display.",
+        "C": "Engine and alerting information belongs to EICAS/ECAM displays."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-204",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The navigation display (ND) of an EFIS system typically shows",
+    "options": [
+      {
+        "id": "A",
+        "text": "the primary attitude and flight director commands for manual flight control inputs"
+      },
+      {
+        "id": "B",
+        "text": "the aircraft position and route in plan view, often with weather radar information"
+      },
+      {
+        "id": "C",
+        "text": "the complete list of maintenance messages recorded since the last aircraft turnaround"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "The ND presents the horizontal situation: route, waypoints, terrain or weather radar picture around the aircraft's position.",
+      "whyOthersAreWrong": {
+        "A": "Attitude and flight director are PFD items.",
+        "C": "Maintenance messages are shown on maintenance/system pages, not the ND's normal navigation presentation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-205",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Display unit brightness in the cockpit is controlled because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the brightness setting determines which colour each displayed symbol will appear in"
+      },
+      {
+        "id": "B",
+        "text": "reducing brightness increases the data rate of the buses feeding the display units"
+      },
+      {
+        "id": "C",
+        "text": "the displays must remain readable in bright sunlight yet not dazzle the crew at night"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Manual (and often automatic) brightness control adapts the displays to ambient light across the full range from direct sun to night operations.",
+      "whyOthersAreWrong": {
+        "A": "Symbol colours are fixed by the display logic and alerting rules, not by brightness.",
+        "B": "Brightness is an optical setting; it has no effect on bus data rates."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-206",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a cathode ray tube display, a liquid crystal display unit is generally",
+    "options": [
+      {
+        "id": "A",
+        "text": "heavier, deeper and higher in power consumption"
+      },
+      {
+        "id": "B",
+        "text": "lighter, thinner and lower in power consumption"
+      },
+      {
+        "id": "C",
+        "text": "identical in construction but with a curved screen"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "LCD panels need no deep vacuum tube, so the units are lighter and shallower and consume less power — the main reason they replaced CRTs in the cockpit.",
+      "whyOthersAreWrong": {
+        "A": "Those are the CRT's disadvantages, not the LCD's.",
+        "C": "LCD construction is entirely different from a CRT; it is not just a screen shape change."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-207",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Light-emitting diodes (LEDs) are widely used in cockpit panels because they",
+    "options": [
+      {
+        "id": "A",
+        "text": "can generate a complete moving map picture on a large primary display screen by themselves"
+      },
+      {
+        "id": "B",
+        "text": "provide the high voltage needed to operate the cathode ray tubes fitted in older displays"
+      },
+      {
+        "id": "C",
+        "text": "give long life, low power consumption and clear indication in small annunciators and legends"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Individual LEDs suit push-button legends, annunciators and discrete indications: efficient, robust and long-lived.",
+      "whyOthersAreWrong": {
+        "A": "A full map picture requires a display unit (LCD/CRT), not individual LEDs.",
+        "B": "LEDs operate at low voltage; they do not supply CRT high voltage."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-208",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If one EFIS display unit fails in flight, the system design normally allows",
+    "options": [
+      {
+        "id": "A",
+        "text": "its information to be transferred or reconfigured onto a remaining serviceable display unit"
+      },
+      {
+        "id": "B",
+        "text": "the failed unit to keep displaying its information using its internal battery supply only"
+      },
+      {
+        "id": "C",
+        "text": "no further display of that information until the aircraft has landed and been repaired"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Reversionary/transfer switching keeps essential information available on the remaining units, preserving the crew's situational awareness.",
+      "whyOthersAreWrong": {
+        "B": "Display units have no internal battery for continued normal operation.",
+        "C": "Reconfiguration exists precisely so the information remains available in flight."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-209",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Crew alerting messages on EICAS or ECAM are presented on",
+    "options": [
+      {
+        "id": "A",
+        "text": "paper printouts produced automatically in the cockpit printer"
+      },
+      {
+        "id": "B",
+        "text": "the passenger cabin information screens in the seat backs"
+      },
+      {
+        "id": "C",
+        "text": "dedicated display units in the centre of the instrument panel"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "EICAS/ECAM use central display units so both pilots can see engine indications and alerting messages together.",
+      "whyOthersAreWrong": {
+        "A": "Printouts may be requested, but alerting is a display function.",
+        "B": "Cabin screens are passenger entertainment/information, not flight-deck alerting."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-210",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Automatic brightness control of cockpit displays uses a photocell (light sensor) to",
+    "options": [
+      {
+        "id": "A",
+        "text": "adjust display brightness in response to the ambient light falling on the panel"
+      },
+      {
+        "id": "B",
+        "text": "measure the electrical resistance of the display unit's power supply wiring loom"
+      },
+      {
+        "id": "C",
+        "text": "detect smoke in the cockpit and trigger the fire warning system automatically"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "The sensor measures ambient illumination and the system dims or brightens the displays to maintain readability without crew action.",
+      "whyOthersAreWrong": {
+        "B": "Wiring resistance is not measured by an optical sensor.",
+        "C": "Smoke detection is a separate system with its own detectors."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-211",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a cathode ray tube (CRT) display, the picture is produced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "liquid crystals rotating to block or pass light from a fluorescent backlight panel"
+      },
+      {
+        "id": "B",
+        "text": "an electron beam striking a phosphor-coated screen, deflected to draw the image"
+      },
+      {
+        "id": "C",
+        "text": "thousands of tiny gas-filled cells that glow when a voltage is applied across them"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "The CRT's electron gun fires a beam that is deflected across the phosphor screen; where it strikes, the phosphor emits light, drawing symbols or a scanned picture.",
+      "whyOthersAreWrong": {
+        "A": "That is the liquid crystal display principle.",
+        "C": "Gas-filled glowing cells describe a plasma display."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-212",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A liquid crystal display produces its image by",
+    "options": [
+      {
+        "id": "A",
+        "text": "using liquid crystals to change the polarisation of light passing through each pixel"
+      },
+      {
+        "id": "B",
+        "text": "firing electrons at a phosphor screen from a heated cathode inside a vacuum tube assembly"
+      },
+      {
+        "id": "C",
+        "text": "heating selected segments of a metal filament until they glow with visible light"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Applying a voltage reorients the liquid crystal molecules, changing how much polarised backlight passes through each pixel and its colour filter.",
+      "whyOthersAreWrong": {
+        "B": "Electron beam and phosphor describe the CRT.",
+        "C": "Glowing filaments are not used to form LCD images."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-213",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a plasma display panel, light is produced when",
+    "options": [
+      {
+        "id": "A",
+        "text": "a laser beam scans the screen surface line by line from the rear of the display unit"
+      },
+      {
+        "id": "B",
+        "text": "current passes through a semiconductor junction and the junction emits light directly in each cell"
+      },
+      {
+        "id": "C",
+        "text": "an electrical discharge in a gas-filled cell emits ultraviolet light that excites a phosphor"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Each plasma cell contains a gas that ionises under voltage; the resulting ultraviolet emission makes the cell's phosphor glow in its colour.",
+      "whyOthersAreWrong": {
+        "A": "Plasma panels do not use a scanning laser.",
+        "B": "Direct junction emission describes an LED."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-214",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The function of a symbol generator in an electronic instrument system is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "generate the electrical power required to operate all of the display units in the cockpit simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "convert data received from aircraft systems into the symbols and pictures shown on the displays"
+      },
+      {
+        "id": "C",
+        "text": "store the navigation database used by the flight management system for route planning"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "The symbol generator (or display electronics) processes incoming bus data and draws the corresponding scales, pointers, characters and graphics on its display units.",
+      "whyOthersAreWrong": {
+        "A": "Power generation is done by the aircraft electrical system, not the symbol generator.",
+        "C": "The navigation database is stored in the FMS, not in the display symbol generator."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M5-215",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An active-matrix (thin-film transistor) LCD improves the display because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the screen is made from a single large transistor that controls all of the pixels together"
+      },
+      {
+        "id": "B",
+        "text": "each pixel is controlled by its own transistor, giving faster response and better contrast"
+      },
+      {
+        "id": "C",
+        "text": "it removes the need for any backlight by generating its own light within each liquid crystal"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Addressing every pixel individually through its own TFT keeps the pixel state stable between refreshes, improving brightness, contrast and viewing quality.",
+      "whyOthersAreWrong": {
+        "A": "One shared transistor could not control pixels independently.",
+        "C": "LCDs still need a backlight; the crystals only modulate light, they do not emit it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-216",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A raster-scan display forms its picture by",
+    "options": [
+      {
+        "id": "A",
+        "text": "scanning the electron beam (or addressing the panel) line by line across the whole screen"
+      },
+      {
+        "id": "B",
+        "text": "drawing only the outlines of symbols by steering the beam directly from point to point"
+      },
+      {
+        "id": "C",
+        "text": "projecting a fixed photographic slide of the instrument face onto the display screen"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Raster scanning builds the complete image from successive horizontal lines, refreshed many times per second — the technique used for video-type pictures such as weather radar.",
+      "whyOthersAreWrong": {
+        "B": "Drawing symbol outlines directly is stroke (calligraphic) writing, not raster scanning.",
+        "C": "No photographic slide is involved in an electronic display."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-217",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cockpit display units are normally provided with cooling air or fans because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the displays can only produce the colour red when they are kept below a certain temperature level"
+      },
+      {
+        "id": "B",
+        "text": "cooling air is needed to inflate the cathode ray tube to its correct operating pressure in flight"
+      },
+      {
+        "id": "C",
+        "text": "excessive internal temperature shortens component life and can cause the display to fail or shut down"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronics dissipate heat in a confined panel; forced cooling keeps temperatures within limits, and overheat protection may blank the display to protect it.",
+      "whyOthersAreWrong": {
+        "A": "Colour production does not depend on cooling in that way.",
+        "B": "A CRT is a sealed vacuum tube; cooling air does not set its pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-218",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.11",
+        "title": "Electronic displays"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On EICAS/ECAM displays, the colour red is reserved for",
+    "options": [
+      {
+        "id": "A",
+        "text": "warnings requiring immediate crew action"
+      },
+      {
+        "id": "B",
+        "text": "normal indications within their usual range"
+      },
+      {
+        "id": "C",
+        "text": "advisory information of no urgency at all"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.11 Electronic displays",
+        "locator": "Appendix I, 5.11",
+        "note": "Syllabus point 5.11 (Electronic displays) of Module 5, Digital Techniques / Electronic Instrument Systems: CRT, LCD, LED and plasma principles and display units at system level."
+      }
+    ],
+    "explanation": {
+      "correct": "Display colour coding is standardised: red = warning (immediate action), amber/yellow = caution, green = normal — so the crew grasps severity at a glance.",
+      "whyOthersAreWrong": {
+        "B": "Normal indications are shown in green or white, not red.",
+        "C": "Advisories use colours such as cyan or white; red always denotes a warning."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  }
+]

@@ -1,0 +1,938 @@
+[
+  {
+    "id": "EASA-M7-123",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A clearance fit is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The shaft is always smaller than the hole, so a gap always exists when assembled"
+      },
+      {
+        "id": "B",
+        "text": "The shaft is always larger than the hole and must be forced into it"
+      },
+      {
+        "id": "C",
+        "text": "The parts may assemble either with clearance or with interference"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "In a clearance fit the limits are set so the smallest hole is still larger than the largest shaft; the parts assemble freely with a gap.",
+      "whyOthersAreWrong": {
+        "B": "A shaft always larger than the hole describes an interference fit, not a clearance fit.",
+        "C": "A fit that can result in either clearance or interference is a transition fit."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-124",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An interference fit is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The shaft is always smaller than the hole, leaving a working gap"
+      },
+      {
+        "id": "B",
+        "text": "The shaft is always larger than the hole and the parts must be pressed or shrunk together"
+      },
+      {
+        "id": "C",
+        "text": "The shaft and hole are made to exactly the same size in all cases, regardless of the circumstances involved"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Interference limits guarantee overlap of the mating sizes, so assembly needs force, or heating/cooling, and the joint is held by friction.",
+      "whyOthersAreWrong": {
+        "A": "A guaranteed gap describes a clearance fit, the opposite condition.",
+        "C": "Exact equality cannot be manufactured; interference is defined by the limits always overlapping."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-125",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A transition fit is characterised by the fact that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It always results in a large clearance suitable for a running bearing, in every case and at all times"
+      },
+      {
+        "id": "B",
+        "text": "It is used only for parts that are never required to be separated"
+      },
+      {
+        "id": "C",
+        "text": "Depending on the actual sizes made, it can result in either a small clearance or a small interference"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "The tolerance zones of hole and shaft overlap in a transition fit, so individual assemblies may be a light push fit either way — used for accurate location, e.g. dowels.",
+      "whyOthersAreWrong": {
+        "A": "Large running clearances are clearance fits chosen deliberately, not the borderline condition of a transition fit.",
+        "B": "Transition fits are commonly used precisely on parts that are dismantled, such as located covers and dowelled joints."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-126",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In fits terminology, the allowance of a fit is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The intentional difference in size between the mating parts, equal to the tightest fit condition"
+      },
+      {
+        "id": "B",
+        "text": "The total variation in size permitted on a single component dimension, whatever the equipment or system involved"
+      },
+      {
+        "id": "C",
+        "text": "The extra material left on a part for final machining to size"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Allowance is the designed difference between the maximum-material sizes of hole and shaft — the minimum clearance (or maximum interference) of the fit.",
+      "whyOthersAreWrong": {
+        "B": "Total permitted variation on one dimension is the tolerance, not the allowance between two parts.",
+        "C": "Extra machining stock is a manufacturing provision, not the fits term 'allowance'."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-127",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The tolerance on a dimension is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The difference between the nominal size and the actual measured size"
+      },
+      {
+        "id": "B",
+        "text": "The difference between the upper and lower limits of size permitted"
+      },
+      {
+        "id": "C",
+        "text": "The clearance measured between two parts after they are assembled"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Tolerance is the total amount a size is allowed to vary: upper limit minus lower limit, set by the designer to suit the function.",
+      "whyOthersAreWrong": {
+        "A": "Nominal minus actual is a deviation or error of one piece, not the tolerance band itself.",
+        "C": "Assembled clearance is a property of a fit between two parts, not of one dimension's tolerance."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-128",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the hole-basis system of fits, the various fits are obtained by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keeping the shaft size constant and varying the hole size"
+      },
+      {
+        "id": "B",
+        "text": "Varying both the hole and the shaft sizes equally"
+      },
+      {
+        "id": "C",
+        "text": "Keeping the hole size constant and varying the shaft size"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Hole-basis keeps the hole at the basic size (tooling such as reamers is made to it) and obtains clearance, transition or interference by changing the shaft limits.",
+      "whyOthersAreWrong": {
+        "A": "Keeping the shaft constant and varying the hole describes the shaft-basis system.",
+        "B": "Varying both equally would not produce the controlled range of standard fits."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-129",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A hole is machined to limits of 25.00 mm and 25.02 mm, and its shaft to limits of 24.96 mm and 24.98 mm. The minimum clearance of this fit is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.02 mm"
+      },
+      {
+        "id": "B",
+        "text": "0.04 mm"
+      },
+      {
+        "id": "C",
+        "text": "0.06 mm"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Minimum clearance = smallest hole - largest shaft = 25.00 - 24.98 = 0.02 mm.",
+      "whyOthersAreWrong": {
+        "B": "0.04 mm is the difference between the two nominal mid-values, not the tightest (minimum clearance) condition.",
+        "C": "0.06 mm is the maximum clearance: largest hole - smallest shaft = 25.02 - 24.96 = 0.06 mm."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-130",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For the same hole (25.00–25.02 mm) and shaft (24.96–24.98 mm), the maximum clearance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.02 mm"
+      },
+      {
+        "id": "B",
+        "text": "0.06 mm"
+      },
+      {
+        "id": "C",
+        "text": "0.04 mm"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Maximum clearance = largest hole - smallest shaft = 25.02 - 24.96 = 0.06 mm.",
+      "whyOthersAreWrong": {
+        "A": "0.02 mm is the minimum clearance: smallest hole - largest shaft = 25.00 - 24.98 = 0.02 mm.",
+        "C": "0.04 mm is the spread between the two clearances (the sum of the two tolerances), not a clearance value itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-131",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A shaft is made to limits of 10.015 mm and 10.020 mm for a hole of 10.000 mm to 10.010 mm. The minimum interference is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.020 mm"
+      },
+      {
+        "id": "B",
+        "text": "0.010 mm"
+      },
+      {
+        "id": "C",
+        "text": "0.005 mm"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Minimum interference = smallest shaft - largest hole = 10.015 - 10.010 = 0.005 mm; interference exists at all limits, so this is an interference fit.",
+      "whyOthersAreWrong": {
+        "A": "0.020 mm is the maximum interference: largest shaft - smallest hole = 10.020 - 10.000 = 0.020 mm.",
+        "B": "0.010 mm is the difference between the nominal hole and one shaft limit, not the tightest interference condition."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-132",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The correct tap drill size for an M6 x 1.0 internal thread is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "5.0 mm"
+      },
+      {
+        "id": "B",
+        "text": "6.0 mm"
+      },
+      {
+        "id": "C",
+        "text": "5.5 mm"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Tap drill diameter ≈ major diameter - pitch = 6.0 - 1.0 = 5.0 mm, leaving full thread form to be cut by the tap.",
+      "whyOthersAreWrong": {
+        "B": "6.0 mm is the major diameter itself; drilling that size leaves nothing for the tap to form a thread in.",
+        "C": "5.5 mm subtracts only half the pitch and would leave an oversize minor diameter and a weak, shallow thread."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-133",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The correct tap drill size for an M8 x 1.25 internal thread is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "8.0 mm"
+      },
+      {
+        "id": "B",
+        "text": "6.8 mm"
+      },
+      {
+        "id": "C",
+        "text": "7.4 mm"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Tap drill diameter ≈ major diameter - pitch = 8.0 - 1.25 = 6.75 mm, for which the standard drill used is 6.8 mm.",
+      "whyOthersAreWrong": {
+        "A": "8.0 mm is the major diameter; at that size the tap has no material in which to cut the thread.",
+        "C": "7.4 mm is too large for a 1.25 mm pitch and would produce an incomplete, weak thread form."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-134",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Holes drilled for solid rivets are normally made:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly the same size as the rivet shank, so the rivet must be driven in"
+      },
+      {
+        "id": "B",
+        "text": "Considerably larger than the shank, with the gap filled by the formed head, at all times and in all operating conditions"
+      },
+      {
+        "id": "C",
+        "text": "Slightly larger than the rivet shank diameter, so the rivet can be inserted and then expand to fill the hole"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "A small clearance (of the order of a tenth of a millimetre, per the applicable table) lets the rivet enter freely; driving expands the shank to fill the hole completely.",
+      "whyOthersAreWrong": {
+        "A": "A zero-clearance hole would prevent insertion and damage the rivet and the sheets during assembly.",
+        "B": "An oversize hole cannot be filled properly and gives a loose, weak joint; the head does not fill the hole."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-135",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A go/no-go plug gauge checks a hole by the principle that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 'go' end must enter the hole and the 'no-go' end must not enter it"
+      },
+      {
+        "id": "B",
+        "text": "Both ends must enter the hole for the hole to be within limits"
+      },
+      {
+        "id": "C",
+        "text": "The 'go' end must not enter and the 'no-go' end must enter fully"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "The go end is made to the lower limit and must pass; the no-go end is made to the upper limit and must be rejected — proving the hole lies between its limits.",
+      "whyOthersAreWrong": {
+        "B": "If both ends enter, the hole is oversize beyond its upper limit and must be rejected.",
+        "C": "This reverses the gauge logic: a hole the go end cannot enter is undersize and equally unacceptable."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-136",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A component is measured during inspection and its wear is found to exceed the limit given in the wear-limit (fits and clearances) table. The component must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Returned to service if it still functions correctly on a ground test"
+      },
+      {
+        "id": "B",
+        "text": "Rejected, or repaired only by an approved repair scheme, before further use"
+      },
+      {
+        "id": "C",
+        "text": "Fitted together with a new mating part to take up the excess wear"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Wear limits are airworthiness limits: beyond them the part is unserviceable unless an approved repair restores it within limits.",
+      "whyOthersAreWrong": {
+        "A": "Functioning on test does not restore worn material; the limit, not a functional check, governs acceptance.",
+        "C": "Pairing with a new part does not make an over-limit part serviceable and is not an approved disposition."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-137",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "To assemble an interference (shrink) fit without excessive force, the usual workshop method is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drive the parts together with a heavy hammer and a steel drift"
+      },
+      {
+        "id": "B",
+        "text": "Grind material from the shaft until the parts slide together freely, in every case and at all times"
+      },
+      {
+        "id": "C",
+        "text": "Heat the outer part to expand it and/or cool the inner part to contract it, then assemble quickly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Differential thermal expansion temporarily removes the interference, so the parts slide together and grip as temperatures equalise.",
+      "whyOthersAreWrong": {
+        "A": "Heavy hammering damages the parts and the fit; thermal methods exist precisely to avoid such force.",
+        "B": "Grinding the shaft destroys the designed interference and the joint's holding power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-138",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The upper and lower deviations of a dimension define:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its limits of size — the largest and smallest sizes permitted"
+      },
+      {
+        "id": "B",
+        "text": "The surface finish required on the machined faces"
+      },
+      {
+        "id": "C",
+        "text": "The hardness range permitted for the material used"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Deviations are the differences between the limits of size and the basic size; together they fix the maximum and minimum acceptable sizes.",
+      "whyOthersAreWrong": {
+        "B": "Surface finish is specified by its own symbols and values, not by size deviations.",
+        "C": "Hardness is specified separately in the material specification and drawing notes."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-139",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The basic (nominal) size of a dimension is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The size measured on the first component produced in a batch"
+      },
+      {
+        "id": "B",
+        "text": "The size from which the limits are derived by applying the deviations"
+      },
+      {
+        "id": "C",
+        "text": "The average of the sizes measured on a sample of components"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "The basic size is the reference size stated on the drawing; upper and lower deviations applied to it give the limits of size.",
+      "whyOthersAreWrong": {
+        "A": "A measured size on any one component is an actual size, not the basic reference size.",
+        "C": "A sample average is a statistical value, not the design reference from which limits are calculated."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-140",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.6",
+        "title": "Fits and clearances"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Holes for close-tolerance bolts are finally sized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drilling directly with a standard jobber drill of nominal size"
+      },
+      {
+        "id": "B",
+        "text": "Enlarging the hole with a round file until the bolt can be pushed in"
+      },
+      {
+        "id": "C",
+        "text": "Reaming the drilled hole to the specified fit for the bolt"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.6 Fits and clearances",
+        "locator": "Appendix I, 7.6",
+        "note": "Syllabus point 7.6 (Fits and clearances) of Module 7, Maintenance Practices."
+      }
+    ],
+    "explanation": {
+      "correct": "Drilled holes are neither accurate nor round enough for close-tolerance bolts; reaming to the specified size produces the controlled fit the joint requires.",
+      "whyOthersAreWrong": {
+        "A": "A standard drill leaves an oversize, rough hole unsuitable for a close-tolerance (interference or fine clearance) bolt fit.",
+        "B": "Hand filing cannot hold the size or roundness required and is not an approved method for such holes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

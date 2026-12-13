@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "EASA-M4-077",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An integrated circuit (IC) is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a complete electronic circuit fabricated on a single chip of semiconductor"
+   },
+   {
+    "id": "B",
+    "text": "several separate components soldered and joined together by a printed circuit board"
+   },
+   {
+    "id": "C",
+    "text": "a connector that links two printed circuit boards together"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Integrated circuits: definition."
+   }
+  ],
+  "explanation": {
+   "correct": "In a monolithic IC, transistors, diodes, resistors and their interconnections are all formed on one small piece of silicon.",
+   "whyOthersAreWrong": {
+    "B": "That describes a discrete-component assembly; the IC's components are formed together on one chip.",
+    "C": "A connector is a mechanical/electrical link, not a fabricated circuit."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-078",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An analogue (linear) integrated circuit is one that processes signals which:",
+  "options": [
+   {
+    "id": "A",
+    "text": "exist only at two fixed voltage levels, a high level and a low level"
+   },
+   {
+    "id": "B",
+    "text": "vary continuously over a range of values, such as an audio signal"
+   },
+   {
+    "id": "C",
+    "text": "are always at a constant DC level"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Analogue integrated circuits."
+   }
+  ],
+  "explanation": {
+   "correct": "Analogue ICs such as operational amplifiers work with signals that can take any value within a range, e.g. the output of a microphone or sensor.",
+   "whyOthersAreWrong": {
+    "A": "Two-level signals are digital signals; analogue circuits handle continuously varying ones.",
+    "C": "Analogue signals vary — a constant DC level carries no signal information."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-079",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A digital integrated circuit processes information represented by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a continuously variable voltage proportional to the quantity"
+   },
+   {
+    "id": "B",
+    "text": "the frequency of a sine wave of constant amplitude"
+   },
+   {
+    "id": "C",
+    "text": "two discrete voltage levels, interpreted as binary 0 and 1"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Digital integrated circuits and binary levels."
+   }
+  ],
+  "explanation": {
+   "correct": "Digital ICs switch between two states (low/high), representing binary digits 0 and 1, which makes them suited to logic and computing functions.",
+   "whyOthersAreWrong": {
+    "A": "A continuously proportional voltage is analogue representation, not digital.",
+    "B": "Frequency representation is used in some systems, but digital ICs work with two-level (binary) signals."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-080",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An operational amplifier (op-amp) is fundamentally:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a very high-gain differential amplifier supplied as an IC"
+   },
+   {
+    "id": "B",
+    "text": "a digital counter that divides an input frequency"
+   },
+   {
+    "id": "C",
+    "text": "a voltage regulator with a fixed 5 V output"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Operational amplifier: basic description."
+   }
+  ],
+  "explanation": {
+   "correct": "The op-amp amplifies the difference between its two inputs with very high gain; external components set its practical behaviour.",
+   "whyOthersAreWrong": {
+    "B": "Counting and dividing are digital functions; the op-amp is an analogue (linear) device.",
+    "C": "Some ICs are regulators, but the op-amp is a general-purpose high-gain amplifier building block."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-081",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The two signal inputs of an op-amp are called the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "anode input and the cathode input of the package"
+   },
+   {
+    "id": "B",
+    "text": "source input and the drain input of the package"
+   },
+   {
+    "id": "C",
+    "text": "inverting input (−) and the non-inverting input (+)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Op-amp input terminals."
+   }
+  ],
+  "explanation": {
+   "correct": "A signal at the inverting (−) input appears inverted at the output; a signal at the non-inverting (+) input appears in phase.",
+   "whyOthersAreWrong": {
+    "A": "Anode and cathode are diode terminals; op-amp inputs are identified by their phase relationship to the output.",
+    "B": "Source and drain are FET terminals, not op-amp terminals."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-082",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two key characteristics of an (ideal) operational amplifier are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "very low input resistance and a voltage gain of exactly one"
+   },
+   {
+    "id": "B",
+    "text": "very high input resistance and very high open-loop voltage gain"
+   },
+   {
+    "id": "C",
+    "text": "very high output resistance and zero voltage gain"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Op-amp ideal characteristics."
+   }
+  ],
+  "explanation": {
+   "correct": "Typical op-amps have input resistances of megohms or more and open-loop gains of 100 000 or greater; feedback networks set the working gain.",
+   "whyOthersAreWrong": {
+    "A": "Low input resistance and unity gain describe a buffer stage, the opposite of the op-amp's own properties.",
+    "C": "An op-amp has low output resistance and extremely high gain; zero gain would make it useless as an amplifier."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-083",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a dual in-line package (DIP), pin 1 is identified by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the longest pin on the package body, beside the moulded notch"
+   },
+   {
+    "id": "B",
+    "text": "a dot or notch marking at the pin-1 end of the package"
+   },
+   {
+    "id": "C",
+    "text": "a red band painted around the pin itself"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "IC packages: pin 1 identification."
+   }
+  ],
+  "explanation": {
+   "correct": "Manufacturers mould a notch at the pin-1 end and often a dot beside pin 1; pins are numbered from there.",
+   "whyOthersAreWrong": {
+    "A": "DIP pins are of uniform length; pin 1 is found from the moulded dot or notch, not pin length.",
+    "C": "ICs are not marked with a band on pin 1; the identification is the dot/notch at one end of the body."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-084",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Viewed from the top, the pins of a DIP integrated circuit are numbered:",
+  "options": [
+   {
+    "id": "A",
+    "text": "starting at pin 1 and running counter-clockwise around the package"
+   },
+   {
+    "id": "B",
+    "text": "starting at pin 1 and running clockwise around the top of the package"
+   },
+   {
+    "id": "C",
+    "text": "along one side first, then back along the other side"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "IC pin numbering convention."
+   }
+  ],
+  "explanation": {
+   "correct": "With the notch at the top, pin 1 is top-left and numbering proceeds counter-clockwise: down the left side and up the right side.",
+   "whyOthersAreWrong": {
+    "B": "The standard convention is counter-clockwise from pin 1 (with the notch at the top).",
+    "C": "Numbering goes down one side and up the other in a counter-clockwise loop, not down and back on the same path."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-085",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "CMOS integrated circuits require special handling mainly because they are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "damaged by normal room lighting falling on the package"
+   },
+   {
+    "id": "B",
+    "text": "damaged if they are kept at room temperature for long periods"
+   },
+   {
+    "id": "C",
+    "text": "easily damaged by electrostatic discharge (ESD)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Handling of CMOS devices: ESD sensitivity."
+   }
+  ],
+  "explanation": {
+   "correct": "The thin gate insulation of MOS devices can be punctured by static charges from handling, so ESD precautions (wrist straps, antistatic packaging) are mandatory.",
+   "whyOthersAreWrong": {
+    "A": "Standard epoxy-packaged CMOS is not light-sensitive in normal use; its weakness is static electricity.",
+    "B": "Room-temperature storage is normal; the handling hazard is electrostatic discharge through the gate insulation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-086",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "TTL logic integrated circuits are designed to operate from a supply of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 V DC"
+   },
+   {
+    "id": "B",
+    "text": "28 V DC, the standard aircraft bus voltage"
+   },
+   {
+    "id": "C",
+    "text": "115 V AC"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Logic families: TTL supply voltage."
+   }
+  ],
+  "explanation": {
+   "correct": "Standard TTL is specified for a 5 V ± 0.25 V supply; its logic levels and thresholds are defined around that rail.",
+   "whyOthersAreWrong": {
+    "B": "28 V would destroy TTL devices; aircraft equipment regulates its internal supplies down to logic levels such as 5 V.",
+    "C": "115 V AC is an aircraft power bus, not a logic supply; TTL needs a regulated 5 V DC rail."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-087",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with TTL, CMOS logic is noted for its:",
+  "options": [
+   {
+    "id": "A",
+    "text": "very high power consumption at all times"
+   },
+   {
+    "id": "B",
+    "text": "very low power consumption, especially when not switching"
+   },
+   {
+    "id": "C",
+    "text": "inability to work at any supply other than exactly 5 V"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Logic families: CMOS power consumption."
+   }
+  ],
+  "explanation": {
+   "correct": "CMOS draws significant current only while switching states, so its standby power is extremely low — one reason it dominates modern equipment.",
+   "whyOthersAreWrong": {
+    "A": "High consumption is the opposite of CMOS's main advantage; its near-zero static consumption suits battery and dense circuits.",
+    "C": "CMOS families work over a wide supply range (e.g. 3–15 V for the classic family), unlike fixed 5 V TTL."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-088",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A timer IC of the 555 type can be connected to work as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a voltage regulator holding a constant output voltage"
+   },
+   {
+    "id": "B",
+    "text": "an amplifier with a voltage gain set by two resistors"
+   },
+   {
+    "id": "C",
+    "text": "an astable (free-running) or a monostable (single-pulse) circuit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Timer IC: astable and monostable operation."
+   }
+  ],
+  "explanation": {
+   "correct": "With external resistors and a capacitor, the 555 either oscillates continuously (astable) or produces one timed output pulse when triggered (monostable).",
+   "whyOthersAreWrong": {
+    "A": "Regulation is a different IC function; the 555 produces timed pulses and oscillations, not a regulated supply.",
+    "B": "Gain set by resistor ratios describes op-amp circuits, not the timer IC."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-089",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fixed voltage-regulator IC (such as a three-terminal regulator) is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert a DC input into a pure AC output"
+   },
+   {
+    "id": "B",
+    "text": "step up a DC voltage to a higher value without losses"
+   },
+   {
+    "id": "C",
+    "text": "hold a DC output voltage constant despite input and load changes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Voltage regulator ICs."
+   }
+  ],
+  "explanation": {
+   "correct": "The regulator IC compares its output with an internal reference and adjusts its series element so the output stays constant.",
+   "whyOthersAreWrong": {
+    "A": "DC-to-AC conversion is the function of an inverter or oscillator, not a regulator IC.",
+    "B": "A linear regulator can only reduce and stabilise voltage; step-up needs a switching converter and always has losses."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-090",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The main advantages of integrated circuits over equivalent discrete-component circuits are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "larger size, higher cost and easier repair of single parts"
+   },
+   {
+    "id": "B",
+    "text": "smaller size, lower cost and higher reliability"
+   },
+   {
+    "id": "C",
+    "text": "higher power handling in every application"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Advantages of integrated circuits."
+   }
+  ],
+  "explanation": {
+   "correct": "Fabricating a whole circuit on one chip cuts size and assembly cost and removes many soldered joints, improving reliability.",
+   "whyOthersAreWrong": {
+    "A": "ICs are smaller and cheaper per function, and internal parts cannot be individually repaired — the chip is replaced.",
+    "C": "Power handling is a discrete-device strength; small ICs are limited in the power they can dissipate."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-091",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Negative feedback is applied to an op-amp amplifier mainly in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "set a controlled, stable gain determined by the feedback components"
+   },
+   {
+    "id": "B",
+    "text": "increase the gain to the highest maximum the device can possibly give"
+   },
+   {
+    "id": "C",
+    "text": "make the amplifier oscillate at a fixed frequency"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Negative feedback in op-amp circuits (description)."
+   }
+  ],
+  "explanation": {
+   "correct": "Feeding back a fraction of the output makes the closed-loop gain depend on the (stable) feedback components instead of the op-amp's variable open-loop gain.",
+   "whyOthersAreWrong": {
+    "B": "Feedback reduces gain from the huge open-loop value to a precise, stable value set by the external network.",
+    "C": "Oscillation is a separate application; feedback in amplifiers is used for control and stability, not to provoke oscillation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-092",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(a)",
+    "title": "Integrated Circuits — Basic Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a monolithic IC, components such as transistors and resistors are formed:",
+  "options": [
+   {
+    "id": "A",
+    "text": "by soldering miniature discrete parts onto the chip surface"
+   },
+   {
+    "id": "B",
+    "text": "by selective doping and patterning of areas of the silicon chip"
+   },
+   {
+    "id": "C",
+    "text": "by winding fine wires around a ferrite core in the package"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(a)",
+    "note": "Monolithic IC fabrication (basic description)."
+   }
+  ],
+  "explanation": {
+   "correct": "Photolithography, diffusion and deposition create all the devices and their connections in one process on the silicon wafer.",
+   "whyOthersAreWrong": {
+    "A": "Nothing is soldered inside a monolithic IC; all elements are formed in and on the wafer by diffusion and deposition.",
+    "C": "Wound components belong to discrete magnetics; IC fabrication is a planar photolithographic process."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B1:1",
+   "B3:1",
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-093",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The voltage gain of an inverting op-amp amplifier is given by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "gain = −Rf / Rin"
+   },
+   {
+    "id": "B",
+    "text": "gain = 1 + Rf / Rin"
+   },
+   {
+    "id": "C",
+    "text": "gain = −Rin / Rf"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Inverting amplifier gain formula."
+   }
+  ],
+  "explanation": {
+   "correct": "With the non-inverting input earthed, the closed-loop gain is set by the feedback and input resistors: Av = −Rf/Rin; the minus sign shows the 180° phase inversion.",
+   "whyOthersAreWrong": {
+    "B": "That is the non-inverting amplifier formula; the inverting gain has no '+1' and carries a minus sign.",
+    "C": "The ratio is feedback over input resistor, not the reverse; inverting the ratio would give gains below 1 for typical values."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-094",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An inverting amplifier has Rin = 10 kΩ and Rf = 100 kΩ. Its voltage gain is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "+10"
+   },
+   {
+    "id": "B",
+    "text": "−10"
+   },
+   {
+    "id": "C",
+    "text": "−11"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Inverting amplifier gain calculation."
+   }
+  ],
+  "explanation": {
+   "correct": "Av = −Rf/Rin = −100 kΩ / 10 kΩ = −10.",
+   "whyOthersAreWrong": {
+    "A": "The magnitude is right (100/10 = 10) but an inverting amplifier's gain is negative: the output is inverted.",
+    "C": "−11 would come from using 1 + Rf/Rin, the non-inverting formula; the inverting gain is simply −Rf/Rin = −10."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-095",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An inverting amplifier has Rin = 4.7 kΩ, Rf = 47 kΩ and an input of 0.5 V. Its output voltage is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "+5 V"
+   },
+   {
+    "id": "B",
+    "text": "−0.5 V"
+   },
+   {
+    "id": "C",
+    "text": "−5 V"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Inverting amplifier output calculation."
+   }
+  ],
+  "explanation": {
+   "correct": "Gain = −Rf/Rin = −47/4.7 = −10. Vout = −10 × 0.5 V = −5 V.",
+   "whyOthersAreWrong": {
+    "A": "The magnitude is right but the sign is wrong: the inverting configuration reverses the polarity of the signal.",
+    "B": "−0.5 V would be the output at unity gain; here the gain is −47/4.7 = −10, so the output is ten times the input."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-096",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The voltage gain of a non-inverting op-amp amplifier is given by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "gain = −Rf / Rin"
+   },
+   {
+    "id": "B",
+    "text": "gain = 1 + Rf / Rin"
+   },
+   {
+    "id": "C",
+    "text": "gain = Rf / Rin − 1"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Non-inverting amplifier gain formula."
+   }
+  ],
+  "explanation": {
+   "correct": "The feedback divider returns a fraction Rin/(Rin + Rf) of the output to the inverting input, giving Av = 1 + Rf/Rin.",
+   "whyOthersAreWrong": {
+    "A": "That is the inverting amplifier formula; the non-inverting gain is always positive and at least 1.",
+    "C": "Subtracting 1 is not part of either standard formula; the non-inverting gain adds 1 to the resistor ratio."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-097",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A non-inverting amplifier has Rin = 10 kΩ and Rf = 90 kΩ. Its voltage gain is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "10"
+   },
+   {
+    "id": "B",
+    "text": "9"
+   },
+   {
+    "id": "C",
+    "text": "11"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Non-inverting amplifier gain calculation."
+   }
+  ],
+  "explanation": {
+   "correct": "Av = 1 + Rf/Rin = 1 + 90/10 = 1 + 9 = 10.",
+   "whyOthersAreWrong": {
+    "B": "9 is just Rf/Rin (90/10); the non-inverting formula adds 1, giving 1 + 9 = 10.",
+    "C": "11 would need Rf/Rin = 10, i.e. Rf = 100 kΩ; with Rf = 90 kΩ the ratio is 9 and the gain is 10."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-098",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A non-inverting amplifier has Rin = 10 kΩ, Rf = 40 kΩ and an input of 0.2 V. Its output voltage is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.8 V"
+   },
+   {
+    "id": "B",
+    "text": "2.0 V"
+   },
+   {
+    "id": "C",
+    "text": "1.0 V"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Non-inverting amplifier output calculation."
+   }
+  ],
+  "explanation": {
+   "correct": "Av = 1 + Rf/Rin = 1 + 40/10 = 5. Vout = 5 × 0.2 V = 1.0 V, in phase with the input.",
+   "whyOthersAreWrong": {
+    "A": "0.8 V would be the output at a gain of 4 (Rf/Rin alone); the non-inverting gain is 1 + 4 = 5.",
+    "B": "2.0 V would need a gain of 10; here Av = 1 + 40/10 = 5, so Vout = 5 × 0.2 = 1.0 V."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-099",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A voltage follower is an op-amp connected so that its output:",
+  "options": [
+   {
+    "id": "A",
+    "text": "is fed back entirely to the inverting input, giving a gain of exactly 1"
+   },
+   {
+    "id": "B",
+    "text": "is fed back through a very large resistor, giving the maximum possible gain"
+   },
+   {
+    "id": "C",
+    "text": "is disconnected from the inputs, giving a gain of zero"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Voltage follower operation."
+   }
+  ],
+  "explanation": {
+   "correct": "With 100 % feedback the output must equal the non-inverting input voltage: gain = 1, with very high input and very low output resistance — an ideal buffer.",
+   "whyOthersAreWrong": {
+    "B": "Full feedback gives minimum (unity) gain; a large feedback resistor in an inverting circuit raises gain, but that is not a follower.",
+    "C": "With no feedback path the op-amp runs open-loop as a comparator, not as a follower."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-100",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A summing amplifier with equal input resistors and Rf equal to those resistors has inputs of +1 V and +2 V. Its output is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "+3 V"
+   },
+   {
+    "id": "B",
+    "text": "−3 V"
+   },
+   {
+    "id": "C",
+    "text": "−1.5 V"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Summing amplifier calculation."
+   }
+  ],
+  "explanation": {
+   "correct": "Each input contributes −(Rf/Rin) × Vin = −1 × Vin. Vout = −(1 + 2) = −3 V.",
+   "whyOthersAreWrong": {
+    "A": "The sum's magnitude is right, but the summing amplifier is an inverting configuration, so the output is negative.",
+    "C": "−1.5 V is the (inverted) average of the inputs; the circuit sums them, it does not average them."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-101",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An op-amp used as a comparator differs from an amplifier application in that it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "uses negative feedback to keep its output working in the linear region at all signal levels"
+   },
+   {
+    "id": "B",
+    "text": "always produces an output exactly halfway between its supplies"
+   },
+   {
+    "id": "C",
+    "text": "runs open-loop, so its output saturates high or low depending on which input is greater"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Comparator operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Without feedback, the huge open-loop gain drives the output to a supply rail as soon as one input passes the other — ideal for level detection.",
+   "whyOthersAreWrong": {
+    "A": "Feedback keeping the output linear is amplifier operation; a comparator has no feedback and saturates.",
+    "B": "Half-supply output would mean the inputs are balanced at one instant; the comparator output normally sits at one rail or the other."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-102",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A comparator circuit is well suited to which of these tasks?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Detecting when a sensor voltage rises above a set reference level"
+   },
+   {
+    "id": "B",
+    "text": "Amplifying a microphone signal faithfully and without any distortion"
+   },
+   {
+    "id": "C",
+    "text": "Producing a sine wave of constant amplitude"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Comparator applications."
+   }
+  ],
+  "explanation": {
+   "correct": "The comparator compares the sensor voltage with a reference and switches its output when the level is crossed — the basis of warning and level-detection circuits.",
+   "whyOthersAreWrong": {
+    "B": "Faithful amplification needs a linear feedback amplifier; a comparator would clip the signal to its rails.",
+    "C": "Waveform generation needs an oscillator circuit; a comparator alone only switches between two levels."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-103",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A differential amplifier stage produces an output proportional to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the sum of its two input voltages"
+   },
+   {
+    "id": "B",
+    "text": "the difference between its two input voltages"
+   },
+   {
+    "id": "C",
+    "text": "the average value of the supply voltages"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Differential amplifier operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Common signals appearing on both inputs are rejected, while the difference is amplified — valuable for sensor signals on long aircraft wiring runs.",
+   "whyOthersAreWrong": {
+    "A": "Summing is done by the summing amplifier configuration; the differential stage subtracts.",
+    "C": "The supply voltages only limit the output swing; the output depends on the two input signals."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-104",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The output of an op-amp can never exceed:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the voltage applied to its non-inverting input"
+   },
+   {
+    "id": "B",
+    "text": "the rated forward voltage of its input protection diodes"
+   },
+   {
+    "id": "C",
+    "text": "the positive and negative supply voltages (rails) of the device"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Op-amp output saturation and supply rails."
+   }
+  ],
+  "explanation": {
+   "correct": "The output stage is powered from the supply rails, so the output saturates just inside them no matter how large the calculated gain × input becomes.",
+   "whyOthersAreWrong": {
+    "A": "With gain, the output normally far exceeds the input voltage; the limit is set by the supplies.",
+    "B": "Input protection ratings limit the inputs, not the output; output swing is bounded by the supply rails."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-105",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Applying negative feedback to an op-amp amplifier, besides setting the gain, also:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases the bandwidth and improves stability and linearity"
+   },
+   {
+    "id": "B",
+    "text": "decreases the bandwidth in proportion to the gain increase"
+   },
+   {
+    "id": "C",
+    "text": "makes the gain depend more strongly on temperature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Effects of negative feedback: bandwidth and stability."
+   }
+  ],
+  "explanation": {
+   "correct": "Feedback sacrifices surplus open-loop gain in exchange for a wider bandwidth, lower distortion and a gain set by stable external components.",
+   "whyOthersAreWrong": {
+    "B": "Feedback trades excess gain for more bandwidth, not less; the gain-bandwidth product stays roughly constant.",
+    "C": "Feedback makes the gain depend on the stable passive network, reducing temperature sensitivity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-106",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a timer circuit, 'astable' operation means the circuit:",
+  "options": [
+   {
+    "id": "A",
+    "text": "switches continuously between its two states, producing a square wave"
+   },
+   {
+    "id": "B",
+    "text": "produces one output pulse and then waits for the next trigger"
+   },
+   {
+    "id": "C",
+    "text": "holds one state permanently until the power is removed"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Timer astable operation."
+   }
+  ],
+  "explanation": {
+   "correct": "An astable has no stable state: its timing capacitor charges and discharges between thresholds, generating a continuous square-wave output.",
+   "whyOthersAreWrong": {
+    "B": "One pulse per trigger is monostable operation; astable means free-running with no trigger needed.",
+    "C": "A permanently fixed state is a latched (bistable) condition, not astable oscillation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-107",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An op-amp integrator has a capacitor as its feedback component. Feeding it a constant DC input produces an output that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "stays constant at the same value as the input"
+   },
+   {
+    "id": "B",
+    "text": "jumps immediately to the positive supply rail and stays at that level permanently"
+   },
+   {
+    "id": "C",
+    "text": "rises (or falls) steadily as a ramp, proportional to the integral of the input"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Integrator operation."
+   }
+  ],
+  "explanation": {
+   "correct": "The input current charges the feedback capacitor at a constant rate, so the output voltage changes linearly with time — the integral of the constant input.",
+   "whyOthersAreWrong": {
+    "A": "A constant output equal to the input describes a voltage follower; the integrator accumulates the input over time.",
+    "B": "The output ramps at a rate set by the input and the RC values; it reaches the rail only when it saturates after some time."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M4-108",
+  "examCode": "EASA-M4",
+  "topicPath": [
+   {
+    "code": "4.1.3(b)",
+    "title": "Integrated Circuits — Description and Operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A Schmitt trigger circuit is used on a slowly changing or noisy input signal in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "amplify the signal in a perfectly linear manner, without any switching of the output state"
+   },
+   {
+    "id": "B",
+    "text": "produce a clean, fast switch of the output at defined upper and lower thresholds"
+   },
+   {
+    "id": "C",
+    "text": "remove the DC component of the signal completely"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "topic": "4.1.3 Integrated circuits",
+    "locator": "Appendix I, 4.1.3(b)",
+    "note": "Schmitt trigger operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Its two thresholds (hysteresis) mean noise near the switching point cannot make the output chatter; the output snaps cleanly between states.",
+   "whyOthersAreWrong": {
+    "A": "A Schmitt trigger is a switching circuit with hysteresis; linear amplification is an op-amp feedback application.",
+    "C": "Removing DC is the job of a coupling capacitor or filter, not of a threshold circuit with hysteresis."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

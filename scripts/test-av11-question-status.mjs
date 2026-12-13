@@ -34,6 +34,18 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
+// Corpus counts (audited state, 2026-12-12, later): 17,286 draft + 15
+// approved (2026-12-12: +4,000 draft — EASA One Lot 2 (practice and
+// materials) FULL production from official public sources only (owner
+// word 2026-12-12 ~19:40, "Agora podemos retomar o EASA"; standing
+// regime of 12 Dec ~17:48 — modules open inside existing passes):
+// 1,040 unique questions (M4 160, M5 260, M6 300, M7 320), each
+// materialised identically in the track folders that carry the module
+// (M4 ×3 tracks easa-{b1,b2,b3}; M5/M6/M7 ×4 tracks) — the shared bank
+// per module, so the walk counts 160×3 + 260×4 + 300×4 + 320×4.
+// Every module passed an independent audit (key verification, tag
+// verification against Appendix I, Category-A level honesty) before
+// assembly; see easa-lot2-staging/m<N>/audit-report.md.)
 // Corpus counts (audited state, 2026-12-12, later): 13,286 draft + 15
 // approved (2026-12-12: +293 draft — FAM One B737 Familiarization FULL
 // production (owner approval of scope B, 12 Dec 2026; queue moved ahead
@@ -102,7 +114,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 13286, `draft count is 13,286 (got ${draft})`);
+check(draft === 17286, `draft count is 17,286 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

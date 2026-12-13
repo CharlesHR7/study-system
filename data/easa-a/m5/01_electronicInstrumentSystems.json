@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "EASA-M5-001",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an EFIS-equipped cockpit, what are the two main displays presented to each pilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A primary flight display (PFD) and a navigation display (ND)"
+      },
+      {
+        "id": "B",
+        "text": "An engine display and a fuel quantity display"
+      },
+      {
+        "id": "C",
+        "text": "A weather radar display and a radio tuning and management display"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "EFIS presents each pilot with a primary flight display for flight parameters and a navigation display for the horizontal situation and map information.",
+      "whyOthersAreWrong": {
+        "B": "Engine and fuel information is shown on the central engine/crew-alerting displays, not on the pilot's two main EFIS displays.",
+        "C": "Radar imagery is shown on the navigation display and radio tuning is done on separate control units; neither is one of the two main EFIS displays."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-002",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What information is shown on the primary flight display (PFD)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine pressures, temperatures and vibration levels only"
+      },
+      {
+        "id": "B",
+        "text": "Attitude, airspeed, altitude and heading"
+      },
+      {
+        "id": "C",
+        "text": "The route map and weather radar picture"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The PFD combines the basic flight instruments — attitude, airspeed, altitude and heading — together with flight mode and guidance information in one display.",
+      "whyOthersAreWrong": {
+        "A": "Engine parameters are shown on the engine indicating and crew alerting displays in the centre panel.",
+        "C": "Route and radar information belongs to the navigation display."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-003",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the main purpose of the navigation display (ND)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To display the engine limits, exceedances and trend monitoring data"
+      },
+      {
+        "id": "B",
+        "text": "To show the full normal and abnormal checklists during all phases of flight"
+      },
+      {
+        "id": "C",
+        "text": "To present the aircraft's horizontal situation, route and map information"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The ND presents the navigation picture — position, route, waypoints, terrain or weather overlays — in selectable modes and ranges.",
+      "whyOthersAreWrong": {
+        "A": "Engine limits and exceedances appear on the engine/crew-alerting displays.",
+        "B": "Checklists are presented by the electronic checklist or ECAM/EICAS procedure functions, not by the ND as its main purpose."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-004",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of an engine indicating and crew alerting system (EICAS) or ECAM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To present engine indications and to alert the crew to system failures with associated messages"
+      },
+      {
+        "id": "B",
+        "text": "To control the automatic take-off, landing and taxiing of the aircraft on the ground"
+      },
+      {
+        "id": "C",
+        "text": "To record all flight data and crew conversations for later accident investigation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "These centralised systems display the main engine parameters and generate warning, caution and advisory messages so the crew's attention is directed to failures.",
+      "whyOthersAreWrong": {
+        "B": "Autoland is a function of the flight guidance/autopilot system, not of the alerting system.",
+        "C": "Flight data recording is the job of the flight data recorder, a separate system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-005",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a symbol generator do in an electronic instrument system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It generates all of the electrical power needed to operate the cockpit display units"
+      },
+      {
+        "id": "B",
+        "text": "It receives sensor data and generates the symbols and pictures shown on the displays"
+      },
+      {
+        "id": "C",
+        "text": "It generates the radio frequencies that are used by the navigation and communication receivers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The symbol generator (display electronics) collects data from the aircraft sensors and computers, processes it, and draws the corresponding symbology on the display units.",
+      "whyOthersAreWrong": {
+        "A": "Display power comes from the aircraft electrical system, not from the symbol generator.",
+        "C": "Receiver frequencies are set by the tuning system; the symbol generator works only on display data."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-006",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical EFIS arrangement, where are the PFD and ND usually positioned for each pilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both of the displays are placed together in the centre panel, one above the other"
+      },
+      {
+        "id": "B",
+        "text": "The PFD is above the ND on the glareshield"
+      },
+      {
+        "id": "C",
+        "text": "The PFD is outboard and the ND is inboard, side by side in front of each pilot"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The usual layout puts the PFD directly in front of each pilot on the outboard side, with the ND next to it towards the centre, keeping the primary flight information in the pilot's direct view.",
+      "whyOthersAreWrong": {
+        "A": "The centre panel normally carries the engine and crew-alerting displays shared by both pilots.",
+        "B": "The glareshield carries the flight control/autopilot panel, not the main displays."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-007",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the standard alerting colour code of electronic instrument systems, a red message or indication means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a warning — a condition requiring immediate crew action"
+      },
+      {
+        "id": "B",
+        "text": "a caution — a condition requiring awareness and later action"
+      },
+      {
+        "id": "C",
+        "text": "a normal condition that needs no crew action"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Red is reserved for warnings: serious conditions that require immediate corrective action by the crew.",
+      "whyOthersAreWrong": {
+        "B": "Conditions requiring awareness and action in due course are shown in amber as cautions.",
+        "C": "Normal conditions are shown in green (or white/cyan for memos); red is never used for a normal state."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-008",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does an amber caution message on the crew alerting display indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A routine message confirming a normal system state"
+      },
+      {
+        "id": "B",
+        "text": "A condition so serious that the aircraft must be landed immediately at the nearest suitable airfield"
+      },
+      {
+        "id": "C",
+        "text": "A condition that requires the crew's awareness and action, but not immediately"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Amber cautions draw the crew's attention to a failure or abnormal condition that must be dealt with, but does not demand the instant response of a red warning.",
+      "whyOthersAreWrong": {
+        "A": "Normal states are shown as green indications or memo messages, not as amber cautions.",
+        "B": "Immediate-action conditions are presented as red warnings, not amber cautions."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-009",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are standby (back-up) instruments fitted in a cockpit with electronic displays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To display flight information and entertainment programmes during the cruise portion of the flight"
+      },
+      {
+        "id": "B",
+        "text": "To provide basic flight information if the main display system fails"
+      },
+      {
+        "id": "C",
+        "text": "To duplicate the displays for the cabin crew"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "An independent standby instrument (often an integrated unit showing attitude, speed and altitude) keeps essential flight information available after a failure of the main displays or their power supplies.",
+      "whyOthersAreWrong": {
+        "A": "Standby instruments are flight instruments only; they carry no entertainment function.",
+        "C": "They are provided for the flight crew's use in an emergency, not as duplicates for the cabin."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-010",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is one advantage of electronic displays over conventional electromechanical instruments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They never require any electrical power in order to operate when fitted in the cockpit"
+      },
+      {
+        "id": "B",
+        "text": "They can only ever show one single parameter on each display unit that is fitted"
+      },
+      {
+        "id": "C",
+        "text": "One display unit can present different information and formats as required"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "A display unit is a screen: the same unit can show different pages, formats or even take over another display's picture, which fixed electromechanical instruments cannot do.",
+      "whyOthersAreWrong": {
+        "A": "Electronic displays depend entirely on electrical power, unlike some basic standby instruments.",
+        "B": "The opposite is true: a single electronic display presents many parameters together."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-011",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If a display unit fails in flight, what does a typical electronic instrument system allow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The picture from the failed unit can be transferred to another display unit"
+      },
+      {
+        "id": "B",
+        "text": "The crew must continue for the rest of the flight without any of that information available"
+      },
+      {
+        "id": "C",
+        "text": "The failed unit must be replaced before the aircraft can descend"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Display systems are designed with reconfiguration: the essential picture can be switched or automatically transferred to a remaining serviceable display unit.",
+      "whyOthersAreWrong": {
+        "B": "Reconfiguration exists precisely so that the information remains available on another unit.",
+        "C": "Replacement is a ground maintenance action; in flight the crew uses the reconfiguration facility."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-012",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On an ECAM-type system, what does the system display (synoptic) page show?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A diagram of an aircraft system with the state of its components"
+      },
+      {
+        "id": "B",
+        "text": "A complete list of the names of the passengers and their seat allocations for the flight"
+      },
+      {
+        "id": "C",
+        "text": "A recording of the crew's radio transmissions"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The system display presents schematic (synoptic) diagrams of systems such as hydraulics, electrics and fuel, with live values and component states, and it automatically shows the affected system after a failure.",
+      "whyOthersAreWrong": {
+        "B": "Passenger information is handled by cabin systems, not by the flight deck system display.",
+        "C": "Radio recordings are kept by the cockpit voice recorder, not displayed on ECAM."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-013",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the function of the EFIS control panel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To control the aircraft's engines during take-off"
+      },
+      {
+        "id": "B",
+        "text": "To let the pilot select display modes, ranges and settings such as barometric reference"
+      },
+      {
+        "id": "C",
+        "text": "To switch all of the cabin lighting between its day and its night operating modes"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "From the EFIS control panel each pilot selects ND mode and range, and sets items such as the barometric pressure reference shown on the PFD.",
+      "whyOthersAreWrong": {
+        "A": "Engine control is by the thrust levers and engine control systems, not the EFIS panel.",
+        "C": "Cabin lighting is controlled from cabin panels; the EFIS panel serves only the flight displays."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-014",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where do the symbol generators obtain the data they display?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From the aircraft's sensors and other systems, such as air data and inertial reference systems"
+      },
+      {
+        "id": "B",
+        "text": "From the pilots, who must type all of the values in by hand before each departure"
+      },
+      {
+        "id": "C",
+        "text": "From a ground station, which uplinks the completed display picture to the aircraft by radio"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Air data computers, inertial reference systems, navigation receivers and many other systems feed their data to the symbol generators, which turn it into the displayed picture.",
+      "whyOthersAreWrong": {
+        "B": "Only settings such as barometric reference are entered by the crew; the flight data itself comes from the sensors.",
+        "C": "The picture is generated on board from aircraft data, not uplinked from the ground."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-015",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the appearance of a failure flag (for example an attitude flag) on a display mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The brightness of the display has simply been set too low by the crew"
+      },
+      {
+        "id": "B",
+        "text": "The associated information is invalid and must not be used"
+      },
+      {
+        "id": "C",
+        "text": "The information has been checked and is fully reliable"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Flags are shown when the data source is invalid or the information cannot be trusted, warning the crew not to use that indication.",
+      "whyOthersAreWrong": {
+        "A": "Low brightness dims the whole picture; it does not produce a specific failure flag.",
+        "C": "A flag means the opposite: the indication is unreliable and is flagged or removed."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-016",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is display brightness usually controlled in an electronic instrument system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only by a fixed internal setting that is made once during manufacture of the unit"
+      },
+      {
+        "id": "B",
+        "text": "It cannot be changed once the system is powered"
+      },
+      {
+        "id": "C",
+        "text": "Manually by the crew, often with automatic adjustment by a light sensor"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Each display has a brightness control for the crew, and many systems also use a photocell to adapt brightness automatically to the cockpit lighting.",
+      "whyOthersAreWrong": {
+        "A": "Brightness must adapt to day and night operations, so it is adjustable in service.",
+        "B": "Brightness adjustment is a normal in-service control on the display or panel."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-017",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of centralising crew alerting in systems such as EICAS or ECAM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To remove every warning light and caption from the cockpit in a single modification"
+      },
+      {
+        "id": "B",
+        "text": "To present failures in order of importance in one place, reducing the crew's scan and workload"
+      },
+      {
+        "id": "C",
+        "text": "To allow the cabin crew to cancel and reset flight deck warnings from the cabin"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Centralised alerting collects and prioritises failure messages on one display area, so the crew sees the most important condition first instead of scanning scattered warning lights.",
+      "whyOthersAreWrong": {
+        "A": "Some dedicated warning lights remain (for example fire warnings); centralisation groups the system alerts, it does not remove every light.",
+        "C": "Alerting is a flight deck function; warnings cannot be reset from the cabin."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-018",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Memo or status messages shown on the engine/alerting display are used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "warn the crew of an engine fire or of smoke in the cabin or cargo compartments"
+      },
+      {
+        "id": "B",
+        "text": "record the aircraft's maintenance history"
+      },
+      {
+        "id": "C",
+        "text": "remind the crew of normal system states or selections, such as seat belts signs on"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Memo/status messages simply confirm normal selections or states (for example that a system is on), so the crew can confirm at a glance that the aircraft is configured as expected.",
+      "whyOthersAreWrong": {
+        "A": "A fire is a red warning with its own dedicated alerts, not a memo message.",
+        "B": "Maintenance history is kept in the aircraft records, not displayed as memo messages."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-019",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a typical arrangement of the central (engine and alerting) displays in a modern cockpit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One display fitted above the windscreen and a second display fitted underneath the floor of the flight deck"
+      },
+      {
+        "id": "B",
+        "text": "Two displays mounted one above the other (or side by side) in the centre panel between the pilots"
+      },
+      {
+        "id": "C",
+        "text": "A single display fitted in the cockpit door"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "The engine indication and crew alerting displays sit in the centre panel, visible to both pilots, typically as an upper (primary) and a lower (secondary/system) display.",
+      "whyOthersAreWrong": {
+        "A": "Displays must be in the crew's normal field of view on the instrument panels, not above the windscreen or under the floor.",
+        "C": "No flight deck display is fitted in the cockpit door."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-020",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.1",
+        "title": "Electronic instrument systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a conventional (analogue) instrument panel, an electronic instrument system generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "integrates many instruments into a few display units, with less weight and fewer moving parts"
+      },
+      {
+        "id": "B",
+        "text": "needs a much larger number of separate mechanical instruments than a conventional panel"
+      },
+      {
+        "id": "C",
+        "text": "cannot be used to show any engine information to the flight crew at all"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.1 Electronic instrument systems",
+        "locator": "Appendix I, 5.1",
+        "note": "Syllabus point 5.1 covers the typical arrangements of electronic instrument systems in the cockpit."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronic systems replace dozens of separate dials with a few display units and electronics, reducing weight, wiring and moving parts while integrating the information.",
+      "whyOthersAreWrong": {
+        "B": "The trend is the opposite: fewer, multifunction displays replace many single instruments.",
+        "C": "Engine information is one of the main contents of the central displays in such systems."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
