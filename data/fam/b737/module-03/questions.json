@@ -1,0 +1,1176 @@
+[
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The CDS is built from two DEUs — the computers that generate the formats — and six DUs, the screens that present them.",
+      "whyOthersAreWrong": {
+        "A": "There are two DEUs and six DUs; no spare screen is carried in the pedestal.",
+        "B": "Generation is concentrated in two DEUs, not spread as one DEU per display pair.",
+        "D": "The DUs are display surfaces; the generating electronics live in the two separate DEUs."
+      }
+    },
+    "id": "FAM-B737-M03-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "One DEU driving four DUs, with a fifth screen kept as a powered spare in the pedestal"
+      },
+      {
+        "id": "B",
+        "text": "Three DEUs, one for each pair of the six DUs, each DEU dedicated to its pair"
+      },
+      {
+        "id": "C",
+        "text": "Two DEUs generating the formats for six DUs in the flight deck"
+      },
+      {
+        "id": "D",
+        "text": "Six DEUs, one built into the back of each of the six display units"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.1 - CDS architecture",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "How many Display Electronics Units (DEUs) and Display Units (DUs) make up the 737NG Common Display System?",
+    "tags": [
+      "cds",
+      "deu",
+      "du",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Common Display System: DEUs and Display Units",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.1",
+        "title": "The Common Display System: DEUs and Display Units"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A DEU is a data computer: it gathers inputs from across the aircraft, processes them and draws the formats the DUs present.",
+      "whyOthersAreWrong": {
+        "A": "Cooling and brightness are DU-level functions, not the DEU's generating role.",
+        "C": "Recording flight data is the FDR's job; the DEU generates live displays.",
+        "D": "The DEU works in data, not in power conversion for other systems."
+      }
+    },
+    "id": "FAM-B737-M03-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cools the display units and regulates the brightness of all six screens"
+      },
+      {
+        "id": "B",
+        "text": "It collects data from aircraft systems, processes it and generates the display formats"
+      },
+      {
+        "id": "C",
+        "text": "It records the display formats so they can be replayed by the flight data recorder"
+      },
+      {
+        "id": "D",
+        "text": "It converts the pilots' display switch selections into hydraulic, electrical and pneumatic power"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Instruments - electronic display systems",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the DEU's job in the Common Display System?",
+    "tags": [
+      "deu",
+      "data processing",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Common Display System: DEUs and Display Units",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.1",
+        "title": "The Common Display System: DEUs and Display Units"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Each pilot has an outboard and an inboard DU — four in total — and the centre panel carries the upper and lower DUs.",
+      "whyOthersAreWrong": {
+        "B": "The centre pair belongs to neither pilot's side; the layout is 2 + 2 + 2, not 3 + 3.",
+        "C": "The DUs sit in the instrument panels, not above the glareshield or below the columns.",
+        "D": "There are six separate display units, not two split screens."
+      }
+    },
+    "id": "FAM-B737-M03-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "An outboard and an inboard DU for each pilot, plus upper and lower DUs in the centre panel"
+      },
+      {
+        "id": "B",
+        "text": "Three DUs across the captain's panel and three identical DUs across the first officer's panel"
+      },
+      {
+        "id": "C",
+        "text": "Four DUs in a row above the glareshield and two standby DUs below the control columns"
+      },
+      {
+        "id": "D",
+        "text": "Two large DUs, one per pilot, each split internally into four independent display windows"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.1 - display unit arrangement",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the six display units arranged in the 737NG flight deck?",
+    "tags": [
+      "du",
+      "layout",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Common Display System: DEUs and Display Units",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.1",
+        "title": "The Common Display System: DEUs and Display Units"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The PFD is the flight-critical window: attitude, airspeed, altitude, vertical speed and heading, topped by the flight mode annunciations.",
+      "whyOthersAreWrong": {
+        "A": "Engine and hydraulic indications live on the centre displays and system pages, not the PFD.",
+        "B": "Route, weather and traffic are Navigation Display content.",
+        "C": "Pressurization information is a system-page topic, not part of the primary flight picture."
+      }
+    },
+    "id": "FAM-B737-M03-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine N1, EGT, fuel quantity and the hydraulic system pressures for both systems"
+      },
+      {
+        "id": "B",
+        "text": "The route, the weather radar picture and the TCAS traffic picture in map form"
+      },
+      {
+        "id": "C",
+        "text": "Cabin altitude, differential pressure and the outflow valve position indication"
+      },
+      {
+        "id": "D",
+        "text": "Attitude, airspeed, altitude, vertical speed and heading, with flight mode annunciations"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Instruments - electronic display systems",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which set of information is gathered on the Primary Flight Display (PFD)?",
+    "tags": [
+      "pfd",
+      "flight instruments",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "PFD/ND: What the Crew Sees",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.2",
+        "title": "PFD/ND: What the Crew Sees"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ND answers 'where is the aircraft in the world': the navigation and route picture, in modes such as MAP and PLAN.",
+      "whyOthersAreWrong": {
+        "A": "Engine indications and alerts belong to the upper centre DU.",
+        "C": "That confuses the ND with a flight-instrument backup role; the ND is a navigation display — route and position — as this lesson teaches.",
+        "D": "System synoptics are selected pages, not the ND's primary navigation function."
+      }
+    },
+    "id": "FAM-B737-M03-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine primary indications, with alert messages listed down the right side"
+      },
+      {
+        "id": "B",
+        "text": "The aircraft's navigation picture — route and position in modes such as MAP and PLAN"
+      },
+      {
+        "id": "C",
+        "text": "The standby attitude and the standby airspeed in case both main displays fail"
+      },
+      {
+        "id": "D",
+        "text": "The electrical synoptic, with generator and bus status drawn as a mimic diagram for the whole electrical system"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.2 - the navigation display",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the Navigation Display (ND) primarily show?",
+    "tags": [
+      "nd",
+      "navigation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "PFD/ND: What the Crew Sees",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.2",
+        "title": "PFD/ND: What the Crew Sees"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Weather radar and TCAS traffic are the classic ND overlays: both are meaningful only when drawn on the navigation picture.",
+      "whyOthersAreWrong": {
+        "A": "Fuel and time data appear in flight-management and display fields, not as ND overlays.",
+        "B": "Cabin entertainment and PA information are not drawn on the pilots' navigation display.",
+        "C": "Maintenance fault history is a BITE/ground function, not an in-flight ND overlay."
+      }
+    },
+    "id": "FAM-B737-M03-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the fuel totalizer and the elapsed flight time for the sector"
+      },
+      {
+        "id": "B",
+        "text": "The cabin video picture and the passenger address announcements log"
+      },
+      {
+        "id": "C",
+        "text": "The recorder status page and the DEU fault history for both channels"
+      },
+      {
+        "id": "D",
+        "text": "Weather radar returns and TCAS traffic information"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.2 - ND overlays",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which information can be overlaid on the ND's navigation picture?",
+    "tags": [
+      "nd",
+      "wxr",
+      "tcas",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "PFD/ND: What the Crew Sees",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.2",
+        "title": "PFD/ND: What the Crew Sees"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NG pairs its centre engine displays — which carry alert and memo text — with the classic master caution and system annunciator panel, rather than fitting a full EICAS.",
+      "whyOthersAreWrong": {
+        "A": "A full EICAS is precisely what the 737NG does not have; the annunciator panel is retained.",
+        "B": "Alert text is shown on the upper DU, and master caution lights are central to the system.",
+        "D": "Amber cautions are annunciated in the cockpit in real time, not merely recorded."
+      }
+    },
+    "id": "FAM-B737-M03-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has a full EICAS exactly like the larger Boeing types, with no annunciator panel and no other alerting at all"
+      },
+      {
+        "id": "B",
+        "text": "All alerting is by voice messages, and the displays show no alert text at all"
+      },
+      {
+        "id": "C",
+        "text": "Engine displays on the centre DUs work together with a master caution annunciator system"
+      },
+      {
+        "id": "D",
+        "text": "Alerting is limited to red warning lights; cautions are only written into the logbook"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.3 - the 737 alerting philosophy",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement best describes alerting on the 737NG?",
+    "tags": [
+      "alerting",
+      "master caution",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.3",
+        "title": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The upper centre DU is the engine display: N1 and EGT are its primary indications, and it carries the alert and memo text.",
+      "whyOthersAreWrong": {
+        "B": "The route picture belongs to the NDs; the upper DU's primary content is engine data.",
+        "C": "Standby flight instruments are separate dedicated units, not the upper DU's picture.",
+        "D": "Fuel information can appear in the display system, but the upper DU's defining content is primary engine indication."
+      }
+    },
+    "id": "FAM-B737-M03-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The primary engine indications, N1 and EGT, together with alert and memo text areas"
+      },
+      {
+        "id": "B",
+        "text": "The navigation route in plan view, with the engine data shown only on request"
+      },
+      {
+        "id": "C",
+        "text": "The standby horizon and the radio altitude in large analogue-style dials"
+      },
+      {
+        "id": "D",
+        "text": "The fuel synoptic page, which is its permanent and unchangeable content"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.3 - the upper display unit",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the upper DU present at the top of its picture?",
+    "tags": [
+      "upper du",
+      "engine indication",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.3",
+        "title": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A caution lights the amber MASTER CAUTION and the annunciator naming the system; pressing the annunciator recalls — displays — every caution currently present.",
+      "whyOthersAreWrong": {
+        "A": "Cautions are annunciated by lights as well as display text, and recall is an annunciator function.",
+        "B": "Cautions are amber, not red, and recall displays cautions — it does not erase system faults.",
+        "C": "The system is designed to alert the crew in real time, not to store cautions silently."
+      }
+    },
+    "id": "FAM-B737-M03-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a message on the lower DU; recall is the name of the printer self-test"
+      },
+      {
+        "id": "B",
+        "text": "A red warning light for every caution; recall erases the fault from the system memory completely and permanently"
+      },
+      {
+        "id": "C",
+        "text": "Nothing in the cockpit; cautions are stored silently for maintenance to find later"
+      },
+      {
+        "id": "D",
+        "text": "An amber MASTER CAUTION light plus the system annunciator light; recall shows all cautions present"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.3 - master caution and recall",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A system caution occurs in flight. What does the crew see, and what does 'recall' do?",
+    "tags": [
+      "master caution",
+      "recall",
+      "annunciator",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.3",
+        "title": "EICAS-Style Alerting on the 737: the Upper DU and Annunciators"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The FDR is a solid-state recorder of the mandatory flight parameters — air data, engine, control and configuration values — retaining the last 25 hours class of operation.",
+      "whyOthersAreWrong": {
+        "A": "Voices are the CVR's subject, and its retention is two hours, not thirty minutes.",
+        "C": "The NG recorder is solid-state, records far more than engine data, and no tape is changed at transit.",
+        "D": "The FDR records parameter data, not camera video."
+      }
+    },
+    "id": "FAM-B737-M03-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cockpit voices only, keeping the last 30 minutes before it overwrites them"
+      },
+      {
+        "id": "B",
+        "text": "The mandatory flight parameters, in a solid-state recorder retaining the last 25 hours class"
+      },
+      {
+        "id": "C",
+        "text": "Engine parameters only, recorded on a magnetic tape that is changed and inspected at every transit and every check"
+      },
+      {
+        "id": "D",
+        "text": "The full flight's video from the flight deck cameras, kept for 24 hours exactly"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Flight Recorders - data and voice recording",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the Flight Data Recorder on the 737NG record, and for how long?",
+    "tags": [
+      "fdr",
+      "recording",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Flight Recorders: FDR and CVR",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.4",
+        "title": "Flight Recorders: FDR and CVR"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The CVR keeps a rolling last 120 minutes class — two hours — of the flight-deck audio environment, then overwrites the oldest material.",
+      "whyOthersAreWrong": {
+        "A": "Twenty-five hours is the FDR's parameter retention class, not the CVR's audio retention.",
+        "B": "The retention is two hours of continuous recording, not a short landing-only window.",
+        "D": "The CVR is a closed crash-protected loop recorder, not an automatically uploaded archive."
+      }
+    },
+    "id": "FAM-B737-M03-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "The last 25 hours, the same retention as the flight data recorder beside it"
+      },
+      {
+        "id": "B",
+        "text": "Only the final 10 minutes before landing, to protect the crew's privacy"
+      },
+      {
+        "id": "C",
+        "text": "The last 120 minutes class of flight-deck audio, continuously overwriting the oldest"
+      },
+      {
+        "id": "D",
+        "text": "An unlimited archive, uploaded automatically after every flight for analysis"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.4 - CVR retention",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "How much audio does the Cockpit Voice Recorder retain?",
+    "tags": [
+      "cvr",
+      "recording",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Flight Recorders: FDR and CVR",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.4",
+        "title": "Flight Recorders: FDR and CVR"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ULB is a location device: in water it switches on and pings acoustically, guiding search teams to the recorder.",
+      "whyOthersAreWrong": {
+        "A": "It sends no data anywhere; it is purely an acoustic beacon.",
+        "B": "It has its own small battery for the pinger, but it does not power the recorder.",
+        "C": "The ULB is a sealed acoustic beacon with its own battery; nothing in it circulates fluid — it has no cooling function at all."
+      }
+    },
+    "id": "FAM-B737-M03-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "It transmits the recorded data to satellites if the aircraft ditches at sea"
+      },
+      {
+        "id": "B",
+        "text": "It powers the recorder for 25 hours after the aircraft's own power is lost"
+      },
+      {
+        "id": "C",
+        "text": "It cools the recorder memory by circulating seawater around the recorder case"
+      },
+      {
+        "id": "D",
+        "text": "Immersion makes it emit an acoustic pinger signal so the recorder can be located under water"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Flight Recorders - data and voice recording",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is an Underwater Locator Beacon fitted to each recorder?",
+    "tags": [
+      "ulb",
+      "recorders",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Flight Recorders: FDR and CVR",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.4",
+        "title": "Flight Recorders: FDR and CVR"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "BITE is the system's self-knowledge: power-up and initiated tests plus stored faults that let line maintenance decide whether a complaint is a DEU, a DU or an input problem.",
+      "whyOthersAreWrong": {
+        "B": "BITE is logic and monitoring, not a high-voltage insulation test.",
+        "C": "BITE detects and reports; it does not repair or replay recorded formats.",
+        "D": "Its purpose is fault isolation for maintenance, not commercial hour-counting."
+      }
+    },
+    "id": "FAM-B737-M03-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Self-monitoring and testing that stores fault information maintenance can interrogate at line depth"
+      },
+      {
+        "id": "B",
+        "text": "A bite-check of cable insulation that the system performs by applying high voltage"
+      },
+      {
+        "id": "C",
+        "text": "An automatic repair function that replaces failed display formats with recorded ones and shows them on the lower DU"
+      },
+      {
+        "id": "D",
+        "text": "A billing function that counts display operating hours for the component shop"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.5 - CDS BITE",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of BITE in the Common Display System?",
+    "tags": [
+      "bite",
+      "maintenance",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Maintenance Indication and BITE at Line Depth",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.5",
+        "title": "Maintenance Indication and BITE at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "CDS FAULT is the display system reporting a fault detected in a DEU; the displays continue from the healthy side and the message is maintenance's entry point.",
+      "whyOthersAreWrong": {
+        "A": "The message is about the generating electronics (a DEU), not a double DU failure.",
+        "C": "Recorder status is a separate system story; CDS FAULT concerns the display electronics.",
+        "D": "Database validity is a flight-management topic, not what this display-system message reports."
+      }
+    },
+    "id": "FAM-B737-M03-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "That both display units on the captain's side have failed at the same time"
+      },
+      {
+        "id": "B",
+        "text": "That the display system has detected a fault in a Display Electronics Unit"
+      },
+      {
+        "id": "C",
+        "text": "That the flight recorders have stopped and the flight cannot be continued"
+      },
+      {
+        "id": "D",
+        "text": "That the navigation database has expired and must be updated before departure"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.5 - the CDS FAULT message",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does a CDS FAULT message indicate?",
+    "tags": [
+      "cds fault",
+      "deu",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Maintenance Indication and BITE at Line Depth",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.5",
+        "title": "Maintenance Indication and BITE at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "DSPLY SOURCE announces a reconfiguration the crew should know about: the affected displays are running from one display source instead of their normal DEU source.",
+      "whyOthersAreWrong": {
+        "B": "It reports source configuration, not a temperature problem in a DU.",
+        "C": "Radar transceiver selection is a weather-radar story, not the meaning of this CDS message.",
+        "D": "'Source' here means display electronics source, not the aircraft's electrical power source."
+      }
+    },
+    "id": "FAM-B737-M03-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "That the displays on a side are being driven from a single display source, not their normal one"
+      },
+      {
+        "id": "B",
+        "text": "That a display unit has overheated and its source must be selected off for cooling"
+      },
+      {
+        "id": "C",
+        "text": "That the weather radar source has changed from the left to the right transceiver"
+      },
+      {
+        "id": "D",
+        "text": "That the aircraft is on ground power and the display source is the ground cart"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.5 - the DSPLY SOURCE message",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does a DSPLY SOURCE message tell the crew?",
+    "tags": [
+      "dsply source",
+      "display source",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Maintenance Indication and BITE at Line Depth",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.5",
+        "title": "Maintenance Indication and BITE at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Recorder content after an event is evidence: the standing rule is preservation — report through the proper process and do not erase or interfere with the recorders.",
+      "whyOthersAreWrong": {
+        "A": "Erasing after a reportable event destroys exactly what the recorder exists to protect.",
+        "C": "A routine transit download-and-clear would defeat the preservation rule.",
+        "D": "Recorders stay installed and protected; personal custody by a crew member is not the process."
+      }
+    },
+    "id": "FAM-B737-M03-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "The crew should erase the CVR at once so routine conversations stay private"
+      },
+      {
+        "id": "B",
+        "text": "The recordings must be preserved: the event is reported and the recorders are not erased or tampered with"
+      },
+      {
+        "id": "C",
+        "text": "Maintenance should download and clear both recorders during the transit to save time"
+      },
+      {
+        "id": "D",
+        "text": "The recorders should be removed and kept by the captain until the next pairing begins and returned at its end"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.6 - preserving recorder evidence",
+        "note": "",
+        "topic": "3.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "After a reportable in-flight event, what is the correct position on the flight recorders?",
+    "tags": [
+      "recorders",
+      "preservation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Indicating Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.6",
+        "title": "Indicating Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The display units and electronics units are LRUs: line maintenance removes and replaces the unit, following the approved data for configuration and test, and the shop does the repair.",
+      "whyOthersAreWrong": {
+        "A": "Component-level repair is shop work; the line task is unit replacement under approved procedures, not powered ramp repair.",
+        "B": "Modern display LRUs are not aligned by eye with potentiometers at the line.",
+        "D": "Line replaceability is their design intent; a hangar visit is not required for a unit swap."
+      }
+    },
+    "id": "FAM-B737-M03-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are repaired at component level on the ramp with the aircraft powered throughout"
+      },
+      {
+        "id": "B",
+        "text": "They are adjusted with internal potentiometers that the line mechanic sets by eye"
+      },
+      {
+        "id": "C",
+        "text": "They are Line Replaceable Units: a failed unit is swapped at the line and repaired in the shop"
+      },
+      {
+        "id": "D",
+        "text": "They cannot be replaced at the line at all and require a hangar visit for any failure"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 3, Lesson 3.6 - LRU maintenance of the CDS",
+        "note": "",
+        "topic": "3.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the DUs and DEUs maintained at line level?",
+    "tags": [
+      "lru",
+      "line maintenance",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Indicating Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.6",
+        "title": "Indicating Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ULB runs on its own battery with a defined life: checking that the beacon battery is in date is a specific recorder servicing item.",
+      "whyOthersAreWrong": {
+        "A": "The ULB is an acoustic device with no antenna to polish and no transit-interval task.",
+        "B": "There is no beacon fluid reservoir; the beacon is a sealed electronic unit.",
+        "C": "The beacon battery is a replace-on-life item, not something recharged from the aircraft each night."
+      }
+    },
+    "id": "FAM-B737-M03-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "The beacon's antenna must be polished at every transit check to keep it transmitting clearly"
+      },
+      {
+        "id": "B",
+        "text": "The beacon fluid reservoir is topped up whenever the recorder is accessed for test"
+      },
+      {
+        "id": "C",
+        "text": "The beacon is recharged from the aircraft battery during every overnight stop"
+      },
+      {
+        "id": "D",
+        "text": "The ULB battery has a finite life, and its replacement date must be checked and honoured"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - CDS, Indicating & Recording",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Flight Recorders - data and voice recording",
+        "note": "",
+        "topic": "3.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which servicing item belongs specifically to the recorders' locator beacons?",
+    "tags": [
+      "ulb",
+      "battery life",
+      "servicing",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "31",
+    "tcSectionTitle": "B737 Familiarization - CDS, Indicating & Recording",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Indicating Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "31",
+        "title": "B737 Familiarization - CDS, Indicating & Recording"
+      },
+      {
+        "code": "3.6",
+        "title": "Indicating Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

@@ -1,0 +1,1173 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Each engine carries its own IDG, so the aircraft has two independent engine-driven AC sources, one per side.",
+      "whyOthersAreWrong": {
+        "A": "Both engines carry a generator; generation is not concentrated on the left engine alone.",
+        "C": "There is no tail-mounted cross-shaft generator; the tail source is the separate APU generator.",
+        "D": "Each engine has one IDG, not two, and each IDG feeds its own side of the aircraft through its own generator breaker."
+      }
+    },
+    "id": "FAM-B737-M02-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "One generator is fitted, on the left engine only, and it feeds both sides of the aircraft at all times"
+      },
+      {
+        "id": "B",
+        "text": "One Integrated Drive Generator is mounted on each engine, giving two independent AC sources"
+      },
+      {
+        "id": "C",
+        "text": "A single generator in the tail is driven by both engines through long cross-shafts"
+      },
+      {
+        "id": "D",
+        "text": "Each engine drives two generators, and all four feed one common AC bus through a synchronizing panel"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Electrical Systems - AC generation and distribution",
+        "note": "",
+        "topic": "2.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the 737NG, how is engine-driven AC generation arranged?",
+    "tags": [
+      "idg",
+      "ac generation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "AC Generation: IDGs and the APU Generator",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "AC Generation: IDGs and the APU Generator"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The 737NG generates the standard transport supply of 115 V AC at a constant 400 Hz.",
+      "whyOthersAreWrong": {
+        "A": "28 V is the nominal DC level after the TR units, not the AC generation output.",
+        "B": "Aircraft AC generation is 115 V / 400 Hz; 220 V / 50 Hz is a domestic mains standard.",
+        "C": "Low-voltage AC exists for small users downstream, but the generated supply is 115 V / 400 Hz."
+      }
+    },
+    "id": "FAM-B737-M02-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 V AC at a variable frequency that changes with the speed of the driving engine"
+      },
+      {
+        "id": "B",
+        "text": "220 V AC at 50 Hz, matching the ground power standard used at most airports"
+      },
+      {
+        "id": "C",
+        "text": "26 V AC at 400 Hz, produced only for the instrument and lighting transformers"
+      },
+      {
+        "id": "D",
+        "text": "115 V AC at 400 Hz, constant frequency regardless of engine speed"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.1 - AC generation on the 737NG",
+        "note": "",
+        "topic": "2.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the standard AC output of the 737NG generation system?",
+    "tags": [
+      "ac power",
+      "115v 400hz",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "AC Generation: IDGs and the APU Generator",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "AC Generation: IDGs and the APU Generator"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU generator is a full source for ground operation: it can supply both AC transfer buses and carry the normal electrical load with the engines off.",
+      "whyOthersAreWrong": {
+        "A": "The APU generator feeds the transfer buses directly; battery charging is only one of many downstream loads.",
+        "B": "It needs no external power alongside it, and it is not limited to a single transfer bus.",
+        "D": "Its role is the opposite of reserved: on the ground it normally carries the whole aircraft."
+      }
+    },
+    "id": "FAM-B737-M02-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "It can only charge the main battery, and cannot feed any of the AC transfer buses"
+      },
+      {
+        "id": "B",
+        "text": "It can feed one transfer bus only, and only while external power is also connected"
+      },
+      {
+        "id": "C",
+        "text": "It can supply both AC transfer buses and carry the aircraft's normal electrical load"
+      },
+      {
+        "id": "D",
+        "text": "It can feed the standby buses only, because its output is reserved for essential loads"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.1 - the APU generator as a source",
+        "note": "",
+        "topic": "2.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ground with both engines shut down, what can the APU generator do?",
+    "tags": [
+      "apu generator",
+      "ground power",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "AC Generation: IDGs and the APU Generator",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "AC Generation: IDGs and the APU Generator"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "TR units are the AC-to-DC converters of the system: they take 115 V AC and deliver DC at a nominal 28 V to the DC buses.",
+      "whyOthersAreWrong": {
+        "B": "DC-to-AC conversion for standby power is done by the static inverter, not by a TR unit.",
+        "C": "Transformation to low-voltage AC is a different, smaller function; the TR unit produces DC.",
+        "D": "The TR unit works on whichever AC bus feeds it; source selection and switching happen at the generator and bus-tie breakers, not in the TR unit."
+      }
+    },
+    "id": "FAM-B737-M02-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts 115 V AC into DC at a nominal 28 V to supply the DC distribution system"
+      },
+      {
+        "id": "B",
+        "text": "It converts battery DC into 115 V AC so the battery can feed the AC transfer buses"
+      },
+      {
+        "id": "C",
+        "text": "It transforms 115 V AC down to 26 V AC for the instrument lighting transformers only"
+      },
+      {
+        "id": "D",
+        "text": "It rectifies the APU generator output so the APU can be paralleled with the IDGs"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Electrical Systems - transformer rectifier units and DC power",
+        "note": "",
+        "topic": "2.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the function of a Transformer Rectifier (TR) unit?",
+    "tags": [
+      "tr unit",
+      "dc power",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "TR Units, DC and Batteries",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "TR Units, DC and Batteries"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The hot battery bus is connected straight to the battery with no switch in between, so its essential users have power whenever the battery is connected.",
+      "whyOthersAreWrong": {
+        "A": "No switch controls it; that is precisely what makes it the 'hot' bus.",
+        "B": "It is a battery bus by definition; the TR units feed the normal DC buses, not this one.",
+        "D": "The charger is fed from AC power to charge the battery; the hot battery bus is a battery output."
+      }
+    },
+    "id": "FAM-B737-M02-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is powered only when the battery switch is ON and the standby switch is in AUTO"
+      },
+      {
+        "id": "B",
+        "text": "It is fed from TR unit 1 in normal operation and from the battery only in flight"
+      },
+      {
+        "id": "C",
+        "text": "It is wired directly to the battery, so it stays live whenever the battery is connected"
+      },
+      {
+        "id": "D",
+        "text": "It is the bus that supplies the battery charger whenever external power is connected"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.2 - the hot battery bus",
+        "note": "",
+        "topic": "2.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is special about the hot battery bus?",
+    "tags": [
+      "battery",
+      "hot battery bus",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "TR Units, DC and Batteries",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "TR Units, DC and Batteries"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A dedicated battery charger, supplied from the AC system, maintains the main battery's charge during normal operation.",
+      "whyOthersAreWrong": {
+        "A": "The inverter consumes battery power to make AC; it never charges the battery.",
+        "C": "Power flows from the battery to the hot battery bus, never the other way round.",
+        "D": "The charger works from AC power generally — engine generators or external power included, not the APU alone."
+      }
+    },
+    "id": "FAM-B737-M02-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "The static inverter, which returns part of the standby AC power to the battery"
+      },
+      {
+        "id": "B",
+        "text": "A dedicated battery charger fed from AC power, which maintains the battery's charge"
+      },
+      {
+        "id": "C",
+        "text": "The hot battery bus, which back-feeds the battery whenever a transfer bus is powered"
+      },
+      {
+        "id": "D",
+        "text": "The APU generator alone, so the battery only ever charges while the APU is running"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.2 - battery charging",
+        "note": "",
+        "topic": "2.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "In normal operation, what keeps the main battery charged?",
+    "tags": [
+      "battery charger",
+      "battery",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "TR Units, DC and Batteries",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "TR Units, DC and Batteries"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The normal arrangement is symmetrical: left IDG to transfer bus 1, right IDG to transfer bus 2, each connected through its own Generator Circuit Breaker.",
+      "whyOthersAreWrong": {
+        "A": "The IDGs are never paralleled onto one bus; each feeds its own transfer bus.",
+        "B": "The APU generator is an alternative source, not the normal in-flight feed for both buses.",
+        "C": "Single-source operation for both buses is the failure case handled by the bus ties, not the normal arrangement."
+      }
+    },
+    "id": "FAM-B737-M02-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both IDGs feed transfer bus 1 together, and transfer bus 2 is fed through the bus tie breakers"
+      },
+      {
+        "id": "B",
+        "text": "The APU generator feeds both transfer buses and the IDGs feed only the galley buses"
+      },
+      {
+        "id": "C",
+        "text": "Either IDG can be selected to feed both buses, and the other IDG stays unloaded"
+      },
+      {
+        "id": "D",
+        "text": "The left IDG feeds transfer bus 1 and the right IDG feeds transfer bus 2, each via its GCB"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.3 - normal bus arrangement",
+        "note": "",
+        "topic": "2.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "In normal operation, how do the IDGs feed the AC transfer buses?",
+    "tags": [
+      "transfer bus",
+      "gcb",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Bus Architecture and Source Priority",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Bus Architecture and Source Priority"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The bus tie breakers exist for exactly this case: they tie the transfer buses together so the one healthy generator carries both sides.",
+      "whyOthersAreWrong": {
+        "B": "Sources are never paralleled, and the ground service bus is a servicing bus, not a cross-feed path.",
+        "C": "Cross-feeding through the bus ties is a designed capability of the architecture.",
+        "D": "TR units make DC for the DC system; they do not regenerate AC for a dead transfer bus."
+      }
+    },
+    "id": "FAM-B737-M02-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through the Bus Tie Breakers, which connect the healthy source to both transfer buses"
+      },
+      {
+        "id": "B",
+        "text": "By paralleling the APU generator with the failed side's bus through the ground service bus"
+      },
+      {
+        "id": "C",
+        "text": "It cannot: each transfer bus can only ever be fed by its own engine's IDG"
+      },
+      {
+        "id": "D",
+        "text": "Through the TR units, which convert the remaining AC into DC and back into AC"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.3 - bus tie operation",
+        "note": "",
+        "topic": "2.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "One IDG fails in flight. How can the remaining generator power both transfer buses?",
+    "tags": [
+      "bus tie breaker",
+      "single generator",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Bus Architecture and Source Priority",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Bus Architecture and Source Priority"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The 737NG system never parallels its AC sources: each transfer bus is fed by exactly one source at any moment, and changeovers are break-before-make.",
+      "whyOthersAreWrong": {
+        "A": "Load sharing by paralleling belongs to other architectures; here each IDG feeds its own bus.",
+        "C": "On the ground the APU generator replaces other sources on the buses; it is not paralleled with an IDG.",
+        "D": "Changeovers switch sources in sequence; external power and the APU are never on a bus together."
+      }
+    },
+    "id": "FAM-B737-M02-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "The two IDGs are paralleled in cruise to share the load equally between the engines"
+      },
+      {
+        "id": "B",
+        "text": "A transfer bus accepts only one source at a time; sources are never paralleled"
+      },
+      {
+        "id": "C",
+        "text": "The APU generator is paralleled with an IDG whenever both are available on the ground"
+      },
+      {
+        "id": "D",
+        "text": "External power is paralleled with the APU generator during every turnaround changeover"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Electrical Systems - generator paralleling and bus protection",
+        "note": "",
+        "topic": "2.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about paralleling generators on the 737NG is correct?",
+    "tags": [
+      "paralleling",
+      "bus architecture",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Bus Architecture and Source Priority",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Bus Architecture and Source Priority"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Protection has priority over supply: the GCU opens the Generator Circuit Breaker and removes the faulty source from the network.",
+      "whyOthersAreWrong": {
+        "A": "A protective unit never drives a faulty source harder; it disconnects it.",
+        "B": "The battery cannot carry a generator channel's load, and the GCB is opened, not kept closed.",
+        "D": "Load shedding is a separate system response to reduced capacity, not the GCU's fault reaction."
+      }
+    },
+    "id": "FAM-B737-M02-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "It raises the generator voltage to push through the fault until the crew reacts"
+      },
+      {
+        "id": "B",
+        "text": "It transfers the faulty generator's load to the battery and keeps the GCB closed"
+      },
+      {
+        "id": "C",
+        "text": "It trips the generator off its bus, opening the GCB to protect the electrical network"
+      },
+      {
+        "id": "D",
+        "text": "It sheds all galley loads and then re-tests the generator once every minute"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft Electrical Systems - generator control and protection",
+        "note": "",
+        "topic": "2.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does a Generator Control Unit (GCU) do when it detects a serious fault in its generator channel?",
+    "tags": [
+      "gcu",
+      "protection",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Bus Architecture and Source Priority",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Bus Architecture and Source Priority"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The Bus Power Control Unit supervises external power: it checks that voltage and frequency are within limits before the supply is allowed onto the aircraft.",
+      "whyOthersAreWrong": {
+        "A": "The charger is a battery device; it does not qualify ground power for the buses.",
+        "B": "The GCUs protect their own generator channels; external power supervision belongs to the BPCU.",
+        "C": "The standby system does not qualify external power; the check is against AC quality limits, not battery voltage."
+      }
+    },
+    "id": "FAM-B737-M02-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "The battery charger, which samples the ground cart output through the hot battery bus first"
+      },
+      {
+        "id": "B",
+        "text": "Each GCU in turn, with the external contactor closing only if all three agree"
+      },
+      {
+        "id": "C",
+        "text": "The standby power control unit, which compares the cart output with battery voltage"
+      },
+      {
+        "id": "D",
+        "text": "The BPCU, which monitors the external supply's voltage and frequency for acceptable quality"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.4 - external power quality monitoring",
+        "note": "",
+        "topic": "2.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Before external power can be connected to the aircraft buses, what checks it?",
+    "tags": [
+      "external power",
+      "bpcu",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The light means the receptacle has power and the BPCU finds its quality acceptable — external power is available for selection.",
+      "whyOthersAreWrong": {
+        "B": "The light requires the cable connected and the output within limits; a running cart alone does not light it.",
+        "C": "It indicates the state of the external supply, not an APU takeover.",
+        "D": "Charger state is not what this light reports; it reports external power availability and quality."
+      }
+    },
+    "id": "FAM-B737-M02-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "External power is connected and of acceptable quality, ready to be selected onto the buses"
+      },
+      {
+        "id": "B",
+        "text": "The ground power unit is running nearby but its cable is not yet plugged into the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "The APU generator has taken over from external power and the cable can now be removed"
+      },
+      {
+        "id": "D",
+        "text": "The battery charger has finished charging and external power is no longer required"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.4 - ground power available indication",
+        "note": "",
+        "topic": "2.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does an illuminated GRD POWER AVAILABLE light tell the crew?",
+    "tags": [
+      "external power",
+      "indication",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ground service bus powers the users needed for servicing and cabin work — lighting and utility outlets among them — from external power or the APU, without powering the aircraft in its normal flight configuration.",
+      "whyOthersAreWrong": {
+        "A": "In-flight backup of essential buses is the standby system's job, not the ground service bus's.",
+        "C": "Engine starting on this aircraft is pneumatic; the ground service bus plays no part in it.",
+        "D": "Tying the transfer buses together is the bus tie breakers' function."
+      }
+    },
+    "id": "FAM-B737-M02-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "It backs up the standby buses in flight if both transfer buses are lost together"
+      },
+      {
+        "id": "B",
+        "text": "It lets servicing and cabin utility users be powered on the ground without the full flight configuration"
+      },
+      {
+        "id": "C",
+        "text": "It supplies the engine starters with ground power during a battery-only engine start"
+      },
+      {
+        "id": "D",
+        "text": "It connects the two transfer buses together whenever external power is selected"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.4 - the ground service bus",
+        "note": "",
+        "topic": "2.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of the ground service bus arrangement?",
+    "tags": [
+      "ground service bus",
+      "servicing",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "In everyday operation the AC standby bus is simply part of the normal system: it is fed from AC transfer bus 1.",
+      "whyOthersAreWrong": {
+        "B": "No dedicated breaker ties it to the right IDG; its normal source is transfer bus 1.",
+        "C": "The inverter is the emergency source; in normal operation the bus is AC-fed.",
+        "D": "The standby buses work in flight as well; they are not a ground-only arrangement."
+      }
+    },
+    "id": "FAM-B737-M02-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "From AC transfer bus 1, like the rest of the normal AC system on that side"
+      },
+      {
+        "id": "B",
+        "text": "Directly from the right IDG, through a dedicated standby generator breaker"
+      },
+      {
+        "id": "C",
+        "text": "From the static inverter at all times, so it never depends on the generators"
+      },
+      {
+        "id": "D",
+        "text": "From the ground service bus, which is why it is only powered on the ground"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.5 - normal standby feed",
+        "note": "",
+        "topic": "2.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "In normal operation, from what is the AC standby bus fed?",
+    "tags": [
+      "standby power",
+      "ac standby bus",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Standby operation runs on stored energy: the static inverter turns battery DC into AC for the AC standby bus, while the battery feeds the DC standby bus directly.",
+      "whyOthersAreWrong": {
+        "A": "No automatic APU start feeds the standby bus; the battery and inverter are the emergency source.",
+        "B": "TR units convert AC to DC, the opposite direction; DC-to-AC conversion is the inverter's job.",
+        "C": "Keeping the essential AC bus alive without any generator is exactly what the standby system is for."
+      }
+    },
+    "id": "FAM-B737-M02-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU generator is started automatically and takes over the standby bus within seconds"
+      },
+      {
+        "id": "B",
+        "text": "The remaining TR unit converts DC bus power back into AC for the standby bus"
+      },
+      {
+        "id": "C",
+        "text": "The AC standby bus cannot be powered without a generator and stays off until landing"
+      },
+      {
+        "id": "D",
+        "text": "A static inverter converts battery DC into AC to power the AC standby bus"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.5 - the static inverter in standby operation",
+        "note": "",
+        "topic": "2.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "The normal AC supply is lost. How is the AC standby bus powered then?",
+    "tags": [
+      "static inverter",
+      "standby power",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A battery is a store, not a source: standby operation keeps only the essential loads connected precisely so the finite stored energy lasts as long as possible.",
+      "whyOthersAreWrong": {
+        "A": "The limit is energy, not inverter temperature cycling.",
+        "C": "The standby system is designed for in-flight emergency use; it does not trip off in flight.",
+        "D": "In standby operation there is no AC to run the charger; the battery is simply discharging into essential loads."
+      }
+    },
+    "id": "FAM-B737-M02-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "The static inverter overheats after a fixed time and must be rested between uses"
+      },
+      {
+        "id": "B",
+        "text": "The battery holds a finite store of energy, and only essential loads are kept so it lasts"
+      },
+      {
+        "id": "C",
+        "text": "The standby buses are rated for ground use only and trip off automatically in flight"
+      },
+      {
+        "id": "D",
+        "text": "The battery charger draws more than the battery gives, so the reserve drains by design"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.5 - standby endurance principle",
+        "note": "",
+        "topic": "2.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is standby (battery-only) operation inherently time-limited?",
+    "tags": [
+      "standby power",
+      "battery endurance",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "An IDG disconnect is a one-way action in flight: reconnection is a ground maintenance task performed at the engine, not a crew reset.",
+      "whyOthersAreWrong": {
+        "A": "There is no in-flight reconnection; the caution clearing does not restore the drive.",
+        "B": "Reconnection is a deliberate maintenance action, not an automatic result of an engine restart.",
+        "D": "The reset is at the IDG on the engine, under the approved data — not from any ground power panel."
+      }
+    },
+    "id": "FAM-B737-M02-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "The crew can reconnect it in flight once the caution light has gone out"
+      },
+      {
+        "id": "B",
+        "text": "It reconnects automatically when the engine is restarted after the next landing"
+      },
+      {
+        "id": "C",
+        "text": "It can only be reconnected on the ground, by maintenance action at the engine"
+      },
+      {
+        "id": "D",
+        "text": "It can be reconnected from the ground power panel during the transit walkaround"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.6 - IDG disconnect and reset",
+        "note": "",
+        "topic": "2.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "An IDG has been disconnected in flight because of a fault. What is the correct statement?",
+    "tags": [
+      "idg",
+      "disconnect",
+      "gen drive",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.6",
+    "tcTopicTitle": "Electrical Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.6",
+        "title": "Electrical Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Load shedding protects the surviving source: with generation capacity reduced, non-essential users — galley power is the classic example — are automatically removed.",
+      "whyOthersAreWrong": {
+        "B": "The standby buses are protected, never shed to feed comfort loads from the battery.",
+        "C": "Disconnecting the last healthy generator would make the situation worse, not protect it.",
+        "D": "TR units convert AC to DC in one direction only; they cannot back-feed AC to a dead side — shedding, not back-feeding, is the response."
+      }
+    },
+    "id": "FAM-B737-M02-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "It removes non-essential loads such as galley power so the remaining source is not overloaded"
+      },
+      {
+        "id": "B",
+        "text": "It shuts down the standby buses so the battery can take over the galley loads instead"
+      },
+      {
+        "id": "C",
+        "text": "It disconnects the healthy generator to protect it and runs everything from the battery"
+      },
+      {
+        "id": "D",
+        "text": "It back-feeds the failed side through the TR units so both sides keep full AC and DC power"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Electrical Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 2, Lesson 2.6 - load shedding",
+        "note": "",
+        "topic": "2.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "When the aircraft is down to a single generator source, what does automatic load shedding do?",
+    "tags": [
+      "load shedding",
+      "single generator",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "24",
+    "tcSectionTitle": "B737 Familiarization - Electrical Power",
+    "tcTopicCode": "2.6",
+    "tcTopicTitle": "Electrical Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "24",
+        "title": "B737 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.6",
+        "title": "Electrical Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

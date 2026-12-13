@@ -1,0 +1,1170 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "AFDS = FCCs + MCP + flight director + autopilot servos: the panel is how the crew asks, the computers are how the aircraft answers.",
+      "whyOthersAreWrong": {
+        "A": "The AFDS has its own flight control computers; the FMC is the navigation/performance system it cooperates with.",
+        "C": "The AFDS is a computing system: FCCs calculate the guidance the servos then fly.",
+        "D": "The autopilot flies the control surfaces through servos; thrust steering is not an AFDS mode."
+      }
+    },
+    "id": "FAM-B737-M15-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single computer in the FMC that also runs the navigation database and the cabin systems and the two systems were designed together from the start of the programme"
+      },
+      {
+        "id": "B",
+        "text": "Flight control computers that generate flight director guidance and drive the autopilot servos, commanded through the mode control panel (MCP) on the glareshield"
+      },
+      {
+        "id": "C",
+        "text": "Hydraulic valves on the control surfaces with no computing element at all, driven directly by cables from the MCP switches"
+      },
+      {
+        "id": "D",
+        "text": "The autothrottle computer alone, which steers the aircraft by differential thrust between the two engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.1 (AFDS components: FCC, MCP, modes)",
+        "note": "",
+        "topic": "15.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the 737NG's AFDS consist of, at familiarization depth?",
+    "tags": [
+      "variant-737ng",
+      "afds",
+      "autopilot"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "AFDS: Flight Director and Autopilot Modes",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.1",
+        "title": "AFDS: Flight Director and Autopilot Modes"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "CMD follows the selected guidance; CWS follows the pilot's hands, holding whatever attitude the wheel is released at. Both are real autopilot engagements.",
+      "whyOthersAreWrong": {
+        "A": "The split is about who defines the target — selected modes versus pilot-applied wheel force — not flight phase.",
+        "B": "Autoland is a dual-channel CMD operation; CWS is a basic attitude-hold engagement.",
+        "C": "CWS is an engaged autopilot mode — the servos are driving, following the wheel forces."
+      }
+    },
+    "id": "FAM-B737-M15-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "CMD is for climb and CWS is for descent; the two are selected by altitude for the whole flight, from the departure airfield to the destination, in all weathers"
+      },
+      {
+        "id": "B",
+        "text": "CWS is the dual-autopilot autoland mode and CMD is single-channel only and is the mode the autopilot uses for the cruise portion of every long sector"
+      },
+      {
+        "id": "C",
+        "text": "In CWS the autopilot is disconnected and only the flight director bars remain — the servos are off, the bars are centred, and only the autothrottle remains engaged for the approach"
+      },
+      {
+        "id": "D",
+        "text": "In CMD the autopilot flies the modes selected on the MCP/FMS; in CWS (control wheel steering) it holds the attitude the pilot sets by force on the control wheel"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.1 (CMD and CWS engagement)",
+        "note": "",
+        "topic": "15.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the difference between autopilot CMD and CWS on the 737NG?",
+    "tags": [
+      "variant-737ng",
+      "afds",
+      "cmd-cws"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "AFDS: Flight Director and Autopilot Modes",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.1",
+        "title": "AFDS: Flight Director and Autopilot Modes"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Flight director and autopilot share the same mode logic: one shows the commands, the other flies them. A pilot hand-flying on the bars is following the AFDS brain manually.",
+      "whyOthersAreWrong": {
+        "B": "The flight director computes and displays; it moves no surface by itself.",
+        "C": "The flight director is a live guidance display, not a recorder.",
+        "D": "The flight director guides pitch and roll; thrust guidance belongs to the autothrottle modes."
+      }
+    },
+    "id": "FAM-B737-M15-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guidance bars on the attitude display showing the pilot which way to fly to satisfy the selected modes — the same commands the autopilot would follow if it were engaged"
+      },
+      {
+        "id": "B",
+        "text": "A second, independent autopilot that flies the aircraft through the trim system only, used whenever the main autopilot is not engaged"
+      },
+      {
+        "id": "C",
+        "text": "A recording of the last autopilot engagement for maintenance review that is consulted only during scheduled maintenance in the hangar environment"
+      },
+      {
+        "id": "D",
+        "text": "Direct control of the autothrottle, replacing the MCP speed selection whenever the bars are shown on the display"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Chapter: Automatic Flight Control — flight directors",
+        "note": "",
+        "topic": "15.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the flight director provide when the autopilot is not engaged?",
+    "tags": [
+      "variant-737ng",
+      "afds",
+      "flight-director"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.1",
+    "tcTopicTitle": "AFDS: Flight Director and Autopilot Modes",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.1",
+        "title": "AFDS: Flight Director and Autopilot Modes"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "One autothrottle system, both levers, FMC-computed limits: thrust management is automated, but the engines' own control systems still run the engines.",
+      "whyOthersAreWrong": {
+        "A": "The A/T drives the levers as a pair for thrust/speed; it is not a steering device.",
+        "B": "The autothrottle works through the flight — take-off, climb, cruise and approach modes included.",
+        "D": "Fuel metering stays with the engine controls (Module 08); the A/T commands thrust via the levers."
+      }
+    },
+    "id": "FAM-B737-M15-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It moves each thrust lever independently to steer the aircraft in flight"
+      },
+      {
+        "id": "B",
+        "text": "It only works on the ground, for the take-off roll, and disconnects at lift-off"
+      },
+      {
+        "id": "C",
+        "text": "It moves both thrust levers together through a servo system to hold the selected thrust or speed, under the thrust limits computed by the FMC"
+      },
+      {
+        "id": "D",
+        "text": "It replaces the engine EECs and meters fuel directly to the nozzles in the same way that the flight director bars command the autopilot when it is engaged"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.2 (autothrottle function and engagement)",
+        "note": "",
+        "topic": "15.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the 737NG autothrottle do?",
+    "tags": [
+      "variant-737ng",
+      "autothrottle"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Autothrottle Logic",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.2",
+        "title": "Autothrottle Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "THR HLD is a deliberate safety design: during the high-speed take-off roll, a pilot grabbing a lever must win instantly, so the servo lets go.",
+      "whyOthersAreWrong": {
+        "A": "THR HLD is a designed take-off phase mode, not a failure state.",
+        "C": "The mode concerns lever servo behaviour, not fuel metering, which stays with the EECs.",
+        "D": "Autobrake arming is separate; the FMA change shown is an autothrottle mode change."
+      }
+    },
+    "id": "FAM-B737-M15-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "It means the autothrottle has failed and must be recycled before climb, because a healthy servo stays powered through the whole roll"
+      },
+      {
+        "id": "B",
+        "text": "In THR HLD the servo is de-energised and the levers are held by friction — the crew can retard a lever by hand in an emergency without fighting the autothrottle"
+      },
+      {
+        "id": "C",
+        "text": "It means the FMC has taken over manual control of the fuel metering units during the take-off roll, which is the only phase in which the servo is powered at all"
+      },
+      {
+        "id": "D",
+        "text": "It arms the autobrake RTO function, which is why the annunciation changes at that point in the take-off roll"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.2 (A/T modes: N1, SPEED, THR HLD, ARM)",
+        "note": "",
+        "topic": "15.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "On take-off, the autothrottle mode changes from holding the set N1 to THR HLD as the aircraft accelerates. Why does that matter to the crew?",
+    "tags": [
+      "variant-737ng",
+      "autothrottle",
+      "modes"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Autothrottle Logic",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.2",
+        "title": "Autothrottle Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Every automatic system on the flight deck has an instinctive human override at the point of contact — for the A/T, that is the switch under the thumb on the levers.",
+      "whyOthersAreWrong": {
+        "B": "Circuit breakers are a maintenance action; the crew has dedicated disconnect switches on the levers and the MCP.",
+        "C": "Fighting the servo is never the procedure — the disconnect switches release it instantly.",
+        "D": "It can be disconnected at any time — by the lever switches or at the MCP — because arming only makes the system ready to engage; it never latches it beyond the crew's instant override."
+      }
+    },
+    "id": "FAM-B737-M15-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the disconnect switches on the thrust levers themselves, under the thumbs — or by switching the A/T off at the MCP; the lever switches exist for the instinctive case"
+      },
+      {
+        "id": "B",
+        "text": "Only by pulling the autothrottle circuit breaker in the electronics bay on the aft flight-deck circuit breaker panel, by either pilot, at any stage of the flight"
+      },
+      {
+        "id": "C",
+        "text": "By pulling both thrust levers to idle against the servo force with both hands while the other pilot holds the control column against the servo runaway"
+      },
+      {
+        "id": "D",
+        "text": "The autothrottle cannot be disconnected in flight once armed at any point in the flight, including during the take-off roll and the final approach"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Chapter: Automatic Flight Control — autothrottle systems and disconnects",
+        "note": "",
+        "topic": "15.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How can the crew disconnect the autothrottle instantly?",
+    "tags": [
+      "variant-737ng",
+      "autothrottle",
+      "disconnect"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.2",
+    "tcTopicTitle": "Autothrottle Logic",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.2",
+        "title": "Autothrottle Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "FMC + CDU is the FMS: the computers plan and compute, the CDUs are the conversation — route, performance data, progress and predictions all pass through them.",
+      "whyOthersAreWrong": {
+        "A": "Radio tuning is one small FMC service; the FMS is a flight-planning and guidance computer system.",
+        "B": "The radar (Module 05) feeds weather pictures; it is not the flight management computer.",
+        "C": "The FMS is wired into the guidance chain — LNAV/VNAV feed the AFDS directly."
+      }
+    },
+    "id": "FAM-B737-M15-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single navigation radio that tunes all the ground stations automatically and feeds the route directly to the autopilot"
+      },
+      {
+        "id": "B",
+        "text": "The weather radar processor and its display, which the crew plans the route around and which computes the guidance the autopilot follows along it"
+      },
+      {
+        "id": "C",
+        "text": "Paper charts digitised into the EFB, with no connection to the autopilot and no guidance function of their own"
+      },
+      {
+        "id": "D",
+        "text": "Flight management computers holding the navigation and performance functions, with control display units (CDUs) in the pedestal for crew entries"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.3 (FMS architecture: FMCs and CDUs)",
+        "note": "",
+        "topic": "15.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What are the main parts of the 737NG flight management system as the crew and the mechanic meet them?",
+    "tags": [
+      "variant-737ng",
+      "fms",
+      "cdu"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.3",
+    "tcTopicTitle": "The FMS and CDU at Familiarization Depth",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.3",
+        "title": "The FMS and CDU at Familiarization Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The FMS route is a three-dimensional contract: LNAV flies its line on the map, VNAV flies its profile in altitude and speed, and the AFDS executes both.",
+      "whyOthersAreWrong": {
+        "A": "Both are en-route guidance functions: lateral path and vertical path of the programmed route.",
+        "B": "LNAV/VNAV are guidance modes feeding the autopilot (and VNAV works with the autothrottle), not surface or thrust assignments.",
+        "D": "They are distinct, complementary modes — one horizontal, one vertical — and are often engaged together."
+      }
+    },
+    "id": "FAM-B737-M15-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "LNAV is the landing system and VNAV is the take-off system in the cruise, selected automatically by the FMC when the aircraft reaches its planned level"
+      },
+      {
+        "id": "B",
+        "text": "LNAV controls thrust and VNAV controls the rudder through small rudder inputs generated by the yaw damper actuator in the tail cone"
+      },
+      {
+        "id": "C",
+        "text": "LNAV steers the aircraft along the FMS lateral route; VNAV manages the vertical profile — climbs, cruise level and descent path with their speed and altitude constraints"
+      },
+      {
+        "id": "D",
+        "text": "They are two names for the same mode, selected by different airlines depending on the preference selected in the airline's configuration pin programming"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Boeing AERO magazine (public)",
+        "locator": "Boeing AERO, flight management system overviews (LNAV/VNAV guidance)",
+        "note": "",
+        "topic": "15.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What do LNAV and VNAV each give the AFDS?",
+    "tags": [
+      "variant-737ng",
+      "fms",
+      "lateral-navigation"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.3",
+    "tcTopicTitle": "The FMS and CDU at Familiarization Depth",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.3",
+        "title": "The FMS and CDU at Familiarization Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Airspace changes on a fixed worldwide rhythm; the FMS must change with it. Database loading and currency checks are genuine line-maintenance tasks.",
+      "whyOthersAreWrong": {
+        "B": "The cycle is an aeronautical data cycle (AIRAC), not a billing device — content currency is the point.",
+        "C": "Currency is checked by crews before flight; an out-of-date database is a real dispatch consideration.",
+        "D": "Navigation data — airways, procedures, navaids — is exactly what the AIRAC cycle refreshes."
+      }
+    },
+    "id": "FAM-B737-M15-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is published on the standard 28-day AIRAC cycle: an expired database means the routes, procedures and waypoints no longer match the current published airspace data"
+      },
+      {
+        "id": "B",
+        "text": "The database is a commercial licence that expires every 28 days regardless of content, so an expired one may still be flown with until the renewal is paid"
+      },
+      {
+        "id": "C",
+        "text": "Databases never expire; the date shown is only the day the file was created, kept for the loader's records at the station"
+      },
+      {
+        "id": "D",
+        "text": "Expiry only matters for the performance data, never for navigation, because waypoints and procedures change too slowly to matter"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.3 (navigation database cycle)",
+        "note": "",
+        "topic": "15.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why does the FMS navigation database have an expiry date that line maintenance must respect?",
+    "tags": [
+      "variant-737ng",
+      "fms",
+      "database"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.3",
+    "tcTopicTitle": "The FMS and CDU at Familiarization Depth",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.3",
+        "title": "The FMS and CDU at Familiarization Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Left = thrust, centre = roll, right = pitch. Reading the FMA is reading the autoflight system's mind — the first skill of mode awareness.",
+      "whyOthersAreWrong": {
+        "A": "The FMA shows the active modes themselves, in three columns, on the PFD — not just engagement.",
+        "C": "The FMA is about guidance modes, not per-engine state: its three columns report what the autothrottle and the AFDS roll and pitch channels are doing, and neither engine has a column of its own.",
+        "D": "The FMA shows what the system is actually doing, which can differ from the switch positions when modes are armed or capturing."
+      }
+    },
+    "id": "FAM-B737-M15-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two columns showing only autopilot and autothrottle engagement, with modes listed in the CDU"
+      },
+      {
+        "id": "B",
+        "text": "Three columns: autothrottle mode on the left, roll mode in the centre and pitch mode on the right — the whole autoflight state in one glance"
+      },
+      {
+        "id": "C",
+        "text": "One column per engine, showing the thrust mode for each side and the lever position each servo is holding"
+      },
+      {
+        "id": "D",
+        "text": "It duplicates the MCP switch positions so the crew can check the panel entries against what was selected before departure and at every mode change in flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.4 (FMA layout: three columns)",
+        "note": "",
+        "topic": "15.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is the flight mode annunciator (FMA) at the top of the PFD organised?",
+    "tags": [
+      "variant-737ng",
+      "fma"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.4",
+    "tcTopicTitle": "Flight Mode Annunciation: Reading the FMA",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.4",
+        "title": "Flight Mode Annunciation: Reading the FMA"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Mode awareness failures start with misreading this panel: white = armed and waiting for its capture condition, green = flying the aircraft now.",
+      "whyOthersAreWrong": {
+        "A": "Armed modes sit steady in white; continuous flashing would be an alert, not a status.",
+        "B": "The armed/active distinction is the core of FMA reading — a white mode is a promise, a green mode is a fact.",
+        "C": "The convention is the reverse: green is the active, engaged state on the FMA."
+      }
+    },
+    "id": "FAM-B737-M15-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Armed modes flash continuously until they become active for the duration of the approach, once the localizer frequency is tuned on the navigation panel"
+      },
+      {
+        "id": "B",
+        "text": "There is no distinction: a mode is either shown on the FMA or not shown at all, and arming is recorded only on the MCP itself"
+      },
+      {
+        "id": "C",
+        "text": "Active modes are white and armed modes are green, matching the MCP lights — the servos are inhibited by the same logic that prevents gear retraction on the ground"
+      },
+      {
+        "id": "D",
+        "text": "Armed modes are shown in white (smaller, below), active modes in green — and a mode change is highlighted briefly so the crew notices the transition"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Chapter: Automatic Flight Control — mode annunciation",
+        "note": "",
+        "topic": "15.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the FMA, how are armed modes distinguished from active modes?",
+    "tags": [
+      "variant-737ng",
+      "fma",
+      "armed-active"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.4",
+    "tcTopicTitle": "Flight Mode Annunciation: Reading the FMA",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.4",
+        "title": "Flight Mode Annunciation: Reading the FMA"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Armed-to-active transitions are the FMA's story: white VOR/LOC was the promise, green LOC is the capture — exactly the change the highlight draws the eye to.",
+      "whyOthersAreWrong": {
+        "A": "A green LOC is an active autopilot mode — capture, not disconnection.",
+        "B": "Reversion would show HDG SEL active again; the annunciation described is a successful capture.",
+        "D": "Localizer capture is radio guidance taking the lateral role by design on an ILS — the FMS route is not 'deleted' by it."
+      }
+    },
+    "id": "FAM-B737-M15-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "The autopilot has disconnected and the crew is hand-flying the beam and turns the MCP heading bug to follow the beam automatically during the capture manoeuvre"
+      },
+      {
+        "id": "B",
+        "text": "The localizer has failed and the system has reverted to heading mode, which the crew must now fly manually to the beam"
+      },
+      {
+        "id": "C",
+        "text": "The autopilot has captured the localizer: the armed approach mode has become active and the aircraft is now tracking the localizer beam laterally"
+      },
+      {
+        "id": "D",
+        "text": "The FMC route has been deleted and the radios have taken over the route, flying the aircraft on raw data alone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.4 (reading an approach FMA)",
+        "note": "",
+        "topic": "15.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "On an ILS approach the FMA shows the roll mode changing from HDG SEL to LOC in green, with VOR/LOC no longer white. What has happened?",
+    "tags": [
+      "variant-737ng",
+      "fma",
+      "scenario"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.4",
+    "tcTopicTitle": "Flight Mode Annunciation: Reading the FMA",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.4",
+        "title": "Flight Mode Annunciation: Reading the FMA"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Autoflight ground checks are powered machinery checks, with the same area discipline as the spoiler checks of Module 14: briefed, announced, and with nobody in the travel of anything that can move.",
+      "whyOthersAreWrong": {
+        "B": "Servos demonstrably move on the ground — that is how the checks work; the inhibition idea is false and dangerous.",
+        "C": "Gear pins lock the gear, not the flight controls — surfaces move under autopilot command on the ground.",
+        "D": "The hazard is mechanical energy in surfaces and levers, not panel lighting."
+      }
+    },
+    "id": "FAM-B737-M15-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "An engaged autopilot drives the control surfaces through their servos and the autothrottle can move the thrust levers — the aircraft cannot tell a ground test from a flight command"
+      },
+      {
+        "id": "B",
+        "text": "They are not live: the air/ground system inhibits all servo movement on the ground, so an engaged autopilot cannot move a surface while the aircraft is parked"
+      },
+      {
+        "id": "C",
+        "text": "Only the thrust levers move; the control surfaces are locked by the downlock pins installed on all three gears whenever the aircraft is parked"
+      },
+      {
+        "id": "D",
+        "text": "The risk is electrical only, from the MCP backlighting circuit overheating during a long ground test"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.5 (ground safety around autoflight tests)",
+        "note": "",
+        "topic": "15.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must the flight controls and thrust levers be treated as live during autoflight ground tests?",
+    "tags": [
+      "variant-737ng",
+      "servicing",
+      "safety"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.5",
+    "tcTopicTitle": "Autoflight Servicing Awareness",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.5",
+        "title": "Autoflight Servicing Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The AFDS is only as honest as its data. Fault isolation follows the signal chain: sensors, then computers, then servos — never the reverse order by default.",
+      "whyOthersAreWrong": {
+        "A": "Bad inputs make good computers fly badly — sensor-first thinking is the standard fault-isolation order.",
+        "B": "A shared sensor source explains both messages at once; relating them is the mechanic's job.",
+        "C": "A ground engagement proves the servos move, not that the in-flight guidance data is trustworthy."
+      }
+    },
+    "id": "FAM-B737-M15-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace both FCCs first; sensors never cause autopilot faults and the correct response is to replace the sensor units on both sides of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "The two messages cannot be related, so write them up as separate defects, and each one must be closed out separately with its own troubleshooting and sign-off"
+      },
+      {
+        "id": "C",
+        "text": "Clear both messages and release the aircraft if the autopilot engages on the ground if the autopilot channel in use during the test is the one that was reported faulty"
+      },
+      {
+        "id": "D",
+        "text": "Autoflight flies on sensor data — suspect the shared inputs (air data/inertial sources, Module 05) before condemning the flight control computers"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.5 (autoflight depends on air data and inertial sensors)",
+        "note": "",
+        "topic": "15.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "An AFDS fault is reported together with an air data disagree message. What is the correct maintenance thinking?",
+    "tags": [
+      "variant-737ng",
+      "servicing",
+      "sensors"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.5",
+    "tcTopicTitle": "Autoflight Servicing Awareness",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.5",
+        "title": "Autoflight Servicing Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Garbage in, guidance out: alignment state is the first thing to check when the navigation picture looks wrong on the ground.",
+      "whyOthersAreWrong": {
+        "A": "Alignment establishes the inertial reference itself; a poor alignment degrades everything built on it.",
+        "C": "Alignment is a ground process; the aircraft must be still and the position entered or confirmed.",
+        "D": "IRS data feeds navigation, displays and autoflight broadly — the radar is one user among many."
+      }
+    },
+    "id": "FAM-B737-M15-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alignment is a purely electrical warm-up with no effect on navigation accuracy, done only to power the IRS heaters before departure"
+      },
+      {
+        "id": "B",
+        "text": "The inertial systems must know where they are and which way is level before their data can feed the FMS position and the AFDS guidance — alignment is the foundation of the chain"
+      },
+      {
+        "id": "C",
+        "text": "The IRS aligns itself in flight, so the ground alignment state does not matter and a misaligned unit corrects itself after take-off"
+      },
+      {
+        "id": "D",
+        "text": "Only the weather radar depends on IRS data, so alignment is a radar task that the navigation and autoflight systems do not share, and it is scheduled with the radar's own ground checks"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.5 (IRS alignment awareness)",
+        "note": "",
+        "topic": "15.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why does the autoflight/navigation picture on the ground start with IRS alignment?",
+    "tags": [
+      "variant-737ng",
+      "servicing",
+      "alignment"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.5",
+    "tcTopicTitle": "Autoflight Servicing Awareness",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.5",
+        "title": "Autoflight Servicing Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "CDU in, FMC computes, AFDS flies, A/T manages thrust, FMA reports: the five-link chain this whole module built, and the correct first picture for any autoflight defect report.",
+      "whyOthersAreWrong": {
+        "A": "The MCP selects modes and targets; the FMC computes the route guidance the AFDS executes.",
+        "B": "Guidance moves control surfaces via servos; thrust is one managed element, not the steering method.",
+        "D": "The FMC works the whole flight — progress, predictions and guidance are continuous."
+      }
+    },
+    "id": "FAM-B737-M15-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crew enters the route → the MCP flies it directly, with the FMC only drawing the map display the crew follows by hand"
+      },
+      {
+        "id": "B",
+        "text": "The FMC flies the aircraft through the EECs by varying thrust alone with no further crew involvement from departure until the approach is armed at the destination"
+      },
+      {
+        "id": "C",
+        "text": "Crew builds the route on the CDU → FMC computes LNAV/VNAV guidance → AFDS flies it through the autopilot servos, the autothrottle managing thrust — and the FMA reports every mode"
+      },
+      {
+        "id": "D",
+        "text": "The autopilot memorizes the route and the FMC is switched off after departure, being needed again only for the arrival"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.6 (autoflight review: the guidance chain)",
+        "note": "",
+        "topic": "15.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which chain correctly describes how a programmed FMS route gets flown?",
+    "tags": [
+      "variant-737ng",
+      "review",
+      "integration"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.6",
+    "tcTopicTitle": "Autoflight Review",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.6",
+        "title": "Autoflight Review"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "VNAV is obedient, not psychic: it flies the CDU profile bounded by the MCP altitude. Most VNAV surprises are target-state surprises, and the FMA + window values are the evidence.",
+      "whyOthersAreWrong": {
+        "B": "Mode and target state explain most 'wrong altitude' reports; hardware is the last suspect, not the first.",
+        "C": "The autothrottle manages thrust/speed; level-off behaviour is a pitch-mode and target question.",
+        "D": "VNAV guidance does not depend on the bars being displayed; the report is about targets and modes."
+      }
+    },
+    "id": "FAM-B737-M15-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "What did the FMA show, and what was set in the MCP altitude window and the CDU constraints — VNAV flies the profile it was given, inside the MCP altitude limit"
+      },
+      {
+        "id": "B",
+        "text": "Which FCC was replaced last, since VNAV errors are always computer hardware faults before any other information is gathered about the event from the crew or the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Whether the autothrottle was in SPEED mode, since that sets the level-off altitude"
+      },
+      {
+        "id": "D",
+        "text": "Whether the flight director was switched off, since VNAV cannot work without it"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.6 (mode awareness scenario)",
+        "note": "",
+        "topic": "15.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "A crew reports: 'The aircraft levelled 1,000 ft below the cleared altitude in VNAV.' What is the most useful first question for the line mechanic's write-up?",
+    "tags": [
+      "variant-737ng",
+      "review",
+      "scenario"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.6",
+    "tcTopicTitle": "Autoflight Review",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.6",
+        "title": "Autoflight Review"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Lesson 15.6's closing discipline: VNAV is obedient, not psychic — it flies the programmed profile bounded by the MCP altitude window. Mode evidence first; boxes last.",
+      "whyOthersAreWrong": {
+        "A": "A database reload and an FMC change are hardware conclusions; nothing in the report points past the mode logic until the FMA sequence and the two target states have been read.",
+        "B": "Servo hunting would show in the aircraft's pitch behaviour, not in a clean early level-off; and replacing a servo before reading the mode evidence reverses the mode-first order of Lesson 15.6.",
+        "C": "VNAV levels where the profile and the MCP window tell it to — that is a report to be read against the evidence and logged, not waved away as unrecordable normality."
+      }
+    },
+    "id": "FAM-B737-M15-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "The FMC has miscomputed the profile, so the navigation database should be reloaded and the FMC replaced at the next base before the aircraft flies a VNAV climb again, with the mode evidence read only if the same report recurs"
+      },
+      {
+        "id": "B",
+        "text": "The autopilot servos are hunting in pitch, so the pitch servo should be replaced first and the mode evidence read only if the report repeats"
+      },
+      {
+        "id": "C",
+        "text": "VNAV is free to level the aircraft at any altitude it computes as efficient, so the report is normal operation and needs no entry in the technical log"
+      },
+      {
+        "id": "D",
+        "text": "Read the modes before suspecting hardware: VNAV flies the CDU profile inside the boundary of the MCP altitude window, so the FMA sequence and the two target states are the first evidence, and most such surprises resolve there"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Autoflight & Flight Management",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 15, Lesson 15.6 (guidance chain: CDU, FMC, AFDS; read the modes first)",
+        "note": "",
+        "topic": "15.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "The crew reports: 'VNAV levelled us early on the climb.' Everything else about the flight was normal. What is the course-correct first read of that report?",
+    "tags": [
+      "variant-737ng",
+      "review",
+      "scope"
+    ],
+    "tcSectionCode": "22",
+    "tcSectionTitle": "B737 Familiarization - Autoflight & Flight Management",
+    "tcTopicCode": "15.6",
+    "tcTopicTitle": "Autoflight Review",
+    "topicPath": [
+      {
+        "code": "15",
+        "title": "B737 Familiarization - Autoflight & Flight Management"
+      },
+      {
+        "code": "15.6",
+        "title": "Autoflight Review"
+      }
+    ],
+    "version": 1
+  }
+]

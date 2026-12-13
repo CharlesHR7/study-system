@@ -1,0 +1,1042 @@
+[
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The manifold is fed from three directions: engine bleed from either engine, APU bleed — the normal ground source — and a ground cart connected at the pneumatic ground connector.",
+      "whyOthersAreWrong": {
+        "A": "Hydraulics never feed the pneumatic manifold; the third source is engine bleed air.",
+        "B": "Oxygen is a separate crew/passenger system and never enters the bleed manifold.",
+        "D": "Ram air serves the air conditioning heat exchangers, not the pressurized bleed manifold."
+      }
+    },
+    "id": "FAM-B737-M10-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "The hydraulic reservoirs, the APU bleed system, or a ground pneumatic cart connected at the ground connector behind the wing on the right side"
+      },
+      {
+        "id": "B",
+        "text": "Either engine's bleed system, the oxygen system, or a ground pneumatic cart"
+      },
+      {
+        "id": "C",
+        "text": "Either engine's bleed system, the APU bleed system, or a ground pneumatic cart"
+      },
+      {
+        "id": "D",
+        "text": "The APU bleed system, a ground pneumatic cart, or the ram air inlet scoop"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Aircraft pneumatic systems: engine, APU and ground sources of bleed air",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which three sources can supply the 737NG pneumatic manifold?",
+    "tags": [
+      "bleed sources",
+      "manifold",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Bleed Sources: Engines, APU and Ground Cart",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.1",
+        "title": "Bleed Sources: Engines, APU and Ground Cart"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Engine bleed is tapped from the high pressure compressor at two stages: the lower stage supplies the system in normal running, and the higher stage supports it when engine speed — and lower-stage pressure — is low. Exact stage numbers and pressures are parked in the module's VALIDAR log.",
+      "whyOthersAreWrong": {
+        "B": "Fan air is too cool and too low in pressure for the bleed system; bleed comes from inside the compressor.",
+        "C": "Turbine gas is far too hot and is exhaust, not bleed; offtakes are on the compressor.",
+        "D": "The gearbox is driven mechanically; bleed air is tapped from the high pressure compressor stages."
+      }
+    },
+    "id": "FAM-B737-M10-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "From two stages of the high pressure compressor, a lower stage for normal use and a higher stage for support"
+      },
+      {
+        "id": "B",
+        "text": "From the fan duct, where large volumes of cool air are always available at any engine speed, including during starting and ground idle running"
+      },
+      {
+        "id": "C",
+        "text": "From the turbine section, where the air is at its hottest in the engine"
+      },
+      {
+        "id": "D",
+        "text": "From the accessory gearbox, driven by the pneumatic starter motor shaft"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine bleed offtakes: low and high stage compressor bleed ports",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "From which part of the engine is bleed air taken on the CFM56-7B installation?",
+    "tags": [
+      "engine bleed",
+      "compressor stages",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Bleed Sources: Engines, APU and Ground Cart",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.1",
+        "title": "Bleed Sources: Engines, APU and Ground Cart"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU is the aircraft's self-contained ground source: its bleed feeds a pack for cabin air and provides the air that spins a starter when an engine is started away from a ground cart.",
+      "whyOthersAreWrong": {
+        "A": "Those are minor users; APU bleed's main ground jobs are the packs and engine starting.",
+        "B": "Hydraulic pressure comes from engine-driven and electric pumps, not from APU bleed air.",
+        "C": "Wing anti-ice is an engine-bleed user of flight; APU bleed's normal ground jobs are the packs and engine starting."
+      }
+    },
+    "id": "FAM-B737-M10-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the potable water tank pressurisation and the lavatory vacuum system"
+      },
+      {
+        "id": "B",
+        "text": "The hydraulic systems, through air-driven pumps on each system reservoir"
+      },
+      {
+        "id": "C",
+        "text": "The wing anti-ice system, which is tested daily using APU bleed on ground"
+      },
+      {
+        "id": "D",
+        "text": "The air conditioning packs and, when needed, the pneumatic engine starters"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "APU bleed air: air conditioning and engine starting on the ground",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ground with no engines running, what does APU bleed air normally power?",
+    "tags": [
+      "APU bleed",
+      "bleed sources",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Bleed Sources: Engines, APU and Ground Cart",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.1",
+        "title": "Bleed Sources: Engines, APU and Ground Cart"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Raw compressor bleed varies widely with engine speed, so each engine's PRSOV — driven by its bleed air regulator — holds the delivered pressure at the regulated value and closes to shut the source off. The exact regulated pressure is parked in the VALIDAR log.",
+      "whyOthersAreWrong": {
+        "A": "Reservoir pressurisation is a small downstream user with its own regulation; the PRSOV works at the engine bleed source.",
+        "C": "Temperature control by fan-air mixing happens at the precooler, downstream of the PRSOV.",
+        "D": "Each engine has its own PRSOV; source selection between sides is a matter of valve positions and the isolation valve."
+      }
+    },
+    "id": "FAM-B737-M10-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It pressurises the hydraulic reservoirs with air taken from the manifold, and regulates that pressure for both hydraulic systems at the same time"
+      },
+      {
+        "id": "B",
+        "text": "It regulates the pressure of the engine bleed air delivered to the manifold and can shut that bleed off"
+      },
+      {
+        "id": "C",
+        "text": "It mixes fan air with bleed air to set the temperature of the air conditioning packs"
+      },
+      {
+        "id": "D",
+        "text": "It selects which engine's bleed reaches the manifold when both engines are running"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Bleed air regulation: pressure regulating and shutoff valves",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the job of the pressure regulating and shutoff valve (PRSOV) in each engine bleed system?",
+    "tags": [
+      "PRSOV",
+      "regulation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Bleed Architecture and Regulation",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.2",
+        "title": "Bleed Architecture and Regulation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Bleed pressure follows engine speed. At idle and low power the lower-stage port cannot hold the manifold up, so the high stage regulator and valve bring the higher-stage port in — and a check valve stops that air flowing back into the lower-stage port.",
+      "whyOthersAreWrong": {
+        "B": "Reverser actuators are hydraulic; the high-stage offtake exists to keep bleed pressure up at low engine speed.",
+        "C": "Both engines have both offtakes; the staging is about engine speed, not about which engine it is.",
+        "D": "The issue at low speed is pressure, not temperature; the higher stage delivers air at usable pressure."
+      }
+    },
+    "id": "FAM-B737-M10-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "At low engine speed the lower-stage pressure is too low, so the higher stage supports the supply"
+      },
+      {
+        "id": "B",
+        "text": "The higher stage supplies the reverser actuators, which need hotter air to work"
+      },
+      {
+        "id": "C",
+        "text": "The lower stage is only fitted on one engine, so the other engine uses its higher stage"
+      },
+      {
+        "id": "D",
+        "text": "At high altitude the lower stage air is too cold for the air conditioning packs"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine bleed staging: high stage valve and regulator supporting low-speed operation",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why does the engine bleed system need a higher-stage offtake at all?",
+    "tags": [
+      "high stage",
+      "engine bleed",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Bleed Architecture and Regulation",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.2",
+        "title": "Bleed Architecture and Regulation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Compressor bleed is far too hot for the ducting and users downstream. The precooler is an air-to-air heat exchanger in the fan stream, and its control valve meters the fan air to hold the bleed temperature at the controlled value.",
+      "whyOthersAreWrong": {
+        "A": "Bleed air arrives too hot, not too cold, and exhaust gas is never used as a heating medium here.",
+        "B": "The precooler is a heat exchanger, not a water separator; it only exchanges heat with fan air.",
+        "D": "The precooler cools air with air; oil cooling is a separate circuit inside the engine."
+      }
+    },
+    "id": "FAM-B737-M10-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "It warms cold bleed air with exhaust gas before the air reaches the packs, so that cabin heating is available sooner after a cold start"
+      },
+      {
+        "id": "B",
+        "text": "It removes moisture from the bleed air by spinning it in a centrifugal drum"
+      },
+      {
+        "id": "C",
+        "text": "It cools the hot bleed air with fan air, holding the air delivered toward the manifold at a controlled temperature"
+      },
+      {
+        "id": "D",
+        "text": "It cools the engine oil, using bleed air as the cooling medium in flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Bleed air precoolers: fan-air cooling of engine bleed air",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the bleed air precooler do, and how?",
+    "tags": [
+      "precooler",
+      "regulation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Bleed Architecture and Regulation",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.2",
+        "title": "Bleed Architecture and Regulation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The manifold is built as two sides joined by the isolation valve. Closed, each engine feeds its own side. Open, a single source — one engine, or the APU — can feed both sides, which is what makes a crossbleed engine start possible.",
+      "whyOthersAreWrong": {
+        "A": "APU separation is done by the APU bleed valve and check valves; the isolation valve works between the two manifold sides.",
+        "C": "Overpressure protection is a function of the regulation and trip system; the isolation valve only links or splits the manifold.",
+        "D": "The packs are fed from their own side of the manifold; the isolation valve is the bridge between the sides."
+      }
+    },
+    "id": "FAM-B737-M10-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "It isolates the APU from the manifold whenever an engine is running at power, so that APU air can never mix with engine bleed air in flight"
+      },
+      {
+        "id": "B",
+        "text": "It connects or separates the left and right sides of the manifold, so one source can feed both sides when it is open"
+      },
+      {
+        "id": "C",
+        "text": "It vents the whole manifold overboard whenever duct pressure rises too high"
+      },
+      {
+        "id": "D",
+        "text": "It separates the air conditioning packs so each pack has its own private duct"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Pneumatic manifold architecture: isolation valve between left and right sides",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the bleed air isolation valve do in the pneumatic manifold?",
+    "tags": [
+      "isolation valve",
+      "manifold",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Bleed Architecture and Regulation",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.2",
+        "title": "Bleed Architecture and Regulation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Bleed air's user list is short and specific: air conditioning packs, engine starters, wing anti-ice, and small pressurisation duties such as the hydraulic reservoirs and potable water. Flight controls, gear and brakes belong to the hydraulic system.",
+      "whyOthersAreWrong": {
+        "A": "Flight controls are hydraulically powered; bleed air never drives their actuators.",
+        "B": "Gear actuation is hydraulic, with a manual free-fall backup; it is not pneumatic.",
+        "C": "Brakes are hydraulic, including the autobrake function; air plays no part in braking."
+      }
+    },
+    "id": "FAM-B737-M10-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The flight control actuators, which are driven by bleed air pressure"
+      },
+      {
+        "id": "B",
+        "text": "The landing gear, which is extended and retracted by pneumatic rams"
+      },
+      {
+        "id": "C",
+        "text": "The autobrake system, which applies the brakes with regulated air"
+      },
+      {
+        "id": "D",
+        "text": "Wing anti-ice, which heats the leading edges of the inner wing in flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Pneumatic system users: air conditioning, starting, anti-icing and pressurisation duties",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which of these is a pneumatic (bleed air) user on the 737NG?",
+    "tags": [
+      "pneumatic users",
+      "wing anti-ice",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Pneumatic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.3",
+        "title": "Pneumatic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Crossbleed starting is the isolation valve's headline job: bleed from the running engine crosses the open isolation valve and drives the starter on the other engine. It is also why engine speed on the source engine is raised for the start.",
+      "whyOthersAreWrong": {
+        "A": "Packs consume bleed air; for starting they are normally off so the starter gets the air it needs.",
+        "C": "A crossbleed start uses the running engine as the source; adding APU bleed is the dual-bleed condition, not the crossbleed one.",
+        "D": "With the isolation valve closed there is no path between the sides; a crossbleed start needs it open."
+      }
+    },
+    "id": "FAM-B737-M10-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both packs running at full flow so the manifold pressure stays at its peak value throughout the whole starting sequence for both engines"
+      },
+      {
+        "id": "B",
+        "text": "A crossbleed path: the running engine's bleed, an open isolation valve, and air at the starter of the engine being started"
+      },
+      {
+        "id": "C",
+        "text": "The APU bleed valve open as well, so that three sources feed the starter"
+      },
+      {
+        "id": "D",
+        "text": "The isolation valve closed, so the starting engine keeps its own side isolated"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Crossbleed engine starting: manifold path through the isolation valve",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "An engine is to be started using bleed air from the opposite engine. What must the pneumatic system provide?",
+    "tags": [
+      "crossbleed start",
+      "pneumatic users",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Pneumatic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.3",
+        "title": "Pneumatic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Not every user is large. The hydraulic reservoirs are kept under air pressure so the pumps are fed positively, and the potable water tank is pressurized so water flows to the galleys and lavatories — both are quiet, continuous bleed duties.",
+      "whyOthersAreWrong": {
+        "A": "Oxygen systems are self-contained and chemically or bottle supplied; they draw no bleed air.",
+        "B": "Avionics cooling is electric fan work; it does not consume manifold air.",
+        "C": "Window and probe heat are electric; the continuous small pneumatic users are the two pressurisation duties."
+      }
+    },
+    "id": "FAM-B737-M10-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The passenger oxygen generators and the crew oxygen bottles in the cockpit"
+      },
+      {
+        "id": "B",
+        "text": "The flight recorder cooling fans and the display unit cooling fans"
+      },
+      {
+        "id": "C",
+        "text": "The window heat controllers and the probe heat elements on the nose"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulic reservoir pressurisation and potable water tank pressurisation"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Pneumatic system users: reservoir and water tank pressurisation",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which small users draw pneumatic air more or less continuously in flight?",
+    "tags": [
+      "pneumatic users",
+      "pressurisation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Pneumatic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.3",
+        "title": "Pneumatic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The bleed system protects itself: sensors watch bleed temperature and pressure, and if either exceeds its trip limit the PRSOV is closed and the BLEED TRIP OFF light tells the crew that source is gone. A trip reset is only attempted once the cause has had a chance to clear.",
+      "whyOthersAreWrong": {
+        "B": "The trip closes the source; feeding the side from elsewhere is a crew configuration decision, not an automatic consequence.",
+        "C": "The APU does not auto-start for a bleed trip; the trip simply removes one engine bleed source.",
+        "D": "Only the tripped side loses its source; the other side keeps its pressure and its pack supply."
+      }
+    },
+    "id": "FAM-B737-M10-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bleed trip sensors detect an overtemperature or overpressure and the PRSOV closes, taking that engine's bleed off line"
+      },
+      {
+        "id": "B",
+        "text": "The isolation valve opens automatically and the tripped side is fed from the other engine for the rest of the flight without any crew action"
+      },
+      {
+        "id": "C",
+        "text": "The APU starts automatically to replace the lost bleed source at any altitude"
+      },
+      {
+        "id": "D",
+        "text": "The affected pack shuts down and both duct pressure gauges fall to zero at once"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Bleed trip protection: overtemperature and overpressure sensors closing the PRSOV",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What happens when a BLEED TRIP OFF condition occurs on one engine?",
+    "tags": [
+      "bleed trip",
+      "abnormal",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.4",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Dual bleed means APU air is in the manifold at the same time as an engine bleed path is open — the normal engine-start configuration, but one that carries a thrust restriction while it lasts, because APU air must not be pushed back toward the APU. The light keeps that configuration in front of the crew.",
+      "whyOthersAreWrong": {
+        "A": "Two engines feeding the manifold together is normal; the light is about APU bleed combined with engine bleed.",
+        "B": "A pressure split is read on the duct pressure gauges; the DUAL BLEED light is about source configuration.",
+        "D": "The light monitors the APU bleed configuration against engine bleed valve position, not the ground connector."
+      }
+    },
+    "id": "FAM-B737-M10-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both engines are supplying the manifold at the same time in normal flight, which is shown so the crew can balance the two duct pressures"
+      },
+      {
+        "id": "B",
+        "text": "The two sides of the manifold are at different pressures with the valve shut"
+      },
+      {
+        "id": "C",
+        "text": "APU bleed is feeding the manifold while an engine bleed path is also open — a configuration with limits on engine thrust use"
+      },
+      {
+        "id": "D",
+        "text": "A ground cart is connected and its check valve has failed fully open"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Dual bleed configuration: APU bleed combined with engine bleed and its operating limits",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the DUAL BLEED light warning the crew about?",
+    "tags": [
+      "dual bleed",
+      "indications",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.4",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The dual duct pressure indication is the line mechanic's and crew's first pneumatic picture. One side at zero with the isolation valve closed localises the problem to that side's source — engine bleed off, tripped or failed — before any panel is opened.",
+      "whyOthersAreWrong": {
+        "A": "With both sources healthy the two sides read alike; a side at zero has lost its supply.",
+        "B": "The APU can feed either side through the manifold; a one-sided zero points at that side's own source.",
+        "C": "A pack fault does not empty the duct; loss of duct pressure means loss of the bleed source feeding it."
+      }
+    },
+    "id": "FAM-B737-M10-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing is wrong, because the right gauge always reads lower than the left"
+      },
+      {
+        "id": "B",
+        "text": "The APU has failed, because the APU feeds the right side of the manifold only"
+      },
+      {
+        "id": "C",
+        "text": "The right pack has failed, which always pulls its duct pressure down to zero"
+      },
+      {
+        "id": "D",
+        "text": "The right side has lost its bleed source; its own engine bleed is off, tripped or failed"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Pneumatic indications: dual duct pressure gauges and source-loss diagnosis",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "The duct pressure gauges show normal pressure on the left and near zero on the right, with the isolation valve closed. What does that picture most likely mean?",
+    "tags": [
+      "duct pressure",
+      "indications",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.4",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Bleed ducts carry air hot enough to burn and pressurized enough to injure, and a pinhole leak is invisible. Leaks are located from indications, overheat warnings and careful visual inspection — never by feel.",
+      "whyOthersAreWrong": {
+        "A": "Static is not the hazard; the escaping air itself — its heat and pressure — is what injures.",
+        "C": "Insulation damage is not the hazard the rule guards against, and a crushed section would not hide a leak from the overheat system; the rule protects the person from the air itself.",
+        "D": "A hand cannot meaningfully mask a duct overheat detection, and external touch does not drive the trip logic; the rule protects the person from the escaping air's heat and pressure."
+      }
+    },
+    "id": "FAM-B737-M10-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because touching a duct while the system is pressurized discharges static electricity into the bleed trip sensors and causes a false trip"
+      },
+      {
+        "id": "B",
+        "text": "Bleed air is hot and under pressure; a leak can burn and cut, and is found by indications, inspection and approved methods"
+      },
+      {
+        "id": "C",
+        "text": "Because the duct insulation is fragile and a hand's pressure can crush it, closing the leak path and hiding the leak"
+      },
+      {
+        "id": "D",
+        "text": "Because a hand on the duct masks the overheat warning's temperature rise and delays the bleed trip that protects the zone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Pneumatic system safety: hot, pressurized bleed ducts and leak-check discipline",
+        "note": "",
+        "topic": "10.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must a suspected bleed duct leak never be searched for by running a bare hand along the duct?",
+    "tags": [
+      "safety",
+      "bleed leak",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Pneumatic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.5",
+        "title": "Pneumatic Safety and Servicing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Ground air is a third source joining a live system. The safe routine is the ramp routine: talk to the flight deck first, connect at the pneumatic ground connector, and know which of the aircraft's own sources are open before cart air is applied.",
+      "whyOthersAreWrong": {
+        "A": "Pack state follows the ground crew's briefed procedure; the essentials are communication, connection and source configuration.",
+        "B": "The cart connects directly to the manifold at its own ground connector; the APU is not in its path.",
+        "D": "The isolation valve position is set as the task requires; it is not locked closed for ground air use."
+      }
+    },
+    "id": "FAM-B737-M10-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "That both packs are running at full flow, so the cart air has somewhere to go on board and cannot over-pressurise the manifold ducts"
+      },
+      {
+        "id": "B",
+        "text": "That the APU is running, because cart air can only enter via the APU duct"
+      },
+      {
+        "id": "C",
+        "text": "Communication with the flight deck, the correct connector, and that the aircraft's own bleed sources are configured as briefed"
+      },
+      {
+        "id": "D",
+        "text": "That the isolation valve is locked closed for the whole ground operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Ground pneumatic supply: connection, communication and source configuration",
+        "note": "",
+        "topic": "10.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Before connecting a ground pneumatic cart to the aircraft, what must be agreed and checked?",
+    "tags": [
+      "ground cart",
+      "servicing",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Pneumatic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.5",
+        "title": "Pneumatic Safety and Servicing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Hot air escaping where it should not be is detected as an overheat in that zone — on the 737 this family of warnings includes the wing-body overheat indication — and the response isolates the affected bleed so the leak is starved.",
+      "whyOthersAreWrong": {
+        "B": "Bleed ducts do not run through fuel tanks, and fuel smell points elsewhere; hot-air leaks announce themselves as overheat.",
+        "C": "Hydraulic temperature is its own circuit; a bleed leak's first sign is the zone overheat warning.",
+        "D": "A local leak trips or closes its own source; the other side of the manifold keeps its supply."
+      }
+    },
+    "id": "FAM-B737-M10-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "An overheat warning for that zone, with the affected bleed source tripping or being shut off"
+      },
+      {
+        "id": "B",
+        "text": "A smell of fuel in the cabin, because the bleed ducts run inside the fuel tanks and a leak sprays fuel into the air supply to the cabin"
+      },
+      {
+        "id": "C",
+        "text": "A rise in hydraulic fluid temperature in the system on the same side"
+      },
+      {
+        "id": "D",
+        "text": "Loss of both duct pressures together, because a leak empties the whole manifold"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Pneumatics",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Bleed leak and overheat detection: zone warnings and source isolation",
+        "note": "",
+        "topic": "10.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "A bleed overheat or leak in a duct bay typically shows itself first as what?",
+    "tags": [
+      "overheat",
+      "safety",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "36",
+    "tcSectionTitle": "B737 Familiarization - Pneumatics",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Pneumatic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "B737 Familiarization - Pneumatics"
+      },
+      {
+        "code": "10.5",
+        "title": "Pneumatic Safety and Servicing"
+      }
+    ],
+    "version": 1
+  }
+]

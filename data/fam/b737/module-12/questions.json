@@ -1,0 +1,1168 @@
+[
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NG has two independent main systems, A and B, plus a separate standby system, all working in the 3,000 psi class.",
+      "whyOthersAreWrong": {
+        "A": "There are three systems with their own supplies, not one system with three pumps.",
+        "B": "A standby system exists in its own right; the brake accumulator is an energy store, not a system.",
+        "D": "There are two main systems, not four; the third system is the standby."
+      }
+    },
+    "id": "FAM-B737-M12-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "One single system with three pumps sharing one reservoir, backed up by a hand pump"
+      },
+      {
+        "id": "B",
+        "text": "Two systems only, A and B, with the standby function provided by the brake accumulator"
+      },
+      {
+        "id": "C",
+        "text": "Three systems — main systems A and B plus a standby system — in the 3,000 psi class"
+      },
+      {
+        "id": "D",
+        "text": "Four independent systems, one driven from each engine gearbox and one from each wing"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Hydraulic power systems — system architecture and standby power",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The hydraulic power architecture of the 737NG is best described as:",
+    "tags": [
+      "architecture",
+      "systems a and b",
+      "standby",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Hydraulic Architecture: Systems A, B and Standby",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.1",
+        "title": "Hydraulic Architecture: Systems A, B and Standby"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The user split is a redundancy design: each main system powers its share of the flight controls and other users, so a single system failure degrades the aircraft instead of leaving controls unpowered.",
+      "whyOthersAreWrong": {
+        "A": "Both systems are working systems in normal operation; neither is a night-only shutdown system.",
+        "B": "Both main systems use the same specified fluid; fluid type is not the reason for the split.",
+        "C": "The pumps are sized for their full user loads; the split is about failure tolerance, not pump size."
+      }
+    },
+    "id": "FAM-B737-M12-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "So that system A can be emptied and shut down overnight while system B stays live"
+      },
+      {
+        "id": "B",
+        "text": "Because each system uses a different hydraulic fluid that must never be mixed up"
+      },
+      {
+        "id": "C",
+        "text": "Because each pump is too small to power more than one flight control at a time"
+      },
+      {
+        "id": "D",
+        "text": "So that losing one main system degrades, but does not remove, the powered flight controls"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.1 — Hydraulic Architecture: Systems A, B and Standby",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why are the main hydraulic users divided between system A and system B?",
+    "tags": [
+      "redundancy",
+      "users",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Hydraulic Architecture: Systems A, B and Standby",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.1",
+        "title": "Hydraulic Architecture: Systems A, B and Standby"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "There is no ram air turbine on the 737NG. The standby system is pressurized by its own electric motor-driven pump when it is called on.",
+      "whyOthersAreWrong": {
+        "B": "No RAT exists on the NG to deploy, from the fuselage or anywhere else.",
+        "C": "The APU drives no hydraulic pump; the standby system has its own AC electric motor-driven pump.",
+        "D": "The standby pump is an AC electric motor-driven pump, not a battery unit rationed by charge."
+      }
+    },
+    "id": "FAM-B737-M12-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 737NG has no ram air turbine; standby hydraulic power comes from an electric motor-driven pump"
+      },
+      {
+        "id": "B",
+        "text": "The 737NG's ram air turbine deploys automatically from the fuselage whenever both main systems lose pressure"
+      },
+      {
+        "id": "C",
+        "text": "Standby power comes from the APU generator through a dedicated hydraulic pump mounted on the APU gearbox"
+      },
+      {
+        "id": "D",
+        "text": "Standby power comes from a DC battery-driven pump sized for the standby users, which runs only while the battery charge lasts"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Hydraulic power systems — standby and emergency power sources",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about standby hydraulic power on the 737NG is correct?",
+    "tags": [
+      "standby",
+      "no rat",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Hydraulic Architecture: Systems A, B and Standby",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.1",
+        "title": "Hydraulic Architecture: Systems A, B and Standby"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Each engine carries the EDP of one main system — No. 1 engine for system A and No. 2 engine for system B — so each system has a mechanical primary pump whenever its engine runs.",
+      "whyOthersAreWrong": {
+        "A": "Each system has both an EDP and an EMDP; it is not electric-only.",
+        "C": "The EDPs are split one per engine, matching the system split; they do not share one gearbox.",
+        "D": "An EDP turns only with its own engine; the APU cannot drive it with the engines shut down."
+      }
+    },
+    "id": "FAM-B737-M12-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each main system has one electric pump only, driven from the AC transfer buses"
+      },
+      {
+        "id": "B",
+        "text": "Each engine drives the EDP of its own system: the No. 1 engine for system A, No. 2 for system B"
+      },
+      {
+        "id": "C",
+        "text": "Both engine-driven pumps are mounted on the No. 1 engine and share one accessory gearbox"
+      },
+      {
+        "id": "D",
+        "text": "The engine-driven pumps are driven by the APU whenever the engines are shut down fully"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.2 — Pumps: EDP, EMDP and the PTU",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "The engine-driven pumps (EDPs) of the 737NG are arranged so that:",
+    "tags": [
+      "edp",
+      "pumps",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Pumps: EDP, EMDP and the PTU",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.2",
+        "title": "Pumps: EDP, EMDP and the PTU"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Each main system pairs its EDP with an EMDP: the electric pump adds capacity on demand, lets the system be pressurized with the engine stopped, and keeps the system alive if the EDP fails.",
+      "whyOthersAreWrong": {
+        "A": "The EDP is the primary pump in flight; the EMDP is the supplement, not the other way round.",
+        "B": "Each EMDP feeds its own main system; the standby system has its own separate electric pump.",
+        "C": "The EMDP is a powered aircraft pump, not a hand servicing pump."
+      }
+    },
+    "id": "FAM-B737-M12-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the primary in-flight pump, and the engine-driven pump only operates during the engine start sequence"
+      },
+      {
+        "id": "B",
+        "text": "It pressurizes only the standby system and never feeds its own main system at any time in service"
+      },
+      {
+        "id": "C",
+        "text": "It is a small hand-operated pump used by the ground crew to top up the reservoirs during servicing"
+      },
+      {
+        "id": "D",
+        "text": "It supplements the EDP, can pressurize its system on the ground, and takes over if EDP output is lost"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.2 — Pumps: EDP, EMDP and the PTU",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the role of the electric motor-driven pump (EMDP) in each main system?",
+    "tags": [
+      "emdp",
+      "pumps",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Pumps: EDP, EMDP and the PTU",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.2",
+        "title": "Pumps: EDP, EMDP and the PTU"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The PTU is a motor-pump pair across the two systems: system A pressure drives the motor side, whose pump side pressurizes system B fluid. Power crosses; the two fluids never mix.",
+      "whyOthersAreWrong": {
+        "A": "No fluid crosses between the systems in the PTU — that separation is the whole point of the design.",
+        "C": "The PTU is hydraulically driven by system A, not an electric pump fed from the standby reservoir.",
+        "D": "The PTU is a hydraulic device between systems A and B; it has nothing to do with fuel transfer."
+      }
+    },
+    "id": "FAM-B737-M12-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transferring hydraulic fluid from system A across to system B to replace the fluid lost through a leak in system B"
+      },
+      {
+        "id": "B",
+        "text": "Using system A pressure to drive a hydraulic motor-pump that pressurizes system B fluid, transferring power, not fluid"
+      },
+      {
+        "id": "C",
+        "text": "Using an electrically driven pump in the wing root that pressurizes both main systems from the standby reservoir supply"
+      },
+      {
+        "id": "D",
+        "text": "Transferring fuel between the main and centre tanks through the crossfeed manifold to balance the aircraft laterally"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.2 — Pumps: EDP, EMDP and the PTU",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "The power transfer unit (PTU) of the 737NG works by:",
+    "tags": [
+      "ptu",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Pumps: EDP, EMDP and the PTU",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.2",
+        "title": "Pumps: EDP, EMDP and the PTU"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Reservoir air pressure keeps a positive head of fluid at every pump inlet, so the pumps never starve, cavitate or draw in air and foam the fluid.",
+      "whyOthersAreWrong": {
+        "A": "Reservoir pressure is about pump feed, not fluid temperature control.",
+        "B": "Reservoir air comes from the pneumatic system, but it serves the pumps — it never feeds the cabin.",
+        "D": "Filters are passed by pump delivery pressure; reservoir pressure exists to feed the pumps reliably."
+      }
+    },
+    "id": "FAM-B737-M12-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "To keep the hydraulic fluid warm enough to flow during a cold-soak cruise"
+      },
+      {
+        "id": "B",
+        "text": "To pressurize the passenger cabin through a reducing valve if both packs trip"
+      },
+      {
+        "id": "C",
+        "text": "To give the pumps a positive fluid supply and prevent cavitation and foaming"
+      },
+      {
+        "id": "D",
+        "text": "To drive the hydraulic fluid through the system filters by pressure difference alone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.3 — Reservoirs, Accumulators and Fluid Safety",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why are the 737NG hydraulic reservoirs pressurized with air?",
+    "tags": [
+      "reservoir pressurization",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Reservoirs, Accumulators and Fluid Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.3",
+        "title": "Reservoirs, Accumulators and Fluid Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The accumulator is a stored-energy bottle charged with hydraulic pressure: it can apply the brakes — and hold the parking brake — even with no pump running.",
+      "whyOthersAreWrong": {
+        "B": "The accumulator stores pressure energy, not a refill supply for the reservoirs.",
+        "C": "Filtration is done by system filters; the accumulator does not meter return fluid.",
+        "D": "Towing steering is a steering-system function with its own arrangements, not an accumulator job."
+      }
+    },
+    "id": "FAM-B737-M12-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stored hydraulic pressure, so braking — including the parking brake — remains available if normal pressure is lost"
+      },
+      {
+        "id": "B",
+        "text": "Spare fluid that automatically refills either main reservoir whenever a quantity drops during flight at altitude"
+      },
+      {
+        "id": "C",
+        "text": "Filtration of the brake return fluid, metered back into system B at a controlled rate during heavy braking only"
+      },
+      {
+        "id": "D",
+        "text": "Pressure for the nose wheel steering actuator, so the aircraft can be towed without any hydraulic power at all"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.3 — Reservoirs, Accumulators and Fluid Safety",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the brake accumulator provide on the 737NG?",
+    "tags": [
+      "brake accumulator",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Reservoirs, Accumulators and Fluid Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.3",
+        "title": "Reservoirs, Accumulators and Fluid Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NG uses a fire-resistant phosphate-ester fluid: it is an irritant to skin and eyes and it attacks paint and some plastics and insulation, so PPE and care around finished surfaces are part of the job.",
+      "whyOthersAreWrong": {
+        "A": "The fluid is not a benign mineral oil; phosphate-ester fluid demands skin and eye protection.",
+        "C": "The fluid is a synthetic phosphate ester, not water with additives.",
+        "D": "Hydraulic fluid and fuel are entirely separate fluids; the purple dye belongs to the hydraulic fluid itself, not to fuel."
+      }
+    },
+    "id": "FAM-B737-M12-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "The hydraulic fluid is a mineral oil, harmless to skin, eyes, paintwork and most common workshop materials"
+      },
+      {
+        "id": "B",
+        "text": "The hydraulic fluid is a phosphate-ester type that irritates skin and eyes and can attack paint and some materials"
+      },
+      {
+        "id": "C",
+        "text": "The hydraulic fluid is plain water with anti-corrosion additives, chosen because it cannot burn in a hot bay"
+      },
+      {
+        "id": "D",
+        "text": "The hydraulic fluid is engine fuel dyed purple, shared with the fuel system through the heat exchanger loop"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Hydraulic power systems — hydraulic fluids and their handling",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about 737NG hydraulic fluid is correct?",
+    "tags": [
+      "hydraulic fluid",
+      "ppe",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Reservoirs, Accumulators and Fluid Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.3",
+        "title": "Reservoirs, Accumulators and Fluid Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The standby system covers a defined emergency set: the thrust reversers, the leading edge flaps and slats, and the standby rudder (with its yaw damper function) — enough to land safely, not the whole user list.",
+      "whyOthersAreWrong": {
+        "A": "Gear, normal brakes and steering are main-system users; the standby system does not power them.",
+        "B": "Trailing edge flaps have their own alternate electric drive, and autobrake is a system B function — not standby users.",
+        "D": "Standby capacity is deliberately limited to its emergency user set; it cannot run everything."
+      }
+    },
+    "id": "FAM-B737-M12-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The landing gear extension and retraction, the normal wheel brakes and the nose wheel steering"
+      },
+      {
+        "id": "B",
+        "text": "The trailing edge flaps, the autobrakes and both thrust reversers together at normal pressure"
+      },
+      {
+        "id": "C",
+        "text": "The thrust reversers, the leading edge flaps and slats, and a standby rudder function"
+      },
+      {
+        "id": "D",
+        "text": "Every hydraulic user on the aircraft, at somewhat reduced pressure and flow rates"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.4 — Hydraulic Users and Priorities",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "If the standby hydraulic system is operating, which users can it power?",
+    "tags": [
+      "standby users",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.4",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Losing system B loses its user group with it: the leading edge flaps and slats, the (normal) yaw damper and the No. 2 engine's thrust reverser, alongside its share of the primary flight controls.",
+      "whyOthersAreWrong": {
+        "A": "Both systems power the flight controls through the shared control runs; there is no captain/first-officer split.",
+        "B": "System B is a full in-flight system that powers real flight users — it is not depressurized at take-off, and its loss in flight is exactly the case this question tests.",
+        "C": "Fuel pumps are electric, and cargo/water systems are not system B hydraulic users."
+      }
+    },
+    "id": "FAM-B737-M12-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the captain's flight controls, while system A powers only the first officer's controls"
+      },
+      {
+        "id": "B",
+        "text": "A ground-only set of users, because system B is depressurized automatically at take-off"
+      },
+      {
+        "id": "C",
+        "text": "The fuel boost pumps, the cargo door actuators and the potable water pressurization unit"
+      },
+      {
+        "id": "D",
+        "text": "The leading edge flaps and slats, the yaw damper and one of the two thrust reversers"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.4 — Hydraulic Users and Priorities",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "System B pressure is lost in flight. Which group of users is lost with it, on the evidence of Lesson 12.4?",
+    "tags": [
+      "system b users",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.4",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Trailing edge flaps are normally driven hydraulically (system B); if that drive is unavailable, an electric alternate system can extend them.",
+      "whyOthersAreWrong": {
+        "B": "The flap lever commands the system, but cables do not drive the flaps; the drive is hydraulic.",
+        "C": "The arrangement is the reverse: hydraulic is normal, electric is the alternate.",
+        "D": "Normal flap drive belongs to system B, not to the standby system."
+      }
+    },
+    "id": "FAM-B737-M12-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normally by a hydraulic drive, with an electric alternate extension system as the back-up"
+      },
+      {
+        "id": "B",
+        "text": "Normally by cables from the flap lever, with hydraulics used only for load relief in flight"
+      },
+      {
+        "id": "C",
+        "text": "Normally by two electric motors, with a hydraulic motor used only for alternate extension"
+      },
+      {
+        "id": "D",
+        "text": "Normally by the standby hydraulic system, keeping system B in reserve for the brakes only"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.4 — Hydraulic Users and Priorities",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the trailing edge flaps of the 737NG normally driven, and what is the back-up?",
+    "tags": [
+      "trailing edge flaps",
+      "alternate extension",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.4",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Hydraulic fluid is not consumed in service: a quantity that falls sector by sector means fluid is leaving the system somewhere, and the leak must be found before it empties the system in flight.",
+      "whyOthersAreWrong": {
+        "B": "The quantity indication is a genuine system measurement, and a trend is exactly what it is there to reveal.",
+        "C": "Warm fluid expands rather than contracts, and normal temperature effects do not produce a steady sector-by-sector loss.",
+        "D": "No automatic refill from the standby system exists; lost fluid is lost until the leak is fixed and the system is serviced."
+      }
+    },
+    "id": "FAM-B737-M12-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "A leak exists somewhere in system A until proven otherwise; a falling quantity is never just ignored"
+      },
+      {
+        "id": "B",
+        "text": "Quantity indications are unreliable in flight, so a falling quantity can always wait until the next heavy check"
+      },
+      {
+        "id": "C",
+        "text": "A falling quantity is normal in flight because the fluid contracts as it warms up during departure and climb"
+      },
+      {
+        "id": "D",
+        "text": "The standby system will automatically refill the main reservoir from its own supply during the next flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.5 — Indications and Abnormal Logic",
+        "note": "",
+        "topic": "12.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a transit, system A quantity is steadily lower than at the previous stop, with no leak visible yet. The correct reading is:",
+    "tags": [
+      "leak",
+      "quantity indication",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Each pump has low-pressure warning, and the EMDPs — which can overheat if run without cooling flow — carry overheat warning, so the crew can switch a sick pump off before it fails completely.",
+      "whyOthersAreWrong": {
+        "A": "The low-pressure lights are real warnings of lost pump output, not test-only features.",
+        "B": "Overheat warns of pump overheating, typically from running unloaded or without cooling — not proof of an empty reservoir or a seized pump.",
+        "C": "Pump warnings are flight-deck indications, presented to the crew in flight as well as on the ground."
+      }
+    },
+    "id": "FAM-B737-M12-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low-pressure warning lights are provided only as a lamp test feature and never indicate an actual pump delivery problem"
+      },
+      {
+        "id": "B",
+        "text": "An overheat light that means the reservoir is empty and the pump has already run completely dry and seized up solid"
+      },
+      {
+        "id": "C",
+        "text": "Pump indications that appear only on the ground, on the hydraulic servicing panel located in the main wheel well bay"
+      },
+      {
+        "id": "D",
+        "text": "A low-pressure light for each pump, and overheat warning associated with the electric motor-driven pumps"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.5 — Indications and Abnormal Logic",
+        "note": "",
+        "topic": "12.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What pump warnings does the flight crew get for the main hydraulic systems?",
+    "tags": [
+      "pump warnings",
+      "low pressure",
+      "overheat",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "With the standby system running, its low-pressure light reports exactly that: the standby pump's output pressure is low, so the standby users cannot be relied on.",
+      "whyOthersAreWrong": {
+        "A": "The light reports pressure, not a refill function — and no such automatic refill exists.",
+        "C": "The PTU is a main-system device between A and B; its operation is not what the standby light reports.",
+        "D": "There is no ram air turbine on the 737NG to extend, manually or otherwise."
+      }
+    },
+    "id": "FAM-B737-M12-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "The standby reservoir is being refilled automatically from system B during the flight"
+      },
+      {
+        "id": "B",
+        "text": "The standby system's output pressure is low while the system is operating"
+      },
+      {
+        "id": "C",
+        "text": "The power transfer unit has started automatically and is transferring fluid between systems A and B"
+      },
+      {
+        "id": "D",
+        "text": "It is the signal for the crew to extend the ram air turbine manually before it is needed"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.5 — Indications and Abnormal Logic",
+        "note": "",
+        "topic": "12.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "The standby system is operating and its LOW PRESSURE light comes on. It means:",
+    "tags": [
+      "standby low pressure",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A 3,000 psi pinhole jet can pierce skin and inject fluid deep into tissue — a surgical emergency. Leaks are found with card or paper held near the line, never with a hand.",
+      "whyOthersAreWrong": {
+        "A": "Feeling for a leak by touch is exactly how injection injuries happen; the jet is nearly invisible and extremely dangerous.",
+        "B": "Feeling for the jet by hand at any distance invites the hand into the jet's path; the card or paper takes the risk instead — that is the whole point of the method.",
+        "D": "The jet does not become harmless in millimetres; at system pressure it penetrates skin on contact."
+      }
+    },
+    "id": "FAM-B737-M12-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Run a bare fingertip slowly along a suspect hydraulic line, because a 3,000 psi leak is easy to feel safely by touch"
+      },
+      {
+        "id": "B",
+        "text": "Hold a bare palm flat beside the suspect joint, close to the line but not touching it, so the jet's pressure can be felt safely at a distance"
+      },
+      {
+        "id": "C",
+        "text": "Never search by hand at all: use a piece of card or paper, because a high-pressure jet can inject fluid through the skin"
+      },
+      {
+        "id": "D",
+        "text": "Ignore a pinhole leak at 3,000 psi, because the fine jet breaks up within a few millimetres and cannot hurt anyone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "FAA-H-8083-31A",
+        "locator": "Hydraulic power systems — safety around pressurized systems",
+        "note": "",
+        "topic": "12.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "When looking for a suspected pinhole hydraulic leak, the safe method is:",
+    "tags": [
+      "injection injury",
+      "safety",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.6",
+    "tcTopicTitle": "Hydraulic Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.6",
+        "title": "Hydraulic Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "An accumulator is stored energy that survives shutdown: hydraulic and gas pressure stay trapped in the bottle until they are deliberately discharged, and opening a line against that pressure can injure and damage.",
+      "whyOthersAreWrong": {
+        "B": "Nothing vents automatically at engine shutdown; the trapped pressure is the hazard.",
+        "C": "Accumulators hold their charge parked — that is their purpose for parking brake and emergency braking.",
+        "D": "Setting the parking brake uses accumulator pressure to hold the brakes; it does not empty the accumulator."
+      }
+    },
+    "id": "FAM-B737-M12-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stored pressure remains in the accumulators after shutdown, so it must be discharged before lines are opened"
+      },
+      {
+        "id": "B",
+        "text": "Accumulator pressure vents itself the moment both engines stop, so no precautions are needed before work"
+      },
+      {
+        "id": "C",
+        "text": "Accumulators only hold pressure while an electric pump is running, and are always empty when parked"
+      },
+      {
+        "id": "D",
+        "text": "The brake accumulator is emptied simply by setting the parking brake before the chocks are placed"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.6 — Hydraulic Servicing and Safety",
+        "note": "",
+        "topic": "12.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must accumulators be treated with care even after the aircraft is shut down?",
+    "tags": [
+      "accumulator safety",
+      "stored energy",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.6",
+    "tcTopicTitle": "Hydraulic Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.6",
+        "title": "Hydraulic Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Hydraulic systems live or die by fluid discipline: only the specified phosphate-ester fluid, delivered through clean dedicated equipment, so contamination and wrong-fluid damage never enter the system.",
+      "whyOthersAreWrong": {
+        "A": "An unapproved 'equivalent' judged by colour and viscosity is still the wrong fluid: only the fluid named in the approved data, from identified stock, may be used.",
+        "B": "Engine oil is never an approved substitute in a phosphate-ester system.",
+        "C": "Open, unidentified containers are a contamination source, funnel or no funnel."
+      }
+    },
+    "id": "FAM-B737-M12-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "With the specified fluid's approved equivalent from another manufacturer, provided its colour and viscosity match the fluid already in the system"
+      },
+      {
+        "id": "B",
+        "text": "With engine oil as an approved substitute whenever the correct hydraulic fluid is not immediately at hand"
+      },
+      {
+        "id": "C",
+        "text": "From any open container of fluid found near the aircraft, provided it is poured through a clean funnel first"
+      },
+      {
+        "id": "D",
+        "text": "Only with the specified fluid, using clean, dedicated servicing equipment kept for that fluid alone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Hydraulic Power",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 12, Lesson 12.6 — Hydraulic Servicing and Safety",
+        "note": "",
+        "topic": "12.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Servicing a 737NG hydraulic reservoir on the line must be done:",
+    "tags": [
+      "servicing",
+      "fluid contamination",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "29",
+    "tcSectionTitle": "B737 Familiarization - Hydraulic Power",
+    "tcTopicCode": "12.6",
+    "tcTopicTitle": "Hydraulic Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "29",
+        "title": "B737 Familiarization - Hydraulic Power"
+      },
+      {
+        "code": "12.6",
+        "title": "Hydraulic Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

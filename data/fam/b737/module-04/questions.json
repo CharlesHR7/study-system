@@ -1,0 +1,1059 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "VHF radio waves travel essentially in straight lines, so VHF communication is a line-of-sight service: range grows with altitude but is blocked by the horizon and terrain.",
+      "whyOthersAreWrong": {
+        "A": "Ionospheric reflection (skywave) is the HF long-range mechanism, not a VHF property.",
+        "C": "Following the earth's curvature over thousands of miles describes HF skywave or ground-wave behaviour, not VHF.",
+        "D": "VHF works over land and water alike; absorption by the ground is not the limiting mechanism — the horizon is."
+      }
+    },
+    "id": "FAM-B737-M04-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are reflected back to earth by the ionosphere at all times of day"
+      },
+      {
+        "id": "B",
+        "text": "Travel in straight lines and are limited by the line of sight"
+      },
+      {
+        "id": "C",
+        "text": "Follow the curvature of the earth for several thousand miles"
+      },
+      {
+        "id": "D",
+        "text": "Are absorbed by the ground unless the aircraft is over water"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — VHF and HF propagation",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "VHF communication range is fundamentally limited because VHF signals:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "vhf",
+      "propagation"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "VHF/HF Voice Systems",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.1",
+        "title": "VHF/HF Voice Systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Air-ground voice communication uses the VHF band from 118.000 to 136.975 MHz; the 737's VHF transceivers tune this band under radio tuning panel control.",
+      "whyOthersAreWrong": {
+        "B": "2–30 MHz is the HF band, used for long-range voice, not the VHF comm band.",
+        "C": "108–118 MHz is the VHF navigation band (VOR and ILS localizer), not the voice communication band.",
+        "D": "225–400 MHz is a military UHF band; it is not the civil aeronautical voice band fitted here."
+      }
+    },
+    "id": "FAM-B737-M04-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "118.000 MHz to 136.975 MHz, in the VHF band"
+      },
+      {
+        "id": "B",
+        "text": "2 MHz to 30 MHz, shared with the HF system"
+      },
+      {
+        "id": "C",
+        "text": "108.000 MHz to 118.000 MHz, the navigation band"
+      },
+      {
+        "id": "D",
+        "text": "225 MHz to 400 MHz, the military UHF band"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — aeronautical frequency bands",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The aeronautical VHF voice communication band used by the aircraft's VHF radios is:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "vhf",
+      "frequency band"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "VHF/HF Voice Systems",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.1",
+        "title": "VHF/HF Voice Systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "HF energy in the 2–30 MHz band is refracted by the ionosphere and returned to earth far beyond the horizon (skywave propagation), which is what makes HF the long-range voice system.",
+      "whyOthersAreWrong": {
+        "A": "HF voice is a direct terrestrial path via the ionosphere; it does not depend on a satellite relay.",
+        "B": "No radio signal travels further in a straight line because of its band; the HF advantage is the ionospheric return path.",
+        "D": "Surface (ground) wave plays only a minor short-range role at HF; long range comes from the skywave, not a sea waveguide."
+      }
+    },
+    "id": "FAM-B737-M04-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pass through a satellite relay positioned over the ocean"
+      },
+      {
+        "id": "B",
+        "text": "Travel further in a straight line than VHF signals do"
+      },
+      {
+        "id": "C",
+        "text": "Are refracted by the ionosphere back toward the earth"
+      },
+      {
+        "id": "D",
+        "text": "Use the sea surface as a low-loss waveguide at all ranges"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — HF propagation",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "On oceanic routes beyond VHF coverage, the HF system provides long-range voice communication because HF signals:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "hf",
+      "propagation"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "VHF/HF Voice Systems",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.1",
+        "title": "VHF/HF Voice Systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The HF band spans 2–30 MHz, far too wide for one fixed antenna to match naturally. The coupler tunes/matches the antenna to the transceiver at each selected frequency so power can be radiated efficiently.",
+      "whyOthersAreWrong": {
+        "A": "HF and VHF are separate systems with separate antennas; no band conversion takes place in the coupler.",
+        "B": "The coupler is an impedance-matching/tuning unit in the transmit path, not a receive amplifier.",
+        "C": "Frequency selection is held by the tuning system and transceiver, not stored by the coupler."
+      }
+    },
+    "id": "FAM-B737-M04-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Must convert HF voice signals into VHF signals for the antennas"
+      },
+      {
+        "id": "B",
+        "text": "Amplifies the received signal before it reaches the transceiver"
+      },
+      {
+        "id": "C",
+        "text": "Stores the selected frequency so the tuning panel can be removed"
+      },
+      {
+        "id": "D",
+        "text": "Must match the fixed antenna to the transceiver across a wide band"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.1 — VHF/HF Voice Systems",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The HF antenna coupler is needed because the HF system:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "hf",
+      "antenna coupler"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "VHF/HF Voice Systems",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.1",
+        "title": "VHF/HF Voice Systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ACP is the crew member's audio selector: it controls which receivers are heard, at what volume, and which transmitter the microphone keys. Frequency tuning itself is done on the radio tuning panel.",
+      "whyOthersAreWrong": {
+        "B": "Tuning the radios is the job of the radio tuning panel (RCP), not the ACP.",
+        "C": "SELCAL works from the aircraft's unique assigned tone code, watched for on the tuned receivers; the ACP generates no code.",
+        "D": "The CVR records continuously when powered; the ACP does not switch recording on or off."
+      }
+    },
+    "id": "FAM-B737-M04-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "Select the audio sources monitored and the transmitter/microphone in use"
+      },
+      {
+        "id": "B",
+        "text": "Tune all the VHF and HF transceivers to the frequencies in the flight plan"
+      },
+      {
+        "id": "C",
+        "text": "Generate the SELCAL code assigned to the aircraft for the next sector"
+      },
+      {
+        "id": "D",
+        "text": "Record all cockpit audio onto the cockpit voice recorder automatically"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.2 — Audio Control and Interphone",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "At each crew position, the audio control panel (ACP) is used to:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "audio control panel",
+      "interphone"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Audio Control and Interphone",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.2",
+        "title": "Audio Control and Interphone"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The service interphone is the cabin crew's internal telephone network, linking handsets at the attendant stations so cabin crew can talk to each other and to the flight deck without using the PA.",
+      "whyOthersAreWrong": {
+        "A": "No interphone system talks to ATC; external communication uses the radios.",
+        "B": "Pilot-to-pilot interphone communication is the flight interphone function, not the service interphone.",
+        "D": "The external ground-crew headset connection belongs to the flight interphone system (external flight interphone jack)."
+      }
+    },
+    "id": "FAM-B737-M04-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connects the flight deck directly to air traffic control on the ground"
+      },
+      {
+        "id": "B",
+        "text": "Is reserved for communication between the two pilots at their stations"
+      },
+      {
+        "id": "C",
+        "text": "Links the cabin crew handsets at the attendant stations throughout the cabin"
+      },
+      {
+        "id": "D",
+        "text": "Provides the external headset connection used by the ground crew at the nose"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.2 — Audio Control and Interphone",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "The service interphone system differs from the flight interphone system in that the service interphone:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "service interphone",
+      "cabin"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Audio Control and Interphone",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.2",
+        "title": "Audio Control and Interphone"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The external flight interphone jack connects a ground headset into the flight interphone system, so the ground crew and the flight deck can talk during pushback, engine start and maintenance checks.",
+      "whyOthersAreWrong": {
+        "A": "PA announcements are a cabin system; the external jack is an interphone connection, not a PA monitor.",
+        "C": "Radio tuning stays in the flight deck on the tuning panels; the jack carries voice only.",
+        "D": "ACARS is a data system between computers; its transmissions are not presented as audio at the jack."
+      }
+    },
+    "id": "FAM-B737-M04-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Listen to all the passenger address announcements made in the cabin"
+      },
+      {
+        "id": "B",
+        "text": "Talk directly with the flight deck on the flight interphone system"
+      },
+      {
+        "id": "C",
+        "text": "Tune the aircraft radios from the ground during engine start"
+      },
+      {
+        "id": "D",
+        "text": "Hear the ACARS data transmissions as they are sent to dispatch"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.2 — Audio Control and Interphone",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "A headset plugged into the external interphone jack near the nose gear lets the ground crew:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "flight interphone",
+      "ground crew"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Audio Control and Interphone",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.2",
+        "title": "Audio Control and Interphone"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "SELCAL watches the HF/VHF receivers for the aircraft's unique assigned tone code. When the code is received it gives the crew a light/chime alert, so they do not have to listen continuously to a noisy HF frequency.",
+      "whyOthersAreWrong": {
+        "A": "SELCAL does not select or assess frequencies; the crew tunes the radios on the tuning panels.",
+        "B": "SELCAL provides no encryption — voice remains plain; it is purely a calling/alerting function.",
+        "C": "SELCAL has no role in parking or radio power control."
+      }
+    },
+    "id": "FAM-B737-M04-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Select automatically the clearest available VHF frequency at each station"
+      },
+      {
+        "id": "B",
+        "text": "Encrypt voice transmissions so other aircraft cannot listen in"
+      },
+      {
+        "id": "C",
+        "text": "Switch the radios off when the aircraft is parked at the gate"
+      },
+      {
+        "id": "D",
+        "text": "Alert the crew to a ground station call without continuous monitoring"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — selective calling (SELCAL)",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "The purpose of the SELCAL (selective calling) system is to:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "selcal",
+      "data link"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "ACARS and Data Link Essentials",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.3",
+        "title": "ACARS and Data Link Essentials"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "ACARS is a digital data link: the management unit formats and routes messages (times, fuel, maintenance and operational reports) over the VHF data link — and by other bearers where fitted — with uplinks shown to the crew and printable on the flight deck printer.",
+      "whyOthersAreWrong": {
+        "A": "The PA system is a one-way voice announcement system; it carries no data link traffic.",
+        "B": "ACARS exists precisely to replace routine voice reporting with automatic digital messages.",
+        "D": "The FDR records flight parameters for accident investigation, not operational data link messages."
+      }
+    },
+    "id": "FAM-B737-M04-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sending printed flight plans through the passenger address system"
+      },
+      {
+        "id": "B",
+        "text": "Transmitting voice reports that a ground operator transcribes by hand"
+      },
+      {
+        "id": "C",
+        "text": "Using a digital data link, normally the VHF data link, managed by the ACARS management unit"
+      },
+      {
+        "id": "D",
+        "text": "Recording the data on the flight data recorder for download after landing"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — ACARS data link",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "ACARS exchanges operational data between the aircraft and the operator's ground network by:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "acars",
+      "data link"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "ACARS and Data Link Essentials",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.3",
+        "title": "ACARS and Data Link Essentials"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A NO COMM indication is about the data link itself: the ACARS management unit cannot establish or maintain communication with the ground data network, so messages cannot be exchanged.",
+      "whyOthersAreWrong": {
+        "B": "Voice radio failure is a separate condition with its own indications; ACARS can be NO COMM with voice radios fully serviceable.",
+        "C": "Printer paper state is a printer status matter, not the meaning of a data link NO COMM message.",
+        "D": "SELCAL is a separate calling system; its code state does not drive the ACARS link indication."
+      }
+    },
+    "id": "FAM-B737-M04-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The data link with the ground network is not established"
+      },
+      {
+        "id": "B",
+        "text": "The VHF voice radios have all failed at the same time"
+      },
+      {
+        "id": "C",
+        "text": "The printer has run out of paper during an uplink print"
+      },
+      {
+        "id": "D",
+        "text": "The SELCAL code programmed in the aircraft is incorrect for the route flown"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.3 — ACARS and Data Link Essentials",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "An ACARS \"NO COMM\" type indication tells the crew and the line mechanic that:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "acars",
+      "indication"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "ACARS and Data Link Essentials",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.3",
+        "title": "ACARS and Data Link Essentials"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "PA priority puts the flight deck first: a pilot announcement overrides cabin announcements, pre-recorded material and entertainment audio, because flight deck messages may be safety-critical.",
+      "whyOthersAreWrong": {
+        "A": "Pre-recorded announcements are a lower-priority source and are interrupted by live flight deck announcements.",
+        "B": "Entertainment audio sits at the bottom of the priority order and is muted by any announcement.",
+        "C": "Cabin crew announcements outrank recorded material but are themselves overridden by the flight deck."
+      }
+    },
+    "id": "FAM-B737-M04-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pre-recorded safety announcements stored in the machine"
+      },
+      {
+        "id": "B",
+        "text": "Boarding music and entertainment audio fed into the PA bus"
+      },
+      {
+        "id": "C",
+        "text": "Announcements made by the senior cabin crew member on duty"
+      },
+      {
+        "id": "D",
+        "text": "Announcements made from the flight deck by the flight crew"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.4 — Passenger Address and Cabin Systems at Line Depth",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the passenger address (PA) priority logic, the announcements that override all other PA sources are:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "passenger address",
+      "cabin"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Passenger Address and Cabin Systems at Line Depth",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.4",
+        "title": "Passenger Address and Cabin Systems at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Pre-recorded announcements (safety briefings, routine information) are stored and played back by the announcement machine, giving a consistent message in the right language without a crew member holding a handset.",
+      "whyOthersAreWrong": {
+        "A": "The material is recorded/prepared in advance as a library, not re-recorded by the crew each flight.",
+        "C": "Passenger call buttons raise a chime and a light for a crew member; they are not answered by recordings.",
+        "D": "The CVR records the cockpit area and crew audio channels, not a library copy of cabin announcements."
+      }
+    },
+    "id": "FAM-B737-M04-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "The crew can record each flight's announcements before departure"
+      },
+      {
+        "id": "B",
+        "text": "Standard announcements are played consistently without tying up a crew member"
+      },
+      {
+        "id": "C",
+        "text": "Passenger calls are answered automatically by a recorded message"
+      },
+      {
+        "id": "D",
+        "text": "The cockpit voice recorder has a reference copy of all announcements"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.4 — Passenger Address and Cabin Systems at Line Depth",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "The pre-recorded announcement function in the cabin system exists so that:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "passenger address",
+      "pre-recorded announcements"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Passenger Address and Cabin Systems at Line Depth",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.4",
+        "title": "Passenger Address and Cabin Systems at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The passenger call system is simple and local: pressing the button sounds a chime and lights the call indication at the attendant station (with the light at the seat), so a cabin crew member can respond.",
+      "whyOthersAreWrong": {
+        "A": "Passenger calls are handled on board by the cabin crew; they generate no ACARS message.",
+        "B": "The reading light is a separate passenger-controlled light; the call indication is at the seat and the attendant station.",
+        "C": "A passenger call is not a defect and is not logged as maintenance data."
+      }
+    },
+    "id": "FAM-B737-M04-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "A message is sent by ACARS to the operator's cabin control centre"
+      },
+      {
+        "id": "B",
+        "text": "The seat's reading light flashes until a crew member resets the call"
+      },
+      {
+        "id": "C",
+        "text": "The call is logged automatically in the aircraft's maintenance computer"
+      },
+      {
+        "id": "D",
+        "text": "A chime sounds and the call light illuminates at the associated attendant station"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 4.4 — Passenger Address and Cabin Systems at Line Depth",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "When a passenger presses the call button at the passenger service unit, the cabin system response is:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "cabin call",
+      "passenger service unit"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Passenger Address and Cabin Systems at Line Depth",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.4",
+        "title": "Passenger Address and Cabin Systems at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "As the aircraft flies, friction with air and precipitation builds static charge. The dischargers bleed that charge off gradually at many points, preventing the noisy, disruptive discharges that would interfere with radio reception.",
+      "whyOthersAreWrong": {
+        "A": "Parking/grounding uses the aircraft grounding points and cables; flight dischargers are an in-flight device.",
+        "C": "Lightning protection is built into the structure and bonding design; dischargers are about static noise, not lightning.",
+        "D": "Dischargers have no connection to the battery or electrical maintenance safety."
+      }
+    },
+    "id": "FAM-B737-M04-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ground the aircraft to the earth while it is parked at the gate"
+      },
+      {
+        "id": "B",
+        "text": "Release static charge gradually in flight, limiting radio interference"
+      },
+      {
+        "id": "C",
+        "text": "Protect the fuel tanks against lightning strikes during refuelling operations"
+      },
+      {
+        "id": "D",
+        "text": "Discharge the batteries safely before maintenance is carried out"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — static dischargers and precipitation static",
+        "note": "",
+        "topic": "4.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Static dischargers (static wicks) fitted on the trailing edges of the wings and tail:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "static dischargers",
+      "servicing"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Communications Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.5",
+        "title": "Communications Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A modern ELT broadcasts a digital distress beacon on 406 MHz, detected by the COSPAS-SARSAT satellite system, and a 121.5 MHz signal that search aircraft and ground teams use for homing.",
+      "whyOthersAreWrong": {
+        "A": "The ELT is an independent distress beacon; it does not use the operator's ACARS network.",
+        "B": "The ELT transmits a beacon/sweep tone, not a spoken message, and not on voice channels.",
+        "D": "Selecting 7700 is a crew action on the transponder; the ELT does not control the transponder."
+      }
+    },
+    "id": "FAM-B737-M04-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only on the company ACARS frequency, addressed to dispatch"
+      },
+      {
+        "id": "B",
+        "text": "On VHF voice channels, as a repeated spoken mayday message"
+      },
+      {
+        "id": "C",
+        "text": "On 406 MHz to the COSPAS-SARSAT satellite system, with a 121.5 MHz homing signal"
+      },
+      {
+        "id": "D",
+        "text": "Through the transponder, by automatically selecting the 7700 code and ident signal"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — emergency locator transmitter",
+        "note": "",
+        "topic": "4.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "The emergency locator transmitter (ELT) fitted to the aircraft transmits a distress signal:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "elt",
+      "safety"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Communications Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.5",
+        "title": "Communications Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A live ELT signal is treated as a real distress event by the satellite system and rescue coordination centres. Uncontrolled testing launches false alerts and real search effort, so ELT tests follow the approved procedure, permitted times and minimum duration.",
+      "whyOthersAreWrong": {
+        "B": "The ELT battery is a primary (non-rechargeable in service) pack; transmissions deplete it, they do not charge it.",
+        "C": "A brief test transmission does not permanently affect GPS reception on the aircraft.",
+        "D": "The ELT runs from its own battery by design — that independence is the point — but a short test does not fully discharge it."
+      }
+    },
+    "id": "FAM-B737-M04-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ELT transmission outside a controlled test can trigger a false distress alert and a search-and-rescue response"
+      },
+      {
+        "id": "B",
+        "text": "The ELT battery is recharged by each transmission and would be overcharged by longer tests"
+      },
+      {
+        "id": "C",
+        "text": "The 406 MHz signal interferes permanently with the aircraft's own GPS reception after testing"
+      },
+      {
+        "id": "D",
+        "text": "Ground power cannot supply the ELT, so every test fully discharges its internal battery pack"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Communications",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Communications systems — ELT testing precautions",
+        "note": "",
+        "topic": "4.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "ELT testing on the line is tightly controlled — tests are made only at the approved times and for the shortest duration — because:",
+    "tags": [
+      "variant-737ng",
+      "communications",
+      "elt",
+      "servicing",
+      "safety"
+    ],
+    "tcSectionCode": "23",
+    "tcSectionTitle": "B737 Familiarization - Communications",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Communications Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "B737 Familiarization - Communications"
+      },
+      {
+        "code": "4.5",
+        "title": "Communications Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

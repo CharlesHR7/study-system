@@ -34,6 +34,16 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
   check(!/raw\.status|q\.status|question\.status/.test(src), `${route} never reads question status`);
 }
 
+// Corpus counts (audited state, 2026-12-12, later): 13,286 draft + 15
+// approved (2026-12-12: +293 draft — FAM One B737 Familiarization FULL
+// production (owner approval of scope B, 12 Dec 2026; queue moved ahead
+// of EASA lot 2 by owner decision ~19:05): 17 modules, 293 questions in
+// data/fam/b737/module-*/ (148 Lot 1 + 145 Lot 2, each lot
+// double-audited — technical + editorial — with corrections applied;
+// see auditoria/relatorio-fam-b737-lote1.md and
+// relatorio-fam-b737-lote2.md). Integrated on branch
+// fam-b737-production behind the unpublished state; the merge to main
+// (publication) is the owner's final word.)
 // Corpus counts (audited state, 2026-12-12, later): 12,993 draft + 15
 // approved (2026-12-12: +242 draft — FAM One ATR 72 Familiarization FULL
 // production (owner approval of scope B, 12 Dec 2026): 14 modules,
@@ -92,7 +102,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 12993, `draft count is 12,993 (got ${draft})`);
+check(draft === 13286, `draft count is 13,286 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

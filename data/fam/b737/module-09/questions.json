@@ -1,0 +1,1174 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "On a turbine engine the oil does three jobs at once: it lubricates bearings and gears, it removes heat from the bearing compartments, and it carries wear particles to the filters and chip detectors where they can be found.",
+      "whyOthersAreWrong": {
+        "A": "Turbine blades are cooled by compressor air, never by oil; oil stays inside the bearing and gearbox circuit.",
+        "C": "The VSV and bleed-valve actuators are fuel-pressure driven; oil pressure does no actuation work.",
+        "D": "Oil plays no part in fan blade retention or sealing; that is mechanical design of the disc and blades."
+      }
+    },
+    "id": "FAM-B737-M09-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cools the turbine blades directly, replacing most of the cooling air flow that would otherwise be needed at high power"
+      },
+      {
+        "id": "B",
+        "text": "It cools the bearing compartments and carries heat and wear debris away from them"
+      },
+      {
+        "id": "C",
+        "text": "It supplies the pressure that moves the variable stator vane actuators"
+      },
+      {
+        "id": "D",
+        "text": "It seals the fan blades to the fan disc so that no air leaks at the blade roots"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Turbine engine lubrication systems: lubrication, cooling and debris transport functions",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Besides lubricating the bearings and gears, what other jobs does the CFM56-7B oil system do?",
+    "tags": [
+      "oil system",
+      "lubrication",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Oil System and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.1",
+        "title": "Oil System and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The classic turbine oil circuit: a pressure element feeds oil to the bearing compartments and accessory gearbox, scavenge elements pull it back from each sump, and the returning oil passes through filters and a cooler before reaching the tank again.",
+      "whyOthersAreWrong": {
+        "A": "Gravity alone cannot recover oil from every sump; dedicated scavenge pumps return it to the tank.",
+        "B": "The compartments share one circulating system with a single tank; oil is continuously pumped, scavenged and filtered.",
+        "C": "Fuel and oil are separate circuits; the HMU meters fuel and does not pump oil to the bearings."
+      }
+    },
+    "id": "FAM-B737-M09-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oil is thrown outward by the rotating shafts and drains by gravity alone into the tank, with no return pumps at all fitted anywhere in the system"
+      },
+      {
+        "id": "B",
+        "text": "Each bearing compartment has its own sealed oil supply that is changed at overhaul only and never circulates at all"
+      },
+      {
+        "id": "C",
+        "text": "The fuel system pumps oil to the bearings as a by-product of fuel metering in the hydromechanical unit"
+      },
+      {
+        "id": "D",
+        "text": "A pressure pump feeds the bearings, and scavenge pumps return the oil to the tank via filters and a cooler"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Turbine lubrication systems: pressure pump, scavenge pumps, filters and oil cooler arrangement",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does oil circulate through the engine's bearing compartments?",
+    "tags": [
+      "oil system",
+      "scavenge",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Oil System and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.1",
+        "title": "Oil System and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Magnetic chip detectors sit in the scavenge lines and sumps and trap ferrous debris. What is found on them at inspection is an early, cheap window into the health of bearings and gears.",
+      "whyOthersAreWrong": {
+        "B": "Chip detectors only sample and collect particles for inspection; the filters do the full-flow cleaning.",
+        "C": "Temperature is sensed by a dedicated temperature sensor; chip detectors are magnetic particle collectors.",
+        "D": "Nothing is added to the oil; the detectors exist to catch the particles the engine itself sheds."
+      }
+    },
+    "id": "FAM-B737-M09-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "They collect ferrous wear particles so that bearing or gear wear can be detected early"
+      },
+      {
+        "id": "B",
+        "text": "They filter the full oil flow continuously and replace the main oil filter element, which is fitted only as a backup for long flights"
+      },
+      {
+        "id": "C",
+        "text": "They measure the oil temperature and send the signal for the cockpit temperature gauge"
+      },
+      {
+        "id": "D",
+        "text": "They add metal particles to the oil to improve its load-carrying film strength"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Turbine lubrication systems: magnetic chip detectors as wear-monitoring devices",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of the magnetic chip detectors in the oil system?",
+    "tags": [
+      "chip detectors",
+      "oil system",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Oil System and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.1",
+        "title": "Oil System and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "HPTACC meters compressor air onto the turbine case. Cooling the case shrinks it toward the blade tips; the tighter, controlled clearance means less leakage, better efficiency and better EGT behaviour.",
+      "whyOthersAreWrong": {
+        "A": "Stator vane angle is the VSV system's job; HPTACC works on turbine tip clearance.",
+        "B": "Fuel pressure is set by the fuel system and EEC scheduling, not by a clearance-control air valve.",
+        "D": "The reverser has its own hydraulic actuators and sync shafts; HPTACC never touches it."
+      }
+    },
+    "id": "FAM-B737-M09-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "The angle of the high pressure compressor stator vanes at low engine speeds"
+      },
+      {
+        "id": "B",
+        "text": "The pressure of the fuel delivered to the combustor nozzles at take-off power"
+      },
+      {
+        "id": "C",
+        "text": "The clearance between the high pressure turbine blades and their shroud, using cooling air"
+      },
+      {
+        "id": "D",
+        "text": "The position of the translating sleeve when the thrust reverser is deployed"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine air systems: HPTACC control of turbine blade tip clearance",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the high pressure turbine active clearance control (HPTACC) system control?",
+    "tags": [
+      "HPTACC",
+      "engine air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.2",
+        "title": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "LPTACC is HPTACC's idea carried to the other turbine: air — not fuel, oil or hydraulics — metered onto the turbine case, so thermal expansion holds the tip clearance where the control schedule wants it (Lesson 9.2).",
+      "whyOthersAreWrong": {
+        "A": "Fuel is never a case coolant in this system; the clearance-control medium for both turbines is air metered onto the case.",
+        "C": "Oil serves the bearings' own lubrication circuit; it does not set case expansion or tip clearance.",
+        "D": "The VSVs are a compressor stability device (Lesson 9.2) with their own actuation; LPTACC acts on the LPT case, not on stator vanes."
+      }
+    },
+    "id": "FAM-B737-M09-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "It meters fuel into the low pressure turbine's cooling passages, using fuel as the coolant that sets the case temperature at cruise"
+      },
+      {
+        "id": "B",
+        "text": "It meters air onto the low pressure turbine case, so the case's expansion — and with it the LPT blade tip clearance — is controlled to the schedule the engine control wants"
+      },
+      {
+        "id": "C",
+        "text": "It meters oil around the low pressure spool bearings, so bearing temperature sets the shaft's expansion and the tip clearance with it"
+      },
+      {
+        "id": "D",
+        "text": "It meters hydraulic pressure to the variable stator vanes, re-angling them so the low pressure turbine receives the airflow it was scheduled for"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine air systems: LPTACC control of low pressure turbine tip clearance",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the LPTACC system actually meter, and onto what, to do its job?",
+    "tags": [
+      "LPTACC",
+      "engine air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.2",
+        "title": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "At low speed the compressor's front and rear stages want different airflow angles. The VSV system re-angles the stator vanes as speed changes, keeping the flow attached, the compressor efficient and its stall margin healthy.",
+      "whyOthersAreWrong": {
+        "B": "Dumping bypass air is the variable bleed valves' role; the VSVs re-angle stator vanes inside the compressor.",
+        "C": "The CFM56-7B has a fixed exhaust nozzle; the VSVs are compressor stator vanes, not nozzle parts.",
+        "D": "No fluid is sprayed; the VSVs are aerodynamic vanes positioned by fuel-pressure actuators under EEC control."
+      }
+    },
+    "id": "FAM-B737-M09-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "They change stator vane angle with engine speed to keep the compressor stable and efficient"
+      },
+      {
+        "id": "B",
+        "text": "They open a bypass duct that dumps fan air overboard at low power settings, whenever the engine is running below cruise thrust on the ground or in flight"
+      },
+      {
+        "id": "C",
+        "text": "They vary the exhaust nozzle area so that reverse thrust can be selected"
+      },
+      {
+        "id": "D",
+        "text": "They spray de-icing fluid onto the first compressor stages in icing weather"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Compressor airflow control: variable stator vanes and compressor stability",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What do the variable stator vanes (VSV) do in the high pressure compressor?",
+    "tags": [
+      "VSV",
+      "engine air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.2",
+        "title": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Bleeding air off a compressor unloads it and restores stall margin. The VBVs discharge low pressure compressor air into the fan stream, mainly at low power; the TBV discharges high pressure compressor air during transients such as acceleration and reverser operation.",
+      "whyOthersAreWrong": {
+        "A": "Neither valve touches exhaust gas; both discharge compressor air to relieve their compressor.",
+        "B": "Case cooling is the ACC systems' work and fuel metering is the HMU/EEC's; the bleed valves only discharge air.",
+        "C": "Both are automatic in normal operation, scheduled by the EEC as the engine accelerates, decelerates and runs at low power."
+      }
+    },
+    "id": "FAM-B737-M09-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both valves recirculate hot exhaust gas into the intake to raise inlet air temperature and keep the compressors warm in cold weather"
+      },
+      {
+        "id": "B",
+        "text": "The VBVs cool the turbine case while the TBV meters fuel during rapid accelerations"
+      },
+      {
+        "id": "C",
+        "text": "Both valves are manual ground-test valves that stay closed whenever the engine runs"
+      },
+      {
+        "id": "D",
+        "text": "The VBVs unload the low pressure compressor and the TBV unloads the high pressure compressor during transients"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine air systems: VBV and TBV discharge of compressor air for stall protection",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How do the variable bleed valves (VBV) and the transient bleed valve (TBV) protect the compressors?",
+    "tags": [
+      "VBV",
+      "TBV",
+      "engine air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.2",
+        "title": "Engine Air: Bleed, Cooling and Anti-Ice Take-Offs"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The fan and low pressure spool turn together, and their speed as a percentage is N1. Because fan speed maps directly onto thrust on this engine, the crew set and check take-off and climb thrust by N1.",
+      "whyOthersAreWrong": {
+        "A": "EGT is a temperature in degrees; N1 is a rotational speed of the fan and low pressure spool.",
+        "B": "The high pressure spool is N2; starting is monitored mainly on N2, while thrust is set by N1.",
+        "D": "Fuel flow is its own indication; N1 is fan/low pressure spool speed in percent of its reference."
+      }
+    },
+    "id": "FAM-B737-M09-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "N1 is the exhaust gas temperature expressed as a percentage of its redline limit, shown next to the temperature gauge on the engine display for each engine"
+      },
+      {
+        "id": "B",
+        "text": "N1 is the high pressure compressor speed used to schedule the starting sequence"
+      },
+      {
+        "id": "C",
+        "text": "N1 is the low pressure spool speed, shown as a percentage, and it is the primary thrust-setting reference"
+      },
+      {
+        "id": "D",
+        "text": "N1 is the fuel flow in thousands of pounds per hour at maximum take-off thrust"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine indicating: N1 as low pressure spool speed and primary thrust reference",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the 737NG, what is N1 and how is it mainly used?",
+    "tags": [
+      "N1",
+      "indicating",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Engine Indicating: N1, EGT, N2, FF and Vibration",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.3",
+        "title": "Engine Indicating: N1, EGT, N2, FF and Vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "EGT is sensed in the turbine section and limited at start and take-off. Trended over time, the EGT needed for a given N1 is the standard measure of gas-path deterioration: margin shrinks as the engine ages.",
+      "whyOthersAreWrong": {
+        "A": "EGT margin is the classic in-service health trend: the same thrust at higher EGT means a tired engine.",
+        "C": "EGT is a gas-path temperature sensed in the turbine section; it does not follow oil temperature.",
+        "D": "Excess EGT consumes the engine's temperature margin and accelerates hot-section wear; it is never desirable."
+      }
+    },
+    "id": "FAM-B737-M09-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "EGT is only a starting limit; in normal flight it carries no health information at all"
+      },
+      {
+        "id": "B",
+        "text": "A rising EGT for the same thrust means the engine is deteriorating and its temperature margin is shrinking"
+      },
+      {
+        "id": "C",
+        "text": "EGT rises whenever the oil temperature falls, so it is really an oil system gauge"
+      },
+      {
+        "id": "D",
+        "text": "A high EGT is desirable because it proves the combustor is burning extra fuel"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Engine temperature indicating: EGT limits and EGT margin as an engine health trend",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is exhaust gas temperature (EGT) watched so closely over an engine's life?",
+    "tags": [
+      "EGT",
+      "indicating",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Engine Indicating: N1, EGT, N2, FF and Vibration",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.3",
+        "title": "Engine Indicating: N1, EGT, N2, FF and Vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The high pressure spool carries the core compressor and, through the accessory drive, the pumps and generators. During a start, N2 is the speed that tells the story: rotation, light-up, acceleration and starter cutout are all judged on it.",
+      "whyOthersAreWrong": {
+        "A": "The fan speed is N1; N2 is the separate high pressure spool that carries the core compressor.",
+        "B": "There is only one fan; N2 is the core (high pressure compressor and turbine) spool speed.",
+        "C": "Reverse thrust has no N-percentage indication; N2 is a real measured spool speed."
+      }
+    },
+    "id": "FAM-B737-M09-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "N2 is the fan speed corrected for outside air temperature, used only for setting cruise thrust and shown as a percentage beside the N1 gauge in the flight deck"
+      },
+      {
+        "id": "B",
+        "text": "N2 is the speed of the second fan fitted behind the main fan on larger variants"
+      },
+      {
+        "id": "C",
+        "text": "N2 is a computed value showing the percentage of reverse thrust being produced"
+      },
+      {
+        "id": "D",
+        "text": "N2 is the high pressure spool speed; it drives the accessory gearbox and is the key speed watched during starting"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine indicating: N2 high pressure spool speed, starting and accessory drive",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does N2 indicate, and where is it most used at line depth?",
+    "tags": [
+      "N2",
+      "indicating",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Engine Indicating: N1, EGT, N2, FF and Vibration",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.3",
+        "title": "Engine Indicating: N1, EGT, N2, FF and Vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Accelerometers mounted on the engine pick up the vibration of each spool, and the airborne vibration monitoring equipment turns that into the cockpit indication. A rising trend points at fan imbalance, blade damage or bearing trouble.",
+      "whyOthersAreWrong": {
+        "B": "The 737NG has a dedicated vibration indication driven by engine-mounted accelerometers.",
+        "C": "Vibration is measured by accelerometers bolted to the engine, not by cabin microphones.",
+        "D": "Fuel flow difference is not a vibration source; each engine's vibration comes from its own sensors."
+      }
+    },
+    "id": "FAM-B737-M09-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accelerometers on the engine feed a vibration indication for each spool, trended as an engine health signal"
+      },
+      {
+        "id": "B",
+        "text": "The crew judge vibration by feel through the airframe and by reports from the cabin; there is no cockpit vibration display fitted on this aircraft type at all"
+      },
+      {
+        "id": "C",
+        "text": "A single microphone in the cabin measures engine noise and converts it to vibration units"
+      },
+      {
+        "id": "D",
+        "text": "Vibration is calculated from the difference between the two engines' fuel flows"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Engine vibration monitoring: accelerometers and cockpit vibration indication",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is engine vibration presented to the crew, and where does the signal come from?",
+    "tags": [
+      "vibration",
+      "indicating",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Engine Indicating: N1, EGT, N2, FF and Vibration",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.3",
+        "title": "Engine Indicating: N1, EGT, N2, FF and Vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "On selection, the sleeve translates aft and exposes the cascade vanes while blocker doors shut the fan duct. The fan air has only one way out — through the cascades, which angle it forward and outward to brake the aircraft.",
+      "whyOthersAreWrong": {
+        "A": "That is a target-type reverser for the core stream; the CFM56-7B reverser works on the fan stream with cascades.",
+        "B": "The fan has fixed-pitch blades; reverse comes from redirecting the fan airflow, not from blade pitch.",
+        "D": "Only the fan (bypass) stream is reversed on this engine; the core stream keeps flowing rearward."
+      }
+    },
+    "id": "FAM-B737-M09-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clamshell doors at the tailpipe swing into the exhaust stream and turn the core gas flow forward, while the fan stream is blocked by doors in the fan duct"
+      },
+      {
+        "id": "B",
+        "text": "The fan blades change pitch to a reverse angle, as on a turboprop propeller"
+      },
+      {
+        "id": "C",
+        "text": "A translating sleeve moves aft, blocker doors close off the fan duct and cascade vanes turn the fan air forward"
+      },
+      {
+        "id": "D",
+        "text": "Buckets behind the turbine reverse both the core and the fan streams together"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Thrust reversers: cascade-type reverser using blocker doors and cascade vanes on the fan stream",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does the CFM56-7B thrust reverser on the 737NG produce reverse thrust?",
+    "tags": [
+      "thrust reverser",
+      "cascades",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Thrust Reverser and Exhaust",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.4",
+        "title": "Thrust Reverser and Exhaust"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Several hydraulic actuators move each translating sleeve. The flexible sync shafts tie them together mechanically, so no actuator can run ahead of the others and skew the sleeve — and they let one actuator drive the sleeve evenly for maintenance movement.",
+      "whyOthersAreWrong": {
+        "A": "Each engine's reverser is independent; the sync shafts work within one reverser, between its own actuators.",
+        "B": "Hydraulic pressure travels in lines and hoses; the sync shafts are mechanical flexible shafts between actuators.",
+        "C": "The engine spools are never locked together; the sync shafts belong to the reverser actuation, not the engine rotors."
+      }
+    },
+    "id": "FAM-B737-M09-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "They synchronise the two engines so both reversers always deploy at the same moment"
+      },
+      {
+        "id": "B",
+        "text": "They carry hydraulic pressure from the pump to the reverser control valve module"
+      },
+      {
+        "id": "C",
+        "text": "They lock the fan and core shafts together while reverse thrust is in use"
+      },
+      {
+        "id": "D",
+        "text": "They mechanically link the sleeve actuators so both sides of the reverser move together, evenly"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Thrust reverser actuation: sync shafts keeping translating sleeve actuators in step",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What do the thrust reverser sync shafts do?",
+    "tags": [
+      "sync shafts",
+      "thrust reverser",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Thrust Reverser and Exhaust",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.4",
+        "title": "Thrust Reverser and Exhaust"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "On a high-bypass engine most thrust comes from the fan, so reversing the fan stream is enough. The core gas keeps exhausting rearward through the tailpipe even at full reverse.",
+      "whyOthersAreWrong": {
+        "A": "The fan stream is exactly what the reverser redirects through the cascades to make reverse thrust.",
+        "C": "Nacelle external airflow is not part of the reverser at all; the question is about the two engine gas streams.",
+        "D": "Bleed offtake is a separate tapping; the core exhaust is the stream that simply keeps flowing aft."
+      }
+    },
+    "id": "FAM-B737-M09-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "The fan bypass stream, which the blocker doors and cascades turn forward to produce reverse thrust at full reverse selection"
+      },
+      {
+        "id": "B",
+        "text": "The core (hot) exhaust stream, which is never redirected and continues to flow straight out of the tailpipe"
+      },
+      {
+        "id": "C",
+        "text": "The cooling air that flows around the outside of the nacelle in normal flight and is ducted through the reverser cascades"
+      },
+      {
+        "id": "D",
+        "text": "The bleed air taken off the compressor for the pneumatic system, which the reverser blocks whenever reverse is selected"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Thrust reversers: only the fan bypass stream is reversed on a high-bypass turbofan",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which part of the engine's airflow does the reverser NOT redirect?",
+    "tags": [
+      "thrust reverser",
+      "exhaust",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Thrust Reverser and Exhaust",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.4",
+        "title": "Thrust Reverser and Exhaust"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Oil quantity that keeps falling is information: a leak, a failing carbon seal or rising consumption. The line answer is to record it, look for the source and follow the current maintenance data — not to keep refilling in silence.",
+      "whyOthersAreWrong": {
+        "B": "Repeated topping-up without an entry hides a leak or rising consumption until it becomes an in-flight problem.",
+        "C": "An oil change does not find a leak or a failing seal; the loss path has to be found first.",
+        "D": "Indications are not swapped between engines as a check; the loss is investigated on the engine itself, per the current data."
+      }
+    },
+    "id": "FAM-B737-M09-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat it as a defect to investigate and record, not simply a tank to top up and forget"
+      },
+      {
+        "id": "B",
+        "text": "Top the tank up to full and make no entry, since oil consumption is always normal and recording it would only create unnecessary paperwork for the next crew"
+      },
+      {
+        "id": "C",
+        "text": "Drain the remaining oil and refill with fresh oil so the quantity is known good"
+      },
+      {
+        "id": "D",
+        "text": "Swap the quantity indication with the other engine to confirm the gauge is faulty"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Line maintenance practice: oil consumption and quantity loss as reportable defects",
+        "note": "",
+        "topic": "9.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a transit check the oil quantity is low and falling between flights. What is the right line response?",
+    "tags": [
+      "oil quantity",
+      "abnormal",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Engine Abnormal Clues at Line Depth",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.5",
+        "title": "Engine Abnormal Clues at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A chip detector is a witness. Particles on it mean a bearing, gear or seal inside the engine is shedding metal, and the maintenance data grades the finding — quantity, size and type — before the engine flies again.",
+      "whyOthersAreWrong": {
+        "A": "Chip findings are graded against limits in the current data; they are never simply wiped away and ignored.",
+        "B": "Particles point at the wearing component upstream; a filter change alone does not clear the engine.",
+        "D": "Detectors are passive magnets; what sticks to them came from the oil, and the oil came from the engine."
+      }
+    },
+    "id": "FAM-B737-M09-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is normal break-in debris that collects on any engine and can be wiped off and ignored, whatever the engine's age or hours since its last shop visit"
+      },
+      {
+        "id": "B",
+        "text": "It proves the oil filter has failed and only the filter needs changing"
+      },
+      {
+        "id": "C",
+        "text": "Something inside the engine is wearing; the engine needs the prescribed inspection before further flight is assumed"
+      },
+      {
+        "id": "D",
+        "text": "It means the detector itself is faulty, because a healthy detector stays clean"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Turbine engine inspection: chip detector findings as evidence of internal wear",
+        "note": "",
+        "topic": "9.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Metal particles are found on a magnetic chip detector during a transit inspection. What does that finding mean?",
+    "tags": [
+      "chip detectors",
+      "abnormal",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Engine Abnormal Clues at Line Depth",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.5",
+        "title": "Engine Abnormal Clues at Line Depth"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Engine anti-ice taps hot air from the engine's own compressor and ducts it into the intake cowl lip, exhausting through cowl vents. It is selected in icing conditions to keep ice off the intake the fan breathes through.",
+      "whyOthersAreWrong": {
+        "A": "The cowl lip is air-heated, not electric; bleed air does the heating on this engine installation.",
+        "B": "Exhaust gas is never routed to the intake; the heating medium is compressor bleed air.",
+        "C": "Oil circulates only inside the engine's lubrication circuit; it never leaves for the cowl."
+      }
+    },
+    "id": "FAM-B737-M09-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electric heating mats bonded inside the cowl lip, powered by the IDG output"
+      },
+      {
+        "id": "B",
+        "text": "Exhaust gas is piped forward from the tailpipe along the outside of the nacelle"
+      },
+      {
+        "id": "C",
+        "text": "Hot oil from the accessory gearbox is circulated through tubes in the cowl lip"
+      },
+      {
+        "id": "D",
+        "text": "Hot bleed air from the engine's own compressor section is ducted into the cowl lip"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "FAA-H-8083-32A",
+        "locator": "Engine anti-icing: compressor bleed air heating of the intake cowl",
+        "note": "",
+        "topic": "9.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "What heats the engine intake cowl lip for engine anti-icing, and where does that air come from?",
+    "tags": [
+      "anti-ice",
+      "engine air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.6",
+    "tcTopicTitle": "Powerplant Review: the Engine as a System",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.6",
+        "title": "Powerplant Review: the Engine as a System"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Trend monitoring works by comparison at a fixed reference. Same N1, higher fuel flow, higher EGT: the gas path is losing efficiency — the classic signature of a deteriorating engine, and the reason the values are recorded and trended.",
+      "whyOthersAreWrong": {
+        "A": "Needing more fuel for the same thrust is lost efficiency, not improvement.",
+        "C": "FF and EGT at a fixed N1 are two of the standard trend parameters for gas-path health.",
+        "D": "Engines do change — compressor fouling and turbine wear are gradual and real; a transmitter is only suspected after the trend is checked."
+      }
+    },
+    "id": "FAM-B737-M09-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "The engine is improving with use, since higher flow means stronger combustion"
+      },
+      {
+        "id": "B",
+        "text": "The engine is deteriorating: it burns more fuel and runs hotter to make the same thrust"
+      },
+      {
+        "id": "C",
+        "text": "Nothing at all, because fuel flow and EGT are unrelated to engine condition"
+      },
+      {
+        "id": "D",
+        "text": "The fuel flow transmitter must be faulty, because real engines never change over time"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Powerplant II: Engine Systems, Indicating & Exhaust",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Engine trend monitoring: fuel flow and EGT at constant N1 as deterioration indicators",
+        "note": "",
+        "topic": "9.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "For the same N1, an engine's fuel flow and EGT have both crept up over several weeks. Read together, what do they suggest?",
+    "tags": [
+      "fuel flow",
+      "EGT",
+      "trend",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "77",
+    "tcSectionTitle": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust",
+    "tcTopicCode": "9.6",
+    "tcTopicTitle": "Powerplant Review: the Engine as a System",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "B737 Familiarization - Powerplant II: Engine Systems, Indicating & Exhaust"
+      },
+      {
+        "code": "9.6",
+        "title": "Powerplant Review: the Engine as a System"
+      }
+    ],
+    "version": 1
+  }
+]

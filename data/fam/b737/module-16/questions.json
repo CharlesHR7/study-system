@@ -1,0 +1,1372 @@
+[
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Fifteen modules of systems converge here: the transit check is where they are all read at once, on one aircraft, against one departure time.",
+      "whyOthersAreWrong": {
+        "B": "Each arrival gets its own complete transit check; a previous station's signed check covers that station's aircraft state, not this one.",
+        "C": "Documentation and defect close-out are part of the transit check itself, not an after-departure paperwork process — the release depends on them.",
+        "D": "The transit check has a defined content that does not shrink with the stop length; a short turnaround changes the staffing, not the inspection."
+      }
+    },
+    "id": "FAM-B737-M16-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "A structured exterior and servicing inspection between arrival and departure — walk-around, servicing states, defect reports and documentation closed out in the time the turnaround allows"
+      },
+      {
+        "id": "B",
+        "text": "A repeat of the arrival check at reduced scope: only the items the previous station flagged are re-inspected, because the full walk-around was already completed and signed for on the inbound leg"
+      },
+      {
+        "id": "C",
+        "text": "An exterior inspection only — the walk-around with its tyre, brake and leak checks — with servicing states and defect documentation handled by the station's paperwork process after departure"
+      },
+      {
+        "id": "D",
+        "text": "A servicing visit whose inspection content is set by the turnaround time available: on a short stop the walk-around is shortened to the fuel, doors and gear areas and the rest is deferred to the night stop"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01, Lesson 1.6 (servicing points and ramp safety) and Module 13 (gear) — integration item, no new facts",
+        "note": "",
+        "topic": "16.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the transit check, as this course has built it?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "transit-check"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Arrival discipline from Modules 01 and 13: secure the aircraft, then read it whole, then service it — in that order, every time.",
+      "whyOthersAreWrong": {
+        "A": "Powering up first crowds the airframe with cables and activity before the evidence — leaks, damage, wear — has been read; securing and reading come first.",
+        "B": "The walk-around is one complete read of the whole aircraft before servicing multiplies; splitting it around boarding leaves zones unread when the release decision is made.",
+        "D": "Fuelling is a servicing act that follows the inspection of the zones it surrounds; starting it first buries the gear and wing evidence under the operation."
+      }
+    },
+    "id": "FAM-B737-M16-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connect ground power and start the APU first so the aircraft is powered for the flight-deck checks, then walk the exterior while the servicing crews begin their work around the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Walk the arrival side first and complete the far side during boarding, so the inspection keeps pace with the turnaround and no zone is left waiting for access"
+      },
+      {
+        "id": "C",
+        "text": "Chocks and safety first, gear pins available as required, then the structured walk-around — tyres, brakes, gear, surfaces and leaks — before servicing connections multiply around the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "Chock the aircraft and begin fuelling at once, since the fuel load is on the critical path, and read the tyres, brakes and gear while the fuelling is in progress"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 13, Lessons 13.5–13.6 (pins, wheels, tyres) — integration item, no new facts",
+        "note": "",
+        "topic": "16.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The aircraft has just arrived. Which sequence respects the safety logic taught across this course?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "walk-around"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The transit check is the modules, walked. A mechanic who knows what lives behind each panel reads a different aircraft from one who is only looking for damage.",
+      "whyOthersAreWrong": {
+        "A": "The walk-around is applied systems knowledge: each zone is inspected against what that module taught lives there.",
+        "C": "Variant awareness matters, but the check's purpose is airworthiness state, not a census of the airframe.",
+        "D": "Fuelling is one servicing act inside the turnaround (Module 06), not the spine of the inspection."
+      }
+    },
+    "id": "FAM-B737-M16-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "Looking for anything shiny or obviously broken, since systems knowledge belongs to the hangar and the walk-around is a general condition check of the exterior"
+      },
+      {
+        "id": "B",
+        "text": "Reading each zone with its own module's eyes — gear and pins (13), surfaces and high-lift (14), intakes and exhausts (08/09), servicing points (01/06/07) — so nothing is 'just fuselage' on the way past"
+      },
+      {
+        "id": "C",
+        "text": "Counting doors and windows to confirm the variant, which is the check's main purpose which is why variant identification is checked twice during every transit visit"
+      },
+      {
+        "id": "D",
+        "text": "Following the fuel truck, because the walk-around is built around the fuelling operation and is therefore always performed by the same person who supervises the fuelling operation throughout the turnaround"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01, Lesson 1.3 (layout) and Module 14, Lesson 14.6 (ramp checks) — integration item, no new facts",
+        "note": "",
+        "topic": "16.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "During the walk-around you work nose to tail. What are you actually doing, in course terms?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "walk-around"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Two modules meet on one gear: Module 13's tyre limit is a hard limit, and Module 16's deferral discipline says an open MEL item's conditions must still match the aircraft in front of you — findings are dispositioned together, by data, never by the clock.",
+      "whyOthersAreWrong": {
+        "A": "A wheel change alters the gear the deferral describes; the MEL item's conditions and procedures must be verified against the aircraft as it now stands, not assumed from the original entry.",
+        "B": "One MEL item cannot carry another system's defect: the tyre is dispositioned under its own approved data and limits, not under the anti-skid item.",
+        "C": "An existing deferral accepts one defined inoperative item under its conditions — it is not a general acceptance of the gear in any degraded state."
+      }
+    },
+    "id": "FAM-B737-M16-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Change the wheel and dispatch on the existing anti-skid deferral without re-reading it, since the deferral was already accepted when it was first entered in the log"
+      },
+      {
+        "id": "B",
+        "text": "Defer the tyre under the anti-skid deferral's MEL item, because both findings are on the same gear and one deferral can carry the gear's defects as a single entry"
+      },
+      {
+        "id": "C",
+        "text": "Dispatch with both findings as they stand, because the anti-skid deferral proves the gear is already accepted in a degraded state, the tyre wear is a separate, slower problem, and a tyre that held pressure on the inbound sector has shown it can complete another one"
+      },
+      {
+        "id": "D",
+        "text": "Both findings are dispositioned together from the approved data: the tyre under Module 13's hard limit — wheel change or a deferral the data genuinely allows — and the anti-skid deferral's conditions re-checked against the aircraft as it stands"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 13, Lesson 13.6 (tyre limits) and Module 16, Lesson 16.3 (MEL deferral conditions) — integration item, no new facts",
+        "note": "",
+        "topic": "16.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Ten minutes into the transit check you find a main tyre with tread worn to the fabric. The technical log also carries an open deferral for an inoperative anti-skid channel on that same gear, and departure is in 40 minutes. What does the course's logic say?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Modules 02 and 07 meet on the stand: one source owns the buses at all times, the transfer between them is a deliberate act, and the APU's arrival changes two systems at once — electrical power and bleed air for the packs (Module 10).",
+      "whyOthersAreWrong": {
+        "A": "Batteries are a bridge for essential loads during a transfer (Module 02), not a power plan that carries the aircraft — packs included — through an unsequenced swap.",
+        "B": "Sources are not left paralleled as a standing state; the handover is an actual transfer of the buses from one source to the other, done in sequence.",
+        "D": "An electrically dead aircraft mid-turnaround is a failed handover, not a procedure: the incoming source is accepted before the outgoing one is removed."
+      }
+    },
+    "id": "FAM-B737-M16-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The order does not matter: ground power can be removed first and the APU started afterwards, because the batteries carry the whole aircraft, including the packs and the galley loads, for as long as the swap takes"
+      },
+      {
+        "id": "B",
+        "text": "Both sources stay connected in parallel for the whole turnaround, so no handover is needed at all: the APU is simply started and the ground cable removed whenever a mechanic is free to do it"
+      },
+      {
+        "id": "C",
+        "text": "It is a deliberate, sequenced handover: the APU is started and its generator accepted onto the buses before ground power comes off, so the aircraft is never left electrically dead — and the running APU also makes its bleed available for the packs"
+      },
+      {
+        "id": "D",
+        "text": "The APU is started only after pushback begins, so during the swap the aircraft waits electrically dead with the ground power off and the batteries isolated to save their charge"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 02, Lesson 2.4 (external power) and Module 07 (APU) — integration item, no new facts",
+        "note": "",
+        "topic": "16.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Mid-turnaround, the ground power unit must be swapped for APU power so the aircraft can be repositioned. What does the course say about this handover?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "servicing"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Servicing and Turnaround Flow",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.2",
+        "title": "Servicing and Turnaround Flow"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Fuelling is the turnaround's highest-energy routine act: Module 06's panel discipline, quantity cross-checks and stop-on-doubt rule all apply at once.",
+      "whyOthersAreWrong": {
+        "B": "Distribution is part of the fuelling task itself (Module 06): the NG does not re-trim a wrong tank distribution in flight.",
+        "C": "Fuelling with passengers boarding is a controlled, procedure-bound operation — the controls are the point, not a blanket ban.",
+        "D": "Quantity verification belongs to the fuelling operation while it happens (Module 06); a later gauge reading does not retroactively supervise an unwatched uplift."
+      }
+    },
+    "id": "FAM-B737-M16-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "The refuel panel is manned as required, quantities are being verified against the flight plan figure, bonding/safety rules are observed, and the operation stops the moment anything disagrees"
+      },
+      {
+        "id": "B",
+        "text": "The total quantity and the panel discipline matter, but the distribution between tanks may be left to even out in flight, since the fuel pumps feed the engines from whichever tank the system selects"
+      },
+      {
+        "id": "C",
+        "text": "Boarding must always be finished before fuelling may begin, in every case and at every airport, with no approved procedure ever permitting the two together"
+      },
+      {
+        "id": "D",
+        "text": "The panel operator may hand the fuelling over to the flight crew's fuel-quantity cross-check at departure, since the gauges give the final verified figure once boarding is complete"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 06, Lessons 6.3–6.5 (refuel panel, fuel safety) — integration item, no new facts",
+        "note": "",
+        "topic": "16.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Fuelling is in progress with passengers boarding. Which conditions from Module 06 must all hold?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "fuelling"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Servicing and Turnaround Flow",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.2",
+        "title": "Servicing and Turnaround Flow"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The turnaround ends the way Module 13 said it must: everything installed for the ground comes off for the flight, counted, verified and communicated.",
+      "whyOthersAreWrong": {
+        "A": "The pin count closes at the station that installed them, before this departure — it is not handed to the next station to discover.",
+        "B": "Ground power is disconnected and clear before the aircraft moves; nothing is unplugged from a moving aircraft.",
+        "C": "Communication is established before the manoeuvre starts; a pushback that begins without it is not corrected by the driver's familiarity."
+      }
+    },
+    "id": "FAM-B737-M16-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "The gear pins are counted in by the incoming station's crew on arrival, so the departing crew only needs the bypass pin state confirmed for the push and the chocks pulled"
+      },
+      {
+        "id": "B",
+        "text": "The ground power cable stays connected until engine start as the APU takes over, and it is removed by the headset operator once the pushback is already under way"
+      },
+      {
+        "id": "C",
+        "text": "Headset communication is established after the push begins if the tug driver is experienced on the stand, because the first part of the push is a straight line he knows well and has pushed a hundred times before"
+      },
+      {
+        "id": "D",
+        "text": "Pins counted in, bypass pin state correct for the push, chocks and ground equipment clear, headset communication established — the remove-before-flight discipline of Module 13 completed and verified"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01, Lesson 1.6 and Module 13, Lesson 13.4 (towing/pushback) — integration item, no new facts",
+        "note": "",
+        "topic": "16.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Departure time: pushback is requested. Which items from this course close out the ground phase?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "turnaround"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Servicing and Turnaround Flow",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.2",
+        "title": "Servicing and Turnaround Flow"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Turnaround diagnosis is chain diagnosis: source (07/10), distribution (10), user (11) — the order Modules 07–11 were taught in is the order they are checked in.",
+      "whyOthersAreWrong": {
+        "A": "No bleed, no pack — Module 11's packs eat what Module 10's system serves.",
+        "C": "Pressurization controls pressure, not temperature; the complaint lives in the bleed-to-pack chain.",
+        "D": "A warm cabin can be the first sign of a bleed or pack defect; comfort reports are read as system reports."
+      }
+    },
+    "id": "FAM-B737-M16-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the air conditioning system: bleed state cannot affect cabin temperature because the packs are electrically driven and independent of the bleed system in all modes"
+      },
+      {
+        "id": "B",
+        "text": "Pneumatics and air conditioning together: APU bleed supply (Module 10) feeding the packs (Module 11) — the check works the chain from source to pack before blaming either end"
+      },
+      {
+        "id": "C",
+        "text": "Only the pressurization system, since cabin temperature is an outflow-valve function since the outflow valve position is what the temperature controllers actually modulate in all cases"
+      },
+      {
+        "id": "D",
+        "text": "The complaint is a comfort item that never justifies opening the chain at all at an outstation, where the only correct action is to defer it to the main base in all cases"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 10 (pneumatics) and Module 11 (air conditioning) — integration item, no new facts",
+        "note": "",
+        "topic": "16.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a hot day the cabin is reported too warm on the ground with the APU running. Which course systems meet in this complaint?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Servicing and Turnaround Flow",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.2",
+        "title": "Servicing and Turnaround Flow"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The MEL is not a label for a decision already taken — it is the approved list that decides: item, conditions, procedures, deadline. A defect the list does not cover as deferrable does not dispatch.",
+      "whyOthersAreWrong": {
+        "A": "A remembered reference is not the list: the item must be found in the operator's approved MEL and its terms met for this defect, on this aircraft.",
+        "B": "The placard announces a completed deferral; it does not create one — the item's conditions and procedures come first.",
+        "D": "Crew acceptance follows a valid deferral; it cannot substitute for the MEL item, its conditions or its deadline."
+      }
+    },
+    "id": "FAM-B737-M16-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing is missing: any defect the crew can operate with may be deferred by writing the MEL reference the mechanic remembers from the last similar defect, provided the crew is told before departure"
+      },
+      {
+        "id": "B",
+        "text": "Only the placard is missing: once the controller is placarded inoperative, the MEL conditions are treated as satisfied for the rest of the repair interval"
+      },
+      {
+        "id": "C",
+        "text": "Everything that makes a deferral real: the item must appear in the operator's approved MEL — derived from the master MEL — as deferrable for this defect, with its conditions, procedures and repair deadline satisfied before dispatch"
+      },
+      {
+        "id": "D",
+        "text": "Only the captain's agreement is missing: a deferral is valid once the crew accepts the item, because the MEL is the crew's dispatch document in the first place and their signature closes the entry"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: MEL philosophy (public) framed in Module 01, Lesson 1.5 (the MEL/CDL idea) — integration item, no new facts",
+        "note": "",
+        "topic": "16.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the turnaround, a pack temperature controller fails its test. A mechanic says: 'Just defer it — write MEL on the log entry.' What is missing from that suggestion, in the terms Module 01 introduced?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "mel"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "MEL and Dispatch Awareness: Can It Go?",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.3",
+        "title": "MEL and Dispatch Awareness: Can It Go?"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A/B/C/D is a clock scale: as specified, three days, ten days, one hundred and twenty days in the standard scheme — the letter on the placard is a date with the hangar.",
+      "whyOthersAreWrong": {
+        "A": "Categories are deadlines, not amnesia — C is the ten-day class of the standard A/B/C/D scale.",
+        "B": "The letters grade repair time, not price: category C is a ten-day clock, and no discount or parts negotiation changes a deadline set by the approved list.",
+        "C": "Intervals are extended only by the approved process, never by operational need at the gate."
+      }
+    },
+    "id": "FAM-B737-M16-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The defect may be carried until the next scheduled hangar visit whenever that falls, because category C is the open-ended class of the scale, counted from the day of the original defect"
+      },
+      {
+        "id": "B",
+        "text": "A discount on the repair, since category C parts are cheaper because deferred items are negotiated with the parts supplier at a reduced rate"
+      },
+      {
+        "id": "C",
+        "text": "Authority for the crew to extend the interval if the operation needs the aircraft in writing, at the gate, if the commander signs the extension in the technical log"
+      },
+      {
+        "id": "D",
+        "text": "A repair interval: the defect must be repaired within the category C period (the standard ten-day class) counted as the MEL prescribes, or the aircraft stops flying the item"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: MEL repair-interval category scheme taught in Module 01, Lesson 1.5 (documents), restated in Lesson 16.3 — integration item, no new facts",
+        "note": "",
+        "topic": "16.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A defect is deferred today under a category C MEL item. The aircraft is then scheduled onto a rotation that would keep it away from a maintenance base for the next two weeks. What does the category on the placard mean for that plan?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "mel"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "MEL and Dispatch Awareness: Can It Go?",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.3",
+        "title": "MEL and Dispatch Awareness: Can It Go?"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "MEL for systems that do not work, CDL for parts that are not there: Module 01's document map earns its keep at exactly this moment.",
+      "whyOthersAreWrong": {
+        "B": "Missing external parts are the CDL's home ground — using only the MEL misses the document written for exactly this case.",
+        "C": "The CDL exists because some missing parts are dispatchable with stated conditions and penalties — and some are not; the list decides.",
+        "D": "Dispatch with a configuration deviation is an approved-data decision, not a judgement call."
+      }
+    },
+    "id": "FAM-B737-M16-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CDL (configuration deviation list) covers missing external parts and airframe configuration items, with any performance penalties it states; the MEL covers inoperative equipment and systems"
+      },
+      {
+        "id": "B",
+        "text": "The MEL covers everything, including missing structure, so the CDL is never consulted so a missing panel is entered in the MEL like any other deferred defect item in the same way as a system deferral, with the same repair clock"
+      },
+      {
+        "id": "C",
+        "text": "Neither: a missing panel always grounds the aircraft until replaced with any of its stated conditions or performance penalties applied to the flight"
+      },
+      {
+        "id": "D",
+        "text": "The flight crew's judgement, recorded in the voyage report, is the deciding document supported by the station manager's approval when the panel is a small one"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01, Lesson 1.5 (MEL/CDL idea) and Module 14 (external surfaces) — integration item, no new facts",
+        "note": "",
+        "topic": "16.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A small external access panel is found missing after arrival. Which document family decides whether the aircraft can dispatch, and why is it not simply 'the MEL'?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "mel",
+      "cdl"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "MEL and Dispatch Awareness: Can It Go?",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.3",
+        "title": "MEL and Dispatch Awareness: Can It Go?"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A deferral is a small maintenance task with paperwork, not a paperwork trick with a sticker: procedure, placard, log, crew — the four legs of every valid MEL dispatch.",
+      "whyOthersAreWrong": {
+        "A": "The log entry is part of the deferral itself and must exist before departure; a deferral opened after the flight it authorised is not traceable.",
+        "C": "The (M) procedure is a condition of this dispatch, not a task that can be scheduled later — without it the MEL item's terms are not met.",
+        "D": "A previous deferral closed with its repair; each new occurrence is dispositioned and documented on its own terms."
+      }
+    },
+    "id": "FAM-B737-M16-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "The MEL procedure and the placard are done, and the technical-log entry is made at the next station, where the deferral is formally opened in the operator's system"
+      },
+      {
+        "id": "B",
+        "text": "The full deferral is executed as written: the MEL's maintenance procedure done, the item placarded, the entry made in the technical log, and the crew informed — all of it, not just the convenient parts"
+      },
+      {
+        "id": "C",
+        "text": "The item is placarded and logged, and the MEL's maintenance procedure is scheduled as the first task at the next base, since the procedure does not affect the next sector and the aircraft is needed for the morning departure"
+      },
+      {
+        "id": "D",
+        "text": "The deferral is valid because the same defect was deferred on this aircraft last week and the paperwork from that deferral is still current in the system"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 03 (indicating/BITE) and Module 16, Lesson 16.3 — integration item, no new facts",
+        "note": "",
+        "topic": "16.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A system fails its power-up test on the turnaround, but the MEL lists it as deferrable with a maintenance procedure. What makes the deferral valid?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "mel",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "MEL and Dispatch Awareness: Can It Go?",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.3",
+        "title": "MEL and Dispatch Awareness: Can It Go?"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Modules 09 and 12 taught the same lesson in different fluids: a leak is a story with a source, a rate and a limit — read all three before deciding anything.",
+      "whyOthersAreWrong": {
+        "A": "Wiping first destroys the evidence — fluid identity, source and rate — that the disposition has to be built on; a short re-check window proves nothing about the leak rate in flight.",
+        "B": "Assumption is not identification: hydraulic fluid and condensate are distinguished by evidence, not by optimism.",
+        "C": "Topping up without finding the source converts a leak into an in-flight quantity loss (Module 12)."
+      }
+    },
+    "id": "FAM-B737-M16-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wipe it clean and re-check it at the end of the turnaround; a streak that does not return in that time was residual fluid from the last servicing, and no further action is needed beyond the log entry"
+      },
+      {
+        "id": "B",
+        "text": "Note its position and compare it with the air conditioning drain points from Module 11; if it sits below a drain mast, record it as condensate and continue the turnaround"
+      },
+      {
+        "id": "C",
+        "text": "Top up the affected reservoir to the full mark and dispatch, recording the uplift in the log, because a reservoir that still reads above minimum has margin for the next sector"
+      },
+      {
+        "id": "D",
+        "text": "Treat it as a finding: identify the fluid and its source by location and system knowledge, quantify it against the approved limits, and disposition it — never wipe it away and walk on"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 12 (hydraulics) and Module 09, Lesson 9.5 (abnormal clues) — integration item, no new facts",
+        "note": "",
+        "topic": "16.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Under the aircraft you find a fresh wet streak below a hydraulic bay and a slowly growing drip. What is the course-correct response?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "abnormal"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.4",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.4",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Abnormal-clue craft is pattern craft: single clues get limits, converging clues get escalation. Module 09's engine taught the pattern; the capstone applies it.",
+      "whyOthersAreWrong": {
+        "A": "Feathers and dust are ramp normality; neither is a trend, and they point at nothing together.",
+        "B": "Both are explained by the arrival itself and are checked against their own limits, not escalated as a pair.",
+        "D": "Cabin defects are logged and deferred by their own rules; they are not an airworthiness escalation pair."
+      }
+    },
+    "id": "FAM-B737-M16-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single bird feather near a gear door and a slightly dusty brake pack after a flight through an area where bird activity was reported by other crews when the aircraft is parked into wind"
+      },
+      {
+        "id": "B",
+        "text": "A warm tyre after a long taxi-in and a compressed tail skid indication by an arrival at a heavy weight on a short runway in high ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "Metal particles reported in an engine's chip indication together with a rising vibration trend — two independent clues pointing at the same engine (Module 09)"
+      },
+      {
+        "id": "D",
+        "text": "A coffee spill reported in the cabin and a dim reading light through the normal cabin defect process at the next main base visit"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 08/09 (powerplant clues) and Module 13 (gear) — integration item, no new facts",
+        "note": "",
+        "topic": "16.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which combination on one walk-around most deserves escalation before departure?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "abnormal"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.4",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.4",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Module 15's chain — sensors, computers, servos — plus Module 03's BITE memory: intermittent faults are investigated in the data the aircraft kept, not in opinions at the gate.",
+      "whyOthersAreWrong": {
+        "A": "A pass on the ground does not erase an in-flight disagree; the stored fault history is the evidence that matches the report.",
+        "C": "Precautionary box-swapping without evidence violates the sensor-first order of Module 15 and usually moves the fault, not fixes it.",
+        "D": "Deferring an investigation to the next crew is not a maintenance disposition of a reported defect."
+      }
+    },
+    "id": "FAM-B737-M16-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Release with 'ground tested serviceable' because the test is the strongest evidence available including a repeat engagement check of the autopilot on both channels before departure including a check of the standby sources that feed the same indications"
+      },
+      {
+        "id": "B",
+        "text": "Record the report faithfully, interrogate the systems' own fault memories per the approved data, and disposition from that evidence — a 'no fault found' written without the interrogation is not a disposition"
+      },
+      {
+        "id": "C",
+        "text": "Replace the flight control computers as a precaution before the next sector whenever the same report has been made twice in the aircraft's recent history"
+      },
+      {
+        "id": "D",
+        "text": "Ask the crew to monitor it on the next flight and report again if it recurs as an open item in the log for the following sector's crew to evaluate in flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 05 (navigation sensors) and Module 15, Lesson 15.5 (sensor-first thinking) — integration item, no new facts",
+        "note": "",
+        "topic": "16.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "The crew reports the autopilot 'felt unreliable' in turbulence and one air data source disagreed briefly. On the ground everything tests normal. What is the defensible line action?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "abnormal",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.4",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.4",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A deferral is a complete record with a running clock (Lessons 16.3 and 16.5): when the clock ends, the authorisation ends. The record also exposes the gap — traceability means the expired state is faced and reported, never papered over.",
+      "whyOthersAreWrong": {
+        "B": "Safe outcomes do not extend approved intervals; the MEL clock is a hard limit, and flying past it creates a compliance gap, not a custom.",
+        "C": "Restarting an interval is an approved-process act with its own authority; a line entry with a fresh date against an expired item is re-dating, not renewal.",
+        "D": "Reclassifying an airworthiness defect into the cabin log hides it from the deferral system; the defect's category follows its nature, not the paperwork problem it causes."
+      }
+    },
+    "id": "FAM-B737-M16-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "The expired deferral no longer authorises dispatch: the defect must be repaired, or a new disposition obtained through the approved process, before any further flight — and the flights since expiry are a traceability problem to report, not a precedent"
+      },
+      {
+        "id": "B",
+        "text": "The deferral continues by custom: because the aircraft has already flown safely past the deadline, the interval is treated as extended until the next base visit, where the paperwork can be regularised and the defect carried on the same placard in the meantime"
+      },
+      {
+        "id": "C",
+        "text": "The arriving mechanic renews the deferral by entering today's date against the same MEL item, restarting the interval from the arrival station, since the defect itself has not changed in any way"
+      },
+      {
+        "id": "D",
+        "text": "The defect is reclassified as a cabin-log item for the next sector, because an expired technical-log deferral can be carried as a lower-category record until base"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01, Lesson 1.5 (maintenance documents) and Module 16, Lesson 16.3 — integration item, no new facts",
+        "note": "",
+        "topic": "16.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "An aircraft arrives with a placarded defect whose MEL repair interval, shown in the technical log, expired two days ago. The defect itself is unchanged and the aircraft has flown since. What is the correct position?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "documentation"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.5",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.5",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The signature closes the loop the whole course walked: inspect by the data, disposition by the data, record by the data — then sign for exactly that.",
+      "whyOthersAreWrong": {
+        "A": "Open deferrals are part of the released state — the release certifies the aircraft with them recorded, not an aircraft magically free of defects.",
+        "B": "Crew acceptance follows the release and does not create it; the certifying signature is itself the airworthiness act.",
+        "C": "The release certifies the state as inspected and recorded at that moment, not a warranty of serviceability until the next check."
+      }
+    },
+    "id": "FAM-B737-M16-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "That the aircraft is free of defects for the next sector, because an open defect of any kind would have prevented the release from being signed at all"
+      },
+      {
+        "id": "B",
+        "text": "That the work recorded was carried out, with the aircraft's fitness for flight then established by the crew's acceptance walk and signature"
+      },
+      {
+        "id": "C",
+        "text": "That the aircraft will remain serviceable until its next scheduled check, provided the recorded work was done to the approved data and no new defect is reported by the crew in the meantime"
+      },
+      {
+        "id": "D",
+        "text": "That the work done and the inspections required were carried out per the approved data, the aircraft's state — including every open deferral — is as recorded, and the aircraft is fit for the intended flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 01 (documents) and Module 16, Lessons 16.1–16.3 — integration item, no new facts",
+        "note": "",
+        "topic": "16.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the release to service at the end of a transit actually certify?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "release"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.5",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.5",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The MEL clock (16.3) and the release signature (16.5) meet here: nobody signs an aircraft into a state the approved data has already ended.",
+      "whyOthersAreWrong": {
+        "A": "The interval is a hard limit on the aircraft's operation, not a calendar technicality: a flight that would overrun it may not be dispatched into.",
+        "C": "Recording an overrun does not authorise one; expiry is a dispatch decision made on the ground with the approved data, before departure.",
+        "D": "A note from maintenance control is not the approved extension process; only that process, completed before dispatch, can move an interval."
+      }
+    },
+    "id": "FAM-B737-M16-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dispatch, because the interval is counted in calendar days from the deferral and a flight that lands after midnight on the expiry day is still inside the final day"
+      },
+      {
+        "id": "B",
+        "text": "The aircraft cannot be dispatched into a flight that would overrun the interval: the repair, an approved extension process, or a re-plan of the aircraft's use must come first"
+      },
+      {
+        "id": "C",
+        "text": "Dispatch to the destination where the repair facility sits, recording the overrun in the log, because the MEL interval governs departure from a base, not arrival after a long sector"
+      },
+      {
+        "id": "D",
+        "text": "Ask the operator's maintenance control to note the overrun as accepted in the log, and dispatch on that note until the aircraft reaches the repair station"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 16, Lessons 16.3–16.5 — integration item, no new facts",
+        "note": "",
+        "topic": "16.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "A deferral's repair interval will expire during the aircraft's next long flight. What is the correct handling?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "documentation"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.5",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.5",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Data discipline under pressure: the limit, the trend and the record decide — precedent, haste and seniority are inputs to where you look, never substitutes for the disposition itself.",
+      "whyOthersAreWrong": {
+        "A": "Yesterday's acceptance was a disposition of yesterday's leak; a worsening trend is new evidence and must be dispositioned as found today.",
+        "B": "A deferral without the measurement skips the evidence the disposition stands on — and the MEL is applied to a quantified finding, not used as a shortcut around one.",
+        "D": "Seniority is a resource, not a reference: the entry must record a disposition from the approved data, whoever suggested where to look."
+      }
+    },
+    "id": "FAM-B737-M16-019",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dispatch on yesterday's precedent and add your own entry noting the trend, because a leak inside its limit has already been accepted in this same state on the previous sectors and the trend is a matter for the next scheduled check"
+      },
+      {
+        "id": "B",
+        "text": "Defer the item under the MEL without measuring the leak, to be safe and fast, since a deferral protects the departure and the measurement can be made at the next station, where the ground time is longer"
+      },
+      {
+        "id": "C",
+        "text": "Disposition it from the approved data for this exact aircraft: quantify the leak against its limit, read the trend in the log, and let that evidence — not the clock or yesterday's flight — decide between dispatch, deferral or repair, and record the decision"
+      },
+      {
+        "id": "D",
+        "text": "Follow the senior colleague's call and record his decision in the log as the disposition, because ramp experience with this fleet is the fastest reliable guide to a trending leak"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: whole course (Modules 01–15) — review item, no new facts",
+        "note": "",
+        "topic": "16.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "During the transit check you find a small hydraulic leak within limits but trending worse across the last three log entries. Two pressures compete: departure in 30 minutes, and a senior colleague who says 'it flew fine yesterday.' Which response is the course's habit in action?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "review"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.6",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.6",
+        "title": "Capstone Review"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The course's redundancy grammar repeats across systems: normal, alternate, standby — sized in that order, independent by design.",
+      "whyOthersAreWrong": {
+        "B": "Neither standby is a duplicate main system — both are smaller reserves sized for the essential loads.",
+        "C": "Standby systems exist for the failure case in flight; ground servicing uses ground sources.",
+        "D": "Independence is the point: the reserves are separate so one failure cannot take both."
+      }
+    },
+    "id": "FAM-B737-M16-020",
+    "options": [
+      {
+        "id": "A",
+        "text": "Standby electrical power (Module 02) and the standby hydraulic system (Module 12): each is a deliberately smaller, independent reserve that keeps the essentials alive when a main system is lost"
+      },
+      {
+        "id": "B",
+        "text": "Standby power is a second APU, and standby hydraulics is a second set of main pumps installed in the tail cone as a complete spare electrical and hydraulic power source"
+      },
+      {
+        "id": "C",
+        "text": "Standby systems are ground-only, used for servicing when the mains are shut down and are therefore the first systems checked whenever the aircraft is powered on the ground at the start of every turnaround"
+      },
+      {
+        "id": "D",
+        "text": "The two standby systems share one reservoir and one battery between them so that a single ground power connection can run both reserves during servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Module 02 (standby power) and Module 12 (standby hydraulics) — integration item, no new facts",
+        "note": "",
+        "topic": "16.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Two different modules taught a 'standby' system with the same design idea. Which pairing is correct?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "review",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.6",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.6",
+        "title": "Capstone Review"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "That is the capstone in one aircraft: three modules, three dispositions, one signature — the course ends where the job begins.",
+      "whyOthersAreWrong": {
+        "A": "A brake at its wear limit is not routine paperwork, an APU oil quantity is a limit check rather than an assumption, and no finding is dispositioned 'after departure'.",
+        "B": "Three systems, three disciplines: collapsing them into one guessed cause abandons the evidence each one offers.",
+        "C": "The release covers the whole recorded state of the aircraft, not the crew's ranking of it."
+      }
+    },
+    "id": "FAM-B737-M16-021",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prioritise the brake item only; the APU oil is a routine top-up and the temperature complaint is comfort, so the other two can be written up after departure and closed at the next base"
+      },
+      {
+        "id": "B",
+        "text": "Treat all three as one electrical fault, since all three reached the log through the indicating system and share its power supply, so one BITE check dispositions the set — a single power fault can corrupt several unrelated indications at once"
+      },
+      {
+        "id": "C",
+        "text": "Ask the crew which one they care about and fix only that one before release, recording the other two as accepted for the next base visit"
+      },
+      {
+        "id": "D",
+        "text": "Each finding goes to its own module's discipline — APU servicing quantities and limits for the oil (07), a hard wear limit for the brake (13), the bleed-to-pack chain for the temperature (11) — and the release waits until all three are dispositioned"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Ramp & Transit Capstone",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Synthesis: Modules 07, 11 and 13 — integration item, no new facts",
+        "note": "",
+        "topic": "16.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Final scenario: the turnaround shows (a) the APU oil quantity found low at its servicing check, (b) a brake wear pin at its limit, and (c) a cabin temperature complaint. Which response integrates the course correctly?",
+    "tags": [
+      "variant-737ng",
+      "capstone",
+      "review",
+      "scenario"
+    ],
+    "tcSectionCode": "05",
+    "tcSectionTitle": "B737 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "16.6",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "16",
+        "title": "B737 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "16.6",
+        "title": "Capstone Review"
+      }
+    ],
+    "version": 1
+  }
+]
