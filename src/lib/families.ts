@@ -172,10 +172,10 @@ export const FAMILIES: Family[] = [
     locale: 'site',
     homeRoute: '/app/easa',
     products: [
-      { id: 'easa-a', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b1', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b2', questions: 940, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b3', questions: 1552, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-a', questions: 2432, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b1', questions: 2592, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b2', questions: 1980, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b3', questions: 2592, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
       {
         id: 'easa-bundle',
         oneTime: { founding: 'C$94.40', regular: 'C$122.40' },
