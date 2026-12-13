@@ -476,6 +476,7 @@ const COURSE_EN_NAME: Record<string, string> = {
   hf1: 'Human Factors One',
   dgr1: 'Dangerous Goods One',
   cs1: 'Chemical Safety One',
+  insp1: 'Aircraft Inspection One',
 };
 
 const TIER_EN_NAME: Record<CourseTier, string> = {

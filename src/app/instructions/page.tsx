@@ -159,6 +159,9 @@ export default async function InstructionsPage() {
                 <p className="mt-2 text-sm text-[#334155]">
                   <T k="insFamB737" />
                 </p>
+                <p className="mt-2 text-sm text-[#334155]">
+                  <T k="insTrainingInsp1" />
+                </p>
               </div>
             </CardContent>
           </Card>

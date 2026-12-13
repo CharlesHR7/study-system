@@ -113,7 +113,7 @@ type LicenseWithModules = Exclude<LicenseId, 'regs'>;
 // para "é treinamento": isTrainingCourse() em lib/fam/courses.ts —
 // manter as duas listas sincronizadas (a tríade hf1 · dgr1 · cs1 em
 // produção, K-18/K-19).
-const TRAINING_COURSE_SLUGS = new Set(['hf1', 'dgr1', 'cs1']);
+const TRAINING_COURSE_SLUGS = new Set(['hf1', 'dgr1', 'cs1', 'insp1']);
 
 function famCourseHome(slug: string): string {
   return TRAINING_COURSE_SLUGS.has(slug)

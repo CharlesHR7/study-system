@@ -27,6 +27,11 @@ export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set([
   // F exactly as for hf1/dgr1; the January 2027 checkpoint judges F vs A
   // for the whole Training triad together.
   'fam-cs1',
+  // Aircraft Inspection One — full production 13 Dec 2026 (owner
+  // approval of Option B); Alternative F exactly as for the triad;
+  // the January 2027 checkpoint judges F vs A for the whole Training
+  // shelf together.
+  'fam-insp1',
 ]);
 
 /**

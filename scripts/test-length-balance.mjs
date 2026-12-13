@@ -10,7 +10,7 @@
    (2) a taxa de itens com a chave unicamente mais longa, por curso,
        fica em torno do acaso (~25%); esta guarda falha acima de 40%
        (tecto de regressão, não a meta — a meta de produção é 20–35%).
-   Âmbito: pools dos cursos Training (hf1, dgr1, cs1), que alimentam
+   Âmbito: pools dos cursos Training (hf1, dgr1, cs1, insp1), que alimentam
    os testes rápidos de lição, as provas de módulo e as Provas Finais;
    e os bancos de licenças já reequilibrados no programa autorizado
    a 7/dez/2026 (lista BANKS abaixo — um banco entra quando o lote
@@ -31,7 +31,7 @@ function check(label, cond, extra = '') {
   }
 }
 
-const COURSES = ['hf1', 'dgr1', 'cs1'];
+const COURSES = ['hf1', 'dgr1', 'cs1', 'insp1'];
 const FLAG_RATIO = 1.25;
 const RATE_CEILING = 0.40;
 
