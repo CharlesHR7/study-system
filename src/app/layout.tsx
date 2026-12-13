@@ -5,9 +5,9 @@ import { LanguageProvider } from '@/lib/i18n';
 
 const inter = Inter({ subsets: ['latin'] });
 
-const SITE_TITLE = 'Hangar 101 — AME One';
+const SITE_TITLE = 'Hangar 101 — Aircraft Maintenance Exam Prep & Training';
 const SITE_DESCRIPTION =
-  'Study for your Transport Canada AME licence exams: 1,400+ commented practice questions, a permanent electronic logbook, A220 familiarization training (FAM One) and the Hub One mechanics community.';
+  'Prepare for AME (Transport Canada), FAA, ANAC and EASA Part-66 licence exams: commented question banks, aircraft familiarization and training courses, and a permanent electronic logbook.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://hangar101.app'),
