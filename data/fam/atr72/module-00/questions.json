@@ -1,0 +1,652 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Familiarization is orientation-level knowledge: layout, locations, normal indications and safety habits. It does not certify you on the type.",
+      "whyOthersAreWrong": {
+        "A": "A type rating comes from approved type training, not from a familiarization course.",
+        "C": "Certification authority comes from your licence and the operator's approvals, not from this course.",
+        "D": "No line maintenance approval of any kind is granted by completing this course."
+      }
+    },
+    "id": "FAM-ATR72-M00-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "A type rating on the ATR 72, valid for line maintenance release"
+      },
+      {
+        "id": "B",
+        "text": "A working orientation map of the aircraft — not certification on the type"
+      },
+      {
+        "id": "C",
+        "text": "Authority to certify ATR 72 maintenance work and sign the release to service"
+      },
+      {
+        "id": "D",
+        "text": "An ATR 72-202 line maintenance approval issued by the operator"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "course front matter — familiarization scope and disclaimer",
+        "note": "House FAM pattern: familiarization is a training aid, not a type course and not a certification.",
+        "topic": "0.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Completing this ATR 72 familiarization course gives you:",
+    "tags": [
+      "variant-72-202",
+      "familiarization",
+      "scope"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The course is anchored on the ATR 72-202. Every variant-specific value in it belongs to that variant unless a stem says otherwise.",
+      "whyOthersAreWrong": {
+        "B": "The -600 appears only as orientation notes in the differences module, never as the anchor.",
+        "C": "The -500 is the subject of the differences module (Module 12), not the baseline of the course.",
+        "D": "The ATR 42 is the smaller member of the family; this course is about the ATR 72."
+      }
+    },
+    "id": "FAM-ATR72-M00-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "ATR 72-202"
+      },
+      {
+        "id": "B",
+        "text": "ATR 72-600"
+      },
+      {
+        "id": "C",
+        "text": "ATR 72-500"
+      },
+      {
+        "id": "D",
+        "text": "ATR 42-500"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "EASA TCDS EASA.A.084 (ATR 42 / ATR 72)",
+        "locator": "Models list — ATR 72-101, -102, -201, -202, -211, -212, -212A",
+        "note": "The course declares the ATR 72-202 as its anchor variant in this module; other variants appear only in the differences module.",
+        "topic": "0.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which variant is the anchor variant of this course — the one every value and description in it is scoped to?",
+    "tags": [
+      "variant-72-202",
+      "anchor variant",
+      "scope"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The course's topic base is the ATR 72-202 training material shared by Douglas Oliveira, a colleague who works with ATRs. The lessons and questions are original writing built on that base and checked against public type documentation.",
+      "whyOthersAreWrong": {
+        "A": "ATR did not supply this course's source material; the credit belongs to Douglas Oliveira.",
+        "B": "The material came from a named colleague, not from an anonymous forum.",
+        "C": "The source is a working colleague on the ATR, not a retired ATR 42 captain."
+      }
+    },
+    "id": "FAM-ATR72-M00-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ATR factory training department in Toulouse"
+      },
+      {
+        "id": "B",
+        "text": "An anonymous internet forum for turboprop pilots"
+      },
+      {
+        "id": "C",
+        "text": "A retired ATR 42 captain living in Brazil"
+      },
+      {
+        "id": "D",
+        "text": "Douglas Oliveira, a colleague who works with ATR aircraft"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "course front matter — source credit",
+        "note": "Douglas Oliveira shared the ATR 72-202 training material knowing it would feed this course; he is credited on the course.",
+        "topic": "0.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The ATR 72-202 training material this course is built from was shared by:",
+    "tags": [
+      "variant-72-202",
+      "source",
+      "credit"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Training material is frozen at issue and is never a reference for real work. The operator's current, approved data governs every real task.",
+      "whyOthersAreWrong": {
+        "A": "A lesson is teaching material; it never outranks approved maintenance data.",
+        "B": "Print dates do not decide authority — approval status and currency in the operator's system do.",
+        "D": "An older document is not safer by default; superseded data can be dangerously out of date."
+      }
+    },
+    "id": "FAM-ATR72-M00-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lesson, because it was written for this course"
+      },
+      {
+        "id": "B",
+        "text": "Whichever document was printed most recently"
+      },
+      {
+        "id": "C",
+        "text": "The current approved data, every time"
+      },
+      {
+        "id": "D",
+        "text": "The older document, because it is more conservative"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "FAA-H-8083-31B (Aviation Maintenance Technician Handbook — Airframe)",
+        "locator": "maintenance data — work is performed to current approved technical data",
+        "note": "Training material is a snapshot for teaching; live maintenance always follows the operator's current approved data.",
+        "topic": "0.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "You find a difference between something stated in a lesson of this course and the operator's current approved data. What wins?",
+    "tags": [
+      "variant-72-202",
+      "approved data",
+      "familiarization"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "ATA 52 is Doors on the ATR as on other types — that is why Module 1 covers the door layout under the ATA 52 essentials.",
+      "whyOthersAreWrong": {
+        "A": "Landing gear is ATA 32.",
+        "C": "Propellers are ATA 61.",
+        "D": "Air conditioning is ATA 21."
+      }
+    },
+    "id": "FAM-ATR72-M00-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "Landing gear"
+      },
+      {
+        "id": "B",
+        "text": "Doors"
+      },
+      {
+        "id": "C",
+        "text": "Propellers"
+      },
+      {
+        "id": "D",
+        "text": "Air conditioning"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "ATA iSpec 2200 (Air Transport Association)",
+        "locator": "chapter list — 52 Doors (32 Landing Gear, 61 Propellers, 21 Air Conditioning)",
+        "note": "The ATA numbering is the same map on almost every transport aircraft type.",
+        "topic": "0.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the ATA chapter system used by the ATR documentation, ATA 52 covers:",
+    "tags": [
+      "variant-72-202",
+      "ata",
+      "documentation"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the ATR Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the ATR Documentation Set"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The TSM (Troubleshooting Manual) is the fault isolation book of the ATR documentation set: you enter with a reported fault and follow its logic to the cause.",
+      "whyOthersAreWrong": {
+        "A": "The IPC identifies parts and part numbers; it does not isolate faults.",
+        "B": "The SRM covers structural damage assessment and repair, not system troubleshooting.",
+        "C": "The WBM covers loading, datum and centre of gravity data, not fault isolation."
+      }
+    },
+    "id": "FAM-ATR72-M00-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Illustrated Parts Catalogue (IPC)"
+      },
+      {
+        "id": "B",
+        "text": "Structural Repair Manual (SRM)"
+      },
+      {
+        "id": "C",
+        "text": "Weight and Balance Manual (WBM)"
+      },
+      {
+        "id": "D",
+        "text": "Troubleshooting Manual (TSM)"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "locator": "ATR documentation set — 'The TSM (Troubleshooting Manual) carries fault isolation — the guided path from a reported fault to its cause'",
+        "note": "Course-source locator stating the TSM's fault-isolation role directly; the same manual family is described by function in Lesson 0.2.",
+        "topic": "0.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the ATR documentation set, fault isolation — the guided path from a reported fault to its cause — is the job of the:",
+    "tags": [
+      "variant-72-202",
+      "documentation",
+      "tsm"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the ATR Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the ATR Documentation Set"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "S1000D is the international specification for producing technical publications as self-contained data modules, instead of monolithic printed manuals.",
+      "whyOthersAreWrong": {
+        "B": "S1000D is a documentation specification, not ground equipment.",
+        "C": "The ATR 42/72 type certificate data sheet is EASA.A.084, not S1000D.",
+        "D": "Maintenance planning is the MPD's world; S1000D defines how the publications themselves are built."
+      }
+    },
+    "id": "FAM-ATR72-M00-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "An international specification for technical publications, built from data modules"
+      },
+      {
+        "id": "B",
+        "text": "A type of ground power unit used to power the ATR 72 during turnarounds"
+      },
+      {
+        "id": "C",
+        "text": "The number of the ATR 72's type certificate data sheet held at EASA"
+      },
+      {
+        "id": "D",
+        "text": "A software tool used by operators for planning maintenance visits"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "S1000D (International Specification for Technical Publications)",
+        "locator": "specification scope — technical publications produced as data modules",
+        "note": "ATR's newest documentation generation is produced to S1000D; the -202-era set the mechanic meets on older airframes is the classic ATA-chapter manual set.",
+        "topic": "0.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is S1000D, the specification behind the newest generation of ATR technical documentation?",
+    "tags": [
+      "variant-72-202",
+      "documentation",
+      "s1000d"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the ATR Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the ATR Documentation Set"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "A WARNING is about people: failing to follow it can injure or kill. That is why notices are read before the procedure, not after.",
+      "whyOthersAreWrong": {
+        "A": "No notice ever makes a step optional; a WARNING least of all.",
+        "C": "Risk of damage to equipment is the meaning of a CAUTION, one level below a WARNING.",
+        "D": "Background information is what a NOTE carries, not a WARNING."
+      }
+    },
+    "id": "FAM-ATR72-M00-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The step may be skipped if time is short"
+      },
+      {
+        "id": "B",
+        "text": "Ignoring it can cause injury or death"
+      },
+      {
+        "id": "C",
+        "text": "Damage to a part is possible if the step is ignored"
+      },
+      {
+        "id": "D",
+        "text": "The information is background reading only"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "FAA-H-8083-31B (Aviation Maintenance Technician Handbook — Airframe)",
+        "locator": "maintenance publications — WARNING / CAUTION / NOTE notice conventions",
+        "note": "WARNING = risk to people; CAUTION = risk to equipment; NOTE = helpful information. The ATR manuals use the same convention.",
+        "topic": "0.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "In maintenance data, a WARNING notice placed before a procedure step tells you that:",
+    "tags": [
+      "variant-72-202",
+      "notices",
+      "safety"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Fault isolation starts from the symptom: the crew's report of what was observed. The TSM logic then walks you from that effect to the faulty item, and the job ends by confirming the fault is cleared.",
+      "whyOthersAreWrong": {
+        "A": "Component price plays no part in the isolation logic.",
+        "B": "A recent replacement can be a clue, but it is not the structured entry point of the TSM.",
+        "D": "Guessing at fleet statistics is the opposite of fault isolation; the procedure replaces guessing."
+      }
+    },
+    "id": "FAM-ATR72-M00-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "The most expensive component in the system being investigated"
+      },
+      {
+        "id": "B",
+        "text": "The last component that was replaced"
+      },
+      {
+        "id": "C",
+        "text": "The reported effect — what the crew observed and wrote up"
+      },
+      {
+        "id": "D",
+        "text": "A guess at the most common fault on the fleet"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B — Aviation Maintenance Technician Handbook — General",
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "locator": "Troubleshooting — fault isolation begins from the reported symptom or observed effect and proceeds by logic to the faulty item, ending in confirmation that the fault is cleared",
+        "note": "Generic troubleshooting doctrine proving the entry-by-effect principle taught in Lesson 0.3; no ATR-internal TSM procedure detail is served.",
+        "topic": "0.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Fault isolation in the TSM is best entered starting from:",
+    "tags": [
+      "variant-72-202",
+      "fault isolation",
+      "tsm"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Every quick test in this course uses the same format: four options, exactly one correct answer, a full explanation afterwards — including why each wrong option is wrong — and a pass mark of at least 70%.",
+      "whyOthersAreWrong": {
+        "B": "The format is four options, not five, and the pass mark is 70%, not 50%.",
+        "C": "Questions are four-option single choice, and every item carries a written explanation.",
+        "D": "There are no open written answers and no instructor marking in the quick tests."
+      }
+    },
+    "id": "FAM-ATR72-M00-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four options per question, exactly one correct, and you need at least 70% to pass"
+      },
+      {
+        "id": "B",
+        "text": "Five options per question, three of them correct, and you need 50% to pass"
+      },
+      {
+        "id": "C",
+        "text": "True/false questions only, with the answers shown before you respond"
+      },
+      {
+        "id": "D",
+        "text": "Open written answers sent to an instructor for marking each week"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Welcome Aboard",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "course front matter — how lessons and quick tests work",
+        "note": "House FAM pattern: four options, one correct, full explanation after each item, lesson gating at 70 %.",
+        "topic": "0.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "How do the quick tests in this course work?",
+    "tags": [
+      "variant-72-202",
+      "quick test",
+      "course format"
+    ],
+    "tcSectionCode": "00",
+    "tcSectionTitle": "ATR 72 Familiarization - Welcome Aboard",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "ATR 72 Familiarization - Welcome Aboard"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "version": 1
+  }
+]

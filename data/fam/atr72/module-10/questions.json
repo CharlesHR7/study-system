@@ -1,0 +1,1185 @@
+[
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The ATR 72-202 carries the Hamilton Standard 14SF-11. The course deck's own opening slide lists the three family propellers by variant, and the type certificate data agrees.",
+      "whyOthersAreWrong": {
+        "B": "That propeller belongs to a later family standard; it is not fitted to the -202.",
+        "C": "That propeller belongs to an intermediate family standard; it is not fitted to the -202.",
+        "D": "The 14RF family belongs to other installations; it is not the ATR 72-202 propeller."
+      }
+    },
+    "id": "FAM-ATR72-M10-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Hamilton Standard 14SF-11"
+      },
+      {
+        "id": "B",
+        "text": "The Hamilton Standard 568F"
+      },
+      {
+        "id": "C",
+        "text": "The Hamilton Standard 247F"
+      },
+      {
+        "id": "D",
+        "text": "The Hamilton Standard 14RF-9"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "EASA TCDS A.084 (ATR 42/72, GIE ATR)",
+        "locator": "ATR 72-202 model definition: Hamilton Sundstrand 14SF-11 propellers",
+        "note": "Deck slide 2 states the same family split: 247F (72-212), 568F (72-212A), 14SF-11 (72-202).",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which propeller is fitted to the ATR 72-202, the anchor variant of this course?",
+    "tags": [
+      "variant-72-202",
+      "propeller",
+      "14sf-11",
+      "variant discipline"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The 568F Propeller",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.1",
+        "title": "The 568F Propeller"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The 14SF-11 is a four-bladed propeller — the '4' in its designation is the blade count — flange-mounted and driven through the reduction gearbox.",
+      "whyOthersAreWrong": {
+        "A": "Six blades is the 568F of the later -212A standard, not the -202's 14SF-11.",
+        "C": "The blade count is right, but the drive is geared: the power turbine turns far faster than the propeller, so the reduction gearbox is essential.",
+        "D": "Wrong on both counts: the 14SF-11 has four blades, and it is driven through the reduction gearbox."
+      }
+    },
+    "id": "FAM-ATR72-M10-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Six blades, flange-mounted, driven through the reduction gearbox as well"
+      },
+      {
+        "id": "B",
+        "text": "Four blades, flange-mounted, driven through the reduction gearbox"
+      },
+      {
+        "id": "C",
+        "text": "Four blades, mounted directly on the power turbine shaft"
+      },
+      {
+        "id": "D",
+        "text": "Six blades, mounted directly on the power turbine shaft"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "doc": "EASA TCDS EASA.A.084 (ATR 42/72, GIE ATR)",
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "topic": "10.1",
+        "locator": "ATR 72-202 baseline: propeller Hamilton Sundstrand 14 SF-11 (Section 2, §III)",
+        "note": "Diameter deliberately NOT served: secondary sources disagree (3.93 m vs 3.96 m) and confirmation from FAA propeller TCDS P7NE was not obtainable — parked as VALIDAR in the module confrontation workpaper."
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ATR 72-202, the 14SF-11 propeller has:",
+    "tags": [
+      "variant-72-202",
+      "propeller",
+      "blades",
+      "mounting"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The 568F Propeller",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.1",
+        "title": "The 568F Propeller"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "On the PW100 the propeller is driven by the independent (free) two-stage power turbine through the two-stage reduction gearbox, and the ATR installation rotates clockwise.",
+      "whyOthersAreWrong": {
+        "A": "The HP spool drives its compressor, not the propeller, and the rotation is clockwise, not counter-clockwise.",
+        "B": "There is no belt drive; the LP spool drives the LP compressor, and the propeller is geared to the free power turbine.",
+        "C": "A reduction gearbox is essential — the power turbine turns far faster than the propeller."
+      }
+    },
+    "id": "FAM-ATR72-M10-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the HP compressor shaft through the accessory gearbox; it rotates counter-clockwise"
+      },
+      {
+        "id": "B",
+        "text": "By the LP compressor shaft through a belt drive in the nacelle; it rotates clockwise"
+      },
+      {
+        "id": "C",
+        "text": "Directly by the power turbine shaft with no reduction gearing; it rotates counter-clockwise"
+      },
+      {
+        "id": "D",
+        "text": "By the free power turbine through the reduction gearbox; it rotates clockwise"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "P&WC public material (PW100 family)",
+        "locator": "PW100 three-shaft design: two-stage free power turbine drives the offset propeller reduction gearbox",
+        "note": "Clockwise rotation is stated in the course deck (slide 14) and in ATR 72 limitations summaries.",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is the ATR 72-202's propeller driven, and in which direction does it rotate?",
+    "tags": [
+      "variant-72-202",
+      "propeller",
+      "rgb",
+      "power turbine"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The 568F Propeller",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.1",
+        "title": "The 568F Propeller"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The 568F has six composite blades and belongs to the later ATR standard — the 72-212A marketed as the -500, and the -600. It is never a -202 fit.",
+      "whyOthersAreWrong": {
+        "A": "The -202 carries a different, earlier propeller; the 568F is not fitted to it.",
+        "C": "The -212 uses the four-bladed 247F, and the 568F's blades are composite, not metal.",
+        "D": "The 568F has six blades, and while the ATR 42-500 also uses it, its ATR 72 application is the -212A/-500 and -600."
+      }
+    },
+    "id": "FAM-ATR72-M10-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "A four-bladed metal propeller fitted to the ATR 72-202"
+      },
+      {
+        "id": "B",
+        "text": "A six-bladed composite propeller fitted to the ATR 72-212A (-500) and -600"
+      },
+      {
+        "id": "C",
+        "text": "A six-bladed metal propeller fitted to the ATR 72-212"
+      },
+      {
+        "id": "D",
+        "text": "A four-bladed composite propeller fitted to the ATR 42-500 only, and never used on any ATR 72 variant"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "Hamilton Sundstrand / Collins Aerospace public material (568F propeller)",
+        "locator": "568F: six blades; ATR 72-500 performance data: Hamilton Standard 568F / 6 blades, diameter 3.93 m",
+        "note": "Propeller TCDS (ANAC EH-2005T09, ref. FAA P8BO) confirms 6 blades and composite blade construction (Kevlar shell / graphite spar).",
+        "topic": "10.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The Hamilton Standard 568F propeller is correctly described as:",
+    "tags": [
+      "variant-72-202",
+      "568f",
+      "variant discipline"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The 568F Propeller",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.1",
+        "title": "The 568F Propeller"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "NP is expressed as a percentage of 1,200 rpm, so the take-off setting of 100% NP is 1,200 propeller rpm.",
+      "whyOthersAreWrong": {
+        "A": "1,020 rpm is the take-off propeller speed of a different turboprop installation (Dowty R408 on the Q400), not the ATR's.",
+        "B": "1,700 rpm is above the indicator's 125% full-scale equivalent and is not an ATR propeller speed.",
+        "D": "20,000 rpm is the order of the gas generator spool speeds, before the reduction gearbox — not the propeller shaft."
+      }
+    },
+    "id": "FAM-ATR72-M10-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,020 rpm"
+      },
+      {
+        "id": "B",
+        "text": "1,700 rpm"
+      },
+      {
+        "id": "C",
+        "text": "1,200 rpm"
+      },
+      {
+        "id": "D",
+        "text": "20,000 rpm"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "100% NP represents 1,200 rpm of propeller rotation (ATA 61, NP indicator description)",
+        "note": "Corroborated by propeller TCDS data for the family (rated speeds at 1,200 rpm) and ATR public data.",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ATR 72-202, 100% NP on the propeller speed indicator corresponds to:",
+    "tags": [
+      "variant-72-202",
+      "np",
+      "governor"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Governor and NP Control",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.2",
+        "title": "Governor and NP Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "In flight the propeller is a constant-speed unit: the condition lever selects the governed speed and the governing system holds NP at that selection. Below the governing range the system leaves governing and works in beta mode (Lesson 10.4).",
+      "whyOthersAreWrong": {
+        "B": "Direct lever-to-blade-angle control is beta mode, on the ground and at low speed — in flight the governor holds the selected speed.",
+        "C": "Torque is the power lever's territory; the condition lever selects propeller speed, which is governed, not left free.",
+        "D": "Governing is precisely the in-flight mode; a single fixed NP would make the propeller a fixed-speed unit, which it is not."
+      }
+    },
+    "id": "FAM-ATR72-M10-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "It selects the governed speed, and the governor holds NP constant at the selected value within the governing range"
+      },
+      {
+        "id": "B",
+        "text": "It sets blade angle directly at all speeds, with no governor action in flight and no constant-speed control at any power setting"
+      },
+      {
+        "id": "C",
+        "text": "It selects engine torque through the HMU, and propeller speed is left ungoverned in flight at whatever the airflow drives it to"
+      },
+      {
+        "id": "D",
+        "text": "It governs only on the ground; in flight NP is fixed at a single value set by the power lever position alone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Pitch regulation: the condition lever selects the governed propeller speed and the governor holds it constant in flight (ATA 61, pitch regulation)",
+        "note": "Course-source value; no public document states the -202 governing band — logged in the module confrontation workpaper.",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "In flight, how does the condition lever govern propeller speed on the ATR 72-202?",
+    "tags": [
+      "variant-72-202",
+      "np",
+      "condition lever",
+      "governor"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Governor and NP Control",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.2",
+        "title": "Governor and NP Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The servo piston balances a constant oil pressure against governor-metered pressure; when the two forces do not balance, the piston moves and drives the pitch-change mechanism towards coarser or finer pitch until balance is restored.",
+      "whyOthersAreWrong": {
+        "A": "The two sides are deliberately unequal in effect — that imbalance is what moves the piston — and the output drive is not a chain drive.",
+        "C": "That pump serves feathering and unfeathering; normal governing positions the piston with the PCU's own oil pressures.",
+        "D": "The PCU is hydraulic, driven by engine oil pressure; no bleed air or bevel gear positions the servo piston."
+      }
+    },
+    "id": "FAM-ATR72-M10-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two governor-metered pressures act on two piston faces of exactly equal area, and the piston drives the pitch-change mechanism through a chain-and-sprocket drive"
+      },
+      {
+        "id": "B",
+        "text": "Governor-metered oil pressure acts against a constant pressure on the servo piston; the force imbalance moves the piston, which drives the pitch-change mechanism"
+      },
+      {
+        "id": "C",
+        "text": "Feathering-pump pressure alone positions the piston for every pitch change, in normal governing just as in feathering"
+      },
+      {
+        "id": "D",
+        "text": "Cabin bleed air, regulated by the condition lever, acts on one side of the piston against a return spring, rotating the blades through a bevel gear"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "PCU servo piston: governor-metered oil pressure balanced against a constant pressure drives the pitch-change mechanism (ATA 61, PCU components)",
+        "note": "Course-source values; PCU internals are not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does the PCU servo piston of the ATR 72-202 turn governor demand into pitch change?",
+    "tags": [
+      "variant-72-202",
+      "pcu",
+      "servo piston",
+      "governor"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Governor and NP Control",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.2",
+        "title": "Governor and NP Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Behind the speed-sensitive governor stands an independent overspeed governor: if the main governor fails and NP runs away, the overspeed governor takes over the pitch control and drives the blades coarser, so the speed is governed back under control instead of running away.",
+      "whyOthersAreWrong": {
+        "A": "The feathering pump is for feathering/unfeathering on selection or ATPCS command; it is not the overspeed protection.",
+        "B": "The torque motor is the synchrophaser's fine trim on engine 2 — driving pitch finer in an overspeed would make it worse, and the overspeed governor has real pitch authority.",
+        "C": "The pitchlock only limits pitch decrease after a hydraulic pressure loss; it does not govern an overspeed."
+      }
+    },
+    "id": "FAM-ATR72-M10-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The feathering pump starts automatically and feathers the propeller, after which the EEC shuts the engine down to protect the reduction gearbox"
+      },
+      {
+        "id": "B",
+        "text": "The synchrophaser torque motor drives the pitch finer and finer until NP stabilises, and the overspeed governor is only a cockpit warning device with no hydraulic authority at all"
+      },
+      {
+        "id": "C",
+        "text": "The pitchlock engages and freezes the blades at their current angle for the rest of the flight, and the crew lands with the propeller locked at that fixed pitch"
+      },
+      {
+        "id": "D",
+        "text": "An independent overspeed governor takes over and drives the pitch coarser, increasing blade angle so the propeller speed is brought back under control"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Propeller overspeed protection: an independent overspeed governor takes over pitch control and drives the blades coarser (ATA 61, propeller overspeed)",
+        "note": "Course-source values; the overspeed architecture is deck-taught and not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "If the PCU speed-sensitive governor fails and NP runs away on the ATR 72-202, what protects the propeller?",
+    "tags": [
+      "variant-72-202",
+      "overspeed",
+      "pcu",
+      "protection"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Governor and NP Control",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.2",
+        "title": "Governor and NP Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The pitch range runs from feather at the coarse end — blades turned edge-on to the airflow so a dead engine stops dragging — down through flight idle to reverse, a negative angle that drives air forwards for braking. Feather sits inside the generic constant-speed feather band of FAA-H-8083-31B doctrine.",
+      "whyOthersAreWrong": {
+        "A": "The two ends are swapped: feather is the coarse positive end of the range, reverse the negative end.",
+        "B": "Feather and reverse are the two extremes of the range, far from flight idle — not small angles near it.",
+        "D": "Flight idle is a mid-range detent, not feather; and reverse is a negative angle, not a coarse positive one."
+      }
+    },
+    "id": "FAM-ATR72-M10-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feather is a negative angle below flight idle; reverse is a large positive (coarse) angle"
+      },
+      {
+        "id": "B",
+        "text": "Feather and reverse are both small angles close to flight idle, differing only in which lever selects them"
+      },
+      {
+        "id": "C",
+        "text": "Feather is a large positive (coarse) angle with the blades edge-on to the airflow; reverse is a negative angle below flight idle"
+      },
+      {
+        "id": "D",
+        "text": "Feather is the flight-idle angle itself; reverse is a positive coarse angle used for braking on the ground"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Pitch-change range: feather at the coarse end, reverse as a negative angle below flight idle, measured at the blade reference station (ATA 61, characteristics)",
+        "note": "Course-source values; blade-angle figures for the 14SF-11 installation are not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the feather and reverse ends of the ATR 72-202's blade-angle range best described?",
+    "tags": [
+      "variant-72-202",
+      "feather",
+      "reverse",
+      "blade angle"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Feathering and Unfeathering",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.3",
+        "title": "Feathering and Unfeathering"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Feathering needs oil pressure when the engine's own pumps cannot be relied on, so a dedicated electric pump does the job; because it overheats, the MFC limits each run and the pump then needs a cooling period before it runs again.",
+      "whyOthersAreWrong": {
+        "A": "The pump is electric, not engine-driven, and it is strictly time-limited — the opposite of this option.",
+        "B": "Feathering is powered, not manual; the pump also works in flight on ATPCS or crew command, not only for maintenance.",
+        "C": "The HP pump is engine-driven and stops with the engine; the feathering pump is a separate electric unit."
+      }
+    },
+    "id": "FAM-ATR72-M10-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an engine-driven pump mounted on the accessory gearbox, and it may be run continuously for as long as feathering pressure is required"
+      },
+      {
+        "id": "B",
+        "text": "It is a hand pump installed in the nacelle that the mechanic operates to feather the propeller during maintenance, and it cannot be used in flight at all"
+      },
+      {
+        "id": "C",
+        "text": "It is the propeller HP pump itself, which keeps delivering its servo pressure after the engine has stopped, for as long as the propeller is turning"
+      },
+      {
+        "id": "D",
+        "text": "It is a dedicated electric pump that supplies feathering oil pressure when the engine's own pump cannot be relied on, and its runs are time-limited by the MFC because it overheats"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Feathering pump: dedicated electric pump supplying feathering oil pressure; its runs are limited by the MFC because it is temperature-sensitive (ATA 61)",
+        "note": "Course-source values; feathering pump data for the -202 installation is not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about the feathering pump on the ATR 72-202 is correct?",
+    "tags": [
+      "variant-72-202",
+      "feathering pump",
+      "feather"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Feathering and Unfeathering",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.3",
+        "title": "Feathering and Unfeathering"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Auto-feather only protects the take-off: PWR MGT at TO, ATPCS selected on, and both levers advanced beyond 49° with both engines producing take-off torque — then the ARM legend confirms the system is live.",
+      "whyOthersAreWrong": {
+        "B": "Those are the conditions of a different cruise system (synchrophasing), not ATPCS arming conditions.",
+        "C": "Condition lever position and the parking brake are not ATPCS arming inputs.",
+        "D": "At CLB the ATPCS is disarmed — moving PWR MGT away from TO cancels arming."
+      }
+    },
+    "id": "FAM-ATR72-M10-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "The PWR MGT selector is at TO, the ATPCS pushbutton is pressed in, and both power levers are above 49° of power lever angle with both engines' torque above the arming threshold"
+      },
+      {
+        "id": "B",
+        "text": "The SYNCHRO PHASER pushbutton is pressed in, the propellers are at governed cruise speeds, and the PWR MGT selector is at CLB, MCT or CRZ with both condition levers at MAX RPM"
+      },
+      {
+        "id": "C",
+        "text": "Both condition levers are at MAX RPM, both power levers are at the take-off notch, and the parking brake is released with the gust lock removed before departure"
+      },
+      {
+        "id": "D",
+        "text": "The PWR MGT selector is at CLB, both power levers are retarded to flight idle, and both engines' torque has fallen below the arming threshold for the descent"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Arming: PWR MGT selector at TO, ATPCS pushbutton pressed in, both power levers above 49°20' PLA, both AFUs operative — ARM legend lights (ATA 61, automatic feathering system)",
+        "note": "Arming architecture and the 49° PLA condition are corroborated by public ATR FCOM-derived material; the deck's torque thresholds (53% arm / 21% trigger) differ from later-standard FCOM values (46% / 18%) and are NOT served — see confrontation workpaper.",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "The ATPCS (auto-feather system) on the ATR 72-202 is armed when:",
+    "tags": [
+      "variant-72-202",
+      "atpcs",
+      "autofeather",
+      "arming"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Feathering and Unfeathering",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.3",
+        "title": "Feathering and Unfeathering"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The sequence is uptrim first, feather second: the live engine goes to reserve take-off power immediately, and the 2.15 s pause before feathering preserves the crew's option to reject the take-off with reverse still available.",
+      "whyOthersAreWrong": {
+        "A": "The order is reversed — uptrim is immediate and feathering is the delayed action.",
+        "C": "Only the failed engine feathers; the system explicitly inhibits auto-feather on the live engine.",
+        "D": "Uptrim is automatic with ATPCS armed; no crew selection of MCT is needed."
+      }
+    },
+    "id": "FAM-ATR72-M10-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "The failed engine feathers immediately at the moment of failure, and the live engine is uptrimmed to reserve power 2.15 seconds later by the AFU"
+      },
+      {
+        "id": "B",
+        "text": "The live engine is uptrimmed to reserve take-off power at once, and the failed engine feathers after a 2.15-second delay"
+      },
+      {
+        "id": "C",
+        "text": "Both propellers feather together to keep the aircraft symmetrical, and both engines are then shut down automatically by the ATPCS"
+      },
+      {
+        "id": "D",
+        "text": "The live engine is uptrimmed only after the crew manually selects the PWR MGT selector to MCT and presses the ATPCS pushbutton a second time"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "On torque collapse with the system armed: UPTRIM on the opposite engine, the UPTRIM annunciator lights, and 2.15 s later the failed engine feathers; auto-feather on the live engine is then inhibited (ATA 61)",
+        "note": "The uptrim-first sequence and the 2.15 s delay are corroborated by public ATR FCOM-derived material on ATPCS operation.",
+        "topic": "10.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "With ATPCS armed, an engine fails during the take-off roll on the ATR 72-202. What happens, and in what order?",
+    "tags": [
+      "variant-72-202",
+      "atpcs",
+      "uptrim",
+      "autofeather"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Feathering and Unfeathering",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.3",
+        "title": "Feathering and Unfeathering"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Engine 1 is the fixed reference. The synchrophaser compares both propellers' pulse generators and trims the slave, engine 2, onto the master's speed and phase — engine 2's PCU is the one that accepts the trim.",
+      "whyOthersAreWrong": {
+        "B": "The master is engine 1, not engine 2, and only the slave's PCU accepts synchrophaser trim.",
+        "C": "The synchrophaser does not move condition levers, and the relationship is master/slave, not equal trimming.",
+        "D": "The feathering solenoid feathers the propeller; it plays no part in synchrophasing trim."
+      }
+    },
+    "id": "FAM-ATR72-M10-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine 1 is the master; engine 2 is the slave, trimmed by the synchrophaser onto engine 1's speed and blade phase"
+      },
+      {
+        "id": "B",
+        "text": "Engine 2 is the master; engine 1 is the slave, trimmed by the synchrophaser onto engine 2's speed and blade phase"
+      },
+      {
+        "id": "C",
+        "text": "Neither is master; the synchrophaser trims both engines equally through their condition levers"
+      },
+      {
+        "id": "D",
+        "text": "Engine 1 is the master; engine 2 is trimmed by its feathering solenoid under synchrophaser control, through the feathering pump circuit"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Synchrophasing: engine 1 master, engine 2 slave trimmed by the synchrophaser through its PCU (ATA 61, synchrophaser)",
+        "note": "Course-source architecture; synchrophaser internals are not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the ATR 72-202 synchrophasing system, which engine is the master, and how is the other one trimmed?",
+    "tags": [
+      "variant-72-202",
+      "synchrophasing",
+      "torque motor",
+      "pcu"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Synchrophasing and Ground Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.4",
+        "title": "Synchrophasing and Ground Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Synchrophasing is an in-flight function at governed propeller speeds: the synchrophaser processes the pulse signals and trims the slave across the small speed differences that produce the cabin beat — enough to remove the beat, not to correct a governing fault.",
+      "whyOthersAreWrong": {
+        "A": "Overspeed is the overspeed governor's territory, and a governing fault far exceeds the synchrophaser's small trim authority.",
+        "B": "Synchrophasing works in flight at governed speeds; it does not position blades for starting.",
+        "D": "Synchrophasing needs both propellers turning under power; a feathered propeller has no phase to match."
+      }
+    },
+    "id": "FAM-ATR72-M10-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "The propellers are overspeeding, and it can correct large governing faults in propeller speed"
+      },
+      {
+        "id": "B",
+        "text": "The aircraft is on the ground at low propeller speeds, where it aligns the blades for engine starting"
+      },
+      {
+        "id": "C",
+        "text": "The propellers are at governed flight speeds, and it can pull together propellers differing only slightly in speed"
+      },
+      {
+        "id": "D",
+        "text": "One engine is shut down, and it phases the live propeller against the feathered one"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Synchrophaser: processes the pulse-generator signals at governed flight speeds and synchronises small speed differences (ATA 61, synchrophaser)",
+        "note": "Course-source values; not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "The synchrophaser on the ATR 72-202 can do its work when:",
+    "tags": [
+      "variant-72-202",
+      "synchrophasing",
+      "np"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Synchrophasing and Ground Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.4",
+        "title": "Synchrophasing and Ground Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Below the governing range the governor drops out and the power lever positions the beta valve directly: lever position and blade angle correspond one-to-one, from flight idle through ground idle into reverse.",
+      "whyOthersAreWrong": {
+        "A": "The condition lever and governor control speed in flight; in beta the governor is no longer in charge.",
+        "B": "The synchrophaser is a cruise noise-reduction system and never controls blade angle on the ground.",
+        "C": "The feathering pump only supplies feathering/unfeathering pressure; it does not meter normal beta control."
+      }
+    },
+    "id": "FAM-ATR72-M10-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the condition lever, through the speed-sensitive governor in the PCU, exactly as it is controlled in flight at governed speeds"
+      },
+      {
+        "id": "B",
+        "text": "By the synchrophaser, which takes over blade angle whenever NP falls below the value the governor is trying to hold"
+      },
+      {
+        "id": "C",
+        "text": "By the feathering pump, which meters oil to the pitch-change mechanism whenever the aircraft is on the ground"
+      },
+      {
+        "id": "D",
+        "text": "Directly by the power lever through the PCU beta valve — one blade angle for each lever position, down to reverse"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "In beta mode the propeller pitch is directly controlled by the power lever; for each power lever position there is a corresponding propeller pitch; beta mode engages when propeller speed is below the governor's demand (ATA 61)",
+        "note": "Beta-range operation is also generic turboprop doctrine in FAA-H-8083-31B (propellers).",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "In beta mode on the ATR 72-202, blade angle is controlled:",
+    "tags": [
+      "variant-72-202",
+      "beta mode",
+      "power lever"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Synchrophasing and Ground Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.4",
+        "title": "Synchrophasing and Ground Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "A blade angle finer than flight idle in flight would drag the propeller towards overspeed, so the PCU low-pitch protection lights the LO PITCH caution when the angle falls below the flight-idle pitch, and pitch is driven back up.",
+      "whyOthersAreWrong": {
+        "A": "Full reverse on the ground is a selected, expected state; the caution guards the fine-pitch end of the range in flight.",
+        "C": "The bottom of the governing range is a speed value, not a low-pitch warning condition.",
+        "D": "Feather is the coarse, safe end of the range; the protection guards the fine-pitch end, not the coarse end."
+      }
+    },
+    "id": "FAM-ATR72-M10-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blade angle reaches the normal full-reverse angle while reverse is selected on the ground after landing, with the aircraft at a standstill"
+      },
+      {
+        "id": "B",
+        "text": "Blade angle falls below the flight-idle pitch in flight — finer than the nominal flight idle angle — lighting the LO PITCH caution light"
+      },
+      {
+        "id": "C",
+        "text": "NP falls to the bottom of the governing range, with the power lever still at the take-off position and both engines at full power"
+      },
+      {
+        "id": "D",
+        "text": "Blade angle rises to the feather angle, while the propeller is feathered in flight after an engine shutdown"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Low pitch indication: signals when propeller pitch falls below the flight-idle pitch in flight; the light also lights when reverse is selected on the ground (ATA 61, low pitch protection)",
+        "note": "Course-source values; not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "The low pitch protection on the ATR 72-202 warns the crew when:",
+    "tags": [
+      "variant-72-202",
+      "low pitch",
+      "protection",
+      "beta mode"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Synchrophasing and Ground Logic",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.4",
+        "title": "Synchrophasing and Ground Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Aerodynamic and centrifugal forces constantly try to fine the blades off; the pitchlock catches the mechanism after only a small unintended travel, so a hydraulic loss becomes a small, bounded overspeed tendency instead of a runaway.",
+      "whyOthersAreWrong": {
+        "A": "Feathering on pressure loss is the metered-pressure failure case at the PCU servo; the pitchlock itself only arrests movement, it does not drive the blades anywhere.",
+        "B": "Reverse is a selected power-lever position through the beta valve; a failure never drives the blades there.",
+        "D": "The propeller brake is a separate ground device on the right engine (hotel mode); it is not part of this in-flight protection."
+      }
+    },
+    "id": "FAM-ATR72-M10-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "It drives the blades all the way to feather within one second, using the remaining pressure in the pitch-increase chamber"
+      },
+      {
+        "id": "B",
+        "text": "It allows the blades to run down to full reverse, so that aerodynamic braking slows the propeller to a stop"
+      },
+      {
+        "id": "C",
+        "text": "It stops the mechanism against a fixed sleeve, limiting the unintended pitch decrease to a small, bounded amount"
+      },
+      {
+        "id": "D",
+        "text": "It engages the propeller brake on the right engine only, locking that propeller until hydraulic pressure is restored"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "The pitchlock stops the acme screw against a sleeve fixed to the pitch-change valve; its clearance corresponds to a 1° decrease of blade angle, i.e. 2% NP overspeed (ATA 61, hydraulic safety)",
+        "note": "Course-source values; not published in public type documentation — logged in the module confrontation workpaper.",
+        "topic": "10.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "If hydraulic pressure is lost in the pitch-increase chamber with the ATR 72-202 propeller at a positive blade angle, the pitchlock:",
+    "tags": [
+      "variant-72-202",
+      "pitchlock",
+      "safety",
+      "hydraulic failure"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Propeller Safety: the Danger Zone",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.5",
+        "title": "Propeller Safety: the Danger Zone"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "A turning disc is practically invisible and lethal across its whole plane; the only safe behaviour is to stay out of the disc plane entirely and to treat any propeller whose engine can run as already turning.",
+      "whyOthersAreWrong": {
+        "B": "At ground idle the blades are already at fine pitch producing thrust, and the disc is at its least visible — there is no safe moment to cross.",
+        "C": "Blade-root speed is irrelevant; the whole disc plane, root to tip, is the danger zone.",
+        "D": "The propeller brake holds a stopped propeller in hotel mode; it is not an emergency stop for a turning propeller and never makes the disc crossable."
+      }
+    },
+    "id": "FAM-ATR72-M10-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "Never cross the plane of the propeller disc; approach and leave by paths that stay clear of the disc plane, and treat every propeller as live while its engine is running or can be started"
+      },
+      {
+        "id": "B",
+        "text": "Cross the disc plane quickly while the engine is at ground idle, where the blades are at fine pitch, produce little thrust, and can be timed by watching the spinner"
+      },
+      {
+        "id": "C",
+        "text": "Walk through the disc area only directly behind the spinner, where the blade roots move slowest and the risk of being struck is considered acceptable"
+      },
+      {
+        "id": "D",
+        "text": "The disc may be crossed whenever the propeller brake is fitted to the aircraft, because the brake can be applied to stop the propeller instantly in an emergency"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Propellers & Propeller Control",
+        "doc": "FAA-H-8083-31B (Aviation Maintenance Technician Handbook — Airframe)",
+        "locator": "Propeller safety: a rotating propeller is nearly invisible and must be treated as a lethal hazard; keep clear of the plane of rotation",
+        "note": "Generic ramp-safety doctrine applied to the -202 installation in the course deck's safety material.",
+        "topic": "10.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the standing rule for personnel around a turning ATR 72 propeller on the ramp?",
+    "tags": [
+      "variant-72-202",
+      "ramp safety",
+      "danger zone",
+      "propeller"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "ATR 72 Familiarization - Propellers & Propeller Control",
+    "tcTopicCode": "10.5",
+    "tcTopicTitle": "Propeller Safety: the Danger Zone",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "ATR 72 Familiarization - Propellers & Propeller Control"
+      },
+      {
+        "code": "10.5",
+        "title": "Propeller Safety: the Danger Zone"
+      }
+    ],
+    "version": 1
+  }
+]

@@ -33,6 +33,7 @@ export const GRANT_FAM_KEYS = [
   "fam-a330",
   "fam-b727",
   "fam-a350",
+  "fam-atr72",
 ] as const;
 export const GRANT_LOGBOOK_KEY = "logbook";
 export const GRANT_PRODUCT_KEYS: string[] = [

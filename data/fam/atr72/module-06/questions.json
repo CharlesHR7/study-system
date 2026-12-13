@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "FAM-ATR72-M06-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Hydraulic Architecture",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.1",
+        "title": "Hydraulic Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ATR 72-202, how are the two main hydraulic systems identified, and how do they relate to each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a single system split into a left half and a right half, sharing one pump and one common pressure line"
+      },
+      {
+        "id": "B",
+        "text": "As the Green and Yellow systems: two main systems that are permanently connected by an open cross-feed line"
+      },
+      {
+        "id": "C",
+        "text": "As a normal system and a standby system, where the standby system is never pressurised during normal flight"
+      },
+      {
+        "id": "D",
+        "text": "As the Blue and Green systems: two main systems that are independent of each other in normal operation"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.1"
+      }
+    ],
+    "explanation": {
+      "correct": "The ATR 72 has two main hydraulic systems, identified as Blue and Green. They are independent systems in normal operation, each with its own pump, reservoir compartment and users.",
+      "whyOthersAreWrong": {
+        "A": "The two systems are complete systems in their own right, not halves of one system with a shared pump and line.",
+        "B": "The second ATR system colour is Blue, not Yellow, and the cross-feed valve is normally closed, not permanently open.",
+        "C": "Both systems are pressurised and working in normal operation; neither is a dormant standby system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "hydraulics",
+      "blue",
+      "green"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Hydraulic Architecture",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.1",
+        "title": "Hydraulic Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the normal pressure of the ATR 72-202 hydraulic systems, and what kind of pump produces it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,500 psi, produced by a DC electric pump driven directly from the aircraft battery bus in normal operation"
+      },
+      {
+        "id": "B",
+        "text": "5,000 psi, produced by an engine driven pump mounted on each engine accessory gearbox in normal operation"
+      },
+      {
+        "id": "C",
+        "text": "3,000 psi, produced by an AC electric pump powered by a frequency-wild AC generator on the propeller gearbox"
+      },
+      {
+        "id": "D",
+        "text": "2,850 psi, produced by a hand pump that the crew operates whenever a hydraulic user has to be moved on the aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.1"
+      }
+    ],
+    "explanation": {
+      "correct": "Each system is pressurised to a nominal 3,000 psi by an AC electric pump. The pump is powered by a frequency-wild (ACW) generator mounted on the propeller reduction gearbox - the ATR has no engine driven hydraulic pumps.",
+      "whyOthersAreWrong": {
+        "A": "1,500 psi is the low-pressure warning threshold, and the DC pump is only the Blue system's auxiliary pump.",
+        "B": "5,000 psi is a large-jet figure; the ATR systems work at 3,000 psi from electric pumps, not engine driven pumps.",
+        "D": "That pressure is not the normal system pressure, and no hand pump pressurises these systems in normal operation — normal pressure comes from the AC electric pumps."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "hydraulics",
+      "pressure",
+      "acw",
+      "pump"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Hydraulic Architecture",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.1",
+        "title": "Hydraulic Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about the hydraulic cross-feed (X FEED) arrangement on the ATR 72-202 is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If one main pump fails and there is no low-level warning, the remaining pump can supply all services through the open cross-feed valve"
+      },
+      {
+        "id": "B",
+        "text": "The cross-feed valve transfers hydraulic fluid from one system's reservoir compartment into the other system's compartment, to equalise the quantities in the two compartments"
+      },
+      {
+        "id": "C",
+        "text": "The cross-feed valve is open at all times in normal operation, so that both systems always share a single common pressure"
+      },
+      {
+        "id": "D",
+        "text": "The cross-feed valve can only be opened on the ground, during maintenance, and it has no function at all in flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.1"
+      }
+    ],
+    "explanation": {
+      "correct": "The cross-feed valve connects the two hydraulic circuits. With one main pump failed and no LO LVL caution present, opening it lets the remaining serviceable pump supply all the hydraulic services.",
+      "whyOthersAreWrong": {
+        "B": "The cross-feed connects the pressure circuits; it does not pump fluid between reservoir compartments.",
+        "C": "The valve is normally closed and the systems are independent; it is opened when it is needed, by pushbutton.",
+        "D": "The cross-feed is an in-flight reconfiguration as well as a ground one; it is not restricted to maintenance use."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "hydraulics",
+      "cross-feed",
+      "x-feed"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is the ATR 72-202 hydraulic reservoir arranged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each system has its own completely separate reservoir, one installed in each main landing gear fairing of the aircraft, with its own filler cap and sight glass"
+      },
+      {
+        "id": "B",
+        "text": "There is no reservoir; the pumps draw fluid directly from a sealed, pressurised accumulator on each system"
+      },
+      {
+        "id": "C",
+        "text": "A single common reservoir is installed in the aft cargo compartment, pressurised with engine bleed air to 50 psi"
+      },
+      {
+        "id": "D",
+        "text": "A single common reservoir in the left landing gear fairing serves both systems, its tank divided by an internal partition"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.2"
+      }
+    ],
+    "explanation": {
+      "correct": "One reservoir serves both systems. It sits in the left main landing gear fairing area and a partition inside the tank - extending to about two thirds of its height - separates the Green side from the Blue side, with a sight glass and fill line above the partition.",
+      "whyOthersAreWrong": {
+        "A": "There is one common tank, not two separate reservoirs in opposite fairings.",
+        "B": "A reservoir is fitted; the accumulators are small energy-storage vessels, not the fluid supply source.",
+        "C": "The reservoir is in the left gear fairing, and the ATR reservoir is not a bleed-air pressurised vessel."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "reservoir",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does each ATR 72-202 hydraulic system accumulator do, and how big is it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each system has a 5 litre accumulator that acts as the main fluid reservoir whenever the normal reservoir runs empty in flight"
+      },
+      {
+        "id": "B",
+        "text": "Each system has a 0.2 litre accumulator that damps pressure surges and compensates for pump response time at high demand"
+      },
+      {
+        "id": "C",
+        "text": "Each system has a 1.2 litre accumulator that is used only for the parking brake and has no role in normal system operation"
+      },
+      {
+        "id": "D",
+        "text": "Each system has a 0.2 litre accumulator filled with hydraulic fluid only, with no gas charge of any kind inside the unit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.2"
+      }
+    ],
+    "explanation": {
+      "correct": "Each system has a small 0.2 litre power accumulator. Its gas charge absorbs pump delivery pulsations and pressure surges, and it covers the short delay while the pump responds to a sudden high demand.",
+      "whyOthersAreWrong": {
+        "A": "The power accumulator is 0.2 litre, not 5 litres, and it stores energy - it is not a back-up reservoir.",
+        "C": "The 1.2 litre figure belongs to the separate parking/emergency brake accumulator, not to each system's power accumulator.",
+        "D": "An accumulator works because a gas charge is compressed by the fluid; a fluid-only vessel could not store energy."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "accumulator",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about the auxiliary DC pump on the ATR 72-202 is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is fitted to the Green system and it pressurises the landing gear circuit only, whenever the gear is selected up or down"
+      },
+      {
+        "id": "B",
+        "text": "It replaces both main AC pumps in flight and is rated to supply every hydraulic user on the aircraft, at full flow demand, for the whole duration of any flight"
+      },
+      {
+        "id": "C",
+        "text": "It belongs to the Blue system, can run automatically or by pushbutton, and also has a manual momentary control on the pedestal"
+      },
+      {
+        "id": "D",
+        "text": "It is a hand-operated pump in the hydraulic bay that a mechanic must work by hand to recharge the brake accumulator on ground"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.2"
+      }
+    ],
+    "explanation": {
+      "correct": "The auxiliary pump is a DC electric pump fitted to the Blue system only. It runs automatically under defined conditions, can be selected by its pushbutton, and can be run manually for a timed period from the pedestal button - typically to keep Blue pressure and the brake accumulator charged when ACW power is not available.",
+      "whyOthersAreWrong": {
+        "A": "The auxiliary DC pump is a Blue system pump; Green has no auxiliary DC pump.",
+        "B": "It is a small auxiliary pump with limited flow; the main AC pumps remain the normal source for both systems.",
+        "D": "It is an electric pump controlled automatically or by pushbuttons, not a hand pump worked in the bay."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "auxiliary-pump",
+      "blue",
+      "dc"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.3",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which list of users belongs to the Blue hydraulic system on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Landing gear extension and retraction, together with the normal braking of the four main landing gear wheels only"
+      },
+      {
+        "id": "B",
+        "text": "Landing gear extension and retraction, normal brakes, nose wheel steering, the wing flaps and the propeller brake"
+      },
+      {
+        "id": "C",
+        "text": "Only the emergency and parking brakes; every other hydraulic user on the aircraft is supplied by the Green system"
+      },
+      {
+        "id": "D",
+        "text": "Nose wheel steering, flaps, spoilers, the right-hand propeller brake, and emergency and parking brakes via a specific brake accumulator"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.3"
+      }
+    ],
+    "explanation": {
+      "correct": "Blue is the utility system: it supplies nose wheel steering, flap extension and retraction, the spoilers, the right-hand propeller brake, and the emergency and parking brakes, which are fed through their own specific brake accumulator.",
+      "whyOthersAreWrong": {
+        "A": "Those users belong to the other hydraulic system, not to Blue.",
+        "B": "That list mixes the two systems: gear and normal brakes belong to Green, while steering, flaps and the propeller brake belong to Blue.",
+        "C": "Blue supplies several major users besides the brakes, including steering, flaps, spoilers and the propeller brake."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "blue",
+      "users",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.3",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which users does the Green hydraulic system supply on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Landing gear extension and retraction, and the normal brakes of the main landing gear wheels"
+      },
+      {
+        "id": "B",
+        "text": "Nose wheel steering, the wing flaps and the spoilers, together with the right-hand propeller brake of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Only the parking brake accumulator, which it keeps charged so that the aircraft can be held stationary on the stand"
+      },
+      {
+        "id": "D",
+        "text": "Every hydraulic user on the aircraft; the Blue system is only a back-up that takes over if Green fails"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.3"
+      }
+    ],
+    "explanation": {
+      "correct": "Green is the heavy-work system: it extends and retracts the landing gear and it supplies the normal wheel brakes. That short user list is exactly why Green pressure matters so much at take-off and landing.",
+      "whyOthersAreWrong": {
+        "B": "Those users belong to the other hydraulic system, not to Green.",
+        "C": "The parking/emergency brake accumulator belongs to the Blue system's brake supply, not to Green.",
+        "D": "The work is divided between the systems; Blue has its own full user list and is not a standby for Green."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "green",
+      "users",
+      "landing-gear",
+      "brakes"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Hydraulic Users and Priorities",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.3",
+        "title": "Hydraulic Users and Priorities"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to the hydraulic cross-feed valve if a LO LVL low-quantity warning appears?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cross-feed valve opens automatically, so the full side can share its fluid equally with the low side of the system"
+      },
+      {
+        "id": "B",
+        "text": "The cross-feed valve closes automatically if it is open, so the leaking side cannot drain the remaining system's fluid"
+      },
+      {
+        "id": "C",
+        "text": "Nothing changes; the cross-feed valve stays exactly where it was, because quantity warnings do not affect the valve"
+      },
+      {
+        "id": "D",
+        "text": "The cross-feed valve opens and the auxiliary DC pump starts, in order to transfer fluid into the low reservoir side"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.3"
+      }
+    ],
+    "explanation": {
+      "correct": "A LO LVL warning means fluid is being lost. If the cross-feed valve is open at that moment it closes automatically, isolating the two circuits so one leak cannot empty both sides of the reservoir.",
+      "whyOthersAreWrong": {
+        "A": "Sharing fluid with a leaking side would spread the loss; the logic isolates the circuits instead of opening the valve.",
+        "C": "The automatic closure on LO LVL is a designed protection and is part of the panel logic the crew must know.",
+        "D": "The cross-feed connects pressure lines, not reservoir compartments, and the protective action is closure, not transfer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "lo-lvl",
+      "cross-feed",
+      "protection"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Pneumatic Sources and Users",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.4",
+        "title": "Pneumatic Sources and Users"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the ATR 72-202 pneumatic system supply, and where does its air normally come from?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It supplies the hydraulic reservoirs with pressurisation air, bled normally from the high pressure compressor stage"
+      },
+      {
+        "id": "B",
+        "text": "It supplies engine starting only, with air taken from a ground cart, because the ATR engines cannot bleed air in flight at all"
+      },
+      {
+        "id": "C",
+        "text": "It supplies the pneumatic de-ice boots only, with air bled from the high pressure compressor stage at all engine power settings and in all flight phases of the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "It supplies air conditioning, ventilation, pressurisation and de-icing, with air normally bled from the engines' low pressure compressor stage"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72 Flight Crew Operating Manual (public excerpts)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Pneumatic System - Description",
+        "note": "Public FCOM excerpts corroborating bleed source selection and user list.",
+        "topic": "6.4"
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed air feeds the air conditioning, ventilation, pressurisation and the ice protection systems. In normal operation the air is bled from the low pressure (LP) compressor stage of each engine; the high pressure stage is used only when LP pressure is not enough.",
+      "whyOthersAreWrong": {
+        "A": "Hydraulic reservoir pressurisation is not a pneumatic user on this aircraft, and the normal bleed source is the LP stage.",
+        "B": "The ATR has no pneumatic engine starting; its engines bleed air in flight as the normal pneumatic source.",
+        "C": "The pneumatic users include air conditioning and pressurisation, and the normal source is LP, not HP at all settings."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "pneumatics",
+      "bleed",
+      "sources",
+      "users"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Pneumatic Sources and Users",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.4",
+        "title": "Pneumatic Sources and Users"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When does the HP bleed valve open on the ATR 72-202, and to what pressures does it regulate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It opens at high engine power to add extra flow for the packs, regulating the duct to 80 psi in flight and to a maximum of 90 psi on the ground before departure"
+      },
+      {
+        "id": "B",
+        "text": "It opens only during engine starting, regulating the duct to 15 psi until the engine reaches ground idle speed"
+      },
+      {
+        "id": "C",
+        "text": "It opens at low engine power when LP pressure falls below about 22 psi, regulating downstream pressure to 22 ± 2 psi in flight and 35 ± 3.5 psi on the ground"
+      },
+      {
+        "id": "D",
+        "text": "It is open at all times, because the LP stage can never supply enough pressure for the pneumatic system on its own"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 Aircraft Maintenance Manual — Pneumatics (ATA 36) (public extract)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "HP bleed flow — downstream pressure is regulated at 22 ± 2 psi in flight and 35 ± 3.5 psi on ground; HP valve opens when LP pressure falls to about 22 psi",
+        "note": "Public AMM values govern; the course deck's 25/38 psi pair was NOT confirmed and has been corrected — see confrontation.md.",
+        "topic": "6.4"
+      }
+    ],
+    "explanation": {
+      "correct": "When LP compressor pressure falls below about 22 psi at low engine power, the HP bleed valve opens automatically and the HP stage takes over, regulating downstream duct pressure to 22 ± 2 psi in flight and to the higher ground reference of 35 ± 3.5 psi.",
+      "whyOthersAreWrong": {
+        "A": "The HP valve is a low-power device that supplements the LP stage when its pressure falls; it does not regulate the duct to those high pressures.",
+        "B": "Bleed valve opening is inhibited during starting; the HP valve works at low power after start, not during the start itself.",
+        "D": "At normal and high power the LP stage supplies the system and the HP valve stays closed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "pneumatics",
+      "hp-valve",
+      "bleed",
+      "pressure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Pneumatic Sources and Users",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.4",
+        "title": "Pneumatic Sources and Users"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about pneumatic cross-feed and de-icing air on the ATR 72-202 is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The transfer valve can interconnect the left and right bleed ducts in flight as well as on the ground, whenever both packs need feeding from one side"
+      },
+      {
+        "id": "B",
+        "text": "The transfer valve interconnects the two bleed subsystems to feed both packs, its opening is possible on the ground only, and de-icing is fed with HP compressor bleed air"
+      },
+      {
+        "id": "C",
+        "text": "De-icing air is bled from the LP compressor stage, while the air conditioning packs are fed from the HP stage at all times, at every engine power setting used"
+      },
+      {
+        "id": "D",
+        "text": "There is no interconnection at all between the left and right bleed ducts; each side can only ever feed its own air conditioning pack, in flight and on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 36 Pneumatic deck (PPT and PDF versions cross-checked, identical)",
+        "note": "Course source; confronted against public ATR FCOM material - see confrontation.md.",
+        "topic": "6.4"
+      }
+    ],
+    "explanation": {
+      "correct": "A transfer (cross-feed) valve under the floor connects the left and right bleed subsystems so one side can feed both air conditioning packs - but it can only open on the ground. Separately, the de-icing system is supplied with air bled from the high pressure compressor stage.",
+      "whyOthersAreWrong": {
+        "A": "Cross-feed opening is ground-only and inhibited in flight; it is not available at any time without restriction.",
+        "C": "The sources are the other way round: de-icing uses HP bleed, and the packs are normally fed from LP bleed.",
+        "D": "The transfer valve exists precisely to interconnect the two subsystems and feed both packs from one side."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "pneumatics",
+      "cross-feed",
+      "de-icing"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the triple hydraulic pressure indicator on the ATR 72-202 show?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Green system pressure, the Blue system pressure and the brake accumulator pressure, normally reading 3,000 psi"
+      },
+      {
+        "id": "B",
+        "text": "The pressures of the left engine, the right engine and the auxiliary DC pump, each shown on its own dedicated scale"
+      },
+      {
+        "id": "C",
+        "text": "The reservoir quantity, the pump delivery flow and the accumulator gas pre-charge pressure of the two systems"
+      },
+      {
+        "id": "D",
+        "text": "The Green system pressure only, repeated on three scales so that it can be read from either pilot's seat position"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.5"
+      }
+    ],
+    "explanation": {
+      "correct": "The triple indicator shows three pressures side by side: Green system, Blue system and the brake accumulator. In a healthy, pressurised aircraft all three sit at the normal 3,000 psi.",
+      "whyOthersAreWrong": {
+        "B": "No engine has a hydraulic pump on this aircraft; the three indications are the two systems and the brake accumulator.",
+        "C": "Quantity, flow and pre-charge are not what the triple indicator displays; it is a pressure indicator.",
+        "D": "The three scales show three different pressures - Green, Blue and brake accumulator - not one pressure repeated."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "indications",
+      "triple-indicator",
+      "pressure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ATR 72-202 hydraulic panel, when does the LO PR caution light come on, and what does OVHT mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LO PR comes on when the associated pump pressure falls below 1,500 psi; OVHT signals an overheat detected in a pump case drain line"
+      },
+      {
+        "id": "B",
+        "text": "LO PR comes on when the reservoir quantity falls below 2.5 litres; OVHT signals that the hydraulic fluid in the reservoir is too hot"
+      },
+      {
+        "id": "C",
+        "text": "LO PR comes on when system pressure rises above 3,000 psi; OVHT signals that a pneumatic bleed duct has overheated in the wing"
+      },
+      {
+        "id": "D",
+        "text": "LO PR comes on only when both main pumps have failed together; OVHT is the warning for a low brake accumulator pressure"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.5"
+      }
+    ],
+    "explanation": {
+      "correct": "LO PR is a pressure warning: it lights, with the central alerting system, when the associated pump's pressure drops below 1,500 psi - the auxiliary pump has the same threshold when its running conditions are met. OVHT is a hydraulic warning: an overheat detected in the drain line of a pump case.",
+      "whyOthersAreWrong": {
+        "B": "LO PR is a pressure warning, not a quantity warning; a low-quantity state is a different warning on this panel.",
+        "C": "LO PR is a low-pressure warning, not an overpressure one, and bleed duct overheat is a pneumatic panel warning.",
+        "D": "A single pump's low pressure is enough to bring its LO PR light on; the warning is per pump, not only for a double failure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "lo-pr",
+      "ovht",
+      "indications",
+      "warnings"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.5",
+    "tcTopicTitle": "Indications and Abnormal Logic",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.5",
+        "title": "Indications and Abnormal Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ATR 72-202, what does the LO LVL hydraulic light mean, and below what quantity does it appear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It means a pump has overheated, and it appears when the pump case drain temperature rises above its normal limit value"
+      },
+      {
+        "id": "B",
+        "text": "It means the brake accumulator is discharged, and it appears when the accumulator pressure falls below its minimum value"
+      },
+      {
+        "id": "C",
+        "text": "It means a bleed air leak has been detected, and it appears when a leak sensing element reaches its alarm temperature"
+      },
+      {
+        "id": "D",
+        "text": "It means the fluid quantity in the associated reservoir compartment has fallen below 2.5 litres"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "ATA 29 Hydraulics deck",
+        "note": "Course source; confronted against public ATR material - see confrontation.md.",
+        "topic": "6.5"
+      }
+    ],
+    "explanation": {
+      "correct": "LO LVL is the quantity warning: an amber light and the central alerting system when the fluid quantity in the associated compartment of the common reservoir drops below 2.5 litres. It is also the warning that automatically closes an open cross-feed valve.",
+      "whyOthersAreWrong": {
+        "A": "That describes a temperature warning; LO LVL is not a temperature indication.",
+        "B": "That describes a pressure store for the brakes; LO LVL does not monitor accumulator pressure.",
+        "C": "Bleed leak detection belongs to the pneumatic system and its LEAK light, not to the hydraulic LO LVL light."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "lo-lvl",
+      "indications",
+      "quantity"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.6",
+    "tcTopicTitle": "Hydraulic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.6",
+        "title": "Hydraulic Safety and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why can an ATR 72-202 still have live hydraulics on the ground with both propellers stopped, and what must the ramp team respect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot happen: with the propellers stopped there is no hydraulic pressure of any kind anywhere on the aircraft, so the brakes, the flight control surfaces and the nose wheel steering are always completely safe to approach and to work around"
+      },
+      {
+        "id": "B",
+        "text": "Because the reservoir is pressurised with engine bleed air, which keeps both the Blue and the Green systems at full working pressure for a long time after shutdown"
+      },
+      {
+        "id": "C",
+        "text": "Because the DC auxiliary pump can pressurise the Blue system from ground power or the battery bus, and accumulators hold stored pressure - so brakes and Blue users must be treated as live until pressure is confirmed gone"
+      },
+      {
+        "id": "D",
+        "text": "Because a hand pump fitted in the cockpit keeps both hydraulic systems fully pressurised for 24 hours after every shutdown of the aircraft, until the next departure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.6"
+      }
+    ],
+    "explanation": {
+      "correct": "ACW pressure dies with the propellers, but the Blue system is not dead: its DC auxiliary pump can run from a ground supply or directly from the battery bus, and the accumulators - including the 1.2 litre brake accumulator - store pressure after shutdown. Chocks, clear areas and a positive pressure check come before any work around brakes, steering or control surfaces.",
+      "whyOthersAreWrong": {
+        "A": "The DC pump and the accumulators keep the Blue system and the brakes live after shutdown; assuming 'engines off means safe' is the classic ramp error.",
+        "B": "The ATR reservoir is not bleed-air pressurised, and stored pressure comes from the pumps and accumulators.",
+        "D": "There is no cockpit hand pump holding the systems up; the stored energy is in the accumulators and the DC pump."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "safety",
+      "dc-pump",
+      "accumulator",
+      "ground"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.6",
+    "tcTopicTitle": "Hydraulic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.6",
+        "title": "Hydraulic Safety and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before opening a hydraulic component or an accumulator on any aircraft, what does good practice - and the FAA handbook - require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing special is required: hydraulic pressure always falls to zero by itself as soon as the pumps are switched off at the end of the flight, whatever the system state"
+      },
+      {
+        "id": "B",
+        "text": "System pressure must be relieved and the accumulator's gas preload discharged following the maintenance manual, because stored pressure can injure even with the pumps off"
+      },
+      {
+        "id": "C",
+        "text": "The system must first be pressurised up to its full working pressure, so that any leak in the component will be easy to see while the maintenance work is being done"
+      },
+      {
+        "id": "D",
+        "text": "Only the electrical power must be removed before the work starts; the stored gas and fluid pressure held in the accumulators is far too small to matter for safety"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Chapter 12 - Hydraulic and Pneumatic Power Systems",
+        "note": "Generic hydraulic/pneumatic principles and servicing safety.",
+        "topic": "6.6"
+      }
+    ],
+    "explanation": {
+      "correct": "An accumulator is a pressure vessel: its gas preload and trapped fluid pressure remain after the pumps stop. FAA-H-8083-31B servicing practice is to relieve system pressure and discharge the preload exactly as the aircraft maintenance manual directs before any disassembly - and to verify which type of gas valve is fitted before checking the preload is gone.",
+      "whyOthersAreWrong": {
+        "A": "Accumulators and trapped lines hold pressure after shutdown; it does not fall to zero by itself.",
+        "C": "Pressurising a system you are about to open adds energy and danger; the requirement is to relieve pressure, not add it.",
+        "D": "Removing electrical power stops the pumps, but it does nothing about the stored gas and fluid pressure in the accumulators."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "safety",
+      "servicing",
+      "accumulator",
+      "faa"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M06-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "6.6",
+    "tcTopicTitle": "Hydraulic Safety and Servicing",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "ATR 72 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "6.6",
+        "title": "Hydraulic Safety and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a transit check of the ATR 72-202 hydraulic bay, what is the correct way to judge the fluid quantity and the accumulator state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read the reservoir sight glass above the partition and the bay pressure gauges for the accumulators, and report any fluid on the bay floor as a leak to investigate, not as normal seepage to ignore"
+      },
+      {
+        "id": "B",
+        "text": "Judge the quantity from the cockpit triple indicator alone, because that instrument shows the reservoir fluid level as well as the three system pressures together"
+      },
+      {
+        "id": "C",
+        "text": "Open the reservoir filler cap first and look inside the tank, because the sight glass fitted to this reservoir cannot be trusted as a quantity indication at all"
+      },
+      {
+        "id": "D",
+        "text": "Ignore any small amount of fluid found in the bay: the hydraulic bay is designed to collect normal leakage, so any quantity of fluid found there is acceptable"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AAIB Bulletin 8/2010 - ATR 72-201 EI-REH Investigation Report",
+        "area": "ATR 72 Familiarization - Hydraulics & Pneumatics",
+        "locator": "Description of the aircraft hydraulic systems",
+        "note": "Official investigation report describing the ATR 72-201 hydraulic systems.",
+        "topic": "6.6"
+      }
+    ],
+    "explanation": {
+      "correct": "The reservoir sight glass, positioned above the tank partition with its fill line, is the quantity reference, and separate pressure gauges in the hydraulic bay show each accumulator's pressure. Fluid pooled in the bay is evidence of a leak: the AAIB system description notes that, in the event of a leak, the fluid level will drop below the sight glass — so a low sight glass together with fluid in the bay must be reported and investigated.",
+      "whyOthersAreWrong": {
+        "B": "The triple indicator shows pressures only; quantity is judged at the reservoir sight glass in the bay.",
+        "C": "The sight glass is the designed quantity check; opening the filler cap is a servicing action, not the transit quantity check.",
+        "D": "The bay is not a leak collector; pooled hydraulic fluid means a leak that must be found and reported."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "servicing",
+      "reservoir",
+      "sight-glass",
+      "transit"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

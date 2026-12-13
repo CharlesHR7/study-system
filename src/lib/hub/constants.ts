@@ -127,6 +127,7 @@ export function hubAircraftShortLabel(slug: string): string {
     b767: 'B767',
     a330: 'A330',
     b727: 'B727',
+    atr72: 'ATR 72',
     'e-jets': 'E-Jets',
     other: 'Other',
   };

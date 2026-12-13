@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "FAM-ATR72-M03-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "DC Generation and Batteries",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.1",
+        "title": "DC Generation and Batteries"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the ATR 72-202 starter-generator change roles during an engine start?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It generates from the start of the sequence until 45% NH, then becomes a starter for the rest of the start"
+      },
+      {
+        "id": "B",
+        "text": "It cranks the engine as a starter with cut-out at 45% NH, and comes on line as a generator at 61.5% NH"
+      },
+      {
+        "id": "C",
+        "text": "It stays a starter until the engine reaches 100% NH, and only then begins to generate"
+      },
+      {
+        "id": "D",
+        "text": "It only ever generates; engine starting is done by a separate pneumatic air starter motor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.1",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "One machine does both jobs: it motors the engine during the start, the starter function cuts out at 45% NH, and the generator comes on line at 61.5% NH under GCU control.",
+      "whyOthersAreWrong": {
+        "A": "The sequence is the reverse: starting comes first, generation after cut-out.",
+        "C": "Starter cut-out is at 45% NH and the generator is on line at 61.5% NH, long before 100%.",
+        "D": "The ATR uses electric starting by the starter-generator itself, not an air starter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "starter-generator",
+      "nh",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "DC Generation and Batteries",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.1",
+        "title": "DC Generation and Batteries"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the nominal rating of each ATR 72-202 DC starter-generator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 A at 115 V AC, from the inverter output"
+      },
+      {
+        "id": "B",
+        "text": "20 kVA at variable frequency, like the ACW machines"
+      },
+      {
+        "id": "C",
+        "text": "60 A nominal, through the transformer rectifier unit"
+      },
+      {
+        "id": "D",
+        "text": "400 A nominal (12 kW) on the 28 V DC system"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72 General Familiarisation (public training material)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.1",
+        "locator": "ATA 24 - Electrical Power",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each starter-generator is a 28 V DC machine rated at 400 A nominal, about 12 kW, supervised by its own GCU.",
+      "whyOthersAreWrong": {
+        "A": "115 V AC is inverter/ACW territory, not the DC starter-generator output.",
+        "B": "Variable-frequency AC at that scale belongs to a different generation path, not to the DC starter-generator.",
+        "C": "A transformer rectifier unit converts AC to DC for a back-up path; it is not a starter-generator, and a converter's rating does not describe the main DC machines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "starter-generator",
+      "rating",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "DC Generation and Batteries",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.1",
+        "title": "DC Generation and Batteries"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main battery of the ATR 72-202 is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 24 V nickel-cadmium battery of 43 Ah, used for engine starting and emergency supply, including propeller feathering"
+      },
+      {
+        "id": "B",
+        "text": "A 12 V lead-acid battery of the same capacity, used only for cabin lighting and for ground service loads during turnarounds"
+      },
+      {
+        "id": "C",
+        "text": "A 115 V AC battery pack mounted in the electrical rack, feeding the two static inverters directly"
+      },
+      {
+        "id": "D",
+        "text": "A lithium battery installed under the cargo floor, charged only from external power on the ground"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72 General Familiarisation (public training material)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.1",
+        "locator": "ATA 24 - Electrical Power",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The main battery is a 24 V Ni-Cd of 43 Ah: it starts the engines and provides emergency power, including for propeller feathering.",
+      "whyOthersAreWrong": {
+        "B": "The battery is 24 V Ni-Cd, and its roles include engine starting, not lighting only.",
+        "C": "Batteries are DC sources; the inverters convert DC to AC, and no 115 V battery pack exists.",
+        "D": "The batteries are nickel-cadmium and are charged by the aircraft system, not only by external power."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "battery",
+      "ni-cd",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "AC Generation (wild-frequency)",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.2",
+        "title": "AC Generation (wild-frequency)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is the ATR's ACW system called 'wild' frequency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because its output voltage is completely unregulated and swings widely with the electrical load and with engine power"
+      },
+      {
+        "id": "B",
+        "text": "Because it is generated when the propellers windmill unevenly in turbulent air"
+      },
+      {
+        "id": "C",
+        "text": "Because its generators are driven through the propeller reduction gearbox, so frequency varies with propeller speed"
+      },
+      {
+        "id": "D",
+        "text": "Because it is supplied by the ground power unit only, and ground units vary from airport to airport"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.2",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ACW generators are driven by the propeller reduction gearboxes, so their output frequency follows NP — roughly 341 to 488 Hz — hence 'wild'. Voltage is still regulated by the GCUs.",
+      "whyOthersAreWrong": {
+        "A": "The frequency varies, but voltage is regulated by each generator's GCU.",
+        "B": "Frequency follows propeller speed in any conditions, not turbulence.",
+        "D": "ACW is engine-driven in flight; a GPU is a separate ground source."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "acw",
+      "frequency",
+      "rgb",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "AC Generation (wild-frequency)",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.2",
+        "title": "AC Generation (wild-frequency)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Each ACW generator of the ATR 72-202 is rated at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 kVA, delivering 115/200 V three-phase"
+      },
+      {
+        "id": "B",
+        "text": "400 A at 28 V DC, the same as the starter-generators on the accessory gearbox"
+      },
+      {
+        "id": "C",
+        "text": "500 VA, delivering 26 V AC only"
+      },
+      {
+        "id": "D",
+        "text": "12 kW, delivering DC through the TRU"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.2",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each ACW generator delivers 20 kVA of 115/200 V three-phase power at wild frequency.",
+      "whyOthersAreWrong": {
+        "B": "That option describes a DC machine's output, not a wild-frequency AC generator's rating.",
+        "C": "26 V AC is one of the inverter outputs, at far smaller power.",
+        "D": "That figure belongs to a DC machine's rating, delivered as DC — not to this AC generator; a converter does not generate power."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "acw",
+      "rating",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "AC Generation (wild-frequency)",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.2",
+        "title": "AC Generation (wild-frequency)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is constant-frequency 400 Hz AC produced on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By a constant-speed drive fitted to each of the two ACW generators on the engines"
+      },
+      {
+        "id": "B",
+        "text": "By two static inverters converting DC into 115 V AC and 26 V AC at 400 Hz"
+      },
+      {
+        "id": "C",
+        "text": "By the TRU, which converts wild-frequency ACW into steady 400 Hz AC power"
+      },
+      {
+        "id": "D",
+        "text": "By the battery chargers, which convert battery DC into 400 Hz AC on demand"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.2",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Constant-frequency AC comes from two static inverters fed by the DC system, each producing 115 V AC and 26 V AC at a steady 400 Hz.",
+      "whyOthersAreWrong": {
+        "A": "The ACW generators have no constant-speed drive; their frequency is deliberately allowed to vary.",
+        "C": "The TRU converts ACW into DC for emergency use, not into 400 Hz AC.",
+        "D": "Battery chargers charge batteries; they do not make the AC network supply."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "inverters",
+      "constant frequency",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Bus Architecture and Load Shedding",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.3",
+        "title": "Bus Architecture and Load Shedding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which set correctly names the core of the ATR 72-202 DC emergency network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UTLY BUS 1, UTLY BUS 2 and the DC SVCE BUS, fed directly from the two main generators"
+      },
+      {
+        "id": "B",
+        "text": "AC BUS 1, AC BUS 2 and the ACW SERVICE BUS, fed from the static inverters"
+      },
+      {
+        "id": "C",
+        "text": "The galley bus, the cargo loading bus and the GND HDLG BUS, fed on the ground"
+      },
+      {
+        "id": "D",
+        "text": "DC EMER BUS, DC ESS BUS and DC STBY BUS, backed by the HOT MAIN BAT BUS and HOT EMER BAT BUS"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.3",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The emergency DC network is the EMER, ESS and STBY buses, fed through the two hot battery buses so they stay alive when both DC generators are lost.",
+      "whyOthersAreWrong": {
+        "A": "Utility and service buses are the first loads shed, not the emergency core.",
+        "B": "Those are AC and ACW buses, not the DC emergency network.",
+        "C": "Galley, cargo and ground-handling loads are non-essential services, the opposite of the emergency core."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "buses",
+      "emergency network",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Bus Architecture and Load Shedding",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.3",
+        "title": "Bus Architecture and Load Shedding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If one DC generator fails in flight on the ATR 72-202, the automatic response is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both main buses are lost and stay unpowered until the crew restarts the affected engine in flight and the generator is restored after a full reset"
+      },
+      {
+        "id": "B",
+        "text": "The two batteries immediately take over the whole DC system, including the utility buses"
+      },
+      {
+        "id": "C",
+        "text": "The GCU opens the failed generator's contactor and the BPCU closes the Bus Tie Contactor, so the remaining generator feeds both main buses"
+      },
+      {
+        "id": "D",
+        "text": "The TRU starts automatically and feeds both main buses from the ACW system"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.3",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Single-generator failure is handled automatically: the failed machine is disconnected by its GCU and the BTC closes under BPCU control, putting both main buses on the remaining generator.",
+      "whyOthersAreWrong": {
+        "A": "The bus tie keeps both buses fed from the healthy generator; an engine restart is not part of the electrical response.",
+        "B": "Batteries feed the emergency network, not the whole DC system, while a generator remains.",
+        "D": "The TRU is the back-up for loss of both DC generators, not the response to a single failure."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "generator failure",
+      "btc",
+      "bpcu",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Bus Architecture and Load Shedding",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.3",
+        "title": "Bus Architecture and Load Shedding"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does load shedding do on the ATR 72-202, and how is it annunciated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The BPCU disconnects the utility and service buses to protect the essential supply, and an amber SHED caption appears"
+      },
+      {
+        "id": "B",
+        "text": "It sheds the emergency and standby buses first to save generator capacity, and there is no cockpit indication of the shedding at any time"
+      },
+      {
+        "id": "C",
+        "text": "It disconnects both batteries from their buses, shown by the green AVAIL light going out"
+      },
+      {
+        "id": "D",
+        "text": "It shuts down the engine on the affected side in order to reduce the electrical load"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.3",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Shedding removes the loads the aircraft can live without — the utility and service buses — under BPCU control, and the crew sees the amber SHED caption.",
+      "whyOthersAreWrong": {
+        "B": "The emergency buses are the last thing the system would shed; utility and service loads go first.",
+        "C": "Batteries are protected sources, not shed loads, and AVAIL belongs to external power.",
+        "D": "Load shedding is an electrical distribution action; it never shuts down an engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "load shedding",
+      "bpcu",
+      "shed",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which external power connections does the ATR 72-202 provide for ground power units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 28 V DC receptacle and a battery charger outlet"
+      },
+      {
+        "id": "B",
+        "text": "Only a 400 Hz AC receptacle"
+      },
+      {
+        "id": "C",
+        "text": "No receptacles; ground power comes only from the batteries"
+      },
+      {
+        "id": "D",
+        "text": "Receptacles for both a DC GPU and an AC GPU"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.4",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Ground power receptacles and control circuitry allow connection of both 28 V DC and 115 V AC 400 Hz supplies from a GPU.",
+      "whyOthersAreWrong": {
+        "A": "A DC receptacle exists, but there is also an AC receptacle — 'only' makes this wrong.",
+        "B": "An AC receptacle exists, but there is also a DC receptacle.",
+        "C": "Receptacles are fitted for both kinds of GPU; batteries are not the only ground source."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "external power",
+      "gpu",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before external power can be connected on the ATR 72-202, what must happen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both engines must be running at ground idle, with their generators on line, before the receptacle will accept a ground power plug"
+      },
+      {
+        "id": "B",
+        "text": "The BPCU checks the supply quality (voltage, frequency, phase sequence and phase loss) and the green AVAIL caption lights"
+      },
+      {
+        "id": "C",
+        "text": "The battery switch must be selected OFF and locked before any ground unit is connected"
+      },
+      {
+        "id": "D",
+        "text": "The TRU must be selected ON first, so that the DC buses are already powered"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.4",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The BPCU supervises external power quality — voltage, frequency, phase sequence and open-phase checks — and AVAIL lights green only when the supply is acceptable; the pushbutton then connects it.",
+      "whyOthersAreWrong": {
+        "A": "External power is precisely for when engines are not running.",
+        "C": "Connection does not require the battery switch OFF and locked; battery state follows the ground configuration in use.",
+        "D": "The TRU belongs to the in-flight emergency logic, not to GPU connection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "external power",
+      "avail",
+      "bpcu",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "External Power and Ground Handling",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.4",
+        "title": "External Power and Ground Handling"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the GND HDLG BUS on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It feeds only the flight instruments and the standby compass during flight"
+      },
+      {
+        "id": "B",
+        "text": "It is the emergency bus that takes over the essential loads after the failure of both DC generators in flight, fed by the two batteries"
+      },
+      {
+        "id": "C",
+        "text": "It feeds the ground handling loads (cargo and servicing loads), so ground crews can work the aircraft during ground operations"
+      },
+      {
+        "id": "D",
+        "text": "It charges the emergency battery whenever the aircraft is parked on the ground"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.4",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ground handling bus exists for ground operations: it powers the loads ground handling needs without bringing up the whole network.",
+      "whyOthersAreWrong": {
+        "A": "Flight instruments are fed from the main and standby networks, not the ground handling bus.",
+        "B": "The emergency network is the EMER/ESS/STBY set, fed by batteries or the TRU.",
+        "D": "Battery charging is handled through the charge contactors under MFC control, not by this bus."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ground handling bus",
+      "ground operations",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which emergency electrical source is NOT fitted on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The main and emergency batteries"
+      },
+      {
+        "id": "B",
+        "text": "The Transformer Rectifier Unit (TRU)"
+      },
+      {
+        "id": "C",
+        "text": "Inverter 1 feeding the AC standby buses"
+      },
+      {
+        "id": "D",
+        "text": "A ram air turbine (RAT)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.5",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ATR's emergency sources are its batteries and the TRU fed from ACW, with inverter 1 keeping the AC standby buses alive. No ram air turbine is fitted.",
+      "whyOthersAreWrong": {
+        "A": "Both batteries are fitted and are primary emergency sources.",
+        "B": "The TRU is fitted and is the designed recovery after double DC generator loss.",
+        "C": "Inverter 1 does feed the AC standby buses in the emergency configuration."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "emergency",
+      "rat",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With both DC generators lost, how is the emergency network fed before the TRU is selected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The main battery feeds the ESS and DC STBY buses via the HOT MAIN BAT BUS, and the emergency battery feeds the EMER BUS via the HOT EMER BAT BUS"
+      },
+      {
+        "id": "B",
+        "text": "By the ACW generators directly, routed to the DC emergency buses through the two static inverters and the battery chargers"
+      },
+      {
+        "id": "C",
+        "text": "By the ground power unit, provided it was connected before the generators failed"
+      },
+      {
+        "id": "D",
+        "text": "It is not fed at all until one of the engines can be restarted and a generator restored"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.5",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "On battery power alone, the main battery supplies the ESS and standby buses through its hot bus, while the emergency battery supplies the emergency bus through its own hot bus.",
+      "whyOthersAreWrong": {
+        "B": "ACW reaches the DC emergency network only through the TRU, once selected.",
+        "C": "A GPU is a ground source and plays no part in a flight emergency configuration.",
+        "D": "The network is fed immediately by the batteries; that is their emergency role."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "batteries",
+      "emergency network",
+      "hot bus",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Standby Power and Emergency Logic",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.5",
+        "title": "Standby Power and Emergency Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does selecting the TRU pushbutton ON achieve after the loss of both DC generators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It restarts the two failed starter-generators automatically from the ACW supply, without any action by the crew"
+      },
+      {
+        "id": "B",
+        "text": "It connects the ground power unit to the aircraft while still in flight"
+      },
+      {
+        "id": "C",
+        "text": "The TRU converts ACW into DC and feeds the ESS, STBY and EMER buses and inverter 1, taking the load off the batteries"
+      },
+      {
+        "id": "D",
+        "text": "It sheds the utility and service buses for a second time in the flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AAIB Bulletin - ATR 72-212A EI-GPN (electrical system description)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.5",
+        "locator": "Aircraft electrical power supply and distribution system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The TRU is fed from the still-live ACW system and converts it to DC for the emergency buses and inverter 1, so the batteries stop discharging.",
+      "whyOthersAreWrong": {
+        "A": "The TRU is a converter, not a starter; it cannot restart a failed generator.",
+        "B": "External power cannot be connected in flight; the TRU uses the aircraft's own ACW supply.",
+        "D": "Shedding is a BPCU distribution function and is not what the TRU selection does."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "tru",
+      "emergency",
+      "acw",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Electrical Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.6",
+        "title": "Electrical Servicing and Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must the HOT MAIN BAT BUS and HOT EMER BAT BUS be treated with care during servicing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They carry 115 V AC at wild frequency whenever at least one engine is running on the ground or in flight"
+      },
+      {
+        "id": "B",
+        "text": "They are fed directly from their batteries and stay live whenever the battery is connected and charged"
+      },
+      {
+        "id": "C",
+        "text": "They are only live during the engine starting sequence, and are dead at all other times on the ground"
+      },
+      {
+        "id": "D",
+        "text": "They are not electrical buses at all, but pneumatic lines feeding the ground handling equipment"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.6",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Hot buses are wired straight to their batteries: no generator, GPU or panel selection makes them dead while the battery is connected.",
+      "whyOthersAreWrong": {
+        "A": "The hot buses are DC battery buses, not ACW distribution.",
+        "C": "They are live at all times with a connected, charged battery — not only during starts.",
+        "D": "They are electrical distribution buses; the name 'hot' means permanently energized."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "hot bus",
+      "safety",
+      "servicing",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Electrical Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.6",
+        "title": "Electrical Servicing and Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the job of the feeder overheat detection on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cools the generator feeders with ram air whenever their temperature rises during flight or during prolonged ground running with the engines at high power"
+      },
+      {
+        "id": "B",
+        "text": "It measures the electrolyte temperature of the main and emergency batteries in the rack"
+      },
+      {
+        "id": "C",
+        "text": "Sensors at the feeder connections watch for overheating or imbalance that indicates a failing, high-resistance connection, so the fault can be found and recorded for maintenance"
+      },
+      {
+        "id": "D",
+        "text": "It opens the pack valves automatically if an air conditioning duct overheats in flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.6",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Feeder overheat detection watches the heavy cable connections between the nacelles and the electrical racks: sensors at those connections detect overheating or an imbalance between them, which points to a failing or high-resistance feeder connection, and the fault is recorded so maintenance can find and repair it.",
+      "whyOthersAreWrong": {
+        "A": "The sensors detect; they do not cool anything.",
+        "B": "Battery temperature protection is the thermal runaway function of the battery monitoring, a different system.",
+        "D": "Pack valve and duct protection belong to ATA 21, not to feeder overheat detection."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "feeder overheat",
+      "mfc",
+      "servicing",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M03-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "ATR 72 Familiarization - Electrical Power",
+    "tcTopicCode": "3.6",
+    "tcTopicTitle": "Electrical Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "ATR 72 Familiarization - Electrical Power"
+      },
+      {
+        "code": "3.6",
+        "title": "Electrical Servicing and Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If a battery thermal runaway is detected on the ATR 72-202, what does the system do automatically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It connects the affected battery to both main buses so that it can discharge safely into the network"
+      },
+      {
+        "id": "B",
+        "text": "It starts the TRU so that the battery can be recharged from the ACW system"
+      },
+      {
+        "id": "C",
+        "text": "It increases the charging current in order to stabilize the battery temperature"
+      },
+      {
+        "id": "D",
+        "text": "The MFC opens the battery charge contactor to isolate the battery, and a BAT CHG FAULT caption appears"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Electrical Power",
+        "topic": "3.6",
+        "locator": "Electrical system - generation, distribution and emergency supply",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal runaway protection is automatic isolation: the MFC opens the affected battery's charge contactor, and the crew sees the battery charge FAULT caption.",
+      "whyOthersAreWrong": {
+        "A": "Connecting a runaway battery to the buses is the opposite of the protective action.",
+        "B": "The TRU is the response to double generator failure, not to a battery runaway.",
+        "C": "Charging current is removed, not increased, when a runaway is detected."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "thermal runaway",
+      "battery",
+      "mfc",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

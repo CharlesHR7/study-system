@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "FAM-ATR72-M13-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ATR 72-202 has just parked and there is no APU to switch on — because the type has none. For electrical power during the transit, the aircraft depends on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The main battery alone for the whole turnaround, however long it takes"
+      },
+      {
+        "id": "B",
+        "text": "A ground power unit, or a running engine in hotel mode"
+      },
+      {
+        "id": "C",
+        "text": "The emergency battery, which is sized for ground servicing"
+      },
+      {
+        "id": "D",
+        "text": "Shore power from the terminal building's lighting circuit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 1, Lesson 1.5 / item M01-013: no APU — ground power comes from a GPU or hotel mode",
+        "note": "Capstone synthesis of M01-013 and M11-010/011."
+      }
+    ],
+    "explanation": {
+      "correct": "With no APU fitted, the transit's power comes from a GPU or from the No. 2 engine running in hotel mode — the two sources Modules 1 and 11 teach.",
+      "whyOthersAreWrong": {
+        "A": "The battery is a starting and emergency source (Module 3); it is not the turnaround supply.",
+        "C": "The emergency battery backs the emergency network; it is not a servicing supply.",
+        "D": "Ground power reaches the aircraft through its GPU receptacles (Module 1/3), not a building lighting circuit."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "ground-power"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The GPU is connected at the forward-fuselage receptacles and the crew is about to accept external power. Before it can be connected to the network, the aircraft checks the supply — and the sign that the check has passed is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A white NOT IN USE caption, which means the supply is perfect and the network can be connected without any further check of its quality"
+      },
+      {
+        "id": "B",
+        "text": "The SHED caption, which confirms the ground loads are connected and that the utility and service buses are being supplied from the unit"
+      },
+      {
+        "id": "C",
+        "text": "The green AVAIL caption, after the BPCU has verified voltage, frequency, phase sequence and phase loss"
+      },
+      {
+        "id": "D",
+        "text": "Silence from the alerting system for thirty seconds, the absence of any caution caption being the aircraft's acceptance criterion for the supply"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 3, Lesson 3.4 / item M03-011: BPCU quality check, green AVAIL caption",
+        "note": "Capstone synthesis of M03-011 and M01-017."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 3 teaches the sequence: the BPCU checks voltage, frequency, phase sequence and phase loss, and the green AVAIL caption lights when the supply is fit to connect. Connected is not the same as accepted.",
+      "whyOthersAreWrong": {
+        "A": "NOT IN USE describes a state, not a passed quality check; AVAIL is the acceptance sign.",
+        "B": "SHED announces load shedding of the utility/service buses (Module 3), not ground-power acceptance.",
+        "D": "Acceptance is a positive indication — the AVAIL caption — not the absence of warnings."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "external-power"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Boarding is in progress. To keep the picture straight for the whole ramp team, the correct station layout on the ATR 72-202 is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loaders at the forward left cargo door; passengers boarding through the rear left passenger door; catering at the rear right service door"
+      },
+      {
+        "id": "B",
+        "text": "Passengers through the forward left cargo door; baggage through the rear left door — as the turnaround requires"
+      },
+      {
+        "id": "C",
+        "text": "Passengers and baggage both through the rear left door, in turn, the right side of the aircraft being kept clear for fuel and water servicing throughout the turnaround"
+      },
+      {
+        "id": "D",
+        "text": "Catering at the forward left cargo door; passengers through the rear right door"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 1, Lessons 1.3/1.5 / items M01-007, M01-008, M01-014, M01-015",
+        "note": "Capstone synthesis of Module 1 door layout."
+      }
+    ],
+    "explanation": {
+      "correct": "The -202's left side is split by function: the forward door is the upward-hinged cargo door where the loaders work, passengers board at the rear left door with its integral airstairs, and catering works the rear right service door.",
+      "whyOthersAreWrong": {
+        "B": "The two left doors are swapped in this option: forward is cargo, rear is passengers.",
+        "C": "Baggage and passengers use different doors — that separation is what keeps the turnaround flowing.",
+        "D": "There is no rear right passenger door; the rear right door is the service (catering) door."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "doors",
+      "turnaround"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Refuelling is next on the transit. The fueller's correct set-up at the ATR 72-202 is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two couplings, one under each wing, opened together to halve the fuelling time, with bonding between the bowser and the nearest gear leg"
+      },
+      {
+        "id": "B",
+        "text": "Gravity fuelling through overwing caps, because pressure fuelling is not fitted to the -202, with bonding done at the end of the uplift"
+      },
+      {
+        "id": "C",
+        "text": "A single coupling in the right main landing gear fairing, panel beside it — and the aircraft and bowser bonded together before fuelling starts"
+      },
+      {
+        "id": "D",
+        "text": "The coupling in the left gear fairing, with bonding done after fuelling if time permits, the panel being on the opposite side from the coupling"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 5, Lessons 5.3/5.5 / items M05-007, M05-014; Module 1 item M01-016",
+        "note": "Capstone synthesis of M05-007 + M05-014."
+      }
+    ],
+    "explanation": {
+      "correct": "Two modules meet at the bowser: Module 5 places the single pressure-refuelling coupling in the right main gear fairing (maximum pressure 50 psi), and Module 5's safety lesson makes bonding the aircraft and bowser together the first action, before any fuel flows.",
+      "whyOthersAreWrong": {
+        "A": "There is one coupling, on the right side — not one per wing.",
+        "B": "Pressure refuelling is the fitted, normal method on the -202; overwing gravity fuelling is not the transit procedure taught.",
+        "D": "The coupling is in the right fairing, and bonding is a before-fuelling action, never an afterthought."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "refuelling"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the gear stations you find a brake wear indicator pin flush with its housing on one main gear — and in the hydraulic bay, on the same walk, fluid pooled on the floor. What is the correct handling of the two findings together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Report only the wear pin at the end of the walk, and treat the pooled hydraulic fluid as normal seepage on this type, wiping it up without an entry or an investigation, fluid outside the system being a servicing observation rather than a defect"
+      },
+      {
+        "id": "B",
+        "text": "Change the brake unit on the stand at once and wipe up the fluid, returning the aircraft to service on the mechanic's own judgement without a log entry for either finding"
+      },
+      {
+        "id": "C",
+        "text": "Defer both findings to the daily check: the transit set covers tyres and struts only, and fluid found in the hydraulic bay is a hangar matter to be raised at the next hangar input"
+      },
+      {
+        "id": "D",
+        "text": "Both go in the log before departure: the wear pin is part of the gear transit set and shows that brake at its wear limit, and pooled fluid is a leak to investigate and report — neither finding is wiped away or deferred"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 8, Lesson 8.6 / item M08-017: the transit gear-check set",
+        "note": "Capstone synthesis of M08-017."
+      }
+    ],
+    "explanation": {
+      "correct": "Two modules meet in one walk: Module 8's transit set includes the brake wear indicator pins, so a flush pin is a brake at its limit and a log entry; Module 6's servicing lesson makes pooled fluid a leak to investigate and report, never seepage to wipe away. A transit finding is recorded where it was found, with both halves of the scene in the entry.",
+      "whyOthersAreWrong": {
+        "A": "Pooled fluid is a reportable leak (Module 6), not normal seepage — and the wear pin is not the only finding on this walk.",
+        "B": "Work on the stand follows approved data and is recorded; an unrecorded brake change plus an unrecorded leak is two defects hidden, not a transit completed.",
+        "C": "Brake wear pins are expressly in the transit set (Module 8), and a fluid leak found on the walk is a transit finding, not a hangar discovery."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "landing-gear",
+      "walk-around"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.1",
+    "tcTopicTitle": "The Transit Check, End to End",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.1",
+        "title": "The Transit Check, End to End"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Boarding is about to start on an otherwise empty ATR 72-202. Passengers will board through the rear left door, the loaders are still working the forward cargo door, and the tail prop has not been fitted yet. What must happen before the first passenger steps on board?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boarding can start at once, provided passengers are asked to take seats from the front so their weight stays ahead of the main gear while they settle into the cabin, the prop being fitted only when boarding is complete and the doors are about to close"
+      },
+      {
+        "id": "B",
+        "text": "The tail prop is fitted first: passengers gathering at the rear of an empty aircraft can tip it onto its tail, and the rear boarding door puts their weight exactly where the tipping risk lives"
+      },
+      {
+        "id": "C",
+        "text": "The loaders must finish and close the forward cargo door first, because boarding and loading may never run in parallel on this type at any point in the turnaround"
+      },
+      {
+        "id": "D",
+        "text": "The aircraft must be refuelled before boarding, so that fuel weight in the wing tanks holds the tail down and the boarding can proceed without any stand or prop fitted"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.1",
+        "locator": "Module 8, Lesson 8.5 / item M08-013: tail prop fitted for boarding/deplaning",
+        "note": "Capstone synthesis of M08-013."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 1's station picture and Module 8's warning combine here: passengers board at the rear door of an otherwise empty aircraft, which is precisely the weight-gathers-at-the-rear case the tail prop guards against. The prop goes in before boarding starts; loading at the forward door neither removes the risk nor delays the guard.",
+      "whyOthersAreWrong": {
+        "A": "Seating instructions do not guard the boarding phase itself — passengers gather at the rear door before they sit anywhere, which is the tipping case.",
+        "C": "Loading and boarding run in parallel at different doors throughout this course's transit picture; the missing item is the tail prop, not a closed cargo door.",
+        "D": "Fuel in wing tanks at the main gear does not guard the tail-tipping case, and refuelling is not a boarding prerequisite in the transit sequence."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "tail-prop",
+      "boarding"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.2",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.2",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the transit, the hydraulic bay shows the LO LVL light for one system. From Module 6, the light means the fluid quantity in that system's reservoir compartment has fallen below a threshold — and the system's own protection then does what?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.5 litres — and on LO LVL the hydraulic cross-feed valve closes automatically, so a leaking side cannot drain the other system's fluid"
+      },
+      {
+        "id": "B",
+        "text": "10 litres — and the cross-feed valve opens automatically to share the remaining fluid between both systems, the two systems topping each other up until both are empty"
+      },
+      {
+        "id": "C",
+        "text": "5 litres exactly — and the affected system is shut down completely until the reservoir is refilled on the ground"
+      },
+      {
+        "id": "D",
+        "text": "0.2 litres — the accumulator volume — and both accumulators discharge to top up the reservoir"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.2",
+        "locator": "Module 6, Lesson 6.5 / item M06-015: LO LVL below 2.5 litres",
+        "note": "Capstone synthesis of M06-015."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 6 teaches both halves of this scene: the LO LVL threshold is 2.5 litres in the associated compartment of the common reservoir, and the warning's system consequence is that the hydraulic cross-feed valve closes automatically, so a leaking side cannot drain the other system.",
+      "whyOthersAreWrong": {
+        "B": "No 10-litre threshold exists in the module, and the valve closes on LO LVL — it does not open to share a shrinking supply.",
+        "C": "The light appears below 2.5 litres; it is a quantity warning with a protective valve closure, not a system shutdown at 5 litres.",
+        "D": "0.2 litres is the size of each system's accumulator (Module 6), not the low-level threshold, and accumulators do not refill reservoirs."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "hydraulics",
+      "abnormal"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.2",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.2",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a winter transit you find frost adhering to the wing upper surface and leading edge of the ATR 72-202, and the de-icing boots show a torn section. The correct position is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Depart on time — the boots will shed the frost once they cycle in flight, and the torn boot section can be assessed at the next scheduled check, since contamination found on the ground is the boots' designed working case in flight"
+      },
+      {
+        "id": "B",
+        "text": "Wipe the frost off with a gloved hand, note the torn boot in the cabin log for the crew's awareness, and depart without further de-icing treatment"
+      },
+      {
+        "id": "C",
+        "text": "The aircraft must not depart with frost adhering to critical surfaces: it must be de-iced and protected within the fluid holdover time, and the damaged boot is a defect to be dealt with, not ignored"
+      },
+      {
+        "id": "D",
+        "text": "Select the slow boot cycle on the ground to clear the frost before departure, the boots' inflation being the aircraft's approved ground de-icing method for the wing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.2",
+        "locator": "Module 2, Lessons 2.5/2.6 / items M02-013, M02-015, M02-018",
+        "note": "Capstone synthesis of M02-018 with boot logic from M02-013."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 2's ramp lesson is absolute: no departure with frost adhering to critical surfaces — de-ice, protect within holdover time. The boots are an in-flight de-icing system that removes accreted ice by inflation; they are not a ground frost-removal method, and a torn boot is a defect for the log, not a detail.",
+      "whyOthersAreWrong": {
+        "A": "Boots remove ice accreted in flight; they do not license a contaminated departure.",
+        "B": "Hand-wiping is not de-icing; the requirement is proper de-icing plus holdover protection.",
+        "D": "The 60/180-second cycles are in-flight boot timing by SAT; selecting a cycle on the ground does not de-ice a frosted wing for departure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "ice-protection",
+      "abnormal"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.2",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.2",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The No. 2 engine is running in hotel mode during the transit — its propeller stationary, held by the propeller brake. A colleague suggests starting pressure refuelling now to save time, and walking through the No. 1 propeller arc to reach the panel. Both suggestions fail because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refuelling is only forbidden in hotel mode when the GPU is also connected — refuelling in hotel mode is forbidden only when a GPU is also connected to the aircraft at the same time"
+      },
+      {
+        "id": "B",
+        "text": "Hotel mode may not be used while refuelling, and the propeller disc plane is never crossed — a stationary propeller in hotel mode does not make its arc a walkway, and the other engine's disc is live"
+      },
+      {
+        "id": "C",
+        "text": "Walking through a propeller arc is allowed whenever the propeller is stopped — a propeller arc may be crossed freely whenever that propeller is stopped, whatever mode the engine is in"
+      },
+      {
+        "id": "D",
+        "text": "Hotel mode provides no electrical power, so the refuel panel would not work — hotel mode cannot feed the refuel panel electrically, so the panel would be dead and fuelling impossible"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.2",
+        "locator": "Module 11, Lesson 11.4 / item M11-012 (hotel-mode limitations); Module 10, Lesson 10.5 / item M10-018 (disc discipline)",
+        "note": "Capstone synthesis of M11-012 + M10-018/M01-018."
+      }
+    ],
+    "explanation": {
+      "correct": "Two hard rules collide with the shortcut: the published hotel-mode limitations forbid refuelling while hotel mode is in use, and the propeller discipline of Modules 1 and 10 never allows crossing a disc plane — hotel mode holds one propeller still, it does not reclassify any arc as a path.",
+      "whyOthersAreWrong": {
+        "A": "The refuelling prohibition in hotel mode is unqualified in the limitations taught; a GPU connection does not change it.",
+        "C": "The rule is never to cross the plane of the disc; 'stopped' is not an exception — engines can be started, and discipline is what survives a start.",
+        "D": "Hotel mode does provide DC generation and pneumatic air (Module 11) — power is not the problem; the limitation is."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "hotel-mode",
+      "propeller-safety"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.2",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.2",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The inbound crew reports heavy braking on a rejected take-off. A main wheel is reported hot with a suspected brake fire, and the tyre on that wheel is still fully inflated. The correct ramp behaviour is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Approach from the side to get the best view of the brake pack, then cool the wheel with water once its temperature has been judged by touching the fusible plugs, the side approach being acceptable once the crew has confirmed the brake has cooled"
+      },
+      {
+        "id": "B",
+        "text": "Cool the wheel with water immediately to protect the tyre, then approach from the side to inspect the brake pack and the fusible plugs at close quarters"
+      },
+      {
+        "id": "C",
+        "text": "Check the fusible plugs by hand to judge the temperature, deflate the tyre at the valve to remove the burst risk, and then begin the inspection from the side"
+      },
+      {
+        "id": "D",
+        "text": "Keep clear, approach only from fore or aft if approach is essential, warn the crew and call the fire service — and leave the wheel alone: if the heat reaches the fusible plugs, they will deflate the tyre safely by themselves"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.2",
+        "locator": "Module 9, Lesson 9.5 / item M09-013; Module 8 item M08-016 (fusible plugs melt at about 177 °C)",
+        "note": "Capstone synthesis of M09-013 + M08-016."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 9's ramp rule and Module 8's wheel protection combine: for a wheel/brake fire or severely overheated brake, keep clear and approach, if at all, only from fore or aft — the side is the burst direction. Nobody needs to touch the wheel to manage the heat outcome: the fusible plugs protect by melting at about 177 °C to deflate the tyre in a controlled way.",
+      "whyOthersAreWrong": {
+        "A": "The side is exactly the danger sector for a bursting tyre — the approach, if essential, is fore or aft.",
+        "B": "No water-cooling step exists in the taught discipline; time, distance and the fire service are the response.",
+        "C": "The fusible plugs are a protection device that works by itself at its melting point, not a thermometer to read by hand — a wheel hot enough to matter is never assessed by touch."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "brakes",
+      "fire-safety"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.2",
+    "tcTopicTitle": "Abnormal Clues on the Ramp",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.2",
+        "title": "Abnormal Clues on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the hydraulic bay you find fluid pooled on the bay floor, the reservoir sight glass low on one side of the partition, and both propellers stopped. The correct reading of the scene is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal seepage — wipe it up and say nothing, since stopped propellers mean dead hydraulics and a low sight glass on one side is a normal post-flight state"
+      },
+      {
+        "id": "B",
+        "text": "Proof the aircraft has no hydraulic fluid left at all — the scene proves the common reservoir is completely empty and both hydraulic systems are lost beyond use on the ground, and the aircraft is grounded until both systems are refilled and leak-checked in the hangar"
+      },
+      {
+        "id": "C",
+        "text": "A leak to investigate and report: quantity is judged at the sight glass above the partition, and the system can still be live — the DC auxiliary pump can pressurise the Blue system from ground power or battery, and accumulators hold stored pressure"
+      },
+      {
+        "id": "D",
+        "text": "A fuel leak, because the hydraulic bay and fuel tanks share the same fairing fluid — the pooled fluid must be fuel, the bay sitting in the same fairing area as the wing tanks"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.2",
+        "locator": "Module 6, Lessons 6.2/6.6 / items M06-004, M06-016, M06-018",
+        "note": "Capstone synthesis of M06-016 + M06-018."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 6's servicing lesson answers both halves: fluid on the bay floor is reported as a leak to investigate, never dismissed as seepage, and stopped propellers do not mean safe hydraulics — the Blue system's DC auxiliary pump can run from ground power or the battery bus, and the accumulators store pressure after shutdown.",
+      "whyOthersAreWrong": {
+        "A": "Both halves are wrong: pooled fluid is a reportable leak, and the Blue system can be pressurised with the propellers stopped.",
+        "B": "A low compartment on one side of the partitioned reservoir is not an empty aircraft — and the cross-feed logic (Module 6) protects the remaining fluid.",
+        "D": "Hydraulic fluid in the hydraulic bay is hydraulic fluid; the fuel system is a separate wing-tank system (Module 5)."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "hydraulics",
+      "abnormal"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.3",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.3",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The inbound crew's write-up reads: 'Blue hydraulic LO PR caption in cruise, cleared on descent.' Your fault-isolation work on the transit correctly starts from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reported effect — what the crew observed and wrote up — entered into the Troubleshooting Manual"
+      },
+      {
+        "id": "B",
+        "text": "The last component changed on the aircraft, whatever the write-up says — ahead of the write-up"
+      },
+      {
+        "id": "C",
+        "text": "A full hydraulic system replacement, to be thorough"
+      },
+      {
+        "id": "D",
+        "text": "The -600 systems guide, which covers all ATR 72 variants"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.3",
+        "locator": "Module 0, Lessons 0.2/0.3 / items M00-006, M00-009",
+        "note": "Capstone synthesis of M00-006 + M00-009."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 0 teaches the documentation discipline the whole course runs on: fault isolation lives in the TSM, and the TSM is entered from the reported effect — the crew's observed symptom — not from a guess at the faulty part.",
+      "whyOthersAreWrong": {
+        "B": "Starting from a component rather than the effect skips the isolation logic the TSM is built on.",
+        "C": "Replacement without isolation is not troubleshooting; the TSM path comes first.",
+        "D": "The -600 guide describes a different avionics generation (Module 7/12); the -202's approved data governs a -202."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "documentation",
+      "tsm"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.3",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.3",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before a servicing step, the approved data carries a WARNING notice. In the transit's documentation discipline, that notice means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ignoring it can cause injury or death — it is read and obeyed before the step, not after"
+      },
+      {
+        "id": "B",
+        "text": "The step is optional and can be skipped under time pressure, a WARNING being the manufacturer's way of marking steps that add time to the task"
+      },
+      {
+        "id": "C",
+        "text": "The notice applies only to trainees, qualified staff being expected to know the hazard from experience without reading the notice before the step"
+      },
+      {
+        "id": "D",
+        "text": "It is a commercial reminder from the manufacturer, inserted for product-liability reasons, with no safety content the mechanic must act on"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.3",
+        "locator": "Module 0, Lesson 0.3 / item M00-008: WARNING = injury or death",
+        "note": "Capstone synthesis of M00-008."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 0 defines the notice hierarchy the mechanic works under: a WARNING placed before a step warns that ignoring it can cause injury or death. On a transit — chocks, stored hydraulic pressure, live propellers — those notices are the ones that matter most.",
+      "whyOthersAreWrong": {
+        "B": "A WARNING is never optional; time pressure does not downgrade it.",
+        "C": "Notices bind everyone working the task, qualified or not.",
+        "D": "A WARNING is a safety notice in approved data, not marketing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "documentation",
+      "notices"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.3",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.3",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On arrival the right-hand maintenance panel shows a BITE 'loaded' magnetic indicator activated, and the crew's write-up describes a system caption seen in cruise. For the transit record and the fault isolation that follows, the two pieces of evidence are handled:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separately: the indicator is reset before departure so the next sector starts clean, and the write-up is actioned only if the caption reappears on the next flight"
+      },
+      {
+        "id": "B",
+        "text": "Together: the recorded fault codes are read from the maintenance panel, and fault isolation is entered in the TSM from the crew's reported effect — the recorded story and the write-up are handed over, not reset or paraphrased away"
+      },
+      {
+        "id": "C",
+        "text": "By the codes alone: the crew write-up is discarded, because the TSM is entered from the fault code the panel displays, never from a reported effect described by the crew, the recorded codes being a maintenance convenience rather than an isolation path"
+      },
+      {
+        "id": "D",
+        "text": "By the write-up alone: the maintenance panel's recorded faults belong to the previous sector and are erased unread at each transit, the panel being a per-flight device"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.3",
+        "locator": "Module 7, Lesson 7.3 / item M07-009: BITE 'loaded' indicator on panel 702VU",
+        "note": "Capstone synthesis of M07-009."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 7 and Module 0 combine: the activated 'loaded' indicator on the 702VU panel means the MFCs have recorded at least one fault, whose codes are read from the panel; and fault isolation lives in the TSM, entered from the reported effect — the crew's observed symptom. The handover carries both: the aircraft's recorded story and the crew's write-up, each starting the other's work.",
+      "whyOthersAreWrong": {
+        "A": "A recorded fault is read and handed over, not reset to see whether it returns; the write-up is actioned on this transit, not deferred to a recurrence.",
+        "C": "The TSM is entered from the reported effect (Module 0) — the write-up is the entry point, and the codes are the recorded evidence that supports it.",
+        "D": "Recorded faults are never erased unread; they are part of the aircraft's state at handover, whatever sector recorded them."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "documentation",
+      "bite"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.3",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.3",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The transit finds an EEC FAULT legend history on one engine. For the record and handover, the engine's stored fault evidence is handled as Module 11 teaches:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The EEC stores no fault evidence; the legend is the whole story, and the handover records the legend alone, exactly as the crew reported it on arrival"
+      },
+      {
+        "id": "B",
+        "text": "The fault codes are stored in the fuel bowser's printer, and are printed at the next refuelling for the tech log, which is where the handover takes them from"
+      },
+      {
+        "id": "C",
+        "text": "Fault codes can only be read by the engine manufacturer at overhaul, so the handover records the legend and waits for the overhaul report to complete the record"
+      },
+      {
+        "id": "D",
+        "text": "The EEC's stored fault codes are read on the FDEP and quoted in the handover together with the exact legend the crew saw — the next mechanic gets the aircraft's own evidence, not a paraphrase"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.3",
+        "locator": "Module 11, Lesson 11.6 / item M11-018: max 8 EEC fault codes, read on the FDEP",
+        "note": "Capstone synthesis of M11-018."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 11's servicing lesson gives the records path: the EEC stores fault codes, readable on the FDEP. A handover that quotes the codes alongside the exact legend gives the next mechanic the aircraft's own evidence; one that says only 'EEC fault' gives them a legend, not a story.",
+      "whyOthersAreWrong": {
+        "A": "The EEC does store fault codes, precisely so the evidence survives the legend.",
+        "B": "The codes live in the aircraft's EEC and are read on the FDEP, not on ground equipment.",
+        "C": "Reading the codes is a line function through the FDEP, not an overhaul-only capability."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "documentation",
+      "eec"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.3",
+    "tcTopicTitle": "Documentation and Release Awareness",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.3",
+        "title": "Documentation and Release Awareness"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At release, a lesson from this course and the operator's current approved data disagree about a value on the aircraft in front of you. The release decision follows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "This course — it was written more recently than the manual, and its values were checked against the aircraft when the course was produced"
+      },
+      {
+        "id": "B",
+        "text": "Whichever value is more convenient for an on-time departure, the difference between a course and a manual being a matter of presentation, not authority"
+      },
+      {
+        "id": "C",
+        "text": "The operator's current approved data, every time — the course is a familiarization aid, not approved data"
+      },
+      {
+        "id": "D",
+        "text": "The older document, on the principle that original data is safest and later revisions are treated as unproven until the operator has embodied them"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.3",
+        "locator": "Module 0, Lesson 0.1 / item M00-004: current approved data wins",
+        "note": "Capstone synthesis of M00-004."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 0's rule closes the course: where any lesson and the current approved data differ, the approved data wins, every time. A release is signed against approved data and approved training — familiarization supports the mechanic's understanding, never the legal basis of the release.",
+      "whyOthersAreWrong": {
+        "A": "Recency of a training aid does not outrank approved data.",
+        "B": "Convenience is never a documentation criterion.",
+        "D": "It is the current approved data that governs — superseded data is not safer, it is superseded."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "documentation",
+      "release"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.4",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.4",
+        "title": "Capstone Review"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a ground fire drill debrief, the No. 1 engine's fire handle is pulled with the engine running, and a trainee expects both extinguisher bottles to be empty afterwards. Reviewing Module 9's fire logic, the correct picture is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It only illuminates the fire warning, and pulling it also discharges both bottles at once — every isolation action being a separate manual step the crew works afterwards, the bottles discharging through the same pull that lights the warning"
+      },
+      {
+        "id": "B",
+        "text": "It shuts down both engines together, for symmetry, and discharges the bottle on the affected side only, the other bottle being kept in reserve for the second engine"
+      },
+      {
+        "id": "C",
+        "text": "It discharges both extinguisher bottles immediately, and the engine keeps running until the crew shuts it down separately with the condition lever at the end of the drill"
+      },
+      {
+        "id": "D",
+        "text": "The handle isolates the engine — propeller feathered, fuel LP valve closed, bleed and de-ice shut-off valves closed, that engine's DC and ACW generators disconnected — and only arms the bottles: discharge is a separate AGENT action"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.4",
+        "locator": "Module 9, Lesson 9.4 / item M09-010: fire handle actions",
+        "note": "Capstone synthesis of M09-010; bottle discharge logic from M09-005/006."
+      }
+    ],
+    "explanation": {
+      "correct": "Two of Module 9's lessons combine: the handle's action set isolates its own engine in one motion (feather, fuel LP valve, bleed and de-ice valves, both generators), and the extinguishing lesson separates arming from discharge — pulling the handle arms the bottles and lights the SQUIB readiness, but an agent is discharged only by its AGENT action, after which its DISCH light shows. A pulled handle with no AGENT action leaves both bottles full.",
+      "whyOthersAreWrong": {
+        "A": "The handle is a multi-system isolation control, not a warning-light switch, and it does not discharge the bottles.",
+        "B": "The handle acts on its own engine only; the other engine is untouched, and no bottle is discharged by the pull.",
+        "C": "Pulling the handle arms the bottles; discharge is a separate firing action, and the pull itself isolates and shuts down the affected engine's systems."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "fire-protection",
+      "review"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.4",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.4",
+        "title": "Capstone Review"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Review scenario: one hydraulic pump fails in flight and the cross-feed valve is open, feeding all services from the remaining pump. Then a LO LVL warning appears. Module 6's logic now:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Closes the cross-feed valve automatically, so the leaking side cannot drain the remaining system's fluid"
+      },
+      {
+        "id": "B",
+        "text": "Keeps the cross-feed open so services keep full pressure — the cross-feed valve stays open on LO LVL, keeping every service pressurised for as long as any fluid remains"
+      },
+      {
+        "id": "C",
+        "text": "Opens a second cross-feed path to the pneumatic system — a second cross-feed path opens toward the pneumatic system, which takes over the hydraulic services"
+      },
+      {
+        "id": "D",
+        "text": "Feathers both propellers to reduce hydraulic demand — both propellers feather automatically, reducing the hydraulic demand until the quantity recovers"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.4",
+        "locator": "Module 6, Lessons 6.1/6.3 / items M06-003, M06-009",
+        "note": "Capstone synthesis of M06-003 + M06-009."
+      }
+    ],
+    "explanation": {
+      "correct": "The two halves of Module 6's cross-feed teaching meet here: cross-feed lets one pump supply all services after a pump failure — but only while quantity is healthy. A LO LVL warning closes the valve automatically, sacrificing shared supply to protect the surviving system's fluid.",
+      "whyOthersAreWrong": {
+        "B": "Protecting the remaining fluid outranks keeping every service fed; the valve closes on LO LVL.",
+        "C": "There is no hydraulic-to-pneumatic cross-feed path; the systems are separate (Module 6).",
+        "D": "Propeller feathering is a powerplant function (Modules 10/11), not a hydraulic protection."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "hydraulics",
+      "review"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-019",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.4",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.4",
+        "title": "Capstone Review"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Final review, first principles: a colleague who has just completed this course offers to certify an ATR 72-202 transit alone. The correct position, stated by the course from its first module to this capstone, is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permitted — the course's quick tests were passed at 70% or better, and the transit is the very task the capstone module rehearses end to end"
+      },
+      {
+        "id": "B",
+        "text": "Not permitted: this course gives a working orientation map, not certification — certification requires approved type training and current approved data"
+      },
+      {
+        "id": "C",
+        "text": "Permitted if the transit is only a walk-around with no servicing, a walk-around being an observation task rather than a maintenance task"
+      },
+      {
+        "id": "D",
+        "text": "Permitted on the -202 only, because it is the anchor variant — the course covers the -202 in full, so its certification follows the course's own scope"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.4",
+        "locator": "Module 0, Lesson 0.1 / item M00-001: familiarization is not certification",
+        "note": "Capstone synthesis of M00-001 + M00-010."
+      }
+    ],
+    "explanation": {
+      "correct": "Module 0 opens the course with this boundary and the capstone closes with it: completing a familiarization course — including passing its quick tests at the 70% gate — confers no certification privilege. Certification belongs to approved type training, authorization and current approved data.",
+      "whyOthersAreWrong": {
+        "A": "The 70% gate measures course learning, not certification authority.",
+        "C": "A transit certification is a certification, however short the task list; the boundary does not shrink with the task.",
+        "D": "The anchor variant is a teaching scope, not a privilege — the boundary applies to the -202 exactly as to any variant."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "scope",
+      "review"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M13-020",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "13",
+    "tcSectionTitle": "ATR 72 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "13.4",
+    "tcTopicTitle": "Capstone Review",
+    "topicPath": [
+      {
+        "code": "13",
+        "title": "ATR 72 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "13.4",
+        "title": "Capstone Review"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Last item of the course. You are asked, cold, which aircraft every value in this course belongs to — and the answer that keeps the whole course honest is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any ATR 72, because the family shares one type certificate and the values of one model can be read across to the others with care"
+      },
+      {
+        "id": "B",
+        "text": "The ATR 72-500, because it is the most common variant — the course's values being written, in practice, around the fleet's standard aircraft"
+      },
+      {
+        "id": "C",
+        "text": "The ATR 72-202 — the anchor variant declared in Module 0, with differences confined to Module 12 and tagged by variant"
+      },
+      {
+        "id": "D",
+        "text": "The ATR 72-600, because it is the current production standard — a course written today takes its values from the aircraft being built today"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "EASA TCDS EASA.A.084 (ATR 42/72, GIE ATR)",
+        "area": "ATR 72 Familiarization - Ramp & Transit Capstone",
+        "topic": "13.4",
+        "locator": "Module 0, Lesson 0.1 / item M00-002 (anchor variant ATR 72-202); TCDS Section 2 model definitions",
+        "note": "Capstone synthesis of M00-002 and Module 12 variant discipline."
+      }
+    ],
+    "explanation": {
+      "correct": "The course's founding fact (Module 0) and its closing discipline (Module 12) are the same fact: every value is scoped to the ATR 72-202 anchor, and anything belonging to the -500 or -600 lives only in the differences module, under its own variant tag.",
+      "whyOthersAreWrong": {
+        "A": "A shared certificate does not share values — the TCDS prints model-by-model lines (Module 12).",
+        "B": "Commonness is not scope; the -500's values are differences material, not the course baseline.",
+        "D": "The -600 appears in this course only as a notes-level map in Lesson 12.5."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "variant-72-202",
+      "capstone",
+      "variant-discipline",
+      "review"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

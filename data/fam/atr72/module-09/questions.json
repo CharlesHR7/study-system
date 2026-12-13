@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "FAM-ATR72-M09-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Engine Fire Detection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.1",
+        "title": "Engine Fire Detection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is engine fire detection arranged on each engine of the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By two continuous sensing loops, A and B, installed in parallel and connected to a fire detection control unit"
+      },
+      {
+        "id": "B",
+        "text": "By a single thermal switch at the top of the nacelle, sensing the hottest point of the fire zone, with one such switch fitted to each engine nacelle"
+      },
+      {
+        "id": "C",
+        "text": "By the crew watching the nacelle through a viewing window in the flight deck rear bulkhead"
+      },
+      {
+        "id": "D",
+        "text": "By a smoke detector in the exhaust pipe, sampling the gases leaving the engine at the tailpipe"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.1",
+        "locator": "Engine detection: two continuous loops A and B in parallel, connected to an electronic control unit",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each engine is watched by two continuous loops run in parallel around the fire zone, both feeding the fire detection control unit — so the zone is sensed along the loops' whole length, with redundancy.",
+      "whyOthersAreWrong": {
+        "B": "A single spot switch could miss a fire elsewhere in the zone; the ATR uses continuous loops.",
+        "C": "Detection is automatic and continuous; it never depends on someone looking.",
+        "D": "Smoke detection is used in cargo/lavatory areas; engine zones use heat-sensing loops."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fire detection",
+      "loops",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Engine Fire Detection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.1",
+        "title": "Engine Fire Detection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What physical change in a sensing loop does the fire detection control unit interpret as a fire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A rise in hydraulic pressure inside the loop cable, sensed by a pressure switch in the control unit, rising as the loop heats in a fire condition"
+      },
+      {
+        "id": "B",
+        "text": "A break in the loop at two points at the same time, which the control unit reads as a fire signal"
+      },
+      {
+        "id": "C",
+        "text": "A fall in the loop's resistance together with a rise in its capacitance, as the sensing element heats up"
+      },
+      {
+        "id": "D",
+        "text": "A change in the loop's colour visible through an inspection window along the length of the nacelle"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR public material (atr-aircraft.com / ATR systems summaries)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.1",
+        "locator": "Detection principle: variation of resistance and capacitance of the detection cable (ATR public systems material)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The loop is a coaxial sensing element whose electrical character changes with heat: resistance falls and capacitance rises. The control unit watches for exactly that signature — which is also how it can tell a fire from a plain short circuit.",
+      "whyOthersAreWrong": {
+        "A": "The loops are electrical sensing cables; they carry no hydraulic pressure.",
+        "B": "Breaks are faults, not fire signals; a single break still leaves the loop able to detect.",
+        "D": "The loop gives an electrical signal; there is no colour-change indication."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fdcu",
+      "detection principle",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Engine Fire Detection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.1",
+        "title": "Engine Fire Detection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which nacelle has overheat detection on the ATR 72, and why does it exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The left nacelle only, to protect the cargo compartment, with its alert shown as a cargo warning on the alerting panel, and no overheat alert is provided for the right nacelle at all"
+      },
+      {
+        "id": "B",
+        "text": "Both nacelles equally, to detect exhaust leaks in cruise and to warn of hot-gas leaks around both exhausts in flight"
+      },
+      {
+        "id": "C",
+        "text": "Neither nacelle; overheat detection is not fitted, the fire loops being considered sufficient protection for the nacelles"
+      },
+      {
+        "id": "D",
+        "text": "The right-hand nacelle, giving a NAC OVHT alert — it protects the engine that can be run in hotel mode with its propeller stopped"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR public material (atr-aircraft.com / ATR systems summaries)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.1",
+        "locator": "Nacelle overheat detection on the right engine nacelle (ATR public systems material)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Overheat sensing (a thermal switch) is fitted to the right nacelle — the hotel-mode engine, whose nacelle can heat-soak on the ground with the propeller braked. Its alert appears on the Crew Alerting Panel as NAC OVHT.",
+      "whyOthersAreWrong": {
+        "A": "It is the right, not the left, nacelle — the side of the propeller-brake/hotel-mode engine.",
+        "B": "Fire loops cover both engines, but the dedicated nacelle overheat detection is a right-nacelle fit.",
+        "C": "The overheat function exists and is annunciated as NAC OVHT on the CAP."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "nacelle overheat",
+      "hotel mode",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Extinguishing: Bottles and Logic",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.2",
+        "title": "Extinguishing: Bottles and Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many fixed engine fire extinguisher bottles does the ATR 72-202 carry, where are they, and how may they be used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One bottle, in the nose bay, usable for the left engine only, fired through a single discharge pipe shared with the right engine's system"
+      },
+      {
+        "id": "B",
+        "text": "Four bottles, one dedicated to each engine and two spare bottles in the tail, each usable for its own engine only through its own pipe run"
+      },
+      {
+        "id": "C",
+        "text": "Two bottles, one on each side of the fuselage at the wing/fuselage junction, cross-connected so either bottle can be fired into either engine"
+      },
+      {
+        "id": "D",
+        "text": "No fixed bottles; engine fires are fought with portable extinguishers carried in the cockpit and cabin, discharged through nacelle access panels"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.2",
+        "locator": "Two extinguisher bottles, one each side of the fuselage, usable for engine 1 or engine 2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two bottles sit one on each side of the fuselage at the wing junction, cross-connected so that either bottle can be fired into either engine — both shots can be spent on one stubborn fire.",
+      "whyOthersAreWrong": {
+        "A": "There are two bottles, and neither is dedicated to one engine only.",
+        "B": "Two bottles total, not four; there are no tail spare bottles.",
+        "D": "Fixed bottles are the primary engine fire defence; portables are for cabin/cargo use."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "extinguisher bottles",
+      "crossfeed",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Extinguishing: Bottles and Logic",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.2",
+        "title": "Extinguishing: Bottles and Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is a fire bottle discharged, and how is its agent stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hand pump on the bottle builds pressure until the crew opens a tap; the agent is stored as a loose powder, the crew judging the discharge by the pressure they can build on the pump handle"
+      },
+      {
+        "id": "B",
+        "text": "Dual electrically fired squibs on the bottle's discharge head release the agent, which is stored pressurised with nitrogen"
+      },
+      {
+        "id": "C",
+        "text": "The bottle is dropped into the nacelle by gravity when the handle is pulled"
+      },
+      {
+        "id": "D",
+        "text": "The agent is generated chemically in the nacelle when water is added"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.2",
+        "locator": "Dual squibs on each bottle discharge head; agent pressurised with nitrogen",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each bottle head carries dual squibs — small electrically detonated charges. Pressing AGENT 1 or AGENT 2 on the fire panel fires the squib and the nitrogen-pressurised agent discharges into the selected nacelle.",
+      "whyOthersAreWrong": {
+        "A": "Discharge is explosive and immediate by squib, not pumped; the agent is a pressurised gas (halon class).",
+        "C": "Bottles stay fixed in the fuselage; only the agent travels, through discharge pipes.",
+        "D": "No water or chemical generation is involved in the fixed engine system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "squibs",
+      "agent",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Extinguishing: Bottles and Logic",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.2",
+        "title": "Extinguishing: Bottles and Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a bottle has been fired, how does the crew know it is discharged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The amber DISCH light for that agent comes on (on both fire panels)"
+      },
+      {
+        "id": "B",
+        "text": "A green READY light comes on next to the fire handle"
+      },
+      {
+        "id": "C",
+        "text": "The bottle's weight is shown on the overhead panel"
+      },
+      {
+        "id": "D",
+        "text": "There is no indication; the crew must open the bay and look"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.2",
+        "locator": "AGENT pushbutton: amber DISCH light on when the bottle is discharged",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Firing an agent lights its amber DISCH legend — and the corresponding DISCH light on the opposite engine's fire panel too, so both pilots see the bottle state.",
+      "whyOthersAreWrong": {
+        "B": "Green is not used for discharge state; DISCH is amber, and it means the bottle has gone.",
+        "C": "Bottle quantity is not weighed or displayed in flight.",
+        "D": "The DISCH indication is precisely so that nobody has to open a bay to know."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "disch",
+      "indication",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Cargo and Lavatory Smoke",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.3",
+        "title": "Cargo and Lavatory Smoke"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which detector types protect which areas on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ultraviolet flame detectors in every compartment, including the lavatory, watching for flame radiation in each protected space"
+      },
+      {
+        "id": "B",
+        "text": "Photoelectric smoke detectors in the forward and aft cargo compartments; ionisation detectors in the lavatory and electronics racks"
+      },
+      {
+        "id": "C",
+        "text": "Heat loops in the cargo compartments and smoke detectors in the engine nacelles, the two detection types being assigned the other way round"
+      },
+      {
+        "id": "D",
+        "text": "Only the crew's sense of smell protects all of these areas, there being no automatic smoke detection fitted in the cargo or lavatory spaces"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.3",
+        "locator": "Smoke detectors: ionisation type (lavatories, electronics racks); photoelectric type (fwd/aft cargo)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The course source maps the fit: photoelectric detectors watch the two cargo compartments, while ionisation detectors watch the lavatory and the electronics racks — smoke detection matched to each space.",
+      "whyOthersAreWrong": {
+        "A": "Flame detectors are not the fitted protection in these compartments.",
+        "C": "The types are the other way round: engines use heat loops, cargo uses smoke detectors.",
+        "D": "All of these areas have automatic smoke detection with cockpit alerting."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "smoke detectors",
+      "cargo",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Cargo and Lavatory Smoke",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.3",
+        "title": "Cargo and Lavatory Smoke"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is a fire in the lavatory waste bin fought on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cabin crew must always fight it with a portable extinguisher, the fixed protection being only a smoke detector above the bin"
+      },
+      {
+        "id": "B",
+        "text": "By flooding the lavatory with water from the potable system, which drenches the bin and the surrounding structure through the lavatory's own dedicated fire-main connection"
+      },
+      {
+        "id": "C",
+        "text": "It cannot be fought; the lavatory is sealed and abandoned, because no extinguishing of any kind is provided for the waste bin"
+      },
+      {
+        "id": "D",
+        "text": "By an automatic extinguisher that discharges by itself when the waste-bin temperature reaches its trigger point (about 77 °C / 170 °F)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.3",
+        "locator": "Lavatory waste-bin automatic extinguisher discharges at elevated temperature (generic transport-aircraft fit; deck value 170 read as °F)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A small fixed extinguisher sits over the lavatory waste bin and discharges automatically on heat — the classic waste-bin protection, triggered at about 77 °C (the 170 figure in the course source is in Fahrenheit). Crew portables remain the back-up.",
+      "whyOthersAreWrong": {
+        "A": "Portables are the back-up; the first response in the bin is automatic.",
+        "B": "The potable water system is never an extinguishing system.",
+        "C": "The bin has dedicated automatic protection precisely so the fire is attacked immediately."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "lavatory",
+      "automatic extinguisher",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Cargo and Lavatory Smoke",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.3",
+        "title": "Cargo and Lavatory Smoke"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For areas other than the engines and the lavatory waste bin, how are fires fought on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the fixed engine bottles, re-routed to the cabin"
+      },
+      {
+        "id": "B",
+        "text": "By sealing the area and letting the fire burn out on its own"
+      },
+      {
+        "id": "C",
+        "text": "By crew members using the portable extinguishers carried in the cockpit and cabin"
+      },
+      {
+        "id": "D",
+        "text": "They are not fought; the aircraft lands and the fire service deals with them"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.3",
+        "locator": "Other areas require a crew member to extinguish the fire with the portable extinguishers",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Outside the protected zones, the defence is people plus portables: the aircraft carries portable extinguishers (and a portable water extinguisher in the cabin) for crew use in the cabin and cargo areas.",
+      "whyOthersAreWrong": {
+        "A": "The fixed bottles discharge only into the engine nacelles; they cannot be re-routed.",
+        "D": "In-flight fires are fought immediately by the crew; waiting for landing is not the procedure.",
+        "B": "An uncontrolled fire is never left to burn itself out; the crew fight it immediately with the portable extinguishers."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "portable extinguishers",
+      "cabin",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Fire Handles, Tests and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.4",
+        "title": "Fire Handles, Tests and Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When an engine fire handle is pulled (engine running), what does it do besides arming the bottles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shuts down both engines together for safety, feathering both propellers at the same time and leaving no engine running, as a deliberate symmetry protection built into the fire logic"
+      },
+      {
+        "id": "B",
+        "text": "It feathers the propeller, closes the fuel LP valve, closes the bleed and de-ice shut-off valves, and disconnects the engine's DC and ACW generators"
+      },
+      {
+        "id": "C",
+        "text": "It only sounds the fire bell and lights the handle, leaving every isolation action to separate switches worked one by one"
+      },
+      {
+        "id": "D",
+        "text": "It opens the fuel and bleed valves fully to cool the engine, using the airflow through the engine as the extinguishing medium"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.4",
+        "locator": "Fire handle pulled: propeller feathered, fuel LP valve closed, bleed valves closed, de-ice shut off, generators disconnected, SQUIB light on",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Pulling the handle isolates the burning engine completely: propeller feathered, fuel LP valve shut, bleed and de-icing valves shut, generators disconnected — and with the squibs armed, the white SQUIB light tells the crew the bottles are ready to fire.",
+      "whyOthersAreWrong": {
+        "A": "Each handle isolates its own engine only; the other engine keeps running.",
+        "C": "The handle is an isolation control, not just an alarm; the fire light and bell come from the detection system.",
+        "D": "Everything the handle does closes and disconnects; nothing is opened to 'cool' a burning engine."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "fire handle",
+      "isolation",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Fire Handles, Tests and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.4",
+        "title": "Fire Handles, Tests and Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An amber LOOP FAULT light appears for loop A of an engine. What must the crew do, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Select the faulty loop OFF with its pushbutton, because the detection unit inhibits the fire signal while a faulted loop remains selected"
+      },
+      {
+        "id": "B",
+        "text": "Nothing; the fault clears itself at the next engine start, and the healthy loop continues to protect the engine on its own in the meantime"
+      },
+      {
+        "id": "C",
+        "text": "Discharge both fire bottles immediately as a precaution, on the grounds that a faulted loop might be hiding a real fire in the nacelle"
+      },
+      {
+        "id": "D",
+        "text": "Pull the fire handle to reset the detection unit, which restores both loops and clears the fault indication from the alerting panel"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.4",
+        "locator": "Loop FAULT: FDCU inhibits signals until the loop pushbutton is selected OFF, allowing the other loop to activate the fire signal",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The detection unit inhibits the fire signal while a loop fault is present and its pushbutton is still in. Selecting the faulty loop OFF removes it from the parallel circuit and frees the healthy loop to detect and warn on its own.",
+      "whyOthersAreWrong": {
+        "B": "A loop fault is an action item, not a self-clearing nuisance.",
+        "C": "Bottles are discharged for a detected fire, never for a detector fault.",
+        "D": "The handle isolates the engine; it has no reset function for the detection unit."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "loop fault",
+      "fdcu",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Fire Handles, Tests and Indications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.4",
+        "title": "Fire Handles, Tests and Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens when the fire test selector is turned to the FIRE test position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a small lamp test runs, with no aural or panel response"
+      },
+      {
+        "id": "B",
+        "text": "The continuous repetitive chime sounds, Master Warning activates on this variant"
+      },
+      {
+        "id": "C",
+        "text": "A real bottle is discharged into the nacelle to prove the system"
+      },
+      {
+        "id": "D",
+        "text": "The engines are automatically shut down for the test"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.4",
+        "locator": "FIRE test: CRC, Master Warning, CAP illuminated, fuel S/O light on the condition lever",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The FIRE test proves the whole warning chain end to end — chime, Master Warning, CAP light and the condition-lever fuel shut-off light — without discharging anything.",
+      "whyOthersAreWrong": {
+        "A": "The test deliberately exercises the aural warning and the CAP, not just lamps.",
+        "C": "Tests never discharge a bottle; discharge is by the AGENT pushbuttons only, in a real event.",
+        "D": "Engines are not shut down by a detection test."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fire test",
+      "indications",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Fire Safety on the Ramp",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.5",
+        "title": "Fire Safety on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A wheel/brake fire or a severely overheated brake is reported on an ATR 72-202 that has just parked. What is the correct ramp behaviour?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Approach the wheel from the side, in line with the axle, to inspect it closely and read its temperature"
+      },
+      {
+        "id": "B",
+        "text": "Cool the wheel immediately with a jet of water to stop it bursting and to protect the tyre and to wash away any fuel that has leaked onto the wheel"
+      },
+      {
+        "id": "C",
+        "text": "Deflate all tyres on that gear leg by hand at the valves to remove the burst risk at once"
+      },
+      {
+        "id": "D",
+        "text": "Keep clear, approach only from fore or aft if approach is essential, warn the crew and call the fire service"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.5",
+        "locator": "Hot wheel safety: approach from fore or aft, never from the side; fusible plugs and burst risk",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A hot wheel is a stored-energy hazard: if the tyre bursts, debris flies out sideways along the axle line. Crews keep clear, approach only fore-and-aft if they must, and let the fusible plugs and the fire service do their work.",
+      "whyOthersAreWrong": {
+        "A": "The side of a wheel — in line with the axle — is exactly the burst danger zone.",
+        "B": "Sudden quenching can itself crack a hot wheel and is not the ramp response.",
+        "C": "Hand-deflating a hot, possibly damaged tyre puts a person in the danger zone at the worst moment."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hot brakes",
+      "ramp safety",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Fire Safety on the Ramp",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.5",
+        "title": "Fire Safety on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which fire-safety habits belong to every ATR 72-202 turnaround?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refuelling with passengers boarding is fine with no fire guard and no bonding, provided the fueller stays beside the panel throughout the uplift"
+      },
+      {
+        "id": "B",
+        "text": "Portable extinguishers may be removed from the aircraft to use as wheel chocks, returning them to their brackets before the aircraft departs"
+      },
+      {
+        "id": "C",
+        "text": "Bonding before refuelling, no smoking or naked flames near the aircraft, extinguishers accessible, and engines/propellers treated as live until stopped and secured"
+      },
+      {
+        "id": "D",
+        "text": "The fire handles may be pulled during transit as a routine check by ground staff, provided the engines are shut down and the crew have left the flight deck"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.5",
+        "locator": "Fire prevention on the ramp: bonding, ignition control, extinguisher availability",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Turnaround fire safety is routine discipline: bond before fuel flows, keep ignition sources away, keep extinguishers where they belong and reachable, and respect the propeller arc and hot nacelles until the aircraft is shut down and secured.",
+      "whyOthersAreWrong": {
+        "A": "Refuelling is a controlled operation with bonding and fire precautions, not an unguarded one.",
+        "B": "Extinguishers are safety equipment, never chocks; removing them strips the aircraft's protection.",
+        "D": "Fire handles are flight-crew controls for a real emergency or a scheduled test — never a ground-staff transit habit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ramp safety",
+      "refuelling",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Fire Safety on the Ramp",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.5",
+        "title": "Fire Safety on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Smoke is reported from the aft cargo compartment of an ATR 72-202 on the ground, engines shut down. What is the correct first response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raise the alarm, keep people clear, have extinguishers and the fire service ready, and open the compartment only under direction"
+      },
+      {
+        "id": "B",
+        "text": "Open the cargo door wide at once to ventilate the smoke before anyone checks anything and to let the ground crew see inside the compartment from the door"
+      },
+      {
+        "id": "C",
+        "text": "Send one person inside the compartment alone to find the source of the smoke as quickly as possible"
+      },
+      {
+        "id": "D",
+        "text": "Ignore it until the next departure, since the smoke detectors are inhibited while the aircraft is on the ground"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.5",
+        "locator": "Cargo fire/smoke response: alarm, isolation, controlled opening with extinguishing means ready",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A closed cargo compartment starves a fire of oxygen; opening it wide feeds it. The ramp response is alarm first, people clear, extinguishers and fire service ready, and opening only under direction.",
+      "whyOthersAreWrong": {
+        "B": "Ventilating first is the dangerous instinct: fresh air can make a smouldering load flare.",
+        "C": "Nobody enters a smoke-filled compartment alone; that is a fire-service task with breathing apparatus.",
+        "D": "Smoke detection is live on the ground and a report is acted on immediately."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "cargo smoke",
+      "ramp safety",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M09-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "ATR 72 Familiarization - Fire Protection & Safety",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Fire Safety on the Ramp",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "ATR 72 Familiarization - Fire Protection & Safety"
+      },
+      {
+        "code": "9.5",
+        "title": "Fire Safety on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are the ATR's engine fire detection and extinguishing described as NOT being processed through the MFC/CCAS alerting chain like most other alerts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the CCAS deliberately handles fire alerts after a thirty-second delay, to confirm them before warning the crew"
+      },
+      {
+        "id": "B",
+        "text": "Because fire protection is not connected to any cockpit indication, the crew learning of a fire only from signs at the nacelle"
+      },
+      {
+        "id": "C",
+        "text": "Because the fire system only works on the ground, its warnings being inhibited throughout the flight"
+      },
+      {
+        "id": "D",
+        "text": "Because fire alerts bypass the MFCs: the respective system lights its CAP warning directly, so a fire warning survives an MFC failure"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "area": "ATR 72 Familiarization - Fire Protection & Safety",
+        "topic": "9.5",
+        "locator": "ENG FIRE, SMOKE and related alerts are not processed by the MFCs; the CAP lights are driven directly by the respective system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The course source lists ENG FIRE and SMOKE among the alerts the MFCs do not process: their CAP lights are driven directly by the detecting system. Fire warning therefore does not depend on the alerting computers surviving.",
+      "whyOthersAreWrong": {
+        "B": "Fire has full cockpit indication — handle light, CAP light, Master Warning and chime — by a direct path.",
+        "C": "The fire system works in flight and on the ground alike.",
+        "A": "There is no delay; the direct path exists precisely so the warning is immediate and independent."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fire warning",
+      "ccas independence",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
