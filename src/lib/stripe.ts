@@ -25,6 +25,7 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'fam-a330': 'STRIPE_PRICE_FAM_A330',
   'fam-b727': 'STRIPE_PRICE_FAM_B727',
   'fam-a350': 'STRIPE_PRICE_FAM_A350',
+  'fam-atr72': 'STRIPE_PRICE_FAM_ATR72',
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
   // A&P (as três). Preços APROVADOS pelo Charles em 30/nov/2026,
   // ancorados no mercado dos EUA e cobrados em CAD (substituem o

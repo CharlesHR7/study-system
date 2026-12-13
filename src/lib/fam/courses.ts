@@ -15,6 +15,7 @@ import a320Meta from '../../../data/fam/a320/metadata.json';
 import a330Meta from '../../../data/fam/a330/metadata.json';
 import b727Meta from '../../../data/fam/b727/metadata.json';
 import a350Meta from '../../../data/fam/a350/metadata.json';
+import atr72Meta from '../../../data/fam/atr72/metadata.json';
 import hf1Meta from '../../../data/fam/hf1/metadata.json';
 import dgr1Meta from '../../../data/fam/dgr1/metadata.json';
 import cs1Meta from '../../../data/fam/cs1/metadata.json';
@@ -94,6 +95,18 @@ export const FAM_COURSES: FamCourse[] = [
   toCourse('a330', a330Meta),
   toCourse('b727', b727Meta),
   toCourse('a350', a350Meta),
+  // ATR 72 Familiarization — FULL production (12 Dec 2026, owner
+  // approval of scope B): 14 modules, 75 lessons, 242 questions,
+  // anchor variant ATR 72-202, Module 12 = 72-500 differences.
+  // Source material shared by Douglas Oliveira; original writing with
+  // mandatory public-source confrontation (see auditoria/
+  // relatorio-fam-atr72-lote1.md and relatorio-fam-atr72-lote2.md).
+  // Integrated on branch fam-atr72-production BEHIND the unpublished
+  // state — the merge to main (publication) is the owner's final word.
+  // Regular paid course: C$38.40 / founding C$28.20, modules 0–1 free.
+  // K-17 Phase 2 fleet medals deferred by owner decision (12 Dec 2026):
+  // NOT in COURSE_MEDAL_COURSES; the course closes with its capstone.
+  toCourse('atr72', atr72Meta),
   // Human Factors One — full production (6 Dec 2026, owner approval).
   // Alternative F access model: free for registered accounts during the
   // founding period (until 31 May 2027; joined accounts keep access).

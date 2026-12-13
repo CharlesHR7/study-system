@@ -1,0 +1,1190 @@
+[
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The -202 is a PW124B aircraft. The PW127 line arrived with the later -212 standard.",
+      "whyOthersAreWrong": {
+        "B": "The PW127F powers the ATR 72-212A (-500), not the -202.",
+        "C": "The PW127M is the engine of the ATR 72-600 generation.",
+        "D": "The PW150A is the much larger engine of the Dash 8 Q400; it has never powered an ATR 72."
+      }
+    },
+    "id": "FAM-ATR72-M11-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Pratt & Whitney Canada PW124B"
+      },
+      {
+        "id": "B",
+        "text": "The Pratt & Whitney Canada PW127F"
+      },
+      {
+        "id": "C",
+        "text": "The Pratt & Whitney Canada PW127M"
+      },
+      {
+        "id": "D",
+        "text": "The Pratt & Whitney Canada PW150A"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "EASA TCDS A.084 (ATR 42/72, GIE ATR)",
+        "locator": "ATR 72-202 model definition: two Pratt & Whitney Canada PW124B engines",
+        "note": "Deck slide 2 states the same: the basic engine installed on the ATR 72-202 is the PW124B.",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which engine is installed on the ATR 72-202, the anchor variant of this course?",
+    "tags": [
+      "variant-72-202",
+      "pw124b",
+      "powerplant",
+      "variant discipline"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "The PW127 Family and the -202 Fit",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.1",
+        "title": "The PW127 Family and the -202 Fit"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The PW124B is flat-rated at 2,160 shp for a normal take-off, and its reserve (maximum, five-minute, one-engine-out) rating is 2,400 shp — the power the ATPCS uptrim calls on.",
+      "whyOthersAreWrong": {
+        "A": "Those are the later PW127 line's ratings — the classic variant error for this module.",
+        "B": "This mixes the PW124B's reserve figure into the take-off slot and borrows the PW127's reserve figure.",
+        "D": "A reserve take-off rating is certified — 2,400 shp — and it is central to the type's one-engine-out performance."
+      }
+    },
+    "id": "FAM-ATR72-M11-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "2,475 shp for normal take-off, with a 2,750 shp reserve take-off rating"
+      },
+      {
+        "id": "B",
+        "text": "2,400 shp for normal take-off, with a 2,750 shp reserve take-off rating"
+      },
+      {
+        "id": "C",
+        "text": "2,160 shp for normal take-off, with a 2,400 shp reserve take-off rating"
+      },
+      {
+        "id": "D",
+        "text": "2,160 shp for normal take-off, with no reserve rating certified"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR public material (ATR 42/72 family overview)",
+        "locator": "ATR 72-200 / PW124B: take-off power 2,160 SHP, take-off power (one engine out) 2,400 SHP",
+        "note": "Engine TCDS data agrees: PW124B normal take-off 1,611 kW (2,160 shp), maximum take-off 1,790 kW (2,400 shp) for five minutes. Deck slide 2 states the same pair.",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The certified ratings of the ATR 72-202's engine are:",
+    "tags": [
+      "variant-72-202",
+      "pw124b",
+      "ratings",
+      "shp"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "The PW127 Family and the -202 Fit",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.1",
+        "title": "The PW127 Family and the -202 Fit"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The PW100 is a three-shaft engine: LP and HP centrifugal compressors on two spools, and an independent two-stage free power turbine that drives the propeller through the reduction gearbox.",
+      "whyOthersAreWrong": {
+        "B": "The propeller is not on the compressor shaft — the free turbine exists precisely to separate them, which is also what makes hotel mode possible.",
+        "C": "The compressors are centrifugal, not axial, and the engine has three shafts, not two.",
+        "D": "There are no axial compressors and no fan; both compressor stages are centrifugal impellers."
+      }
+    },
+    "id": "FAM-ATR72-M11-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "A three-shaft engine with two centrifugal compressors and a two-stage free power turbine driving the propeller through a reduction gearbox"
+      },
+      {
+        "id": "B",
+        "text": "A single-shaft engine with one axial compressor stage, with the propeller geared directly to the compressor shaft and no separate power turbine"
+      },
+      {
+        "id": "C",
+        "text": "A two-shaft engine with two axial compressors and a single-stage power turbine driving the propeller through a reduction gearbox"
+      },
+      {
+        "id": "D",
+        "text": "A three-shaft engine with two centrifugal compressors, two axial compressors and a geared fan at the front of the nacelle"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "P&WC public material (PW100 family)",
+        "locator": "PW100 three-shaft configuration: centrifugal LP and HP impellers, single-stage LP and HP turbines, two-stage free power turbine, two-stage reduction gearbox",
+        "note": "Deck slide 4 states the same architecture: two centrifugal compressors, two axial turbines, one two-stage power turbine.",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which description matches the PW100-family architecture of the ATR 72-202's engine?",
+    "tags": [
+      "variant-72-202",
+      "pw100",
+      "architecture",
+      "free turbine"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "The PW127 Family and the -202 Fit",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.1",
+        "title": "The PW127 Family and the -202 Fit"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "FAIL FIX is a freeze, not a shutdown: the stepper motor stops where it is, the engine continues on hydromechanical control at the frozen setting, and the crew is told through the EEC FAULT legend and the alerting system.",
+      "whyOthersAreWrong": {
+        "A": "An EEC fault does not shut the engine down or feather it; the engine keeps running on frozen control.",
+        "C": "Each engine has its own EEC; there is no cross-engine control transfer.",
+        "D": "Freezing means holding the current fuel setting — commanding more power would be the opposite of fail-fix behaviour."
+      }
+    },
+    "id": "FAM-ATR72-M11-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shuts the engine down automatically, feathers the propeller, closes the HP fuel shut-off valve and inhibits any restart until maintenance action is taken"
+      },
+      {
+        "id": "B",
+        "text": "Issues a FAIL FIX signal: the HMU stepper motor freezes fuel control at its current setting, the EEC FAULT legend lights and the crew alerting system is activated"
+      },
+      {
+        "id": "C",
+        "text": "It transfers control of the engine to the other engine's EEC, which then runs both engines together for the remainder of the flight and the landing"
+      },
+      {
+        "id": "D",
+        "text": "It increases fuel flow to maximum continuous power as a precaution, so that the crew has full power available while they diagnose the fault"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Serious EEC fault: the EEC ceases control and generates a FAIL FIX signal; the stepper motor in the HMU freezes fuel control; EEC FAULT legend lights and CCAS is activated (ATA 70, EEC/EEC trim)",
+        "note": "The EEC-trims-HMU architecture is corroborated by public ATR 72 powerplant training material.",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ATR 72-202, if the EEC detects a serious internal fault that could affect control accuracy, it:",
+    "tags": [
+      "variant-72-202",
+      "eec",
+      "fail fix",
+      "hmu"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Engine Controls and EEC Logic",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.2",
+        "title": "Engine Controls and EEC Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The power lever is the power command — fuel via the HMU and blade angle via the PCU in beta. The condition lever is the propeller/fuel-cut lever — it drives the PCU and, through the interconnecting rod, closes the HMU's HP fuel shut-off valve at FUEL SO.",
+      "whyOthersAreWrong": {
+        "A": "The division is the reverse of this: fuel metering belongs to the power lever, propeller governing to the condition lever.",
+        "B": "Pitch is lever-controlled in beta and governed via the condition lever; it is never 'entirely automatic'.",
+        "C": "The feathering pump is electric and MFC-controlled; no lever 'works' it as a control input."
+      }
+    },
+    "id": "FAM-ATR72-M11-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The power lever controls the propeller through the PCU, and the condition lever controls the fuel through the HMU, with no connection between the two systems"
+      },
+      {
+        "id": "B",
+        "text": "Both levers control fuel flow through two separate channels of the HMU; propeller pitch is entirely automatic and neither lever ever works the PCU"
+      },
+      {
+        "id": "C",
+        "text": "The condition lever meters fuel through the HMU from reverse to MAX PWR, and the power lever works the feathering pump and the propeller brake"
+      },
+      {
+        "id": "D",
+        "text": "The power lever meters fuel through the HMU (reverse to MAX PWR) and works the PCU in beta; the condition lever works the PCU directly and, via the HMU/PCU rod, the HP fuel shut-off valve"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Power lever controls fuel flow through the HMU from REV to MAX PWR and acts on blade pitch through the PCU; condition lever controls the PCU directly, and the HMU/PCU rod works the HP fuel shut-off valve (ATA 70, engine controls)",
+        "note": "Course-source architecture for the -202 installation.",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How do the two pedestal levers divide control of the ATR 72-202 powerplant?",
+    "tags": [
+      "variant-72-202",
+      "power lever",
+      "condition lever",
+      "hmu",
+      "pcu"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Engine Controls and EEC Logic",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.2",
+        "title": "Engine Controls and EEC Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The HBV unloads the LP compressor by dumping P2.5 air overboard at the exhaust, keeping the compressor away from surge during low-power and transient operation; the EEC schedules it, and it remains available on an NH schedule in manual mode.",
+      "whyOthersAreWrong": {
+        "B": "Hotel-mode pneumatic supply comes from the engine bleed system as a whole, not from the HBV, whose air goes overboard at the exhaust.",
+        "C": "Fuel metering and nozzle supply are HMU and flow-divider functions; the HBV is an air valve.",
+        "D": "The breather system is part of the oil system; the HBV handles compressor air only."
+      }
+    },
+    "id": "FAM-ATR72-M11-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "It bleeds LP compressor (P2.5) air overboard, under EEC control, to give the engine an adequate surge margin"
+      },
+      {
+        "id": "B",
+        "text": "It bleeds cabin air into the pneumatic system to pressurise the aircraft when the engine is running in hotel mode on the ground"
+      },
+      {
+        "id": "C",
+        "text": "It regulates the fuel pressure delivered to the nozzles by the flow divider during engine starting and acceleration"
+      },
+      {
+        "id": "D",
+        "text": "It vents the oil breather system overboard through the exhaust duct whenever the engine is running in flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "HBV: piston-type valve in the exhaust duct, air-operated, EEC-controlled; bleeds LP compressor (P2.5) air to provide an adequate surge margin (ATA 70, handling bleed valve)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the job of the handling bleed valve (HBV) on the ATR 72-202's engine?",
+    "tags": [
+      "variant-72-202",
+      "hbv",
+      "eec",
+      "surge"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Engine Controls and EEC Logic",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.2",
+        "title": "Engine Controls and EEC Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Ignition is duplicated end to end on each engine, which is why the ENG START selector can power channel A, channel B, or both — a single failed channel is worked around by selection, not by a parts change on the ramp.",
+      "whyOthersAreWrong": {
+        "A": "A single channel would leave no redundancy; the system is duplicated, and no disconnected spare is the design.",
+        "B": "Both channels can be powered together — the combined selection exists precisely for that.",
+        "D": "Each engine's ignition is self-contained; there is no cross-engine ignition feed."
+      }
+    },
+    "id": "FAM-ATR72-M11-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single ignition channel, with a spare igniter carried disconnected in the nacelle"
+      },
+      {
+        "id": "B",
+        "text": "Two ignition channels exist, but only one can ever be powered at a time and there is no combined selection, the selector offering an A or a B position only, never a combined one"
+      },
+      {
+        "id": "C",
+        "text": "The ignition is duplicated end to end, and the ENG START selector can power either channel (A or B) or both together"
+      },
+      {
+        "id": "D",
+        "text": "Ignition is provided by the other engine through a cross-feed lead in an emergency"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Ignition: duplicated channels per engine, selectable A, B or both from the ENG START panel (ATA 70, ignition)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is ignition redundancy provided on each ATR 72-202 engine?",
+    "tags": [
+      "variant-72-202",
+      "ignition",
+      "starting"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Starting and Ground Operation",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.3",
+        "title": "Starting and Ground Operation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "A starting engine needs all its compressor delivery for a brisk, cool acceleration, so the HBV is held closed (its de-energised state) throughout the start.",
+      "whyOthersAreWrong": {
+        "A": "Bleeding air away during the start would slow the acceleration and raise temperatures — the valve is closed, not open.",
+        "B": "That describes running-engine operation, not the start state: during starting the valve is held closed (de-energised) so the compressor's air stays available for the acceleration.",
+        "C": "The ENG START selector controls starter and igniters; it does not remove the HBV from any circuit."
+      }
+    },
+    "id": "FAM-ATR72-M11-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fully open, so that the compressor is unloaded and the engine can accelerate freely during the start"
+      },
+      {
+        "id": "B",
+        "text": "Modulating on its running-engine schedule throughout the start, as it does in normal operation"
+      },
+      {
+        "id": "C",
+        "text": "Removed from the circuit by the ENG START selector for the whole duration of the starting sequence"
+      },
+      {
+        "id": "D",
+        "text": "Closed — it is de-energised in that state — keeping the compressor's air for the acceleration"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "During engine starts the HBV is closed; when closed it is de-energised (ATA 70, HBV operation)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "During ATR 72-202 engine starting, the handling bleed valve (HBV) is:",
+    "tags": [
+      "variant-72-202",
+      "hbv",
+      "starting"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Starting and Ground Operation",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.3",
+        "title": "Starting and Ground Operation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Continuous ignition keeps the igniters sparking so that a flameout in heavy rain, icing or turbulence is followed by an immediate automatic relight — that is what the CONT light announces.",
+      "whyOthersAreWrong": {
+        "A": "Starting uses the ENG START selection; CONT is a running-engine protection, not a start mode.",
+        "C": "Ignition selection is independent of EEC state; manual mode does not call for continuous ignition by itself.",
+        "D": "Hotel mode is a ground power state of the right engine; it has no connection with the ignition selection."
+      }
+    },
+    "id": "FAM-ATR72-M11-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only during engine starting on the ground, while the starter is engaged and the engine is accelerating to ground idle"
+      },
+      {
+        "id": "B",
+        "text": "In adverse atmospheric conditions, so the engine can relight itself if it flames out"
+      },
+      {
+        "id": "C",
+        "text": "Only when the EEC has failed and the engine is being run in manual mode on frozen hydromechanical control"
+      },
+      {
+        "id": "D",
+        "text": "Whenever the aircraft is in hotel mode, to keep the right engine ready for an immediate relight on the ground"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "A CONT RELIGHT light on the memo panel shows the system in use; recommended in adverse atmospheric conditions (ATA 70, starting/ignition)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the ATR 72-202, continuous ignition is shown by the CONT light on the memo panel. When is that selection used?",
+    "tags": [
+      "variant-72-202",
+      "ignition",
+      "continuous ignition",
+      "starting"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Starting and Ground Operation",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.3",
+        "title": "Starting and Ground Operation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Hotel mode is one engine — the right one — running as a ground power unit with its propeller braked still, possible because the power turbine is free of the gas generator.",
+      "whyOthersAreWrong": {
+        "A": "Feathered propellers still turn in the wind and produce drag; hotel mode holds the right propeller completely stationary, and only that one.",
+        "B": "The brake is fitted to the right engine, and no propeller is ever removed for ground power operation.",
+        "C": "The ATR 72 has no APU in standard configuration — hotel mode exists precisely to replace it."
+      }
+    },
+    "id": "FAM-ATR72-M11-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both engines running at ground idle with both propellers feathered"
+      },
+      {
+        "id": "B",
+        "text": "The left (No. 1) engine running with its propeller removed for maintenance"
+      },
+      {
+        "id": "C",
+        "text": "The APU running with both engines shut down"
+      },
+      {
+        "id": "D",
+        "text": "The right (No. 2) engine running with its propeller held stationary by the propeller brake"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR public material (hotel mode / propeller brake)",
+        "locator": "A propeller brake stops the propeller on the No. 2 (right) engine while the turbine continues running, providing electrical power and airflow on the ground — 'Hotel Mode'",
+        "note": "The course deck lists the propeller brake (RH) among the ATA 61 components and its purpose: using the RH gas generator as a source of DC generation and pneumatics.",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Hotel mode on the ATR 72-202 is correctly described as:",
+    "tags": [
+      "variant-72-202",
+      "hotel mode",
+      "propeller brake"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Hotel Mode and the Propeller Brake",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.4",
+        "title": "Hotel Mode and the Propeller Brake"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "With its propeller braked, the right engine becomes the aircraft's ground power source: its generator supplies DC electrical power and its bleed supplies pneumatic air for the air conditioning — the two jobs an APU would do.",
+      "whyOthersAreWrong": {
+        "B": "With the propeller stopped, the engine-driven hydraulic pumps driven through the gearbox are not the hotel-mode product; hydraulics are not what hotel mode supplies.",
+        "C": "A braked propeller produces no thrust at all — the aircraft cannot taxi in hotel mode.",
+        "D": "Refuelling is in fact prohibited while hotel mode is in use, and the engine supplies no fuel pressure to the tanks."
+      }
+    },
+    "id": "FAM-ATR72-M11-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "DC electrical generation and pneumatic air for air conditioning, in place of an APU"
+      },
+      {
+        "id": "B",
+        "text": "Hydraulic pressure for the wheel brakes, the parking brake and the nose wheel steering during the turnaround"
+      },
+      {
+        "id": "C",
+        "text": "Propulsion for taxiing without starting the left engine, by releasing the brake and using ground idle thrust"
+      },
+      {
+        "id": "D",
+        "text": "Fuel pressure for refuelling the wing tanks from the engine-driven pump while the aircraft is on the stand"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Propeller brake permits use of the RH gas generator as a source of DC generation and pneumatics (ATA 61, propeller system functions)",
+        "note": "Corroborated by ATR public material on hotel mode (electrical power and airflow on the ground).",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does hotel mode provide to the ATR 72-202 on the ground?",
+    "tags": [
+      "variant-72-202",
+      "hotel mode",
+      "propeller brake",
+      "ground power"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Hotel Mode and the Propeller Brake",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.4",
+        "title": "Hotel Mode and the Propeller Brake"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The hotel-mode limitation that governs ramp work is absolute: no refuelling while hotel mode is in use. The engine is running, so its braked propeller is treated as a live disc for the whole period, brake or no brake.",
+      "whyOthersAreWrong": {
+        "A": "Posting a fire guard does not lift the prohibition; refuelling and hotel mode never run together.",
+        "B": "Hotel mode exists for stands without ground power; requiring a GPU would defeat its purpose.",
+        "D": "Night and rain are not hotel-mode prohibitions."
+      }
+    },
+    "id": "FAM-ATR72-M11-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hotel mode may be used during refuelling, provided a fire guard is posted at the refuel panel"
+      },
+      {
+        "id": "B",
+        "text": "Hotel mode may only be used when a ground power unit is also connected to the aircraft, supplying the DC bus as a back-up source"
+      },
+      {
+        "id": "C",
+        "text": "Hotel mode may not be used while refuelling the aircraft — a running engine, even with its propeller held stopped, is treated as a live installation"
+      },
+      {
+        "id": "D",
+        "text": "Hotel mode may not be used at night, in rain, or at any time while passengers are boarding or disembarking the aircraft"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR FCOM limitations as published in AAIB Bulletin 1/2024 (hotel mode)",
+        "locator": "Hotel mode: right engine running with its propeller held by the propeller brake; refuelling is prohibited while hotel mode is in use (ATR public material, hotel mode)",
+        "note": "FCOM limitation text quoted in an official accident-investigation bulletin; the bulletin aircraft is a -212A, so the -202 FCOM should be checked at integration — logged in the confrontation workpaper.",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which of the following is a published limitation of hotel mode operation on the ATR 72?",
+    "tags": [
+      "variant-72-202",
+      "hotel mode",
+      "limitations",
+      "refuelling"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Hotel Mode and the Propeller Brake",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.4",
+        "title": "Hotel Mode and the Propeller Brake"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "With no propeller slipstream, the air-cooled oil cooler cannot breathe the way it does in flight: in hotel mode the cooler stays in circuit and its thermal actuator opens the flaps so the oil stays cooled while the engine idles on the stand.",
+      "whyOthersAreWrong": {
+        "A": "The ACOC stays in circuit in hotel mode — it is its airflow that changes, not its selection.",
+        "C": "The flaps open in hotel mode, the opposite of this option, and no higher oil limit applies.",
+        "D": "No ground fan is part of the installation; the reversed flow is produced by the engine itself."
+      }
+    },
+    "id": "FAM-ATR72-M11-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cooler is bypassed completely for the whole hotel-mode period, and the oil is cooled by the fuel-cooled oil cooler alone"
+      },
+      {
+        "id": "B",
+        "text": "The cooler stays in circuit and its flaps open so it can still shed heat — with the propeller stopped, its normal slipstream airflow cannot be relied on"
+      },
+      {
+        "id": "C",
+        "text": "The cooler flaps close fully, the cooler is isolated, and the oil temperature is allowed to rise to a special higher limit set for hotel mode"
+      },
+      {
+        "id": "D",
+        "text": "A ground cooling fan must be connected to the nacelle and run for the whole period before hotel mode may be selected"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Hotel mode oil cooling: the air-cooled oil cooler stays in circuit and its flaps open with the propeller stopped (ATA 70, oil cooling)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "In hotel mode, what happens at the ATR 72-202's air-cooled oil cooler (ACOC)?",
+    "tags": [
+      "variant-72-202",
+      "hotel mode",
+      "acoc",
+      "oil cooling"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Hotel Mode and the Propeller Brake",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.4",
+        "title": "Hotel Mode and the Propeller Brake"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The duplicated probes split by consumer: the AFU path drives the analogue torque pointer, while the EEC path drives the digital readout and feeds power management (and the ATPCS logic), with a further signal as backup.",
+      "whyOthersAreWrong": {
+        "A": "The analogue pointer is driven through the AFU path, not the MFC, and the EEC is not the only consumer.",
+        "B": "Both probes work continuously in normal operation; neither is a disconnected spare.",
+        "C": "Torque is measured directly at the gearbox by the probes; the NP indicator plays no part in it."
+      }
+    },
+    "id": "FAM-ATR72-M11-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both signals feed the EEC only; the EEC drives the digital readout itself and passes a computed torque value to the MFC, which in turn drives the analogue torque pointer on the central panel"
+      },
+      {
+        "id": "B",
+        "text": "One probe is a spare, carried disconnected, that maintenance connects in place of the other probe only after a probe failure has been recorded on the FDEP"
+      },
+      {
+        "id": "C",
+        "text": "Both probes feed the NP indicator, which computes torque from propeller speed and power lever position and displays the result on the torque gauge"
+      },
+      {
+        "id": "D",
+        "text": "One signal feeds the AFU, which drives the analogue torque pointer; the other feeds the EEC, which drives the digital torque readout and uses torque for power management"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Torque sensors on the RGB casing at the 4 and 8 o'clock positions; one signal goes to the AFU (analogue gauge), the other provides two signals to the EEC — power management and digital gauge — plus a backup (ATA 70, torque sensors)",
+        "note": "The AFU-analogue / EEC-digital split is corroborated by public ATR 72 powerplant training material.",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are the two torque probes on the ATR 72-202's reduction gearbox used?",
+    "tags": [
+      "variant-72-202",
+      "torque",
+      "indication",
+      "eec",
+      "afu"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "Engine Indications and Limits",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.5",
+        "title": "Engine Indications and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "NH and NL are primary flight-deck engine indications, presented together in the engine instrument group — the crew flies and monitors both spool speeds alongside torque, NP and ITT.",
+      "whyOthersAreWrong": {
+        "A": "NH and NL are primary flight-deck indications, not maintenance-panel-only data.",
+        "C": "Torque has its own indication; NH/NL are not sub-dials of it.",
+        "D": "Both spool speeds are indicated; the engine set includes NH and NL as well as NP and torque."
+      }
+    },
+    "id": "FAM-ATR72-M11-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only on the maintenance panel, through the FDEP"
+      },
+      {
+        "id": "B",
+        "text": "Together, as primary flight-deck engine indications in the engine instrument group"
+      },
+      {
+        "id": "C",
+        "text": "On the torque indicator, as two small sub-dials"
+      },
+      {
+        "id": "D",
+        "text": "They are not indicated at all; only NP and torque are shown to the crew, the spool speeds being treated as maintenance data only, shown nowhere on the flight deck"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Engine indications: NH and NL presented together as primary flight-deck indications (ATA 70, indications)",
+        "note": "Course-source material for the -202 installation.",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "How are NH and NL presented on the ATR 72-202 flight deck?",
+    "tags": [
+      "variant-72-202",
+      "indication",
+      "nh",
+      "nl"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "Engine Indications and Limits",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.5",
+        "title": "Engine Indications and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 3,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "Oil pressure is an engine-survival parameter, so the low-pressure switch calls the MFCs and the crew gets the full alerting treatment — ENG caption on the crew alerting panel, the chime and the master WARNING.",
+      "whyOthersAreWrong": {
+        "B": "The response is a full warning, not a memo message.",
+        "C": "The alert level is a master WARNING, not a caution with a single chime.",
+        "D": "The switch senses pressure, not temperature, and the alert is a warning, not a caution."
+      }
+    },
+    "id": "FAM-ATR72-M11-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ENG caption on the CAP, the chime and the master WARNING"
+      },
+      {
+        "id": "B",
+        "text": "A memo message on the memo panel only, with no aural warning of any kind"
+      },
+      {
+        "id": "C",
+        "text": "A caution caption on the CAP and a single chime for the crew"
+      },
+      {
+        "id": "D",
+        "text": "An oil temperature warning caption and a master caution light"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "Oil low-pressure switch: signals the MFCs at its low threshold, generating the ENG caption, chime and master WARNING (ATA 70, low pressure switch)",
+        "note": "Course-source value for the -202 installation; not published in public type documentation — logged in the confrontation workpaper.",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "When engine oil pressure falls to the low-pressure switch threshold on the ATR 72-202, the switch signals the MFCs. The crew then gets:",
+    "tags": [
+      "variant-72-202",
+      "oil pressure",
+      "warning",
+      "indication"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "Engine Indications and Limits",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.5",
+        "title": "Engine Indications and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The FCOC passes RGB oil against the fuel flow so the fuel carries the heat away; its thermostatic bypass protects cold oil from over-cooling and guarantees full cooling when the oil is hot.",
+      "whyOthersAreWrong": {
+        "A": "Fuel heating is the fuel heater's job, upstream; the FCOC's purpose is to cool oil, not to heat fuel.",
+        "B": "The FCOC cools engine/RGB oil; it has no connection with the hydraulic systems.",
+        "D": "Cabin air conditioning is a pneumatic (ATA 21) function; the FCOC plays no part in it, in hotel mode or any other."
+      }
+    },
+    "id": "FAM-ATR72-M11-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "It heats the fuel with hot engine oil before the fuel reaches the HMU, so that ice crystals cannot form in the fuel filter during cold-weather operation"
+      },
+      {
+        "id": "B",
+        "text": "It cools the hydraulic fluid of both hydraulic systems, using the fuel flow as the heat sink"
+      },
+      {
+        "id": "C",
+        "text": "It cools the reduction gearbox oil using fuel as the heat sink, with a thermostatic bypass that protects cold oil from over-cooling and ensures full cooling when the oil is hot"
+      },
+      {
+        "id": "D",
+        "text": "It cools the cabin air with fuel during hotel mode, when the air conditioning packs are fed by the right engine"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "FCOC cools the RGB lubrication oil using fuel as the heat sink; thermostatic bypass protects cold oil and ensures full cooling when hot (ATA 70, FCOC)",
+        "note": "Course-source values for the -202 installation; not published in public type documentation — logged in the confrontation workpaper.",
+        "topic": "11.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the FCOC (fuel-cooled oil cooler) do on the ATR 72-202?",
+    "tags": [
+      "variant-72-202",
+      "fcoc",
+      "oil cooling",
+      "servicing"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.6",
+    "tcTopicTitle": "Powerplant Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.6",
+        "title": "Powerplant Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-ATR72",
+    "explanation": {
+      "correct": "The EEC keeps a stored fault-code history, readable through the flight data entry panel — the starting point of EEC troubleshooting on the line, because the evidence survives the legend that announced it.",
+      "whyOthersAreWrong": {
+        "A": "The EEC does store fault codes, precisely so the evidence survives the legend.",
+        "C": "The codes live in the EEC and are read on the FDEP, a line function — not only in the recorder download.",
+        "D": "There is no automatic printout; the codes are read on the FDEP when maintenance calls for them."
+      }
+    },
+    "id": "FAM-ATR72-M11-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "No codes are stored; the EEC FAULT legend is the whole record"
+      },
+      {
+        "id": "B",
+        "text": "Fault codes are stored in the EEC and can be read out through the FDEP"
+      },
+      {
+        "id": "C",
+        "text": "Codes are stored only in the DFDR and can be read only after a ground download"
+      },
+      {
+        "id": "D",
+        "text": "Codes are printed automatically on a flight deck printer after each flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+        "doc": "ATR 72-202 Training Course (course source material)",
+        "locator": "EEC fault codes are stored in the EEC and can be read through the FDEP (ATA 70, EEC/EEC trim)",
+        "note": "Course-source value for the -202 installation; not published in public type documentation — logged in the confrontation workpaper.",
+        "topic": "11.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "For maintenance, where does the ATR 72-202's EEC keep its fault evidence, and how is it read?",
+    "tags": [
+      "variant-72-202",
+      "eec",
+      "fault codes",
+      "fdep",
+      "servicing"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "ATR 72 Familiarization - Powerplant & Hotel Mode",
+    "tcTopicCode": "11.6",
+    "tcTopicTitle": "Powerplant Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "ATR 72 Familiarization - Powerplant & Hotel Mode"
+      },
+      {
+        "code": "11.6",
+        "title": "Powerplant Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

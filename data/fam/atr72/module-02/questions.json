@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "FAM-ATR72-M02-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ATR 72-202, the air used for air conditioning and pressurization is bled from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU compressor only, whenever the APU is running on the ground or in flight"
+      },
+      {
+        "id": "B",
+        "text": "Both the low-pressure and high-pressure compressor ports of each engine"
+      },
+      {
+        "id": "C",
+        "text": "A dedicated electrically driven cabin compressor installed in the rear fuselage"
+      },
+      {
+        "id": "D",
+        "text": "The propeller reduction gearbox cooling circuit, through a heat exchanger"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.1",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed air for conditioning and pressurization is tapped from the engine compressors, using both the low-pressure and the high-pressure ports so the supply holds up across the power range.",
+      "whyOthersAreWrong": {
+        "A": "The ATR 72-202 has no APU bleed source for the packs; the engines supply the air.",
+        "C": "No separate cabin compressor exists; the engine compressors themselves are the pressure source.",
+        "D": "The reduction gearbox is a mechanical drive, not an air source for the cabin."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "bleed air",
+      "packs",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How are the two air conditioning packs of the ATR 72-202 arranged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each engine normally feeds the pack on its own side, and the packs are installed in the main landing gear fairing area"
+      },
+      {
+        "id": "B",
+        "text": "Both packs are installed in the tail cone and are fed only by the right engine through a single cross-feed duct"
+      },
+      {
+        "id": "C",
+        "text": "One pack is installed in each wing root and is fed by the opposite engine through the pneumatic cross-feed duct"
+      },
+      {
+        "id": "D",
+        "text": "A single pack installed in the nose feeds both sides of the aircraft through one common regulating valve"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.1",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "There are two packs in the main landing gear fairing area, and each engine normally supplies the pack on its own side through its pack valve.",
+      "whyOthersAreWrong": {
+        "B": "The packs sit in the landing gear fairing area, not the tail cone, and each engine feeds its own side.",
+        "C": "The packs are not in the wing roots, and the normal feed is same-side, not crossed.",
+        "D": "There are two packs, not one, and each has its own pack valve."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "packs",
+      "architecture",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The pack valve of the ATR 72-202 regulates the pack inlet flow to 22 psi in normal flow. What does selecting the FLOW pushbutton do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It raises the pack valve regulation to 30 psi, giving high flow"
+      },
+      {
+        "id": "B",
+        "text": "It closes both pack valves automatically for the take-off and initial climb"
+      },
+      {
+        "id": "C",
+        "text": "It switches both packs to ram air only and shuts off the bleed supply"
+      },
+      {
+        "id": "D",
+        "text": "It stops the ground cooling turbo-fan and opens the outflow valves fully"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.1",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The FLOW pushbutton selects high flow: the pack valve then regulates to 30 psi instead of the normal 22 psi.",
+      "whyOthersAreWrong": {
+        "B": "FLOW selects more flow, not a shutdown of both packs.",
+        "C": "Ram air cools the heat exchangers; it does not replace bleed flow selection.",
+        "D": "The turbo-fan is part of pack cooling on the ground, not what the FLOW pushbutton stops."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pack valve",
+      "flow",
+      "pressure",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.2",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the maximum positive differential pressure of the ATR 72-202 cabin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8.0 psi, limited by the cabin altitude warning switch and the landing elevation selector working together"
+      },
+      {
+        "id": "B",
+        "text": "0.35 psi, limited by the landing elevation selector"
+      },
+      {
+        "id": "C",
+        "text": "6.6 psi, limited by the manual rate knob"
+      },
+      {
+        "id": "D",
+        "text": "6.35 psi, limited by a manometric capsule in the outflow valves"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72 AFM Limitations (public)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.2",
+        "locator": "Air and Pressurization limitations",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The positive differential is limited to 6.35 psi, protected by a manometric capsule in each outflow valve even if the controller fails.",
+      "whyOthersAreWrong": {
+        "A": "8 psi is beyond the structural limit; the capsule caps the differential well below it, at 6.35 psi.",
+        "B": "0.35 psi is the maximum differential allowed for landing, not the in-flight structural limit.",
+        "C": "The manual rate knob commands cabin rate, not the differential limit; the limit is 6.35 psi."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "pressurization",
+      "differential pressure",
+      "limits",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.2",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is cabin pressure controlled on the ATR 72-202 in automatic mode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pack valves open and close in turn to hold the cabin rate, while the outflow valves stay fixed at mid-travel"
+      },
+      {
+        "id": "B",
+        "text": "The recirculation fans speed up or slow down to set the cabin pressure, with the outflow valves used only on the ground"
+      },
+      {
+        "id": "C",
+        "text": "A digital electronic controller positions the two outflow valves, using inputs including the selected landing elevation"
+      },
+      {
+        "id": "D",
+        "text": "The cabin altitude warning switch directly drives both outflow valves whenever the differential rises above its limit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.2",
+        "locator": "Pressurization - description, outflow valves and differential pressure limits",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In AUTO the digital controller meters the outflow through the two aft outflow valves, computing the schedule from inputs such as the landing elevation the crew selected.",
+      "whyOthersAreWrong": {
+        "A": "The pack valves regulate inflow and flow, not the cabin pressure schedule; pressure is set at the outflow side.",
+        "B": "Recirculation fans move cabin air for distribution; they do not control pressurization.",
+        "D": "The warning switch only alerts the crew at high cabin altitude; the digital controller drives the valves."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "pressurization",
+      "outflow valve",
+      "auto mode",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.2",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In manual pressurization mode on the ATR 72-202, the crew can command cabin rates of change between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "-400 ft/min and +550 ft/min only"
+      },
+      {
+        "id": "B",
+        "text": "-1,500 ft/min and +2,500 ft/min"
+      },
+      {
+        "id": "C",
+        "text": "-500 ft/min and +500 ft/min only"
+      },
+      {
+        "id": "D",
+        "text": "0 ft/min and +1,000 ft/min"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.2",
+        "locator": "Pressurization - description, outflow valves and differential pressure limits",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The manual rate knob range is -1,500 ft/min to +2,500 ft/min; the smaller figures belong to the automatic descent-rate selections, not the manual range.",
+      "whyOthersAreWrong": {
+        "A": "Those values are of the order of the automatic normal descent rate, not the manual knob range.",
+        "C": "The manual range is wider: -1,500 to +2,500 ft/min.",
+        "D": "Manual control allows both descent and climb rates well beyond this band."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pressurization",
+      "manual mode",
+      "cabin rate",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Temperature Control and Distribution",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.3",
+        "title": "Temperature Control and Distribution"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ATR 72-202, which pack normally regulates which zone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The right pack regulates both zones together through a single temperature controller"
+      },
+      {
+        "id": "B",
+        "text": "The left pack regulates the passenger cabin and the right pack regulates the cargo hold"
+      },
+      {
+        "id": "C",
+        "text": "The left pack regulates the flight compartment and the right pack regulates the passenger cabin"
+      },
+      {
+        "id": "D",
+        "text": "Both packs regulate the flight compartment only, and the cabin is heated by the recirculation fans"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.3",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Zone regulation is split: left pack for the flight compartment, right pack for the passenger cabin, with excess left-pack air able to help the cabin.",
+      "whyOthersAreWrong": {
+        "A": "Regulation is split by zone between the two packs, not combined in the right pack.",
+        "B": "The split is flight compartment versus passenger cabin; the cargo hold is not a pack-regulated zone here.",
+        "D": "The cabin is regulated too — by the right pack."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "temperature control",
+      "zones",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Temperature Control and Distribution",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.3",
+        "title": "Temperature Control and Distribution"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In automatic temperature control, the electronic controller positions the temperature control valve using which set of inputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compartment temperature, duct temperature, aircraft skin temperature and the selector setting"
+      },
+      {
+        "id": "B",
+        "text": "Pack inlet pressure, boot supply pressure and outside air temperature, combined by the pack controller"
+      },
+      {
+        "id": "C",
+        "text": "Cabin altitude, differential pressure and the landing elevation selected for pressurization"
+      },
+      {
+        "id": "D",
+        "text": "Recirculation fan speed and outflow valve position, combined by the pressurization controller"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.3",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The AUTO controller computes the valve position from the compartment temperature, the duct temperature, the skin temperature and what the crew selected on the temperature knob.",
+      "whyOthersAreWrong": {
+        "B": "Boot pressure belongs to ice protection, and pack pressure alone does not drive zone temperature control.",
+        "C": "Those are pressurization inputs for the outflow controller, not temperature inputs.",
+        "D": "Fan speed follows the temperature control action; it is not the controller's input set."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "temperature control",
+      "auto mode",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Temperature Control and Distribution",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.3",
+        "title": "Temperature Control and Distribution"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If one pack becomes inoperative on the ATR 72-202, what happens to air conditioning of the two zones?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both zones lose conditioning completely until the failed pack can be reset by the crew in flight"
+      },
+      {
+        "id": "B",
+        "text": "The flight compartment keeps conditioning but the cabin gets none"
+      },
+      {
+        "id": "C",
+        "text": "Ram air alone supplies both zones through the outflow valves"
+      },
+      {
+        "id": "D",
+        "text": "The remaining pack supplies both compartments through the mixing chamber"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.3",
+        "locator": "Air Conditioning - description of the two-pack bleed system",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The mixing chamber is common: with one pack inoperative, the other pack supplies both the flight compartment and the cabin through it.",
+      "whyOthersAreWrong": {
+        "A": "The architecture is designed so one pack can carry both zones; conditioning is not lost entirely.",
+        "B": "It is not flight-deck-only: the cabin is also supplied through the mixing chamber.",
+        "C": "Ram air cools heat exchangers; it is not the distribution path, and outflow valves discharge air rather than supply it."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "packs",
+      "mixing chamber",
+      "single pack",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Ice Detection and Wing/Engine Anti-Ice",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.4",
+        "title": "Ice Detection and Wing/Engine Anti-Ice"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the ATR 72-202 ice detector sense ice accretion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A heated wire melts through the ice and the system measures the rise in heating current"
+      },
+      {
+        "id": "B",
+        "text": "A small camera under the wing watches the leading edge and reports ice to the MFC"
+      },
+      {
+        "id": "C",
+        "text": "A probe vibrating at about 40 kHz loses resonant frequency as ice adds mass to it"
+      },
+      {
+        "id": "D",
+        "text": "A pressure port compares ram and static pressure and signals the difference to the crew"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TTSB Systems Group Report - ATR 72 Ice Protection Systems",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.4",
+        "locator": "Ice protection systems - detection, AAS and boot description",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The detector probe vibrates axially at about 40 kHz; accreted ice adds mass and the resonant frequency falls, which is the detection signal.",
+      "whyOthersAreWrong": {
+        "A": "Detection is by vibration frequency change, not by a melting wire or current measurement.",
+        "B": "There is no camera in the detection system; the visual back-up is the crew's Ice Evidence Probe.",
+        "D": "Pressure comparison is an air-data function, not the ice detection principle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ice detection",
+      "vibrating probe",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Ice Detection and Wing/Engine Anti-Ice",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.4",
+        "title": "Ice Detection and Wing/Engine Anti-Ice"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where is the ice detector probe mounted on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the nose radome, beside the weather radar"
+      },
+      {
+        "id": "B",
+        "text": "Under the left wing leading edge"
+      },
+      {
+        "id": "C",
+        "text": "On the vertical stabilizer leading edge"
+      },
+      {
+        "id": "D",
+        "text": "Inside the right engine intake"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "TTSB Systems Group Report - ATR 72 Ice Protection Systems",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.4",
+        "locator": "Ice protection systems - detection, AAS and boot description",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ice detector probe is mounted under the left wing leading edge and is connected to the aircraft's alerting and multifunction computer systems.",
+      "whyOthersAreWrong": {
+        "A": "The radome carries the radar, not the ice detector.",
+        "C": "The stabilizer carries de-icing boots, not the detector probe.",
+        "D": "The intakes carry boots; the detector sits under the left wing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ice detection",
+      "location",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Ice Detection and Wing/Engine Anti-Ice",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.4",
+        "title": "Ice Detection and Wing/Engine Anti-Ice"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which items are protected at ice protection Level 2 (anti-icing) on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the front windshields and the pitot probes, heated electrically from the DC buses"
+      },
+      {
+        "id": "B",
+        "text": "The wing and stabilizer leading edges, protected pneumatically by the inflatable de-icing boots"
+      },
+      {
+        "id": "C",
+        "text": "The engine intakes only, protected by hot bleed air ducts routed inside the intake lips"
+      },
+      {
+        "id": "D",
+        "text": "The flight control horns, the propeller blades (ACW-fed) and the side windows (28 V DC-fed), all heated electrically"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TTSB Systems Group Report - ATR 72 Ice Protection Systems",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.4",
+        "locator": "Ice protection systems - detection, AAS and boot description",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Level 2 is electric anti-icing: the aileron, elevator and rudder horns, the propeller blades and the side windows. The horns and propeller blades are fed from the wild-frequency AC (ACW) system; the side windows are heated electrically from 28 V DC.",
+      "whyOthersAreWrong": {
+        "A": "Windshields and probes are Level 1, the permanent protection.",
+        "B": "Boots are Level 3 de-icing, not Level 2 anti-icing.",
+        "C": "Engine intake protection is pneumatic booting at Level 3, not Level 2 electric heating."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "anti-icing",
+      "level 2",
+      "acw",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Propeller and Airframe De-Ice (boots)",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.5",
+        "title": "Propeller and Airframe De-Ice (boots)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the essential difference between the ATR's de-icing boots and its anti-ice heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The boots remove ice after it has accreted, by inflating and cracking it; anti-ice heating prevents ice from forming"
+      },
+      {
+        "id": "B",
+        "text": "The boots prevent any ice from ever forming on the wing, because their surface is kept continuously warm in flight"
+      },
+      {
+        "id": "C",
+        "text": "Anti-ice heating removes thick ice by inflating rubber chambers bonded along the leading edges of the wing and tail"
+      },
+      {
+        "id": "D",
+        "text": "Both systems work by circulating hot oil through passages inside the leading edges whenever icing is encountered"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.5",
+        "locator": "Ice and Rain Protection / Air Conditioning and Pressurization chapters",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "De-icing and anti-icing are different jobs: boots are a de-ice system that sheds accreted ice in cycles, while electric heating is anti-ice that keeps the surface from icing in the first place.",
+      "whyOthersAreWrong": {
+        "B": "Boots need a layer of ice to crack and shed; they do not prevent formation.",
+        "C": "Anti-ice heating has no inflatable chambers; inflation is the boots' mechanism.",
+        "D": "Neither system uses hot oil; boots use bleed air and the heaters are electric."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "de-icing",
+      "anti-icing",
+      "boots",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Propeller and Airframe De-Ice (boots)",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.5",
+        "title": "Propeller and Airframe De-Ice (boots)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The airframe de-icing boots of the ATR 72-202 are supplied with bleed air regulated to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "15.5 psi"
+      },
+      {
+        "id": "B",
+        "text": "30 psi"
+      },
+      {
+        "id": "C",
+        "text": "22 psi"
+      },
+      {
+        "id": "D",
+        "text": "20.3 psi"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "TTSB Systems Group Report - ATR 72 Ice Protection Systems",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.5",
+        "locator": "Ice protection systems - detection, AAS and boot description",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Boot supply air is regulated to 20.3 psi by the de-icing valves before distribution to the boot chambers.",
+      "whyOthersAreWrong": {
+        "A": "15.5 psi is below the regulated pressure the de-icing valves deliver to the boots.",
+        "B": "That pressure belongs to a different pneumatic user — an air-conditioning pack setting — not to boot inflation.",
+        "C": "That pressure likewise belongs to an air-conditioning pack setting, not to the pressure delivered to the boots."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "boots",
+      "pressure",
+      "bleed air",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Propeller and Airframe De-Ice (boots)",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.5",
+        "title": "Propeller and Airframe De-Ice (boots)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the boot cycle time change with static air temperature (SAT) on the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cycle is always 60 seconds, whatever the outside temperature or the flight phase"
+      },
+      {
+        "id": "B",
+        "text": "Below -20 °C the cycle shortens to 30 seconds so that hard ice is cracked more often"
+      },
+      {
+        "id": "C",
+        "text": "Above -20 °C SAT the fast 60-second cycle is used; below -20 °C the slow cycle is 180 seconds"
+      },
+      {
+        "id": "D",
+        "text": "The crew selects the cycle time manually on the de-icing panel before every flight in icing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "TTSB Systems Group Report - ATR 72 Ice Protection Systems",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.5",
+        "locator": "Ice protection systems - detection, AAS and boot description",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The MFCs select the cycle automatically from SAT: 60 seconds when SAT is above -20 °C and 180 seconds when it is colder.",
+      "whyOthersAreWrong": {
+        "A": "The cycle is temperature-dependent; 60 seconds is only the warm-side value.",
+        "B": "Cold conditions lengthen the cycle to 180 seconds; they do not shorten it.",
+        "D": "Selection is automatic from air data (with a manual mode only as a back-up after failures), not a routine manual choice."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "boots",
+      "cycle",
+      "sat",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.6",
+    "tcTopicTitle": "Rain Protection and Ice Operations on the Ramp",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.6",
+        "title": "Rain Protection and Ice Operations on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is rain cleared from the front windshields of the ATR 72-202?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By a rain repellent fluid sprayed onto the glass from nozzles in the nose before flight"
+      },
+      {
+        "id": "B",
+        "text": "By two wipers, one per windshield, each with its own two-speed electric motor and overhead selector"
+      },
+      {
+        "id": "C",
+        "text": "By hot bleed air blown across the outside of the glass from slots at the base of each windshield"
+      },
+      {
+        "id": "D",
+        "text": "By the windshield heating alone, which evaporates the rain as fast as it strikes the glass"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ATR 72 FCOM (public excerpt) / SmartCockpit ATA 30 material",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.6",
+        "locator": "Ice and Rain Protection (ATA 30) — windshield wipers: two wipers, each driven by a two-speed electric motor and controlled by its own overhead WIPER selector",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Rain removal is by two electric wipers — captain's and first officer's — each driven by a two-speed motor and controlled by its own selector on the overhead panel.",
+      "whyOthersAreWrong": {
+        "A": "No rain-repellent spray system is the ATR's windshield rain protection; wipers do the job.",
+        "C": "Bleed air is not blown over the windshields for rain removal.",
+        "D": "Windshield heating is for anti-icing and demisting; it does not clear rain in flight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "wipers",
+      "rain protection",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.6",
+    "tcTopicTitle": "Rain Protection and Ice Operations on the Ramp",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.6",
+        "title": "Rain Protection and Ice Operations on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Under the ATR flight manual rule reflected in FAA AD 99-19-10, the airframe pneumatic de-icing boots must be activated:",
+    "options": [
+      {
+        "id": "A",
+        "text": "After a thick layer of ice has been allowed to build up on the leading edges"
+      },
+      {
+        "id": "B",
+        "text": "At the first sign of ice formation, or on ice detector annunciation"
+      },
+      {
+        "id": "C",
+        "text": "Only in cruise, and never during the climb or the descent in icing conditions"
+      },
+      {
+        "id": "D",
+        "text": "Only after landing, as part of the transit check in icing conditions"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA Airworthiness Directive 99-19-10",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.6",
+        "locator": "AFM revision - activation of pneumatic deicing boots",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The AFM limitation, imposed by AD, requires boot activation at the first sign of ice formation or on detector annunciation, continuing cycling while icing persists.",
+      "whyOthersAreWrong": {
+        "A": "Waiting for a thick build-up is precisely what the rule forbids; activation is at the first sign.",
+        "C": "The rule applies in any flight phase in icing, not cruise only.",
+        "D": "Boots are an in-flight protection; the transit check only inspects them."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "boots",
+      "afm",
+      "icing operations",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-ATR72-M02-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-ATR72",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+    "tcTopicCode": "2.6",
+    "tcTopicTitle": "Rain Protection and Ice Operations on the Ramp",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection"
+      },
+      {
+        "code": "2.6",
+        "title": "Rain Protection and Ice Operations on the Ramp"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a winter transit, you find frost adhering to the wing upper surface and leading edge. What is the correct position for departure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The aircraft must not depart with frost adhering to critical surfaces; it must be de-iced and protected within the fluid holdover time"
+      },
+      {
+        "id": "B",
+        "text": "Departure is acceptable because the pneumatic boots will shed the frost from the leading edges shortly after take-off, as they do with ice in flight"
+      },
+      {
+        "id": "C",
+        "text": "Departure is acceptable if only the upper surface is frosted, because the leading edges are protected by the boots"
+      },
+      {
+        "id": "D",
+        "text": "Departure is acceptable because frost on the wing melts during the take-off roll before the aircraft rotates"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ATR 'Be Prepared for Icing' (public brochure)",
+        "area": "ATR 72 Familiarization - Air Conditioning & Ice/Rain Protection",
+        "topic": "2.6",
+        "locator": "Aircraft de-icing and anti-icing on the ground",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The clean-aircraft rule governs: no take-off with frost, ice or snow adhering to critical surfaces. Ground de-icing removes it and anti-icing fluid protects only for its holdover time.",
+      "whyOthersAreWrong": {
+        "B": "Boots are an in-flight de-ice system for leading edges; they do not make a contaminated wing legal or safe for take-off.",
+        "C": "Upper-surface frost is contamination of a critical surface; it must be removed.",
+        "D": "Frost does not reliably melt in the take-off roll, and the rule prohibits departure with it adhering."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ground de-icing",
+      "clean aircraft",
+      "holdover",
+      "variant-72-202"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
