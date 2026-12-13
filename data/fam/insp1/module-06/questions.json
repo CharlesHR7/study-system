@@ -1,0 +1,1039 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Airworthiness is tested against approved data and condition for safe operation. Schedule, load, and precedent belong to managing the decision, never to making it.",
+   "whyOthersAreWrong": {
+    "B": "Departure time is commercial context, not an airworthiness criterion.",
+    "C": "Passenger numbers do not change whether a condition meets the standard.",
+    "D": "A previous release does not amend approved data or transfer responsibility."
+   }
+  },
+  "id": "INSP1-M06-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The approved data: the condition does not meet the standard, so it cannot be released as found"
+   },
+   {
+    "id": "B",
+    "text": "The departure time: a near departure justifies releasing the aircraft and fixing it later and record the defect for attention at the next overnight stop"
+   },
+   {
+    "id": "C",
+    "text": "The passenger load: a full flight raises the value of departing over correcting the defect"
+   },
+   {
+    "id": "D",
+    "text": "The previous shift: if they released a similar defect before, this one may be released too"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "An inspector finds a defect, checks it against the approved data, and the condition clearly fails the stated criterion. The flight is full and departure is near. What determines the disposition?",
+  "tags": [
+   "airworthiness",
+   "disposition",
+   "approved data"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Airworthy or Not — The Frame",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.1",
+    "title": "Airworthy or Not — The Frame"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Uncertainty is not airworthiness. Serviceability must be demonstrated; if extent, access, or data are missing, the disposition is more inspection or escalation, not a signature.",
+   "whyOthersAreWrong": {
+    "A": "The burden runs the other way: the aircraft must be shown to meet the standard.",
+    "B": "A passing functional check does not establish the extent of physical damage.",
+    "D": "Deferring an unassessed condition to a later check leaves an unknown defect in service."
+   }
+  },
+  "id": "INSP1-M06-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Release the aircraft, since no proof of a serious defect has been established so far"
+   },
+   {
+    "id": "B",
+    "text": "Treat the uncertainty as resolved if the component still functions during a ground check"
+   },
+   {
+    "id": "C",
+    "text": "Expand the inspection or escalate until the condition can be compared with approved data"
+   },
+   {
+    "id": "D",
+    "text": "Record the item as a minor observation and let the next scheduled check settle the matter"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 4, Metal Structure, Welding and Brazing",
+    "note": "",
+    "topic": "6.1"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "An inspector cannot see the full extent of suspected damage, cannot reach the area properly, and has no approved data covering the condition. What is the correct interim position?",
+  "tags": [
+   "uncertainty",
+   "escalation",
+   "airworthiness"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Airworthy or Not — The Frame",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.1",
+    "title": "Airworthy or Not — The Frame"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Airworthiness has two halves: conformity to approved design and condition for safe operation. An unapproved repair fails conformity regardless of how sound it looks.",
+   "whyOthersAreWrong": {
+    "A": "Appearance and strength do not establish that the repair is an approved design.",
+    "C": "Experience is not a substitute for approved data as the basis of a repair.",
+    "D": "Approved data obtained afterwards through proper channels can regularise a repair; failure is not automatic or permanent."
+   }
+  },
+  "id": "INSP1-M06-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the condition test, because a strong repair is safe by definition in practice and any doubt about its condition should be settled by the next inspector"
+   },
+   {
+    "id": "B",
+    "text": "The conformity test: the aircraft no longer matches an approved design configuration"
+   },
+   {
+    "id": "C",
+    "text": "Neither test, provided the person who made the repair was suitably experienced"
+   },
+   {
+    "id": "D",
+    "text": "Both tests automatically, even if approved data is later obtained for the repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 2, Regulations, Maintenance Forms, Records, & Publications",
+    "note": "",
+    "topic": "6.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A repair looks neat and strong, but it was carried out without reference to any approved repair data. Which part of the airworthiness test does it fail?",
+  "tags": [
+   "conformity",
+   "approved data",
+   "repair"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Airworthy or Not — The Frame",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.1",
+    "title": "Airworthy or Not — The Frame"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Limits are specific to part, zone, and damage type. The correct limit is the one the approved data assigns to the exact item and condition being assessed.",
+   "whyOthersAreWrong": {
+    "A": "Memory of similar parts does not establish the limit for this part.",
+    "B": "Applying overhaul-tight limits as service limits wastes serviceable parts; the specified limit governs.",
+    "C": "Consistency with another station's choice does not make a limit the correct one."
+   }
+  },
+  "id": "INSP1-M06-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "That it is the most recent limit remembered from working on similar components"
+   },
+   {
+    "id": "B",
+    "text": "That it is the tightest limit available, since the tightest is always the safest one"
+   },
+   {
+    "id": "C",
+    "text": "That it was used at the last station, so the decision stays consistent across stations"
+   },
+   {
+    "id": "D",
+    "text": "That it belongs to the exact item, location, and type of damage given in approved data"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 4, Metal Structure, Welding and Brazing",
+    "note": "",
+    "topic": "6.2"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-31",
+    "locator": "Airframe inspection (subject)",
+    "note": "",
+    "topic": "6.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Before measuring a worn component, what must the inspector confirm about the limit being used?",
+  "tags": [
+   "limits",
+   "approved data",
+   "measurement"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Within Limits vs. Beyond Limits",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.2",
+    "title": "Within Limits vs. Beyond Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Borderline results are decided by technique. The data's method, specified points, calibrated tooling, and a repeat or independent check protect the decision.",
+   "whyOthersAreWrong": {
+    "A": "One favourable reading on uneven wear does not represent the part's true condition.",
+    "C": "Rounding toward compliance changes the evidence to fit the desired outcome.",
+    "D": "Averaging with an original dimension is not a method found in approved data."
+   }
+  },
+  "id": "INSP1-M06-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Accept the value, since a single in-limits reading is enough to close the finding provided the reading was taken by an experienced inspector on this type"
+   },
+   {
+    "id": "B",
+    "text": "Repeat the measurement using the specified method and points, and consider a second check"
+   },
+   {
+    "id": "C",
+    "text": "Round the value down, since wear measurements are normally treated as approximate"
+   },
+   {
+    "id": "D",
+    "text": "Average this reading with the part's original dimension to reach a fairer result"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 11, Hand Tools & Measuring Devices",
+    "note": "",
+    "topic": "6.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A measurement lands very close to the service limit, taken once at the most favourable spot on an unevenly worn part. What should happen next?",
+  "tags": [
+   "borderline result",
+   "measurement",
+   "service limit"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Within Limits vs. Beyond Limits",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.2",
+    "title": "Within Limits vs. Beyond Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Unaddressed damage is unassessed damage. The route is escalation for approved engineering data, not personal estimates or borrowed criteria.",
+   "whyOthersAreWrong": {
+    "A": "Absence of a criterion is not permission to leave damage in service.",
+    "B": "Experience signals when to worry; it cannot create an approved limit.",
+    "D": "Rectifying before assessment can destroy the evidence an engineer needs."
+   }
+  },
+  "id": "INSP1-M06-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The damage may remain, because only listed damage types are controlled by the data"
+   },
+   {
+    "id": "B",
+    "text": "The inspector may set a personal limit based on similar damage seen in the past"
+   },
+   {
+    "id": "C",
+    "text": "Approved engineering data must be obtained through the organisation before disposition"
+   },
+   {
+    "id": "D",
+    "text": "The damage should be blended out first and assessed only if it is still visible after and then be assessed only if it is still clearly visible afterwards"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 6, Corrosion, Inspection and Protection",
+    "note": "",
+    "topic": "6.2"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Maintenance practices — damage assessment framing",
+    "note": "",
+    "topic": "6.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Approved data contains no limit or criterion addressing a type of damage an inspector has found. What does that absence mean?",
+  "tags": [
+   "no limit",
+   "escalation",
+   "engineering data"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Within Limits vs. Beyond Limits",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.2",
+    "title": "Within Limits vs. Beyond Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Coverage is the first gate. If the item is not in the approved framework, there is no deferral and the defect must be corrected before flight.",
+   "whyOthersAreWrong": {
+    "B": "Crew willingness cannot create a deferral the framework does not allow.",
+    "C": "Parts logistics affect rectification planning, not whether a deferral exists.",
+    "D": "A deferral on another aircraft does not establish coverage for this one."
+   }
+  },
+  "id": "INSP1-M06-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Whether the item is covered at all by the approved deferral framework for that aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Whether the operating crew is willing to accept the aircraft with the defect present and is willing to note that acceptance in the aircraft technical record"
+   },
+   {
+    "id": "C",
+    "text": "Whether a spare part can be delivered before the aircraft's next overnight stop"
+   },
+   {
+    "id": "D",
+    "text": "Whether the same defect was deferred on another aircraft earlier in the season"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "MEL/CDL framework (generic)",
+    "locator": "Deferral logic, provisos and repair-interval categories (generic)",
+    "note": "",
+    "topic": "6.3"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 2, Regulations, Maintenance Forms, Records, & Publications",
+    "note": "",
+    "topic": "6.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "A defect is found and deferral is proposed. What is the first gate the proposal must pass?",
+  "tags": [
+   "deferral",
+   "coverage",
+   "MEL logic"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "MEL/CDL Deferral Logic",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.3",
+    "title": "MEL/CDL Deferral Logic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A deferral is valid only under all its stated conditions. If a maintenance or operational proviso cannot be met, the deferral is not available.",
+   "whyOthersAreWrong": {
+    "A": "Postponing a proviso means flying outside the conditions that made deferral acceptable.",
+    "B": "Coverage without its conditions is only half of the approval.",
+    "C": "Verbal acceptance does not perform a required maintenance action."
+   }
+  },
+  "id": "INSP1-M06-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The deferral may be taken with the proviso completed at the next station instead"
+   },
+   {
+    "id": "B",
+    "text": "The deferral stands, because coverage alone is what the framework principally requires"
+   },
+   {
+    "id": "C",
+    "text": "The crew may accept the item verbally in place of the maintenance proviso being done"
+   },
+   {
+    "id": "D",
+    "text": "The deferral collapses: without all its conditions met, the defect must be rectified"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "MEL/CDL framework (generic)",
+    "locator": "Deferral logic, provisos and repair-interval categories (generic)",
+    "note": "",
+    "topic": "6.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "An item is covered for deferral, but one of its stated provisos — a required deactivation and placarding procedure — cannot be completed with the resources at this station. What follows?",
+  "tags": [
+   "proviso",
+   "deferral",
+   "conditions"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "MEL/CDL Deferral Logic",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.3",
+    "title": "MEL/CDL Deferral Logic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Deferral logic is assessed item by item, but aircraft fly with the sum of their defects. Interacting deferrals call for a combined assessment and escalation.",
+   "whyOthersAreWrong": {
+    "A": "Individual legality does not guarantee the combination remains acceptable.",
+    "B": "Removing an unrelated deferral does not address the specific interaction.",
+    "D": "Extra monitoring is not a substitute for the redundancy the framework assumed."
+   }
+  },
+  "id": "INSP1-M06-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Release the aircraft, since each deferral was checked and passed on its own merits"
+   },
+   {
+    "id": "B",
+    "text": "Cancel the oldest deferral, because reducing the total count resolves the interaction"
+   },
+   {
+    "id": "C",
+    "text": "Assess the combined picture and escalate if the total effect no longer makes sense"
+   },
+   {
+    "id": "D",
+    "text": "Ask the crew to monitor the systems more closely and record that as the safeguard"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "MEL/CDL framework (generic)",
+    "locator": "Deferral logic, provisos and repair-interval categories (generic)",
+    "note": "",
+    "topic": "6.3"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "An aircraft carries several open deferrals, each individually within its category and conditions, but together they erode the redundancy the framework assumed. What should the deciding inspector do?",
+  "tags": [
+   "combined defects",
+   "deferral",
+   "redundancy"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "MEL/CDL Deferral Logic",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.3",
+    "title": "MEL/CDL Deferral Logic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "NDT is triggered by a credible possibility that matters, not by confirmed damage. A well-framed request — location, suspicion, decision at stake — gets a usable answer.",
+   "whyOthersAreWrong": {
+    "B": "Better lighting cannot reveal subsurface or hidden damage.",
+    "C": "A system can function normally while structural cracking progresses.",
+    "D": "Waiting for visual confirmation defeats the purpose of methods built to find hidden flaws."
+   }
+  },
+  "id": "INSP1-M06-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A request for NDT framed around what was found, what is suspected, and the decision it drives"
+   },
+   {
+    "id": "B",
+    "text": "A longer visual inspection under brighter light until the inspector feels fully satisfied"
+   },
+   {
+    "id": "C",
+    "text": "A functional test of the nearest system, since cracking would show up as a malfunction"
+   },
+   {
+    "id": "D",
+    "text": "No escalation, because NDT is only used once a crack has already been confirmed visually"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "6.4"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-31",
+    "locator": "Ndt methods (subject)",
+    "note": "",
+    "topic": "6.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Staining, slight distortion, and corrosion nearby suggest possible cracking that a visual check cannot fully characterise. What is the appropriate escalation?",
+  "tags": [
+   "NDT",
+   "escalation",
+   "hidden damage"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "When to Call NDT, a Second Inspector, or MCC",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.4",
+    "title": "When to Call NDT, a Second Inspector, or MCC"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A second inspector briefed with the conclusion first is half-blind. Independent inspection means forming an independent judgement, then comparing.",
+   "whyOthersAreWrong": {
+    "A": "Leading the checker turns independent inspection into agreement-seeking.",
+    "B": "Commercial context pressures the checker toward the operationally convenient answer.",
+    "D": "An independent inspection of paperwork alone cannot verify the physical finding."
+   }
+  },
+  "id": "INSP1-M06-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "With the first inspector's conclusion, so the second check can be completed quickly"
+   },
+   {
+    "id": "B",
+    "text": "With the conclusion plus the commercial background, so the stakes are fully understood"
+   },
+   {
+    "id": "C",
+    "text": "Without the first conclusion, so they form their own judgement before comparing results"
+   },
+   {
+    "id": "D",
+    "text": "With only the paperwork, so the second inspector never sees the actual aircraft area"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Maintenance practices — independent inspection framing",
+    "note": "",
+    "topic": "6.4"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "An inspector wants an independent second inspection of a borderline, safety-significant finding. How should the second inspector be briefed?",
+  "tags": [
+   "independent inspection",
+   "second inspector"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "When to Call NDT, a Second Inspector, or MCC",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.4",
+    "title": "When to Call NDT, a Second Inspector, or MCC"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "MCC exists for decisions beyond a single aircraft: engineering data, fleet implications, grounding consequences, and organisational backing under pressure.",
+   "whyOthersAreWrong": {
+    "A": "Keeping a decision of this size on one pair of shoulders is exactly what control functions prevent.",
+    "C": "Delay does not produce engineering data or an organisational decision.",
+    "D": "The crew cannot supply approved engineering data or own a maintenance disposition."
+   }
+  },
+  "id": "INSP1-M06-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Handle it alone at the aircraft, since involving control would only slow the decision because involving control functions would only slow the decision down further"
+   },
+   {
+    "id": "B",
+    "text": "Engage MCC so engineering support, planning, and the organisational decision can follow"
+   },
+   {
+    "id": "C",
+    "text": "Wait until after departure time passes, when the pressure will have resolved itself"
+   },
+   {
+    "id": "D",
+    "text": "Ask the operating crew to decide, because they carry the flight's operational risk"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Maintenance practices — organisational control framing",
+    "note": "",
+    "topic": "6.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A defect will ground the aircraft, needs engineering data the station does not hold, and commercial pressure is building. Which escalation fits best?",
+  "tags": [
+   "MCC",
+   "escalation",
+   "grounding"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "When to Call NDT, a Second Inspector, or MCC",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.4",
+    "title": "When to Call NDT, a Second Inspector, or MCC"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Precedent is a schedule argument dressed as a technical one. The decision rests on this finding compared with the approved data for this aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Consistency cannot override approved data or the facts of a different finding.",
+    "B": "Licence category does not transfer another inspector's judgement to this aircraft.",
+    "C": "Another release may itself have been wrong; it proves nothing about this defect."
+   }
+  },
+  "id": "INSP1-M06-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "As decisive, because consistency between bases is a recognised maintenance standard"
+   },
+   {
+    "id": "B",
+    "text": "As relevant only if the other base's inspector holds a higher licence category"
+   },
+   {
+    "id": "C",
+    "text": "As proof the defect is minor, since another professional already judged it acceptable"
+   },
+   {
+    "id": "D",
+    "text": "As an argument about precedent, not about this aircraft, its data, or this finding"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors",
+    "note": "",
+    "topic": "6.5"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Maintenance practices — human factors framing",
+    "note": "",
+    "topic": "6.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A colleague argues: 'The other base released exactly this yesterday — just release it.' How should the inspector treat that argument?",
+  "tags": [
+   "commercial pressure",
+   "precedent",
+   "signature"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Commercial Pressure vs. Your Signature; Documenting the Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.5",
+    "title": "Commercial Pressure vs. Your Signature; Documenting the Decision"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A defensible record states the finding, the approved basis, the category and deadline applied, and the communication made — facts, not commercial reasoning or personal opinion.",
+   "whyOthersAreWrong": {
+    "B": "Protecting the schedule is not a basis for deferral and reads as an admission against the decision.",
+    "C": "An agreement with a manager is not approved data and does not state any deferral conditions.",
+    "D": "Personal opinion without a referenced approved basis cannot be audited or defended."
+   }
+  },
+  "id": "INSP1-M06-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Latch defect recorded and deferred per MEL: category, provisos and deadline entered, crew informed"
+   },
+   {
+    "id": "B",
+    "text": "'Defect deferred to protect the schedule; will be reviewed when time permits later'"
+   },
+   {
+    "id": "C",
+    "text": "'Minor defect noted; aircraft released as agreed with the duty manager this evening'"
+   },
+   {
+    "id": "D",
+    "text": "'Defect acceptable in my opinion based on long experience with this aircraft type'"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 2, Regulations, Maintenance Forms, Records, & Publications",
+    "note": "",
+    "topic": "6.5"
+   },
+   {
+    "area": "Inspection decision-making",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 2, Regulations, Maintenance Forms, Records, & Publications",
+    "note": "",
+    "topic": "6.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which maintenance record entry best supports a deferral decision if it is re-read by an auditor a year later?",
+  "tags": [
+   "documentation",
+   "deferral",
+   "decision trail"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Commercial Pressure vs. Your Signature; Documenting the Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.5",
+    "title": "Commercial Pressure vs. Your Signature; Documenting the Decision"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A traded release remains a personal, professional attestation that the standard is met. Later readers will see the signature, not the midnight bargain behind it.",
+   "whyOthersAreWrong": {
+    "A": "Written confirmation of a bargain does not make an unsupported release defensible.",
+    "B": "No defect category converts a trade into an airworthiness basis.",
+    "D": "Agreeing earlier does not change what the signature attests."
+   }
+  },
+  "id": "INSP1-M06-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing, provided the extra ground time tomorrow is confirmed in writing first"
+   },
+   {
+    "id": "B",
+    "text": "The trade is acceptable only when the defect is unrelated to a primary structure"
+   },
+   {
+    "id": "C",
+    "text": "A release signed as a trade is still the inspector's attestation, judged without its context"
+   },
+   {
+    "id": "D",
+    "text": "The problem is only timing: the trade should be agreed before the inspection begins"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection decision-making",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Maintenance practices — certifying staff responsibilities framing",
+    "note": "",
+    "topic": "6.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Under heavy pressure, an inspector is offered a trade: release this defect tonight and the operation will allow extra ground time tomorrow. What is wrong with accepting?",
+  "tags": [
+   "commercial pressure",
+   "release to service",
+   "ethics"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Commercial Pressure vs. Your Signature; Documenting the Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.5",
+    "title": "Commercial Pressure vs. Your Signature; Documenting the Decision"
+   }
+  ],
+  "version": 1
+ }
+]

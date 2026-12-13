@@ -64,6 +64,14 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 O mesmo para o Aircraft Inspection One (produção integral
+  // 13/dez/2026): a casa canónica é /app/training/insp1.
+  if (pathname === '/app/fam/insp1' || pathname.startsWith('/app/fam/insp1/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/training/insp1${pathname.slice('/app/fam/insp1'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   const isPrivate = pathname.startsWith('/app') || pathname.startsWith('/admin');
   const isAuth = pathname.startsWith('/auth');
 

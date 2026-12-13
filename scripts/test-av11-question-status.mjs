@@ -95,6 +95,13 @@ for (const route of ["src/app/api/study/deck/route.ts", "src/app/api/question-by
 //  +90 on 2026-12-06 — Chemical Safety One FULL production (K-19, owner
 //  approval of the pilot pair): the remaining six modules (1, 3–7) at 15
 //  questions each — course complete at 117 questions, merged to main.)
+// (2026-12-13: +117 draft — Aircraft Inspection One FULL production
+//  (owner approval of Option B, 13 Dec 2026): 8 modules, 117 questions
+//  in data/fam/insp1/module-*/ (15 per module, 12 in the capstone
+//  module 7), double-audited (technical + editorial) before assembly;
+//  see auditoria/relatorio-insp1-producao.md. Integrated on branch
+//  training-insp1-production behind the unpublished state; the merge
+//  to main (publication) is the owner's final word.)
 let draft = 0, approved = 0, other = 0;
 function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -114,7 +121,7 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 17286, `draft count is 17,286 (got ${draft})`);
+check(draft === 17403, `draft count is 17,403 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

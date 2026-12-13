@@ -1,0 +1,1041 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A GVI is a visual examination for obvious damage, failure or irregularity, carried out at touching distance under normally available lighting.",
+   "whyOthersAreWrong": {
+    "B": "That describes a functional check, which measures performance against limits.",
+    "C": "Special techniques define a Special Detailed Inspection, not a GVI.",
+    "D": "That describes a Detailed Inspection, which is item-specific and assumes access."
+   }
+  },
+  "id": "INSP1-M02-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "An examination for obvious damage or irregularity at touching distance"
+   },
+   {
+    "id": "B",
+    "text": "A quantitative test of a system against specified performance limits"
+   },
+   {
+    "id": "C",
+    "text": "An examination using special techniques such as ultrasonic testing"
+   },
+   {
+    "id": "D",
+    "text": "A close examination of one named fitting with panels removed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.1"
+   },
+   {
+    "area": "Visual inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What best describes a General Visual Inspection (GVI)?",
+  "tags": [
+   "gvi",
+   "msg-3"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "General Visual Inspection (GVI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.1",
+    "title": "General Visual Inspection (GVI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Touching distance is part of the GVI definition; if it cannot be achieved, the inspector must obtain the means to achieve it rather than sign for a lesser look.",
+   "whyOthersAreWrong": {
+    "A": "Distance is a defining condition of the task, not an optional detail.",
+    "B": "Signing without recording the limitation hides that the task was not done as written.",
+    "C": "Aids may help observation but do not by themselves satisfy the task's defined distance."
+   }
+  },
+  "id": "INSP1-M02-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sign the task, since a GVI allows any viewing distance at the inspector's own discretion"
+   },
+   {
+    "id": "B",
+    "text": "View it from farther away and note nothing about it"
+   },
+   {
+    "id": "C",
+    "text": "Use binoculars, which always replace touching distance"
+   },
+   {
+    "id": "D",
+    "text": "Obtain the stand or access needed to reach touching distance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "During a GVI, the task card specifies no other distance, and you cannot get within touching distance of part of the assigned area. What is the correct action?",
+  "tags": [
+   "gvi",
+   "access"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "General Visual Inspection (GVI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.1",
+    "title": "General Visual Inspection (GVI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A GVI certifies only what its conditions allow: no obvious damage or irregularity was apparent at touching distance, in the available lighting, with the access as found.",
+   "whyOthersAreWrong": {
+    "A": "Hidden condition cannot be judged by a surface visual examination.",
+    "C": "No inspection can guarantee future condition between checks.",
+    "D": "System performance is established by operational or functional checks, not by a GVI."
+   }
+  },
+  "id": "INSP1-M02-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "That hidden structure inside the area is free of defects"
+   },
+   {
+    "id": "B",
+    "text": "That nothing obviously wrong was apparent from that distance and light"
+   },
+   {
+    "id": "C",
+    "text": "That the area will remain serviceable until the next check falls due"
+   },
+   {
+    "id": "D",
+    "text": "That all systems inside the area operate within limits"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.1"
+   },
+   {
+    "area": "Inspection practice",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does signing a completed GVI honestly certify?",
+  "tags": [
+   "gvi",
+   "limits"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "General Visual Inspection (GVI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.1",
+    "title": "General Visual Inspection (GVI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A DET is an intensive visual examination of a specific structural area, system, installation or assembly, unlike the broader surveillance sweep of a GVI.",
+   "whyOthersAreWrong": {
+    "A": "A DET is a visual task; special techniques belong to an SDI.",
+    "B": "A DET normally includes the access procedures the task specifies.",
+    "C": "A DET is a closer, more intensive examination, not a more distant one."
+   }
+  },
+  "id": "INSP1-M02-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is performed only by non-destructive testing specialists"
+   },
+   {
+    "id": "B",
+    "text": "It never requires any access panels to be opened"
+   },
+   {
+    "id": "C",
+    "text": "It is done from a greater distance than a GVI"
+   },
+   {
+    "id": "D",
+    "text": "It concentrates intensively on a specific named item"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does a Detailed Inspection (DET) differ most clearly from a GVI?",
+  "tags": [
+   "det",
+   "msg-3"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Detailed Inspection (DET)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.2",
+    "title": "Detailed Inspection (DET)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Access specified by the task is part of the task, and restoring panels, insulation and fittings correctly on close-out is part of completing it.",
+   "whyOthersAreWrong": {
+    "B": "Skipping specified access means the item was not examined as required.",
+    "C": "Responsibility may be shared in practice, but the access remains part of this task's completion.",
+    "D": "The assigned level stays a DET; lack of access is a problem to resolve, not a reclassification."
+   }
+  },
+  "id": "INSP1-M02-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "As part of the inspection task, including correct refitting afterwards"
+   },
+   {
+    "id": "B",
+    "text": "As optional preparation that may be skipped if time is short"
+   },
+   {
+    "id": "C",
+    "text": "As a separate task that another person must always perform"
+   },
+   {
+    "id": "D",
+    "text": "As a reason to downgrade the task to a GVI"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.2"
+   },
+   {
+    "area": "Maintenance practices",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Module 7, maintenance practices (framing)",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A DET card specifies that a panel be opened to reach the item. How should that access be treated?",
+  "tags": [
+   "det",
+   "access"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Detailed Inspection (DET)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.2",
+    "title": "Detailed Inspection (DET)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A DET is performed against written criteria, with measurements where the data requires them, so the result is an inspection outcome rather than an impression.",
+   "whyOthersAreWrong": {
+    "A": "Impressions vary between inspectors; criteria provide the common standard.",
+    "C": "Previous appearance can inform, but it does not replace the stated criteria.",
+    "D": "Operational need has no bearing on whether a condition meets criteria."
+   }
+  },
+  "id": "INSP1-M02-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The inspector's general impression of similar aircraft"
+   },
+   {
+    "id": "B",
+    "text": "The written criteria for acceptability, repair or rejection"
+   },
+   {
+    "id": "C",
+    "text": "How the same item looked at the previous inspection only, with no reference to the current data"
+   },
+   {
+    "id": "D",
+    "text": "Whether the aircraft is needed for the next departure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection practice",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.2"
+   },
+   {
+    "area": "Maintenance practices",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Module 7, maintenance practices (framing)",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What should a DET finding be judged against?",
+  "tags": [
+   "det",
+   "criteria"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Detailed Inspection (DET)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.2",
+    "title": "Detailed Inspection (DET)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "An SDI is an intensive examination of a specific item that employs special inspection techniques, special equipment, or both.",
+   "whyOthersAreWrong": {
+    "A": "Torch and mirror are ordinary visual aids associated with a DET.",
+    "C": "Zone-wide coverage describes zonal inspection, not an SDI.",
+    "D": "Shortening an interval does not change a task's technique or level."
+   }
+  },
+  "id": "INSP1-M02-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses only a torch and a mirror on a specific item and nothing beyond those two basic aids"
+   },
+   {
+    "id": "B",
+    "text": "It employs special inspection techniques or special equipment"
+   },
+   {
+    "id": "C",
+    "text": "It covers a complete zone rather than a specific item"
+   },
+   {
+    "id": "D",
+    "text": "It is a GVI repeated at a shorter interval"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 inspection task definitions",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What defines a Special Detailed Inspection (SDI)?",
+  "tags": [
+   "sdi",
+   "msg-3"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Special Detailed Inspection (SDI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.3",
+    "title": "Special Detailed Inspection (SDI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "An SDI is valid only when performed to its written procedure, including calibration; if a required condition cannot be met, the correct action is to stop and report.",
+   "whyOthersAreWrong": {
+    "A": "Powering on does not establish that results are valid.",
+    "B": "Substituting uncalibrated equipment breaks the procedure in the same way.",
+    "D": "A visual look, however careful, is a different task from the SDI assigned."
+   }
+  },
+  "id": "INSP1-M02-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Proceed, provided the equipment still switches on"
+   },
+   {
+    "id": "B",
+    "text": "Use a similar uncalibrated unit and record the result as though its results were fully valid"
+   },
+   {
+    "id": "C",
+    "text": "Stop and report, because the task cannot be done as written"
+   },
+   {
+    "id": "D",
+    "text": "Perform a careful visual look and sign it as the SDI"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.3"
+   },
+   {
+    "area": "Inspection methods",
+    "doc": "FAA-H-8083-31",
+    "locator": "Nondestructive testing (subject)",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "An SDI procedure requires calibrated equipment, but the available unit's calibration is out of date. What should happen?",
+  "tags": [
+   "sdi",
+   "ndt",
+   "calibration"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Special Detailed Inspection (SDI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.3",
+    "title": "Special Detailed Inspection (SDI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Special techniques require trained, qualified personnel, because misinterpreting a technique's indications can hide exactly the defect the task exists to find.",
+   "whyOthersAreWrong": {
+    "A": "Watching a technique does not qualify a person to perform or interpret it.",
+    "B": "Finding a defect does not by itself confer qualification in a special technique.",
+    "C": "Providing access is support work, not qualification for the technique."
+   }
+  },
+  "id": "INSP1-M02-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any inspector who has watched the technique being used"
+   },
+   {
+    "id": "B",
+    "text": "The inspector who found the original defect"
+   },
+   {
+    "id": "C",
+    "text": "Whoever opened the access panels for the task"
+   },
+   {
+    "id": "D",
+    "text": "The person trained and qualified for that technique"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA-H-8083-31",
+    "locator": "Nondestructive testing (subject)",
+    "note": "",
+    "topic": "2.3"
+   },
+   {
+    "area": "Maintenance practices",
+    "doc": "EASA Part-66 Module 7 (framing)",
+    "locator": "Module 7, maintenance practices (framing)",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Who should perform and sign an SDI that uses a special technique such as eddy current?",
+  "tags": [
+   "sdi",
+   "qualification"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Special Detailed Inspection (SDI)",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.3",
+    "title": "Special Detailed Inspection (SDI)"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "An operational check confirms an item fulfils its purpose without quantitative measurement, while a functional check is quantitative, comparing measured performance with specified limits.",
+   "whyOthersAreWrong": {
+    "B": "This reverses the two definitions.",
+    "C": "Both levels of check are performed to a written procedure.",
+    "D": "Both checks are performed on the aircraft as the procedure directs."
+   }
+  },
+  "id": "INSP1-M02-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A functional check measures performance against specified limits"
+   },
+   {
+    "id": "B",
+    "text": "An operational check measures values; a functional check does not"
+   },
+   {
+    "id": "C",
+    "text": "Only a functional check requires a written procedure to follow"
+   },
+   {
+    "id": "D",
+    "text": "Only an operational check may be performed on the aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 check task definitions",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the key difference between an operational check and a functional check?",
+  "tags": [
+   "checks",
+   "functional",
+   "operational"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Functional and Operational Checks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.4",
+    "title": "Functional and Operational Checks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "An as-found failure, well described with the step and conditions, gives maintenance the evidence it needs; repeated cycling can mask the symptom and destroy that evidence.",
+   "whyOthersAreWrong": {
+    "A": "Repeating until a pass appears hides an intermittent failure and may damage the item.",
+    "B": "Adjusting before recording erases the as-found condition the record must preserve.",
+    "D": "A later pass does not cancel an unexplained earlier failure."
+   }
+  },
+  "id": "INSP1-M02-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Repeat the check until it passes, then sign it and record only the passing attempt"
+   },
+   {
+    "id": "B",
+    "text": "Adjust the system first, then record only the final pass"
+   },
+   {
+    "id": "C",
+    "text": "Record what the system did, at which step, and under what conditions"
+   },
+   {
+    "id": "D",
+    "text": "Ignore the failure if the system works on a second try"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Troubleshooting practice",
+    "doc": "FAA-H-8083-32",
+    "locator": "Troubleshooting (subject)",
+    "note": "",
+    "topic": "2.4"
+   },
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 check task definitions",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A system fails an operational check on the first attempt. What is the best response?",
+  "tags": [
+   "checks",
+   "recording"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Functional and Operational Checks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.4",
+    "title": "Functional and Operational Checks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Recording measured as-found values creates trend information, letting the programme act on steady drift before the limit is reached.",
+   "whyOthersAreWrong": {
+    "A": "The value of trend data lies precisely in the period before a limit is exceeded.",
+    "B": "Programmes use recorded values for monitoring and planning, not only for pass/fail.",
+    "C": "A value inside limits is a pass; drift is information, not an automatic failure."
+   }
+  },
+  "id": "INSP1-M02-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "It matters only when the value finally exceeds the limit, and not at any earlier stage of the drift"
+   },
+   {
+    "id": "B",
+    "text": "Values inside limits are never used by a maintenance programme"
+   },
+   {
+    "id": "C",
+    "text": "A drifting value must always be recorded as a failure"
+   },
+   {
+    "id": "D",
+    "text": "Recorded values allow the trend toward the limit to be seen early"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection methods",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 check task definitions",
+    "note": "",
+    "topic": "2.4"
+   },
+   {
+    "area": "Maintenance practice",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A functional check result is inside limits but has drifted noticeably at each successive check. Why does recording the actual value matter?",
+  "tags": [
+   "checks",
+   "trend"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Functional and Operational Checks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.4",
+    "title": "Functional and Operational Checks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Dividing the aircraft into defined zones and inspecting everything installed within each zone prevents items being missed because no single system owned them.",
+   "whyOthersAreWrong": {
+    "A": "Depth on one named item describes a DET, not the zonal approach.",
+    "C": "Zonal tasks complement structural programmes; they do not replace them.",
+    "D": "Defined zone boundaries are essential to the approach."
+   }
+  },
+  "id": "INSP1-M02-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "It examines one named system in greater depth than any other task"
+   },
+   {
+    "id": "B",
+    "text": "It ensures everything installed in a bounded area gets looked at"
+   },
+   {
+    "id": "C",
+    "text": "It replaces the need for structural inspection programmes"
+   },
+   {
+    "id": "D",
+    "text": "It requires no defined boundaries between inspection areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Zonal analysis",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 zonal analysis (public framing)",
+    "note": "",
+    "topic": "2.5"
+   },
+   {
+    "area": "Inspection practice",
+    "doc": "FAA-H-8083-31",
+    "locator": "Airframe inspection (subject)",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the main strength of the zonal inspection approach?",
+  "tags": [
+   "zonal",
+   "msg-3"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.5",
+    "title": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A CPCP manages corrosion as a controlled process: recurring area inspections, removal and treatment to stated limits, restoration of protection, and reporting that lets the programme adjust.",
+   "whyOthersAreWrong": {
+    "B": "Chance findings are the opposite of a planned prevention and control programme.",
+    "C": "Protection is restored and maintained, not stripped away as a method.",
+    "D": "Keeping drains clear and finishes intact is part of corrosion prevention work."
+   }
+  },
+  "id": "INSP1-M02-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Corrosion is managed by recurring inspection, treatment and reporting"
+   },
+   {
+    "id": "B",
+    "text": "Corrosion is addressed only when it is found by chance"
+   },
+   {
+    "id": "C",
+    "text": "Protective finishes are removed so corrosion is easier to see"
+   },
+   {
+    "id": "D",
+    "text": "Drainage and surface protection are housekeeping, not programme tasks"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Corrosion control",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 6, Corrosion, Inspection and Protection",
+    "note": "",
+    "topic": "2.5"
+   },
+   {
+    "area": "Corrosion",
+    "doc": "FAA-H-8083-31",
+    "locator": "Corrosion (subject)",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which statement best captures how a Corrosion Prevention and Control Programme (CPCP) works?",
+  "tags": [
+   "cpcp",
+   "corrosion"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.5",
+    "title": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "EWIS and fuel tank safety both depend on configuration control: wiring, bonding, separation and tank safety features must be left exactly as the approved design requires, with damage raised rather than accepted on the spot.",
+   "whyOthersAreWrong": {
+    "A": "Wiring is treated as an airworthiness system in its own right.",
+    "B": "Unauthorised changes, however neat, break the approved configuration.",
+    "D": "Contamination hides and accelerates wiring damage, so cleaning and protection are part of EWIS care."
+   }
+  },
+  "id": "INSP1-M02-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wiring condition is secondary to the system it connects"
+   },
+   {
+    "id": "B",
+    "text": "Small unauthorised changes are acceptable if they look neater and are unlikely ever to be noticed"
+   },
+   {
+    "id": "C",
+    "text": "The approved configuration of safety features must be restored exactly"
+   },
+   {
+    "id": "D",
+    "text": "Contamination on wiring is harmless and need not be cleaned"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS framing",
+    "doc": "MSG-3 (public framing)",
+    "locator": "MSG-3 EWIS analysis (public framing)",
+    "note": "",
+    "topic": "2.5"
+   },
+   {
+    "area": "Electrical systems",
+    "doc": "FAA-H-8083-32",
+    "locator": "Electrical system inspection (subject)",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "During EWIS and fuel tank safety work, which rule applies most strictly?",
+  "tags": [
+   "ewis",
+   "fuel-tank-safety"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.5",
+    "title": "Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections"
+   }
+  ],
+  "version": 1
+ }
+]

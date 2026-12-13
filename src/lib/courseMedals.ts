@@ -209,6 +209,21 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     perModule: 5,
     boundaryKey: 'cmBoundaryTrainingCs1',
   },
+  {
+    // Aircraft Inspection One (produção integral 13/dez/2026): o
+    // quarto curso Training entra no mesmo sistema — Prova Final da
+    // casa (40 questões, 5/módulo), corte 70, acumulação — com a sua
+    // variante de fronteira (cmBoundaryTrainingInsp1: não substitui
+    // o programa de manutenção aprovado do empregador nem os dados
+    // aprovados correntes — AMM/SRM/MEL — da aeronave à tua frente).
+    slug: 'insp1',
+    shortLabel: 'INSP',
+    nameKey: 'cmCourseInsp1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingInsp1',
+  },
   // Fase 2 (frota FAM One) e Fase 3 (licenças, padrão da agência)
   // entram como novas linhas deste registro — sem retrabalho.
 ];

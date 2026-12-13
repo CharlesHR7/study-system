@@ -20,6 +20,7 @@ import b737Meta from '../../../data/fam/b737/metadata.json';
 import hf1Meta from '../../../data/fam/hf1/metadata.json';
 import dgr1Meta from '../../../data/fam/dgr1/metadata.json';
 import cs1Meta from '../../../data/fam/cs1/metadata.json';
+import insp1Meta from '../../../data/fam/insp1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -144,6 +145,16 @@ export const FAM_COURSES: FamCourse[] = [
   // NOT purchasable — no Stripe price mapping exists for 'fam-cs1'.
   // See src/lib/fam/foundingAccess.ts.
   toCourse('cs1', cs1Meta),
+  // Aircraft Inspection One — FULL production (13 Dec 2026, owner
+  // approval of Option B of the evaluation): the fourth Training
+  // course, on the triad pattern (8 modules, 39 lessons, 117
+  // questions + house Final Test of 40). Same Alternative F access
+  // model as hf1: free for registered accounts during the founding
+  // period. NOT purchasable — no Stripe price mapping exists for
+  // 'fam-insp1'. See src/lib/fam/foundingAccess.ts. Production lives
+  // on branch training-insp1-production; publication (merge) is the
+  // owner's final word.
+  toCourse('insp1', insp1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {
