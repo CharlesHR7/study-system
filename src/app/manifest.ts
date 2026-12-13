@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'Hangar 101',
     short_name: 'Hangar 101',
     description:
-      'Study for your Transport Canada AME licence exams: 1,400+ commented practice questions, a permanent electronic logbook, A220 familiarization training (FAM One) and the Hub One mechanics community.',
+      'Prepare for AME (Transport Canada), FAA, ANAC and EASA Part-66 licence exams: commented question banks, aircraft familiarization and training courses, and a permanent electronic logbook.',
     start_url: '/',
     scope: '/',
     display: 'standalone',
