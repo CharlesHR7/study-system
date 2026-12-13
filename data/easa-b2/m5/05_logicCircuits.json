@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "EASA-M5-093",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a two-input AND gate is at logic 1 only when",
+    "options": [
+      {
+        "id": "A",
+        "text": "both of its inputs are at logic 1 at the same time"
+      },
+      {
+        "id": "B",
+        "text": "at least one of the two inputs is at logic 1"
+      },
+      {
+        "id": "C",
+        "text": "the two inputs are at different logic levels"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "An AND gate gives a 1 output only when all its inputs are 1; any 0 input forces the output to 0.",
+      "whyOthersAreWrong": {
+        "B": "That is the OR gate's behaviour.",
+        "C": "Different input levels give a 1 output from an XOR gate, not an AND gate."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-094",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a two-input OR gate is at logic 0 only when",
+    "options": [
+      {
+        "id": "A",
+        "text": "both of its inputs are at logic 1 at the same time"
+      },
+      {
+        "id": "B",
+        "text": "both of its inputs are at logic 0 at the same time"
+      },
+      {
+        "id": "C",
+        "text": "one input is at logic 1 and the other at logic 0"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "An OR gate gives 1 if any input is 1, so the only all-zero-output case is when every input is 0.",
+      "whyOthersAreWrong": {
+        "A": "With both inputs at 1, an OR gate output is 1.",
+        "C": "A single 1 input is enough to make the OR output 1."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-095",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A NOT gate (inverter) has",
+    "options": [
+      {
+        "id": "A",
+        "text": "two inputs and one output, and the output is at logic 1 only when both inputs are at logic 1"
+      },
+      {
+        "id": "B",
+        "text": "one input and two outputs, which always carry the same logic level as each other and the input"
+      },
+      {
+        "id": "C",
+        "text": "one input and one output, and the output is always the opposite logic level to the input"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "The inverter has a single input and its output is the complement of that input: 1 in gives 0 out and vice versa.",
+      "whyOthersAreWrong": {
+        "A": "That describes an AND gate, which has two inputs.",
+        "B": "An inverter has one output, and it is the opposite of the input, not the same."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-096",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a two-input NAND gate is at logic 0 only when",
+    "options": [
+      {
+        "id": "A",
+        "text": "both of its inputs are at logic 1 at the same time"
+      },
+      {
+        "id": "B",
+        "text": "both of its inputs are at logic 0 at the same time"
+      },
+      {
+        "id": "C",
+        "text": "at least one of the two inputs is at logic 0"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A NAND gate is an AND gate followed by an inverter, so its output is 0 only in the one case where the AND output would be 1: both inputs 1.",
+      "whyOthersAreWrong": {
+        "B": "With both inputs 0 the NAND output is 1, not 0.",
+        "C": "A single 0 input makes the NAND output 1, not 0."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-097",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a two-input NOR gate is at logic 1 only when",
+    "options": [
+      {
+        "id": "A",
+        "text": "at least one of the two inputs is at logic 1"
+      },
+      {
+        "id": "B",
+        "text": "both of its inputs are at logic 0 at the same time"
+      },
+      {
+        "id": "C",
+        "text": "the two inputs are at different logic levels"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A NOR gate is an OR gate followed by an inverter; the OR output is 0 only when all inputs are 0, so the NOR output is 1 only in that case.",
+      "whyOthersAreWrong": {
+        "A": "Any 1 input makes the NOR output 0.",
+        "C": "Different input levels include a 1, which makes the NOR output 0."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-098",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a two-input XOR (exclusive OR) gate is at logic 1 when",
+    "options": [
+      {
+        "id": "A",
+        "text": "both of its inputs are at logic 1 at the same time"
+      },
+      {
+        "id": "B",
+        "text": "both of its inputs are at logic 0 at the same time"
+      },
+      {
+        "id": "C",
+        "text": "the two inputs are at different logic levels"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "XOR gives 1 when the inputs differ (one 1 and one 0) and 0 when they are the same.",
+      "whyOthersAreWrong": {
+        "A": "With both inputs 1, the XOR output is 0.",
+        "B": "With both inputs 0, the XOR output is 0."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-099",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many rows does the truth table of a three-input logic gate have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 rows, one for each possible combination of the three inputs"
+      },
+      {
+        "id": "B",
+        "text": "6 rows, one for each input taken in pairs of two gates"
+      },
+      {
+        "id": "C",
+        "text": "3 rows, one for each of the three inputs of the gate"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "Three inputs can be combined in 2^3 = 8 ways, so the truth table needs 8 rows.",
+      "whyOthersAreWrong": {
+        "B": "6 comes from adding or pairing inputs; combinations grow as 2^n, not 2n.",
+        "C": "Each input doubles the number of combinations; 3 rows would cover only single inputs."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-100",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "NAND and NOR gates are called 'universal' gates because",
+    "options": [
+      {
+        "id": "A",
+        "text": "they are the only gates that can operate at every standard logic supply voltage"
+      },
+      {
+        "id": "B",
+        "text": "any other logic function can be built using only NAND gates, or only NOR gates"
+      },
+      {
+        "id": "C",
+        "text": "they produce the same output as every other type of gate for all input conditions"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "NOT, AND, OR and every other function can be constructed from NAND gates alone (or NOR gates alone), which simplifies manufacturing and stocking.",
+      "whyOthersAreWrong": {
+        "A": "Supply-voltage capability has nothing to do with the term 'universal'.",
+        "C": "NAND and NOR have their own truth tables; they do not mimic all other gates."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-101",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "According to De Morgan's theorem, the complement of (A AND B) is equal to",
+    "options": [
+      {
+        "id": "A",
+        "text": "(NOT A) AND (NOT B) combined"
+      },
+      {
+        "id": "B",
+        "text": "NOT (A OR B) itself"
+      },
+      {
+        "id": "C",
+        "text": "the OR of (NOT A) and (NOT B)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "De Morgan: NOT(A·B) = (NOT A) + (NOT B) — complement the function, change AND to OR, complement each term.",
+      "whyOthersAreWrong": {
+        "A": "That expression is the complement of (A OR B), not of (A AND B).",
+        "B": "NOT(A OR B) equals (NOT A) AND (NOT B), a different function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-102",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "According to De Morgan's theorem, the complement of (A OR B) is equal to",
+    "options": [
+      {
+        "id": "A",
+        "text": "the AND of (NOT A) and (NOT B)"
+      },
+      {
+        "id": "B",
+        "text": "(NOT A) OR (NOT B) combined"
+      },
+      {
+        "id": "C",
+        "text": "NOT (A AND B) itself"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "De Morgan: NOT(A+B) = (NOT A)·(NOT B) — complement the function, change OR to AND, complement each term.",
+      "whyOthersAreWrong": {
+        "B": "That expression is the complement of (A AND B), not of (A OR B).",
+        "C": "NOT(A AND B) equals (NOT A) OR (NOT B), a different function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-103",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "TTL (transistor-transistor logic) integrated circuits are designed to operate from a supply of",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 V DC, nominally"
+      },
+      {
+        "id": "B",
+        "text": "5 V DC, nominally"
+      },
+      {
+        "id": "C",
+        "text": "115 V AC, nominally"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "Standard TTL operates from a regulated 5 V DC supply (typically 5 V ± 0.25 V).",
+      "whyOthersAreWrong": {
+        "A": "28 V is the aircraft DC bus voltage, far above TTL's supply rating.",
+        "C": "115 V AC is aircraft AC power, never a logic supply."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-104",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A well-known advantage of CMOS logic over standard TTL is that CMOS",
+    "options": [
+      {
+        "id": "A",
+        "text": "is completely immune to damage from static electricity charges"
+      },
+      {
+        "id": "B",
+        "text": "switches much faster than TTL in every application and circuit"
+      },
+      {
+        "id": "C",
+        "text": "consumes very little power when holding a steady logic state"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "CMOS gates draw significant current mainly while switching, so their static power consumption is extremely low.",
+      "whyOthersAreWrong": {
+        "A": "CMOS inputs are in fact very sensitive to static damage and need ESD precautions.",
+        "B": "Standard CMOS is generally slower than TTL families such as Schottky TTL; speed is not its advantage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-105",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with TTL, CMOS logic inputs are characterised by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a very high input impedance, so they draw almost no input current"
+      },
+      {
+        "id": "B",
+        "text": "a very low input impedance, so they need a large input current"
+      },
+      {
+        "id": "C",
+        "text": "an input that must be loaded with a resistor to define its level"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "The insulated gate of the MOS transistors gives CMOS inputs an extremely high impedance; the same insulation makes them vulnerable to static discharge.",
+      "whyOthersAreWrong": {
+        "B": "Low input impedance and significant input current describe TTL inputs, not CMOS.",
+        "C": "Unused CMOS inputs must be tied to a defined level, but that is a design rule, not an input-impedance property."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-106",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An AND gate is used as an interlock in a control circuit so that the output device operates only when",
+    "options": [
+      {
+        "id": "A",
+        "text": "any single one of the conditions is present alone"
+      },
+      {
+        "id": "B",
+        "text": "all of the required conditions are present together"
+      },
+      {
+        "id": "C",
+        "text": "none of the monitored conditions is present at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "AND logic requires every condition (e.g. door closed AND locked) to be true before the output is enabled — the basis of interlock circuits.",
+      "whyOthersAreWrong": {
+        "A": "Operating on any single condition is OR logic.",
+        "C": "Operating when no condition is present is NOR logic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-107",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A common application of XOR gates in digital systems is",
+    "options": [
+      {
+        "id": "A",
+        "text": "voltage regulation, to hold the logic supply constant as the input voltage varies"
+      },
+      {
+        "id": "B",
+        "text": "signal amplification, to raise weak sensor signals to full logic levels for processing"
+      },
+      {
+        "id": "C",
+        "text": "parity generation and checking, to detect single-bit errors in transmitted data"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "Because an XOR chain gives 1 for an odd number of 1 inputs, XOR gates generate and check the parity bits used for error detection.",
+      "whyOthersAreWrong": {
+        "A": "Regulation is an analogue power-supply function.",
+        "B": "Amplification is performed by amplifiers/buffers, not XOR gates."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-108",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a positive-logic system, the more positive of the two voltage levels represents",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "an error"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "Positive logic assigns the higher (more positive) voltage level to logic 1 and the lower level to logic 0.",
+      "whyOthersAreWrong": {
+        "B": "Logic 0 is the lower level in positive logic; assigning it to the higher level would be negative logic.",
+        "C": "Both levels are valid logic states; neither represents an error by itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-109",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In Boolean algebra, the expression A AND 1 always equals",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "A"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A·1 = A: ANDing a variable with 1 passes the variable unchanged (and A·0 = 0).",
+      "whyOthersAreWrong": {
+        "A": "A AND 1 equals 1 only when A itself is 1.",
+        "C": "A AND 0 would always equal 0; with 1 the result follows A."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-110",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The function of a buffer gate in a logic circuit is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "store a logic value indefinitely so that it remains available after the input signal is removed"
+      },
+      {
+        "id": "B",
+        "text": "compare two logic signals and produce an output only when the two signals are exactly identical"
+      },
+      {
+        "id": "C",
+        "text": "increase the current-driving capability (fan-out) of a signal without changing its logic value"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A buffer passes the same logic level through while providing more output current, letting one output drive more inputs.",
+      "whyOthersAreWrong": {
+        "A": "Storing a value is the function of a latch or flip-flop, which has memory.",
+        "B": "Comparing signals for equality is the XOR/XNOR function, not a buffer's."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-111",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A flip-flop differs from a simple combinational gate network in that a flip-flop",
+    "options": [
+      {
+        "id": "A",
+        "text": "has memory: its output depends on the inputs and on its previous state"
+      },
+      {
+        "id": "B",
+        "text": "has no feedback paths, so its output is fixed as soon as it is powered"
+      },
+      {
+        "id": "C",
+        "text": "can only ever have one input, whereas gate networks always have two"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A flip-flop is a bistable sequential device: it stores one bit, so its output reflects both present inputs and stored state.",
+      "whyOthersAreWrong": {
+        "B": "Flip-flops are built with feedback, which is what gives them memory.",
+        "C": "Flip-flops can have several inputs (e.g. clock, data, set, reset)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-112",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(a)",
+        "title": "Logic circuits — Identification and applications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A flip-flop (bistable) can store",
+    "options": [
+      {
+        "id": "A",
+        "text": "eight bits of information"
+      },
+      {
+        "id": "B",
+        "text": "one bit of information"
+      },
+      {
+        "id": "C",
+        "text": "one analogue voltage level"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(a)",
+        "note": "Logic gates, truth tables, De Morgan, logic families and applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A single flip-flop has two stable states, so it stores exactly one bit; registers group several flip-flops to store words.",
+      "whyOthersAreWrong": {
+        "A": "Eight bits (one byte) require eight flip-flops.",
+        "C": "A flip-flop stores a digital state, not an analogue level."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-113",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed an AND gate. The AND gate output feeds a NOT gate. With A = 1 and B = 1, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 0"
+      },
+      {
+        "id": "B",
+        "text": "logic 1"
+      },
+      {
+        "id": "C",
+        "text": "changing continuously between logic 0 and logic 1"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: AND(1,1) = 1, and NOT 1 = 0.",
+      "whyOthersAreWrong": {
+        "B": "The step-by-step working gives the opposite result: AND(1,1) = 1, and NOT 1 = 0.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-114",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed an OR gate. The OR gate output and input C feed an AND gate. With A = 0, B = 1 and C = 0, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "equal to the inverse of input B alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: OR(0,1) = 1, and AND(1,0) = 0.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: OR(0,1) = 1, and AND(1,0) = 0.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-115",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Input A feeds a NOT gate. The NOT gate output and input B feed an OR gate. With A = 1 and B = 0, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "equal to input A without any inversion"
+      },
+      {
+        "id": "C",
+        "text": "logic 0"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: NOT 1 = 0, and OR(0,0) = 0.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: NOT 1 = 0, and OR(0,0) = 0.",
+        "B": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-116",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed one AND gate; inputs C and D feed a second AND gate. The two AND outputs feed an OR gate. With A = 1, B = 0, C = 1 and D = 1, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "equal to input B inverted through the network"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: AND(1,0) = 0 and AND(1,1) = 1, so OR(0,1) = 1.",
+      "whyOthersAreWrong": {
+        "B": "The step-by-step working gives the opposite result: AND(1,0) = 0 and AND(1,1) = 1, so OR(0,1) = 1.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-117",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed an XOR gate. The XOR output feeds a NOT gate. With A = 1 and B = 0, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "the same as the output of a plain AND gate"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: XOR(1,0) = 1, and NOT 1 = 0.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: XOR(1,0) = 1, and NOT 1 = 0.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-118",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed a NAND gate. The NAND output and input C feed a second NAND gate. With A = 1, B = 1 and C = 1, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 0"
+      },
+      {
+        "id": "B",
+        "text": "determined only by input C, ignoring A and B"
+      },
+      {
+        "id": "C",
+        "text": "logic 1"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: NAND(1,1) = 0, and NAND(0,1) = 1.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: NAND(1,1) = 0, and NAND(0,1) = 1.",
+        "B": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-119",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Input A is connected to BOTH inputs of a NAND gate. With A = 0, the output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "undefined, because a gate input is left unused"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: A NAND gate with its inputs joined acts as an inverter: NAND(0,0) = 1.",
+      "whyOthersAreWrong": {
+        "B": "The step-by-step working gives the opposite result: A NAND gate with its inputs joined acts as an inverter: NAND(0,0) = 1.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-120",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed an OR gate. The OR output and input C feed an XOR gate. With A = 0, B = 0 and C = 1, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 0"
+      },
+      {
+        "id": "B",
+        "text": "logic 1"
+      },
+      {
+        "id": "C",
+        "text": "the same as the output of a plain NOR gate"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: OR(0,0) = 0, and XOR(0,1) = 1.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: OR(0,0) = 0, and XOR(0,1) = 1.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-121",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A three-input AND gate receives input A directly, input B through a NOT gate, and input C directly. With A = 1, B = 1 and C = 1, the output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "equal to input B without any inversion applied"
+      },
+      {
+        "id": "C",
+        "text": "logic 0"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: NOT B = 0, and a single 0 input forces the AND output to 0.",
+      "whyOthersAreWrong": {
+        "A": "The step-by-step working gives the opposite result: NOT B = 0, and a single 0 input forces the AND output to 0.",
+        "B": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-122",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.5(b)",
+        "title": "Logic circuits — Interpretation of logic diagrams"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inputs A and B feed an AND gate. Input C feeds a NOT gate. The AND output and the NOT output feed an OR gate. With A = 0, B = 1 and C = 0, the final output is",
+    "options": [
+      {
+        "id": "A",
+        "text": "logic 1"
+      },
+      {
+        "id": "B",
+        "text": "logic 0"
+      },
+      {
+        "id": "C",
+        "text": "determined only by input B, ignoring A and C"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.5 Logic circuits",
+        "locator": "Appendix I, 5.5(b)",
+        "note": "Interpretation of simple logic diagrams (gate networks described in words)."
+      }
+    ],
+    "explanation": {
+      "correct": "Working through the network step by step: AND(0,1) = 0 and NOT 0 = 1, so OR(0,1) = 1.",
+      "whyOthersAreWrong": {
+        "B": "The step-by-step working gives the opposite result: AND(0,1) = 0 and NOT 0 = 1, so OR(0,1) = 1.",
+        "C": "The network is combinational with all inputs defined, so its output is a definite logic level given by the gate truth tables."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M5-045",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the function of an analogue-to-digital converter (ADC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts a binary digital code into a continuously varying analogue signal"
+      },
+      {
+        "id": "B",
+        "text": "It converts a continuously varying analogue signal into a binary digital code"
+      },
+      {
+        "id": "C",
+        "text": "It amplifies an analogue signal without changing its form in any way"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Analogue-to-digital conversion: purpose of the ADC."
+      }
+    ],
+    "explanation": {
+      "correct": "An ADC samples an analogue input and expresses its value as a binary code that digital systems can process.",
+      "whyOthersAreWrong": {
+        "A": "That describes a DAC, the opposite conversion.",
+        "C": "Amplification changes only amplitude; it produces no digital output."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-046",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the function of a digital-to-analogue converter (DAC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts a binary input code into a proportional analogue output voltage or current"
+      },
+      {
+        "id": "B",
+        "text": "It stores binary data permanently so that it survives a power failure of the system"
+      },
+      {
+        "id": "C",
+        "text": "It compares two analogue voltages and indicates which of the two is the larger one"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Digital-to-analogue conversion: purpose of the DAC."
+      }
+    ],
+    "explanation": {
+      "correct": "A DAC produces an analogue output whose value is proportional to the digital code applied to its input.",
+      "whyOthersAreWrong": {
+        "B": "Permanent storage is a memory function, not conversion.",
+        "C": "That describes a comparator, which outputs only a logic state."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-047",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In data conversion, the resolution of a converter is best defined as",
+    "options": [
+      {
+        "id": "A",
+        "text": "the maximum input voltage that the converter can accept without sustaining permanent damage"
+      },
+      {
+        "id": "B",
+        "text": "the time the converter needs to change its output from zero to the full-scale output value"
+      },
+      {
+        "id": "C",
+        "text": "the smallest change in the input signal that produces a change of one least significant bit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Resolution of ADCs and DACs."
+      }
+    ],
+    "explanation": {
+      "correct": "Resolution is set by the step size: one LSB is the smallest increment the converter can represent.",
+      "whyOthersAreWrong": {
+        "A": "That is the input range or absolute maximum rating, not resolution.",
+        "B": "That is a conversion/settling time, a speed parameter, not resolution."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-048",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many discrete output levels can an 8-bit ADC represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "256 levels"
+      },
+      {
+        "id": "B",
+        "text": "128 levels"
+      },
+      {
+        "id": "C",
+        "text": "512 levels"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Number of steps as a function of word length: 2^n."
+      }
+    ],
+    "explanation": {
+      "correct": "An n-bit converter has 2^n levels; 2^8 = 256.",
+      "whyOthersAreWrong": {
+        "B": "128 is 2^7, one bit too few.",
+        "C": "512 is 2^9, one bit too many."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-049",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many discrete levels can a 12-bit converter represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 024 levels"
+      },
+      {
+        "id": "B",
+        "text": "4 096 levels"
+      },
+      {
+        "id": "C",
+        "text": "2 048 levels"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Number of steps as a function of word length: 2^n."
+      }
+    ],
+    "explanation": {
+      "correct": "2^12 = 4 096 discrete levels.",
+      "whyOthersAreWrong": {
+        "A": "1 024 is 2^10, the count for a 10-bit converter.",
+        "C": "2 048 is 2^11, the count for an 11-bit converter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-050",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An 8-bit ADC has a full-scale input range of 0 to 10 V. The value of one least significant bit (LSB) is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "78 mV"
+      },
+      {
+        "id": "B",
+        "text": "20 mV"
+      },
+      {
+        "id": "C",
+        "text": "39 mV"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "LSB size = full-scale range divided by 2^n."
+      }
+    ],
+    "explanation": {
+      "correct": "LSB = 10 V / 2^8 = 10 / 256 ≈ 0.039 V ≈ 39 mV.",
+      "whyOthersAreWrong": {
+        "A": "78 mV results from dividing by 128, i.e. using 7 bits.",
+        "B": "20 mV results from dividing by 500, an incorrect step count."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-051",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The quantisation error of an ideal ADC is at most",
+    "options": [
+      {
+        "id": "A",
+        "text": "±½ LSB"
+      },
+      {
+        "id": "B",
+        "text": "±1 LSB"
+      },
+      {
+        "id": "C",
+        "text": "±2 LSB"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Quantisation error and uncertainty."
+      }
+    ],
+    "explanation": {
+      "correct": "The true input can lie anywhere within one step, so the ideal quantisation uncertainty is half a step: ±½ LSB.",
+      "whyOthersAreWrong": {
+        "B": "±1 LSB is the total step width, twice the ideal error.",
+        "C": "±2 LSB would indicate a faulty or non-monotonic converter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-052",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "According to the sampling theorem, to reproduce a signal faithfully the sampling rate must be at least",
+    "options": [
+      {
+        "id": "A",
+        "text": "equal to the highest frequency present in the signal"
+      },
+      {
+        "id": "B",
+        "text": "twice the highest frequency component present in the signal"
+      },
+      {
+        "id": "C",
+        "text": "half the highest frequency present in the signal"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Sampling theorem (Nyquist criterion)."
+      }
+    ],
+    "explanation": {
+      "correct": "Sampling at at least twice the highest signal frequency (the Nyquist rate) preserves the signal information.",
+      "whyOthersAreWrong": {
+        "A": "Sampling at the signal frequency itself loses the waveform information.",
+        "C": "Sampling below the signal frequency guarantees aliasing distortion."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-053",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aliasing in a sampled system occurs when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the sampling rate is too low, so a high-frequency input signal appears as a false lower frequency"
+      },
+      {
+        "id": "B",
+        "text": "the input signal is sampled so often that the converter output register overflows with data"
+      },
+      {
+        "id": "C",
+        "text": "the reference voltage drifts with temperature and shifts every output code by the same amount"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Aliasing caused by under-sampling."
+      }
+    ],
+    "explanation": {
+      "correct": "Under-sampling folds high frequencies down, producing an output at a false, lower frequency: aliasing.",
+      "whyOthersAreWrong": {
+        "B": "Excess samples cause no overflow error; the failure mode is sampling too slowly.",
+        "C": "Reference drift causes gain error, a different fault from aliasing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-054",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of a sample-and-hold circuit ahead of an ADC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases the input voltage so that small signals fill the whole range of the ADC"
+      },
+      {
+        "id": "B",
+        "text": "It converts the sampled signal into a serial stream suitable for a digital data bus"
+      },
+      {
+        "id": "C",
+        "text": "It captures the input value and holds it constant while the conversion takes place"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Sample-and-hold operation in ADC systems."
+      }
+    ],
+    "explanation": {
+      "correct": "If the input changed during conversion, the output code would be meaningless; the sample-and-hold freezes it.",
+      "whyOthersAreWrong": {
+        "A": "Scaling the signal is the job of an input amplifier or attenuator.",
+        "B": "Serialisation is a bus-interface function, unrelated to sampling."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-055",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A successive-approximation ADC determines its output code by",
+    "options": [
+      {
+        "id": "A",
+        "text": "counting clock pulses with a counter until a ramp voltage generated internally equals the input voltage"
+      },
+      {
+        "id": "B",
+        "text": "successively testing each bit, from the most significant down, using an internal DAC and a comparator"
+      },
+      {
+        "id": "C",
+        "text": "comparing the input simultaneously against every possible threshold using a large bank of comparators"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Successive-approximation conversion principle."
+      }
+    ],
+    "explanation": {
+      "correct": "The SAR logic sets each bit in turn and keeps it if the internal DAC output stays below the input, converging in n clock cycles for n bits.",
+      "whyOthersAreWrong": {
+        "A": "That describes a ramp (single-slope) converter, which is much slower.",
+        "C": "That describes a flash converter, not successive approximation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-056",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which ADC type is the fastest, and what is its main drawback?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The flash converter; it needs 2^n − 1 comparators, so size and power grow rapidly with resolution"
+      },
+      {
+        "id": "B",
+        "text": "The flash converter; it needs an extremely accurate reference ladder made of wire-wound resistors"
+      },
+      {
+        "id": "C",
+        "text": "The dual-slope converter; it needs 2^n − 1 comparators, so size and power grow rapidly with bits"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Flash (parallel) ADC characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "A flash ADC compares the input against all thresholds at once, so it is the fastest, but an 8-bit unit already needs 255 comparators.",
+      "whyOthersAreWrong": {
+        "B": "Resistor accuracy is not the flash converter's defining drawback; comparator count is.",
+        "C": "The dual-slope converter is one of the slowest types and uses a single comparator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-057",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A dual-slope (integrating) ADC is characterised by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the highest conversion speed of all ADC types, at the cost of very poor overall accuracy"
+      },
+      {
+        "id": "B",
+        "text": "an output that depends directly on the exact values of its integrating resistor and capacitor"
+      },
+      {
+        "id": "C",
+        "text": "high accuracy and good rejection of mains-frequency noise, but a comparatively slow conversion rate"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Dual-slope (integrating) ADC characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "Integrating the input over a fixed period averages out noise, giving accuracy suited to digital multimeters, but conversion is slow.",
+      "whyOthersAreWrong": {
+        "A": "The dual-slope is slow and accurate — the opposite of this statement.",
+        "B": "The dual-slope result is ratiometric: R and C values cancel out, which is one of its advantages."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-058",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An R-2R ladder DAC is widely used because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it produces an output current that is completely independent of the reference voltage used"
+      },
+      {
+        "id": "B",
+        "text": "it requires resistors of only two different values, R and 2R, which are easy to match accurately"
+      },
+      {
+        "id": "C",
+        "text": "it contains no resistors at all, deriving its steps from switched capacitor charge packets"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "R-2R ladder DAC construction."
+      }
+    ],
+    "explanation": {
+      "correct": "Using only R and 2R values makes the ladder easy to manufacture accurately in integrated form.",
+      "whyOthersAreWrong": {
+        "A": "The output is directly proportional to the reference voltage; the reference sets the step size.",
+        "C": "A resistorless switched-capacitor DAC is a different technique."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-059",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 10-bit DAC has a full-scale output of 5 V. The step size (one LSB) is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "4.9 mV"
+      },
+      {
+        "id": "B",
+        "text": "9.8 mV"
+      },
+      {
+        "id": "C",
+        "text": "2.4 mV"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "LSB size = full-scale range divided by 2^n."
+      }
+    ],
+    "explanation": {
+      "correct": "Step = 5 V / 2^10 = 5 / 1 024 ≈ 0.0049 V ≈ 4.9 mV.",
+      "whyOthersAreWrong": {
+        "B": "9.8 mV results from using 2^9 = 512 steps, one bit too few.",
+        "C": "2.4 mV results from using 2^11 = 2 048 steps, one bit too many."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-060",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A synchro-to-digital converter is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "convert a digital autopilot command into the three analogue voltages that drive a synchro receiver unit"
+      },
+      {
+        "id": "B",
+        "text": "synchronise the clocks of two digital computers so that they exchange data at exactly the same instant"
+      },
+      {
+        "id": "C",
+        "text": "convert the analogue three-wire output of a synchro transmitter into a digital value of shaft angle"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Synchro-to-digital conversion at principle level."
+      }
+    ],
+    "explanation": {
+      "correct": "A synchro expresses shaft angle as analogue voltages; the converter turns these into a binary angle value for digital systems.",
+      "whyOthersAreWrong": {
+        "A": "That is digital-to-synchro conversion, the reverse direction.",
+        "B": "Despite the similar name, it has nothing to do with clock synchronisation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-061",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a shaft-position encoder using Gray code, the advantage of Gray code is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "each position is represented by twice as many bits, which doubles the resolution of the encoder"
+      },
+      {
+        "id": "B",
+        "text": "only one bit changes at a time between adjacent positions, avoiding false intermediate readings"
+      },
+      {
+        "id": "C",
+        "text": "the code is self-checking, because a parity bit is automatically added to every output position"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Gray code in position encoders."
+      }
+    ],
+    "explanation": {
+      "correct": "Because only one bit changes per step, a reading taken mid-transition can be wrong by at most one step, unlike natural binary where several bits change at once.",
+      "whyOthersAreWrong": {
+        "A": "Gray code uses the same number of bits as binary for the same positions.",
+        "C": "Gray code contains no parity bit; error detection needs a separate check."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-062",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the analogue input to an ADC exceeds its full-scale range, the output code will",
+    "options": [
+      {
+        "id": "A",
+        "text": "remain at the maximum code, so the output is clipped (saturated)"
+      },
+      {
+        "id": "B",
+        "text": "wrap around to zero and start counting up again from the minimum"
+      },
+      {
+        "id": "C",
+        "text": "become random, because the converter cannot process out-of-range signals"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Behaviour of an ADC with an over-range input."
+      }
+    ],
+    "explanation": {
+      "correct": "An over-range input simply holds the output at its maximum code: the signal is clipped at full scale.",
+      "whyOthersAreWrong": {
+        "B": "Wrap-around (overflow) is a counter/arithmetic behaviour, not that of an ADC output.",
+        "C": "The converter still operates normally; it just cannot represent values above full scale."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-063",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Increasing the number of bits of a converter, with the same full-scale range,",
+    "options": [
+      {
+        "id": "A",
+        "text": "makes the steps larger and the resolution coarser"
+      },
+      {
+        "id": "B",
+        "text": "has no effect on the step size or on the resolution"
+      },
+      {
+        "id": "C",
+        "text": "makes the individual steps smaller and the resolution finer"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Effect of word length on resolution."
+      }
+    ],
+    "explanation": {
+      "correct": "More bits divide the same range into more, smaller steps: 2^n grows, so each LSB is smaller.",
+      "whyOthersAreWrong": {
+        "A": "More bits give more steps, not fewer — the steps become smaller.",
+        "B": "Step size is full-scale range divided by 2^n, so it depends directly on bit count."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-064",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.3",
+        "title": "Data conversion"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A disadvantage of the weighted-resistor DAC is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "its output can only ever be a current, never a voltage, which prevents its use in display systems entirely"
+      },
+      {
+        "id": "B",
+        "text": "it needs a wide range of accurately matched resistor values, the largest being 2^(n−1) times the smallest"
+      },
+      {
+        "id": "C",
+        "text": "it requires the input code to change one bit at a time, so fast-changing digital signals cannot be converted"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.3 Data conversion",
+        "locator": "Appendix I, 5.3",
+        "note": "Weighted-resistor DAC limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Binary weighting demands resistor ratios up to 128:1 in an 8-bit DAC, which are hard to make accurately — the reason R-2R ladders are preferred.",
+      "whyOthersAreWrong": {
+        "A": "A weighted DAC's current output is easily converted to a voltage with an op-amp.",
+        "C": "The input code may change freely; no one-bit-at-a-time restriction exists."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,590 @@
+[
+  {
+    "id": "EASA-M5-177",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Multiplexing is the technique of",
+    "options": [
+      {
+        "id": "A",
+        "text": "transmitting several independent signals over a single shared channel"
+      },
+      {
+        "id": "B",
+        "text": "amplifying one weak signal to a level suitable for long-distance use purposes"
+      },
+      {
+        "id": "C",
+        "text": "converting an analogue signal into digital form before transmission"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Multiplexing lets many signals share one wire, fibre or radio channel by separating them in time or frequency, reducing the amount of transmission medium needed.",
+      "whyOthersAreWrong": {
+        "B": "Amplification increases signal strength; it does not share a channel between signals.",
+        "C": "Conversion is done by ADCs; multiplexing itself only shares the channel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-178",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In time-division multiplexing (TDM), the signals sharing the channel are separated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "allocating each signal its own separate frequency band in the channel"
+      },
+      {
+        "id": "B",
+        "text": "allocating each signal its own recurring time slot in the transmission"
+      },
+      {
+        "id": "C",
+        "text": "giving each signal its own separate pair of wires inside the cable"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "TDM samples each channel in turn and interleaves the samples in fixed slots; the receiver uses the slot timing to recover each signal.",
+      "whyOthersAreWrong": {
+        "A": "Separate frequency bands describe frequency-division multiplexing, not TDM.",
+        "C": "Separate wire pairs would defeat the purpose of sharing one channel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-179",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In frequency-division multiplexing (FDM), each signal is",
+    "options": [
+      {
+        "id": "A",
+        "text": "sent only during a short time slot repeated once every frame period"
+      },
+      {
+        "id": "B",
+        "text": "converted into a single-bit stream before being transmitted"
+      },
+      {
+        "id": "C",
+        "text": "carried on its own sub-carrier frequency band within the channel"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "FDM assigns each signal a distinct slice of the channel bandwidth, all transmitted simultaneously, with filters at the receiver separating them.",
+      "whyOthersAreWrong": {
+        "A": "Time slots are the TDM principle, not FDM.",
+        "B": "Bit-stream conversion is digitisation, not frequency division."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-180",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main advantage of multiplexing in aircraft installations is that it",
+    "options": [
+      {
+        "id": "A",
+        "text": "removes the need for any electrical power supplies in the receiving equipment"
+      },
+      {
+        "id": "B",
+        "text": "guarantees that signals can never be affected by electrical interference at all in flight"
+      },
+      {
+        "id": "C",
+        "text": "reduces the number of wires, and therefore the weight and complexity of the wiring"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Sharing one channel between many signals cuts cable runs through the airframe — a direct saving in weight, connectors and installation effort.",
+      "whyOthersAreWrong": {
+        "A": "Receiving and demultiplexing equipment still requires power.",
+        "B": "Multiplexing does not by itself make signals immune to interference."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-181",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the receiving end of a multiplexed link, the demultiplexer must",
+    "options": [
+      {
+        "id": "A",
+        "text": "separate the combined transmission back into its individual signals"
+      },
+      {
+        "id": "B",
+        "text": "combine all incoming signals into a single composite transmission"
+      },
+      {
+        "id": "C",
+        "text": "increase the transmitted power so the signals reach the next station"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Demultiplexing is the inverse operation: using time-slot timing (TDM) or filters (FDM) to recover each original signal from the shared channel.",
+      "whyOthersAreWrong": {
+        "B": "Combining signals is the multiplexer's job at the sending end.",
+        "C": "Raising power is an amplifier function, not demultiplexing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-182",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a TDM receiver to recover the individual channels correctly, it must",
+    "options": [
+      {
+        "id": "A",
+        "text": "know the colour code of every wire used inside the transmitter unit"
+      },
+      {
+        "id": "B",
+        "text": "be synchronised with the transmitter so it can identify each time slot"
+      },
+      {
+        "id": "C",
+        "text": "receive each channel at exactly the same voltage as it was generated"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Frame synchronisation tells the receiver where each frame starts; without it, samples would be assigned to the wrong channels.",
+      "whyOthersAreWrong": {
+        "A": "Wire colour codes are installation details and play no part in signal recovery.",
+        "C": "Exact voltage matching is not required; correct slot identification is what matters."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-183",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a TDM system carrying four equal-rate signals, each signal effectively receives",
+    "options": [
+      {
+        "id": "A",
+        "text": "the full channel capacity at all times"
+      },
+      {
+        "id": "B",
+        "text": "one quarter of the total channel capacity"
+      },
+      {
+        "id": "C",
+        "text": "one half of the total channel capacity"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "The frame is divided equally between the four channels, so each channel's samples occupy one slot in four — a quarter of the total rate.",
+      "whyOthersAreWrong": {
+        "A": "The full capacity is shared; only one channel occupies the line at any instant.",
+        "C": "One half would apply to two equal channels, not four."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-184",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Guard bands are used in frequency-division multiplexing to",
+    "options": [
+      {
+        "id": "A",
+        "text": "protect the transmitter against damage if the antenna becomes disconnected while the aircraft is in flight"
+      },
+      {
+        "id": "B",
+        "text": "store spare capacity that can be sold to other users of the radio spectrum"
+      },
+      {
+        "id": "C",
+        "text": "provide unused frequency space between channels to prevent interference between them"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Real filters cannot cut off infinitely sharply, so small unused bands between channels prevent adjacent-channel interference.",
+      "whyOthersAreWrong": {
+        "A": "Guard bands are a frequency-planning feature, not transmitter protection.",
+        "B": "Guard bands are technical separation space, not a commercial allocation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-185",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Statistical (intelligent) multiplexing improves on fixed-slot TDM by",
+    "options": [
+      {
+        "id": "A",
+        "text": "allocating channel capacity only to sources that actually have data to send"
+      },
+      {
+        "id": "B",
+        "text": "giving every source a permanently reserved slot whether it is active or not"
+      },
+      {
+        "id": "C",
+        "text": "removing the need to identify which source each block of data came from"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "By assigning slots on demand and identifying each block with its source address, statistical multiplexing avoids wasting capacity on idle channels.",
+      "whyOthersAreWrong": {
+        "B": "Permanent reservation is exactly the fixed-slot scheme it improves upon.",
+        "C": "Source identification becomes more important, since slots are no longer fixed by position alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-186",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A guard time interval between time slots in a TDM system is provided so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "timing inaccuracies do not cause the end of one slot to overlap the next"
+      },
+      {
+        "id": "B",
+        "text": "the transmitter can cool down between successive bursts of transmission"
+      },
+      {
+        "id": "C",
+        "text": "operators can listen to each channel in turn before it is transmitted"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Small gaps between slots absorb clock differences and switching transients, ensuring one channel's signal never spills into the next slot.",
+      "whyOthersAreWrong": {
+        "B": "Guard times are a timing feature, not a cooling provision.",
+        "C": "Listening checks are not part of the multiplexing process."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-187",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Multiplexing several low-rate signals onto one high-rate digital bus means that the bus data rate must be",
+    "options": [
+      {
+        "id": "A",
+        "text": "equal to the rate of the slowest signal connected to the bus"
+      },
+      {
+        "id": "B",
+        "text": "lower than the rate of any single signal connected to the bus in the system"
+      },
+      {
+        "id": "C",
+        "text": "at least equal to the sum of the rates of all the signals carried"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "The shared channel must carry every signal's data: its capacity must cover the aggregate of all multiplexed rates (plus framing overhead).",
+      "whyOthersAreWrong": {
+        "A": "A bus running at the slowest rate could not carry the combined traffic.",
+        "B": "A lower rate than a single input would lose that input's data."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-188",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.9",
+        "title": "Multiplexing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is a practical application of multiplexing on aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Several engines being controlled through one single throttle lever quadrant cable run for all of them"
+      },
+      {
+        "id": "B",
+        "text": "Many sensors and units exchanging data over a shared digital data bus instead of separate point-to-point wiring"
+      },
+      {
+        "id": "C",
+        "text": "Multiple passengers sharing one oxygen mask during a cabin decompression emergency drill on the ground during training"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.9 Multiplexing",
+        "locator": "Appendix I, 5.9",
+        "note": "Syllabus point 5.9 (Multiplexing) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexing principle, time- and frequency-division multiplexing and their advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Digital data buses are applied multiplexing: many line replaceable units share one bus, each transmitting in its assigned turn or format.",
+      "whyOthersAreWrong": {
+        "A": "Throttle control is a mechanical/electrical control function, not signal multiplexing.",
+        "C": "Sharing safety equipment is unrelated to the multiplexing of signals."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

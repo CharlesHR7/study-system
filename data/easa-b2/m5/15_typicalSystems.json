@@ -1,0 +1,418 @@
+[
+  {
+    "id": "EASA-M5-253",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The electronic flight instrument system (EFIS) provides the flight crew with",
+    "options": [
+      {
+        "id": "A",
+        "text": "control of the aircraft's hydraulic power supply system"
+      },
+      {
+        "id": "B",
+        "text": "automatic fuelling of the aircraft before each departure"
+      },
+      {
+        "id": "C",
+        "text": "electronic displays of flight and navigation information"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "EFIS replaces conventional flight instruments with electronic display units presenting attitude, navigation and related data.",
+      "whyOthersAreWrong": {
+        "A": "Hydraulic power is a separate aircraft system, not an EFIS function.",
+        "B": "Fuelling is a ground servicing operation, not performed by EFIS."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-254",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The electronic centralised aircraft monitor (ECAM) presents",
+    "options": [
+      {
+        "id": "A",
+        "text": "engine and system indications together with warning and memo messages for the crew"
+      },
+      {
+        "id": "B",
+        "text": "only the entertainment programme available to passengers in the cabin on that flight"
+      },
+      {
+        "id": "C",
+        "text": "the maintenance history of the aircraft since it first entered service with the operator"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "ECAM centralises engine/system monitoring and, in a failure, shows the affected system page with the procedures to apply.",
+      "whyOthersAreWrong": {
+        "B": "Cabin entertainment is not an ECAM function.",
+        "C": "ECAM shows current system status, not the aircraft's life history."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-255",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The engine indicating and crew alerting system (EICAS) performs a similar role to ECAM, namely",
+    "options": [
+      {
+        "id": "A",
+        "text": "recording the voices of the flight crew throughout the flight for later analysis on the ground"
+      },
+      {
+        "id": "B",
+        "text": "displaying engine parameters and alerting the crew to system faults and abnormal conditions"
+      },
+      {
+        "id": "C",
+        "text": "controlling the thrust of the engines directly in response to the position of the thrust levers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "EICAS is the other manufacturer's philosophy for centralised engine indication and crew alerting on its display units.",
+      "whyOthersAreWrong": {
+        "A": "Voice recording is the function of the cockpit voice recorder.",
+        "C": "Engine control is performed by the FADEC/engine controls, not by the alerting display system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-256",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a fly-by-wire flight control system, the pilot's control inputs are",
+    "options": [
+      {
+        "id": "A",
+        "text": "transmitted to the control surfaces by steel cables and pulleys exactly as in a conventional aircraft of the same type"
+      },
+      {
+        "id": "B",
+        "text": "converted into electrical signals that command the flight control actuators through flight control computers"
+      },
+      {
+        "id": "C",
+        "text": "recorded for later analysis but not used to move the control surfaces during the actual flight itself"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "Fly-by-wire replaces the mechanical path with electrical signalling and computers, which can also provide envelope protection and stability augmentation.",
+      "whyOthersAreWrong": {
+        "A": "Cables and pulleys are the conventional system that fly-by-wire replaces.",
+        "C": "The signals command the surfaces in real time; recording is a separate function."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-257",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The flight management system (FMS) assists the crew principally by",
+    "options": [
+      {
+        "id": "A",
+        "text": "providing the electrical power for the navigation receivers fitted to the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "displaying weather radar pictures on the radar screen in the flight deck"
+      },
+      {
+        "id": "C",
+        "text": "computing the flight plan route, navigation and performance data for the flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "The FMS holds the navigation database, builds the route, and computes predictions and guidance data used by the crew and the autopilot.",
+      "whyOthersAreWrong": {
+        "A": "FMS is a computing system; it does not supply electrical power.",
+        "B": "Weather radar is its own system, though its picture may be shown on the ND."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-258",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The global positioning system (GPS) determines the aircraft's position from",
+    "options": [
+      {
+        "id": "A",
+        "text": "timing signals received from a constellation of orbiting satellites"
+      },
+      {
+        "id": "B",
+        "text": "signals transmitted by ground stations along the aircraft's route"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft's own radar transmissions reflected from the ground"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "The receiver measures the travel time of signals from several satellites and computes its position in three dimensions (plus time).",
+      "whyOthersAreWrong": {
+        "B": "Ground-station navigation describes systems such as VOR/DME, not GPS.",
+        "C": "Radar altimetry measures height, not GPS position."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-259",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "ACARS is a data link system used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "exchange messages and operational data between the aircraft and the airline's ground organisation"
+      },
+      {
+        "id": "B",
+        "text": "provide voice communication between the aircraft and air traffic control on VHF frequencies"
+      },
+      {
+        "id": "C",
+        "text": "warn the crew of other aircraft in the vicinity that are on a collision course with them"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "ACARS carries digital messages — flight plans, weather, maintenance and OOOI reports — over VHF, HF or satellite links.",
+      "whyOthersAreWrong": {
+        "B": "Voice ATC communication is by radio telephony, not ACARS data link.",
+        "C": "Collision warning is the role of TCAS."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-260",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.15",
+        "title": "Typical electronic/digital aircraft systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An inertial reference system (IRS) provides position and attitude data by",
+    "options": [
+      {
+        "id": "A",
+        "text": "receiving continuous position fixes from satellites and correcting its internal gyroscopes whenever a fix is available during the flight"
+      },
+      {
+        "id": "B",
+        "text": "measuring accelerations and rotations with its internal sensors and computing the aircraft's movement from a known starting position"
+      },
+      {
+        "id": "C",
+        "text": "tracking ground radio beacons and calculating the position from the bearings of at least three stations simultaneously"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.15 Typical electronic/digital aircraft systems",
+        "locator": "Appendix I, 5.15",
+        "note": "Syllabus point 5.15 (Typical electronic/digital aircraft systems) of Module 5, Digital Techniques / Electronic Instrument Systems: function and interfaces of typical systems at awareness level."
+      }
+    ],
+    "explanation": {
+      "correct": "Accelerometers and laser gyros sense every movement; the system integrates them from the initialised position, needing no external signals.",
+      "whyOthersAreWrong": {
+        "A": "Satellite updating is a GPS function; a pure IRS is self-contained (hybrid systems may blend the two).",
+        "C": "Beacon-bearing fixing describes radio navigation, not inertial reference."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:1",
+      "B3:1",
+      "B2:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

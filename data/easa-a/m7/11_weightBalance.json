@@ -1,0 +1,914 @@
+[
+  {
+    "id": "EASA-M7-229",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An item weighing 40 kg is installed at an arm of 2.50 m aft of the datum. The moment of the item about the datum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 kg.m"
+      },
+      {
+        "id": "B",
+        "text": "16 kg.m"
+      },
+      {
+        "id": "C",
+        "text": "42.5 kg.m"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Moment = weight x arm = 40 x 2.50 = 100 kg.m.",
+      "whyOthersAreWrong": {
+        "B": "That divides weight by arm; moment is weight multiplied by arm.",
+        "C": "That adds weight and arm; moment is the product, not the sum."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-230",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft weighs 1 200 kg and the sum of all moments about the datum is 3 000 kg.m. The centre of gravity is at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.40 m aft of the datum"
+      },
+      {
+        "id": "B",
+        "text": "2.50 m aft of the datum"
+      },
+      {
+        "id": "C",
+        "text": "2.50 cm aft of the datum"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "CG = total moment / total weight = 3 000 / 1 200 = 2.50 m aft of the datum.",
+      "whyOthersAreWrong": {
+        "A": "That inverts the division; CG = total moment / total weight = 3 000 / 1 200.",
+        "C": "The value 2.50 is correct but the unit is metres, not centimetres."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-231",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft weighs 2 000 kg with its CG at 2.60 m. Equipment of 100 kg is added at an arm of 1.00 m. The new CG is at approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.60 m aft of the datum"
+      },
+      {
+        "id": "B",
+        "text": "2.65 m aft of the datum"
+      },
+      {
+        "id": "C",
+        "text": "2.52 m aft of the datum"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Old moment = 2 000 x 2.60 = 5 200 kg.m. Added moment = 100 x 1.00 = 100 kg.m. New CG = 5 300 / 2 100 = 2.52 m.",
+      "whyOthersAreWrong": {
+        "A": "The CG cannot stay unchanged: weight added ahead of it moves it forward.",
+        "B": "Weight added forward of the CG moves the CG forward, not aft."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-232",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft weighs 1 500 kg with its CG at 3.00 m. A unit of 50 kg is removed from an arm of 5.00 m. The new CG is at approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3.00 m aft of the datum"
+      },
+      {
+        "id": "B",
+        "text": "2.93 m aft of the datum"
+      },
+      {
+        "id": "C",
+        "text": "3.07 m aft of the datum"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Old moment = 1 500 x 3.00 = 4 500 kg.m. Removed moment = 50 x 5.00 = 250 kg.m. New CG = 4 250 / 1 450 = 2.93 m.",
+      "whyOthersAreWrong": {
+        "A": "Removing weight changes both total weight and total moment, so the CG moves.",
+        "C": "Removing weight aft of the CG moves the CG forward, not aft."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-233",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In weight and balance work, the datum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The position of the centre of gravity of the empty aircraft"
+      },
+      {
+        "id": "B",
+        "text": "A reference point that is moved to suit each loading condition"
+      },
+      {
+        "id": "C",
+        "text": "An imaginary vertical reference plane from which all arms are measured"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "All horizontal distances (arms) are measured from the fixed datum plane selected by the manufacturer.",
+      "whyOthersAreWrong": {
+        "A": "The empty CG is a result of the calculation; the datum is the fixed reference it is measured from.",
+        "B": "The datum is fixed by the manufacturer and never moves with loading."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-234",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With the usual sign convention, an item installed forward of the datum has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A negative arm, and therefore produces a negative moment"
+      },
+      {
+        "id": "B",
+        "text": "A positive arm, the same as an item aft of the datum"
+      },
+      {
+        "id": "C",
+        "text": "An arm of zero, because it is outside the fuselage datum range"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Arms are signed: positive aft of the datum, negative forward of it, and the moment takes the same sign.",
+      "whyOthersAreWrong": {
+        "B": "Arms forward of the datum are negative by convention; only aft arms are positive.",
+        "C": "Forward items have real, negative arms that must be included in the calculation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-235",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft weighs 2 000 kg with its CG at 2.80 m. How much ballast, fitted at an arm of 0.75 m, is needed to move the CG to 2.75 m?",
+    "options": [
+      {
+        "id": "A",
+        "text": "25 kg"
+      },
+      {
+        "id": "B",
+        "text": "100 kg"
+      },
+      {
+        "id": "C",
+        "text": "50 kg"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Let the ballast be w. (2 000 x 2.80 + 0.75w) / (2 000 + w) = 2.75, so 5 600 + 0.75w = 5 500 + 2.75w, giving 100 = 2w and w = 50 kg.",
+      "whyOthersAreWrong": {
+        "A": "25 kg gives a moment change too small: check (5 600 + 0.75w) = 2.75(2 000 + w), which solves to w = 50 kg.",
+        "B": "100 kg overshoots the target: it would move the CG well forward of 2.75 m."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-236",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In flight, fuel is used from a tank whose arm is aft of the aircraft CG. As the fuel is consumed, the CG will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Move forward, towards the nose of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Move aft, towards the tail of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Remain exactly where it was before the flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Burning off weight located aft of the CG progressively unloads the tail side, so the CG travels forward.",
+      "whyOthersAreWrong": {
+        "B": "Removing weight aft of the CG moves the CG away from the tail, i.e. forward.",
+        "C": "Any change of weight distribution in flight moves the CG."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-237",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft is weighed: nose gear 280 kg at an arm of 0.50 m, and each main gear 560 kg at an arm of 2.50 m. The CG is at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.50 m aft of the datum"
+      },
+      {
+        "id": "B",
+        "text": "2.10 m aft of the datum"
+      },
+      {
+        "id": "C",
+        "text": "2.50 m aft of the datum"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Total weight = 280 + 560 + 560 = 1 400 kg. Total moment = (280 x 0.50) + (1 120 x 2.50) = 140 + 2 800 = 2 940 kg.m. CG = 2 940 / 1 400 = 2.10 m.",
+      "whyOthersAreWrong": {
+        "A": "That is close to a simple average of the arms, which ignores the different gear loads.",
+        "C": "That is the main-gear arm; the nose-gear moment also contributes to the result."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-238",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The leading edge of the mean aerodynamic chord (LEMAC) is at 1.60 m and the chord length is 1.25 m. A CG at 2.10 m is expressed as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "40 % MAC"
+      },
+      {
+        "id": "B",
+        "text": "25 % MAC"
+      },
+      {
+        "id": "C",
+        "text": "50 % MAC"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "%MAC = (CG - LEMAC) / chord length x 100 = (2.10 - 1.60) / 1.25 x 100 = 0.50 / 1.25 x 100 = 40 %.",
+      "whyOthersAreWrong": {
+        "B": "25 % of 1.25 m is 0.31 m aft of LEMAC, i.e. 1.91 m, not 2.10 m.",
+        "C": "50 % MAC would put the CG at 1.60 + 0.625 = 2.23 m, not 2.10 m."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-239",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a 1 600 kg aircraft, 80 kg of cargo is moved from an arm of 4.00 m to an arm of 2.00 m. The CG moves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.10 m aft"
+      },
+      {
+        "id": "B",
+        "text": "0.20 m forward"
+      },
+      {
+        "id": "C",
+        "text": "0.10 m forward"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "CG shift = (weight moved x distance moved) / total weight = (80 x 2.00) / 1 600 = 0.10 m, in the direction of the move: forward.",
+      "whyOthersAreWrong": {
+        "A": "The load moved forward, so the CG must move forward, not aft.",
+        "B": "That uses the full distance from the datum; the shift depends on the 2.00 m the load actually moved."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-240",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(a)",
+        "title": "Aircraft weight and balance — Centre-of-gravity calculation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A load calculation shows the CG is aft of the aft limit, although the weight is within limits. An acceptable corrective action is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Release the aircraft, because only the weight limit is mandatory"
+      },
+      {
+        "id": "B",
+        "text": "Move load forward, or add approved ballast forward of the CG, and recalculate"
+      },
+      {
+        "id": "C",
+        "text": "Record the condition in the log and review it at the next check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(a) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(a)",
+        "note": "Syllabus point covers datum, arm, moment and centre-of-gravity calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "CG position is a hard limit: the load must be redistributed or ballast added in accordance with approved data, and the calculation repeated.",
+      "whyOthersAreWrong": {
+        "A": "Both weight and CG limits are mandatory; an out-of-limit CG is not acceptable.",
+        "C": "An out-of-limits CG must be corrected before flight, not merely recorded."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-241",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft is required to be reweighed when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It returns from every flight with a noticeably different fuel load on board the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "A major repair or modification has changed its weight or CG, or its weight records are no longer reliable"
+      },
+      {
+        "id": "C",
+        "text": "It is painted in a new colour scheme for the operator"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Weighing establishes the basic weight and CG; it is repeated after major changes or when the recorded values can no longer be trusted.",
+      "whyOthersAreWrong": {
+        "A": "Fuel state is handled by load calculation, not by reweighing the aircraft.",
+        "C": "Routine repainting alone is accounted for in the records; it is not of itself a reweighing trigger."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-242",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before an aircraft is weighed, it should be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Placed in a closed hangar, cleaned, and configured exactly as the weighing procedure specifies"
+      },
+      {
+        "id": "B",
+        "text": "Positioned out on the open ramp in the fresh air, provided the wind at the time is not too strong"
+      },
+      {
+        "id": "C",
+        "text": "Fully fuelled in all cases, whatever the procedure states"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Accurate weighing needs a wind-free environment, a clean aircraft and the exact configuration (equipment and fluid levels) the procedure defines.",
+      "whyOthersAreWrong": {
+        "B": "Wind loads on the airframe falsify scale readings; weighing is done sheltered from wind.",
+        "C": "Fluid levels are set by the weighing procedure, which usually specifies unusable fuel only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-243",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Scales or load cells used for aircraft weighing must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Checked only if the readings look obviously wrong during the weighing"
+      },
+      {
+        "id": "B",
+        "text": "Zeroed with the aircraft already resting on them"
+      },
+      {
+        "id": "C",
+        "text": "Calibrated and within their calibration validity, levelled, and zeroed before use"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Weighing results are only as good as the equipment: calibration status, levelling and a correct zero (including tare) are all verified.",
+      "whyOthersAreWrong": {
+        "A": "Weighing equipment is used within its calibration validity whether or not readings look wrong.",
+        "B": "Zeroing is done before the aircraft is positioned; zeroing under load hides the true weight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-244",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The aircraft is levelled during weighing in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Make the aircraft easier for the ground crew to push backwards onto the weighing scales"
+      },
+      {
+        "id": "B",
+        "text": "Allow the fuel to drain completely to the tank sumps"
+      },
+      {
+        "id": "C",
+        "text": "Ensure the arms are measured correctly and the scale readings give the true CG position"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "CG position is calculated from horizontal arms; if the aircraft is not in its level (rigging) attitude, the geometry, and therefore the result, is wrong.",
+      "whyOthersAreWrong": {
+        "A": "Levelling is a measurement requirement, not a handling convenience.",
+        "B": "Levelling for weighing is about geometry of the measurement, not fuel draining."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-245",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Chocks, jack adapters or other equipment resting on the scales during weighing are treated as tare, which means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their weight is added to the total aircraft weight recorded in the weighing report"
+      },
+      {
+        "id": "B",
+        "text": "Their weight is deducted from the scale readings to obtain the aircraft weight"
+      },
+      {
+        "id": "C",
+        "text": "Their weight may be ignored if it is considered small"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Anything on the scales that is not part of the aircraft is tare and is subtracted from the indicated weight.",
+      "whyOthersAreWrong": {
+        "A": "Tare is deducted, never added; adding it would overstate the aircraft weight.",
+        "C": "All tare is accounted for; unrecorded tare corrupts the basic weight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M7-246",
+    "examCode": "EASA-M7",
+    "topicPath": [
+      {
+        "code": "7.16(b)",
+        "title": "Aircraft weight and balance — Aircraft weighing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On completion of an aircraft weighing, the results must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recorded in the weight and balance records, with the equipment list and loading data updated as necessary"
+      },
+      {
+        "id": "B",
+        "text": "Passed on verbally to the flight crew operating the next flight, with no written record kept"
+      },
+      {
+        "id": "C",
+        "text": "Recorded only if the weight changed by more than 100 kg"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 7: Maintenance Practices",
+        "topic": "7.16(b) Aircraft weight and balance",
+        "locator": "Appendix I, 7.16(b)",
+        "note": "Syllabus point covers aircraft weighing methods, equipment and precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "The weighing report updates the basic weight, CG and equipment list on which every subsequent load sheet depends.",
+      "whyOthersAreWrong": {
+        "B": "Weighing results are permanent records forming the basis of all future load calculations.",
+        "C": "Every weighing is recorded and the records amended, whatever the size of the change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

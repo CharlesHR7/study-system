@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M5-021",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the decimal value of the binary number 1011?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "11"
+      },
+      {
+        "id": "C",
+        "text": "13"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Working from the most significant bit, the place values are 8, 4, 2 and 1. Bits set are 8, 2 and 1: 8 + 2 + 1 = 11.",
+      "whyOthersAreWrong": {
+        "A": "9 would be binary 1001 (8 + 1); the third bit (value 2) has been missed.",
+        "C": "13 would be binary 1101 (8 + 4 + 1); here the bit values have been read in the wrong order."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-022",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the binary equivalent of the decimal number 25?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11001"
+      },
+      {
+        "id": "B",
+        "text": "10101"
+      },
+      {
+        "id": "C",
+        "text": "10011"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "25 = 16 + 8 + 1, so bits of value 16, 8 and 1 are set: 11001. Check: 16 + 8 + 0 + 0 + 1 = 25.",
+      "whyOthersAreWrong": {
+        "B": "10101 = 16 + 4 + 1 = 21, not 25.",
+        "C": "10011 = 16 + 2 + 1 = 19, not 25."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-023",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many different values can be represented by one byte (8 bits)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64"
+      },
+      {
+        "id": "B",
+        "text": "128"
+      },
+      {
+        "id": "C",
+        "text": "256"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "The number of combinations is 2^8 = 256, giving the values 0 to 255.",
+      "whyOthersAreWrong": {
+        "A": "64 = 2^6, the number of combinations of 6 bits.",
+        "B": "128 = 2^7, the number of combinations of 7 bits."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-024",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the decimal value of the binary number 110010?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50"
+      },
+      {
+        "id": "B",
+        "text": "48"
+      },
+      {
+        "id": "C",
+        "text": "52"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Place values are 32, 16, 8, 4, 2, 1. Bits set are 32, 16 and 2: 32 + 16 + 2 = 50.",
+      "whyOthersAreWrong": {
+        "B": "48 = 32 + 16 only; the bit of value 2 has been omitted.",
+        "C": "52 would require the bit of value 4 instead of the bit of value 2 (binary 110100)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-025",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Binary numbers are grouped in threes to convert to octal. What is the octal equivalent of binary 101110?",
+    "options": [
+      {
+        "id": "A",
+        "text": "46"
+      },
+      {
+        "id": "B",
+        "text": "56"
+      },
+      {
+        "id": "C",
+        "text": "66"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Group in threes from the right: 101 | 110. 101 = 5 and 110 = 6, so the octal number is 56. Check: 5 × 8 + 6 = 46 decimal, and 101110 = 32 + 8 + 4 + 2 = 46.",
+      "whyOthersAreWrong": {
+        "A": "46 is the decimal value of the binary number, not its octal equivalent.",
+        "C": "66 octal would be binary 110110; the first group 101 is 5, not 6."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-026",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the octal equivalent of the decimal number 63?",
+    "options": [
+      {
+        "id": "A",
+        "text": "77"
+      },
+      {
+        "id": "B",
+        "text": "67"
+      },
+      {
+        "id": "C",
+        "text": "57"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "63 ÷ 8 = 7 remainder 7; 7 ÷ 8 = 0 remainder 7. Reading the remainders upwards gives 77. Check: 7 × 8 + 7 = 63.",
+      "whyOthersAreWrong": {
+        "B": "67 octal = 6 × 8 + 7 = 55 decimal, not 63.",
+        "C": "57 octal = 5 × 8 + 7 = 47 decimal, not 63."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-027",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the decimal value of the octal number 17?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "17"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Octal place values are 8 and 1: 1 × 8 + 7 × 1 = 8 + 7 = 15.",
+      "whyOthersAreWrong": {
+        "A": "13 would be octal 15 (1 × 8 + 5).",
+        "B": "17 is the octal representation itself; in decimal the digit 1 stands for one group of eight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-028",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the hexadecimal equivalent of the binary number 1010 1111?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AF"
+      },
+      {
+        "id": "B",
+        "text": "9F"
+      },
+      {
+        "id": "C",
+        "text": "AE"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Group the bits in fours: 1010 = A (10) and 1111 = F (15), giving AF. Check: A × 16 + F = 160 + 15 = 175, and 10101111 = 128 + 32 + 8 + 4 + 2 + 1 = 175.",
+      "whyOthersAreWrong": {
+        "B": "9F would be binary 1001 1111; the first group 1010 is A, not 9.",
+        "C": "AE would be binary 1010 1110; the last bit of the second group is 1, giving F, not E."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-029",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the decimal value of the hexadecimal number 3C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "48"
+      },
+      {
+        "id": "B",
+        "text": "60"
+      },
+      {
+        "id": "C",
+        "text": "36"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Hexadecimal place values are 16 and 1, and C = 12: 3 × 16 + 12 × 1 = 48 + 12 = 60.",
+      "whyOthersAreWrong": {
+        "A": "48 is only the value of the first digit (3 × 16); the C (12) must still be added.",
+        "C": "36 treats the number as if it were decimal digits multiplied wrongly; C has the value 12."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-030",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the hexadecimal equivalent of the decimal number 255?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FF"
+      },
+      {
+        "id": "B",
+        "text": "EE"
+      },
+      {
+        "id": "C",
+        "text": "F0"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "255 ÷ 16 = 15 remainder 15. 15 is F in both places, giving FF. Check: 15 × 16 + 15 = 240 + 15 = 255 — the largest value of one byte.",
+      "whyOthersAreWrong": {
+        "B": "EE = 14 × 16 + 14 = 238, not 255.",
+        "C": "F0 = 15 × 16 + 0 = 240, not 255."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-031",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the value of the hexadecimal digit F in decimal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "14"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Hexadecimal digits run 0–9 then A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.",
+      "whyOthersAreWrong": {
+        "A": "14 is the value of the digit E, not F.",
+        "B": "16 is the base of the hexadecimal system; no single digit has the value 16."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-032",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is hexadecimal notation widely used in digital systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because computers always store and process their data in groups of exactly sixteen bits at a time"
+      },
+      {
+        "id": "B",
+        "text": "Because one hexadecimal digit represents exactly four binary bits, giving a compact shorthand for binary"
+      },
+      {
+        "id": "C",
+        "text": "Because hexadecimal numbers can be added together in columns without ever producing a carry"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Since 16 = 2^4, each hexadecimal digit corresponds exactly to a group of four bits, so long binary numbers can be written and read compactly without changing their value.",
+      "whyOthersAreWrong": {
+        "A": "Data is commonly handled in 8-bit bytes (two hex digits); the shorthand works because one digit equals four bits, not because of 16-bit groups.",
+        "C": "Hexadecimal addition produces carries just like any other positional system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-033",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In binary-coded decimal (BCD), how is the decimal number 47 represented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0010 1111"
+      },
+      {
+        "id": "B",
+        "text": "0101 0111"
+      },
+      {
+        "id": "C",
+        "text": "0100 0111"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "In BCD each decimal digit is coded separately in four bits: 4 = 0100 and 7 = 0111, giving 0100 0111.",
+      "whyOthersAreWrong": {
+        "A": "0010 1111 is the pure binary value of 47 (32 + 8 + 4 + 2 + 1), not BCD.",
+        "B": "0101 0111 would be the BCD code for 57, since the first group 0101 = 5, not 4."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-034",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the decimal number represented by the BCD code 1001 0110?",
+    "options": [
+      {
+        "id": "A",
+        "text": "96"
+      },
+      {
+        "id": "B",
+        "text": "150"
+      },
+      {
+        "id": "C",
+        "text": "86"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Read each group of four bits as one decimal digit: 1001 = 9 and 0110 = 6, giving 96.",
+      "whyOthersAreWrong": {
+        "B": "150 is the value of 10010110 read as pure binary (128 + 16 + 4 + 2); BCD groups must be decoded digit by digit.",
+        "C": "86 would be BCD 1000 0110; the first group is 1001 = 9, not 8."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-035",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does BCD differ from pure binary representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BCD uses only the symbols 0 and 1, whereas pure binary may use other symbols as well"
+      },
+      {
+        "id": "B",
+        "text": "BCD cannot represent numbers greater than 9"
+      },
+      {
+        "id": "C",
+        "text": "BCD codes each decimal digit separately in four bits, while pure binary converts the whole number"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "BCD keeps the decimal structure: every decimal digit gets its own 4-bit code (0000–1001). Pure binary converts the complete value, which is more compact but harder to read as decimal.",
+      "whyOthersAreWrong": {
+        "A": "Both systems use only the symbols 0 and 1; the difference is how the value is grouped and coded.",
+        "B": "BCD represents numbers of any size by adding one 4-bit group per decimal digit."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-036",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the two's complement representation of −5 in an 8-bit system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1000 0101"
+      },
+      {
+        "id": "B",
+        "text": "1111 1011"
+      },
+      {
+        "id": "C",
+        "text": "1111 1010"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Start with +5 = 0000 0101. Invert all bits: 1111 1010. Add 1: 1111 1011. Check: 1111 1011 as an unsigned number is 251, and 256 − 251 = 5, so it represents −5.",
+      "whyOthersAreWrong": {
+        "A": "1000 0101 is sign-and-magnitude form (sign bit set, magnitude 5), not two's complement.",
+        "C": "1111 1010 is the one's complement of 5 — the bits are inverted but the final +1 step has been missed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-037",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of two's complement representation in digital systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To represent negative numbers so that subtraction can be done by addition"
+      },
+      {
+        "id": "B",
+        "text": "To increase the operating speed of the system clock and circuits"
+      },
+      {
+        "id": "C",
+        "text": "To convert binary numbers into hexadecimal automatically"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Two's complement lets the same adder circuits handle positive and negative numbers: subtracting is done by adding the two's complement of the number, so no separate subtractor is needed.",
+      "whyOthersAreWrong": {
+        "B": "Number representation has no effect on clock speed.",
+        "C": "Hexadecimal is only a written shorthand for binary; two's complement is about signed arithmetic."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-038",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the most negative number that can be represented by an 8-bit two's complement word?",
+    "options": [
+      {
+        "id": "A",
+        "text": "−127"
+      },
+      {
+        "id": "B",
+        "text": "−255"
+      },
+      {
+        "id": "C",
+        "text": "−128"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "In 8-bit two's complement the range is −128 to +127. The pattern 1000 0000 represents −128.",
+      "whyOthersAreWrong": {
+        "A": "−127 is the most negative value in sign-and-magnitude or one's complement 8-bit form, not in two's complement.",
+        "B": "−255 would need the full unsigned range of a byte to be negative, which two's complement does not do."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-039",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the result of adding the binary numbers 101 and 011?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1000"
+      },
+      {
+        "id": "B",
+        "text": "0110"
+      },
+      {
+        "id": "C",
+        "text": "0111"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "101 = 5 and 011 = 3; 5 + 3 = 8 = 1000 in binary. Bit by bit: 1 + 1 = 0 carry 1; 0 + 1 + carry 1 = 0 carry 1; 1 + 0 + carry 1 = 0 carry 1, giving 1000.",
+      "whyOthersAreWrong": {
+        "B": "110 = 6; the carries from the lower bits have been lost.",
+        "C": "111 = 7; this is the result of simply setting every bit, ignoring the carries."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-040",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the binary number 10110, what is the value (weight) of the most significant bit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "32"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "The number has five bits, so the most significant (left-hand) bit has the place value 2^4 = 16. The full value is 16 + 4 + 2 = 22.",
+      "whyOthersAreWrong": {
+        "A": "32 = 2^5 would be the weight of the most significant bit of a six-bit number.",
+        "C": "10 is a decimal place value; binary place values are powers of two."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-041",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A group of four bits is known as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a byte, which is a group of eight bits"
+      },
+      {
+        "id": "B",
+        "text": "a machine word of sixteen bits or more"
+      },
+      {
+        "id": "C",
+        "text": "a nibble"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Four bits form a nibble, which is exactly one hexadecimal digit; two nibbles make one 8-bit byte.",
+      "whyOthersAreWrong": {
+        "A": "A byte is eight bits, i.e. two nibbles.",
+        "B": "A word is a larger group of bits (commonly 16 or 32) handled as one unit by a processor."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-042",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many bits are needed to represent all the values from 0 to 1023?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 bits in total"
+      },
+      {
+        "id": "B",
+        "text": "9 bits total"
+      },
+      {
+        "id": "C",
+        "text": "11 bits total"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "The range contains 1024 values, and 2^10 = 1024, so 10 bits are needed (values 0 to 1023).",
+      "whyOthersAreWrong": {
+        "B": "9 bits give only 2^9 = 512 values (0 to 511), which is not enough.",
+        "C": "11 bits give 2048 values — more than required; 10 bits are sufficient."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-043",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a binary word, the abbreviation LSB stands for the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "largest stored byte"
+      },
+      {
+        "id": "B",
+        "text": "least significant bit"
+      },
+      {
+        "id": "C",
+        "text": "last shifted bit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "The LSB is the least significant bit — the right-hand bit, which carries the smallest place value (2^0 = 1).",
+      "whyOthersAreWrong": {
+        "A": "The term refers to a bit, not a byte, and 'largest stored byte' is not a standard term.",
+        "C": "The abbreviation is defined by the bit's significance (weight), not by any shifting operation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-044",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.2",
+        "title": "Numbering systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is 2^6 expressed as a decimal number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "36"
+      },
+      {
+        "id": "B",
+        "text": "128"
+      },
+      {
+        "id": "C",
+        "text": "64"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.2 Numbering systems",
+        "locator": "Appendix I, 5.2",
+        "note": "Syllabus point 5.2 covers binary, octal and hexadecimal numbering systems, conversions and BCD."
+      }
+    ],
+    "explanation": {
+      "correct": "Powers of two run 2^1 = 2, 2^2 = 4, 2^3 = 8, 2^4 = 16, 2^5 = 32, 2^6 = 64.",
+      "whyOthersAreWrong": {
+        "A": "36 is 6^2 — the base and the power have been swapped.",
+        "B": "128 is 2^7, one power too far."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

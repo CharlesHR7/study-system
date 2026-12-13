@@ -1,0 +1,786 @@
+[
+  {
+    "id": "EASA-M5-147",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a microprocessor, the arithmetic logic unit (ALU) is responsible for",
+    "options": [
+      {
+        "id": "A",
+        "text": "storing the address of the next instruction to be fetched"
+      },
+      {
+        "id": "B",
+        "text": "performing arithmetic and logical operations on data"
+      },
+      {
+        "id": "C",
+        "text": "generating the clock pulses that time all operations"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The ALU carries out arithmetic operations (add, subtract) and logical operations (AND, OR, comparisons) on data supplied from the registers.",
+      "whyOthersAreWrong": {
+        "A": "Holding the next instruction address is the job of the program counter, not the ALU.",
+        "C": "Clock pulses come from the system clock/oscillator circuit; the ALU only operates on data when clocked."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-148",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The program counter of a microprocessor holds",
+    "options": [
+      {
+        "id": "A",
+        "text": "the address in memory of the next instruction to be executed"
+      },
+      {
+        "id": "B",
+        "text": "the instruction that is currently being decoded and executed"
+      },
+      {
+        "id": "C",
+        "text": "the result produced by the most recent arithmetic operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The program counter is automatically incremented as each instruction is fetched, so it always points to the address of the next instruction.",
+      "whyOthersAreWrong": {
+        "B": "The current instruction is held in the instruction register while it is decoded.",
+        "C": "Arithmetic results are held in the accumulator or a general-purpose register."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-149",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The accumulator is a register that",
+    "options": [
+      {
+        "id": "A",
+        "text": "stores data permanently whenever the power supply is switched off, even for long periods"
+      },
+      {
+        "id": "B",
+        "text": "counts the number of clock cycles used by the running program"
+      },
+      {
+        "id": "C",
+        "text": "holds one operand for the ALU and receives the result of its operations"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "In a typical architecture one ALU input comes from the accumulator, and the ALU result is written back into it — hence its central role in arithmetic processing.",
+      "whyOthersAreWrong": {
+        "A": "Registers are volatile working storage; permanent storage is a memory function (ROM/flash), not a register function.",
+        "B": "Counting cycles is not the accumulator's role; it holds data, not timing information."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-150",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The system clock of a microprocessor-based system",
+    "options": [
+      {
+        "id": "A",
+        "text": "supplies the direct current power needed by the processor chip itself"
+      },
+      {
+        "id": "B",
+        "text": "converts analogue input signals into digital form for the processor"
+      },
+      {
+        "id": "C",
+        "text": "synchronises the operations of the processor and its connected devices"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The clock is a regular train of pulses; each operation step is timed from its edges, keeping CPU, buses and peripherals working in step.",
+      "whyOthersAreWrong": {
+        "A": "Power comes from the regulated DC supply, not from the clock signal.",
+        "B": "Analogue-to-digital conversion is done by an ADC, not by the clock."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-151",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An interrupt is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a permanent hardware fault that stops the processor until it is repaired"
+      },
+      {
+        "id": "B",
+        "text": "a signal that makes the processor suspend its program and service a device"
+      },
+      {
+        "id": "C",
+        "text": "a routine check in which the processor repeatedly reads a device status bit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "When an interrupt is accepted, the processor finishes the current instruction, saves its state and jumps to an interrupt service routine for the requesting device.",
+      "whyOthersAreWrong": {
+        "A": "An interrupt is a normal, planned event in program execution, not a fault.",
+        "C": "Repeatedly reading a status bit describes polling, the alternative to interrupt-driven operation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-152",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of an interrupt vector is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide the starting address of the interrupt service routine"
+      },
+      {
+        "id": "B",
+        "text": "increase the voltage level of the interrupt request signal"
+      },
+      {
+        "id": "C",
+        "text": "store the data that the interrupting device wants to send"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Each interrupt source has an associated vector — the address at which its service routine begins — so the processor can jump directly to the correct handler.",
+      "whyOthersAreWrong": {
+        "B": "Signal level conditioning is done by interface circuitry, not by a vector.",
+        "C": "Data from the device is transferred through its data register/port, not stored in the vector."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-153",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When a subroutine is called, the return address is normally stored",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the stack, a reserved area of read/write memory"
+      },
+      {
+        "id": "B",
+        "text": "in the read-only memory area holding the program"
+      },
+      {
+        "id": "C",
+        "text": "in the instruction register until the call returns"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The return address (and often register contents) is pushed onto the stack on a call or interrupt, and popped back when the routine finishes — allowing nesting.",
+      "whyOthersAreWrong": {
+        "B": "ROM cannot be written to during program execution, so it cannot hold return addresses.",
+        "C": "The instruction register holds the instruction being executed; it is overwritten continuously."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-154",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the fetch phase of the instruction cycle, the processor",
+    "options": [
+      {
+        "id": "A",
+        "text": "carries out the arithmetic operation specified by the instruction's operand field during the fetch phase"
+      },
+      {
+        "id": "B",
+        "text": "writes the result of the instruction back into the main memory locations"
+      },
+      {
+        "id": "C",
+        "text": "copies the instruction at the address in the program counter into the instruction register"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Fetch is the first phase: the contents of the memory location addressed by the program counter are transferred to the instruction register for decoding.",
+      "whyOthersAreWrong": {
+        "A": "Carrying out the operation is the execute phase, which follows decode.",
+        "B": "Writing results back may occur during execute, not during fetch."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-155",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The control bus of a microprocessor system carries signals that",
+    "options": [
+      {
+        "id": "A",
+        "text": "transfer the binary data words between the processor and its memory"
+      },
+      {
+        "id": "B",
+        "text": "coordinate reading from and writing to memory and input/output devices"
+      },
+      {
+        "id": "C",
+        "text": "select which memory location or device is being accessed at any time"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Control lines such as read, write and timing strobes tell memory and I/O devices what the processor intends and when data is valid.",
+      "whyOthersAreWrong": {
+        "A": "Data words travel on the data bus.",
+        "C": "Selecting a location is the function of the address bus."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-156",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Unlike the address bus, the data bus of a microprocessor is",
+    "options": [
+      {
+        "id": "A",
+        "text": "unidirectional, because data always flows out of the processor only"
+      },
+      {
+        "id": "B",
+        "text": "bidirectional, because data must flow both into and out of the processor"
+      },
+      {
+        "id": "C",
+        "text": "used only during the first instruction executed after power is applied"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The processor both reads data from and writes data to memory and peripherals, so the data bus must carry signals in both directions (at different times).",
+      "whyOthersAreWrong": {
+        "A": "Data regularly flows into the processor, e.g. when reading memory — the bus is not one-way.",
+        "C": "The data bus is used on virtually every memory or I/O access, not only at start-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-157",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A non-maskable interrupt (NMI) differs from a maskable interrupt in that it",
+    "options": [
+      {
+        "id": "A",
+        "text": "cannot be disabled by software instructions in the program"
+      },
+      {
+        "id": "B",
+        "text": "is generated only by the keyboard and display peripherals"
+      },
+      {
+        "id": "C",
+        "text": "requires no service routine to be written for it to work"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "The NMI input bypasses the interrupt-enable flag, so it is reserved for critical events such as power failure warnings that must never be ignored.",
+      "whyOthersAreWrong": {
+        "B": "Any device can in principle be wired to an interrupt input; the NMI is defined by its non-disableable nature, not by its source.",
+        "C": "Every interrupt, maskable or not, needs a service routine to handle the event."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-158",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Two devices request interrupts at the same instant. The order in which they are serviced is decided by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the alphabetical order of the names of the requesting devices"
+      },
+      {
+        "id": "B",
+        "text": "whichever device happens to consume the most electrical power"
+      },
+      {
+        "id": "C",
+        "text": "a priority system, in hardware or in the interrupt controller"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Interrupt priority logic ensures the most urgent source (highest priority) is serviced first; lower-priority requests wait until it completes.",
+      "whyOthersAreWrong": {
+        "A": "Device names play no part in hardware arbitration.",
+        "B": "Power consumption is irrelevant to interrupt arbitration."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-159",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Increasing the clock frequency of a microprocessor (within its ratings)",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases the amount of memory the processor can address"
+      },
+      {
+        "id": "B",
+        "text": "decreases the number of instructions the program requires"
+      },
+      {
+        "id": "C",
+        "text": "increases the rate at which instructions can be executed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Each instruction takes a fixed number of clock cycles, so more cycles per second means more instructions completed per second.",
+      "whyOthersAreWrong": {
+        "A": "Addressable memory depends on the width of the address bus, not on clock speed.",
+        "B": "The program's instruction count is set by the software, not by the clock."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-160",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 16-bit data bus, compared with an 8-bit data bus, can",
+    "options": [
+      {
+        "id": "A",
+        "text": "address twice as many memory locations in the system"
+      },
+      {
+        "id": "B",
+        "text": "transfer two bytes of data in a single bus operation"
+      },
+      {
+        "id": "C",
+        "text": "run correctly without any clock signal being supplied"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Bus width is the number of bits transferred in parallel per operation: 16 bits = 2 bytes per transfer, improving data throughput.",
+      "whyOthersAreWrong": {
+        "A": "Addressing capacity is set by the number of address lines, not by data bus width.",
+        "C": "A wider bus does not remove the need for clock synchronisation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-161",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cache memory is used in microprocessor systems to",
+    "options": [
+      {
+        "id": "A",
+        "text": "hold frequently used data and instructions close to the processor for fast access"
+      },
+      {
+        "id": "B",
+        "text": "provide the permanent non-volatile storage for the system's operating program files"
+      },
+      {
+        "id": "C",
+        "text": "convert the processor's parallel data into serial form for transmission"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "Cache is a small, very fast memory between CPU and main memory; keeping recently used items there avoids slower main-memory accesses.",
+      "whyOthersAreWrong": {
+        "B": "Permanent program storage is provided by ROM/flash memory, not by volatile cache.",
+        "C": "Parallel-to-serial conversion is done by a UART or similar interface device."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-162",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.7",
+        "title": "Microprocessors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Polling, as an alternative to interrupts, has the disadvantage that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the processor can never detect that a device requires service at any time during operation"
+      },
+      {
+        "id": "B",
+        "text": "the processor wastes time repeatedly checking devices that may have no data ready"
+      },
+      {
+        "id": "C",
+        "text": "each device must be fitted with its own dedicated backup processor chip"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.7 Microprocessors",
+        "locator": "Appendix I, 5.7",
+        "note": "Syllabus point 5.7 (Microprocessors) of Module 5, Digital Techniques / Electronic Instrument Systems: architecture, registers, ALU, clock and interrupts."
+      }
+    ],
+    "explanation": {
+      "correct": "In polling the CPU cycles through status checks in software; devices with nothing to report still consume processor time, unlike interrupt-driven operation.",
+      "whyOthersAreWrong": {
+        "A": "Polling does detect service requests — just inefficiently, at the next check.",
+        "C": "No extra processor is needed; polling is purely a software technique."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

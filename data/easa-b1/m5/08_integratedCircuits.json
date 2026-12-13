@@ -1,0 +1,688 @@
+[
+  {
+    "id": "EASA-M5-163",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A microcontroller differs from a microprocessor in that the microcontroller",
+    "options": [
+      {
+        "id": "A",
+        "text": "must always be connected to an external hard disk drive to operate at all times"
+      },
+      {
+        "id": "B",
+        "text": "can only perform arithmetic operations and nothing else at all"
+      },
+      {
+        "id": "C",
+        "text": "contains the CPU, memory and input/output interfaces on a single chip"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "A microcontroller is a self-contained computer on one chip — CPU, ROM, RAM and I/O ports integrated — suited to dedicated control tasks.",
+      "whyOthersAreWrong": {
+        "A": "Microcontrollers run from internal memory and need no disk drive.",
+        "B": "Microcontrollers perform full control, timing and I/O functions, not arithmetic alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-164",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of an interface integrated circuit between a CPU and a peripheral is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the physical size of the peripheral so that it fits the equipment rack"
+      },
+      {
+        "id": "B",
+        "text": "adapt signal levels, timing and data format so the two devices can work together"
+      },
+      {
+        "id": "C",
+        "text": "replace the peripheral completely whenever the peripheral develops any fault"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Interface ICs bridge differences between the processor bus and the peripheral: level shifting, buffering, format conversion and handshaking.",
+      "whyOthersAreWrong": {
+        "A": "An IC cannot change the physical size of equipment.",
+        "C": "An interface IC supports communication; it does not substitute for the peripheral."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-165",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An 8-to-1 multiplexer integrated circuit selects its input using",
+    "options": [
+      {
+        "id": "A",
+        "text": "three select (address) lines, giving eight possible combinations"
+      },
+      {
+        "id": "B",
+        "text": "eight select lines, one dedicated to each of the input channels"
+      },
+      {
+        "id": "C",
+        "text": "a single analogue control voltage varied between zero and five volts"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Select lines are binary coded: 2³ = 8 combinations, so three select lines choose one of eight inputs.",
+      "whyOthersAreWrong": {
+        "B": "One line per input would be wasteful; the inputs are selected by a binary code.",
+        "C": "Digital multiplexer ICs use logic-level select codes, not a variable analogue voltage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-166",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A demultiplexer integrated circuit performs the reverse function of a multiplexer by",
+    "options": [
+      {
+        "id": "A",
+        "text": "routing a single input to one of several outputs selected by a binary code"
+      },
+      {
+        "id": "B",
+        "text": "combining several analogue signals into one higher-frequency carrier wave"
+      },
+      {
+        "id": "C",
+        "text": "storing incoming data permanently until the power supply is switched off"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "A demultiplexer (data distributor) directs its one data input to the output chosen by its select lines — the mirror image of multiplexing.",
+      "whyOthersAreWrong": {
+        "B": "Combining signals onto a carrier is modulation, not demultiplexing.",
+        "C": "A demultiplexer routes data; it is not a storage device."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-167",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 12-bit analogue-to-digital converter integrated circuit divides its input range into",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 discrete levels"
+      },
+      {
+        "id": "B",
+        "text": "1024 discrete levels"
+      },
+      {
+        "id": "C",
+        "text": "4096 discrete levels"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "The number of quantisation levels is 2 raised to the number of bits: 2¹² = 4096 levels.",
+      "whyOthersAreWrong": {
+        "A": "12 is the number of bits, not the number of levels — the levels grow as a power of two.",
+        "B": "1024 levels corresponds to a 10-bit converter (2¹⁰), not 12-bit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-168",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A digital-to-analogue converter integrated circuit produces an output that",
+    "options": [
+      {
+        "id": "A",
+        "text": "remains fixed at the supply voltage regardless of the input code applied to the circuit"
+      },
+      {
+        "id": "B",
+        "text": "is proportional in voltage or current to the binary code applied at its input"
+      },
+      {
+        "id": "C",
+        "text": "is a serial pulse train whose frequency alone represents the input value"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "The DAC output steps in proportion to the input code: code zero gives (ideally) zero output and full-scale code gives the reference-determined maximum.",
+      "whyOthersAreWrong": {
+        "A": "A fixed output would carry no information about the input code.",
+        "C": "The standard DAC output is a stepped analogue level, not a pulse train."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-169",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A UART integrated circuit is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "convert analogue audio signals into digital samples at a fixed sampling frequency"
+      },
+      {
+        "id": "B",
+        "text": "convert parallel data to serial form for transmission, and serial data back to parallel"
+      },
+      {
+        "id": "C",
+        "text": "regulate the supply voltage delivered to the other integrated circuits on the board assembly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "The universal asynchronous receiver/transmitter handles parallel↔serial conversion and adds the start/stop framing needed for asynchronous serial links.",
+      "whyOthersAreWrong": {
+        "A": "Analogue-to-digital sampling is the job of an ADC.",
+        "C": "Voltage regulation is performed by regulator devices, not by a communications IC."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-170",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Tri-state outputs on bus-connected integrated circuits allow devices to share a bus because a device can",
+    "options": [
+      {
+        "id": "A",
+        "text": "place its output in a high-impedance state, effectively disconnecting it from the bus"
+      },
+      {
+        "id": "B",
+        "text": "drive the bus with three different voltage levels at the same time as other devices"
+      },
+      {
+        "id": "C",
+        "text": "transmit on the bus continuously without any need for selection or enabling signals"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "The third (high-impedance) state electrically isolates the output, so only the enabled device drives the bus and the others stay silent.",
+      "whyOthersAreWrong": {
+        "B": "Two active outputs driving a bus simultaneously would contend and corrupt data.",
+        "C": "Tri-state devices still need an output-enable signal to know when they may drive the bus."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-171",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a microcontroller, the program being executed is normally stored in",
+    "options": [
+      {
+        "id": "A",
+        "text": "the accumulator register of the central processor"
+      },
+      {
+        "id": "B",
+        "text": "the display driver circuitry of the instrument"
+      },
+      {
+        "id": "C",
+        "text": "on-chip read-only memory (ROM or flash memory)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Microcontrollers hold their fixed application program in integrated non-volatile memory so it is present at every power-up.",
+      "whyOthersAreWrong": {
+        "A": "A register holds a single data word, not a program.",
+        "B": "Display drivers handle indication, not program storage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-172",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A watchdog timer in a microcontroller system protects against software failure by",
+    "options": [
+      {
+        "id": "A",
+        "text": "keeping the program running indefinitely even when the power supply has been removed from it"
+      },
+      {
+        "id": "B",
+        "text": "preventing all interrupts from reaching the processor while a program is executing"
+      },
+      {
+        "id": "C",
+        "text": "resetting the device if the program does not periodically confirm it is running correctly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Correctly running software resets ('kicks') the watchdog before it times out; if the program hangs, the watchdog expires and forces a system reset.",
+      "whyOthersAreWrong": {
+        "A": "No timer can operate without power; the watchdog guards against program hangs, not power loss.",
+        "B": "The watchdog does not block interrupts; it monitors program progress."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-173",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An encoder integrated circuit converts",
+    "options": [
+      {
+        "id": "A",
+        "text": "a binary input code into an analogue voltage proportional to it"
+      },
+      {
+        "id": "B",
+        "text": "one active input line into a binary code identifying that input"
+      },
+      {
+        "id": "C",
+        "text": "serial data arriving on one wire into parallel data on eight wires"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "An encoder produces the binary number of the activated input — for example a keypad encoder turning a key press into its code.",
+      "whyOthersAreWrong": {
+        "A": "Binary-to-analogue conversion is the function of a DAC.",
+        "C": "Serial-to-parallel conversion is performed by a shift register or UART, not an encoder."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-174",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Schmitt trigger input on a digital integrated circuit is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "reject noise and slow-changing signals by switching with hysteresis"
+      },
+      {
+        "id": "B",
+        "text": "multiply the input frequency by a fixed factor set by the device itself"
+      },
+      {
+        "id": "C",
+        "text": "store the input logic level indefinitely after power is removed"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Hysteresis means the switch-on and switch-off thresholds differ, so a noisy or slowly rising input produces one clean output transition.",
+      "whyOthersAreWrong": {
+        "B": "Frequency multiplication is a phase-locked loop function, not a Schmitt trigger function.",
+        "C": "A Schmitt trigger is a conditioning circuit; it has no non-volatile storage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-175",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A differential line driver integrated circuit, such as one used for a balanced serial bus, improves noise immunity because",
+    "options": [
+      {
+        "id": "A",
+        "text": "interference induced equally on both wires is rejected at the receiver"
+      },
+      {
+        "id": "B",
+        "text": "it raises the data rate by sending two unrelated signals simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "it removes the need for any terminating resistors anywhere on the bus"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "The receiver responds only to the difference between the two wires; noise picked up equally on both (common-mode) cancels out.",
+      "whyOthersAreWrong": {
+        "B": "The two wires carry one signal and its complement, not two unrelated signals.",
+        "C": "Differential buses still require correct termination to prevent reflections."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-176",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.8",
+        "title": "Integrated circuits"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The on-chip analogue-to-digital converter found in many microcontrollers allows the device to",
+    "options": [
+      {
+        "id": "A",
+        "text": "generate radio-frequency signals for transmission to other aircraft systems"
+      },
+      {
+        "id": "B",
+        "text": "increase the capacity of its program memory whenever a conversion is made"
+      },
+      {
+        "id": "C",
+        "text": "measure analogue sensor voltages directly, without a separate converter chip"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.8 Integrated circuits",
+        "locator": "Appendix I, 5.8",
+        "note": "Syllabus point 5.8 (Integrated circuits) of Module 5, Digital Techniques / Electronic Instrument Systems: multiplexed and interface ICs, data converters in IC form and microcontrollers."
+      }
+    ],
+    "explanation": {
+      "correct": "Integrating the ADC lets the microcontroller digitise quantities such as temperature or pressure sensor outputs as part of its control task.",
+      "whyOthersAreWrong": {
+        "A": "An ADC measures signals; it does not generate RF transmissions.",
+        "B": "Conversions use memory but do not expand it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

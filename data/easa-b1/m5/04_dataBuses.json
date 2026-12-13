@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "EASA-M5-065",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ARINC 429 data word consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "32 bits, transmitted serially over a twisted, shielded pair of wires"
+      },
+      {
+        "id": "B",
+        "text": "16 bits, transmitted in parallel over a set of eight separate data lines"
+      },
+      {
+        "id": "C",
+        "text": "64 bits, transmitted serially over a coaxial cable with optical isolation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 word format: 32-bit serial word."
+      }
+    ],
+    "explanation": {
+      "correct": "The ARINC 429 word is 32 bits long and is sent serially, one bit at a time, on a shielded twisted pair.",
+      "whyOthersAreWrong": {
+        "B": "ARINC 429 is a serial standard; parallel transmission describes other interfaces.",
+        "C": "The word is 32 bits, not 64, and the medium is a twisted pair, not coaxial cable."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-066",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an ARINC 429 word, the label field",
+    "options": [
+      {
+        "id": "A",
+        "text": "occupies 2 bits and identifies the source equipment that sent the word"
+      },
+      {
+        "id": "B",
+        "text": "occupies 8 bits and identifies the type of data contained in the word"
+      },
+      {
+        "id": "C",
+        "text": "occupies 4 bits and identifies the destination equipment for the word"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 label field."
+      }
+    ],
+    "explanation": {
+      "correct": "The label is an 8-bit field that tells receiving equipment what the data in the word represents (for example, altitude or airspeed).",
+      "whyOthersAreWrong": {
+        "A": "The 2-bit field is the SDI, which identifies the source — not the label.",
+        "C": "ARINC 429 words carry no destination field; all receivers on the bus see every word."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-067",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an ARINC 429 word, the final bit (bit 32) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a parity bit, and the word uses even parity"
+      },
+      {
+        "id": "B",
+        "text": "an extra data bit, giving the word 25 data bits"
+      },
+      {
+        "id": "C",
+        "text": "a parity bit, and the word uses odd parity"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 parity: bit 32, odd parity."
+      }
+    ],
+    "explanation": {
+      "correct": "Bit 32 is the parity bit, set or cleared so that the total number of 1 bits in the word is odd.",
+      "whyOthersAreWrong": {
+        "A": "ARINC 429 uses odd parity, not even parity.",
+        "B": "Bit 32 carries no data; it is reserved for parity checking."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-068",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The two standard transmission speeds of an ARINC 429 bus are",
+    "options": [
+      {
+        "id": "A",
+        "text": "low speed at 12.5 kbit/s and high speed at 100 kbit/s"
+      },
+      {
+        "id": "B",
+        "text": "low speed at 10 kbit/s and high speed at 1 Mbit/s"
+      },
+      {
+        "id": "C",
+        "text": "low speed at 100 kbit/s and high speed at 2 Mbit/s"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 bit rates: 12.5 and 100 kbit/s."
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC 429 defines a low-speed bus at 12.5 kbit/s and a high-speed bus at 100 kbit/s.",
+      "whyOthersAreWrong": {
+        "B": "1 Mbit/s is the MIL-STD-1553 rate, not an ARINC 429 rate.",
+        "C": "2 Mbit/s is associated with ARINC 629, not ARINC 429."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-069",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ARINC 429 bus is described as unidirectional (simplex) because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the data on the bus can only ever represent values that increase in one single direction"
+      },
+      {
+        "id": "B",
+        "text": "one transmitter sends data on the bus and the receivers cannot transmit on that same bus"
+      },
+      {
+        "id": "C",
+        "text": "the twisted pair may only be installed running in one direction inside the aircraft structure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 simplex operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Each ARINC 429 bus has a single transmitter; receivers only listen. Two-way traffic needs a second, separate bus.",
+      "whyOthersAreWrong": {
+        "A": "Simplex refers to the direction of data flow, not to the values carried.",
+        "C": "Installation routing is unrelated to the simplex characteristic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-070",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a single ARINC 429 bus, the number of receivers that may be connected to the one transmitter is",
+    "options": [
+      {
+        "id": "A",
+        "text": "up to 31 receivers"
+      },
+      {
+        "id": "B",
+        "text": "up to 120 receivers"
+      },
+      {
+        "id": "C",
+        "text": "up to 20 receivers"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 receiver loading limit."
+      }
+    ],
+    "explanation": {
+      "correct": "The ARINC 429 specification permits a maximum of 20 receivers on one transmitter's bus.",
+      "whyOthersAreWrong": {
+        "A": "31 is the maximum number of remote terminals on a MIL-STD-1553 bus.",
+        "B": "120 is the terminal count associated with ARINC 629."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-071",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The electrical signalling used on an ARINC 429 bus is",
+    "options": [
+      {
+        "id": "A",
+        "text": "bipolar return-to-zero, with nominal HI and LO levels of about +10 V and −10 V and a NULL state near 0 V"
+      },
+      {
+        "id": "B",
+        "text": "single-ended transistor-transistor logic levels, with a nominal high level of +5 V and a low level of 0 V exactly"
+      },
+      {
+        "id": "C",
+        "text": "differential current signalling in which the direction of the loop current alone defines the logic state of the bit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 electrical characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC 429 uses bipolar return-to-zero signalling: each bit returns to the 0 V NULL state, with HI ≈ +10 V and LO ≈ −10 V.",
+      "whyOthersAreWrong": {
+        "B": "TTL levels belong to logic circuits inside equipment, not to the ARINC 429 bus.",
+        "C": "Current-mode coupling is an ARINC 629 feature, not ARINC 429."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-072",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an ARINC 429 word, the SDI (source/destination identifier) field is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "indicate the sign, serviceability and status of the data contained in the main data field of the word"
+      },
+      {
+        "id": "B",
+        "text": "identify which of several identical sources sent the data, or which identical unit should use it"
+      },
+      {
+        "id": "C",
+        "text": "divide the data field into groups of four bits so that binary-coded decimal values can be represented"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 SDI field (bits 9 and 10)."
+      }
+    ],
+    "explanation": {
+      "correct": "The two SDI bits distinguish between multiple identical transmitters (e.g. IRS 1, 2 or 3) or address identical receiving units.",
+      "whyOthersAreWrong": {
+        "A": "Sign and status are carried by the SSM field, not the SDI.",
+        "C": "BCD grouping is a property of how the data field is interpreted, not of the SDI."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-073",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an ARINC 429 word, the SSM (sign/status matrix) field indicates",
+    "options": [
+      {
+        "id": "A",
+        "text": "the sequence number of the word, so that a receiver can detect when one complete word has been missed in the stream"
+      },
+      {
+        "id": "B",
+        "text": "the synchronisation pattern that separates one 32-bit word from the next word transmitted on the same data bus line"
+      },
+      {
+        "id": "C",
+        "text": "the sign of the data and the status of the transmitting equipment, such as failure warning or no computed data"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 SSM field."
+      }
+    ],
+    "explanation": {
+      "correct": "The SSM reports the sign of the value and the health/status of the source, including conditions such as failure warning and no computed data (NCD).",
+      "whyOthersAreWrong": {
+        "A": "ARINC 429 words carry no sequence number; words are separated by a gap in the transmission.",
+        "B": "Word separation is by a time gap of at least 4 bit periods, not by an SSM pattern."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-074",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about the ARINC 429 label is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The label is transmitted first, before the data field of the word"
+      },
+      {
+        "id": "B",
+        "text": "The label is transmitted last, after the parity bit of the word"
+      },
+      {
+        "id": "C",
+        "text": "The label is transmitted twice, once at each end of the word"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 429 transmission order: label first."
+      }
+    ],
+    "explanation": {
+      "correct": "The label is the first field sent, so receivers can identify the word's content as the rest of the word arrives.",
+      "whyOthersAreWrong": {
+        "B": "The parity bit is the last bit transmitted, not the label.",
+        "C": "The label appears only once in each 32-bit word."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-075",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "MIL-STD-1553 uses a command/response protocol. This means that",
+    "options": [
+      {
+        "id": "A",
+        "text": "any remote terminal may transmit whenever it has data ready, provided the bus is momentarily free of traffic"
+      },
+      {
+        "id": "B",
+        "text": "the bus controller initiates every transfer and a remote terminal transmits only when commanded to do so"
+      },
+      {
+        "id": "C",
+        "text": "each remote terminal transmits its data in a fixed time slot of a repeating cycle, without any controller commands"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 command/response operation."
+      }
+    ],
+    "explanation": {
+      "correct": "On a 1553 bus all traffic is controlled by the bus controller; a remote terminal speaks only in response to a command, which makes bus behaviour deterministic.",
+      "whyOthersAreWrong": {
+        "A": "Free access by any terminal describes a contention bus such as CAN or Ethernet, not 1553.",
+        "C": "Fixed-slot transmission without a controller describes time-division schemes, not command/response."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-076",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The data rate of a MIL-STD-1553 bus is",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 kbit/s"
+      },
+      {
+        "id": "B",
+        "text": "2 Mbit/s"
+      },
+      {
+        "id": "C",
+        "text": "1 Mbit/s"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 bit rate."
+      }
+    ],
+    "explanation": {
+      "correct": "MIL-STD-1553 operates at 1 Mbit/s using Manchester II biphase encoding.",
+      "whyOthersAreWrong": {
+        "A": "100 kbit/s is the high-speed ARINC 429 rate.",
+        "B": "2 Mbit/s is the ARINC 629 rate."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-077",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a MIL-STD-1553 bus, the function of a remote terminal (RT) is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "interface a subsystem to the bus and transfer data to or from it under the bus controller's commands"
+      },
+      {
+        "id": "B",
+        "text": "control all traffic on the bus by issuing the commands that schedule every transfer between terminals"
+      },
+      {
+        "id": "C",
+        "text": "record all bus traffic for later analysis without taking any part in the transfers that it observes"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 remote terminal function."
+      }
+    ],
+    "explanation": {
+      "correct": "Each subsystem connects through an RT, which responds to the bus controller's commands to send or receive data.",
+      "whyOthersAreWrong": {
+        "B": "Traffic control is the bus controller's function, not the RT's.",
+        "C": "Silent recording is the bus monitor's function, not the RT's."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-078",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A MIL-STD-1553 word contains",
+    "options": [
+      {
+        "id": "A",
+        "text": "32 information bits, of which the first 8 bits form a label identifying the type of data"
+      },
+      {
+        "id": "B",
+        "text": "16 information bits, preceded by a synchronisation pattern and followed by one parity bit"
+      },
+      {
+        "id": "C",
+        "text": "8 information bits, followed by a 2-bit identifier field and a single parity check character"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 word format: 20 bit times."
+      }
+    ],
+    "explanation": {
+      "correct": "Each 1553 word has 16 information bits, a 3-bit-time sync pattern at the start and one parity bit at the end.",
+      "whyOthersAreWrong": {
+        "A": "A 32-bit word with an 8-bit label is the ARINC 429 format.",
+        "C": "No 1553 word is built from 8-bit fields of that kind."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-079",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The line code (encoding) used by MIL-STD-1553 is",
+    "options": [
+      {
+        "id": "A",
+        "text": "bipolar return-to-zero, in which the signal returns to zero volts for the second half of every bit period"
+      },
+      {
+        "id": "B",
+        "text": "non-return-to-zero, in which the signal simply stays at one of two levels for the whole of each bit period"
+      },
+      {
+        "id": "C",
+        "text": "Manchester II biphase, in which each bit is represented by a transition in the middle of the bit period"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 Manchester II encoding."
+      }
+    ],
+    "explanation": {
+      "correct": "Manchester II encoding guarantees a mid-bit transition, which carries the clock information and gives the signal no DC component.",
+      "whyOthersAreWrong": {
+        "A": "Return-to-zero is the ARINC 429 line code, not 1553.",
+        "B": "Plain NRZ has no guaranteed transitions and cannot be self-clocking like Manchester."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-080",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After receiving a valid command, a MIL-STD-1553 remote terminal replies with",
+    "options": [
+      {
+        "id": "A",
+        "text": "a status word, which reports the RT's condition and confirms how the command was handled"
+      },
+      {
+        "id": "B",
+        "text": "an exact copy of the command word, which the controller compares with what it originally sent"
+      },
+      {
+        "id": "C",
+        "text": "a complete repeat of the last data message, which allows the controller to check for corruption"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 status word response."
+      }
+    ],
+    "explanation": {
+      "correct": "The RT answers with a status word containing its address and condition bits (e.g. message error, busy, subsystem flag).",
+      "whyOthersAreWrong": {
+        "B": "The RT does not echo the command word back to the controller.",
+        "C": "Data is only repeated if the controller commands a new transfer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-081",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "MIL-STD-1553 installations on aircraft normally provide",
+    "options": [
+      {
+        "id": "A",
+        "text": "a single bus only, because the standard forbids connecting a terminal to two buses"
+      },
+      {
+        "id": "B",
+        "text": "dual redundant buses, so that a failure of one bus leaves the second bus available"
+      },
+      {
+        "id": "C",
+        "text": "one bus per remote terminal, so that no two terminals ever share the same bus cable"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 redundancy."
+      }
+    ],
+    "explanation": {
+      "correct": "Aircraft 1553 systems are normally dual redundant: each RT connects to both buses and the controller can switch buses after a failure.",
+      "whyOthersAreWrong": {
+        "A": "The standard supports redundant buses; most terminals are dual-redundant.",
+        "C": "All RTs share the bus; separate buses per terminal would defeat the purpose of a data bus."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-082",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The maximum number of remote terminals that can be addressed on a MIL-STD-1553 bus is",
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "31"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 RT addressing: 5-bit address field."
+      }
+    ],
+    "explanation": {
+      "correct": "The 5-bit RT address field allows 31 terminal addresses; the remaining code is used for the broadcast command.",
+      "whyOthersAreWrong": {
+        "A": "20 is the ARINC 429 receiver limit, not a 1553 figure.",
+        "B": "15 would result from a 4-bit address field; the 1553 field is 5 bits."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-083",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a MIL-STD-1553 installation, a bus coupler is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "connect a remote terminal's stub cable to the main bus while providing isolation and impedance matching"
+      },
+      {
+        "id": "B",
+        "text": "convert the bus signals from electrical form into optical form for transmission over a fibre-optic cable run"
+      },
+      {
+        "id": "C",
+        "text": "amplify the bus signal at regular intervals along a long cable so that distant terminals receive full amplitude"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 couplers and stubs."
+      }
+    ],
+    "explanation": {
+      "correct": "Transformer-coupled stubs connect through couplers, which isolate a faulty stub from the main bus and keep the bus impedance correct.",
+      "whyOthersAreWrong": {
+        "B": "Media conversion to optical fibre is not the function of a 1553 coupler.",
+        "C": "1553 buses are passive; no repeaters or amplifiers are used on the bus."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-084",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A MIL-STD-1553 command word contains, among other fields,",
+    "options": [
+      {
+        "id": "A",
+        "text": "an 8-bit label, a 2-bit source identifier, the data itself and a sign/status matrix field"
+      },
+      {
+        "id": "B",
+        "text": "the remote terminal address, a transmit/receive bit, the subaddress and the data word count"
+      },
+      {
+        "id": "C",
+        "text": "the destination IP address, the packet sequence number and a cyclic redundancy check value"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 command word contents."
+      }
+    ],
+    "explanation": {
+      "correct": "The 16 bits of a command word carry the RT address (5), the T/R bit (1), the subaddress/mode field (5) and the word count/mode code field (5).",
+      "whyOthersAreWrong": {
+        "A": "Label, SDI and SSM are ARINC 429 fields, not 1553 command word fields.",
+        "C": "IP addresses and packet sequence numbers belong to Ethernet-type networks."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-085",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with ARINC 429, the ARINC 629 bus allows",
+    "options": [
+      {
+        "id": "A",
+        "text": "only one terminal to transmit, but at a much lower cost in wiring and couplers"
+      },
+      {
+        "id": "B",
+        "text": "data transfer only in one direction, but with a word length extended to 64 bits"
+      },
+      {
+        "id": "C",
+        "text": "many terminals to both transmit and receive on the same bus, in either direction"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 629 bidirectional multi-transmitter operation."
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC 629 is a bidirectional, multiple-source bus: up to 120 terminals can transmit and receive on the same cable.",
+      "whyOthersAreWrong": {
+        "A": "Single-transmitter operation is the ARINC 429 limitation that 629 removed.",
+        "B": "ARINC 629 is bidirectional; the 64-bit figure does not describe it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-086",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The data rate of the ARINC 629 bus is",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 Mbit/s"
+      },
+      {
+        "id": "B",
+        "text": "1 Mbit/s"
+      },
+      {
+        "id": "C",
+        "text": "100 kbit/s"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "ARINC 629 bit rate."
+      }
+    ],
+    "explanation": {
+      "correct": "ARINC 629 transmits at 2 Mbit/s, twice the MIL-STD-1553 rate.",
+      "whyOthersAreWrong": {
+        "B": "1 Mbit/s is the MIL-STD-1553 rate.",
+        "C": "100 kbit/s is the high-speed ARINC 429 rate."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-087",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a controller area network (CAN) bus, when two units start transmitting at the same time, the conflict is resolved by",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bus controller, which orders one of the two units to stop transmitting and repeat its message later on"
+      },
+      {
+        "id": "B",
+        "text": "message priority: the message with the dominant identifier continues while the other unit waits and retries"
+      },
+      {
+        "id": "C",
+        "text": "a fixed time-slot schedule, which guarantees that two units can never begin a transmission simultaneously"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "CAN non-destructive arbitration by identifier."
+      }
+    ],
+    "explanation": {
+      "correct": "CAN uses priority arbitration on the message identifier: the highest-priority message proceeds undamaged and lower-priority senders retry automatically.",
+      "whyOthersAreWrong": {
+        "A": "CAN has no bus controller; it is a multi-master bus.",
+        "C": "CAN is not time-slotted; simultaneous starts are exactly what arbitration handles."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-088",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "AFDX (ARINC 664) aircraft networks achieve deterministic data delivery on Ethernet technology by using",
+    "options": [
+      {
+        "id": "A",
+        "text": "a shared coaxial bus on which all stations listen before transmitting and back off after collisions"
+      },
+      {
+        "id": "B",
+        "text": "a single central transmitter that sends each data word to all receivers in a fixed repeating sequence"
+      },
+      {
+        "id": "C",
+        "text": "switched, full-duplex links with defined virtual links whose bandwidth is allocated in advance"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "AFDX deterministic switched Ethernet."
+      }
+    ],
+    "explanation": {
+      "correct": "AFDX uses switches and full-duplex links, with each data flow assigned to a virtual link of guaranteed bandwidth, removing collisions and making timing predictable.",
+      "whyOthersAreWrong": {
+        "A": "Shared-bus collision behaviour is classic Ethernet (CSMA/CD), which AFDX eliminates.",
+        "B": "A single central transmitter describes a simplex broadcast scheme, not a switched network."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-089",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A terminator fitted at the end of a data bus cable is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "match the cable impedance so that signals are absorbed instead of being reflected back along the bus"
+      },
+      {
+        "id": "B",
+        "text": "protect the bus against lightning strikes by conducting surge currents safely away to the airframe structure"
+      },
+      {
+        "id": "C",
+        "text": "store the last transmitted message so that a receiver joining the bus later can recover the most recent data"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "Bus termination and signal reflection."
+      }
+    ],
+    "explanation": {
+      "correct": "A correctly terminated bus absorbs the signal energy at the cable end; an unterminated end reflects it, corrupting the data.",
+      "whyOthersAreWrong": {
+        "B": "Lightning protection is provided by bonding and surge devices, not by bus terminators.",
+        "C": "Terminators are passive resistors; they store no data."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-090",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main reason for using serial data buses instead of separate point-to-point wiring in aircraft is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "serial transmission is always faster than any parallel transmission, whatever the distance between the units"
+      },
+      {
+        "id": "B",
+        "text": "many systems can share one cable run, greatly reducing both the weight and the complexity of the wiring installation"
+      },
+      {
+        "id": "C",
+        "text": "a single shared cable cannot be damaged in service, so redundancy of the data paths is no longer necessary"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "Data bus advantages: wiring weight and complexity."
+      }
+    ],
+    "explanation": {
+      "correct": "Multiplexing many signals onto a shared bus removes large numbers of individual wires, saving weight and simplifying installation and maintenance.",
+      "whyOthersAreWrong": {
+        "A": "Parallel transmission can be faster over short distances; speed is not the reason for aircraft buses.",
+        "C": "A shared cable is a single point of failure, which is why critical buses are duplicated."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-091",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a MIL-STD-1553 bus, if one remote terminal fails in a way that makes it unable to respond,",
+    "options": [
+      {
+        "id": "A",
+        "text": "the whole bus stops working, because every transfer on the bus must involve all of the terminals"
+      },
+      {
+        "id": "B",
+        "text": "the failed terminal automatically takes over as bus controller and blocks all further bus traffic"
+      },
+      {
+        "id": "C",
+        "text": "the bus controller can continue exchanging data with the remaining healthy remote terminals"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "MIL-STD-1553 behaviour with a failed RT."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the BC addresses terminals individually, a silent RT does not prevent transfers with the other terminals (dual redundancy adds further protection).",
+      "whyOthersAreWrong": {
+        "A": "Transfers are between the BC and one RT at a time; other terminals are unaffected.",
+        "B": "A failed RT cannot become bus controller; that role belongs to the designated BC (or a backup BC)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-092",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.4",
+        "title": "Data buses"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Data buses such as ARINC 429 transmit data in serial form. 'Serial' means that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bits of a word are sent one after another over the same pair of wires"
+      },
+      {
+        "id": "B",
+        "text": "each bit of a word is sent on its own separate wire at the same instant"
+      },
+      {
+        "id": "C",
+        "text": "the words are sent in strict numerical order of their label values only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.4 Data buses",
+        "locator": "Appendix I, 5.4",
+        "note": "Serial transmission definition."
+      }
+    ],
+    "explanation": {
+      "correct": "In serial transmission the bits follow each other in time on one channel; in parallel transmission they travel simultaneously on separate wires.",
+      "whyOthersAreWrong": {
+        "B": "One wire per bit describes parallel transmission.",
+        "C": "Serial refers to the bit-by-bit method, not to the ordering of words."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

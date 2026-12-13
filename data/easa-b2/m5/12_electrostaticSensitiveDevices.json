@@ -1,0 +1,730 @@
+[
+  {
+    "id": "EASA-M5-219",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A wrist strap worn when handling electrostatic sensitive devices is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "insulate the person completely from the workbench so that no charge can ever reach the components being handled at any time"
+      },
+      {
+        "id": "B",
+        "text": "generate a small positive charge on the body that neutralises any negative charge present on the components"
+      },
+      {
+        "id": "C",
+        "text": "drain static charge from the body safely to the bonding point, keeping the person at the same potential as the work area"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "The strap provides a controlled conductive path so body charge is continuously equalised with the ESD-protected area instead of discharging suddenly through a device.",
+      "whyOthersAreWrong": {
+        "A": "Insulating the person would let charge build up and then discharge through the device — the opposite of protection.",
+        "B": "Protection works by equalising potentials, not by generating an opposing charge."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-220",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electrostatic discharge is a particular hazard to modern electronic components because it can",
+    "options": [
+      {
+        "id": "A",
+        "text": "damage or destroy semiconductor devices such as MOS integrated circuits"
+      },
+      {
+        "id": "B",
+        "text": "increase the resistance of the copper tracks on printed circuit boards"
+      },
+      {
+        "id": "C",
+        "text": "magnetise the ferrous hardware used to secure the circuit boards"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Many devices have extremely thin internal insulation that a static spark — often too small to feel — can puncture, causing immediate or latent failure.",
+      "whyOthersAreWrong": {
+        "B": "ESD damages the devices themselves; it does not alter track resistance.",
+        "C": "Static discharge does not magnetise hardware."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-221",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electrostatic sensitive devices being transported or stored outside a protected area must be kept in",
+    "options": [
+      {
+        "id": "A",
+        "text": "ordinary clear plastic bags of the type used for general hardware items in the stores"
+      },
+      {
+        "id": "B",
+        "text": "shielding (protective) packaging designed for electrostatic sensitive devices"
+      },
+      {
+        "id": "C",
+        "text": "unsealed cardboard boxes lined with untreated polystyrene foam pieces"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Shielding bags form a Faraday-cage effect around the device and are the standard packaging for storage and transport of ESDS items.",
+      "whyOthersAreWrong": {
+        "A": "Ordinary plastics can generate and hold static charge, endangering the device.",
+        "C": "Untreated polystyrene is a strong static generator and must not contact ESDS items."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-222",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The ESD warning label on a component or its packaging indicates that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the item contains a battery that must be removed before it is installed on the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the item is electrostatic sensitive and must be handled with ESD precautions"
+      },
+      {
+        "id": "C",
+        "text": "the item has already been damaged and must be returned to the supplier"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "The standard ESD susceptibility symbol warns handlers that the contents can be damaged by static discharge and that protected handling applies.",
+      "whyOthersAreWrong": {
+        "A": "Battery content is shown by different labels; the ESD symbol concerns static sensitivity.",
+        "C": "The label marks sensitivity, not existing damage."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-223",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When handling an electrostatic sensitive circuit board, you should",
+    "options": [
+      {
+        "id": "A",
+        "text": "hold it firmly by the connector pins to get a secure grip on the board"
+      },
+      {
+        "id": "B",
+        "text": "wipe the tracks with a dry cloth to remove any dust before installation"
+      },
+      {
+        "id": "C",
+        "text": "hold it by its edges and avoid touching the connector pins and tracks"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Edge handling minimises contact with conductive paths through which a body discharge could enter the circuitry.",
+      "whyOthersAreWrong": {
+        "A": "Gripping the pins gives any discharge a direct path into the devices.",
+        "B": "Wiping with a dry cloth generates triboelectric charge — the action to avoid."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-224",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ESD-protected area (EPA) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a work area equipped and controlled so that electrostatic sensitive devices can be handled safely"
+      },
+      {
+        "id": "B",
+        "text": "a storage room in which electrostatic sensitive devices are kept permanently at low temperature"
+      },
+      {
+        "id": "C",
+        "text": "an area of the airfield where aircraft are parked to discharge static electricity after flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "In an EPA, benches, floors, tools, packaging and personnel are bonded and controlled so potentials stay equalised and charges cannot build up.",
+      "whyOthersAreWrong": {
+        "B": "Temperature control is not the defining feature of an EPA.",
+        "C": "Aircraft static discharge on the ground is a bonding/earthing matter, not an EPA."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-225",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Clothing made of synthetic fibres is discouraged when handling ESDS items because such materials",
+    "options": [
+      {
+        "id": "A",
+        "text": "readily generate and hold electrostatic charge through friction (triboelectric charging)"
+      },
+      {
+        "id": "B",
+        "text": "attract metallic particles from the air that then fall onto the circuit boards being handled"
+      },
+      {
+        "id": "C",
+        "text": "react chemically with the solder used on the boards and weaken the soldered joints over time"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Synthetics sit high in the triboelectric series; movement charges them, and the charge can discharge into a sensitive device.",
+      "whyOthersAreWrong": {
+        "B": "The hazard is the charge held by the material, not airborne metal particles.",
+        "C": "Synthetic clothing does not chemically attack solder joints."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-226",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before removing an electrostatic sensitive unit from an aircraft, the technician should",
+    "options": [
+      {
+        "id": "A",
+        "text": "spray the unit with water to wash away any static charge on its case and connectors"
+      },
+      {
+        "id": "B",
+        "text": "remove all bonding leads from the aircraft to isolate it completely"
+      },
+      {
+        "id": "C",
+        "text": "connect himself with a wrist strap to the aircraft structure (bonding point)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Bonding the person to the aircraft equalises potentials before and during removal, so no discharge passes through the unit's connectors.",
+      "whyOthersAreWrong": {
+        "A": "Spraying water on electronic units is damaging and is not an ESD control method.",
+        "B": "Removing bonding defeats the equal-potential protection the task requires."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-227",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The resistor of approximately 1 MΩ fitted in a wrist strap lead is there to",
+    "options": [
+      {
+        "id": "A",
+        "text": "speed up the discharge of static charge so that the body is earthed as quickly as possible, within a fraction of a second"
+      },
+      {
+        "id": "B",
+        "text": "limit the current through the wearer's body to a safe value if the strap contacts a live voltage"
+      },
+      {
+        "id": "C",
+        "text": "generate a small heating effect that keeps the strap flexible in cold working conditions"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Static drains away adequately through 1 MΩ, while the same resistance protects the wearer from dangerous current if the bonding point or strap touches a live source.",
+      "whyOthersAreWrong": {
+        "A": "The resistor actually slows the discharge slightly — deliberately, and for safety; equalisation is still effectively complete.",
+        "C": "The resistor's purpose is electrical safety, not heating."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-228",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Latent ESD damage is particularly troublesome because the device",
+    "options": [
+      {
+        "id": "A",
+        "text": "always fails immediately and so can be found during the next routine test"
+      },
+      {
+        "id": "B",
+        "text": "repairs itself after a few days once the static charge has dissipated"
+      },
+      {
+        "id": "C",
+        "text": "may pass all tests after the event but fail prematurely later in service"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "A weakened junction or thinned oxide layer may still function, but its life is shortened — the failure appears later, disconnected from the handling event.",
+      "whyOthersAreWrong": {
+        "A": "Immediate, detectable failure is catastrophic damage; latent damage by definition escapes the test.",
+        "B": "Physical damage to the semiconductor structure does not repair itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-229",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Triboelectric charging is the generation of electrostatic charge by",
+    "options": [
+      {
+        "id": "A",
+        "text": "exposure of a material to strong sunlight over a long period"
+      },
+      {
+        "id": "B",
+        "text": "contact and separation (friction) between two different materials"
+      },
+      {
+        "id": "C",
+        "text": "passing an electric current through a resistive heating element"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Rubbing or simply touching and separating dissimilar materials transfers electrons between them, leaving one positive and the other negative — the main source of static in the workshop.",
+      "whyOthersAreWrong": {
+        "A": "Sunlight exposure is not a charging mechanism of this kind.",
+        "C": "Current through a heater is normal conduction, not static generation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M5-230",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Low relative humidity in a work area makes electrostatic problems",
+    "options": [
+      {
+        "id": "A",
+        "text": "worse, because dry surfaces hold charge instead of leaking it away"
+      },
+      {
+        "id": "B",
+        "text": "better, because dry air prevents all static charge from forming"
+      },
+      {
+        "id": "C",
+        "text": "unchanged, because humidity has no influence on static charge"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Moist air and surface films let charge bleed away gradually; in dry conditions charge accumulates to higher voltages, increasing ESD risk.",
+      "whyOthersAreWrong": {
+        "B": "Dry air promotes, rather than prevents, charge build-up.",
+        "C": "Humidity is a well-established factor in static control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M5-231",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Wrist straps and other personal grounding equipment must be",
+    "options": [
+      {
+        "id": "A",
+        "text": "tested only once, on the day they are first issued to the technician"
+      },
+      {
+        "id": "B",
+        "text": "tested regularly with a suitable tester to prove continuity and correct resistance"
+      },
+      {
+        "id": "C",
+        "text": "replaced after every single task regardless of their measured condition or state of the bonding leads"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "A broken strap gives false confidence; routine testing (commonly daily or at each use) verifies the cord, resistor and contact are serviceable.",
+      "whyOthersAreWrong": {
+        "A": "Cords flex and fail in service, so a single issue-day test is not sufficient.",
+        "C": "Serviceable, tested equipment is not discarded after each task; testing, not automatic replacement, is the control."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 2
+  },
+  {
+    "id": "EASA-M5-232",
+    "examCode": "EASA-M5",
+    "topicPath": [
+      {
+        "code": "5.12",
+        "title": "Electrostatic sensitive devices"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ioniser is used in an ESD-protected area to",
+    "options": [
+      {
+        "id": "A",
+        "text": "neutralise charge on insulating materials that cannot be earthed by bonding"
+      },
+      {
+        "id": "B",
+        "text": "increase the charge on components so that it can be measured more easily by the tester"
+      },
+      {
+        "id": "C",
+        "text": "replace the need for wrist straps for all personnel working in the area"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+        "topic": "5.12 Electrostatic sensitive devices",
+        "locator": "Appendix I, 5.12",
+        "note": "Syllabus point 5.12 (Electrostatic sensitive devices) of Module 5, Digital Techniques / Electronic Instrument Systems: charge generation, wrist straps and bonding, protected areas, packaging, labelling and handling rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Ionised air supplies positive and negative ions that settle on charged insulators (which cannot be bonded) and cancel their charge.",
+      "whyOthersAreWrong": {
+        "B": "The aim is to remove charge, not increase it.",
+        "C": "Ionisers complement wrist straps; they do not replace personal grounding."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:1",
+      "B2:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
