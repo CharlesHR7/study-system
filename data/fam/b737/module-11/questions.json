@@ -1,0 +1,1171 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The packs are bleed-fed: hot air from the pneumatic manifold — engine or APU bleed — is what each pack conditions.",
+      "whyOthersAreWrong": {
+        "A": "Ram air only cools the pack heat exchangers; it is never the air supplied to the cabin.",
+        "C": "There is no electric cabin compressor on the NG; compression comes from the engine/APU bleed sources.",
+        "D": "Recirculation fans only move cabin air back to the mix manifold; they do not feed the packs."
+      }
+    },
+    "id": "FAM-B737-M11-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ram air collected by nose inlet scoops whenever the aircraft is moving fast enough"
+      },
+      {
+        "id": "B",
+        "text": "Hot bleed air from the pneumatic system, supplied by the engines or the APU"
+      },
+      {
+        "id": "C",
+        "text": "Air from a dedicated electric cabin compressor installed beside each pack bay"
+      },
+      {
+        "id": "D",
+        "text": "Air compressed by the recirculation fans and stored in the mix manifold"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.1 — Air Conditioning Architecture",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the 737NG, the air that feeds the two air conditioning packs is:",
+    "tags": [
+      "bleed air",
+      "packs",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Both packs discharge into a common mix manifold, from which conditioned air is distributed to the flight deck, forward cabin and aft cabin zones.",
+      "whyOthersAreWrong": {
+        "B": "The packs share a common mix manifold; neither pack owns a zone directly.",
+        "C": "The flight deck is one zone fed from the manifold, not a first stop that overflows to the cabin.",
+        "D": "Pack air is the cabin supply; it is not dumped overboard, and duct electric heaters are not the conditioning source."
+      }
+    },
+    "id": "FAM-B737-M11-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conditioned air from both packs collects in a mix manifold and is distributed to the flight deck and cabin zones"
+      },
+      {
+        "id": "B",
+        "text": "Each pack feeds one cabin zone directly, with no common distribution point anywhere in the system at all"
+      },
+      {
+        "id": "C",
+        "text": "Pack air goes straight to the flight deck first, and only the overflow continues onward to the passenger cabin"
+      },
+      {
+        "id": "D",
+        "text": "The packs discharge overboard, and cabin air is conditioned separately by electric heaters in the ducts"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.1 — Air Conditioning Architecture",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is conditioned air distributed to the cabin zones on the 737NG?",
+    "tags": [
+      "mix manifold",
+      "distribution",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Recirculation fans draw cabin air back into the mix manifold, so part of the distributed air is reused and the packs need less fresh bleed air.",
+      "whyOthersAreWrong": {
+        "A": "Pressurization is controlled at the outflow valve by the cabin pressure controllers, not by the recirculation fans.",
+        "B": "The air cycle machines are driven by the pack airflow itself, not by the recirculation fans.",
+        "C": "Heat exchangers are cooled by ram air through the ram air system, not by the cabin recirculation fans."
+      }
+    },
+    "id": "FAM-B737-M11-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "They pressurize the cabin in flight if both cabin pressure controllers fail together at once"
+      },
+      {
+        "id": "B",
+        "text": "They drive the air cycle machines whenever bleed air is not available on the ground"
+      },
+      {
+        "id": "C",
+        "text": "They cool the pack heat exchangers by blowing ram air through them in flight only"
+      },
+      {
+        "id": "D",
+        "text": "They return cabin air to the mix manifold, reducing the bleed air the packs must supply"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.1 — Air Conditioning Architecture",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the job of the recirculation fans in the 737NG cabin system?",
+    "tags": [
+      "recirculation fans",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Air Conditioning Architecture",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.1",
+        "title": "Air Conditioning Architecture"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The pack is an air cycle system: heat exchangers shed heat to ram air and the air cycle machine's turbine expands the air, which drops its temperature sharply.",
+      "whyOthersAreWrong": {
+        "A": "The NG pack has no refrigerant circuit; it is an air cycle (bootstrap) system.",
+        "B": "No thermoelectric cooler exists in the pack; cooling is by heat exchange and turbine expansion.",
+        "D": "Water is removed by the water separator, not sprayed in as the cooling method; expansion does the cooling."
+      }
+    },
+    "id": "FAM-B737-M11-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "With a vapour-cycle refrigerator using a refrigerant compressor, condenser and evaporator"
+      },
+      {
+        "id": "B",
+        "text": "With a Peltier thermoelectric cooler fitted between the two pack heat exchangers in line"
+      },
+      {
+        "id": "C",
+        "text": "With an air cycle machine that expands air through a turbine, dropping its temperature"
+      },
+      {
+        "id": "D",
+        "text": "With a water spray system that evaporates water into the bleed air to cool it down fully"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.2 — Packs and Temperature Control",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does a 737NG pack actually cool the hot bleed air?",
+    "tags": [
+      "air cycle machine",
+      "packs",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Packs and Temperature Control",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.2",
+        "title": "Packs and Temperature Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A pack trip is a protective shutdown: an overheat condition trips the pack and its flow control and shutoff valve closes, taking that pack out of service.",
+      "whyOthersAreWrong": {
+        "B": "A trip is a protective shutdown of the pack — the opposite of selecting more flow: the pack stops producing conditioned air until the cause is found and the trip is reset.",
+        "C": "The pack does not keep running after a trip; the trip removes it from service until it is reset.",
+        "D": "Crossfeed changes which bleed source feeds the manifold; it has nothing to do with a pack trip indication."
+      }
+    },
+    "id": "FAM-B737-M11-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pack has shut down protectively, typically on an overheat, and its flow control valve has closed"
+      },
+      {
+        "id": "B",
+        "text": "The pack has switched itself to its highest flow setting for the remainder of the flight sector"
+      },
+      {
+        "id": "C",
+        "text": "The pack temperature controller has failed, but the pack itself continues to run quite normally"
+      },
+      {
+        "id": "D",
+        "text": "The pack is now being supplied by the opposite engine through the pneumatic crossfeed manifold"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.2 — Packs and Temperature Control",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "A PACK TRIP OFF light on the 737NG tells the crew that:",
+    "tags": [
+      "pack trip",
+      "overheat protection",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Packs and Temperature Control",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.2",
+        "title": "Packs and Temperature Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The pack/zone control works to the most demanding (coolest) zone; hot trim air is then added zone by zone to warm the zones that need less cooling.",
+      "whyOthersAreWrong": {
+        "A": "Zone temperatures are deliberately different; trim air makes them so.",
+        "B": "Trim air is hot bleed air used to warm a zone, not cold air for extra cooling.",
+        "D": "Two packs serve all three zones through the mix manifold; there is no pack per zone."
+      }
+    },
+    "id": "FAM-B737-M11-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every zone receives air at exactly the same temperature, set by the coldest pack outlet"
+      },
+      {
+        "id": "B",
+        "text": "Trim air is cold air added to the zones that need extra cooling on hot days only"
+      },
+      {
+        "id": "C",
+        "text": "The packs satisfy the zone needing the coolest air, and hot trim air warms the other zones up"
+      },
+      {
+        "id": "D",
+        "text": "Each zone has its own complete pack, so no conditioned air is ever shared between zones at all"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.2 — Packs and Temperature Control",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How do the three temperature zones of the 737NG get different temperatures from the same packs?",
+    "tags": [
+      "zone temperature",
+      "trim air",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Packs and Temperature Control",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.2",
+        "title": "Packs and Temperature Control"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Pressurization is controlled leakage: the packs deliver a roughly steady inflow and the cabin pressure controller meters the escape through the aft outflow valve.",
+      "whyOthersAreWrong": {
+        "A": "The outflow valve is the controlled element; it is not locked while inflow is varied.",
+        "C": "Recirculation fans only redistribute cabin air; they cannot set cabin pressure.",
+        "D": "The negative relief valve is a protective device against vacuum, not a control element."
+      }
+    },
+    "id": "FAM-B737-M11-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varying the pack inflow while the outflow valve is locked in one fixed position for the flight"
+      },
+      {
+        "id": "B",
+        "text": "Holding the inflow roughly constant and modulating the aft outflow valve to meter air out"
+      },
+      {
+        "id": "C",
+        "text": "Speeding up and slowing down the recirculation fans to change the cabin volume flow"
+      },
+      {
+        "id": "D",
+        "text": "Opening the negative pressure relief valve by a controlled amount during the climb"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.3 — Pressurization Control and Limits",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "In normal automatic operation, cabin pressure on the 737NG is controlled by:",
+    "tags": [
+      "pressurization",
+      "outflow valve",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.3",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The longer NG variants work to a maximum differential of about 9.1 psi; the shorter variants have lower differential limits, so the value is sub-variant dependent.",
+      "whyOthersAreWrong": {
+        "A": "4.5 psi is far below the structural working differential of the -800/-900ER class.",
+        "B": "12.5 psi is beyond the structure's working limit; the relief valves protect the structure, they do not set a 12.5 psi working differential.",
+        "C": "The differential limit is not common to all NGs; the shorter variants are limited to less than the -800/-900ER class."
+      }
+    },
+    "id": "FAM-B737-M11-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 4.5 psi at the maximum cruising altitude, limited by the cabin altitude warning switch setting"
+      },
+      {
+        "id": "B",
+        "text": "About 12.5 psi, set by the bursting pressure of the two positive pressure relief safety valves"
+      },
+      {
+        "id": "C",
+        "text": "About 7.0 psi, the same value that applies to every 737NG sub-variant without any exception"
+      },
+      {
+        "id": "D",
+        "text": "About 9.1 psi for the -800/-900ER class, with lower limits applying to the shorter variants"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.3 — value from the BRIEF pre-authorized servable public facts (9.1 psi class, -800/-900ER)",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "The maximum cabin differential pressure of the 737-800/-900ER class is approximately:",
+    "tags": [
+      "differential pressure",
+      "limits",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.3",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Only one CPC controls at a time; the pair alternate automatically (normally after each landing), so a single controller failure leaves a fully capable back-up in charge.",
+      "whyOthersAreWrong": {
+        "A": "Control is single at any moment; the two controllers do not share the valve drive.",
+        "B": "Both CPCs are live, functional units that take turns controlling — neither is a dummy.",
+        "D": "The alternate controller is a full in-flight back-up (ALTN), not a ground-test-only device."
+      }
+    },
+    "id": "FAM-B737-M11-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both controllers drive the outflow valve together, each giving half the motor torque"
+      },
+      {
+        "id": "B",
+        "text": "One controller is a dummy unit carried only as a spare for a quick line replacement"
+      },
+      {
+        "id": "C",
+        "text": "One controller is in control at a time, and the two alternate automatically between flights"
+      },
+      {
+        "id": "D",
+        "text": "The second controller works only on the ground, for pressure testing during maintenance checks"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.3 — Pressurization Control and Limits",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why does the 737NG pressurization system have two cabin pressure controllers (CPCs)?",
+    "tags": [
+      "cabin pressure controller",
+      "redundancy",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Pressurization Control and Limits",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.3",
+        "title": "Pressurization Control and Limits"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "NGS produces nitrogen-enriched air and feeds it into the centre fuel tank, displacing oxygen in the ullage so the tank atmosphere is far less flammable.",
+      "whyOthersAreWrong": {
+        "A": "Tyres and accumulators are serviced from ground nitrogen sources; the NGS exists for fuel tank inerting.",
+        "C": "NGS air goes to the centre fuel tank, never to the cabin; cabin air stays normal breathing air.",
+        "D": "Cargo compartments are not inerted by the NGS; its only customer is the centre fuel tank."
+      }
+    },
+    "id": "FAM-B737-M11-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "To generate nitrogen for tyre inflation and accumulator precharging on the line each morning"
+      },
+      {
+        "id": "B",
+        "text": "To supply nitrogen-enriched air to the centre fuel tank, lowering its oxygen level"
+      },
+      {
+        "id": "C",
+        "text": "To replace cabin oxygen with nitrogen at altitude so passengers need less oxygen"
+      },
+      {
+        "id": "D",
+        "text": "To purge the cargo compartments with nitrogen before loading dangerous goods"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "EASA Type Certificate Data Sheet EASA.IM.A.120 (Boeing 737)",
+        "locator": "Fuel tank inerting (NGS) fit for the 737-800/-900ER models",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of the Nitrogen Generating System (NGS) on the 737NG?",
+    "tags": [
+      "ngs",
+      "fuel tank inerting",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "The Nitrogen Generating System: Why and How",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.4",
+        "title": "The Nitrogen Generating System: Why and How"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ASM's hollow-fibre membranes pass oxygen (and water vapour) preferentially through their walls; that oxygen-enriched air is vented overboard and the remaining stream is nitrogen-enriched air for the tank.",
+      "whyOthersAreWrong": {
+        "B": "There is no chemical scrubber and nothing is stored for later release; separation is continuous through membranes.",
+        "C": "Separation is by membrane permeation, not by centrifugal force: the ASM's hollow-fibre membranes let oxygen pass through their walls faster than nitrogen, which is how the nitrogen-enriched air is produced — no spinning separator exists in the system.",
+        "D": "Nothing is liquefied; the system works warm, with bleed air cooled only enough to protect the membranes."
+      }
+    },
+    "id": "FAM-B737-M11-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Membranes in the module let an oxygen-rich portion of the air pass out to be vented, leaving nitrogen-enriched air"
+      },
+      {
+        "id": "B",
+        "text": "A chemical scrubber absorbs the nitrogen from the bleed air and releases it slowly into the fuel tank vent line"
+      },
+      {
+        "id": "C",
+        "text": "A centrifuge spins the bleed air so the heavier nitrogen collects at the outer wall and is ducted to the tank"
+      },
+      {
+        "id": "D",
+        "text": "Cryogenic cooling liquefies the oxygen in the bleed air, and the liquid oxygen is then drained overboard"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.4 — The Nitrogen Generating System: Why and How",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does the air separation module (ASM) of the NGS produce nitrogen-enriched air?",
+    "tags": [
+      "air separation module",
+      "nea",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "The Nitrogen Generating System: Why and How",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.4",
+        "title": "The Nitrogen Generating System: Why and How"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Bleed air can carry ozone, which oxidises and ages the ASM membranes; the ozone converter sits upstream and breaks the ozone down before the air reaches the module.",
+      "whyOthersAreWrong": {
+        "A": "The converter is in the NGS bleed path, not in the cabin air path, and its job is membrane protection.",
+        "B": "Ozone is the enemy of the membranes; the system removes it, never adds it.",
+        "C": "The converter is a treatment device in the flow path, not a sensor reporting to BITE."
+      }
+    },
+    "id": "FAM-B737-M11-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts ozone in the cabin air into carbon dioxide for passenger comfort"
+      },
+      {
+        "id": "B",
+        "text": "It adds ozone to the nitrogen-enriched air so the fuel tank stays sterile in flight and on ground"
+      },
+      {
+        "id": "C",
+        "text": "It senses the ozone level and reports it to the NGS controller as a BITE input only"
+      },
+      {
+        "id": "D",
+        "text": "It protects the air separation module, because ozone attacks and degrades its membranes"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.4 — The Nitrogen Generating System: Why and How",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the ozone converter do in the NGS air path?",
+    "tags": [
+      "ozone converter",
+      "ngs",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "The Nitrogen Generating System: Why and How",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.4",
+        "title": "The Nitrogen Generating System: Why and How"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "NGS fit is not universal across the 737NG family and is not determined by the sub-variant badge alone: it varies by production standard and retrofit. Never assume — check the individual aircraft's status.",
+      "whyOthersAreWrong": {
+        "A": "NGS is not a universal fit on every 737NG; fit varies by production standard and retrofit status.",
+        "C": "No sub-variant carries NGS by badge rule alone; the -600-only claim invents an association the course does not teach.",
+        "D": "The badge alone does not determine fit: two aircraft of the same sub-variant can differ by production standard or retrofit."
+      }
+    },
+    "id": "FAM-B737-M11-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "NGS is fitted to every 737NG sub-variant as part of the basic type design"
+      },
+      {
+        "id": "B",
+        "text": "NGS fit is not universal across the NG family — it varies by production standard and retrofit; check the individual aircraft"
+      },
+      {
+        "id": "C",
+        "text": "NGS is fitted only to the -600, because its smaller centre tank needs the most protection"
+      },
+      {
+        "id": "D",
+        "text": "NGS fit is determined by the sub-variant badge alone, so every aircraft of a given sub-variant has exactly the same fit"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.5 — NGS fit varies by production standard and retrofit; check the individual aircraft",
+        "note": "",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about NGS fit across the 737NG family is correct for this course?",
+    "tags": [
+      "ngs fit",
+      "sub-variant",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "NGS Fit and Indications",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.5",
+        "title": "NGS Fit and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NGS runs automatically with no flight-deck switch or gauge; its health is a maintenance matter, checked on the system's operability indicator and through the BITE display unit.",
+      "whyOthersAreWrong": {
+        "A": "There is no crew switch or flow gauge for the NGS anywhere in the flight deck.",
+        "B": "The display units do not present NGS status next to fuel quantity.",
+        "D": "No glareshield light confirms NGS flow; the crew has no NGS indication in normal operation."
+      }
+    },
+    "id": "FAM-B737-M11-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "From a dedicated overhead switch, with a nitrogen-enriched air flow gauge beside it"
+      },
+      {
+        "id": "B",
+        "text": "Continuously, on the lower display unit, beside the centre tank fuel quantity readout"
+      },
+      {
+        "id": "C",
+        "text": "There is no flight-deck control for the NGS; its condition is checked through maintenance indication"
+      },
+      {
+        "id": "D",
+        "text": "A green NGS light on the glareshield confirms nitrogen-enriched air flow before take-off"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.5 — NGS Fit by Sub-Variant and Indications",
+        "note": "",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does the flight crew control or monitor the NGS in normal operation?",
+    "tags": [
+      "ngs indication",
+      "bite",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "NGS Fit and Indications",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.5",
+        "title": "NGS Fit and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A degraded NGS is not an emergency: the condition is shown on the operability indicator for maintenance, is investigated with the BITE display unit, and dispatch is decided under the MEL like any other deferred system.",
+      "whyOthersAreWrong": {
+        "A": "The packs are an air conditioning story; an NGS degradation does not shut them down.",
+        "B": "There is no flight-deck warning for NGS condition, so there is no return-to-field emergency either.",
+        "C": "The tank is never dumped through the outflow valve; venting and inerting are separate paths."
+      }
+    },
+    "id": "FAM-B737-M11-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both air conditioning packs shut down automatically until the air separation module is replaced"
+      },
+      {
+        "id": "B",
+        "text": "A master warning sounds in the flight deck and the aircraft must return to the departure field"
+      },
+      {
+        "id": "C",
+        "text": "The centre fuel tank is vented overboard through the pressurization outflow valve until empty"
+      },
+      {
+        "id": "D",
+        "text": "The system is still a maintenance and dispatch item: it is recorded, troubleshot with BITE and handled under the MEL"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.5 — NGS Fit by Sub-Variant and Indications",
+        "note": "",
+        "topic": "11.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "The NGS operability indicator shows the system as DEGRADED. What does that mean in practice?",
+    "tags": [
+      "ngs degraded",
+      "dispatch",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.5",
+    "tcTopicTitle": "NGS Fit and Indications",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.5",
+        "title": "NGS Fit and Indications"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Even a small residual differential can make a door dangerous or impossible to move normally; the cabin must be fully depressurized before doors are opened, and a stiff door is a warning, never a strength contest.",
+      "whyOthersAreWrong": {
+        "B": "Speed does not make opening against pressure safe, and differential does not rebuild once the aircraft is on the ground and depressurizing.",
+        "C": "Plug-type doors still bind and can move violently with residual pressure; the type of door is no excuse to force it.",
+        "D": "Seal friction is not diagnosed by forcing the travel: a stiff door is treated as residual pressure or a fault until proven otherwise — stop, confirm depressurization, then investigate."
+      }
+    },
+    "id": "FAM-B737-M11-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Never force a door against residual differential pressure; confirm the cabin is fully depressurized first"
+      },
+      {
+        "id": "B",
+        "text": "Open the door quickly against any remaining pressure, because a slow opening lets the differential build up again"
+      },
+      {
+        "id": "C",
+        "text": "Residual pressure is harmless on the NG because the passenger doors are plug type and seal themselves shut"
+      },
+      {
+        "id": "D",
+        "text": "If a door feels stiff, work the handle slowly through its full travel while watching the door's pressure seal compress, since a stiff handle usually means seal friction rather than pressure"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.6 — Cabin Systems Servicing and Safety",
+        "note": "",
+        "topic": "11.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Before opening a passenger door after a flight, the safe rule about pressurization is:",
+    "tags": [
+      "ramp safety",
+      "residual pressure",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.6",
+    "tcTopicTitle": "Cabin Systems Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.6",
+        "title": "Cabin Systems Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Nitrogen-enriched air cannot support breathing and gives no smell warning; where it can collect — around the centre tank and its ducting — it must be treated as an oxygen-depleted atmosphere.",
+      "whyOthersAreWrong": {
+        "A": "NEA is deliberately stripped of oxygen; it is precisely not a safe breathing gas.",
+        "B": "NEA is odourless — that absence of warning is a large part of the hazard.",
+        "D": "The hazard is the missing oxygen, not storage pressure; the NGS makes NEA in flight and stores none in bottles."
+      }
+    },
+    "id": "FAM-B737-M11-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a normal breathing gas and remains safe to inhale at any concentration found in the area"
+      },
+      {
+        "id": "B",
+        "text": "It smells strongly of ozone, which warns anyone nearby well before it can harm them"
+      },
+      {
+        "id": "C",
+        "text": "It is oxygen-depleted and odourless, so it is an asphyxiation hazard in confined spaces"
+      },
+      {
+        "id": "D",
+        "text": "It is dangerous only because it is stored at very high pressure in bottles on board"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.6 — Cabin Systems Servicing and Safety",
+        "note": "",
+        "topic": "11.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is nitrogen-enriched air from the NGS treated with respect during maintenance?",
+    "tags": [
+      "nea safety",
+      "asphyxiation",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.6",
+    "tcTopicTitle": "Cabin Systems Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.6",
+        "title": "Cabin Systems Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Pack heat exchangers work in dirty ram air; as contamination builds on their cores they reject less heat and pack cooling performance fades — a classic gradual complaint.",
+      "whyOthersAreWrong": {
+        "A": "Fouling insulates the core from its cooling airflow, which hurts performance, never improves it.",
+        "C": "The effect is functional, not cosmetic: fouled exchangers measurably reduce pack output.",
+        "D": "Fouling restricts and degrades heat exchange; it does not raise ram pressure onto the outflow valve, which is a pressurization component."
+      }
+    },
+    "id": "FAM-B737-M11-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contamination improving the insulation of the heat exchanger cores from the ram air"
+      },
+      {
+        "id": "B",
+        "text": "Dirt and contamination built up on the pack heat exchangers, reducing their efficiency"
+      },
+      {
+        "id": "C",
+        "text": "Cosmetic fouling of the heat exchangers, which only matters at heavy maintenance checks"
+      },
+      {
+        "id": "D",
+        "text": "Contaminated heat exchangers raising the ram air pressure and overloading the outflow valve"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Module 11, Lesson 11.6 — Cabin Systems Servicing and Safety",
+        "note": "",
+        "topic": "11.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "A pack's cooling gets steadily worse over several weeks. A likely line-level cause is:",
+    "tags": [
+      "heat exchanger",
+      "contamination",
+      "variant-737ng"
+    ],
+    "tcSectionCode": "21",
+    "tcSectionTitle": "B737 Familiarization - Air Conditioning, Pressurization & NGS",
+    "tcTopicCode": "11.6",
+    "tcTopicTitle": "Cabin Systems Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "21",
+        "title": "B737 Familiarization - Air Conditioning, Pressurization & NGS"
+      },
+      {
+        "code": "11.6",
+        "title": "Cabin Systems Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

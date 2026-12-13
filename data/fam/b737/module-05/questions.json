@@ -1,0 +1,1198 @@
+[
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ADIRU merges the two classic reference functions: air data (from pitot, static, AOA and temperature inputs, via air data modules) and inertial reference (from its laser gyros and accelerometers), supplying attitude, heading, position and air data to the displays and other systems.",
+      "whyOthersAreWrong": {
+        "A": "Weather radar and EGPWS are separate systems with their own computers; they consume ADIRU data but are not part of it.",
+        "B": "GPS is a separate sensor and the FMC is a separate computer; both use ADIRU outputs, neither is inside the ADIRU.",
+        "D": "The radio altimeter and transponder are independent LRUs with their own antennas and functions."
+      }
+    },
+    "id": "FAM-B737-M05-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "The weather radar processor and the terrain database computer"
+      },
+      {
+        "id": "B",
+        "text": "The GPS receiver and the flight management computer functions"
+      },
+      {
+        "id": "C",
+        "text": "Air data computation and inertial reference (attitude, heading, position)"
+      },
+      {
+        "id": "D",
+        "text": "The radio altimeter transmitter and receiver and the ATC transponder, combined as one unit"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 5.1 — IRS/ADIRS: Air Data and Inertial Reference",
+        "note": "",
+        "topic": "5.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The ADIRU (air data inertial reference unit) at the heart of the 737NG navigation system combines, in one unit:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "adirs",
+      "air data"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "IRS/ADIRS: Air Data and Inertial Reference",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.1",
+        "title": "IRS/ADIRS: Air Data and Inertial Reference"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Alignment is the IRS measuring the earth's rotation and gravity to establish its reference. Any movement of the aircraft during alignment corrupts that reference, so the aircraft stays still — no towing, no pushing, no refuelling bumps taken lightly — until alignment completes.",
+      "whyOthersAreWrong": {
+        "B": "The IRS aligns on normal aircraft electrical power (AC or DC/battery as designed); engines running are not required.",
+        "C": "Movement is exactly what alignment cannot tolerate; towing during alignment invalidates it.",
+        "D": "Pitot covers are a parking protection item; air data sensing is not what alignment depends on, and covers are removed for flight in any case."
+      }
+    },
+    "id": "FAM-B737-M05-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "The aircraft must not be moved, and alignment must be allowed to complete before the aircraft is moved"
+      },
+      {
+        "id": "B",
+        "text": "The engines must be running so the generators can power the inertial platform"
+      },
+      {
+        "id": "C",
+        "text": "The aircraft must be towed slowly in a straight line to calibrate the accelerometers"
+      },
+      {
+        "id": "D",
+        "text": "The pitot covers must be installed so that no air data is sensed during the process"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 5.1 — IRS/ADIRS: Air Data and Inertial Reference",
+        "note": "",
+        "topic": "5.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "During IRS alignment on the ground, the essential rule for everyone working around the aircraft is:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "irs",
+      "alignment",
+      "servicing"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "IRS/ADIRS: Air Data and Inertial Reference",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.1",
+        "title": "IRS/ADIRS: Air Data and Inertial Reference"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Pitot and static pressures are sensed pneumatically at the probes, and the ADMs — mounted close to the pressure sources — convert those pressures into digital values sent to the ADIRUs, which compute the air data outputs.",
+      "whyOthersAreWrong": {
+        "A": "The navigation database lives in the FMC, not in the air data modules.",
+        "B": "ADMs handle air data pressures only; they do not process inertial outputs or radio signals.",
+        "C": "The conversion is pneumatic-to-digital; standby instruments are a separate path and are not driven by the ADMs."
+      }
+    },
+    "id": "FAM-B737-M05-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "Store the navigation database used by the flight management computer"
+      },
+      {
+        "id": "B",
+        "text": "Convert the inertial sensor outputs into radio navigation signals"
+      },
+      {
+        "id": "C",
+        "text": "Drive the standby instruments directly with pneumatic pressure"
+      },
+      {
+        "id": "D",
+        "text": "Convert pitot and static pressures into digital data for the ADIRUs"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 5.1 — IRS/ADIRS: Air Data and Inertial Reference",
+        "note": "",
+        "topic": "5.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "The air data modules (ADMs) in the air data system serve to:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "air data module",
+      "adirs"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "IRS/ADIRS: Air Data and Inertial Reference",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.1",
+        "title": "IRS/ADIRS: Air Data and Inertial Reference"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ILS pairs a localizer, which centres the aircraft on the runway centreline (lateral guidance), with a glideslope, which defines the descent path (vertical guidance). Together they are the precision approach reference displayed on the PFD and ND.",
+      "whyOthersAreWrong": {
+        "A": "Distance information on approach comes from DME or the FMC, not from the localizer; the glideslope gives a path, not an altitude readout.",
+        "C": "Neither ILS signal measures heading to a station or ground speed — those come from other sources (VOR/ADF bearings, IRS/GPS speed).",
+        "D": "Wind is computed by the FMC/ADIRU from air and ground vectors; the ILS transmits no wind data."
+      }
+    },
+    "id": "FAM-B737-M05-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance from the threshold (localizer) and altitude (glideslope)"
+      },
+      {
+        "id": "B",
+        "text": "Lateral guidance (localizer) and vertical guidance (glideslope)"
+      },
+      {
+        "id": "C",
+        "text": "Heading to the station (localizer) and ground speed (glideslope)"
+      },
+      {
+        "id": "D",
+        "text": "Wind direction (localizer) and wind speed (glideslope) at the runway"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — instrument landing system",
+        "note": "",
+        "topic": "5.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "In an ILS (instrument landing system), the two ground signals give the crew:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "ils",
+      "radio navigation"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Radio Navigation: VOR, ILS, DME, ADF",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.2",
+        "title": "Radio Navigation: VOR, ILS, DME, ADF"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "DME works by timing: the airborne interrogator and the ground transponder exchange pulses, and the system computes the slant-range distance to the station, displayed in nautical miles.",
+      "whyOthersAreWrong": {
+        "A": "Bearing is the VOR (or ADF) function; DME measures distance only.",
+        "B": "DME measures range along the slant path, not height above the station.",
+        "C": "Station identification is carried by the associated VOR/ILS audio ident, not generated by the DME measurement."
+      }
+    },
+    "id": "FAM-B737-M05-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The bearing of the aircraft from the ground station, in degrees"
+      },
+      {
+        "id": "B",
+        "text": "The altitude of the aircraft above the ground station's elevation"
+      },
+      {
+        "id": "C",
+        "text": "A continuous voice identification of the station being received"
+      },
+      {
+        "id": "D",
+        "text": "The slant-range distance from the aircraft to the ground station"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — distance measuring equipment",
+        "note": "",
+        "topic": "5.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "A DME (distance measuring equipment) installation provides the crew with:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "dme",
+      "radio navigation"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Radio Navigation: VOR, ILS, DME, ADF",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.2",
+        "title": "Radio Navigation: VOR, ILS, DME, ADF"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ADF receives a ground NDB and drives a bearing pointer showing the direction of the station relative to the aircraft's nose — a relative bearing. It is a simple, long-serving radio navigation aid, not a position or approach-path system.",
+      "whyOthersAreWrong": {
+        "B": "A single ADF bearing is one line of position, not a coordinate fix; position comes from the FMC blending several sources.",
+        "C": "Precision approach guidance is the ILS function; an NDB approach is non-precision.",
+        "D": "Waypoint distances are FMC computations from the active route, not ADF outputs."
+      }
+    },
+    "id": "FAM-B737-M05-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "The relative bearing to a non-directional beacon (NDB)"
+      },
+      {
+        "id": "B",
+        "text": "The exact geographic position of the aircraft in coordinates"
+      },
+      {
+        "id": "C",
+        "text": "A precision descent path to the runway threshold on approach"
+      },
+      {
+        "id": "D",
+        "text": "The distance remaining to the next waypoint in the flight plan"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — automatic direction finder",
+        "note": "",
+        "topic": "5.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "An ADF (automatic direction finder) installation gives the crew:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "adf",
+      "radio navigation"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Radio Navigation: VOR, ILS, DME, ADF",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.2",
+        "title": "Radio Navigation: VOR, ILS, DME, ADF"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "GNSS positioning is satellite ranging: the receiver times the signals from multiple satellites, converts the times into ranges, and solves for its position (and very accurate time). That position feeds the FMC's blended navigation solution.",
+      "whyOthersAreWrong": {
+        "A": "VOR/DME position fixing is the radio updating method used by the FMC when GNSS is unavailable — a different mechanism.",
+        "B": "Dead reckoning by integration describes the inertial (IRS) method, not satellite navigation.",
+        "D": "The database stores routes and waypoints; it does not contain the aircraft's live position."
+      }
+    },
+    "id": "FAM-B737-M05-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring the bearing and distance of two VOR/DME stations"
+      },
+      {
+        "id": "B",
+        "text": "Integrating accelerometer outputs from the moment of alignment"
+      },
+      {
+        "id": "C",
+        "text": "Timing signals from several satellites and computing the ranges to them"
+      },
+      {
+        "id": "D",
+        "text": "Reading the exact position stored in the navigation database at departure"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — satellite navigation (GNSS/GPS)",
+        "note": "",
+        "topic": "5.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A GPS/GNSS receiver determines the aircraft's position by:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "gnss",
+      "gps"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "GNSS and the Navigation Database Idea",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.3",
+        "title": "GNSS and the Navigation Database Idea"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Navigation data worldwide changes on the AIRAC cycle of 28 days. The FMC database is loaded as a new version on that cycle; an out-of-date database is a dispatch and data-integrity issue, not a minor detail.",
+      "whyOthersAreWrong": {
+        "A": "There is no weekly or automatic at-gate update; loading is a deliberate maintenance/crew data-loading task.",
+        "C": "Maintenance visit intervals do not set the data cycle — aeronautical data changes every 28 days regardless.",
+        "D": "An annual cycle would leave procedures and airways a year stale; the standard is the 28-day AIRAC cycle."
+      }
+    },
+    "id": "FAM-B737-M05-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 days, updated automatically whenever the aircraft is at a gate"
+      },
+      {
+        "id": "B",
+        "text": "28 days, the AIRAC cycle, loaded as a new database version"
+      },
+      {
+        "id": "C",
+        "text": "90 days, aligned with the aircraft's scheduled maintenance visits"
+      },
+      {
+        "id": "D",
+        "text": "12 months, renewed together with the aircraft's annual inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA Aeronautical Information Manual (AIM)",
+        "locator": "Navigation data — AIRAC 28-day cycle",
+        "note": "",
+        "topic": "5.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "The FMC navigation database — airways, waypoints, procedures and airport data — is kept current on a standard cycle of:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "fmc",
+      "navigation database",
+      "airac"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "GNSS and the Navigation Database Idea",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.3",
+        "title": "GNSS and the Navigation Database Idea"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The flight management computer computes position by blending its available sources — inertial reference, GNSS and radio (VOR/DME) updating — weighting them by availability and accuracy, which is why the FMC position stays trustworthy when any single source degrades.",
+      "whyOthersAreWrong": {
+        "B": "GNSS is a strong input but not the only one; the FMC solution is deliberately multi-source.",
+        "C": "The FMC compares and blends both sides' reference data; it is not a single unmonitored source.",
+        "D": "The position is initialised on the ground (typically from GNSS or the gate position) and then continuously computed in flight."
+      }
+    },
+    "id": "FAM-B737-M05-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "A blended solution that can combine IRS, GNSS and radio navigation updating"
+      },
+      {
+        "id": "B",
+        "text": "Always the raw GPS position, with all other sensors ignored in flight"
+      },
+      {
+        "id": "C",
+        "text": "Taken only from the captain's ADIRU, with no cross-checking at all"
+      },
+      {
+        "id": "D",
+        "text": "Entered manually by the crew at departure and never updated again"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 5.3 — GNSS and the Navigation Database Idea",
+        "note": "",
+        "topic": "5.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "The FMC's aircraft position is best described as:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "fmc",
+      "gnss",
+      "position"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "GNSS and the Navigation Database Idea",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.3",
+        "title": "GNSS and the Navigation Database Idea"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Altitude reporting is pressure altitude: the air data system (ADIRU side) supplies the aircraft's pressure altitude, and the transponder encodes it in its Mode C/S replies so ATC and TCAS users see a consistent flight level reference.",
+      "whyOthersAreWrong": {
+        "A": "The radio altimeter measures height above terrain for approach and EGPWS use; it is not the ATC reporting source.",
+        "B": "Altitude is supplied automatically from air data; the crew selects codes and modes, not altitude values.",
+        "C": "GPS altitude is geometric and differs from pressure altitude; ATC reporting is based on the pressure reference."
+      }
+    },
+    "id": "FAM-B737-M05-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The radio altimeter, so that ATC sees the height above the terrain below"
+      },
+      {
+        "id": "B",
+        "text": "A value typed into the transponder panel by the crew each hour"
+      },
+      {
+        "id": "C",
+        "text": "The GPS altitude computed from the satellite navigation solution"
+      },
+      {
+        "id": "D",
+        "text": "The air data system, which supplies pressure altitude to the transponder"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — ATC transponder and altitude reporting",
+        "note": "",
+        "topic": "5.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "For ATC altitude reporting, the transponder's altitude reply comes from:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "transponder",
+      "altitude reporting"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "ATC Transponder, TCAS and EGPWS",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.4",
+        "title": "ATC Transponder, TCAS and EGPWS"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "TCAS II resolves conflicts in the vertical plane only: it interrogates other aircraft's transponders, tracks the threat, and if needed issues an RA — climb or descend guidance presented on the displays with the vertical speed to fly. The crew responds to the RA; TCAS does not fly the manoeuvre itself.",
+      "whyOthersAreWrong": {
+        "A": "TCAS advisories are vertical (climb/descend), never turn instructions.",
+        "B": "TCAS does not command the autopilot; the crew flies the RA guidance manually.",
+        "D": "TCAS is an airborne, independent last-resort system; it does not ask ATC to resolve the conflict."
+      }
+    },
+    "id": "FAM-B737-M05-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "A spoken instruction to turn left or right away from the traffic"
+      },
+      {
+        "id": "B",
+        "text": "An automatic autopilot manoeuvre flown without any crew action"
+      },
+      {
+        "id": "C",
+        "text": "A vertical guidance command — climb or descend — shown with the required vertical speed"
+      },
+      {
+        "id": "D",
+        "text": "A message sent to ATC asking the controller to separate the aircraft in time"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — traffic alert and collision avoidance system (TCAS)",
+        "note": "",
+        "topic": "5.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "When TCAS computes that a collision risk exists, the resolution advisory (RA) it issues to the crew is:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "tcas",
+      "transponder"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "ATC Transponder, TCAS and EGPWS",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.4",
+        "title": "ATC Transponder, TCAS and EGPWS"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Basic GPWS reacts to what is already happening (descent rate, radio altitude, configuration). EGPWS adds a worldwide terrain database and the aircraft's position, so it can look ahead and warn of terrain in the flight path before the reactive modes would trigger.",
+      "whyOthersAreWrong": {
+        "A": "EGPWS uses the standard radio altimeter inputs; its advance is the database and look-ahead logic, not a longer-range altimeter.",
+        "C": "Terrain alerting is generated on board from the database; ATC is not in the loop.",
+        "D": "The weather radar paints weather, not the EGPWS terrain picture; the terrain display comes from the database."
+      }
+    },
+    "id": "FAM-B737-M05-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "A radio altimeter with twice the range of the standard unit"
+      },
+      {
+        "id": "B",
+        "text": "A terrain database and position-based look-ahead terrain alerting"
+      },
+      {
+        "id": "C",
+        "text": "A direct data link to ATC for terrain clearance instructions"
+      },
+      {
+        "id": "D",
+        "text": "Radar scanning of the terrain ahead using the weather radar antenna"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — ground proximity warning and EGPWS",
+        "note": "",
+        "topic": "5.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "EGPWS improves on the basic GPWS by adding:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "egpws",
+      "gpws",
+      "terrain"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "ATC Transponder, TCAS and EGPWS",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.4",
+        "title": "ATC Transponder, TCAS and EGPWS"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Radar weather detection is reflectivity: water droplets return energy, and the heavier and wetter the precipitation, the stronger the return and the higher the displayed level. The radar sees precipitation — it does not directly see turbulence, dry particles or temperature structure.",
+      "whyOthersAreWrong": {
+        "B": "Clear-air turbulence has no precipitation to reflect the radar energy; it is a classic radar blind spot.",
+        "C": "Dry snow and ice crystals reflect poorly compared with liquid water, so they display weakly or not at all.",
+        "D": "The radar measures returned microwave energy from hydrometeors, not temperature inversions."
+      }
+    },
+    "id": "FAM-B737-M05-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heavy precipitation — dense rain and wet hail in storm cells"
+      },
+      {
+        "id": "B",
+        "text": "Clear-air turbulence in a completely cloudless sky region"
+      },
+      {
+        "id": "C",
+        "text": "Dry snow falling at high altitude in thin cirrus cloud decks"
+      },
+      {
+        "id": "D",
+        "text": "Temperature inversions measured ahead of the aircraft nose"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — airborne weather radar principles",
+        "note": "",
+        "topic": "5.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "The weather radar detects weather by transmitting pulses and measuring what comes back; the strongest returns generally come from:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "weather radar",
+      "wxr"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "Weather Radar and Display Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.5",
+        "title": "Weather Radar and Display Sources"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NG has no separate radar scope: weather radar returns are drawn on the navigation displays over the route/terrain picture when a compatible ND mode and range are selected — the display source selection is part of reading the radar correctly.",
+      "whyOthersAreWrong": {
+        "A": "There is no dedicated radar display unit on the NG; the ND is the display source.",
+        "B": "The printer is an ACARS/flight deck printer; it does not produce radar pictures.",
+        "C": "The standby instrument shows attitude and basic data only; it carries no radar picture."
+      }
+    },
+    "id": "FAM-B737-M05-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "On a dedicated radar screen installed below the glareshield"
+      },
+      {
+        "id": "B",
+        "text": "Printed by the flight deck printer at regular time intervals"
+      },
+      {
+        "id": "C",
+        "text": "Only on the standby attitude instrument, superimposed on the attitude ball display"
+      },
+      {
+        "id": "D",
+        "text": "On the navigation displays (ND), superimposed on the navigation picture in the applicable modes"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 5.5 — Weather Radar and Display Sources",
+        "note": "",
+        "topic": "5.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "On the 737NG flight deck, the weather radar picture is presented to the crew:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "weather radar",
+      "display source",
+      "nd"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "Weather Radar and Display Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.5",
+        "title": "Weather Radar and Display Sources"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A transmitting weather radar concentrates microwave energy in a beam ahead of the nose. Personnel in the beam area are exposed to RF radiation, and the energy is an ignition concern around fuel vapours — so ground transmission is controlled, with the area ahead kept clear per the approved procedure.",
+      "whyOthersAreWrong": {
+        "A": "Cooling is not the constraint; the hazard is the transmitted energy itself.",
+        "C": "Ground returns clutter the picture but do not damage the displays.",
+        "D": "The antenna is not mechanically locked on the ground; the restriction is procedural, about radiation safety."
+      }
+    },
+    "id": "FAM-B737-M05-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "The radar's cooling fan cannot run on ground power alone"
+      },
+      {
+        "id": "B",
+        "text": "The transmitted microwave energy is a radiation hazard and an ignition concern in the beam area"
+      },
+      {
+        "id": "C",
+        "text": "Ground returns would permanently damage the navigation display screens"
+      },
+      {
+        "id": "D",
+        "text": "The radar antenna is mechanically locked by a ground pin whenever the aircraft is parked"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — weather radar ground operation safety",
+        "note": "",
+        "topic": "5.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Weather radar is not operated or tested transmitting on the ground when people or refuelling are in front of the aircraft because:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "weather radar",
+      "safety",
+      "servicing"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "Weather Radar and Display Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.5",
+        "title": "Weather Radar and Display Sources"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Air data starts at the skin: pitot probes and static ports feed the ADMs and ADIRUs. Covers left on, insect blockage, ice or contamination produce false airspeed and altitude — a recurring cause of serious events — so port condition is a genuine transit-check item.",
+      "whyOthersAreWrong": {
+        "A": "Probes and ports must be kept clean and un-painted per the approved data; coatings disturb the airflow and the sensing.",
+        "B": "The probes are the primary sensors for airspeed and altitude; nothing about them is decorative.",
+        "D": "Static ports are in continuous flight use by the air data system, not a ground-only check fitting."
+      }
+    },
+    "id": "FAM-B737-M05-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paint or polish on the probes improves the accuracy of the readings"
+      },
+      {
+        "id": "B",
+        "text": "The probes are decorative fairings and play no role whatsoever in flight data"
+      },
+      {
+        "id": "C",
+        "text": "Blocked ports corrupt the air data that the ADIRUs and the displays depend on"
+      },
+      {
+        "id": "D",
+        "text": "The static ports are only used on the ground for cabin pressure checks"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — pitot-static system care",
+        "note": "",
+        "topic": "5.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "Pitot and static port care matters to the navigation and air data systems because:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "pitot static",
+      "servicing",
+      "safety"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.6",
+    "tcTopicTitle": "Navigation Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.6",
+        "title": "Navigation Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The low-range radio altimeter is a short-range sensor: it times radar signals reflected from the ground and gives precise height above terrain from the ground up to roughly 2,500 ft, feeding approach displays, EGPWS and other low-altitude logic. Its antennas sit on the lower fuselage and must stay clean and unobstructed.",
+      "whyOthersAreWrong": {
+        "A": "Barometric altitude covers the cruise levels; the radio altimeter works only near the ground.",
+        "B": "Above its low range the system gives no valid reading; 10,000 ft is far outside it.",
+        "C": "The radio altimeter is a self-contained radar sensor and uses no satellites."
+      }
+    },
+    "id": "FAM-B737-M05-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sea level up to the aircraft's certified cruise altitude"
+      },
+      {
+        "id": "B",
+        "text": "The full final approach, from 10,000 ft down to the runway surface"
+      },
+      {
+        "id": "C",
+        "text": "Any height, because it uses the same satellites as the GPS"
+      },
+      {
+        "id": "D",
+        "text": "0 to about 2,500 ft above ground level, using antennas on the lower fuselage"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — radio altimeter",
+        "note": "",
+        "topic": "5.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "The radio (radar) altimeter system measures height above the terrain directly below the aircraft over a low range — of the order of:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "radio altimeter",
+      "servicing"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.6",
+    "tcTopicTitle": "Navigation Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.6",
+        "title": "Navigation Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The radome is a window for the radar: it must protect the antenna mechanically while being essentially transparent to microwave energy. Metallic structure or metallic paint would block or distort the beam, so radome condition and approved repair/paint only are servicing rules.",
+      "whyOthersAreWrong": {
+        "B": "Radomes are designed for their aerodynamic and bird-strike case, but material choice is driven by radar transparency, not unique strength.",
+        "C": "Weight is not the reason; a metal radome would defeat the radar behind it at any weight.",
+        "D": "GPS antennas are separate small antennas on the upper fuselage; the radome is not a GPS antenna."
+      }
+    },
+    "id": "FAM-B737-M05-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "The radar energy must pass through it with minimal loss or distortion"
+      },
+      {
+        "id": "B",
+        "text": "Composite is the only material strong enough for bird strike loads"
+      },
+      {
+        "id": "C",
+        "text": "Metal would make the nose too heavy for the aircraft's balance limits"
+      },
+      {
+        "id": "D",
+        "text": "The radome also serves as the primary antenna for the GPS receivers"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Navigation",
+        "doc": "FAA-H-8083-31A — Aviation Maintenance Technician Handbook: Airframe",
+        "locator": "Navigation systems — radome and weather radar installation",
+        "note": "",
+        "topic": "5.6"
+      }
+    ],
+    "status": "draft",
+    "stem": "The radome — the nose cone ahead of the weather radar — is made of non-metallic composite material because:",
+    "tags": [
+      "variant-737ng",
+      "navigation",
+      "radome",
+      "weather radar",
+      "servicing"
+    ],
+    "tcSectionCode": "34",
+    "tcSectionTitle": "B737 Familiarization - Navigation",
+    "tcTopicCode": "5.6",
+    "tcTopicTitle": "Navigation Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "B737 Familiarization - Navigation"
+      },
+      {
+        "code": "5.6",
+        "title": "Navigation Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]

@@ -1,0 +1,1055 @@
+[
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The NG's APU is the Honeywell 131-9B, a complete small gas turbine engine mounted in the tail cone. It burns jet fuel like the main engines and needs no engine running to work — that independence is the whole point of an APU.",
+      "whyOthersAreWrong": {
+        "A": "The APU is a gas turbine, not a diesel piston engine: a self-contained jet-fuel-burning engine that supplies its own generator and bleed air in one unit.",
+        "C": "The APU is a fuel-burning engine in its own right; it is not a turbine spun by engine bleed air.",
+        "D": "An APU produces power by burning fuel in a gas turbine; it is not an electrical converter in the equipment bay."
+      }
+    },
+    "id": "FAM-B737-M07-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "A small diesel piston engine in the aft fuselage that drives a generator and a separate bleed air compressor"
+      },
+      {
+        "id": "B",
+        "text": "The Honeywell 131-9B: a self-contained gas turbine engine installed in the tail cone of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "A bleed air turbine in the wing root that spins only when engine bleed air is ducted through it"
+      },
+      {
+        "id": "D",
+        "text": "An electric motor unit in the equipment bay that converts battery power into AC power and bleed air"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "EASA Type Certificate Data Sheet EASA.IM.A.120 (Boeing 737)",
+        "locator": "Auxiliary power unit - Honeywell 131-9B fit, 737NG models",
+        "note": "Type design data for the 737NG: APU model fitted.",
+        "topic": "7.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which APU is fitted to the 737NG, and what kind of machine is it?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "honeywell",
+      "131-9b"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The APU and Its Role on the NG",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.1",
+        "title": "The APU and Its Role on the NG"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU gives the aircraft its own electrical power and pneumatic (bleed) air supply independent of the main engines and of ground equipment. Its working life is mostly on the ground — powering the aircraft at the gate and starting the engines — with a back-up electrical role in flight.",
+      "whyOthersAreWrong": {
+        "A": "The APU produces no thrust for take-off; it supplies electrical power and bleed air only.",
+        "B": "The APU is a permanently installed tail-cone engine in daily ground use, not a deployable emergency device.",
+        "C": "Battery charging is a side effect of having AC power on line; the APU's role is supplying the aircraft's electrical and bleed systems."
+      }
+    },
+    "id": "FAM-B737-M07-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a third thrust engine used to shorten the take-off run on short runways at heavy weights"
+      },
+      {
+        "id": "B",
+        "text": "It is only an emergency ram air device that deploys if both engines fail during the cruise"
+      },
+      {
+        "id": "C",
+        "text": "It exists solely to charge the aircraft batteries while the aircraft is parked overnight"
+      },
+      {
+        "id": "D",
+        "text": "It is an independent source of electrical power and bleed air, mainly used when the engines are not running"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "FAA-H-8083-32A Aviation Maintenance Technician Handbook - Powerplant",
+        "locator": "Auxiliary Power Units - purpose and operation",
+        "note": "Generic gas turbine APU principles, starting and servicing practice.",
+        "topic": "7.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the APU's basic role on the 737NG?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "role"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The APU and Its Role on the NG",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.1",
+        "title": "The APU and Its Role on the NG"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU occupies its own compartment in the tail cone, behind the aft pressure bulkhead and separated as a fire zone. Its air inlet door in the upper fuselage skin opens for operation, and the exhaust leaves through the tail cone outlet — which is why the tail area is a heat and noise hazard zone on the ramp.",
+      "whyOthersAreWrong": {
+        "B": "The APU is in the tail cone, not under the wing box, and its exhaust does not leave through the wheel well.",
+        "C": "The APU is a separate engine in the tail with its own inlet door; it shares nothing with the No. 2 engine nacelle.",
+        "D": "The APU is not inside the pressure hull in the cargo ceiling, and it never exhausts into the fuselage."
+      }
+    },
+    "id": "FAM-B737-M07-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "It sits in a fire-protected compartment in the tail cone, breathes through an inlet door in the fuselage skin and exhausts through an outlet at the tail"
+      },
+      {
+        "id": "B",
+        "text": "It is installed under the center wing box beside the hydraulic bay, with its exhaust ducted out through the left wheel well doors"
+      },
+      {
+        "id": "C",
+        "text": "It shares the right engine nacelle with the No. 2 engine, drawing its intake air from the engine's fan stream at all times"
+      },
+      {
+        "id": "D",
+        "text": "It is mounted on the aft cargo compartment ceiling and exhausts into the aft fuselage, which is vented through the outflow valve"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - installation and compartment",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about the APU installation on the 737NG is correct?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "installation",
+      "tail-cone"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The APU and Its Role on the NG",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.1",
+        "title": "The APU and Its Role on the NG"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Starting an APU is a push-the-switch task because the ECU does the work: it opens the inlet door and fuel valve, engages the starter, schedules ignition and fuel, accelerates the APU to its governed speed, watches temperatures, pressures and speed throughout, and commands a protective shutdown if a limit is exceeded.",
+      "whyOthersAreWrong": {
+        "A": "The start is automatic and ECU-sequenced; the crew select START and monitor, they do not step the sequence manually.",
+        "B": "Power conversion is done by the generator and TR units; the ECU is the APU's engine control unit.",
+        "D": "The ECU is dedicated to the APU; it has nothing to do with the refuelling panel or the fuel quantity processor."
+      }
+    },
+    "id": "FAM-B737-M07-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "It only records APU running hours and fault codes for later maintenance use; the crew control the whole start sequence manually, step by step"
+      },
+      {
+        "id": "B",
+        "text": "It converts APU generator output into DC for the battery bus and has no part in controlling the engine itself"
+      },
+      {
+        "id": "C",
+        "text": "It sequences and monitors the whole start, governs the APU in operation, and shuts it down protectively if limits are exceeded"
+      },
+      {
+        "id": "D",
+        "text": "It is the refuelling panel's processor borrowed for APU starts, and it returns to fuel duties once the APU is running"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - electronic control unit functions",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the APU electronic control unit (ECU) do?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "ecu",
+      "control"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "APU Controls and Starting",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.2",
+        "title": "APU Controls and Starting"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The 131-9B is cranked by an electric starter motor fed from the aircraft's DC battery system — an APU start on battery power alone is a normal, everyday operation. The ECU brings in the fuel shutoff valve, ignition and fuel scheduling as speed rises, then cuts the starter out as the APU takes over.",
+      "whyOthersAreWrong": {
+        "A": "APU starting is electric, from the battery system; no ground air cart is needed or used.",
+        "B": "There is no hand cranking provision; the starter motor does the cranking under ECU control.",
+        "D": "The start uses DC battery power through a starter motor, not AC motoring of the generator, and battery-only starts are normal."
+      }
+    },
+    "id": "FAM-B737-M07-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "With a pneumatic starter fed from a ground air cart, because the APU has no electrical starting system fitted"
+      },
+      {
+        "id": "B",
+        "text": "By hand cranking through an access panel in the tail cone until the turbine lights off and accelerates"
+      },
+      {
+        "id": "C",
+        "text": "By an electric starter motor powered from the aircraft battery system, with the ECU adding ignition and fuel as the APU accelerates"
+      },
+      {
+        "id": "D",
+        "text": "By motoring the APU generator with external AC ground power, which is why an APU start is completely impossible on battery power alone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "FAA-H-8083-32A Aviation Maintenance Technician Handbook - Powerplant",
+        "locator": "Auxiliary Power Units - starting systems",
+        "note": "Generic gas turbine APU principles, starting and servicing practice.",
+        "topic": "7.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is the APU started on the 737NG?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "starting",
+      "starter"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "APU Controls and Starting",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.2",
+        "title": "APU Controls and Starting"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "GEN OFF BUS is an availability light, not a failure light: it shows the APU is up to speed and its generator is ready, but the generator breaker is open and the generator is not yet powering a transfer bus. Selecting the APU generator to a bus puts the light out.",
+      "whyOthersAreWrong": {
+        "A": "The light simply means 'not connected yet'; a generator failure is shown by other annunciations and the light is expected on before the generator is selected on.",
+        "B": "The light comes on when the APU reaches its governed condition ready to load, not during the acceleration.",
+        "C": "The fire procedure shuts the APU down entirely; GEN OFF BUS is a normal pre-connection indication."
+      }
+    },
+    "id": "FAM-B737-M07-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "That the APU generator has failed and can never be connected to the bus system again during that flight"
+      },
+      {
+        "id": "B",
+        "text": "That the APU is still accelerating and its generator output is not yet stable enough to accept any load"
+      },
+      {
+        "id": "C",
+        "text": "That the APU fire handle has been pulled, so the generator field has been tripped as part of the fire procedure"
+      },
+      {
+        "id": "D",
+        "text": "That the APU generator is available — running at governed speed — but is not yet connected to the AC bus system"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - generator off bus indication",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the APU GEN OFF BUS light tell the crew?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "gen-off-bus",
+      "indication"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "APU Controls and Starting",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.2",
+        "title": "APU Controls and Starting"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The 131-9B drives a load compressor alongside its power section. Its air enters the aircraft pneumatic manifold and does the two classic ground jobs of bleed air: running the air conditioning packs at the gate and supplying the air turbine starters to start the main engines.",
+      "whyOthersAreWrong": {
+        "A": "APU bleed is made on the spot by the APU's own load compressor; no bleed air is stored from a previous flight.",
+        "B": "The load compressor is mechanically driven by the APU turbine shaft, not by an electric motor fed from the generator.",
+        "C": "Bleed air is taken from the load compressor, never from the exhaust, which leaves through the tail outlet."
+      }
+    },
+    "id": "FAM-B737-M07-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "From the main engines' bleed ducts, stored in a pressure vessel during the previous flight for use at the gate"
+      },
+      {
+        "id": "B",
+        "text": "From an electric cabin compressor that the APU generator drives whenever bleed air is selected on"
+      },
+      {
+        "id": "C",
+        "text": "From the APU's exhaust, cooled and ducted forward into the pneumatic manifold for cabin use"
+      },
+      {
+        "id": "D",
+        "text": "From a load compressor driven by the APU; it feeds the pneumatic system for air conditioning packs and for engine starting"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - load compressor and bleed supply",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Where does APU bleed air come from, and what is it used for on the ground?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "bleed",
+      "load-compressor"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "APU Bleed and Electrical Supply on the Ground",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.3",
+        "title": "APU Bleed and Electrical Supply on the Ground"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The starter and the packs draw on the same APU bleed supply. Reducing pack demand for the start leaves the bleed pressure and flow the air turbine starter needs — the sharing is the procedure point taught in Lesson 7.3.",
+      "whyOthersAreWrong": {
+        "B": "The packs are bleed-air driven, not electric loads on the APU generator; the limit being managed here is bleed air, not electrical load.",
+        "C": "APU bleed is precisely what turns the starter; reducing pack demand shares that air with the starter, it does not cut the starter off.",
+        "D": "Pack demand does not reverse the load compressor; the reduction is a simple sharing of a limited bleed supply."
+      }
+    },
+    "id": "FAM-B737-M07-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "To leave enough bleed air pressure and flow for the engine's air turbine starter"
+      },
+      {
+        "id": "B",
+        "text": "Because the packs are electrically powered and would overload the APU generator during the start"
+      },
+      {
+        "id": "C",
+        "text": "To stop bleed air reaching the starter, so the engine can only be started with a ground air cart"
+      },
+      {
+        "id": "D",
+        "text": "Because pack operation would reverse the APU load compressor and stall the APU during cranking"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "Lesson 7.3 — APU bleed on the ground: sharing bleed between packs and engine starting",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "An engine start is about to be made using APU bleed air. Why is air conditioning pack demand commonly reduced for the start?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "bleed",
+      "engine start"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "APU Bleed and Electrical Supply on the Ground",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.3",
+        "title": "APU Bleed and Electrical Supply on the Ground"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "In flight the APU's useful role is electrical: it can back up a failed engine generator. Bleed extraction in flight is the limited side — the load compressor can only deliver useful pressure at lower altitudes and the ECU protects the APU by managing the load. The exact altitude and load limits are manual values, parked in this course's VALIDAR log.",
+      "whyOthersAreWrong": {
+        "A": "APU capability in flight is limited, especially on the bleed side; it is not an unrestricted engine substitute.",
+        "B": "An in-flight APU start for electrical back-up is a normal procedure after a generator failure.",
+        "D": "It is the electrical supply that remains available in flight; bleed is the limited side, not the other way round."
+      }
+    },
+    "id": "FAM-B737-M07-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU can replace a failed engine for bleed and electrical purposes without any restriction at any altitude"
+      },
+      {
+        "id": "B",
+        "text": "The APU may never be started in flight under any circumstances, even after an engine generator failure"
+      },
+      {
+        "id": "C",
+        "text": "The APU can be used in flight as an electrical power source, while bleed air extraction is limited to lower altitudes and lighter loads"
+      },
+      {
+        "id": "D",
+        "text": "In flight the APU supplies bleed air only, because its generator is disconnected automatically by the bus system above the transition altitude"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - in-flight use and load limits",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about APU use in flight on the 737NG is correct at familiarization depth?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "limits",
+      "in-flight"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "APU Bleed and Electrical Supply on the Ground",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.3",
+        "title": "APU Bleed and Electrical Supply on the Ground"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU breathes through an inlet door in the fuselage skin above the tail cone compartment. Selecting the APU on drives the door open; shutting the APU down closes it again. A door that fails to open means no start — the ECU will not run the APU without its air supply.",
+      "whyOthersAreWrong": {
+        "A": "The door is a powered, moving door that opens and closes with APU operation; it is not fixed open.",
+        "C": "The APU breathes through its inlet door on the ground and in flight; the exhaust outlet is never an intake.",
+        "D": "The inlet door is an operating part of the aircraft worked by the control system, not a panel removed by maintenance."
+      }
+    },
+    "id": "FAM-B737-M07-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inlet door is fixed open at all times, because the tail cone compartment is ventilated by ram air in flight"
+      },
+      {
+        "id": "B",
+        "text": "The inlet door opens for APU operation and closes again on shutdown, under ECU and master switch control"
+      },
+      {
+        "id": "C",
+        "text": "The inlet door opens only in flight, because on the ground the APU breathes through the exhaust outlet in reverse"
+      },
+      {
+        "id": "D",
+        "text": "The inlet door is a maintenance panel that is removed before an APU run and refitted after the run is finished"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - air inlet door operation",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "What happens at the APU air inlet when the APU is started and shut down?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "inlet-door"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "APU Bleed and Electrical Supply on the Ground",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.3",
+        "title": "APU Bleed and Electrical Supply on the Ground"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The ECU protects the machine without waiting for the crew: overspeed, low oil pressure, high oil temperature, fire and similar limit exceedances command an immediate automatic shutdown, closing the APU fuel valve and removing the ready-to-load state. The crew then work the applicable checklist.",
+      "whyOthersAreWrong": {
+        "A": "Fire is only one of several protective shutdown triggers; the ECU also shuts the APU down for overspeed and oil system faults.",
+        "C": "Tank quantity is not an ECU shutdown trigger; the APU simply stops from fuel starvation only if the tank actually empties.",
+        "D": "Cabin door state has no connection to APU control; protective shutdowns are engine-condition driven."
+      }
+    },
+    "id": "FAM-B737-M07-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a fire warning: every other fault is left for the crew to judge, because an automatic shutdown could strand the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Conditions such as overspeed, low oil pressure, high oil temperature or an APU fire — faults that would destroy the APU or endanger the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "A low fuel quantity in the No. 1 main tank, because the ECU protects the engines' fuel supply by stopping the APU first"
+      },
+      {
+        "id": "D",
+        "text": "A passenger door being opened while the APU is running, detected through the door warning system in the tail cone"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "FAA-H-8083-32A Aviation Maintenance Technician Handbook - Powerplant",
+        "locator": "Auxiliary Power Units - protective shutdown features",
+        "note": "Generic gas turbine APU principles, starting and servicing practice.",
+        "topic": "7.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which faults will cause the ECU to shut the APU down automatically (a protective shutdown)?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "protective-shutdown"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "APU Indications, Limits and Shutdown Logic",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.4",
+        "title": "APU Indications, Limits and Shutdown Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU panel keeps it simple: an exhaust gas temperature gauge for the APU, and a small set of annunciators — LOW OIL PRESSURE and OVERSPEED for protective conditions, FAULT for a shutdown fault, and MAINT to tell the crew the APU has a problem that maintenance must know about but that does not itself shut the APU down.",
+      "whyOthersAreWrong": {
+        "A": "The APU has no digital gauge set of its own; its panel is an EGT gauge plus annunciator lights.",
+        "B": "The crew get an EGT gauge and several annunciator lights, not a single running light.",
+        "C": "The APU is a single-spool machine monitored by EGT and warning lights; it has no N1/N2/fuel flow display set like the main engines."
+      }
+    },
+    "id": "FAM-B737-M07-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "A full set of digital engine gauges duplicated from the main engine displays on the center instrument panel"
+      },
+      {
+        "id": "B",
+        "text": "Only a single green light showing the APU is running; all other information is available only to maintenance on a laptop"
+      },
+      {
+        "id": "C",
+        "text": "N1, N2, fuel flow and vibration readouts identical in format to the CFM56 engine indications used in flight"
+      },
+      {
+        "id": "D",
+        "text": "An EGT gauge for the APU, plus annunciator lights including LOW OIL PRESSURE, FAULT, OVERSPEED and MAINT"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - control panel indications and annunciators",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "What indications does the APU control panel give the crew?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "panel",
+      "indications"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "APU Indications, Limits and Shutdown Logic",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.4",
+        "title": "APU Indications, Limits and Shutdown Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Shutting a gas turbine down while it is still heat-soaked from load work invites distortion and damage. After the bleed load is removed, the ECU holds the APU running unloaded for a timed cool-down before completing the shutdown; the exact cool-down period is a manual value and is parked in this course's VALIDAR log.",
+      "whyOthersAreWrong": {
+        "B": "Door sensors are not part of APU shutdown logic; the cool-down is an engine protection function.",
+        "C": "The fuel valve closes as part of the shutdown sequence; feed line fuel is not burned off as a condition of stopping.",
+        "D": "Battery charging state plays no part in the shutdown timing; the delay is a thermal protection for the turbine."
+      }
+    },
+    "id": "FAM-B737-M07-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the ECU first runs the APU unloaded for a timed cool-down period, protecting the turbine from a hot shutdown"
+      },
+      {
+        "id": "B",
+        "text": "Because the generator must stay on line until the passengers have left, which the ECU detects from the door sensors"
+      },
+      {
+        "id": "C",
+        "text": "Because the fuel in the APU feed line has to be burned off completely before the fuel valve is allowed to close"
+      },
+      {
+        "id": "D",
+        "text": "Because the starter motor has to recharge the battery first, and the APU keeps running until the battery is full again"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - normal shutdown and cool-down",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why does the APU not stop the instant it is switched off after supplying bleed air?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "cooldown",
+      "shutdown"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "APU Indications, Limits and Shutdown Logic",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.4",
+        "title": "APU Indications, Limits and Shutdown Logic"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "The APU ground control panel in the main landing gear wheel well exists for exactly this case: it carries an APU fire warning horn and light for people outside the aircraft, and a shutoff control that stops the APU and closes its fuel valve without anyone entering the flight deck.",
+      "whyOthersAreWrong": {
+        "A": "Ground shutdown from the wheel well panel is a designed function; nobody has to wait for the flight deck handle.",
+        "C": "The refuelling panel controls tank refuel valves, not the APU; the ground APU control point is the wheel well panel.",
+        "D": "Pulling the battery is not the procedure and would not be a controlled APU shutdown; the wheel well panel is the designed response."
+      }
+    },
+    "id": "FAM-B737-M07-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "They cannot: only the flight deck fire handle can shut the APU down, so they must wait for a crew member to arrive"
+      },
+      {
+        "id": "B",
+        "text": "From the APU ground control panel in the main gear wheel well, which gives a fire warning horn and a means to shut the APU down"
+      },
+      {
+        "id": "C",
+        "text": "By closing the APU fuel spar valve at the refuelling panel, which is the ground crew's APU emergency control point"
+      },
+      {
+        "id": "D",
+        "text": "By disconnecting the aircraft battery in the electronics equipment bay, which removes all electrical power and stops the APU within seconds"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "Hangar 101 — B737 Familiarization course material",
+        "locator": "ATA 49 APU - ground control panel and fire warning",
+        "note": "Course source; confronted against public anchors - see confrontation.md.",
+        "topic": "7.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "A fire warning sounds for the APU while the aircraft is on the ground with no crew aboard. How can ground personnel respond?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "ground-control-panel",
+      "safety"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "APU Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.5",
+        "title": "APU Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "A running APU is a live jet engine at head height: the inlet can pull loose objects and clothing in, the exhaust leaves the tail outlet hot enough to burn and to blast, and the noise demands hearing protection. The tail cone area gets the same respect as the area around a main engine.",
+      "whyOthersAreWrong": {
+        "A": "The APU generator produces ordinary AC power; there is no radiation or special magnetic hazard at the tail.",
+        "B": "There are no hydraulic accumulators in the APU compartment; the hazards are suction, heat, blast and noise.",
+        "D": "APU compartment drains and ventilation route any leakage overboard, not into the cargo hold, and gas checks are not the ramp routine."
+      }
+    },
+    "id": "FAM-B737-M07-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radiation from the APU generator and a magnetic field around the tail cone that affects pacemakers and tools"
+      },
+      {
+        "id": "B",
+        "text": "Hydraulic pressure stored in the APU compartment accumulators, which can move the tail cone doors without warning"
+      },
+      {
+        "id": "C",
+        "text": "Intake suction at the inlet door, very hot exhaust gas at the tail outlet, and noise — the tail area is treated as a live engine zone"
+      },
+      {
+        "id": "D",
+        "text": "Fuel vapour vented from the APU compartment into the aft cargo hold, which ground crew must check with a gas detector first"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "FAA-H-8083-32A Aviation Maintenance Technician Handbook - Powerplant",
+        "locator": "Auxiliary Power Units - ground safety around the APU",
+        "note": "Generic gas turbine APU principles, starting and servicing practice.",
+        "topic": "7.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "What are the main APU hazards for people working around the tail on the ramp?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "hazards",
+      "exhaust"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "APU Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.5",
+        "title": "APU Servicing and Safety"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-B737",
+    "explanation": {
+      "correct": "Transit attention to the APU is external and simple: oil quantity state, a clean and undamaged inlet and exhaust, no obstruction or FOD, and a dry compartment — fuel or oil at the drains or on the cowl doors means a leak to report. Anything deeper belongs to scheduled maintenance and the manual.",
+      "whyOthersAreWrong": {
+        "B": "Bottle weighing, ECU opening and overspeed trip tests are scheduled maintenance tasks, not transit check items.",
+        "C": "Nothing is drained into the compartment, starter brush checks are shop tasks, and the load compressor is an air machine with no hydraulic oil top-up.",
+        "D": "The APU is checked externally at transit like every other system; it is far from a sealed, never-inspected unit."
+      }
+    },
+    "id": "FAM-B737-M07-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "Check the APU oil quantity, inspect the inlet and exhaust for damage or obstruction, and look for fuel or oil leaks around the compartment and its drains"
+      },
+      {
+        "id": "B",
+        "text": "Remove the APU fire extinguishing bottle for weighing, open the ECU for a visual check of its circuit boards, and run a full overspeed trip test at every transit"
+      },
+      {
+        "id": "C",
+        "text": "Drain the APU fuel filter bowl into the compartment, check the starter brushes for length, and top up the load compressor with hydraulic oil"
+      },
+      {
+        "id": "D",
+        "text": "Nothing at all: the APU is a sealed unit that is only ever inspected when it is removed from the aircraft for overhaul"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "B737 Familiarization - Auxiliary Power Unit",
+        "doc": "FAA-H-8083-32A Aviation Maintenance Technician Handbook - Powerplant",
+        "locator": "Auxiliary Power Units - servicing and inspection",
+        "note": "Generic gas turbine APU principles, starting and servicing practice.",
+        "topic": "7.5"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which items belong to a transit check of the APU?",
+    "tags": [
+      "variant-737ng",
+      "apu",
+      "servicing",
+      "oil"
+    ],
+    "tcSectionCode": "49",
+    "tcSectionTitle": "B737 Familiarization - Auxiliary Power Unit",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "APU Servicing and Safety",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "B737 Familiarization - Auxiliary Power Unit"
+      },
+      {
+        "code": "7.5",
+        "title": "APU Servicing and Safety"
+      }
+    ],
+    "version": 1
+  }
+]
