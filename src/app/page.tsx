@@ -11,6 +11,7 @@ import {
   BookOpen,
   PenLine,
   FileCheck2,
+  Gift,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -333,6 +334,35 @@ export default function HomePage() {
               <p className="font-mono text-xs font-semibold leading-relaxed text-[#fbbf24] md:text-sm">
                 {anchorLine}
               </p>
+
+              {/* Garantias junto aos CTAs (ordem do dono, 14/dez/2026
+                  — «deixar isso claro já na landing»): o nível
+                  gratuito que se liga no registo e a garantia de
+                  reembolso de 7 dias. São factos já vigentes
+                  (insMayP · Termos tmS4P3 · FAQ hpFaq4/5); aqui só
+                  ganham visibilidade na entrada — fecha a lacuna de
+                  comunicação nº 1 (a entrada não dizia que o
+                  gratuito começa no registo). */}
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div className="flex gap-3 rounded-2xl border border-white/15 bg-white/5 p-4">
+                  <Gift className="mt-0.5 h-5 w-5 shrink-0 text-[#fbbf24]" />
+                  <div>
+                    <div className="text-sm font-bold text-white">{t('hmGuarFreeT')}</div>
+                    <p className="mt-1 text-sm leading-relaxed text-white/70">
+                      {t('hmGuarFreeP')}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex gap-3 rounded-2xl border border-white/15 bg-white/5 p-4">
+                  <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#fbbf24]" />
+                  <div>
+                    <div className="text-sm font-bold text-white">{t('hmGuarRefundT')}</div>
+                    <p className="mt-1 text-sm leading-relaxed text-white/70">
+                      {t('hmGuarRefundP')}
+                    </p>
+                  </div>
+                </div>
+              </div>
 
               {/* NF-02 (dono, 3/dez): contadores públicos da comunidade
                   — números reais de /api/community/stats; o componente
