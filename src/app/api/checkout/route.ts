@@ -1,8 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUserId } from '@/lib/serverAuth';
+import { prisma } from '@/lib/prisma';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
 import { getProduct } from '@/lib/families';
 import { resolveUpgrade } from '@/lib/upgradeServer';
+import { TRIAL_PERIOD_DAYS, shouldOfferTrial, trialKeepsFounderPrice } from '@/lib/trialRules';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
 export async function POST(req: NextRequest) {
@@ -148,10 +150,42 @@ export async function POST(req: NextRequest) {
     }
   }
 
+  // Trial gratuito de 7 dias (aprovação do dono, 14/dez/2026; regras
+  // puras em lib/trialRules): SÓ no plano mensal, SÓ em produto com
+  // mensal elegível, e SÓ se a conta nunca usou o seu trial (linha em
+  // TrialRedemption — a linha nasce no webhook, quando a subscrição
+  // entra em "trialing"; aqui faz-se apenas a LEITURA). Leitura
+  // defensiva, no padrão da casa: se a tabela ainda não existir em
+  // produção (SQL manual do dono pendente), NÃO se oferece trial e o
+  // checkout segue exactamente como hoje — nunca se promete um trial
+  // que a casa não consegue registar, e nunca se parte uma compra.
+  // Sem cartão à entrada: com trial, a sessão usa
+  // payment_method_collection 'if_required' — nada é devido no
+  // arranque, logo o Stripe não exige método de pagamento; a primeira
+  // cobrança acontece no fim do trial, se o aluno não cancelar.
+  // Preço de fundador: a subscrição nasce com o preço configurado
+  // NESTE momento e o Stripe nunca o troca na mesma subscrição —
+  // trials iniciados até 31/mai/2027 (envs a apontar para os preços
+  // fundador) mantêm esse preço enquanto a subscrição viver; o
+  // metadata regista a regra aplicada no arranque.
+  let offerTrial = false;
+  if (planType === 'monthly') {
+    try {
+      const used = await prisma.trialRedemption.findUnique({
+        where: { userId },
+        select: { id: true },
+      });
+      offerTrial = shouldOfferTrial({ plan, licence, hasUsedTrial: !!used });
+    } catch {
+      offerTrial = false;
+    }
+  }
+
   const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
   const checkout = await stripe.checkout.sessions.create({
     mode,
     line_items: [{ price, quantity: 1 }],
+    ...(offerTrial ? { payment_method_collection: 'if_required' as const } : {}),
     // Campo de código promocional no Stripe: é onde os cupons do Hub
     // One (emitidos pelo admin contra o saldo de pontos do usuário)
     // são aplicados na compra (30/nov/2026). Com o cupão do desconto de
@@ -166,12 +200,33 @@ export async function POST(req: NextRequest) {
       userId,
       licence,
       planType,
+      ...(offerTrial ? { trial: String(TRIAL_PERIOD_DAYS) } : {}),
       ...(upgradeFrom
         ? { upgradeFrom, upgradeDiscountCents: String(upgradeDiscountCents) }
         : {}),
     },
     ...(mode === 'subscription'
-      ? { subscription_data: { metadata: { userId, licence, planType } } }
+      ? {
+          subscription_data: {
+            metadata: {
+              userId,
+              licence,
+              planType,
+              ...(offerTrial
+                ? {
+                    trial: String(TRIAL_PERIOD_DAYS),
+                    trialFounderPrice: trialKeepsFounderPrice(Date.now())
+                      ? 'honoured'
+                      : 'standard',
+                  }
+                : {}),
+            },
+            // O trial define-se AQUI, no código da sessão — não no
+            // objecto de preço Stripe (nota do parecer): a sessão de
+            // preços do dono não depende desta decisão.
+            ...(offerTrial ? { trial_period_days: TRIAL_PERIOD_DAYS } : {}),
+          },
+        }
       : // Compras únicas também geram fatura no Stripe (assinatura já
         // fatura automaticamente) — é a fatura do histórico de compras.
         { invoice_creation: { enabled: true } }),

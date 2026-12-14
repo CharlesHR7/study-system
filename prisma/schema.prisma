@@ -52,6 +52,7 @@ model User {
   meritEvents MeritEvent[]
   meritVisibility MeritVisibility?
   purchases Purchase[]
+  trialRedemption TrialRedemption?
   disputes Dispute[]
   billingProfile BillingProfile?
   studyScores StudyScore[]
@@ -186,6 +187,28 @@ model Purchase {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+// Trial gratuito de 7 dias (aprovação do dono, 14/dez/2026; parecer
+// auditoria/parecer-trial-7-dias-2026-12-14.md): UM trial por CONTA,
+// só em planos mensais, sem cartão à entrada. A linha nasce no
+// webhook quando a subscrição entra em "trialing" — userId @unique
+// é a guarda dura contra repetição na mesma conta (contas múltiplas
+// são o resíduo aceite no parecer). productKey = o produto mensal
+// escolhido; endsAt = fim do trial (trial_end da subscrição).
+// A tabela em produção cria-se pelo SQL manual do dono
+// (trial-redemption-prod.sql); até lá, checkout e webhook tratam a
+// ausência da tabela de forma defensiva (sem trial, sem erro).
+model TrialRedemption {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  productKey String  // valor `licence` do metadata: um produto com plano mensal (lib/trialRules)
+  stripeSubscriptionId String?
+  startedAt DateTime @default(now())
+  endsAt    DateTime?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
 // Registo de eventos do webhook do Stripe (CRIT-1 completo, Bloco 1,

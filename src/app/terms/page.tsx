@@ -125,6 +125,9 @@ export default async function TermsPage() {
               <p>
                 <T k="tmS4P4" />
               </p>
+              <p>
+                <T k="tmS4P5" />
+              </p>
             </section>
 
             <section className="space-y-2">

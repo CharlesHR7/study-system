@@ -64,14 +64,24 @@ function subscriptionPeriodEnd(sub: any): Date | null {
   return typeof sec === 'number' && Number.isFinite(sec) ? new Date(sec * 1000) : null;
 }
 
-async function retrievePeriodEnd(stripe: any, subscriptionId: unknown): Promise<Date | null> {
+async function retrieveSubscription(stripe: any, subscriptionId: unknown): Promise<any | null> {
   if (typeof subscriptionId !== 'string' || !subscriptionId) return null;
   try {
-    const sub = await stripe.subscriptions.retrieve(subscriptionId);
-    return subscriptionPeriodEnd(sub);
+    return await stripe.subscriptions.retrieve(subscriptionId);
   } catch {
     return null;
   }
+}
+
+async function retrievePeriodEnd(stripe: any, subscriptionId: unknown): Promise<Date | null> {
+  const sub = await retrieveSubscription(stripe, subscriptionId);
+  return sub ? subscriptionPeriodEnd(sub) : null;
+}
+
+// Fim do trial de uma subscrição em "trialing" (trial_end, segundos).
+function subscriptionTrialEnd(sub: any): Date | null {
+  const sec = sub?.trial_end;
+  return typeof sec === 'number' && Number.isFinite(sec) ? new Date(sec * 1000) : null;
 }
 
 // ─── Disputas bancárias (chargebacks) — política do dono, 4/dez/2026 ──
@@ -371,11 +381,36 @@ export async function POST(req: NextRequest) {
 async function processEvent(event: any, stripe: any): Promise<NextResponse> {
   if (event.type === 'checkout.session.completed') {
     const s: any = event.data.object;
-    // Só concede com o pagamento efetivamente confirmado (sessões com
-    // métodos assíncronos podem "completar" ainda não pagas).
+    const metaUserId = s?.metadata?.userId;
+    const metaLicence = s?.metadata?.licence;
+    const metaPlanType: string =
+      s?.metadata?.planType ?? (s?.mode === 'subscription' ? 'subscription' : 'one-time');
+
+    // Trial gratuito de 7 dias (aprovação do dono, 14/dez/2026): uma
+    // sessão MENSAL com trial e sem cartão à entrada completa com
+    // payment_status 'no_payment_required' — nada é devido durante o
+    // trial. A concessão faz-se na mesma, MAS só com a subscrição
+    // real verificada em estado "trialing" na API do Stripe (o
+    // metadata é nosso, mas o estado que autoriza acesso lê-se da
+    // subscrição, nunca da sessão). Qualquer outra sessão não paga
+    // mantém o comportamento de sempre: não concede.
+    let trialSub: any = null;
     if (s?.payment_status !== 'paid') {
-      return NextResponse.json({ ok: true, received: true, granted: false });
+      if (
+        metaPlanType === 'monthly' &&
+        s?.mode === 'subscription' &&
+        typeof s?.subscription === 'string' &&
+        s.subscription
+      ) {
+        trialSub = await retrieveSubscription(stripe, s.subscription);
+      }
+      if (!trialSub || trialSub.status !== 'trialing') {
+        // Só concede com o pagamento efetivamente confirmado (sessões
+        // com métodos assíncronos podem "completar" ainda não pagas).
+        return NextResponse.json({ ok: true, received: true, granted: false });
+      }
     }
+    const trialEndsAt: Date | null = trialSub ? subscriptionTrialEnd(trialSub) : null;
 
     // CRIT-1 containment (Block 0, 4 Dec 2026): minimal per-session
     // idempotency guard. The Purchase row for a session is written at
@@ -407,10 +442,9 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
         }
       } catch { /* lookup unavailable = proceed exactly as before */ }
     }
-    const userId = s?.metadata?.userId;
-    const licence = s?.metadata?.licence;
-    const planType: string =
-      s?.metadata?.planType ?? (s?.mode === 'subscription' ? 'subscription' : 'one-time');
+    const userId = metaUserId;
+    const licence = metaLicence;
+    const planType: string = metaPlanType;
     const amountCents: number | null =
       typeof s?.amount_total === 'number' ? s.amount_total : null;
     const currency: string | null = typeof s?.currency === 'string' ? s.currency : null;
@@ -445,7 +479,9 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
       userId && licence === 'logbook' ? await retrievePeriodEnd(stripe, s?.subscription) : null;
     const monthlyPeriodEnd =
       userId && licence && licence !== 'logbook' && planType === 'monthly'
-        ? await retrievePeriodEnd(stripe, s?.subscription)
+        ? trialSub
+          ? subscriptionPeriodEnd(trialSub)
+          : await retrievePeriodEnd(stripe, s?.subscription)
         : null;
     let stripeInvoiceId: string | null = null;
     let invoiceUrl: string | null = null;
@@ -519,7 +555,13 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
           // mantém esse fim: a extensão parte dele, nunca o encurta.)
           let monthlyExpiresAt: Date | null = null;
           if (planType === 'monthly') {
-            monthlyExpiresAt = monthlyPeriodEnd;
+            // Em trial, a vigência concedida é o FIM DO TRIAL
+            // (trial_end): quando o trial converte, o ramo
+            // customer.subscription.updated estende a vigência para o
+            // fim do período pago; se a subscrição morre no fim do
+            // trial (sem método de pagamento), o ramo
+            // customer.subscription.deleted rebaixa para basic.
+            monthlyExpiresAt = trialEndsAt ?? monthlyPeriodEnd;
             purchaseExpiresAt = monthlyExpiresAt;
           }
           for (const licenseId of targets) {
@@ -611,6 +653,33 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
           });
         }
       });
+    }
+
+    // Registo do trial (aprovação do dono, 14/dez/2026): a conta
+    // gastou o seu único trial. Escreve-se DEPOIS da transacção de
+    // concessão (só com a concessão gravada) e é FAIL-SOFT de
+    // propósito: se a tabela TrialRedemption ainda não existir em
+    // produção (SQL manual do dono), a concessão fica de pé e o erro
+    // fica no log — nunca se desfaz um acesso por causa do registo.
+    // update vazio: a PRIMEIRA utilização é a que conta; uma segunda
+    // subscrição em trial (corrida entre dois checkouts) não
+    // sobrescreve o registo original.
+    if (trialSub && userId && licence) {
+      try {
+        await prisma.trialRedemption.upsert({
+          where: { userId },
+          update: {},
+          create: {
+            userId,
+            productKey: licence,
+            stripeSubscriptionId: typeof s?.subscription === 'string' ? s.subscription : null,
+            startedAt: new Date(),
+            endsAt: trialEndsAt ?? monthlyPeriodEnd,
+          },
+        });
+      } catch (e) {
+        console.error('[trial] redemption record failed (grant stands):', e);
+      }
     }
 
     // F17 (decisão + emenda do dono, 3/dez/2026): um passe de 12 meses
