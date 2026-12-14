@@ -21,7 +21,8 @@ import {
   FAMILIES,
   getFamily,
   licenceProducts,
-  familyQuestions,
+  familyUniqueQuestions,
+  famFamiliarizationQuestions,
   parsePrice,
   fmtPrice,
   type Family,
@@ -169,7 +170,7 @@ function FamilyStrip({ family }: { family: Family }) {
   const fmtNum = (n: number) =>
     new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
   const licences = licenceProducts(family);
-  const counts = `${licences.length} ${t(family.id === 'faa' ? 'pvExams' : 'pvLicences')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`;
+  const counts = `${licences.length} ${t(family.id === 'faa' ? 'pvExams' : 'pvLicences')} · ${fmtNum(familyUniqueQuestions(family))} ${t('pvQuestions')}`;
   const regKey = REG_KEY[family.id];
   return (
     <div className="flex flex-col gap-4 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
@@ -215,9 +216,13 @@ export default function HomePage() {
   // página mostra são COMPUTADOS — nenhum número digitado à mão.
   const licenceFamilies = FAMILIES.filter((f) => f.status === 'live' && f.id !== 'fam');
   const licenceDoors = FAMILIES.filter((f) => f.id !== 'fam');
-  const examQuestions = licenceFamilies.reduce((s, f) => s + familyQuestions(f), 0);
+  // Agregados honestos (D14-01/D14-02, 14/dez/2026): o total de exame
+  // soma questões ÚNICAS por família (o EASA não conta os módulos
+  // partilhados uma vez por trilho) e a faixa FAM conta só
+  // familiarização — os cursos Training não são FAM.
+  const examQuestions = licenceFamilies.reduce((s, f) => s + familyUniqueQuestions(f), 0);
   const licenceCount = licenceFamilies.reduce((s, f) => s + licenceProducts(f).length, 0);
-  const famQuestions = familyQuestions(getFamily('fam'));
+  const famQuestions = famFamiliarizationQuestions();
   const fmtNum = (n: number) =>
     new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
 
