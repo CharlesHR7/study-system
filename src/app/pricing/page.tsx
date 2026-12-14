@@ -856,9 +856,11 @@ function FamPanel() {
 
 /**
  * Painel de TREINAMENTO (decisão do proprietário, 6/dez/2026): os cursos
- * de treinamento — hoje o Human Factors One — têm secção própria no
- * /pricing, fora da grade de familiarização de aeronaves, com o aviso
- * próprio de treinamento. O motor é o mesmo; a apresentação é outra.
+ * de treinamento têm secção própria no /pricing, fora da grade de
+ * familiarização de aeronaves, com o aviso próprio de treinamento.
+ * O motor é o mesmo; a apresentação é outra. (14/dez/2026: já são 4
+ * cursos — HF, DGR, CS, Inspection — e o título do painel foi corrigido
+ * de «Training — Human Factors» para o nome da prateleira.)
  */
 function TrainingPanel() {
   const { t, lang } = useLang();
