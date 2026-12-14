@@ -31,7 +31,7 @@ import {
   getProduct,
   licenceProducts,
   bundleProduct,
-  familyQuestions,
+  familyUniqueQuestions,
   minOneTimeFounding,
   oneTimeCut,
   bundleSaveVsSeparately,
@@ -452,8 +452,8 @@ function OverviewFamilyCard({
   const save = bundle ? bundleSaveVsSeparately(bundle, lang) : null;
   const counts =
     family.id === 'faa'
-      ? `${licences.length} ${t('pvExams')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`
-      : `${licences.length} ${t('pvLicences')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`;
+      ? `${licences.length} ${t('pvExams')} · ${fmtNum(familyUniqueQuestions(family))} ${t('pvQuestions')}`
+      : `${licences.length} ${t('pvLicences')} · ${fmtNum(familyUniqueQuestions(family))} ${t('pvQuestions')}`;
 
   return (
     <GlassCard>

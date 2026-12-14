@@ -47,6 +47,16 @@ export interface RegistryProduct {
 export interface Family {
   id: FamilyId;
   name: string;
+  /**
+   * Questões ÚNICAS da família, quando a soma por produto conta o mesmo
+   * item mais de uma vez (EASA: os bancos de módulo são partilhados entre
+   * trilhos — a soma por trilho, 9.596, conta cada questão partilhada uma
+   * vez por trilho que a serve; o banco único tem 2.592). Os AGREGADOS
+   * públicos (total da landing, cabeçalho da família) usam este número;
+   * as contagens por produto/trilho mantêm-se as servidas em cada banco.
+   * Correcção D14-02 (14/dez/2026, verificação do parecer externo).
+   */
+  uniqueQuestions?: number;
   /** Medalhão nacional (aro dourado) da porta/pill/cartão. */
   emblem: string;
   /** A ÚNICA chave do lançamento: 'coming' → 'live' acende a família. */
@@ -73,9 +83,13 @@ export const FAMILIES: Family[] = [
     locale: 'site',
     homeRoute: '/app/hub',
     products: [
-      { id: 'm', questions: 777, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'e', questions: 691, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 264, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // Contagens auditadas contra os bancos servidos (walk de data/,
+      // método da guarda AV-11) a 14/dez/2026: m 797, e 996, s 284 —
+      // o registro estava parado antes dos lotes Eismin (+285 no E) e da
+      // produção Human Factors (+20 em cada banco TC, 6/dez/2026).
+      { id: 'm', questions: 797, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 284, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
@@ -99,7 +113,9 @@ export const FAMILIES: Family[] = [
     locale: 'site',
     homeRoute: '/app/faa',
     products: [
-      { id: 'faa-general', questions: 400, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
+      // 445 auditado a 14/dez/2026 (walk de data/): 400 + 45 da produção
+      // Human Factors (FAA AMG.I.L, 6/dez/2026).
+      { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
       { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
       { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
       {
@@ -128,7 +144,9 @@ export const FAMILIES: Family[] = [
     locale: 'pt-BR',
     homeRoute: '/app/anac',
     products: [
-      { id: 'anac-basico', questions: 400, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      // 415 auditado a 14/dez/2026 (walk de data/): 400 + 15 da produção
+      // Human Factors (ANAC BAS.15, 6/dez/2026).
+      { id: 'anac-basico', questions: 415, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
       { id: 'anac-cel', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
       { id: 'anac-gmp', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
       { id: 'anac-avi', questions: 400, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
@@ -165,8 +183,14 @@ export const FAMILIES: Family[] = [
     // (contagem honesta de 12/dez/2026: M1 120 + M2 200 + M3 220 +
     // M8 100 + M9 120 + M10 180 = 940, + M11 612 nas trilhas A/B1/B3
     // — a B2 não tem M11); actualizar quando mais módulos abrirem.
+    // Por trilho (14/dez/2026, walk de data/): A 2.432 · B1 2.592 ·
+    // B2 1.980 · B3 2.592. O BANCO ÚNICO tem 2.592 questões (940 lote 1
+    // + 612 M11 + 1.040 lote 2); a soma por trilho (9.596) conta os
+    // módulos partilhados uma vez por trilho — os agregados públicos
+    // usam `uniqueQuestions`, nunca a soma (correcção D14-02).
     id: 'easa',
     name: 'EASA One',
+    uniqueQuestions: 2592,
     emblem: '/emblems/easa.png',
     status: 'live',
     locale: 'site',
@@ -233,6 +257,30 @@ export function bundleProduct(family: Family): RegistryProduct | undefined {
 /** Questões reais da família (soma dos produtos avulsos, sem o bundle). */
 export function familyQuestions(family: Family): number {
   return licenceProducts(family).reduce((sum, p) => sum + (p.questions ?? 0), 0);
+}
+
+/**
+ * Questões ÚNICAS da família para AGREGADOS públicos (total da landing,
+ * cabeçalho da família no /pricing): quando a família declara
+ * `uniqueQuestions` (EASA — bancos partilhados entre trilhos), é esse o
+ * número honesto; nas restantes famílias a soma por produto já conta
+ * cada questão uma só vez.
+ */
+export function familyUniqueQuestions(family: Family): number {
+  return family.uniqueQuestions ?? familyQuestions(family);
+}
+
+/**
+ * Questões de FAMILIARIZAÇÃO FAM One — só os cursos da categoria 'fam'.
+ * Os 4 cursos Training (468 questões) NÃO são familiarização (decisão do
+ * proprietário, 6/dez/2026) e nunca entram nesta soma, embora partilhem
+ * o motor e o registro de cursos (achado D14-01, 14/dez/2026).
+ */
+export function famFamiliarizationQuestions(): number {
+  return FAM_COURSES.filter((c) => c.category === 'fam').reduce(
+    (sum, c) => sum + c.questionCount,
+    0,
+  );
 }
 
 /** Menor passe único fundador da família ("Passes from …"). */
