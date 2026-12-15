@@ -42,7 +42,7 @@ export default async function HistoryOfAviationPage() {
           </span>
           <div>
             <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">History of Aviation</h1>
-            <p className="text-sm text-[#64748b]">Manufacturers and aircraft, in chronological order.</p>
+            <p className="text-sm text-[#64748b]">Aircraft, manufacturers, airlines and milestones — browse by development line, filter by era, or search the whole story.</p>
           </div>
         </div>
       </div>

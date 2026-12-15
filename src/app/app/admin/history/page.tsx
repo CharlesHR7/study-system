@@ -6,6 +6,11 @@ import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import {
+  HISTORY_CATEGORY_LABEL,
+  HISTORY_LINES,
+  HISTORY_MANUFACTURER_SUGGESTIONS,
+} from '@/lib/history';
 
 type Entry = {
   id: string;
@@ -15,17 +20,15 @@ type Entry = {
   body: string;
   imageUrl: string | null;
   imageCaption: string | null;
+  line: string | null;
+  manufacturer: string | null;
   published: boolean;
   authorEmail: string;
   createdAt: string;
   updatedAt: string;
 };
 
-const CATEGORY_LABEL: Record<string, string> = {
-  manufacturer: 'Manufacturer',
-  aircraft: 'Aircraft',
-  event: 'Milestone',
-};
+const CATEGORY_LABEL = HISTORY_CATEGORY_LABEL;
 
 function HistoryAdmin() {
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -35,6 +38,8 @@ function HistoryAdmin() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [year, setYear] = useState('');
   const [category, setCategory] = useState('event');
+  const [line, setLine] = useState('');
+  const [manufacturer, setManufacturer] = useState('');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
   const [imageUrl, setImageUrl] = useState('');
@@ -60,6 +65,8 @@ function HistoryAdmin() {
     setEditingId(null);
     setYear('');
     setCategory('event');
+    setLine('');
+    setManufacturer('');
     setTitle('');
     setBody('');
     setImageUrl('');
@@ -71,7 +78,7 @@ function HistoryAdmin() {
     e.preventDefault();
     setBusy(true); setMsg('');
     try {
-      const payload = { year: Number(year), category, title, body, imageUrl, imageCaption, published };
+      const payload = { year: Number(year), category, line: line || null, manufacturer, title, body, imageUrl, imageCaption, published };
       const r = editingId
         ? await fetch('/api/admin/history', { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: editingId, ...payload }) })
         : await fetch('/api/admin/history', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
@@ -132,8 +139,8 @@ function HistoryAdmin() {
 
       {pendingSql && (
         <div className="rounded-[18px] border border-[#f59e0b] bg-[#fffbeb] px-4 py-3 text-sm text-[#92400e]">
-          Database setup pending: the HistoryEntry table does not exist yet. Run
-          {' '}<code>editorial-prod.sql</code> in Neon (via Vercel → ameone → Storage → hangar101-db)
+          Database setup pending: run
+          {' '}<code>editorial-prod.sql</code> (table) and <code>history-fase1-prod.sql</code> (line/manufacturer columns + classification of the existing entries) in Neon (via Vercel → ameone → Storage → hangar101-db)
           and this page starts working — nothing else to change.
         </div>
       )}
@@ -157,7 +164,32 @@ function HistoryAdmin() {
             <option value="manufacturer">Manufacturer</option>
             <option value="aircraft">Aircraft</option>
             <option value="event">Milestone</option>
+            <option value="airline">Airline</option>
           </select>
+          <select
+            value={line}
+            onChange={(e) => setLine(e.target.value)}
+            className="rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-[#0d213f]"
+            aria-label="Development line"
+          >
+            <option value="">No line (prologue / standalone)</option>
+            {HISTORY_LINES.map((l) => (
+              <option key={l.slug} value={l.slug}>{l.label}</option>
+            ))}
+          </select>
+          <input
+            value={manufacturer}
+            onChange={(e) => setManufacturer(e.target.value)}
+            placeholder="Manufacturer (optional)"
+            list="history-manufacturer-suggestions"
+            className="w-56 rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-[#0d213f] placeholder:text-[#94a3b8]"
+            maxLength={120}
+          />
+          <datalist id="history-manufacturer-suggestions">
+            {HISTORY_MANUFACTURER_SUGGESTIONS.map((m) => (
+              <option key={m} value={m} />
+            ))}
+          </datalist>
         </div>
         <input
           value={title}
@@ -225,6 +257,16 @@ function HistoryAdmin() {
                 <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold text-[#64748b]">
                   {CATEGORY_LABEL[en.category] ?? 'Milestone'}
                 </span>
+                {en.line && (
+                  <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold text-[#64748b]">
+                    {HISTORY_LINES.find((l) => l.slug === en.line)?.label ?? en.line}
+                  </span>
+                )}
+                {en.manufacturer && (
+                  <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold text-[#64748b]">
+                    {en.manufacturer}
+                  </span>
+                )}
                 <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${en.published ? 'bg-[#f59e0b] text-[#0b1e3a]' : 'bg-[#eef1f5] text-[#64748b]'}`}>
                   {en.published ? 'PUBLISHED' : 'DRAFT'}
                 </span>
@@ -236,7 +278,7 @@ function HistoryAdmin() {
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => { setEditingId(en.id); setYear(String(en.year)); setCategory(en.category); setTitle(en.title); setBody(en.body); setImageUrl(en.imageUrl ?? ''); setImageCaption(en.imageCaption ?? ''); setPublished(en.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                  onClick={() => { setEditingId(en.id); setYear(String(en.year)); setCategory(en.category); setLine(en.line ?? ''); setManufacturer(en.manufacturer ?? ''); setTitle(en.title); setBody(en.body); setImageUrl(en.imageUrl ?? ''); setImageCaption(en.imageCaption ?? ''); setPublished(en.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
                   className="rounded-lg border border-[#d7dee8] px-3 py-1.5 text-xs font-semibold text-[#0d213f]"
                 >
                   Edit

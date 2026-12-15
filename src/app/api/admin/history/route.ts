@@ -1,5 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { getAdminUser } from '@/lib/serverAuth';
+import { HISTORY_CATEGORIES, validHistoryLine, cleanManufacturer } from '@/lib/history';
 import { NextRequest, NextResponse } from 'next/server';
 
 export const runtime = 'nodejs';
@@ -16,11 +17,11 @@ export const runtime = 'nodejs';
 // admin.email, que é o que o helper devolve.
 const adminUser = getAdminUser;
 
-const CATEGORIES = ['manufacturer', 'aircraft', 'event'] as const;
+const CATEGORIES: readonly string[] = HISTORY_CATEGORIES;
 
 function pendingSql() {
   return NextResponse.json(
-    { ok: false, pendingSql: true, error: 'Database table pending — run editorial-prod.sql in Neon first.' },
+    { ok: false, pendingSql: true, error: 'Database setup pending — run editorial-prod.sql (and history-fase1-prod.sql for the line/manufacturer columns) in Neon first.' },
     { status: 503 },
   );
 }
@@ -55,6 +56,8 @@ export async function POST(req: NextRequest) {
   const imageUrl = imageField(body?.imageUrl, 500);
   const imageCaption = imageField(body?.imageCaption, 1000);
   const category = CATEGORIES.includes(body?.category) ? body.category : 'event';
+  const line = validHistoryLine(body?.line);
+  const manufacturer = cleanManufacturer(body?.manufacturer);
   const published = !!body?.published;
   if (!Number.isInteger(year) || year < 0 || year > 3000) {
     return NextResponse.json({ ok: false, error: 'A valid year is required.' }, { status: 400 });
@@ -64,7 +67,7 @@ export async function POST(req: NextRequest) {
   }
   try {
     const entry = await prisma.historyEntry.create({
-      data: { year, category, title, body: text, imageUrl, imageCaption, published, authorEmail: admin.email.toLowerCase() },
+      data: { year, category, title, body: text, imageUrl, imageCaption, line, manufacturer, published, authorEmail: admin.email.toLowerCase() },
     });
     return NextResponse.json({ ok: true, entry });
   } catch {
@@ -93,6 +96,8 @@ export async function PATCH(req: NextRequest) {
   if (body?.imageUrl !== undefined) data.imageUrl = imageField(body.imageUrl, 500);
   if (body?.imageCaption !== undefined) data.imageCaption = imageField(body.imageCaption, 1000);
   if (body?.category !== undefined && CATEGORIES.includes(body.category)) data.category = body.category;
+  if (body?.line !== undefined) data.line = validHistoryLine(body.line);
+  if (body?.manufacturer !== undefined) data.manufacturer = cleanManufacturer(body.manufacturer);
   if (body?.published !== undefined) data.published = !!body.published;
   if (Object.keys(data).length === 0) {
     return NextResponse.json({ ok: false, error: 'Nothing to update.' }, { status: 400 });
