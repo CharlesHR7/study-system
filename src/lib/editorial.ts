@@ -34,6 +34,8 @@ export type HistoryEntryView = {
   body: string;
   imageUrl: string | null;
   imageCaption: string | null;
+  line: string | null;
+  manufacturer: string | null;
   createdAt: Date;
 };
 
@@ -62,7 +64,7 @@ export async function getHistoryTimeline(): Promise<HistoryEntryView[]> {
     return await prisma.historyEntry.findMany({
       where: { published: true },
       orderBy: [{ year: "asc" }, { createdAt: "asc" }],
-      select: { id: true, year: true, category: true, title: true, body: true, imageUrl: true, imageCaption: true, createdAt: true },
+      select: { id: true, year: true, category: true, title: true, body: true, imageUrl: true, imageCaption: true, line: true, manufacturer: true, createdAt: true },
     });
   } catch {
     return []; // tabela ainda não existe (SQL pendente)

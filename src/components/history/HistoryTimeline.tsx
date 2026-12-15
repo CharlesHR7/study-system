@@ -1,7 +1,16 @@
 'use client';
 
-import { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { ChevronDown, Search, X } from 'lucide-react';
+
+import {
+  HISTORY_CATEGORY_LABEL,
+  HISTORY_ERAS,
+  HISTORY_LINE_LABEL,
+  HISTORY_LINES,
+  HISTORY_PROLOGUE_LABEL,
+  eraForYear,
+} from '@/lib/history';
 
 export type HistoryEntryItem = {
   id: string;
@@ -11,54 +20,133 @@ export type HistoryEntryItem = {
   body: string;
   imageUrl: string | null;
   imageCaption: string | null;
+  line: string | null;
+  manufacturer: string | null;
   /** ISO — quando a entrada nasceu no painel (sinal de novidade). */
   createdAt: string;
-};
-
-const CATEGORY_LABEL: Record<string, string> = {
-  manufacturer: 'Manufacturer',
-  aircraft: 'Aircraft',
-  event: 'Milestone',
 };
 
 function paragraphs(body: string): string[] {
   return body.split(/\n\s*\n/).filter((p) => p.trim().length > 0);
 }
 
+/** Quantas entradas recentes a faixa "Recently Added" destaca. */
+const RECENT_COUNT = 3;
+
 /**
- * Linha do tempo da History com expandir/retrair (Charles,
- * 2026-12-03). O padrão é o das fichas do Compass — o acordeão da
- * superfície de leitura da casa: cabeçalho-botão com ChevronDown que
- * roda 180°, conteúdo revelado no lugar sob uma borda, itens
- * independentes (abrir um não fecha o outro). Retraído, o item
- * mostra o essencial: ano, categoria, título e o primeiro parágrafo
- * como resumo; expandido, foto e texto completo — sem sair da
- * página.
- *
- * A entrada mais recente (por createdAt) fica EM EVIDÊNCIA no topo,
- * fora da ordem cronológica: selo "New", tratamento âmbar das
- * mensagens por ler da caixa (borda #f59e0b sobre #fffbeb) e nasce
- * EXPANDIDA; as restantes nascem retraídas, na linha do tempo.
+ * Portal-lite da History (Fase 1 da arquitetura híbrida, aprovada
+ * pelo dono a 15/dez/2026 — veredicto em auditoria/): a página deixa
+ * de ser só uma lista cronológica e passa a oferecer —
+ *  - pesquisa por palavra-chave (título, corpo, fabricante, ano,
+ *    linha, categoria) — a BUSCA registada no backlog desde 29/nov;
+ *  - agrupamento por linha de desenvolvimento (secções com âncoras),
+ *    com a vista cronológica completa preservada ("Timeline");
+ *  - eras como FILTRO derivado do ano (chips) — nada é guardado;
+ *  - Expand all / Collapse all (item do backlog);
+ *  - faixa "Recently Added" com as 3 entradas mais recentes.
+ * Adenda do dono (15/dez/2026, 10:47): a ESTRUTURA COMPLETA do mapa
+ * aparece desde o dia um — todas as linhas do vocabulário surgem como
+ * navegação, as vazias em estado "Planned / Coming soon" com o que
+ * vem a seguir (`planned`), e os directórios Manufacturers / Airlines
+ * / Milestones são cartões-colecção que filtram por categoria.
+ * Os cartões mantêm o acordeão da casa (3/dez/2026): retraído mostra
+ * ano/categoria/título + 1.º parágrafo; expandido, foto e texto.
+ * Superfície editorial: inglês fixo (regra da casa).
  */
 export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem[] }) {
-  const featured = entries.reduce<HistoryEntryItem | null>(
-    (best, e) => (best === null || e.createdAt > best.createdAt ? e : best),
-    null,
-  );
-  const rest = featured ? entries.filter((e) => e.id !== featured.id) : entries;
+  const recent = useMemo(() => {
+    return [...entries]
+      .sort((a, b) => (a.createdAt < b.createdAt ? 1 : a.createdAt > b.createdAt ? -1 : 0))
+      .slice(0, RECENT_COUNT);
+  }, [entries]);
+  const recentIds = useMemo(() => new Set(recent.map((e) => e.id)), [recent]);
+  const rest = useMemo(() => entries.filter((e) => !recentIds.has(e.id)), [entries, recentIds]);
 
+  const [query, setQuery] = useState('');
+  const [era, setEra] = useState<string>('all');
+  const [category, setCategory] = useState<string>('all');
+  const [view, setView] = useState<'lines' | 'timeline'>('lines');
   const [open, setOpen] = useState<Record<string, boolean>>(() =>
-    featured ? { [featured.id]: true } : {},
+    recent.length > 0 ? { [recent[0].id]: true } : {},
   );
   const toggle = (id: string) => setOpen((prev) => ({ ...prev, [id]: !prev[id] }));
 
-  function entryCard(e: HistoryEntryItem, isFeatured: boolean) {
+  const filtering = query.trim().length > 0 || era !== 'all' || category !== 'all';
+
+  const matches = (e: HistoryEntryItem): boolean => {
+    if (era !== 'all' && eraForYear(e.year) !== era) return false;
+    if (category !== 'all' && e.category !== category) return false;
+    const q = query.trim().toLowerCase();
+    if (!q) return true;
+    const haystack = [
+      e.title,
+      e.body,
+      e.manufacturer ?? '',
+      String(e.year),
+      e.line ? (HISTORY_LINE_LABEL[e.line] ?? e.line) : '',
+      HISTORY_CATEGORY_LABEL[e.category] ?? '',
+    ]
+      .join('\n')
+      .toLowerCase();
+    return q.split(/\s+/).every((word) => haystack.includes(word));
+  };
+
+  const filteredAll = useMemo(
+    () => entries.filter(matches),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [entries, query, era, category],
+  );
+
+  const expandAll = (list: HistoryEntryItem[]) =>
+    setOpen((prev) => ({ ...prev, ...Object.fromEntries(list.map((e) => [e.id, true])) }));
+  const collapseAll = () => setOpen({});
+
+  /**
+   * Grupos por linha: a ESTRUTURA COMPLETA do mapa desde o dia um
+   * (directiva do dono, 15/dez/2026) — todas as linhas do vocabulário
+   * aparecem, mesmo vazias (estado "Planned" com o que vem a seguir);
+   * as entradas ligam-se às linhas que já têm. O prólogo só aparece
+   * quando tem entradas (não é uma linha do mapa).
+   */
+  const groups = useMemo(() => {
+    const byLine = new Map<string, HistoryEntryItem[]>();
+    for (const e of rest) {
+      const key = e.line ?? '__prologue__';
+      byLine.set(key, [...(byLine.get(key) ?? []), e]);
+    }
+    const ordered: { key: string; label: string; planned: string | null; items: HistoryEntryItem[] }[] = [];
+    if (byLine.has('__prologue__')) {
+      ordered.push({ key: '__prologue__', label: HISTORY_PROLOGUE_LABEL, planned: null, items: byLine.get('__prologue__')! });
+    }
+    for (const l of HISTORY_LINES) {
+      ordered.push({ key: l.slug, label: l.label, planned: l.planned, items: byLine.get(l.slug) ?? [] });
+    }
+    for (const [key, items] of byLine) {
+      if (key !== '__prologue__' && !HISTORY_LINE_LABEL[key]) {
+        ordered.push({ key, label: key, planned: null, items });
+      }
+    }
+    return ordered;
+  }, [rest]);
+
+  /** Directórios-colecção (Manufacturers / Airlines / Milestones). */
+  const directories = useMemo(
+    () =>
+      [
+        { id: 'manufacturer', label: 'Manufacturers', hint: 'The companies that built aviation' },
+        { id: 'airline', label: 'Airlines', hint: 'The carriers that shaped air transport' },
+        { id: 'event', label: 'Milestones', hint: 'The moments that changed aviation' },
+      ].map((d) => ({ ...d, count: entries.filter((e) => e.category === d.id).length })),
+    [entries],
+  );
+
+  function entryCard(e: HistoryEntryItem, isRecent: boolean) {
     const isOpen = !!open[e.id];
     const paras = paragraphs(e.body);
     return (
       <div
         className={`rounded-[26px] border p-6 shadow-sm ${
-          isFeatured ? 'border-[#f59e0b] bg-[#fffbeb]' : 'border-[#d7dee8] bg-white'
+          isRecent ? 'border-[#f59e0b] bg-[#fffbeb]' : 'border-[#d7dee8] bg-white'
         }`}
       >
         <button
@@ -70,9 +158,14 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
           <span className="flex flex-wrap items-center gap-2">
             <span className="font-display text-2xl font-extrabold text-[#0b1e3a]">{e.year}</span>
             <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
-              {CATEGORY_LABEL[e.category] ?? 'Milestone'}
+              {HISTORY_CATEGORY_LABEL[e.category] ?? 'Milestone'}
             </span>
-            {isFeatured && (
+            {e.manufacturer && (
+              <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
+                {e.manufacturer}
+              </span>
+            )}
+            {isRecent && (
               <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
                 New
               </span>
@@ -95,6 +188,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
                 <img
                   src={e.imageUrl}
                   alt={e.imageCaption ?? e.title}
+                  loading="lazy"
                   className="w-full rounded-2xl border border-[#d7dee8] object-cover"
                 />
                 {e.imageCaption && (
@@ -115,18 +209,206 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
     );
   }
 
+  const chipCls = (active: boolean) =>
+    `rounded-full px-3 py-1 text-xs font-bold ${
+      active
+        ? 'bg-[#0b1e3a] text-white'
+        : 'border border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
+    }`;
+
   return (
     <div className="space-y-6">
-      {featured && entryCard(featured, true)}
-      {rest.length > 0 && (
-        <div className="relative ml-2 space-y-6 border-l-2 border-[#d7dee8] pl-8">
-          {rest.map((e) => (
-            <article key={e.id} className="relative">
-              <span className="absolute -left-[41px] top-5 h-4 w-4 rounded-full border-[3px] border-[#f59e0b] bg-white" />
-              {entryCard(e, false)}
-            </article>
+      {/* Pesquisa global */}
+      <div className="relative">
+        <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#94a3b8]" />
+        <input
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Search aircraft, manufacturers, airlines, years…"
+          className="w-full rounded-2xl border border-[#d7dee8] bg-white py-3 pl-10 pr-10 text-[#0d213f] shadow-sm placeholder:text-[#94a3b8]"
+          aria-label="Search the History of Aviation"
+        />
+        {query && (
+          <button
+            type="button"
+            onClick={() => setQuery('')}
+            aria-label="Clear search"
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#94a3b8] hover:text-[#334155]"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        )}
+      </div>
+
+      {/* Directórios — Manufacturers / Airlines / Milestones */}
+      <div>
+        <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">Collections</div>
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+          {directories.map((d) => (
+            <button
+              key={d.id}
+              type="button"
+              onClick={() => setCategory(category === d.id ? 'all' : d.id)}
+              aria-pressed={category === d.id}
+              className={`rounded-2xl border p-3 text-left shadow-sm ${
+                category === d.id
+                  ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                  : 'border-[#d7dee8] bg-white hover:bg-[#f7f8fa]'
+              }`}
+            >
+              <span className="block font-display text-base font-extrabold">
+                {d.label}
+                <span className={`ml-2 text-xs font-bold ${category === d.id ? 'text-[#f59e0b]' : 'text-[#64748b]'}`}>
+                  {d.count} {d.count === 1 ? 'entry' : 'entries'}
+                </span>
+              </span>
+              <span className={`mt-0.5 block text-xs ${category === d.id ? 'text-[#cbd5e1]' : 'text-[#64748b]'}`}>
+                {d.hint}
+                {d.count === 0 ? ' — planned, first stories in preparation.' : ''}
+              </span>
+            </button>
           ))}
         </div>
+      </div>
+
+      {/* Eras — filtro derivado do ano */}
+      <div className="flex flex-wrap items-center gap-2">
+        <button type="button" className={chipCls(era === 'all')} onClick={() => setEra('all')}>
+          All eras
+        </button>
+        {HISTORY_ERAS.map((er) => (
+          <button
+            key={er.id}
+            type="button"
+            className={chipCls(era === er.id)}
+            onClick={() => setEra(era === er.id ? 'all' : er.id)}
+            title={er.hint}
+          >
+            {er.label}
+          </button>
+        ))}
+      </div>
+
+      {/* Vista + expandir/recolher */}
+      <div className="flex flex-wrap items-center gap-2">
+        <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
+          By development line
+        </button>
+        <button type="button" className={chipCls(view === 'timeline')} onClick={() => setView('timeline')}>
+          Full timeline
+        </button>
+        <span className="ml-auto flex gap-2">
+          <button
+            type="button"
+            onClick={() => expandAll(filtering ? filteredAll : entries)}
+            className="rounded-full border border-[#d7dee8] bg-white px-3 py-1 text-xs font-bold text-[#334155] hover:bg-[#f7f8fa]"
+          >
+            Expand all
+          </button>
+          <button
+            type="button"
+            onClick={collapseAll}
+            className="rounded-full border border-[#d7dee8] bg-white px-3 py-1 text-xs font-bold text-[#334155] hover:bg-[#f7f8fa]"
+          >
+            Collapse all
+          </button>
+        </span>
+      </div>
+
+      {filtering ? (
+        <div className="space-y-4">
+          <p className="text-sm text-[#64748b]">
+            {filteredAll.length} {filteredAll.length === 1 ? 'entry' : 'entries'} found
+            {query.trim() && (
+              <>
+                {' '}for “{query.trim()}”
+              </>
+            )}
+            .{' '}
+            <button
+              type="button"
+              className="font-semibold text-[#0b1e3a] underline"
+              onClick={() => {
+                setQuery('');
+                setEra('all');
+                setCategory('all');
+              }}
+            >
+              Clear filters
+            </button>
+          </p>
+          {filteredAll.map((e) => (
+            <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>
+          ))}
+          {filteredAll.length === 0 && (
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-center text-sm text-[#64748b] shadow-sm">
+              {category === 'airline'
+                ? 'The Airlines collection is planned — its first stories are in preparation.'
+                : 'Nothing in the timeline matches that search yet.'}
+            </div>
+          )}
+        </div>
+      ) : (
+        <>
+          {recent.length > 0 && (
+            <section aria-label="Recently added" className="space-y-4">
+              <h2 className="font-display text-lg font-extrabold text-[#0d213f]">Recently Added</h2>
+              {recent.map((e) => (
+                <article key={e.id}>{entryCard(e, true)}</article>
+              ))}
+            </section>
+          )}
+
+          {view === 'lines' ? (
+            <>
+              {groups.length > 1 && (
+                <nav aria-label="Development lines" className="flex flex-wrap gap-2">
+                  {groups.map((g) => (
+                    <a key={g.key} href={`#history-line-${g.key}`} className={chipCls(false)}>
+                      {g.label} · {g.items.length > 0 ? g.items.length : 'Planned'}
+                    </a>
+                  ))}
+                </nav>
+              )}
+              {groups.map((g) => (
+                <section key={g.key} id={`history-line-${g.key}`} aria-label={g.label} className="space-y-4 scroll-mt-6">
+                  <h2 className="font-display text-lg font-extrabold text-[#0d213f]">
+                    {g.label}
+                    <span className="ml-2 text-sm font-semibold text-[#64748b]">
+                      {g.items.length > 0
+                        ? `${g.items.length} ${g.items.length === 1 ? 'entry' : 'entries'}`
+                        : 'Planned'}
+                    </span>
+                  </h2>
+                  {g.items.length > 0 ? (
+                    g.items.map((e) => <article key={e.id}>{entryCard(e, false)}</article>)
+                  ) : (
+                    <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-sm">
+                      <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
+                        Coming soon
+                      </span>
+                      <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                        This line is part of the map and opens as its entries are written and verified.
+                        {g.planned ? <> {g.planned}.</> : null}
+                      </p>
+                    </div>
+                  )}
+                </section>
+              ))}
+            </>
+          ) : (
+            rest.length > 0 && (
+              <div className="relative ml-2 space-y-6 border-l-2 border-[#d7dee8] pl-8">
+                {rest.map((e) => (
+                  <article key={e.id} className="relative">
+                    <span className="absolute -left-[41px] top-5 h-4 w-4 rounded-full border-[3px] border-[#f59e0b] bg-white" />
+                    {entryCard(e, false)}
+                  </article>
+                ))}
+              </div>
+            )
+          )}
+        </>
       )}
     </div>
   );

@@ -917,7 +917,9 @@ model ReferenceDoc {
 model HistoryEntry {
   id           String   @id @default(cuid())
   year         Int      // ano do marco (ordenação cronológica da linha do tempo)
-  category     String   @default("event") // manufacturer | aircraft | event
+  category     String   @default("event") // manufacturer | aircraft | event | airline
+  line         String?  // linha de desenvolvimento (slug controlado — src/lib/history.ts); null = prólogo/marco solto
+  manufacturer String?  // fabricante da entrada (facto da entrada, nunca herdado da linha)
   title        String
   body         String
   imageUrl     String?  // foto histórica servida de /editorial/... (opcional)
