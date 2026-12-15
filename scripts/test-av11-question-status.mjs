@@ -121,7 +121,9 @@ function walk(dir) {
   }
 }
 walk("data");
-check(draft === 17403, `draft count is 17,403 (got ${draft})`);
+// 17,403 → 17,407 a 14/dez/2026: +4 questões AF-140-033..036 (lote
+// helicópteros batch 2, secção 14 do Airframe–M), ordem do dono.
+check(draft === 17407, `draft count is 17,407 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

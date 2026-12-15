@@ -87,7 +87,9 @@ export const FAMILIES: Family[] = [
       // método da guarda AV-11) a 14/dez/2026: m 797, e 996, s 284 —
       // o registro estava parado antes dos lotes Eismin (+285 no E) e da
       // produção Human Factors (+20 em cada banco TC, 6/dez/2026).
-      { id: 'm', questions: 797, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +4 a 14/dez/2026 (lote helicópteros batch 2, ordem do dono):
+      // AF-140-033..036 na secção 14 do Airframe–M (32→36) — m 797→801.
+      { id: 'm', questions: 801, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 's', questions: 284, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },

@@ -2015,5 +2015,257 @@
         "C": "The pitch requirement reverses in autorotation, so the cruise setting is not used."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "14.0",
+    "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+    "tcTopicCode": "14.5",
+    "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+    "topicPath": [
+      {
+        "code": "14.0",
+        "title": "Fundamentals of Rotary-Wing Aircraft"
+      },
+      {
+        "code": "14.5",
+        "title": "Power train — transmissions and clutches — theory and operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "14.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter VI — Mast and Flight Controls, §E Flight Control Systems, 1. The collective (twist grip)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-140-033",
+    "stem": "On a helicopter with a non-free (direct-drive) turbine engine, the twist grip on the collective lever is used to control",
+    "options": [
+      {
+        "id": "A",
+        "text": "gas generator RPM only, while the power turbine remains free to vary independently of it"
+      },
+      {
+        "id": "B",
+        "text": "compressor RPM, the compressor and the power output being attached to the same shaft"
+      },
+      {
+        "id": "C",
+        "text": "tail rotor pitch, through the mixing unit"
+      },
+      {
+        "id": "D",
+        "text": "the hydraulic pressure applied to the rotor brake"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "In a direct-drive turboshaft, the compressor and the power output are attached to the same shaft and the engine runs at a constant governed speed. The twist grip acts as the throttle on that single shaft line: it controls compressor RPM, and because there is no free power turbine, the drive to the rotor is controlled with it.",
+      "whyOthersAreWrong": {
+        "A": "Independence between the gas generator and a free power turbine is the defining feature of a free-turbine engine — the opposite of the direct-drive arrangement in the stem.",
+        "C": "Tail rotor pitch is controlled by the anti-torque pedals; the twist grip has no connection with the mixing unit.",
+        "D": "The rotor brake is a separate device at the transmission input, hydraulically or manually operated; the twist grip plays no part in it."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "14.0",
+    "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+    "tcTopicCode": "14.2",
+    "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+    "topicPath": [
+      {
+        "code": "14.0",
+        "title": "Fundamentals of Rotary-Wing Aircraft"
+      },
+      {
+        "code": "14.2",
+        "title": "Types of rotor systems — characteristics, components, inspection and construction"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "14.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter V — Main Rotor System, Rotor blades, 3. Fiberglass or composite blades"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-140-034",
+    "stem": "The major advantage of fiberglass (composite) rotor blades over metal blades is that they",
+    "options": [
+      {
+        "id": "A",
+        "text": "are always lighter than a metal blade of the same size"
+      },
+      {
+        "id": "B",
+        "text": "have no finite life, as a metal blade does"
+      },
+      {
+        "id": "C",
+        "text": "require no inspection for delamination"
+      },
+      {
+        "id": "D",
+        "text": "are repaired in the field by riveted patches"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The reference names blade life as the major advantage of fiberglass construction: from all indications the fiberglass blade will have no finite life, as does the metal blade. Fiberglass is also non-corroding and less susceptible to notch damage, but service life is the advantage singled out.",
+      "whyOthersAreWrong": {
+        "A": "Weight is not the advantage the reference names; the major one is service life.",
+        "C": "Delamination of the bonding and of the skin is a recognised defect of composite blades and must be inspected for; some delamination is field-repairable by epoxy resin injection.",
+        "D": "Riveted patch repairs, with strict patch limitations, belong to metal blade construction; composite blades are repaired by resin injection, not riveting."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "14.0",
+    "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+    "tcTopicCode": "14.1",
+    "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+    "topicPath": [
+      {
+        "code": "14.0",
+        "title": "Fundamentals of Rotary-Wing Aircraft"
+      },
+      {
+        "code": "14.1",
+        "title": "Rotary-wing aircraft — theory of flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "14.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter II — Principles of Flight, §3 Torque"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-140-035",
+    "stem": "As more power is applied to the main rotor system, the torque reaction tending to rotate the fuselage",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases, because rotor RPM falls as power is added"
+      },
+      {
+        "id": "B",
+        "text": "remains constant at all power settings"
+      },
+      {
+        "id": "C",
+        "text": "increases, and must be counteracted by an increase in tail rotor pitch"
+      },
+      {
+        "id": "D",
+        "text": "reverses direction"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Torque is the Newton's third law reaction to the power applied to the rotor: when power is applied, the fuselage tends to rotate opposite the rotor, and the tendency grows with the power applied. That is why tail rotor pitch must be increased to keep the fuselage straight when power is increased, and why anti-torque demand is greatest at takeoff, when the power applied to the main rotor is at its maximum.",
+      "whyOthersAreWrong": {
+        "A": "Rotor RPM is held essentially constant by the governor; what changes with power is the torque, not the speed.",
+        "B": "If the torque reaction were constant, no change of tail rotor pitch would be needed when power changes; the anti-torque pedals exist precisely because it varies with power.",
+        "D": "The reaction always opposes the direction of rotor rotation; changing power changes its magnitude, never its sense."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "14.0",
+    "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+    "tcTopicCode": "14.1",
+    "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+    "topicPath": [
+      {
+        "code": "14.0",
+        "title": "Fundamentals of Rotary-Wing Aircraft"
+      },
+      {
+        "code": "14.1",
+        "title": "Rotary-wing aircraft — theory of flight"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "Jeppesen — Helicopter Maintenance",
+        "area": "Airframe",
+        "topic": "14.0",
+        "locator": "Jeppesen — Helicopter Maintenance, Chapter II — Principles of Flight, §M Flight Control (movable stabilizer)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A08"
+    ],
+    "id": "AF-140-036",
+    "stem": "A movable horizontal stabilizer on a helicopter is used to",
+    "options": [
+      {
+        "id": "A",
+        "text": "vary the pitch of the tail rotor in place of the anti-torque pedals"
+      },
+      {
+        "id": "B",
+        "text": "keep the fuselage in a level flight attitude in cruise, reducing the need for large fore-and-aft cyclic inputs"
+      },
+      {
+        "id": "C",
+        "text": "provide the main anti-torque force at low airspeed"
+      },
+      {
+        "id": "D",
+        "text": "drive the rotating part of the swashplate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "In cruise flight the thrust of the main rotor tends to hold the tail high and the nose low, which is undesirable when speed is important. The stabilizer keeps the tail down so that a level flight attitude may be maintained, and the movable stabilizer assists in letting the nose come up or be brought down as the flight condition requires — improving longitudinal stability and reducing the fore-and-aft cyclic needed.",
+      "whyOthersAreWrong": {
+        "A": "Tail rotor pitch is varied by the anti-torque pedals; the stabilizer is an aerodynamic surface and changes no pitch setting.",
+        "C": "Anti-torque force is provided by the tail rotor (or an equivalent device); the stabilizer produces a downward aerodynamic force for longitudinal stability, not yaw control.",
+        "D": "The rotating part of the swashplate is driven by a drive link attached to the mast; the stabilizer has no part in the swashplate drive."
+      }
+    }
   }
 ]
