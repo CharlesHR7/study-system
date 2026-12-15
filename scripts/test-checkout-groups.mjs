@@ -1,0 +1,182 @@
+/* Blocos do seletor da revisão de compra (decisão do proprietário,
+   15/dez/2026): a lista plana do /app/checkout passa a agrupar por
+   família, na ordem AME (Transport Canada) · A&P (FAA) · ANAC ·
+   EASA One · FAM One, com o bloco do produto pré-selecionado aberto.
+
+   Guarda, com os dados REAIS do registro (lib/families +
+   lib/fam/courses via loader TS mínimo):
+   1. A ordem dos blocos e a composição de cada um — no AME, a ordem
+      ditada pelo proprietário: M · E · S · REGS · Balloons · Bundle ·
+      Logbook (Balloons é licença TC: fica no bloco AME).
+   2. O bloco FAM tem SÓ os 8 cursos de aeronaves compráveis — os 4
+      Training (gratuitos na fundação, sem preço Stripe) ficam fora
+      de TODOS os blocos.
+   3. Os 21 produtos de licença de sempre continuam selecionáveis,
+      cada um em exactamente um bloco, sem duplicados.
+   4. blockForProduct/isCheckoutSelectable resolvem a pré-seleção por
+      URL (?product=easa-a / ?product=fam-atr72 abrem o bloco certo).
+   5. As chaves i18n novas existem nas 4 línguas e a página usa os
+      blocos (aria-expanded, bloco inicial aberto), sem a lista plana.
+   Run from the repo root:  node scripts/test-checkout-groups.mjs
+*/
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const ts = require('typescript');
+
+let failures = 0;
+let checks = 0;
+function check(label, cond, extra = '') {
+  checks++;
+  if (!cond) {
+    failures++;
+    console.log(`  ✗ ${label}${extra ? ` — ${extra}` : ''}`);
+  }
+}
+
+const root = process.cwd();
+const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
+
+// --- Loader TS mínimo: transpila e avalia módulos relativos,
+// resolvendo imports .json com os ficheiros reais. ---
+const cache = new Map();
+function loadTs(absPath) {
+  if (cache.has(absPath)) return cache.get(absPath).exports;
+  const mod = { exports: {} };
+  cache.set(absPath, mod);
+  const src = fs.readFileSync(absPath, 'utf8');
+  const out = ts.transpileModule(src, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2020,
+      esModuleInterop: true,
+    },
+  }).outputText;
+  const localRequire = (req) => {
+    if (req.endsWith('.json')) {
+      return JSON.parse(
+        fs.readFileSync(path.resolve(path.dirname(absPath), req), 'utf8'),
+      );
+    }
+    if (req.startsWith('.')) {
+      const base = path.resolve(path.dirname(absPath), req);
+      for (const cand of [`${base}.ts`, `${base}.tsx`, path.join(base, 'index.ts')]) {
+        if (fs.existsSync(cand)) return loadTs(cand);
+      }
+      throw new Error(`cannot resolve ${req} from ${absPath}`);
+    }
+    if (req.startsWith('@/')) {
+      return loadTs(path.join(root, 'src', `${req.slice(2)}.ts`));
+    }
+    return require(req);
+  };
+  new Function('require', 'module', 'exports', out)(localRequire, mod, mod.exports);
+  return mod.exports;
+}
+
+const groups = loadTs(path.join(root, 'src/lib/checkoutGroups.ts'));
+const client = loadTs(path.join(root, 'src/lib/checkoutClient.ts'));
+
+const { CHECKOUT_BLOCKS, CHECKOUT_SELECTABLE, blockForProduct, isCheckoutSelectable } = groups;
+
+// 1. Ordem e composição dos blocos
+check(
+  'ordem dos blocos: ame, faa, anac, easa, fam',
+  JSON.stringify(CHECKOUT_BLOCKS.map((b) => b.family)) ===
+    JSON.stringify(['ame', 'faa', 'anac', 'easa', 'fam']),
+  CHECKOUT_BLOCKS.map((b) => b.family).join(','),
+);
+const byFamily = Object.fromEntries(CHECKOUT_BLOCKS.map((b) => [b.family, b.products]));
+check(
+  'AME: M · E · S · REGS · Balloons · Bundle · Logbook (ordem do proprietário)',
+  JSON.stringify(byFamily.ame) ===
+    JSON.stringify(['m', 'e', 's', 'regs', 'balloons', 'bundle', 'logbook']),
+  byFamily.ame.join(','),
+);
+check(
+  'FAA: general · airframe · powerplant · bundle',
+  JSON.stringify(byFamily.faa) ===
+    JSON.stringify(['faa-general', 'faa-airframe', 'faa-powerplant', 'faa-bundle']),
+);
+check(
+  'ANAC: basico · cel · gmp · avi · bundle',
+  JSON.stringify(byFamily.anac) ===
+    JSON.stringify(['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi', 'anac-bundle']),
+);
+check(
+  'EASA: a · b1 · b2 · b3 · bundle',
+  JSON.stringify(byFamily.easa) ===
+    JSON.stringify(['easa-a', 'easa-b1', 'easa-b2', 'easa-b3', 'easa-bundle']),
+);
+
+// 2. FAM: só aeronaves compráveis; Training fora de tudo
+check(
+  'FAM: os 8 cursos de aeronaves, na ordem do catálogo',
+  JSON.stringify(byFamily.fam) ===
+    JSON.stringify([
+      'fam-a220', 'fam-b767', 'fam-a320', 'fam-a330',
+      'fam-b727', 'fam-a350', 'fam-atr72', 'fam-b737',
+    ]),
+  byFamily.fam.join(','),
+);
+for (const training of ['fam-hf1', 'fam-dgr1', 'fam-cs1', 'fam-insp1']) {
+  check(`Training ${training} fora do seletor`, !isCheckoutSelectable(training));
+}
+
+// 3. Os 22 produtos de licença continuam, uma vez cada
+check(
+  'CHECKOUT_SELECTABLE sem duplicados',
+  new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
+);
+check(
+  'total selecionável = 21 licenças + 8 FAM = 29',
+  CHECKOUT_SELECTABLE.length === 29,
+  String(CHECKOUT_SELECTABLE.length),
+);
+for (const p of client.CHECKOUT_PRODUCTS) {
+  check(`licença ${p} selecionável`, isCheckoutSelectable(p));
+  check(
+    `licença ${p} em exactamente um bloco`,
+    CHECKOUT_BLOCKS.filter((b) => b.products.includes(p)).length === 1,
+  );
+}
+
+// 4. Pré-seleção por URL → bloco certo
+check("?product=easa-a → bloco easa", blockForProduct('easa-a')?.family === 'easa');
+check("?product=fam-atr72 → bloco fam", blockForProduct('fam-atr72')?.family === 'fam');
+check("?product=m → bloco ame", blockForProduct('m')?.family === 'ame');
+check("?product=balloons → bloco ame", blockForProduct('balloons')?.family === 'ame');
+check('produto desconhecido → sem bloco', blockForProduct('nope') === undefined);
+
+// 5. i18n ×4 + página usa os blocos
+const i18n = read('src/lib/i18n.tsx');
+for (const key of ['coBlockAme', 'coBlockFaa', 'coBlockAnac', 'coBlockEasa', 'coBlockFam', 'coAccess6', 'coOneTime6']) {
+  const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) || []).length;
+  check(`i18n ${key} nas 4 línguas`, n === 4, `found ${n}`);
+}
+for (const b of CHECKOUT_BLOCKS) {
+  check(
+    `cabeçalho do bloco ${b.family} é uma chave coBlock*`,
+    /^coBlock(Ame|Faa|Anac|Easa|Fam)$/.test(b.headerKey),
+    b.headerKey,
+  );
+}
+const page = read('src/app/app/checkout/page.tsx');
+check('página renderiza CHECKOUT_BLOCKS', page.includes('CHECKOUT_BLOCKS.map'));
+check('página sem a lista plana antiga', !page.includes('CHECKOUT_PRODUCTS.map'));
+check('blocos colapsáveis com aria-expanded', page.includes('aria-expanded={open}'));
+check(
+  'bloco inicial = bloco do produto da URL',
+  page.includes('blockForProduct(initialProduct)'),
+);
+check('FAM usa o tier de produto (não passe de licença)', page.includes('getProductTier'));
+check('FAM com nota de 6 meses', page.includes("t('coAccess6')"));
+
+console.log(
+  failures === 0
+    ? `✓ checkout-groups: ${checks}/${checks} verificações`
+    : `✗ checkout-groups: ${failures}/${checks} falharam`,
+);
+process.exit(failures === 0 ? 0 : 1);

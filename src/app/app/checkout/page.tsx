@@ -3,12 +3,11 @@
 import React, { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ChevronDown } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
 import {
-  CHECKOUT_PRODUCTS,
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
   REGULAR_PRICE,
@@ -18,7 +17,16 @@ import {
   type CheckoutProduct,
 } from '@/lib/checkoutClient';
 import {
+  CHECKOUT_BLOCKS,
+  blockForProduct,
+  isCheckoutSelectable,
+  isFamProduct,
+} from '@/lib/checkoutGroups';
+import { getProduct } from '@/lib/families';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import {
   getLicenseExperience,
+  getProductTier,
   getStudentState,
   type StudentState,
 } from '@/lib/entitlementsClient';
@@ -40,11 +48,18 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
  * Sem sessão, o middleware desvia pro login com este endereço no
  * `next`, e o endereço sobrevive a login, registro e Google — a
  * revisão é sempre o passo seguinte à conta.
+ *
+ * Blocos por família (decisão do proprietário, 15/dez/2026): o
+ * seletor agrupa os produtos por família (AME · A&P/FAA · ANAC ·
+ * EASA · FAM) em secções colapsáveis — a do produto pré-selecionado
+ * nasce aberta. Os cursos FAM de aeronaves entram no seletor (antes
+ * compravam-se directo da página do curso, sem revisão); o resto do
+ * fluxo é o mesmo: confirmar aqui → /api/checkout → Stripe.
  */
 
 type TFn = (key: DictKey) => string;
 
-function productName(t: TFn, p: CheckoutProduct): string {
+function productName(t: TFn, p: string): string {
   switch (p) {
     case 'm':
       return t('apMName');
@@ -88,15 +103,31 @@ function productName(t: TFn, p: CheckoutProduct): string {
       return t('apEasaB3Name');
     case 'easa-bundle':
       return t('apEasaBundleName');
+    default:
+      // Cursos FAM: o título vem do registro de cursos (metadata),
+      // como no catálogo e no /pricing — não há chave i18n por curso.
+      return FAM_COURSES.find((c) => c.product === p)?.title ?? p;
   }
 }
 
-function productRowSubtitle(t: TFn, p: CheckoutProduct): string {
-  if (p === 'logbook') return `${ONE_TIME_PRICE[p]} · ${t('coLogbookNote')}`;
-  if (hasMonthly(p)) {
-    return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[p]} · ${t('stMonthly')} ${MONTHLY_PRICE[p]}${t('stPerMonth')}`;
+function oneTimePriceOf(p: string): string {
+  if (isFamProduct(p)) return getProduct(p)?.product.oneTime?.founding ?? '';
+  return ONE_TIME_PRICE[p as CheckoutProduct];
+}
+
+function regularPriceOf(p: string): string | undefined {
+  if (isFamProduct(p)) return getProduct(p)?.product.oneTime?.regular;
+  return REGULAR_PRICE[p as CheckoutProduct];
+}
+
+function productRowSubtitle(t: TFn, p: string): string {
+  if (isFamProduct(p)) return `${t('coOneTime6')} ${oneTimePriceOf(p)}`;
+  const cp = p as CheckoutProduct;
+  if (cp === 'logbook') return `${ONE_TIME_PRICE[cp]} · ${t('coLogbookNote')}`;
+  if (hasMonthly(cp)) {
+    return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[cp]} · ${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
   }
-  return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[p]}`;
+  return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[cp]}`;
 }
 
 const ALL_LICENCE_KEYS: CheckoutProduct[] = ['m', 'e', 's', 'balloons', 'regs'];
@@ -104,8 +135,10 @@ const ALL_FAA_KEYS: CheckoutProduct[] = ['faa-general', 'faa-airframe', 'faa-pow
 const ALL_ANAC_KEYS: CheckoutProduct[] = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];
 const ALL_EASA_KEYS: CheckoutProduct[] = ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'];
 
-function isOwned(student: StudentState | null, p: CheckoutProduct): boolean {
+function isOwned(student: StudentState | null, p: string): boolean {
   if (!student) return false;
+  // FAM é linha de produto (products), não passe de licença.
+  if (isFamProduct(p)) return getProductTier(student, p) === 'premium';
   if (p === 'bundle') {
     return ALL_LICENCE_KEYS.every(
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
@@ -183,17 +216,24 @@ function CheckoutReview() {
   const params = useSearchParams();
 
   const rawProduct = params?.get('product') ?? '';
-  const initialProduct: CheckoutProduct = (
-    CHECKOUT_PRODUCTS as string[]
-  ).includes(rawProduct)
-    ? (rawProduct as CheckoutProduct)
+  const initialProduct: string = isCheckoutSelectable(rawProduct)
+    ? rawProduct
     : 'm';
   const initialPlan: CheckoutPlan =
-    params?.get('plan') === 'monthly' && hasMonthly(initialProduct)
+    params?.get('plan') === 'monthly' &&
+    hasMonthly(initialProduct as CheckoutProduct)
       ? 'monthly'
       : 'one-time';
 
-  const [product, setProduct] = useState<CheckoutProduct>(initialProduct);
+  const [product, setProduct] = useState<string>(initialProduct);
+  // Blocos do seletor (15/dez/2026): só o bloco do produto
+  // pré-selecionado nasce aberto; os outros abrem a toque.
+  const [openBlocks, setOpenBlocks] = useState<Record<string, boolean>>(() => {
+    const fam = blockForProduct(initialProduct)?.family ?? 'ame';
+    return { [fam]: true };
+  });
+  const toggleBlock = (family: string) =>
+    setOpenBlocks((prev) => ({ ...prev, [family]: !prev[family] }));
   const [plan, setPlan] = useState<CheckoutPlan>(initialPlan);
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -205,9 +245,9 @@ function CheckoutReview() {
   const [renewalWaived, setRenewalWaived] = useState(false);
   const [renewalConfirmed, setRenewalConfirmed] = useState(false);
 
-  // Produto sem mensal (logbook) nunca fica com 'monthly' selecionado.
+  // Produto sem mensal (logbook, FAM) nunca fica com 'monthly' selecionado.
   useEffect(() => {
-    if (!hasMonthly(product)) setPlan('one-time');
+    if (!hasMonthly(product as CheckoutProduct)) setPlan('one-time');
   }, [product]);
 
   useEffect(() => {
@@ -221,7 +261,12 @@ function CheckoutReview() {
     };
   }, []);
 
-  const cov = coverageFor(student, product);
+  // Cobertura (upgrade/renovação/bloqueios) é régua dos passes de
+  // licença; um curso FAM selecionado não tem cobertura nem mensal.
+  const famSelected = isFamProduct(product);
+  const cov = famSelected
+    ? { oneTimeTargets: [] as string[], monthlyTargets: [] as string[] }
+    : coverageFor(student, product as CheckoutProduct);
   const monthlyBlocked = cov.oneTimeTargets.length > 0;
   const hasMonthlyCoverage = cov.monthlyTargets.length > 0;
   // Extensão do dono (3/dez/2026, 15:58): segundo mensal bloqueado —
@@ -332,20 +377,21 @@ function CheckoutReview() {
   }, [isRenewal, product]);
   const showRenewal = isRenewal && !renewalWaived;
 
-  const monthly = plan === 'monthly' && hasMonthly(product);
+  const monthly = plan === 'monthly' && hasMonthly(product as CheckoutProduct);
   const upgradeFinalLabel =
     isUpgrade && quote?.finalCents !== null && quote?.finalCents !== undefined
       ? fmtMoney(quote.finalCents, quote.currency, lang)
       : null;
   const priceLabel = upgradeFinalLabel ?? (monthly
-    ? `${MONTHLY_PRICE[product]}${t('stPerMonth')}`
-    : ONE_TIME_PRICE[product]);
-  const regular = !monthly && !isUpgrade ? REGULAR_PRICE[product] : undefined;
+    ? `${MONTHLY_PRICE[product as CheckoutProduct]}${t('stPerMonth')}`
+    : oneTimePriceOf(product));
+  const regular = !monthly && !isUpgrade ? regularPriceOf(product) : undefined;
   // O prazo de acesso dito com todas as letras: passe único = 12 meses
   // da compra, NÃO vitalício; mensal = assinatura que renova; logbook
-  // = assinatura anual.
-  const periodNote =
-    product === 'logbook'
+  // = assinatura anual; curso FAM = 6 meses da compra.
+  const periodNote = famSelected
+    ? t('coAccess6')
+    : product === 'logbook'
       ? t('coLogbookNote')
       : monthly
         ? t('acnPlanMonthly')
@@ -355,7 +401,7 @@ function CheckoutReview() {
     setLoading(true);
     setErr(null);
     try {
-      const url = await startCheckout(product, plan);
+      const url = await startCheckout(product as CheckoutProduct, plan);
       window.location.href = url;
     } catch (e: any) {
       setErr(String(e?.message || t('plCheckoutError')));
@@ -385,20 +431,51 @@ function CheckoutReview() {
             <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
               {t('coChooseProduct')}
             </div>
-            <div className="space-y-2" role="radiogroup" aria-label={t('coChooseProduct')}>
-              {CHECKOUT_PRODUCTS.map((p) => (
-                <PlanOption
-                  key={p}
-                  active={product === p}
-                  onSelect={() => setProduct(p)}
-                  title={productName(t, p)}
-                  subtitle={productRowSubtitle(t, p)}
-                />
-              ))}
+            <div className="space-y-3" role="radiogroup" aria-label={t('coChooseProduct')}>
+              {CHECKOUT_BLOCKS.map((block) => {
+                const open = !!openBlocks[block.family];
+                return (
+                  <section
+                    key={block.family}
+                    className="overflow-hidden rounded-xl border border-[#d7dee8]"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => toggleBlock(block.family)}
+                      aria-expanded={open}
+                      className="flex w-full items-center justify-between gap-2 bg-[#f7f8fa] px-3 py-2.5 text-left"
+                    >
+                      <span className="text-sm font-bold text-[#0d213f]">
+                        {t(block.headerKey)}
+                      </span>
+                      <ChevronDown
+                        className={`h-4 w-4 shrink-0 text-[#64748b] transition-transform ${open ? 'rotate-180' : ''}`}
+                      />
+                    </button>
+                    {open ? (
+                      <div
+                        className="space-y-2 p-2"
+                        role="group"
+                        aria-label={t(block.headerKey)}
+                      >
+                        {block.products.map((p) => (
+                          <PlanOption
+                            key={p}
+                            active={product === p}
+                            onSelect={() => setProduct(p)}
+                            title={productName(t, p)}
+                            subtitle={productRowSubtitle(t, p)}
+                          />
+                        ))}
+                      </div>
+                    ) : null}
+                  </section>
+                );
+              })}
             </div>
           </div>
 
-          {hasMonthly(product) ? (
+          {hasMonthly(product as CheckoutProduct) ? (
             <div>
               <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
                 {t('plChoosePlan')}
@@ -407,14 +484,14 @@ function CheckoutReview() {
                 <PlanOption
                   active={plan === 'one-time'}
                   onSelect={() => setPlan('one-time')}
-                  title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product]}`}
+                  title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product as CheckoutProduct]}`}
                   subtitle={t('plOneTimeLabel')}
                 />
                 <div className={monthlyBlocked || monthlyDuplicate ? 'pointer-events-none opacity-50' : undefined}>
                   <PlanOption
                     active={plan === 'monthly'}
                     onSelect={() => setPlan('monthly')}
-                    title={`${t('stMonthly')} — ${MONTHLY_PRICE[product]}${t('stPerMonth')}`}
+                    title={`${t('stMonthly')} — ${MONTHLY_PRICE[product as CheckoutProduct]}${t('stPerMonth')}`}
                     subtitle={t('acnPlanMonthly')}
                   />
                 </div>
@@ -514,7 +591,7 @@ function CheckoutReview() {
                   {renewal.items.map((i) => (
                     <div key={i.licence} className="space-y-0.5">
                       <div className="font-semibold text-[#0d213f]">
-                        {productName(t, i.licence as CheckoutProduct)}
+                        {productName(t, i.licence)}
                       </div>
                       <div className="flex items-baseline justify-between gap-3">
                         <dt>{t('coRenewCurrentEnd')}</dt>
