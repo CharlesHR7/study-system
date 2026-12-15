@@ -3,7 +3,7 @@
 import React, { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
-import { ArrowLeft, ChevronDown } from 'lucide-react';
+import { ArrowLeft, Check, ChevronDown } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
@@ -420,6 +420,9 @@ function CheckoutReview() {
 
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
         <CardHeader className="px-5 pb-2 pt-4">
+          <div className="text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+            {t('coStepLabel')}
+          </div>
           <CardTitle className="text-[#0d213f]">{t('coTitle')}</CardTitle>
           <p className="mt-1 text-sm font-medium text-[#b45309]">
             {t('foundingEndsNote')}
@@ -443,29 +446,52 @@ function CheckoutReview() {
                       type="button"
                       onClick={() => toggleBlock(block.family)}
                       aria-expanded={open}
-                      className="flex w-full items-center justify-between gap-2 bg-[#f7f8fa] px-3 py-2.5 text-left"
+                      className="flex w-full items-start justify-between gap-2 bg-[#f7f8fa] px-3 py-2.5 text-left"
                     >
-                      <span className="text-sm font-bold text-[#0d213f]">
-                        {t(block.headerKey)}
+                      <span className="min-w-0">
+                        <span className="block text-sm font-bold text-[#0d213f]">
+                          {t(block.headerKey)}
+                        </span>
+                        <span className="block text-xs text-[#64748b]">
+                          {t(block.descKey)}
+                        </span>
+                        {!open && block.products.includes(product) ? (
+                          <span className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-[#b45309]">
+                            <Check className="h-3.5 w-3.5 shrink-0" strokeWidth={3} />
+                            {productName(t, product)}
+                          </span>
+                        ) : null}
                       </span>
                       <ChevronDown
-                        className={`h-4 w-4 shrink-0 text-[#64748b] transition-transform ${open ? 'rotate-180' : ''}`}
+                        className={`mt-0.5 h-4 w-4 shrink-0 text-[#64748b] transition-transform ${open ? 'rotate-180' : ''}`}
                       />
                     </button>
                     {open ? (
                       <div
-                        className="space-y-2 p-2"
+                        className="space-y-3 p-2"
                         role="group"
                         aria-label={t(block.headerKey)}
                       >
-                        {block.products.map((p) => (
-                          <PlanOption
-                            key={p}
-                            active={product === p}
-                            onSelect={() => setProduct(p)}
-                            title={productName(t, p)}
-                            subtitle={productRowSubtitle(t, p)}
-                          />
+                        {block.groups.map((group, gi) => (
+                          <div key={gi} className="space-y-2">
+                            {block.groups.length > 1 && group.labelKey ? (
+                              <div className="flex items-center gap-2 px-1 pt-1">
+                                <span className="text-[11px] font-semibold uppercase tracking-wide text-[#64748b]">
+                                  {t(group.labelKey)}
+                                </span>
+                                <span className="h-px flex-1 bg-[#e2e8f0]" />
+                              </div>
+                            ) : null}
+                            {group.products.map((p) => (
+                              <PlanOption
+                                key={p}
+                                active={product === p}
+                                onSelect={() => setProduct(p)}
+                                title={productName(t, p)}
+                                subtitle={productRowSubtitle(t, p)}
+                              />
+                            ))}
+                          </div>
                         ))}
                       </div>
                     ) : null}

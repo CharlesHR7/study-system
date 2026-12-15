@@ -174,6 +174,102 @@ check(
 check('FAM usa o tier de produto (não passe de licença)', page.includes('getProductTier'));
 check('FAM com nota de 6 meses', page.includes("t('coAccess6')"));
 
+// 6. Ajustes do veredicto de UX (15/dez/2026): sub-grupos, descrições,
+//    seleção sempre visível, «Passo 1 de 2»
+const byFamilyGroups = Object.fromEntries(
+  CHECKOUT_BLOCKS.map((b) => [b.family, b.groups]),
+);
+check(
+  'AME sub-grupos: Licenças (m,e,s,regs,balloons) / Pacote (bundle) / Logbook',
+  JSON.stringify(
+    byFamilyGroups.ame.map((g) => [g.labelKey, g.products]),
+  ) ===
+    JSON.stringify([
+      ['coGroupLicences', ['m', 'e', 's', 'regs', 'balloons']],
+      ['coGroupBundle', ['bundle']],
+      ['coGroupLogbook', ['logbook']],
+    ]),
+  JSON.stringify(byFamilyGroups.ame),
+);
+for (const fam of ['faa', 'anac', 'easa']) {
+  const gs = byFamilyGroups[fam];
+  check(
+    `${fam}: 2 sub-grupos, bundle separado em último`,
+    gs.length === 2 &&
+      gs[1].labelKey === 'coGroupBundle' &&
+      gs[1].products.length === 1 &&
+      gs[1].products[0].endsWith('bundle'),
+  );
+}
+check(
+  'FAM: grupo único, sem rótulo',
+  byFamilyGroups.fam.length === 1 && !byFamilyGroups.fam[0].labelKey,
+);
+for (const b of CHECKOUT_BLOCKS) {
+  check(
+    `grupos de ${b.family} concatenam = produtos do bloco`,
+    JSON.stringify(b.groups.flatMap((g) => g.products)) ===
+      JSON.stringify(b.products),
+  );
+  check(
+    `descKey de ${b.family}`,
+    b.descKey === `coBlock${b.family[0].toUpperCase()}${b.family.slice(1)}Desc`,
+    b.descKey,
+  );
+}
+for (const key of [
+  'coBlockAmeDesc', 'coBlockFaaDesc', 'coBlockAnacDesc', 'coBlockEasaDesc',
+  'coBlockFamDesc', 'coGroupLicences', 'coGroupBundle', 'coGroupLogbook',
+  'coStepLabel',
+]) {
+  const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) || []).length;
+  check(`i18n ${key} nas 4 línguas`, n === 4, `found ${n}`);
+}
+check('página mostra a descrição da família', page.includes('t(block.descKey)'));
+check('página renderiza os sub-grupos', page.includes('block.groups.map'));
+check('página mostra o rótulo do sub-grupo', page.includes('group.labelKey'));
+check(
+  'seleção visível no cabeçalho do bloco fechado',
+  page.includes('!open && block.products.includes(product)'),
+);
+check('rótulo «Passo 1 de 2» no topo do cartão', page.includes("t('coStepLabel')"));
+
+// 7. Cenários de QA do veredicto — dados e coerções verificáveis
+const { ONE_TIME_PRICE, MONTHLY_PRICE, hasMonthly } = client;
+check('QA1: M fundador C$98.40 vs Bundle C$198.40 comparáveis no bloco',
+  ONE_TIME_PRICE.m === 'C$98.40' && ONE_TIME_PRICE.bundle === 'C$198.40');
+check('QA2: M tem mensal (C$11.20/mês)', hasMonthly('m') && MONTHLY_PRICE.m === 'C$11.20');
+check(
+  'QA3: EASA B1 e Bundle no mesmo bloco, ambos com mensal',
+  blockForProduct('easa-b1') === blockForProduct('easa-bundle') &&
+    hasMonthly('easa-b1') && hasMonthly('easa-bundle') &&
+    ONE_TIME_PRICE['easa-b1'] === 'C$61.20' &&
+    ONE_TIME_PRICE['easa-bundle'] === 'C$94.40',
+);
+const fams = loadTs(path.join(root, 'src/lib/families.ts'));
+for (const fp of ['fam-a220', 'fam-a320']) {
+  const entry = fams.getProduct(fp);
+  check(
+    `QA4: ${fp} compra única com preço fundador, sem mensal no registro`,
+    !!entry?.product.oneTime?.founding && !entry?.product.monthly,
+  );
+}
+check('QA6: troca de idioma sem reload (i18n por contexto + localStorage)',
+  i18n.includes('hangar101.lang') && !i18n.includes('location.reload'));
+check('QA7: coerção de plano sem mensal → one-time na página',
+  page.includes("setPlan('one-time')"));
+check('QA8: estado já-comprado substitui o pagamento',
+  page.includes('coAlreadyOwned') && page.includes('isOwned'));
+check('QA9: bloqueios de mensal com explicação própria',
+  page.includes('coMonthlyBlocked') && page.includes('coMonthlyAlreadyActive'));
+check('QA10: upgrade só paga após confirmação',
+  page.includes('isUpgrade && !upgradeConfirmed'));
+check('QA11: renovação só paga após confirmação com datas',
+  page.includes('showRenewal && (!renewal || !renewalConfirmed)') &&
+    page.includes('coRenewNewEnd'));
+check('QA12: erro do servidor é mostrado, sem quebrar a página',
+  page.includes('setErr(') && page.includes('startCheckout'));
+
 console.log(
   failures === 0
     ? `✓ checkout-groups: ${checks}/${checks} verificações`

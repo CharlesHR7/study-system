@@ -16,6 +16,12 @@
 // Training (HF1/DGR/CS1/Insp1) NÃO entram: são gratuitos na fundação
 // (Alternativa F) e não têm preço Stripe — vender aqui o que não se
 // vende seria o bug clássico da casa.
+//
+// Ajustes do veredicto de UX (15/dez/2026, aprovados pelo
+// proprietário): sub-grupos visuais (Licenças / Pacote / Logbook —
+// o Bundle nunca é "mais uma licença"), descrição de uma linha por
+// família (descKey) e a seleção sempre visível no cabeçalho do bloco
+// fechado que a contém (na página).
 
 import { FAMILIES, type FamilyId } from './families';
 import {
@@ -25,12 +31,28 @@ import {
 } from './fam/courses';
 import type { DictKey } from './i18n';
 
+export interface CheckoutGroup {
+  /** Chave i18n do rótulo do sub-grupo (só renderizada com 2+ grupos). */
+  labelKey?: DictKey;
+  /** Ids de produto na ordem de exibição. */
+  products: string[];
+}
+
 export interface CheckoutBlock {
   family: FamilyId;
   /** Chave i18n do cabeçalho do bloco. */
   headerKey: DictKey;
+  /** Chave i18n da descrição de uma linha sob o cabeçalho. */
+  descKey: DictKey;
   /** Ids de produto na ordem de exibição (licenças ou 'fam-<aeronave>'). */
   products: string[];
+  /**
+   * Sub-grupos visuais (ajuste do veredicto de UX, 15/dez/2026): o
+   * Bundle nunca se apresenta como "mais uma licença" — divisor com
+   * rótulo antes dele em todas as famílias de licenças — e o Logbook
+   * fica separado como produto independente. FAM tem um grupo só.
+   */
+  groups: CheckoutGroup[];
 }
 
 export const CHECKOUT_BLOCK_HEADERS: Record<FamilyId, DictKey> = {
@@ -41,6 +63,34 @@ export const CHECKOUT_BLOCK_HEADERS: Record<FamilyId, DictKey> = {
   fam: 'coBlockFam',
 };
 
+export const CHECKOUT_BLOCK_DESCS: Record<FamilyId, DictKey> = {
+  ame: 'coBlockAmeDesc',
+  faa: 'coBlockFaaDesc',
+  anac: 'coBlockAnacDesc',
+  easa: 'coBlockEasaDesc',
+  fam: 'coBlockFamDesc',
+};
+
+type RegistryProductLike = { id: string; bundleOf?: string[] };
+
+function groupsFor(products: RegistryProductLike[]): CheckoutGroup[] {
+  const main: string[] = [];
+  const bundle: string[] = [];
+  const logbook: string[] = [];
+  for (const p of products) {
+    if (p.bundleOf) bundle.push(p.id);
+    else if (p.id === 'logbook') logbook.push(p.id);
+    else main.push(p.id);
+  }
+  const groups: CheckoutGroup[] = [];
+  if (main.length) groups.push({ labelKey: 'coGroupLicences', products: main });
+  if (bundle.length) groups.push({ labelKey: 'coGroupBundle', products: bundle });
+  if (logbook.length) groups.push({ labelKey: 'coGroupLogbook', products: logbook });
+  // Um grupo só (FAM) não leva rótulo — não há nada para separar.
+  if (groups.length === 1) delete groups[0].labelKey;
+  return groups;
+}
+
 /** Cursos FAM compráveis: aeronaves, fora do modelo gratuito da fundação. */
 export function purchasableFamProducts(): string[] {
   return FAM_COURSES.filter(
@@ -48,14 +98,22 @@ export function purchasableFamProducts(): string[] {
   ).map((c) => c.product);
 }
 
-export const CHECKOUT_BLOCKS: CheckoutBlock[] = FAMILIES.map((family) => ({
-  family: family.id,
-  headerKey: CHECKOUT_BLOCK_HEADERS[family.id],
-  products:
+export const CHECKOUT_BLOCKS: CheckoutBlock[] = FAMILIES.map((family) => {
+  const products =
     family.id === 'fam'
       ? purchasableFamProducts()
-      : family.products.map((p) => p.id),
-}));
+      : family.products.map((p) => p.id);
+  return {
+    family: family.id,
+    headerKey: CHECKOUT_BLOCK_HEADERS[family.id],
+    descKey: CHECKOUT_BLOCK_DESCS[family.id],
+    products,
+    groups:
+      family.id === 'fam'
+        ? [{ products }]
+        : groupsFor(family.products),
+  };
+});
 
 /** Todos os ids selecionáveis na revisão, na ordem dos blocos. */
 export const CHECKOUT_SELECTABLE: string[] = CHECKOUT_BLOCKS.flatMap(
