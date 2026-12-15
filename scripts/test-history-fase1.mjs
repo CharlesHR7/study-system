@@ -77,6 +77,11 @@ check('portal: vista cronológica preservada', portal.includes('Full timeline'))
 check('portal: Expand all / Collapse all', portal.includes('Expand all') && portal.includes('Collapse all'));
 check('portal: eras como chips de filtro derivados', portal.includes('eraForYear') && portal.includes('HISTORY_ERAS'));
 check('portal: faixa Recently Added (3)', portal.includes('Recently Added') && portal.includes('RECENT_COUNT = 3'));
+// Defeito 15/dez/2026 (verificação servida do dono): a faixa Recently Added
+// extraía as 3 entradas mais recentes dos grupos e da cronologia — a linha
+// Germany (3 entradas, as mais recentes) esvaziava e lia-se "Planned".
+// A faixa é um DESTAQUE sobreposto: grupos e cronologia usam TODAS.
+check('portal: Recently Added NÃO extrai entradas dos grupos/cronologia', !portal.includes('!recentIds.has(e.id)') && /for \(const e of entries\)/.test(portal) && portal.includes('{entries.map((e) => ('));
 check('portal: imagens lazy', portal.includes('loading="lazy"'));
 // Adenda do dono (15/dez, 10:47): estrutura completa desde o dia um
 check('lib: todas as 11 linhas têm dica planned', (lib.match(/planned: '/g) ?? []).length === 11);

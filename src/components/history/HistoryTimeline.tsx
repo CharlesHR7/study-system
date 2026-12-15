@@ -60,7 +60,6 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       .slice(0, RECENT_COUNT);
   }, [entries]);
   const recentIds = useMemo(() => new Set(recent.map((e) => e.id)), [recent]);
-  const rest = useMemo(() => entries.filter((e) => !recentIds.has(e.id)), [entries, recentIds]);
 
   const [query, setQuery] = useState('');
   const [era, setEra] = useState<string>('all');
@@ -107,10 +106,18 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
    * aparecem, mesmo vazias (estado "Planned" com o que vem a seguir);
    * as entradas ligam-se às linhas que já têm. O prólogo só aparece
    * quando tem entradas (não é uma linha do mapa).
+   *
+   * CORRECÇÃO (15/dez/2026, defeito apanhado na verificação servida do
+   * dono): os grupos constroem-se de TODAS as entradas, nunca de
+   * "entradas menos as recentes". A faixa Recently Added é um DESTAQUE
+   * que se sobrepõe às vistas, não uma extracção: com a extracção, a
+   * linha Germany — Combat (cujas 3 únicas entradas eram as 3 mais
+   * recentes) esvaziava e lia-se "Planned", e as mesmas 3 entradas
+   * desapareciam também da vista cronológica completa.
    */
   const groups = useMemo(() => {
     const byLine = new Map<string, HistoryEntryItem[]>();
-    for (const e of rest) {
+    for (const e of entries) {
       const key = e.line ?? '__prologue__';
       byLine.set(key, [...(byLine.get(key) ?? []), e]);
     }
@@ -127,7 +134,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       }
     }
     return ordered;
-  }, [rest]);
+  }, [entries]);
 
   /** Directórios-colecção (Manufacturers / Airlines / Milestones). */
   const directories = useMemo(
@@ -381,7 +388,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
                     </span>
                   </h2>
                   {g.items.length > 0 ? (
-                    g.items.map((e) => <article key={e.id}>{entryCard(e, false)}</article>)
+                    g.items.map((e) => <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>)
                   ) : (
                     <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-sm">
                       <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
@@ -397,12 +404,12 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
               ))}
             </>
           ) : (
-            rest.length > 0 && (
+            entries.length > 0 && (
               <div className="relative ml-2 space-y-6 border-l-2 border-[#d7dee8] pl-8">
-                {rest.map((e) => (
+                {entries.map((e) => (
                   <article key={e.id} className="relative">
                     <span className="absolute -left-[41px] top-5 h-4 w-4 rounded-full border-[3px] border-[#f59e0b] bg-white" />
-                    {entryCard(e, false)}
+                    {entryCard(e, recentIds.has(e.id))}
                   </article>
                 ))}
               </div>
