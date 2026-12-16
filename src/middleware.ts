@@ -72,6 +72,15 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 O mesmo para o Fuel Tank Safety One (produção integral
+  // 16/dez/2026, plano de ataque item 2): a casa canónica \u00e9
+  // /app/training/fts1.
+  if (pathname === '/app/fam/fts1' || pathname.startsWith('/app/fam/fts1/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/training/fts1${pathname.slice('/app/fam/fts1'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   const isPrivate = pathname.startsWith('/app') || pathname.startsWith('/admin');
   const isAuth = pathname.startsWith('/auth');
 

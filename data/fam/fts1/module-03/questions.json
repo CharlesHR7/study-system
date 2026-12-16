@@ -1,0 +1,962 @@
+[
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Inerting attacks the oxygen side: nitrogen-enriched air lowers ullage oxygen below the combustion threshold even though vapour and possible ignition energy remain.",
+   "whyOthersAreWrong": {
+    "A": "Vapour concentration is not directly controlled by inerting; the system's variable is oxygen, not fuel.",
+    "B": "Electrical systems keep operating; inerting works even if ignition energy appears, which is its purpose.",
+    "C": "Nitrogen is added to the tank, not removed; tyre servicing is an unrelated use of nitrogen on the ground."
+   }
+  },
+  "id": "FTS1-M03-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel vapour, by condensing it back into liquid on the tank walls"
+   },
+   {
+    "id": "B",
+    "text": "Ignition sources, by switching off all electrical systems in flight"
+   },
+   {
+    "id": "C",
+    "text": "Nitrogen, which is extracted and stored for use in the tyres"
+   },
+   {
+    "id": "D",
+    "text": "Oxygen, holding the ullage below the concentration that supports combustion"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: inerting and oxygen control",
+    "note": "",
+    "topic": "3.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does inerting remove from the fire triangle inside a tank?",
+  "tags": [
+   "inerting",
+   "oxygen"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Flammability Reduction: Inerting and Nitrogen-Enriched Air",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.1",
+    "title": "Flammability Reduction: Inerting and Nitrogen-Enriched Air"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Air separation modules use membranes or sieve material that pass nitrogen preferentially, venting the oxygen-rich stream overboard.",
+   "whyOthersAreWrong": {
+    "B": "Chemical generators are not the transport-aircraft inerting method; NEA is produced continuously from air.",
+    "C": "Bottled nitrogen would be consumed far too quickly and is not the fitted flammability reduction means.",
+    "D": "Compression alone does not separate gases; separation happens in the module's selective material."
+   }
+  },
+  "id": "FTS1-M03-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "An air separation module strips oxygen from air using selective material"
+   },
+   {
+    "id": "B",
+    "text": "A chemical generator burns a cartridge to release nitrogen gas"
+   },
+   {
+    "id": "C",
+    "text": "Bottles of nitrogen are carried and replaced at each transit check"
+   },
+   {
+    "id": "D",
+    "text": "The engines compress air until the oxygen separates out naturally"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: air separation and NEA generation",
+    "note": "",
+    "topic": "3.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is nitrogen-enriched air normally produced on board?",
+  "tags": [
+   "NEA",
+   "ASM"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Flammability Reduction: Inerting and Nitrogen-Enriched Air",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.1",
+    "title": "Flammability Reduction: Inerting and Nitrogen-Enriched Air"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Inerting protects only the gas it actually reaches; a disconnected or blocked outlet leaves part of the ullage at normal oxygen levels.",
+   "whyOthersAreWrong": {
+    "A": "NEA is intended to fill the ullage above the fuel; contact with the surface region is the design intent.",
+    "C": "Distribution ducting carries gas only; fuel feed is a separate system with its own pipework.",
+    "D": "Gauge accuracy is not affected by gas distribution; the issue is oxygen concentration coverage."
+   }
+  },
+  "id": "FTS1-M03-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because NEA must be kept away from the fuel surface at all times"
+   },
+   {
+    "id": "B",
+    "text": "Blocked or damaged ducting leaves pockets of ordinary air in the ullage"
+   },
+   {
+    "id": "C",
+    "text": "Because the ducting also carries fuel to the engines in an emergency"
+   },
+   {
+    "id": "D",
+    "text": "Because uneven distribution makes the quantity gauges read incorrectly"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: inert gas distribution in tanks",
+    "note": "",
+    "topic": "3.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does the distribution of NEA inside the tank matter?",
+  "tags": [
+   "NEA distribution",
+   "ducting"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Flammability Reduction: Inerting and Nitrogen-Enriched Air",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.1",
+    "title": "Flammability Reduction: Inerting and Nitrogen-Enriched Air"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Certification requires ignition sources to be precluded under failure conditions and wear, achieved by energy limitation, temperature control and fail-safe design.",
+   "whyOthersAreWrong": {
+    "A": "Electrical systems such as FQIS and pumps are installed in tanks by design — under strict energy and protection controls.",
+    "B": "Components do fail; the rule is that their failures must not be able to create an ignition source.",
+    "D": "Tank maintenance is routine and required; it is controlled by procedures, not prohibited."
+   }
+  },
+  "id": "FTS1-M03-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "No electrical system may ever be installed inside a fuel tank"
+   },
+   {
+    "id": "B",
+    "text": "No component in a tank may ever fail during the aircraft's life"
+   },
+   {
+    "id": "C",
+    "text": "No ignition source may develop, even considering failures and ageing"
+   },
+   {
+    "id": "D",
+    "text": "No maintenance may be performed inside a tank once it has fuelled"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "14 CFR 25.981",
+    "locator": "Section 25.981, subject: ignition source prevention design requirements",
+    "note": "",
+    "topic": "3.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the core ignition-prevention design rule for fuel tank systems?",
+  "tags": [
+   "design rule",
+   "25.981"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Ignition-Source Prevention by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.2",
+    "title": "Ignition-Source Prevention by Design"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The safety case for in-tank wiring rests on its fault energy staying below ignition thresholds; an added device changes the energy picture nobody has analysed.",
+   "whyOthersAreWrong": {
+    "A": "Wire size is not the core issue; even a small added load changes the analysed fault-energy behaviour.",
+    "B": "Gauge indications are irrelevant here; the objection is ignition energy, not instrumentation.",
+    "C": "Approved maintenance organisations work on tank wiring routinely — using approved data, which an improvised tap lacks."
+   }
+  },
+  "id": "FTS1-M03-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because in-tank wiring is too thin to carry any additional current"
+   },
+   {
+    "id": "B",
+    "text": "Because the device would then appear on the fuel quantity gauge"
+   },
+   {
+    "id": "C",
+    "text": "Because only the manufacturer may ever touch wiring inside a tank"
+   },
+   {
+    "id": "D",
+    "text": "In-tank systems are energy-limited; added load defeats that protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: energy limitation of in-tank systems",
+    "note": "",
+    "topic": "3.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is borrowing power from in-tank wiring for another device forbidden without approved data?",
+  "tags": [
+   "energy limitation",
+   "modification"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Ignition-Source Prevention by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.2",
+    "title": "Ignition-Source Prevention by Design"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The protection is one of the features by which the design shows surface temperatures stay safe under failure; bypassing it removes that showing.",
+   "whyOthersAreWrong": {
+    "B": "A protection that trips is signalling a condition; removing it hides the signal and keeps the overheating.",
+    "C": "Protections in the tank system are functional design features with a certification role, not advice.",
+    "D": "No standard is improved by defeating a safety device; the change is unairworthy without approved data."
+   }
+  },
+  "id": "FTS1-M03-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "It defeats the certification argument that the pump stays safe in failure"
+   },
+   {
+    "id": "B",
+    "text": "It improves the pump's reliability by removing a nuisance component"
+   },
+   {
+    "id": "C",
+    "text": "Nothing, because protections are advisory and carry no design role"
+   },
+   {
+    "id": "D",
+    "text": "It converts the pump to a newer and safer standard of operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: thermal protection of tank components",
+    "note": "",
+    "topic": "3.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A thermal protection device is part of a pump's ignition-prevention case. What does bypassing it do?",
+  "tags": [
+   "thermal protection",
+   "certification"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Ignition-Source Prevention by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.2",
+    "title": "Ignition-Source Prevention by Design"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Without venting, pressure differences from fuel use, temperature and altitude changes would load the tank structure beyond its design.",
+   "whyOthersAreWrong": {
+    "A": "Venting does not empty the tank of vapour; the ullage always contains vapour above the fuel.",
+    "C": "Vents are not access openings; tank entry is through designated access panels under entry procedures.",
+    "D": "Vent air moves through the ullage space, not through the liquid, and cooling is not its purpose."
+   }
+  },
+  "id": "FTS1-M03-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "To allow fuel vapour to escape so the tank never contains vapour"
+   },
+   {
+    "id": "B",
+    "text": "To let air move in and out as fuel, temperature and altitude change"
+   },
+   {
+    "id": "C",
+    "text": "To provide an inspection opening for checking the tank interior"
+   },
+   {
+    "id": "D",
+    "text": "To cool the fuel by passing outside air through the liquid"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: fuel tank venting",
+    "note": "",
+    "topic": "3.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do fuel tanks need a vent system at all?",
+  "tags": [
+   "venting",
+   "pressure"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Flame Arrestors and Venting",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.3",
+    "title": "Flame Arrestors and Venting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The arrestor's fine passages absorb a flame's heat, stopping propagation into the tank while still allowing the vent to breathe.",
+   "whyOthersAreWrong": {
+    "A": "Filtration is incidental at most; the arrestor's safety function is flame quenching, not air cleaning.",
+    "B": "Vapour is not deliberately ignited at the vent; the aim is that no flame travels in either direction.",
+    "D": "The arrestor is passive and always in the path; it does not detect fire or close the vent."
+   }
+  },
+  "id": "FTS1-M03-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "It filters dust from the air entering the tank during descent"
+   },
+   {
+    "id": "B",
+    "text": "It ignites vented vapour safely as it leaves the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "It lets gas pass but quenches a flame front so it cannot enter the tank"
+   },
+   {
+    "id": "D",
+    "text": "It seals the vent completely whenever a fire is detected nearby"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: flame arrestors in vent systems",
+    "note": "",
+    "topic": "3.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a flame arrestor in a vent path do?",
+  "tags": [
+   "flame arrestor",
+   "vent"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Flame Arrestors and Venting",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.3",
+    "title": "Flame Arrestors and Venting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Damaged passages compromise the quenching geometry, while blockage restricts the breathing the tank structure depends on — both functions fail together.",
+   "whyOthersAreWrong": {
+    "A": "Evaporation and gauge effects are not the issue; the arrestor protects against flame entry and pressure damage.",
+    "B": "Vent arrangements vary and the fitted arrestor is a required feature, not a cosmetic duplicate.",
+    "C": "The inerting system is independent; arrestor condition does not change its gas production."
+   }
+  },
+  "id": "FTS1-M03-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "It makes the fuel evaporate faster and the gauges over-read slightly"
+   },
+   {
+    "id": "B",
+    "text": "It only matters cosmetically, since vents are duplicated everywhere"
+   },
+   {
+    "id": "C",
+    "text": "It causes the inerting system to produce too much nitrogen gas"
+   },
+   {
+    "id": "D",
+    "text": "Flame quenching may fail, and restricted venting can overload the tank"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: flame arrestor condition and inspection",
+    "note": "",
+    "topic": "3.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "A flame arrestor is found corroded and partly blocked. Why is that a double hazard?",
+  "tags": [
+   "flame arrestor",
+   "blockage"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Flame Arrestors and Venting",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.3",
+    "title": "Flame Arrestors and Venting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Separation is a passive barrier: a short in a power feeder must not be able to feed its energy into wiring that enters the tank.",
+   "whyOthersAreWrong": {
+    "B": "The purpose is ignition prevention, not stores administration.",
+    "C": "Display quality is not the safety case; energy transfer in a fault is.",
+    "D": "Paint protection is irrelevant to why the design mandates separation distances and routes."
+   }
+  },
+  "id": "FTS1-M03-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "To stop fault energy in power wiring transferring onto in-tank wiring"
+   },
+   {
+    "id": "B",
+    "text": "To make the wiring looms easier to count during a stores audit"
+   },
+   {
+    "id": "C",
+    "text": "To keep the quantity indication free of minor display flicker"
+   },
+   {
+    "id": "D",
+    "text": "To allow either loom to be removed without disturbing the paint"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: wiring separation requirements",
+    "note": "",
+    "topic": "3.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the purpose of separating FQIS wiring from power wiring?",
+  "tags": [
+   "separation",
+   "FQIS"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Separation and Shielding of Wiring",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.4",
+    "title": "Separation and Shielding of Wiring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "A shield protects only as a complete, terminated system; a broken termination leaves induced energy without its designed escape path.",
+   "whyOthersAreWrong": {
+    "A": "An unterminated shield cannot carry induced energy away as designed, however good the braid looks.",
+    "C": "Terminations are the electrical connection that makes shielding work; they are functional, not cosmetic.",
+    "D": "Tape insulates the shield end — the opposite of restoring its required electrical connection."
+   }
+  },
+  "id": "FTS1-M03-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The shield still works fully, because the braid itself is intact"
+   },
+   {
+    "id": "B",
+    "text": "The shield is not functioning as designed until the termination is restored"
+   },
+   {
+    "id": "C",
+    "text": "Terminations are only for neatness and have no electrical function, in accordance with the approved procedure for the task"
+   },
+   {
+    "id": "D",
+    "text": "The correct fix is to wrap the shield end in insulating tape"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: shield termination of tank system wiring",
+    "note": "",
+    "topic": "3.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A cable shield near a tank is found with its termination broken. What is the correct view?",
+  "tags": [
+   "shielding",
+   "termination"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Separation and Shielding of Wiring",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.4",
+    "title": "Separation and Shielding of Wiring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Separation and routing are design features; an unapproved route can silently remove the ignition defence, so the decision belongs to approved engineering channels.",
+   "whyOthersAreWrong": {
+    "A": "A logbook entry does not make an unapproved design change acceptable beside a fuel tank.",
+    "B": "Running with a power feeder destroys the separation the design exists to maintain.",
+    "D": "Delay in informing engineering leaves the aircraft flying in an unanalysed configuration in the meantime."
+   }
+  },
+  "id": "FTS1-M03-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Route it by the shortest path and record the change in the logbook"
+   },
+   {
+    "id": "B",
+    "text": "Route it alongside the power feeder, since both are well insulated"
+   },
+   {
+    "id": "C",
+    "text": "Stop and obtain an approved solution; do not invent a new route in the hangar"
+   },
+   {
+    "id": "D",
+    "text": "Fit the new route and inform engineering at the next scheduled check, whenever the aircraft is prepared for its next flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: wiring routing changes and approved data",
+    "note": "",
+    "topic": "3.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Wiring near a tank must be re-routed because the approved route is obstructed. What is correct?",
+  "tags": [
+   "routing",
+   "approved data"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Separation and Shielding of Wiring",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.4",
+    "title": "Separation and Shielding of Wiring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Pipe sections joined by couplings would otherwise be electrically isolated from each other; jumpers keep one continuous path for static, fault and lightning currents.",
+   "whyOthersAreWrong": {
+    "A": "Jumpers are electrical devices; sealing against leaks is the coupling's own design function.",
+    "B": "Ease of removal is not their purpose, and a jumper must in fact be removed and refitted correctly during such work.",
+    "C": "Identification is done by marking and placards, not by bonding hardware."
+   }
+  },
+  "id": "FTS1-M03-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "To stop fuel leaking from the coupling under pressure in flight, under all normal operating conditions on the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "To make couplings easier to undo during component replacement"
+   },
+   {
+    "id": "C",
+    "text": "To identify which pipes belong to the fuel system at a glance"
+   },
+   {
+    "id": "D",
+    "text": "Each coupling interrupts the electrical path unless a jumper bridges it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: bonding of fuel system components",
+    "note": "",
+    "topic": "3.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are bonding jumpers fitted across fuel pipe couplings?",
+  "tags": [
+   "bonding jumper",
+   "coupling"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Bonding Paths by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.5",
+    "title": "Bonding Paths by Design"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Bonding is specified numerically; corrosion or a poor contact can look acceptable while measuring far above the permitted resistance.",
+   "whyOthersAreWrong": {
+    "B": "A firm feel says nothing about the electrical quality of the contact faces hidden under the lug.",
+    "C": "Resistance measurement with the specified method is exactly how bonding checks are performed.",
+    "D": "Colour plays no part in verifying that a bonding path actually conducts."
+   }
+  },
+  "id": "FTS1-M03-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "By measuring its resistance against the limit in the approved data"
+   },
+   {
+    "id": "B",
+    "text": "By pulling firmly on the lead to check that it feels secure"
+   },
+   {
+    "id": "C",
+    "text": "By visual inspection alone, since resistance cannot be measured, as part of the standard procedure for this type of work"
+   },
+   {
+    "id": "D",
+    "text": "By checking that the lead is the correct colour for the system"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: bonding resistance checks",
+    "note": "",
+    "topic": "3.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is the condition of a bonding path properly verified?",
+  "tags": [
+   "bonding resistance",
+   "measurement"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Bonding Paths by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.5",
+    "title": "Bonding Paths by Design"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Static drainage, lightning conduction and fault clearing share the designed bonding network, so a single break degrades all three protections together.",
+   "whyOthersAreWrong": {
+    "A": "One defect is one defect; its seriousness comes from the shared functions it serves, not from multiple locations.",
+    "C": "Bonding is an electrical network, not a structural load path.",
+    "D": "The hazards deliberately share one engineered network — that sharing is why its integrity matters so much."
+   }
+  },
+  "id": "FTS1-M03-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because bonding defects always occur in three places simultaneously"
+   },
+   {
+    "id": "B",
+    "text": "The same network drains static, carries lightning and clears fault currents"
+   },
+   {
+    "id": "C",
+    "text": "Because the network also supports the structure against flight loads, without reference to the specific conditions of the task"
+   },
+   {
+    "id": "D",
+    "text": "Because each hazard is required to use a completely separate network"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: bonding network functions",
+    "note": "",
+    "topic": "3.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does one bonding defect near a fuel system weaken several defences at once?",
+  "tags": [
+   "bonding",
+   "defences"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "Fuel Tank Safety One - Design Defences",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Bonding Paths by Design",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "Fuel Tank Safety One - Design Defences"
+   },
+   {
+    "code": "3.5",
+    "title": "Bonding Paths by Design"
+   }
+  ],
+  "version": 1
+ }
+]

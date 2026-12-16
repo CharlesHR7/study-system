@@ -32,6 +32,10 @@ export const FOUNDING_FREE_PRODUCTS: ReadonlySet<string> = new Set([
   // the January 2027 checkpoint judges F vs A for the whole Training
   // shelf together.
   'fam-insp1',
+  // Fuel Tank Safety One \u2014 full production 16 Dec 2026 (attack plan item 2);
+  // Alternative F exactly as for the shelf; the January 2027
+  // checkpoint judges F vs A for the whole Training shelf together.
+  'fam-fts1',
 ]);
 
 /**

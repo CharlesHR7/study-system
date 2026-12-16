@@ -31,7 +31,7 @@ function check(label, cond, extra = '') {
   }
 }
 
-const COURSES = ['hf1', 'dgr1', 'cs1', 'insp1'];
+const COURSES = ['hf1', 'dgr1', 'cs1', 'insp1', 'fts1'];
 const FLAG_RATIO = 1.25;
 const RATE_CEILING = 0.40;
 
