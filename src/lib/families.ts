@@ -95,9 +95,14 @@ export const FAMILIES: Family[] = [
       // 1.x, 3.x, 10.x) e SP-S 140→147 (espelho tie-down) — m 801→839,
       // s 284→291. Auditoria dupla e reequilíbrio de comprimento no
       // relatório auditoria/relatorio-reforco-standard-practices-2026-12-16.md.
-      { id: 'm', questions: 839, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +3 no M e +3 no S a 16/dez/2026 (pente fino Standard Practices,
+      // adendo do dono): itens novos de amarração de hidroavião EM TERRA
+      // (SP-080-032..034 e espelho ST-090-018..020) — SP-M 208→211,
+      // SP-S 147→150 — m 839→845, s 291→297. Relatório em
+      // auditoria/relatorio-pente-fino-standard-practices-2026-12-16.md.
+      { id: 'm', questions: 845, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 291, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 297, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
