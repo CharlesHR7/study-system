@@ -99,8 +99,10 @@ check('component validates payload before showing', comp.includes('isCommunitySt
 check('landing renders CommunityStats (dark)', fs.readFileSync('src/components/home/HomePage.tsx', 'utf8').includes('<CommunityStats variant="dark" />'));
 // Etapa 2 do redesign (16/dez/2026, veredicto §6 + mock): os
 // contadores crus registered/online SAÍRAM da Student Home — o bloco
-// "Around the Hangar" mostra itens reais como portas, não contadores.
-// O componente continua a viver na landing e na API pública.
+// "Around the Hangar" mostrava itens reais como portas, não
+// contadores; a 16/dez/2026 o dono encolheu-o a uma linha de
+// ligações. O componente continua a viver na landing e na API
+// pública.
 check('student home NÃO renders CommunityStats (contadores fora da home — Etapa 2)',
   !fs.readFileSync('src/app/app/page.tsx', 'utf8').includes('<CommunityStats'));
 

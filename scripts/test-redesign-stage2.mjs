@@ -120,8 +120,19 @@ check('home D: retoma da última posição (stPickUpT + stLastActPre + ContentLi
   home.includes('stPickUpT') && home.includes('stLastActPre'));
 check('home: conquistas em DOIS cartões separados; nenhum overall',
   home.includes('stLatestExamT') && home.includes('stContentTPre') && !/overall/i.test(home));
-check('home: Around the Hangar com itens reais (hub/forum/history/news)',
-  home.includes('getForumLobbyActivity') && home.includes('getHistoryLobbyActivity') && home.includes('getLatestNews'));
+// CONTRATO ACTUALIZADO — encolhimento do Around the Hangar
+// (16/dez/2026, decisão do dono na revisão da página ao vivo: os três
+// cartões com itens recentes incomodavam; oferecido remover vs
+// encolher, ele escolheu ENCOLHER). A verificação original (cartões
+// alimentados por getForumLobbyActivity/getHistoryLobbyActivity/
+// getLatestNews) foi substituída: agora é UMA linha — rótulo
+// stAroundT + ligações de texto para os mesmos três destinos — sem
+// cartões, sem títulos/manchetes e sem as buscas de actividade.
+check('home: Around the Hangar ENCOLHIDO a uma linha de ligações (fórum/history/news)',
+  home.includes('stAroundT') && home.includes('ROUTES.forum') && home.includes('ROUTES.history') && home.includes('ROUTES.news'));
+check('home: Around SEM cartões nem buscas de actividade (fetches removidos da home)',
+  !home.includes('getForumLobbyActivity') && !home.includes('getHistoryLobbyActivity') &&
+  !home.includes('getLatestNews') && !home.includes('getHubLobbyActivity') && !home.includes('stAroundD'));
 check('home: conquistas escondidas no estado A',
   home.includes("homeState !== 'A' && focus"));
 

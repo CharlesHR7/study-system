@@ -3,9 +3,7 @@ import Image from 'next/image';
 import { redirect } from 'next/navigation';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
-import { getHubLobbyActivity, getHubUser } from '@/lib/hub/server';
-import { getForumLobbyActivity } from '@/lib/forum/server';
-import { formatEditorialDate, getHistoryLobbyActivity, getLatestNews } from '@/lib/editorial';
+import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
 import { FAMILIES } from '@/lib/families';
 import { ContentLine, SpaceCard, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
@@ -29,8 +27,11 @@ export const dynamic = 'force-dynamic';
  *   A sem espaços activos · B um espaço · C ≥2 com actividade recente
  *   · D regresso após 30 dias sem actividade (retoma da última posição
  *   registada, nunca uma próxima actividade presumida).
- * Os contadores crus registered/online SAÍRAM desta página: o bloco
- * "Around the Hangar" mostra itens reais recentes como PORTAS.
+ * Os contadores crus registered/online SAÍRAM desta página. O bloco
+ * "Around the Hangar" nasceu como cartões-porta com itens recentes e
+ * foi ENCOLHIDO para uma linha única de ligações (decisão do dono,
+ * 16/dez/2026, na revisão da página ao vivo: os três cartões
+ * incomodavam; oferecido remover vs encolher, ele escolheu encolher).
  */
 
 function Achievements({ focus }: { focus: UserSpace }) {
@@ -87,13 +88,7 @@ export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [model, headlines, hubActivity, forumActivity, historyActivity] = await Promise.all([
-    getUserSpaces({ id: user.id, email: user.email }),
-    getLatestNews(1),
-    getHubLobbyActivity(user.id),
-    getForumLobbyActivity(user.id),
-    getHistoryLobbyActivity(),
-  ]);
+  const model = await getUserSpaces({ id: user.id, email: user.email });
   const { homeState, focus, active } = model;
   const ownedFamilies = new Set(active.map((s) => s.def.family));
   const exploreFamilies = FAMILIES.filter((f) => f.homeRoute && !ownedFamilies.has(f.id));
@@ -395,54 +390,26 @@ export default async function AppHomePage() {
           </div>
         </div>
 
-        {/* ── Around the Hangar — itens reais recentes, portas (sem contadores) ── */}
-        <section aria-label="Around the Hangar" className="space-y-3">
-          <div className="eyebrow">
-            <T k="stAroundT" />
-          </div>
-          <p className="text-sm text-[#64748b]">
-            <T k="stAroundD" />
+        {/* ── Around the Hangar — linha única de ligações (encolhido dos
+            três cartões por decisão do dono, 16/dez/2026; sem títulos
+            nem manchetes, só os destinos de sempre) ── */}
+        <section aria-label="Around the Hangar">
+          <p className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-sm">
+            <span className="eyebrow">
+              <T k="stAroundT" />
+            </span>
+            <Link href={ROUTES.forum} className="font-semibold text-[#92400e] hover:underline">
+              Hub One · Forum
+            </Link>
+            <span aria-hidden="true" className="text-[#94a3b8]">·</span>
+            <Link href={ROUTES.history} className="font-semibold text-[#92400e] hover:underline">
+              History of Aviation
+            </Link>
+            <span aria-hidden="true" className="text-[#94a3b8]">·</span>
+            <Link href={ROUTES.news} className="font-semibold text-[#92400e] hover:underline">
+              Aviation News
+            </Link>
           </p>
-          <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-            <Link href={forumActivity.latest ? ROUTES.forum : ROUTES.hubOne} className="card-link-focus block transition hover:-translate-y-0.5">
-              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">Hub One · Forum</div>
-                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
-                  {forumActivity.latest?.title ?? hubActivity.latest?.title ?? '—'}
-                </div>
-                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
-                  <T k="stJoin" />
-                </div>
-              </div>
-            </Link>
-            <Link href={ROUTES.history} className="card-link-focus block transition hover:-translate-y-0.5">
-              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">History of Aviation</div>
-                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
-                  {historyActivity.latest?.title ?? '—'}
-                </div>
-                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
-                  <T k="stRead" />
-                </div>
-              </div>
-            </Link>
-            <Link href={ROUTES.news} className="card-link-focus block transition hover:-translate-y-0.5">
-              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">Aviation News</div>
-                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
-                  {headlines[0]
-                    ? `${formatEditorialDate(headlines[0].publishedAt ?? headlines[0].createdAt)} — ${headlines[0].title}`
-                    : '—'}
-                </div>
-                <p className="mt-1 text-sm text-[#64748b]">
-                  <T k="stNewsD" />
-                </p>
-                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
-                  <T k="stOpenNews" />
-                </div>
-              </div>
-            </Link>
-          </div>
         </section>
       </div>
     </div>
