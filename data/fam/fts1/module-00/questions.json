@@ -1,0 +1,977 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The ullage is the gas space above the liquid, and its vapour-air mixture is the flammable element of the tank.",
+   "whyOthersAreWrong": {
+    "B": "That describes a sump or low point; the ullage is the space at the top of the tank, above the liquid surface.",
+    "C": "Pumps and valves are components installed in or on the tank; they do not define the gas space above the fuel.",
+    "D": "Unusable fuel is a liquid quantity defined by the design; the ullage is a volume of gas, not a fuel quantity."
+   }
+  },
+  "id": "FTS1-M00-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The space above the liquid fuel, holding vapour and gas"
+   },
+   {
+    "id": "B",
+    "text": "The lowest sump where water and sediment collect over time"
+   },
+   {
+    "id": "C",
+    "text": "The sealed compartment that houses the fuel pumps and valves"
+   },
+   {
+    "id": "D",
+    "text": "The quantity of fuel that remains unusable in normal flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: tank atmosphere and ullage",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the ullage of a fuel tank?",
+  "tags": [
+   "ullage",
+   "vapour",
+   "tank basics"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "A Tank Is Not Just a Container",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.1",
+    "title": "A Tank Is Not Just a Container"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Ignition acts on the vapour-air mixture in the ullage; that mixture, when within its flammable range, is what burns or explodes.",
+   "whyOthersAreWrong": {
+    "A": "Corrosion is a structural concern, but it is not the reason vapour dominates the fire and explosion hazard discussion.",
+    "C": "Vapour is far less dense than liquid fuel; weight and structural stress come from the liquid, not the gas space.",
+    "D": "Liquid fuel can burn once vaporised or atomised; the point is that the ready flammable form in a tank is the vapour mixture."
+   }
+  },
+  "id": "FTS1-M00-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "The liquid corrodes tank structure faster than vapour ever can"
+   },
+   {
+    "id": "B",
+    "text": "The vapour can form a flammable mixture with air in the ullage"
+   },
+   {
+    "id": "C",
+    "text": "The vapour weighs more than the liquid and stresses the tank walls"
+   },
+   {
+    "id": "D",
+    "text": "The liquid cannot burn under any conditions found on an aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: fuel vapour and fire hazard",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is the vapour above the fuel usually of more concern than the liquid itself?",
+  "tags": [
+   "vapour",
+   "flammability",
+   "hazard"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "A Tank Is Not Just a Container",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.1",
+    "title": "A Tank Is Not Just a Container"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "An emptied tank retains vapour and residual fuel; its mixture may sit closer to the flammable range than a full tank's does.",
+   "whyOthersAreWrong": {
+    "A": "Entry still requires the full preparation, ventilation, testing and permit process taught for confined-space tank work.",
+    "B": "Residual fuel keeps evaporating into the ullage, so an 'empty' tank commonly contains a significant vapour concentration.",
+    "D": "Hazard depends on the vapour mixture, not on a fill level; a nearly empty tank can be at its most flammable state."
+   }
+  },
+  "id": "FTS1-M00-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is now completely safe to enter without any further precautions"
+   },
+   {
+    "id": "B",
+    "text": "It is safe because an empty tank cannot contain any fuel vapour"
+   },
+   {
+    "id": "C",
+    "text": "It may still hold a flammable vapour mixture and stays hazardous"
+   },
+   {
+    "id": "D",
+    "text": "It only becomes hazardous again once it has been refuelled halfway"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: flammability of empty and partly filled tanks",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A tank has just been completely emptied of fuel. What is the correct safety assumption?",
+  "tags": [
+   "empty tank",
+   "vapour",
+   "assumption"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "A Tank Is Not Just a Container",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.1",
+    "title": "A Tank Is Not Just a Container"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "House rules for training content require accident history to be taught generically, without naming companies or operators.",
+   "whyOthersAreWrong": {
+    "A": "Naming operators is prohibited in training content and adds nothing to the technical lesson about the sequence of events.",
+    "B": "Naming companies in training material breaches the same house rule; the design and maintenance lessons stand without names.",
+    "C": "Accident history is essential teaching material — it explains why the rules exist — provided it is described generically."
+   }
+  },
+  "id": "FTS1-M00-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "By naming the operator so students remember the event better"
+   },
+   {
+    "id": "B",
+    "text": "By naming every company involved in the design and the operation"
+   },
+   {
+    "id": "C",
+    "text": "By avoiding any mention of accident history in training courses"
+   },
+   {
+    "id": "D",
+    "text": "Generically, by the sequence of events, without naming operators"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "SFAR No. 88",
+    "locator": "SFAR No. 88, subject: background and accident history of fuel tank explosions",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "How are fuel tank explosion accidents best described in training material?",
+  "tags": [
+   "accident history",
+   "house rules",
+   "training"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The investigation concluded the flammable centre-tank vapour most probably ignited from energy introduced via the fuel quantity indication system wiring.",
+   "whyOthersAreWrong": {
+    "B": "Lightning was examined and not supported as the cause; the evidence pointed to an internal electrical ignition path.",
+    "C": "No such device was involved; the ignition energy was traced to aircraft systems, not to anything carried on board.",
+    "D": "Dry pump running is a real ignition mechanism in other events, but it was not the path identified in this investigation."
+   }
+  },
+  "id": "FTS1-M00-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Energy entering the tank through fuel quantity indication wiring"
+   },
+   {
+    "id": "B",
+    "text": "A lightning strike that passed directly through the centre tank skin"
+   },
+   {
+    "id": "C",
+    "text": "A passenger device that was carried into the centre tank ullage space"
+   },
+   {
+    "id": "D",
+    "text": "A fuel pump that was deliberately run dry for a prolonged period"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: lessons from fuel tank explosion investigations",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What did the investigation of the 1996 centre-tank explosion most probably identify as the ignition path?",
+  "tags": [
+   "accident",
+   "FQIS",
+   "ignition"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The pattern showed ageing, faults and maintenance damage create ignition sources in service, so safety cannot rest on assuming none will appear.",
+   "whyOthersAreWrong": {
+    "A": "Lightning is only one of several ignition sources; arcing, static, hot surfaces and friction are all addressed in the rules.",
+    "C": "Fill level changes flammability but guarantees nothing; warm, partly filled tanks have been at the centre of accidents.",
+    "D": "Chafed wiring and similar near-misses are precisely the warnings the system relies on mechanics to report and rectify."
+   }
+  },
+  "id": "FTS1-M00-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lightning is the only ignition source that designers need to consider"
+   },
+   {
+    "id": "B",
+    "text": "Ignition sources do appear in service, so a single assumption is not a defence"
+   },
+   {
+    "id": "C",
+    "text": "Tanks are safe whenever they are kept more than half full of fuel"
+   },
+   {
+    "id": "D",
+    "text": "Near-miss findings such as chafed wiring can safely be ignored"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "SFAR No. 88",
+    "locator": "SFAR No. 88, subject: findings from fuel tank system safety reviews",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What broader lesson did investigators draw from a series of tank explosions and near-misses?",
+  "tags": [
+   "lessons learned",
+   "ignition sources",
+   "defence"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "SFAR 88 mandated a systematic re-examination of existing fuel tank system designs to show ignition sources could not develop, including through failures and ageing.",
+   "whyOthersAreWrong": {
+    "A": "The rule required review and corrective action where needed, not wholesale tank replacement across fleets.",
+    "B": "FQIS remained in service; the reviews changed how its wiring and energy levels were controlled and protected.",
+    "D": "Training requirements exist for relevant staff, but SFAR 88 itself was a design and maintenance review requirement."
+   }
+  },
+  "id": "FTS1-M00-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace every fuel tank on existing aircraft with a new inert design"
+   },
+   {
+    "id": "B",
+    "text": "Remove fuel quantity indication systems from all transport aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Review existing fuel tank designs systematically for ignition sources"
+   },
+   {
+    "id": "D",
+    "text": "Train every employee, including office staff, to enter fuel tanks"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "SFAR No. 88",
+    "locator": "SFAR No. 88, subject: fuel tank system design review requirements",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What did SFAR No. 88 require manufacturers and operators to do?",
+  "tags": [
+   "SFAR 88",
+   "regulation",
+   "review"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "SFAR 88 and the Regulatory Response",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.3",
+    "title": "SFAR 88 and the Regulatory Response"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Section 25.981 is the certification rule that requires ignition sources to be prevented and addresses fuel tank flammability.",
+   "whyOthersAreWrong": {
+    "A": "Placarding is not the subject of 25.981; the rule deals with ignition source prevention and flammability requirements.",
+    "B": "Section 25.981 is a binding certification regulation, not a voluntary guideline.",
+    "C": "Part-145 is a European maintenance organisation approval; it is not the US design certification rule for tanks."
+   }
+  },
+  "id": "FTS1-M00-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "14 CFR 25.981, covering only the colour of fuel tank placards"
+   },
+   {
+    "id": "B",
+    "text": "A voluntary industry guideline with no regulatory force at all"
+   },
+   {
+    "id": "C",
+    "text": "The maintenance organisation approval known as Part-145 in Europe"
+   },
+   {
+    "id": "D",
+    "text": "14 CFR 25.981, covering ignition prevention and flammability"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "14 CFR 25.981",
+    "locator": "Section 25.981, fuel tank ignition source prevention",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which rule is the US certification standard for fuel tank ignition prevention?",
+  "tags": [
+   "25.981",
+   "certification",
+   "regulation"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "SFAR 88 and the Regulatory Response",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.3",
+    "title": "SFAR 88 and the Regulatory Response"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The reviews identified design features that maintenance must never defeat, protected as CDCCL, and added fuel tank tasks and limitations to programmes.",
+   "whyOthersAreWrong": {
+    "B": "Approved maintenance organisations continued to maintain tanks; the change was control of configuration, not who does the work.",
+    "C": "CDCCL does the opposite: it forbids unapproved modification of critical features, however well the change is recorded.",
+    "D": "Tank inspections were added and strengthened in programmes as a direct result of the reviews."
+   }
+  },
+  "id": "FTS1-M00-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Critical tank features were protected by CDCCL and mandatory tasks"
+   },
+   {
+    "id": "B",
+    "text": "All fuel tank maintenance was transferred to the manufacturers only"
+   },
+   {
+    "id": "C",
+    "text": "Mechanics were allowed to modify tank wiring if they recorded it"
+   },
+   {
+    "id": "D",
+    "text": "Fuel tank inspections were removed from maintenance programmes"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "SFAR No. 88",
+    "locator": "SFAR No. 88, subject: CDCCL and airworthiness limitations arising from design reviews",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What important maintenance outcome followed from the SFAR 88 design reviews?",
+  "tags": [
+   "CDCCL",
+   "maintenance programme",
+   "SFAR 88"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "SFAR 88 and the Regulatory Response",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.3",
+    "title": "SFAR 88 and the Regulatory Response"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Flammability reduction controls the atmosphere itself, so safety no longer depends solely on keeping ignition energy out of the tank.",
+   "whyOthersAreWrong": {
+    "A": "Pump design matters for ignition prevention, but it is not what flammability reduction means.",
+    "C": "No system can guarantee that; inerting works precisely because ignition energy might still appear one day.",
+    "D": "Ignition prevention requirements remain in force; flammability reduction is an additional, independent layer."
+   }
+  },
+  "id": "FTS1-M00-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A stronger fuel pump that can run dry without producing any heat"
+   },
+   {
+    "id": "B",
+    "text": "A second defence: an ullage that cannot burn even if ignition appears"
+   },
+   {
+    "id": "C",
+    "text": "A guarantee that ignition sources can never develop inside a tank"
+   },
+   {
+    "id": "D",
+    "text": "A replacement for all ignition-prevention design requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: flammability reduction means and inerting",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does flammability reduction add to the older approach to tank safety?",
+  "tags": [
+   "flammability reduction",
+   "inerting",
+   "defences"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "Flammability Reduction and the New Baseline",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.4",
+    "title": "Flammability Reduction and the New Baseline"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Inerting systems supply nitrogen-enriched air so the oxygen concentration in the ullage stays below the level that supports combustion.",
+   "whyOthersAreWrong": {
+    "A": "Fire-extinguishing agents are not used to inert tanks in normal operation; inerting is a continuous air-separation process.",
+    "B": "Cooling reduces vapour formation but is not the inerting method used, and vapour still forms in service conditions.",
+    "D": "Cabin air contains normal oxygen levels and would not inert the tank; the system must remove oxygen from the air it supplies."
+   }
+  },
+  "id": "FTS1-M00-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Filling the ullage with carbon dioxide from the fire extinguishing system"
+   },
+   {
+    "id": "B",
+    "text": "Cooling the fuel until no vapour can form above the liquid surface"
+   },
+   {
+    "id": "C",
+    "text": "Feeding nitrogen-enriched air into the tank to lower ullage oxygen"
+   },
+   {
+    "id": "D",
+    "text": "Pressurising the tank with cabin air until the vapour cannot ignite"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: inerting system principles",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is fuel tank inerting normally achieved on affected large aircraft?",
+  "tags": [
+   "inerting",
+   "NEA",
+   "oxygen"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "Flammability Reduction and the New Baseline",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.4",
+    "title": "Flammability Reduction and the New Baseline"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The system is one of only two tank defences; its defects are controlled by approved deferral provisions and must be recorded accurately.",
+   "whyOthersAreWrong": {
+    "A": "Inerting protects the tank in flight as the fuel burns off and the ullage grows; it is not a ground-only system.",
+    "B": "Disabling more of a safety system deepens the failure and is never an approved response to a defect.",
+    "C": "Visibility has nothing to do with criticality; many safety systems are invisible and fully safety-critical."
+   }
+  },
+  "id": "FTS1-M00-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ignore it, because the system only works on the ground in any case"
+   },
+   {
+    "id": "B",
+    "text": "Disable the rest of the system so the aircraft is consistent again"
+   },
+   {
+    "id": "C",
+    "text": "Treat it as cosmetic, since passengers never see the system working"
+   },
+   {
+    "id": "D",
+    "text": "Handle it strictly under the approved deferral rules and record it fully"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-2A",
+    "locator": "Fuel tank flammability minimization, subject: continued operation with flammability reduction means inoperative",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A flammability reduction system defect is found before departure. What is correct?",
+  "tags": [
+   "FRM",
+   "deferral",
+   "defect"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "Flammability Reduction and the New Baseline",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.4",
+    "title": "Flammability Reduction and the New Baseline"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The frameworks phase the training by role, require detailed training for those who work on fuel systems, and require periodic continuation training.",
+   "whyOthersAreWrong": {
+    "B": "The training is mandatory for relevant staff and must be refreshed; it is neither optional nor one-off.",
+    "C": "Mechanics and inspectors who work on fuel systems are central to the requirement, not excluded from it.",
+    "D": "A study course supports learning but does not by itself satisfy an approved training requirement."
+   }
+  },
+  "id": "FTS1-M00-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "In phases, with detailed initial training and recurrent continuation"
+   },
+   {
+    "id": "B",
+    "text": "As a single optional briefing that never needs to be repeated"
+   },
+   {
+    "id": "C",
+    "text": "Only for pilots, because mechanics do not work inside fuel tanks"
+   },
+   {
+    "id": "D",
+    "text": "As training that any study course automatically satisfies in full"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: training phases and continuation",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is fuel tank safety training structured in frameworks such as Part-145?",
+  "tags": [
+   "training phases",
+   "Part-145",
+   "continuation"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "Phases of Training and the Mechanic's Role",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.5",
+    "title": "Phases of Training and the Mechanic's Role"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The course is for study and professional development only; approved training, employer procedures and current approved data remain the authority.",
+   "whyOthersAreWrong": {
+    "A": "It carries no regulatory approval, so it cannot satisfy a formal training requirement on its own.",
+    "C": "It grants no authorisation of any kind; tank entry requires employer authorisation, permits and approved training.",
+    "D": "Approved data and procedures always govern the actual work; a study course explains, it does not replace."
+   }
+  },
+  "id": "FTS1-M00-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approved training that satisfies the regulator's FTS requirement"
+   },
+   {
+    "id": "B",
+    "text": "A study course: not approved training, granting no certification"
+   },
+   {
+    "id": "C",
+    "text": "A certification that authorises the holder to enter any fuel tank"
+   },
+   {
+    "id": "D",
+    "text": "A replacement for the employer's procedures and approved data"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: approved training requirements",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is this Fuel Tank Safety One course, stated honestly?",
+  "tags": [
+   "course status",
+   "honesty",
+   "certification"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "Phases of Training and the Mechanic's Role",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.5",
+    "title": "Phases of Training and the Mechanic's Role"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Design and regulation set the defences up; the mechanic meeting the real aircraft is where chafing, substitutions and omissions are caught — or missed.",
+   "whyOthersAreWrong": {
+    "A": "Designers and regulators are essential; the mechanic's role is the final, practical line, not the only line.",
+    "B": "Records support safety but prevent nothing by themselves; physical condition and correct action prevent events.",
+    "D": "Design responsibility stays with the design organisation; the mechanic is responsible for workmanship and for not defeating the design."
+   }
+  },
+  "id": "FTS1-M00-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because designers and regulators have no real part in tank safety"
+   },
+   {
+    "id": "B",
+    "text": "Because paperwork alone has been shown to prevent tank explosions"
+   },
+   {
+    "id": "C",
+    "text": "The mechanic is the last line of both defences at the actual aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Because only mechanics are legally responsible for design decisions"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: role of maintenance in ignition prevention",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does the mechanic's role matter so much in fuel tank safety?",
+  "tags": [
+   "mechanic role",
+   "human factors",
+   "defences"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "Phases of Training and the Mechanic's Role",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "Fuel Tank Safety One - Why Fuel Tanks Demand Respect"
+   },
+   {
+    "code": "0.5",
+    "title": "Phases of Training and the Mechanic's Role"
+   }
+  ],
+  "version": 1
+ }
+]

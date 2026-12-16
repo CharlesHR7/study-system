@@ -1,0 +1,962 @@
+[
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "FQIS operates inside the tank by design, so its energy levels, condition and routing are controlled to keep any fault below ignition energy.",
+   "whyOthersAreWrong": {
+    "A": "Cost is irrelevant to the hazard; the concern is electrical energy in a flammable atmosphere, not price.",
+    "B": "FQIS is deliberately a low-energy system; high power in the tank is exactly what the design avoids.",
+    "D": "Replacement is by condition and programme, not automatically at every check; the care comes from where it works."
+   }
+  },
+  "id": "FTS1-M02-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because it is the most expensive wiring system fitted to the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Because it carries the highest electrical power of any tank system"
+   },
+   {
+    "id": "C",
+    "text": "Its probes and wiring operate in the vapour space and must stay low-energy"
+   },
+   {
+    "id": "D",
+    "text": "Because it is replaced at every scheduled check regardless of condition"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: FQIS wiring and energy limitation",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is FQIS wiring inside a tank treated with special care?",
+  "tags": [
+   "FQIS",
+   "wiring"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Electrical Arcing and FQIS Faults",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.1",
+    "title": "Electrical Arcing and FQIS Faults"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Intermittent contact produces arcing, and the mixture in the ullage can ignite from energy far smaller than such an arc delivers.",
+   "whyOthersAreWrong": {
+    "A": "Indication errors may occur, but the safety issue is ignition energy in the vapour space, not gauge accuracy.",
+    "B": "Even low-energy system wiring can carry or receive enough fault energy to arc above the ignition threshold.",
+    "C": "Appearance is not the issue; the chafe is a developing ignition source, not a cosmetic defect."
+   }
+  },
+  "id": "FTS1-M02-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "It only affects the accuracy of the fuel quantity indication shown"
+   },
+   {
+    "id": "B",
+    "text": "It is serious only if the wire is one of the high-power feeders"
+   },
+   {
+    "id": "C",
+    "text": "It matters solely because chafing looks untidy during inspections"
+   },
+   {
+    "id": "D",
+    "text": "It can arc, and an arc in a flammable ullage is an ignition source"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: wiring faults and arcing in tanks",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A chafed wire inside a tank intermittently touches structure. Why is this serious?",
+  "tags": [
+   "arcing",
+   "chafing"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Electrical Arcing and FQIS Faults",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.1",
+    "title": "Electrical Arcing and FQIS Faults"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Shared looms and paths let a short circuit outside the tank transfer energy onto FQIS wiring inside it, which is why segregation is a protected feature.",
+   "whyOthersAreWrong": {
+    "B": "The investigations showed exactly this transfer happening; outside faults are a recognised in-tank ignition path.",
+    "C": "Structure does not conduct damaging heat from a wiring fault into fuel in this scenario; the path is electrical.",
+    "D": "Pump stoppage is an operational failure effect, not the mechanism by which a wiring fault ignites a tank."
+   }
+  },
+  "id": "FTS1-M02-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Energy can be conducted or induced onto in-tank wiring sharing its path"
+   },
+   {
+    "id": "B",
+    "text": "It cannot; faults outside the tank are completely isolated from it"
+   },
+   {
+    "id": "C",
+    "text": "By heating the fuel directly through the aircraft structure"
+   },
+   {
+    "id": "D",
+    "text": "By stopping the fuel pumps so the tank empties in flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: fault energy transfer and wiring segregation",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "How can a fault in wiring outside the tank endanger the tank itself?",
+  "tags": [
+   "segregation",
+   "fault energy"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Electrical Arcing and FQIS Faults",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.1",
+    "title": "Electrical Arcing and FQIS Faults"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Lightning current travels through the structure; poorly bonded joints at a tank boundary can spark internally, so fasteners, seals and bonds are protective features.",
+   "whyOthersAreWrong": {
+    "A": "Strikes can attach anywhere on the aircraft; tank areas matter because of what lies behind the skin.",
+    "C": "Paint generally impedes conduction; the design specifies the fastener and surface treatment that carries current safely.",
+    "D": "Bonding does not prevent strikes; it controls what the current does after the aircraft is struck."
+   }
+  },
+  "id": "FTS1-M02-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because lightning only ever strikes aircraft at fuel tank panels"
+   },
+   {
+    "id": "B",
+    "text": "Strike current must cross joints without sparking inside the tank"
+   },
+   {
+    "id": "C",
+    "text": "Because painted fasteners conduct lightning better than bare ones"
+   },
+   {
+    "id": "D",
+    "text": "Because bonding prevents the tank from being struck at all"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: lightning protection of fuel tanks",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are fasteners and bonding around a tank part of lightning protection?",
+  "tags": [
+   "lightning",
+   "bonding"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Lightning and HIRF",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.2",
+    "title": "Lightning and HIRF"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Strong electromagnetic fields can induce energy in aircraft wiring; shielding, separation and energy limitation keep tank wiring safely below ignition energy.",
+   "whyOthersAreWrong": {
+    "A": "HIRF does not meaningfully heat fuel; its hazard path is electrical induction in wiring, not thermal heating.",
+    "B": "Gauge effects are not the safety case; the concern is induced energy reaching the tank atmosphere.",
+    "D": "HIRF and lightning are separate phenomena; radiated fields do not attract strikes."
+   }
+  },
+  "id": "FTS1-M02-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radiated fields heat the fuel until it reaches its flash point"
+   },
+   {
+    "id": "B",
+    "text": "Radiated fields disable the fuel quantity gauges permanently"
+   },
+   {
+    "id": "C",
+    "text": "Induced currents in wiring must be kept far below ignition levels"
+   },
+   {
+    "id": "D",
+    "text": "Radiated fields attract lightning strikes to the tank area"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: HIRF and induced energy in tank wiring",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the fuel tank concern with HIRF — high-intensity radiated fields?",
+  "tags": [
+   "HIRF",
+   "shielding"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Lightning and HIRF",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.2",
+    "title": "Lightning and HIRF"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Damage at a tank boundary is evidence about the current path the strike took and must be assessed under the lightning conditional inspection, not hidden.",
+   "whyOthersAreWrong": {
+    "A": "Removing the evidence defeats the inspection; the mark's meaning must be judged, not polished away.",
+    "B": "Lightning inspections cover attachment and exit points and current paths across the aircraft, including tank areas.",
+    "C": "Sealing over unassessed damage conceals a possible defect in the lightning path and the tank boundary."
+   }
+  },
+  "id": "FTS1-M02-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Polish it out and sign, since the mark is small and cosmetic"
+   },
+   {
+    "id": "B",
+    "text": "Ignore it, because lightning inspections only cover the nose and tail"
+   },
+   {
+    "id": "C",
+    "text": "Cover it with sealant so moisture cannot enter the fastener hole"
+   },
+   {
+    "id": "D",
+    "text": "Report it through the conditional inspection process for engineering assessment"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: lightning strike inspection around fuel tanks",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "After a suspected lightning strike, you find a small melt mark on a fastener over a tank. What is correct?",
+  "tags": [
+   "lightning strike",
+   "inspection"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Lightning and HIRF",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.2",
+    "title": "Lightning and HIRF"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Moving fuel separates charge as it flows; without bonding, the accumulated potential can discharge as a spark in fresh vapour.",
+   "whyOthersAreWrong": {
+    "B": "Parked wheels generate nothing; the charge source is the fuel flow itself.",
+    "C": "Gauges do not generate the hazardous charge; flow through the delivery path does.",
+    "D": "Skin contact is part of the bonding question, but the charge originates in the flowing fuel, not the contact."
+   }
+  },
+  "id": "FTS1-M02-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel flowing through hoses, filters and pipes — flow electrification"
+   },
+   {
+    "id": "B",
+    "text": "The rotation of the aircraft's wheels while it is parked"
+   },
+   {
+    "id": "C",
+    "text": "The operation of the fuel quantity gauges during the uplift, under the conditions specified for the task at hand"
+   },
+   {
+    "id": "D",
+    "text": "Contact between the fuel hose and the aircraft painted skin"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: static electricity in fuel handling",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What generates electrostatic charge during refuelling?",
+  "tags": [
+   "static",
+   "flow electrification"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Static Electricity and Bonding",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.3",
+    "title": "Static Electricity and Bonding"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Bonding must be established before flow begins so charge drains continuously and no potential difference can build up between equipment and aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Bonding after flow starts leaves the highest-risk opening moments unprotected and defeats the purpose.",
+    "C": "Waiting for a visible spark waits for the ignition event itself; bonding exists to prevent it entirely.",
+    "D": "Bonding afterwards protects nothing during delivery, when charge generation is at its maximum."
+   }
+  },
+  "id": "FTS1-M02-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Start the fuel flow, then bond once delivery is under way"
+   },
+   {
+    "id": "B",
+    "text": "Bond the equipment and aircraft first, before any fuel flows"
+   },
+   {
+    "id": "C",
+    "text": "Bond only if a spark is actually seen during the refuelling"
+   },
+   {
+    "id": "D",
+    "text": "Bond after fuelling is finished, before the paperwork is signed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: bonding sequence during refuelling",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the correct bonding sequence for refuelling?",
+  "tags": [
+   "bonding",
+   "refuelling"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Static Electricity and Bonding",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.3",
+    "title": "Static Electricity and Bonding"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Charge relaxation is not instantaneous; settling time lets the accumulated charge drain away before equipment is disconnected or other activity begins.",
+   "whyOthersAreWrong": {
+    "A": "Gauge reading is unrelated; the pause controls electrostatic risk, not indication accuracy.",
+    "B": "Foam documentation plays no part; the physical reason is charge dissipation in the fuel.",
+    "D": "Pumps can be stopped immediately; settling concerns the charge in the delivered fuel, not pump operation."
+   }
+  },
+  "id": "FTS1-M02-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "So the fuel quantity gauges can be read more accurately later"
+   },
+   {
+    "id": "B",
+    "text": "So foam on the fuel surface can be photographed for the record"
+   },
+   {
+    "id": "C",
+    "text": "Electrostatic charge in the fuel needs time to relax and dissipate"
+   },
+   {
+    "id": "D",
+    "text": "Because pumps cannot be switched off until the fuel has settled"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: charge relaxation after refuelling",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do procedures include settling time after fuel flow stops?",
+  "tags": [
+   "relaxation",
+   "settling"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Static Electricity and Bonding",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.3",
+    "title": "Static Electricity and Bonding"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Above its auto-ignition temperature, a mixture ignites from heat alone, which is why surface temperatures in tank zones are limited even under failure conditions.",
+   "whyOthersAreWrong": {
+    "A": "Pump switching does not define auto-ignition; the term describes heat-driven ignition of the mixture.",
+    "B": "Sun heating raises flammability but does not reach auto-ignition temperatures; failing components and hot ducts are the concern.",
+    "C": "Nothing burns vapour off by design inside a tank; auto-ignition is a hazard, not a feature."
+   }
+  },
+  "id": "FTS1-M02-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ignition caused automatically whenever the fuel pumps are switched on"
+   },
+   {
+    "id": "B",
+    "text": "Ignition of fuel by the heat of the sun on any normal summer day"
+   },
+   {
+    "id": "C",
+    "text": "A design feature that burns off vapour safely inside the tank"
+   },
+   {
+    "id": "D",
+    "text": "Ignition of a mixture by a hot surface, with no spark or flame needed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: hot surface and auto-ignition",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is auto-ignition in the context of a fuel tank?",
+  "tags": [
+   "auto-ignition",
+   "hot surface"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Hot Surfaces",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.4",
+    "title": "Hot Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Bearings seizing, motors stalling and cooling paths blocking all raise temperatures sharply, so a design must stay safe with failures present, not only when healthy.",
+   "whyOthersAreWrong": {
+    "B": "The failures analysed are credible and have occurred; the analysis is practical, not bureaucratic.",
+    "C": "Healthy components are installed in tanks routinely; the point is their behaviour when they fail.",
+    "D": "The same industry and the same rule assess both cases; failure analysis is part of one certification process."
+   }
+  },
+  "id": "FTS1-M02-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "A failing component can run far hotter than the same component healthy"
+   },
+   {
+    "id": "B",
+    "text": "Because regulations require paperwork for failures that cannot happen"
+   },
+   {
+    "id": "C",
+    "text": "Because healthy components are never installed inside fuel tanks"
+   },
+   {
+    "id": "D",
+    "text": "Because normal operation is assessed by a completely different industry"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "14 CFR 25.981",
+    "locator": "Section 25.981, subject: ignition prevention under failure conditions",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does ignition-prevention analysis consider failure conditions, not just normal operation?",
+  "tags": [
+   "failure condition",
+   "analysis"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Hot Surfaces",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.4",
+    "title": "Hot Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Repeated trips signal a component trending toward a hot-surface ignition source; defeating the protection removes the warning and keeps the hazard.",
+   "whyOthersAreWrong": {
+    "A": "Resetting without investigation lets a deteriorating component continue toward failure inside a tank zone.",
+    "C": "Disconnecting a protection is defeating a safety device — the opposite of the required response.",
+    "D": "A repeated protection trip is a defect requiring action, not a personality trait of the aircraft."
+   }
+  },
+  "id": "FTS1-M02-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Keep resetting it until the aircraft can depart on schedule"
+   },
+   {
+    "id": "B",
+    "text": "Treat it as information about a developing fault and have it investigated"
+   },
+   {
+    "id": "C",
+    "text": "Disconnect the protection so the nuisance trips stop occurring, regardless of the aircraft's recent operating history"
+   },
+   {
+    "id": "D",
+    "text": "Note it as a known quirk of that aircraft and take no action"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: overheating components and protections",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "An overheat protection on a tank component trips repeatedly. What is the correct response?",
+  "tags": [
+   "thermal protection",
+   "defect"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Hot Surfaces",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.4",
+    "title": "Hot Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Fuel cools and lubricates the pump; run dry, its bearings and seals overheat in the vapour space, creating a hot-surface and friction ignition source.",
+   "whyOthersAreWrong": {
+    "A": "Air ingestion is an operational concern on the ground it does not occur; the tank hazard is overheating.",
+    "B": "Power consumption is not the hazard; temperature rise inside the tank is.",
+    "D": "Noise does not damage structure; heat and friction from dry operation are the ignition mechanisms."
+   }
+  },
+  "id": "FTS1-M02-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because a dry pump draws air into the engines during flight"
+   },
+   {
+    "id": "B",
+    "text": "Because dry pumps consume more electrical power than wet ones"
+   },
+   {
+    "id": "C",
+    "text": "Without fuel cooling and lubrication it overheats inside the tank"
+   },
+   {
+    "id": "D",
+    "text": "Because the pump's noise can damage nearby tank structure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: fuel pump dry running",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is running a fuel pump dry so dangerous?",
+  "tags": [
+   "dry running",
+   "pump"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Pumps, Dry Running and Friction Sparks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.5",
+    "title": "Pumps, Dry Running and Friction Sparks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Dry running causes internal, invisible damage; the approved data specifies the inspection or replacement action, and a pump that 'still runs' has not been cleared.",
+   "whyOthersAreWrong": {
+    "A": "Electrical operation proves nothing about bearing and seal condition after overheating.",
+    "B": "Running it again cannot undo heat damage and may complete the failure inside the tank.",
+    "C": "An empty tank is when dry running happens and when the vapour hazard is greatest; it aggravates, not excuses."
+   }
+  },
+  "id": "FTS1-M02-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is returned to service if it still runs when switched back on"
+   },
+   {
+    "id": "B",
+    "text": "It is run again with fuel to wash out any damage that occurred"
+   },
+   {
+    "id": "C",
+    "text": "Nothing, provided the tank was empty at the time it ran dry"
+   },
+   {
+    "id": "D",
+    "text": "It is dealt with exactly as the approved data directs for that event"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: fuel pump operation and dry running damage",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A pump is known to have run dry for a period. What should happen next?",
+  "tags": [
+   "dry running",
+   "approved data"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Pumps, Dry Running and Friction Sparks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.5",
+    "title": "Pumps, Dry Running and Friction Sparks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Debris can be the first sign of a failing pump or bearing — a developing heat and friction source — so it must be recorded precisely and investigated, with evidence preserved.",
+   "whyOthersAreWrong": {
+    "B": "Cleaning it away destroys the warning the system is giving; debris type and quantity are diagnostic information.",
+    "C": "A working filter catching debris from a failing component is the start of an investigation, not the end of one.",
+    "D": "Changing the filter treats the symptom while discarding the evidence and leaving the failing component in place."
+   }
+  },
+  "id": "FTS1-M02-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "As evidence of possible component failure, recorded and investigated"
+   },
+   {
+    "id": "B",
+    "text": "As normal dirt, cleaned away so the tank looks correct again"
+   },
+   {
+    "id": "C",
+    "text": "As proof the filter is working, requiring no further action at all"
+   },
+   {
+    "id": "D",
+    "text": "As a reason to change the filter more often and say nothing more"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: fuel contamination and debris investigation",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Metallic debris is found in a tank's fuel filter during inspection. How should it be treated?",
+  "tags": [
+   "debris",
+   "evidence"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Fuel Tank Safety One - Ignition Sources",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Pumps, Dry Running and Friction Sparks",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Fuel Tank Safety One - Ignition Sources"
+   },
+   {
+    "code": "2.5",
+    "title": "Pumps, Dry Running and Friction Sparks"
+   }
+  ],
+  "version": 1
+ }
+]

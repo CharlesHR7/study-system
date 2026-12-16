@@ -224,6 +224,19 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     perModule: 5,
     boundaryKey: 'cmBoundaryTrainingInsp1',
   },
+  {
+    // Fuel Tank Safety One (produção integral 16/dez/2026, plano de ataque
+    // item 2): entra no mesmo sistema K-17 — Prova Final da casa
+    // (40 quest\u00f5es, 5/módulo), corte 70, acumulação —
+    // com a sua variante de fronteira (cmBoundaryTrainingFts1).
+    slug: 'fts1',
+    shortLabel: 'FTS',
+    nameKey: 'cmCourseFts1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingFts1',
+  },
   // Fase 2 (frota FAM One) e Fase 3 (licenças, padrão da agência)
   // entram como novas linhas deste registro — sem retrabalho.
 ];

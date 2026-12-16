@@ -1,0 +1,963 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Tank work is planned as a system: fuel quantity and destination, system isolation, named roles and permits, and a controlled area — all settled before opening.",
+   "whyOthersAreWrong": {
+    "A": "The release signature matters at the end; preparation is about the physical and organisational state in which work begins.",
+    "C": "Speed is an outcome, not a preparation item; planning exists to make the work safe, and safe work is what returns aircraft reliably.",
+    "D": "Reading the task data is the foundation of preparation, not an optional step it might decide to skip."
+   }
+  },
+  "id": "FTS1-M05-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Which mechanic will sign the final release at the end of the shift, under the failure conditions considered in the analysis"
+   },
+   {
+    "id": "B",
+    "text": "The fuel plan, electrical state, people, permits and area control for the job"
+   },
+   {
+    "id": "C",
+    "text": "How quickly the aircraft can be returned to service afterwards"
+   },
+   {
+    "id": "D",
+    "text": "Whether the job can be done without reading the task data first"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: preparation for fuel tank maintenance",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does preparation for a tank job principally decide before any panel is opened?",
+  "tags": [
+   "preparation",
+   "planning"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Preparation and Defuelling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.1",
+    "title": "Preparation and Defuelling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Moving fuel generates static and vapour in either direction, so defuelling is fuel handling with the complete set of bonding and ignition controls.",
+   "whyOthersAreWrong": {
+    "A": "Direction of flow does not change flow electrification or vapour behaviour; the hazard is the same.",
+    "B": "Earthing of one vessel does not equalise potentials between vessels; bonding between them is still required.",
+    "D": "The precautions are physical — bonding, equipment, ignition control — not merely documentary."
+   }
+  },
+  "id": "FTS1-M05-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fewer precautions, because fuel is leaving rather than arriving"
+   },
+   {
+    "id": "B",
+    "text": "No bonding is needed, since the bowser tank is already earthed"
+   },
+   {
+    "id": "C",
+    "text": "The same bonding and fire precautions apply in full, in reverse"
+   },
+   {
+    "id": "D",
+    "text": "Only paperwork precautions apply once fuel flows out of the wing"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: defuelling precautions",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which precautions apply to defuelling, compared with refuelling?",
+  "tags": [
+   "defuelling",
+   "bonding"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Preparation and Defuelling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.1",
+    "title": "Preparation and Defuelling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Isolation states are defined by the approved procedure for the task; improvising them risks both live hazards and defeated protections.",
+   "whyOthersAreWrong": {
+    "A": "Guessed isolation can remove protections or leave the true hazard live; the data defines the required state.",
+    "B": "Live systems inside an open tank are ignition sources; warnings do not compensate for that.",
+    "C": "Another type's procedure does not describe this aircraft's systems or this task's requirements."
+   }
+  },
+  "id": "FTS1-M05-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "By pulling every breaker that seems related to the fuel system, as a matter of routine practice during scheduled checks"
+   },
+   {
+    "id": "B",
+    "text": "By leaving systems live so their warnings remain available"
+   },
+   {
+    "id": "C",
+    "text": "By copying the isolation used on a different aircraft type"
+   },
+   {
+    "id": "D",
+    "text": "Exactly as the task data specifies; if it is silent, ask before opening the tank"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: safe system states for tank maintenance",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "How should electrical isolation for tank work be decided?",
+  "tags": [
+   "isolation",
+   "approved data"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Preparation and Defuelling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.1",
+    "title": "Preparation and Defuelling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The tank meets the confined-space definition: restricted entry and exit, not built for people to stay in, and able to hold an atmosphere that incapacitates — vapour and oxygen deficiency.",
+   "whyOthersAreWrong": {
+    "B": "Darkness is a working difficulty; the classification rests on access, occupancy and atmosphere hazards.",
+    "C": "Some tanks hold several people; capacity is not the criterion for confined-space status.",
+    "D": "Tank structure is designed for its loads; structural strength is not the basis of the classification."
+   }
+  },
+  "id": "FTS1-M05-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Limited access, no continuous occupancy design, and a potentially harmful atmosphere"
+   },
+   {
+    "id": "B",
+    "text": "Because it is dark inside and difficult to see without a torch, without any further assessment of the actual conditions"
+   },
+   {
+    "id": "C",
+    "text": "Because more than one person cannot fit inside it at a time"
+   },
+   {
+    "id": "D",
+    "text": "Because its structure is weaker than the rest of the airframe"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: fuel tank entry and confined spaces",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is a fuel tank classified and treated as a confined space?",
+  "tags": [
+   "confined space",
+   "entry"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Tank Entry as Confined Space Work",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.2",
+    "title": "Tank Entry as Confined Space Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The attendant is the entry's lifeline: continuously outside, in communication, controlling who and what goes in, and initiating the rescue response without entering.",
+   "whyOthersAreWrong": {
+    "A": "If the attendant enters, nobody remains outside to raise the alarm — the classic confined-space fatality pattern.",
+    "C": "Permit documentation precedes and accompanies the entry; it is not an after-the-fact activity.",
+    "D": "The attendant's attention belongs to the entry for its duration, not to other work."
+   }
+  },
+  "id": "FTS1-M05-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Enter the tank whenever the entrant needs a second pair of hands, under the conditions specified for the task at hand"
+   },
+   {
+    "id": "B",
+    "text": "Stay outside, monitor the entrant, control the entry and raise the alarm if needed"
+   },
+   {
+    "id": "C",
+    "text": "Prepare the paperwork after the entry has been completed"
+   },
+   {
+    "id": "D",
+    "text": "Inspect other aircraft while remaining contactable by phone"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: roles in fuel tank entry",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the attendant's role during a tank entry?",
+  "tags": [
+   "attendant",
+   "entry roles"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Tank Entry as Confined Space Work",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.2",
+    "title": "Tank Entry as Confined Space Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Unprotected rescue entry is how single casualties become double; the plan provides retrieval and equipped rescue precisely for this moment.",
+   "whyOthersAreWrong": {
+    "A": "Entering unprotected exposes the rescuer to the same atmosphere that felled the entrant.",
+    "B": "Waiting wastes the minutes the planned response exists to save; the alarm is raised at once.",
+    "D": "Sending another unprotected person repeats the hazard with a second potential casualty."
+   }
+  },
+  "id": "FTS1-M05-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Climb in immediately and drag the entrant out by hand"
+   },
+   {
+    "id": "B",
+    "text": "Wait several minutes in case the entrant recovers alone"
+   },
+   {
+    "id": "C",
+    "text": "Raise the alarm and use the planned rescue method from outside the tank"
+   },
+   {
+    "id": "D",
+    "text": "Send the next available mechanic in without equipment to help, regardless of the aircraft's recent operating history"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: emergency and rescue arrangements",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "An entrant collapses inside a tank. What must the attendant do?",
+  "tags": [
+   "rescue",
+   "attendant"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Tank Entry as Confined Space Work",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.2",
+    "title": "Tank Entry as Confined Space Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Purging establishes the atmosphere, measurement proves it, and only then does entry begin — the sequence is never inverted.",
+   "whyOthersAreWrong": {
+    "A": "Smell is unreliable and the exposure itself is the hazard; nobody is used as the test instrument.",
+    "B": "Symptoms mean the atmosphere has already harmed the entrant; ventilation and testing exist to prevent that.",
+    "C": "Ventilation after a bad report means the first entrant was sent into an unprepared tank."
+   }
+  },
+  "id": "FTS1-M05-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Enter briefly to check whether the atmosphere smells acceptable"
+   },
+   {
+    "id": "B",
+    "text": "Test the atmosphere, enter, and ventilate only if symptoms appear, in accordance with the approved procedure for the task"
+   },
+   {
+    "id": "C",
+    "text": "Ventilate after the first entrant confirms the air is bad"
+   },
+   {
+    "id": "D",
+    "text": "Ventilate the tank, test the atmosphere, then enter under the permit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: ventilation and testing before tank entry",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the correct order of work before a person enters a tank?",
+  "tags": [
+   "ventilation",
+   "testing",
+   "sequence"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Ventilation and Gas Testing",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.3",
+    "title": "Ventilation and Gas Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Human senses fail in both directions that matter: olfactory fatigue hides rising vapour, and low oxygen incapacitates without a clear warning sensation.",
+   "whyOthersAreWrong": {
+    "B": "Fuel vapour is detectable by smell at low levels; the danger is that the sense fatigues and misleads.",
+    "C": "The prohibition is physical, not commercial: the sense is unreliable, which is why instruments are mandated.",
+    "D": "Nobody's sense of smell is an approved measuring instrument, whatever their seniority."
+   }
+  },
+  "id": "FTS1-M05-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vapour can deaden smell, and oxygen deficiency gives little warning before collapse"
+   },
+   {
+    "id": "B",
+    "text": "Because fuel vapour has no smell at any concentration"
+   },
+   {
+    "id": "C",
+    "text": "Because smelling the tank is prohibited by the fuel supplier"
+   },
+   {
+    "id": "D",
+    "text": "Because only supervisors are trained to recognise fuel smells, whenever the aircraft is prepared for its next flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: limitations of human senses in atmosphere testing",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why can your sense of smell not be used to judge a tank atmosphere?",
+  "tags": [
+   "gas testing",
+   "senses"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Ventilation and Gas Testing",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.3",
+    "title": "Ventilation and Gas Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "An alarm means the measured atmosphere has left the permitted envelope; the response is evacuation and re-establishment of safe conditions, not negotiation.",
+   "whyOthersAreWrong": {
+    "A": "Even a short delay keeps a person in an atmosphere already shown to be outside limits.",
+    "C": "Resetting an alarm silences the warning while the measured hazard remains.",
+    "D": "The reading represents the tank atmosphere the entrant breathes; relocating within it is not protection."
+   }
+  },
+  "id": "FTS1-M05-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "The entrant finishes the current fastener, then comes out calmly"
+   },
+   {
+    "id": "B",
+    "text": "Work stops and the tank is evacuated until conditions are re-established and re-tested"
+   },
+   {
+    "id": "C",
+    "text": "The attendant resets the alarm so the job can continue inside"
+   },
+   {
+    "id": "D",
+    "text": "The entrant moves to the far side of the tank away from the sensor, under all normal operating conditions on the aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: continuous monitoring during tank entry",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "During a long entry the gas tester alarms. What happens?",
+  "tags": [
+   "alarm",
+   "evacuation"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Ventilation and Gas Testing",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.3",
+    "title": "Ventilation and Gas Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Readiness depends on people and equipment being present now; breaks and shift changes quietly alter both, so the plan is re-verified against reality.",
+   "whyOthersAreWrong": {
+    "A": "A written procedure is necessary but not sufficient; readiness is a state of today's team and equipment.",
+    "B": "Reviewing afterwards cannot protect the entrant who needed rescue during the job.",
+    "D": "Regulator visits are irrelevant to whether today's rescue arrangement actually exists."
+   }
+  },
+  "id": "FTS1-M05-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only once, when the organisation first writes its entry procedure"
+   },
+   {
+    "id": "B",
+    "text": "At the end of the job, when the entry is reviewed for lessons"
+   },
+   {
+    "id": "C",
+    "text": "Before entry, and re-confirmed after breaks and shift changes"
+   },
+   {
+    "id": "D",
+    "text": "Whenever an inspector from the regulator visits the hangar"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Regulation",
+    "doc": "Regulation (EU) No 1321/2014 Annex II (Part-145)",
+    "locator": "Part-145 fuel tank safety training provisions, subject: rescue readiness for tank entry",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "When is rescue readiness confirmed for a tank entry?",
+  "tags": [
+   "rescue readiness",
+   "planning"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "PPE, Rescue Readiness and Tool Control",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.4",
+    "title": "PPE, Rescue Readiness and Tool Control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "A missing tool is FOD inside a fuel system — a future pump or friction hazard — so closure waits for recovery or a formal disposition.",
+   "whyOthersAreWrong": {
+    "A": "Loose metal in a tank can damage pumps and create friction sparks; size is no defence.",
+    "B": "Deferring the search leaves a known hazard sealed inside the tank for a whole interval.",
+    "C": "Adjusting paperwork to fit the desired answer falsifies the control the count exists to provide."
+   }
+  },
+  "id": "FTS1-M05-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Close the tank; a small tool cannot harm a large fuel system"
+   },
+   {
+    "id": "B",
+    "text": "Note it in the log and look for the tool at the next check"
+   },
+   {
+    "id": "C",
+    "text": "Assume the tool was never taken in and correct the count sheet, as part of the standard procedure for this type of work"
+   },
+   {
+    "id": "D",
+    "text": "The tank is not closed until the item is found or the approved process deals with it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: tool control and FOD in fuel tanks",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "At the end of a tank job the tool count is one item short. What is correct?",
+  "tags": [
+   "tool control",
+   "FOD"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "PPE, Rescue Readiness and Tool Control",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.4",
+    "title": "PPE, Rescue Readiness and Tool Control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Ordinary electrical devices are uncontrolled ignition sources; tank lighting is specified and approved for use in a flammable atmosphere.",
+   "whyOthersAreWrong": {
+    "B": "Charge state is irrelevant; an unapproved torch can spark from its switch or a drop regardless of battery level.",
+    "C": "Mains equipment introduces both ignition energy and cable hazards into the tank environment.",
+    "D": "A phone is an unapproved electrical device and a personal item that should never reach the entry point."
+   }
+  },
+  "id": "FTS1-M05-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only lighting of an approved type for the tank atmosphere"
+   },
+   {
+    "id": "B",
+    "text": "Any battery torch, provided its batteries are fully charged"
+   },
+   {
+    "id": "C",
+    "text": "A mains inspection lamp, if its cable is in good condition"
+   },
+   {
+    "id": "D",
+    "text": "A phone torch, held by the attendant at the access opening"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Tank Safety",
+    "doc": "FAA AC 25.981-1C",
+    "locator": "Fuel tank ignition source prevention, subject: approved equipment for tank entry",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which lighting may be used inside a fuel tank?",
+  "tags": [
+   "lighting",
+   "approved equipment"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "PPE, Rescue Readiness and Tool Control",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.4",
+    "title": "PPE, Rescue Readiness and Tool Control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "An open line overnight invites dust, moisture, insects and debris into the fuel system; blanks keep the system's cleanliness intact between work sessions.",
+   "whyOthersAreWrong": {
+    "A": "Evaporation from a blanked line is not the concern; contamination ingress is.",
+    "C": "Finding the line is a matter of layout and tagging, not of blanking.",
+    "D": "Blanks do not pressurise anything; they seal the opening against the environment."
+   }
+  },
+  "id": "FTS1-M05-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "To stop the remaining fuel from evaporating out of the line, without reference to the specific conditions of the task"
+   },
+   {
+    "id": "B",
+    "text": "To exclude contamination from everything the hangar air and environment carry"
+   },
+   {
+    "id": "C",
+    "text": "To make the line easier to find when work resumes later"
+   },
+   {
+    "id": "D",
+    "text": "To pressurise the line slightly so seals stay in position"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: protection of open fuel system lines",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are open fuel lines blanked whenever work pauses?",
+  "tags": [
+   "blanking",
+   "contamination"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cleanliness and Bonding During Fuel Handling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.5",
+    "title": "Cleanliness and Bonding During Fuel Handling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "Flow electrification occurs whenever fuel moves through equipment; small transfers have ignited fuel, so bonding follows the procedure at every scale.",
+   "whyOthersAreWrong": {
+    "A": "Charge builds by flow and separation, and a spark needs only a flammable local mixture — present at a sample point.",
+    "B": "No quantity threshold exists in the physics or the procedures; the control applies to the transfer itself.",
+    "D": "Weather can influence static behaviour but does not switch the bonding requirement on and off."
+   }
+  },
+  "id": "FTS1-M05-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "No — small quantities cannot generate a dangerous static charge"
+   },
+   {
+    "id": "B",
+    "text": "Only if the sample is larger than a standard sampling container"
+   },
+   {
+    "id": "C",
+    "text": "Yes — charge generation depends on fuel movement, not on the quantity moved"
+   },
+   {
+    "id": "D",
+    "text": "Only when the sample is taken outdoors in dry weather conditions, in the same way as for any other system on the aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: bonding during fuel sampling and small transfers",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Does bonding discipline apply to a small fuel sample transfer? Why?",
+  "tags": [
+   "bonding",
+   "sampling"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cleanliness and Bonding During Fuel Handling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.5",
+    "title": "Cleanliness and Bonding During Fuel Handling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-FTS1",
+  "explanation": {
+   "correct": "The procedural response treats the spill as a live fire hazard and an event to report: source stopped, ignition controlled, containment with approved materials.",
+   "whyOthersAreWrong": {
+    "A": "Restarting on a wet, vapour-producing floor keeps the hazard and adds time pressure to it.",
+    "B": "Water spreads fuel and contamination; approved absorbents and procedures exist for spill control.",
+    "C": "Reporting is part of the immediate response, and granules alone do not stop the source or control ignition."
+   }
+  },
+  "id": "FTS1-M05-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mop it up quickly and restart the job before vapour spreads"
+   },
+   {
+    "id": "B",
+    "text": "Hose the area down with water to dilute the fuel at once"
+   },
+   {
+    "id": "C",
+    "text": "Cover it with absorbent granules and mention it at shift end, whenever the component is disturbed during maintenance"
+   },
+   {
+    "id": "D",
+    "text": "Stop the source, control ignition sources, contain and report per the procedure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Fuel Systems",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Fuel systems chapters, subject: fuel spill response",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A fuel spill occurs during tank work. What is the correct first response?",
+  "tags": [
+   "spill response",
+   "safety"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Fuel Tank Safety One - Working on Fuel Tanks",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cleanliness and Bonding During Fuel Handling",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Fuel Tank Safety One - Working on Fuel Tanks"
+   },
+   {
+    "code": "5.5",
+    "title": "Cleanliness and Bonding During Fuel Handling"
+   }
+  ],
+  "version": 1
+ }
+]
