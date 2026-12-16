@@ -100,9 +100,16 @@ export const FAMILIES: Family[] = [
       // (SP-080-032..034 e espelho ST-090-018..020) — SP-M 208→211,
       // SP-S 147→150 — m 839→845, s 291→297. Relatório em
       // auditoria/relatorio-pente-fino-standard-practices-2026-12-16.md.
-      { id: 'm', questions: 845, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +21 no M e +19 no S a 16/dez/2026 (engrossamento por
+      // profundidade Standard Practices, ordem do dono — cobrir os
+      // assuntos sem encher linguiça): SP-M 211→232 (células vazias
+      // SPM 2.9/2.11 + tópicos a 1 item + valores/procedimento) e
+      // SP-S 150→169 (células SPS vazias + espelhos) — m 845→866,
+      // s 297→316. Relatório em
+      // auditoria/relatorio-engrossamento-profundidade-sp-2026-12-16.md.
+      { id: 'm', questions: 866, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 297, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 316, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {

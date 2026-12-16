@@ -629,5 +629,460 @@
     "D": "Extra safety wire cannot restore the load-holding thread engagement lost with five threads exposed."
    }
   }
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Paragraph 4-57: 2017 rivets above 3/16 inch and all 2024 rivets age-harden rapidly after quenching, so they are kept packed in dry ice or refrigerated in the quenched ('icebox') condition until driven, or re-heat-treated just before driving — otherwise they are too hard to drive satisfactorily.",
+   "whyOthersAreWrong": {
+    "A": "Driving as received applies to 2117 rivets; 2017 (large) and 2024 rivets harden too quickly after quenching for that.",
+    "B": "The prescribed treatment is solution heat treatment followed by quenching and refrigeration — not annealing and hot driving.",
+    "C": "Oil soaking plays no part in the preparation of icebox rivets."
+   }
+  },
+  "id": "ST-040-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Driven exactly as received, in the same way as 2117 (AD) rivets"
+   },
+   {
+    "id": "B",
+    "text": "Annealed in an oven and driven while still hot from the annealing"
+   },
+   {
+    "id": "C",
+    "text": "Soaked in corrosion-preventive oil for 24 hours before driving, so the oil film keeps the alloy from hardening"
+   },
+   {
+    "id": "D",
+    "text": "Kept refrigerated in dry ice in the quenched condition until driven, or re-heat-treated just before driving"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 5, Paragraph 4-57 — Rivets",
+    "note": "The 2117 rivets may be driven in the condition received, but 2017 rivets above 3/16 inch and all 2024 rivets are to be kept packed in dry ice or refrigerated in the quenched condition until driven, or be re-heat-treated just prior to driving.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A structural repair calls for 2024-T rivets. Before these rivets can be driven satisfactorily, AC 43.13-1B paragraph 4-57 requires that they be:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Rivets",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.2",
+    "title": "Rivets"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "A correctly formed shop head is about 1.5 times the shank diameter in width and 0.5 times the diameter in height. For a 1/8-inch rivet: 1.5 x 0.125 = 3/16 inch diameter and 0.5 x 0.125 = 1/16 inch height (AC 43.13-1B, Chapter 4, Figure 4-6).",
+   "whyOthersAreWrong": {
+    "A": "A head 2 diameters wide and a full diameter high is not the standard formed head; those proportions indicate incorrect rivet length or driving.",
+    "C": "A head only as wide as the shank (1 x D) has barely been upset — the rivet is under-driven and the joint is not properly clamped.",
+    "D": "A head height of 1.5 diameters means the rivet was not driven down enough; the standard height is 0.5 diameter."
+   }
+  },
+  "id": "ST-040-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "1/4 inch in diameter (2 x D) and 1/8 inch in height (1 x D)"
+   },
+   {
+    "id": "B",
+    "text": "3/16 inch in diameter (1.5 x D) and 1/16 inch in height (0.5 x D)"
+   },
+   {
+    "id": "C",
+    "text": "1/8 inch in diameter (1 x D) and 1/16 inch in height (0.5 x D)"
+   },
+   {
+    "id": "D",
+    "text": "3/16 inch in diameter (1.5 x D) and 3/16 inch in height (1.5 x D)"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 5, Figure 4-6 — Riveting practice",
+    "note": "Dimensions for formed rivet heads are shown in Figure 4-6: the shop head is approximately 1.5 times the shank diameter wide and 0.5 times the diameter high.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A solid rivet with a 1/8-inch diameter shank has been driven in a sheet metal repair. The formed (shop) head meets standard riveting practice when it measures approximately:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Rivets",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.2",
+    "title": "Rivets"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "The Hi-Lok collar is driven until its hex wrenching element twists off at the breakneck groove, which occurs at the fastener's designed preload. The sheared hex is the built-in proof of correct installation torque — no torque wrench reading is involved.",
+   "whyOthersAreWrong": {
+    "A": "Hi-Lok preload is fixed by the collar's break-off design; general torque-table values do not apply to it.",
+    "B": "Pin protrusion is checked against limits, but flushness is not the torque criterion — the sheared collar is.",
+    "D": "Hi-Lok collars are not safety-wired; the break-off collar is itself the locking and torquing device."
+   }
+  },
+  "id": "ST-040-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "A torque wrench applied to the collar reads the value from the standard torque table"
+   },
+   {
+    "id": "B",
+    "text": "The pin end sits exactly flush with the face of the collar after final tightening"
+   },
+   {
+    "id": "C",
+    "text": "The hex wrenching portion of the collar has sheared off at its break-off groove"
+   },
+   {
+    "id": "D",
+    "text": "The collar has been safety-wired to the adjacent fastener in the joint pattern"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Aircraft Hardware — lockbolt (Hi-Lok) fasteners",
+    "note": "The Hi-Lok collar is installed until its hex wrenching portion shears off at the break-off groove, which occurs at the designed preload.",
+    "topic": "4.0"
+   },
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 7, Section 1 — Special fasteners",
+    "note": "AC 43.13-1B Chapter 7 covers special fastener systems and their installation tooling.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "Hi-Lok fasteners are used in a structural repair. The mechanic knows a collar has been installed to the correct preset torque when:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Special fasteners",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.4",
+    "title": "Special fasteners"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Flexible hose is installed with 5 to 8 percent slack so it can flex and change length under pressure without pulling on its fittings, and the printed lay line must run straight along the hose — a spiralled lay line shows the hose was installed twisted, which shortens its life.",
+   "whyOthersAreWrong": {
+    "B": "A taut hose is stressed at the fittings and can pull off, crack or chafe; slack is required, not tension.",
+    "C": "Twist is prohibited in flexible hose installation; pressure surges are absorbed by the slack, not by twisting.",
+    "D": "Hose has a minimum bend radius; bending it as tightly as possible damages the hose wall and its reinforcement."
+   }
+  },
+  "id": "ST-040-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Has 5 to 8 percent slack in its length and its lay line runs straight, showing no twist"
+   },
+   {
+    "id": "B",
+    "text": "Is stretched taut between its fittings so that vibration cannot make it chafe against the structure"
+   },
+   {
+    "id": "C",
+    "text": "Is given one full twist along its length so that it can absorb pressure surges"
+   },
+   {
+    "id": "D",
+    "text": "Is bent as tightly as the space allows so that it stays clear of the structure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 9 — Fluid Lines and Fittings: flexible hose installation",
+    "note": "Flexible hose should be installed with a slack of 5 to 8 percent of its total length and must not be twisted.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A flexible fluid hose routed through a structural bay must be replaced. The new hose is installed correctly when it:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.6",
+  "tcTopicTitle": "Rigid lines, flexible lines and fittings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.6",
+    "title": "Rigid lines, flexible lines and fittings"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Faying-surface sealing excludes moisture from the interface between assembled parts. Trapped moisture in an unsealed faying surface produces crevice corrosion that can progress unseen between the skins; the sealant is a corrosion barrier, not a structural adhesive.",
+   "whyOthersAreWrong": {
+    "A": "Sealant is not a structural bond and never replaces fasteners required by the repair scheme.",
+    "B": "Sealant is an electrical insulator; bonding for lightning and static is provided by metal-to-metal contact and bonding jumpers.",
+    "C": "Gaps outside limits are corrected with shims per the repair data; sealant does not substitute for shimming."
+   }
+  },
+  "id": "ST-040-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bond the two skins together so that fewer rivets are needed in the joint"
+   },
+   {
+    "id": "B",
+    "text": "Make the joint electrically conductive so that it can carry lightning current from the skin into the primary structure"
+   },
+   {
+    "id": "C",
+    "text": "Fill any gap between the skins so the joint can be assembled without shimming"
+   },
+   {
+    "id": "D",
+    "text": "Keep moisture from entering and being trapped between the surfaces, where it would cause hidden corrosion"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter — sealants",
+    "note": "Sealants are used between faying surfaces to exclude moisture and prevent corrosion between assembled parts.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A repair scheme specifies a faying-surface seal between two structural skins in a corrosion-prone area. The purpose of sealing the faying (mating) surfaces is to:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.7",
+  "tcTopicTitle": "Sealant",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.7",
+    "title": "Sealant"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Paragraph 7-153: cable tension is adjusted to the manufacturer's recommendations with the temperature of the immediate area taken into consideration; for long cable sections, the average of two or three temperature readings is used to obtain accurate tension values.",
+   "whyOthersAreWrong": {
+    "A": "Ignoring temperature invalidates the reading — cable tension changes with temperature, and the chart value must match the conditions.",
+    "C": "There is no requirement to condition the hangar; the actual temperature is measured and taken into account instead.",
+    "D": "Cable tension is set and checked with the cable installed and rigged in the aircraft, not on a bench."
+   }
+  },
+  "id": "ST-040-016",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tension be set to the chart value without regard to the temperature around the aircraft at the time"
+   },
+   {
+    "id": "B",
+    "text": "The temperature of the immediate area be taken into account, averaging readings on long cable runs"
+   },
+   {
+    "id": "C",
+    "text": "The hangar first be heated or cooled to exactly 59 F (standard day) before any tension measurement is taken"
+   },
+   {
+    "id": "D",
+    "text": "The cable first be removed from the aircraft and its tension measured on a bench rig"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 7, Section 9 (para. 7-153), Cable Tension Adjustment",
+    "note": "Carefully adjust control cable tension in accordance with the manufacturer's recommendations, taking the temperature of the immediate area into consideration; for long cable sections use the average of two or three temperature readings.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "A07"
+  ],
+  "status": "draft",
+  "stem": "A structures technician is checking the tension of a long control cable run with a tensiometer. For the tension reading to be valid, AC 43.13-1B paragraph 7-153 requires that:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Control cables, terminals and turnbuckles",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.5",
+    "title": "Control cables, terminals and turnbuckles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "In AN bolt part numbers, the number immediately following 'AN' is the shank diameter in sixteenths of an inch: AN3 = 3/16-inch diameter. The length is given separately, by the dash number that follows, in eighths of an inch.",
+   "whyOthersAreWrong": {
+    "A": "Length is not the first number; it is coded by the dash number after the diameter, in eighths of an inch.",
+    "B": "Bolt material is identified by the markings on the bolt head, not by the diameter digit in the part number.",
+    "D": "Installation torque is taken from torque tables for the bolt's size and material; there is no 'torque grade 3' in the designation."
+   }
+  },
+  "id": "ST-040-017",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bolt length, 3/8 inch measured under the head of the bolt"
+   },
+   {
+    "id": "B",
+    "text": "Material grade of the bolt, alloy steel of tensile grade 3"
+   },
+   {
+    "id": "C",
+    "text": "Bolt shank diameter, 3/16 inch — the diameter in sixteenths of an inch"
+   },
+   {
+    "id": "D",
+    "text": "Torque grade to be used when the bolt is installed, grade 3 (medium) on the standard torque chart"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3 — Bolt identification",
+    "note": "In the AN bolt designation, the number following AN gives the diameter in sixteenths of an inch; the dash number gives the length in eighths.",
+    "topic": "4.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A bolt for a structural repair is identified by the specification 'AN3'. In this AN bolt designation, the number 3 indicates the:",
+  "tags": [],
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Threaded fasteners",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.3",
+    "title": "Threaded fasteners"
+   }
+  ],
+  "version": 1
  }
 ]

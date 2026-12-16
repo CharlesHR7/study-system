@@ -1218,5 +1218,69 @@
     "D": "300 m/s² results from multiplying velocity by time (30 × 10), which gives distance-related units, not acceleration."
    }
   }
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Boyle's law: at constant temperature, P1 x V1 = P2 x V2. V2 = (50 x 12) / 150 = 4 cubic inches — tripling the pressure reduces the volume to one third.",
+   "whyOthersAreWrong": {
+    "A": "36 cubic inches comes from multiplying by the pressure ratio instead of dividing by it; volume varies inversely with pressure.",
+    "C": "6 cubic inches would be the result if the pressure had only doubled to 100 psi, not tripled to 150 psi.",
+    "D": "At constant temperature the volume of a gas is not constant — it changes in inverse proportion to the pressure."
+   }
+  },
+  "id": "SP-010-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "36 cubic inches"
+   },
+   {
+    "id": "B",
+    "text": "4 cubic inches"
+   },
+   {
+    "id": "C",
+    "text": "6 cubic inches"
+   },
+   {
+    "id": "D",
+    "text": "12 cubic inches, because volume does not change with pressure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Physics — gas laws and fluid mechanics",
+    "note": "Boyle's law: the volume of a gas varies inversely with its absolute pressure when temperature remains constant.",
+    "topic": "1.0"
+   }
+  ],
+  "sheetIds": [
+   "C01"
+  ],
+  "status": "draft",
+  "stem": "A fixed quantity of gas in a sealed flexible container occupies 12 cubic inches at a pressure of 50 psi. At constant temperature, the pressure is increased to 150 psi. Using Boyle's law, the gas will now occupy:",
+  "tags": [],
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Mathematics and Physics",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Gas laws and fluids",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Mathematics and Physics"
+   },
+   {
+    "code": "1.7",
+    "title": "Gas laws and fluids"
+   }
+  ],
+  "version": 1
  }
 ]

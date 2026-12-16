@@ -141,7 +141,14 @@ walk("data");
 // +3 no deck M (SP-080-032..034, 208→211) e +3 no deck S
 // (ST-090-018..020, 147→150). Relatório em
 // auditoria/relatorio-pente-fino-standard-practices-2026-12-16.md.
-check(draft === 17809, `draft count is 17,809 (got ${draft})`);
+// 17,809 → 17,849 a 16/dez/2026: +40 questões do engrossamento por
+// profundidade Standard Practices (ordem do dono — «cobrir os
+// assuntos a 100% sem encher linguiça»): +21 no deck M (211→232:
+// células vazias SPM 2.9/2.11 + tópicos a 1 item) e +19 no deck S
+// (150→169: células SPS vazias 4.2/4.4/4.6/4.7/9.2/9.3/10.3/11.2/
+// 11.3/11.4/12.3/12.5 + espelhos). Relatório em
+// auditoria/relatorio-engrossamento-profundidade-sp-2026-12-16.md.
+check(draft === 17849, `draft count is 17,849 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

@@ -630,5 +630,69 @@
     "D": "The reading is not meaningless — it must be corrected for the adapter so the required torque is actually applied."
    }
   }
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Bonding connections must measure in milliohms — AC 43.13-1B paragraph 11-189 requires the resistance of each bonding jumper connection not to exceed 0.003 ohm. An ordinary multimeter cannot resolve such small values; a milliohmmeter (bonding tester) is the instrument made for the measurement.",
+   "whyOthersAreWrong": {
+    "B": "Bond resistance is a very small value, at the opposite end of the scale from a multimeter's highest range, where it cannot be resolved.",
+    "C": "A megohmmeter measures very high insulation resistance and applies high voltage that can damage equipment; it does not measure bonds.",
+    "D": "An ammeter measures current flow, not the resistance of a bond connection."
+   }
+  },
+  "id": "ST-100-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "A milliohmmeter (bonding tester), because bond resistance is measured in thousandths of an ohm"
+   },
+   {
+    "id": "B",
+    "text": "A standard multimeter on its highest resistance range, because bond resistance is a large value"
+   },
+   {
+    "id": "C",
+    "text": "A megohmmeter (insulation tester), because it applies a high test voltage to the bond path"
+   },
+   {
+    "id": "D",
+    "text": "An ammeter connected in series with the bond while the electrical system is operating"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 11, Paragraph 11-189 — Bonding Jumper Installations",
+    "note": "Bonding jumpers are installed so the resistance of each connection does not exceed .003 ohm — a value verified with a milliohmmeter.",
+    "topic": "10.0"
+   }
+  ],
+  "sheetIds": [
+   "C08"
+  ],
+  "status": "draft",
+  "stem": "To verify that the electrical bond between a component and the aircraft structure has acceptably low resistance, the technician should use:",
+  "tags": [],
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Test equipment",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.3",
+    "title": "Test equipment"
+   }
+  ],
+  "version": 1
  }
 ]
