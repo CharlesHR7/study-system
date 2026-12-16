@@ -232,6 +232,14 @@ export function progressContextFor(
 // Tipos do payload de resumo (GET /api/progress)
 // ---------------------------------------------------------------------
 
+/** Um ponto do gráfico de evolução: uma prova qualificante (data + %). */
+export type ProgressExamPoint = {
+  /** Data da prova (ISO). */
+  date: string;
+  /** Nota da prova (0–100). */
+  pct: number;
+};
+
 export type ProgressSessionRow = {
   id: string;
   moduleId: string;
@@ -277,6 +285,16 @@ export type ProgressModuleSummary = {
   recentAvgExamPct: number | null;
   /** Nota de corte do exame neste mundo (contexto da média). */
   passMark: number | null;
+  /**
+   * Série desta matéria para o gráfico de evolução por licença
+   * (dono, 16/dez/2026, referência do gráfico do CELPIP AI Coach):
+   * as provas qualificantes desta matéria (mesma régua da média),
+   * um ponto por prova em ordem de data CRESCENTE. O gráfico agrupa
+   * as séries por licença — uma linha por matéria. null = sem régua
+   * de completude (FAM) ou deck ilegível; [] = régua conhecida mas
+   * nenhuma prova qualificante ainda.
+   */
+  examSeries: ProgressExamPoint[] | null;
 };
 
 export type ProgressWorldSummary = {
