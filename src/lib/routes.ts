@@ -138,6 +138,7 @@ export const ROUTES = {
   // Quiz público de amostra AME (sem registo) — item 1 do plano de
   // ataque aprovado pelo dono em 16/dez/2026 ("Arranca nessa ordem").
   sampleQuiz: '/sample-quiz',
+  handbook: '/handbook',
 
   terms: '/terms',
   privacy: '/privacy',
