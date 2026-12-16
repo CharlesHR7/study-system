@@ -148,8 +148,14 @@ walk("data");
 // (150→169: células SPS vazias 4.2/4.4/4.6/4.7/9.2/9.3/10.3/11.2/
 // 11.3/11.4/12.3/12.5 + espelhos). Relatório em
 // auditoria/relatorio-engrossamento-profundidade-sp-2026-12-16.md.
-check(draft === 17849, `draft count is 17,849 (got ${draft})`);
-check(approved === 15, `approved count is 15 (got ${approved})`);
+// 17,849 → 18,024 a 16/dez/2026: +175 questões da Onda 2 do programa
+// «Superar o M2 Canada» (directriz do dono, 17:45): hélices §42
+// +65 approved (45→110), pressurização/AC/oxigénio §24 +65 draft
+// (15→80) e física/matemática SP §1 +45 draft (20→65). Auditoria
+// técnica independente de 100% das chaves novas antes do merge;
+// relatório em auditoria/relatorio-onda2-superar-m2canada-2026-12-16.md.
+check(draft === 17959, `draft count is 17,959 (got ${draft})`);
+check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 
 console.log(`AV-11 guard: ${checks - failures}/${checks} checks passed (draft=${draft}, approved=${approved})`);
