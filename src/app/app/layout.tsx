@@ -6,6 +6,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { User, Mail, ChevronDown, LayoutGrid, Trophy } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { FAMILIES } from '@/lib/families';
 
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -68,21 +69,42 @@ function NotificationMailbox() {
 // Menu dos MUNDOS do Hangar 101 (Charles, 2026-11-29): o Hub One saiu
 // da barra como botão solto e "Meus Planos" foi pra dentro de Minha
 // Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
-// (a ante-sala /app continua sendo a casa/porteiro). FAA One e ANAC
-// One entraram no ar em 30/nov/2026; EASA visível como "em breve",
-// sem entrar (espelha a ante-sala). AD-11 (Missão 4): a ordem do
-// menu é a ordem canónica do Lobby — licenças primeiro (AME, FAA,
-// ANAC, FAM), Hub depois; uma só ordem nas duas navegações oficiais.
-function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' }) {
+// (a ante-sala /app continua sendo a casa/porteiro). AD-11 (Missão 4):
+// a ordem do menu é a ordem canónica do Lobby — licenças primeiro,
+// Hub depois; uma só ordem nas duas navegações oficiais.
+//
+// Etapa 0 do redesign (16/dez/2026): o menu deriva do REGISTO de
+// famílias (lib/families), como a sidebar e o Lobby — família `live`
+// é link, família `coming` é o selo "em breve" sem clique. Antes o
+// EASA estava hardcoded em `soon` e continuou "em breve" neste menu
+// depois de a família entrar no ar (12/dez/2026), contradizendo o
+// registo, a sidebar e a porta do Lobby (defeito de confiança D1 do
+// inventário de navegação da Etapa 0). Lançar uma família volta a
+// ser virar o `status` no registo — o menu acompanha sozinho.
+function WorldsMenu({
+  area,
+}: {
+  area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' | 'easa';
+}) {
   const { t } = useLang();
+  const areaByFamily: Record<string, string> = {
+    ame: 'ame',
+    faa: 'faa',
+    anac: 'anac',
+    easa: 'easa',
+    fam: 'fam',
+  };
   const live: { name: string; href: string; active: boolean }[] = [
-    { name: 'AME One', href: ROUTES.appHub, active: area === 'ame' },
-    { name: 'FAA One', href: ROUTES.faa, active: area === 'faa' },
-    { name: 'ANAC One', href: ROUTES.anac, active: area === 'anac' },
-    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
+    ...FAMILIES.filter((f) => f.status === 'live').map((f) => ({
+      name: f.name,
+      // A porta do AME no menu é o hub das licenças (ROUTES.appHub),
+      // como sempre foi; as outras famílias usam a homeRoute do registo.
+      href: f.id === 'ame' ? ROUTES.appHub : f.homeRoute!,
+      active: area === areaByFamily[f.id],
+    })),
     { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
   ];
-  const soon = ['EASA One'];
+  const soon = FAMILIES.filter((f) => f.status === 'coming').map((f) => f.name);
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
@@ -112,7 +134,7 @@ function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' |
             </Link>
           </DropdownMenuItem>
         ))}
-        <DropdownMenuSeparator />
+        {soon.length > 0 && <DropdownMenuSeparator />}
         {soon.map((name) => (
           <DropdownMenuItem key={name} disabled>
             {name}
@@ -148,6 +170,10 @@ export default function AppLayout({
   //                    desde 30/nov/2026 — casca própria, como as irmãs)
   //   /app/anac*     → ANAC ONE (porta: a home da família ANAC; no ar
   //                    desde 30/nov/2026 — casca própria, área em PT-BR)
+  //   /app/easa*     → EASA ONE (porta: a home da família EASA; no ar
+  //                    desde 12/dez/2026 — casca própria desde a Etapa 0
+  //                    do redesign, 16/dez/2026: antes estas páginas
+  //                    caíam no ramo residual e mostravam AME ONE)
   //   /app (a ante-sala), /app/admin, /app/account, /app/news e
   //   /app/history (vida editorial) → HANGAR 101 (a casa e os serviços
   //   da família inteira)
@@ -164,7 +190,9 @@ export default function AppLayout({
         ? 'faa'
         : pathname?.startsWith('/app/anac')
           ? 'anac'
-          : pathname === '/app' ||
+          : pathname?.startsWith('/app/easa')
+            ? 'easa'
+            : pathname === '/app' ||
           pathname?.startsWith('/app/admin') ||
           pathname?.startsWith('/app/account') ||
           pathname?.startsWith('/app/notifications') ||
@@ -184,7 +212,9 @@ export default function AppLayout({
           ? { wordmark: 'FAA ONE', alt: 'FAA One', href: ROUTES.faa, sub: 'Hangar 101' }
           : area === 'anac'
             ? { wordmark: 'ANAC ONE', alt: 'ANAC One', href: ROUTES.anac, sub: 'Hangar 101' }
-            : area === 'hangar'
+            : area === 'easa'
+              ? { wordmark: 'EASA ONE', alt: 'EASA One', href: ROUTES.easa, sub: 'Hangar 101' }
+              : area === 'hangar'
           ? { wordmark: 'HANGAR 101', alt: 'Hangar 101', href: ROUTES.appHome, sub: '' }
           : { wordmark: 'AME ONE', alt: 'AME ONE', href: ROUTES.appHome, sub: t('platformTagline') };
 
