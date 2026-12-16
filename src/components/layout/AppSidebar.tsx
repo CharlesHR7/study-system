@@ -278,7 +278,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   );
 }
 
-export default function AppSidebar() {
+export default function AppSidebar({ collapsed = false }: { collapsed?: boolean }) {
   const { t } = useLang();
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = React.useState(false);
@@ -314,12 +314,31 @@ export default function AppSidebar() {
         )}
       </div>
 
-      {/* Desktop: cartão sticky à esquerda do conteúdo */}
+      {/* Desktop: cartão sticky à esquerda do conteúdo. Recolhível
+          (pedido do dono, 16/dez/2026 — "uma função de abrir e fechar
+          para o lado, igual à aba da conversa", para libertar a área
+          de estudo): o estado vive no layout (o botão vive no
+          cabeçalho, sempre visível) e chega por prop. Fechada, a
+          casca anima a largura para 0 e o cartão desliza para fora;
+          o conteúdo interior mantém os 264px (não espreme durante a
+          animação) e fica inert — fora da ordem de tabulação e da
+          árvore de acessibilidade. Aberta, é exactamente o cartão de
+          sempre (paridade de destinos intacta). */}
       <aside
         aria-label={t('sbMyHangar')}
-        className="sticky top-24 hidden max-h-[calc(100vh-7.5rem)] w-[264px] shrink-0 overflow-y-auto rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm lg:block"
+        aria-hidden={collapsed || undefined}
+        className={`sticky top-24 hidden shrink-0 overflow-hidden transition-all duration-300 ease-in-out lg:block ${
+          collapsed ? 'w-0 opacity-0' : 'w-[264px] opacity-100'
+        }`}
       >
-        <SidebarNav />
+        <div
+          inert={collapsed}
+          className={`max-h-[calc(100vh-7.5rem)] w-[264px] overflow-y-auto rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm transition-transform duration-300 ease-in-out ${
+            collapsed ? '-translate-x-6' : 'translate-x-0'
+          }`}
+        >
+          <SidebarNav />
+        </div>
       </aside>
     </>
   );
