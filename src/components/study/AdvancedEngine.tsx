@@ -17,6 +17,7 @@ import {
   queueProgressSession,
   reportScoreDelta,
 } from '@/lib/progressClient';
+import { shuffleArray, shuffleQuestionOptions, toBankKey } from '@/lib/optionShuffle';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -130,6 +131,13 @@ interface Question {
   options: Record<OptionKey, string>;
   correctAnswer: OptionKey;
 
+  // Mapa inverso da permutação servida (letra EXIBIDA → letra do
+  // BANCO), anexo por shuffleQuestionOptions (lib/optionShuffle).
+  // É o que permite à folha de respostas viajar no espaço do banco
+  // — sem ele, o servidor recomputa a folha contra o gabarito
+  // original e a nota colapsa (defeito de 16/dez/2026).
+  displayToBankKey?: Partial<Record<OptionKey, OptionKey>>;
+
   tcSectionCode?: string;
   tcSectionTitle?: string;
   tcTopicCode?: string;
@@ -198,15 +206,6 @@ interface AdvancedEngineProps {
 // Utils
 // --------------------------------------------------------
 
-function shuffleArray<T>(array: T[]): T[] {
-  const result = [...array];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
-}
-
 function normalizeOptionsToRecord(
   opts: { id: OptionKey; text: string }[],
 ): Record<OptionKey, string> {
@@ -217,50 +216,10 @@ function normalizeOptionsToRecord(
   return record;
 }
 
-function shuffleQuestionOptions(question: Question): Question {
-  const entries = Object.entries(question.options) as [OptionKey, string][];
-  const shuffled = shuffleArray(entries);
-
-  const newOptions: Record<OptionKey, string> = { A: '', B: '', C: '', D: '' };
-  const newKeys: OptionKey[] = ['A', 'B', 'C', 'D'];
-
-  let newCorrect: OptionKey = 'A';
-  // old display letter -> new display letter, for everything keyed by
-  // option letter (options, correctAnswer AND explanation.whyOthersAreWrong).
-  const keyMap = {} as Record<OptionKey, OptionKey>;
-
-  shuffled.forEach(([oldKey, text], idx) => {
-    const newKey = newKeys[idx];
-    newOptions[newKey] = text;
-    keyMap[oldKey] = newKey;
-    if (oldKey === question.correctAnswer) {
-      newCorrect = newKey;
-    }
-  });
-
-  // whyOthersAreWrong is keyed by the ORIGINAL option letters in the bank.
-  // Remap it through the same permutation, otherwise the "Why the other
-  // options are incorrect" list pairs each displayed letter with the wrong
-  // text (or drops it) after a shuffle.
-  let explanation = question.explanation;
-  if (explanation?.whyOthersAreWrong) {
-    const remapped: Partial<Record<OptionKey, string>> = {};
-    (Object.entries(explanation.whyOthersAreWrong) as [OptionKey, string][]).forEach(
-      ([oldKey, text]) => {
-        const nk = keyMap[oldKey];
-        if (nk) remapped[nk] = text;
-      },
-    );
-    explanation = { ...explanation, whyOthersAreWrong: remapped };
-  }
-
-  return {
-    ...question,
-    options: newOptions,
-    correctAnswer: newCorrect,
-    explanation,
-  };
-}
+// O embaralhamento das alternativas (shuffleArray +
+// shuffleQuestionOptions) vive em lib/optionShuffle.ts — lógica
+// pura, testada, e é lá que nasce o mapa inverso displayToBankKey
+// que a folha de respostas usa para viajar no espaço do banco.
 
 // Figura da questão — parte do ENUNCIADO, não do gabarito: aparece
 // junto da pergunta em Practice, Test (cronometrado inclusive — a
@@ -1629,9 +1588,19 @@ function AdvancedEngine({
     // O servidor recomputa total/correct dela, na sessão gravada e
     // no veredicto de mérito; os números declarados já não provam
     // nada sozinhos.
+    // CORRECÇÃO (16/dez/2026): a folha viaja no espaço do BANCO.
+    // selectedAnswer é a letra EXIBIDA (questão permutada); o
+    // servidor recomputa contra o gabarito ORIGINAL — sem converter,
+    // a letra embaralhada só coincidia ~25% das vezes e a nota
+    // gravada colapsava para o acaso (87% reais gravaram 18%).
+    // toBankKey usa o mapa inverso que shuffleQuestionOptions
+    // anexou a cada questão servida (lib/optionShuffle).
     const answerSheet = questions.map((q) => {
       const ua = userAnswers.find((a) => a.questionId === q.id);
-      return { questionId: q.id, chosen: ua ? ua.selectedAnswer : null };
+      return {
+        questionId: q.id,
+        chosen: ua ? toBankKey(q.displayToBankKey, ua.selectedAnswer) : null,
+      };
     });
     let testSessionKey: string | null = null;
     if (progressCtx) {
