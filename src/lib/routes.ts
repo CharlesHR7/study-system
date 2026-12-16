@@ -154,6 +154,9 @@ export const ROUTES = {
   // App core (logged)
   // -----------------------------
   appHome: '/app',
+  // My Hangar — índice real de espaços de aprendizagem (Etapa 2 do
+  // redesign, 16/dez/2026; antes era só o nome de uma zona da sidebar).
+  myHangar: '/app/my-hangar',
   appHub: '/app/hub',
   student: '/app/student',
   account: '/app/account',

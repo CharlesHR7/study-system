@@ -1,0 +1,112 @@
+import Link from 'next/link';
+import Image from 'next/image';
+
+import { T } from '@/lib/i18n';
+import type { UserSpace } from '@/lib/spacesServer';
+
+// Peças partilhadas da Student Home e do My Hangar (Etapa 2 do
+// redesign): cartão de espaço + as duas medidas SEMPRE separadas
+// (seen/mastered numa linha rotulada; resultado de exame noutra) —
+// nenhum número agregado de "progresso geral" existe nestas peças.
+
+export function fmtDate(iso: string | null): string {
+  if (!iso) return '';
+  return new Intl.DateTimeFormat('en', { dateStyle: 'medium' }).format(new Date(iso));
+}
+
+export function SubjectName({ space }: { space: UserSpace }) {
+  if (!space.subject) return null;
+  return space.subject.nameKey ? <T k={space.subject.nameKey} /> : <>{space.subject.moduleId}</>;
+}
+
+/** Linha de progresso de conteúdo: seen e mastered rotulados em separado. */
+export function ContentLine({ space }: { space: UserSpace }) {
+  const s = space.subject;
+  if (!s) return null;
+  return (
+    <p className="text-sm text-[#64748b]">
+      {s.total !== null && (
+        <>
+          <T k="stSeenOf" vars={{ seen: String(s.seen), total: String(s.total) }} />{' '}
+        </>
+      )}
+      {s.total === null && <>{s.seen} seen </>}
+      {s.masteredPct !== null && <T k="stMastered" vars={{ pct: String(s.masteredPct) }} />}
+    </p>
+  );
+}
+
+export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: boolean }) {
+  const d = space.def;
+  return (
+    <div
+      className={`flex h-full flex-col rounded-[26px] border p-5 shadow-sm ${
+        quiet ? 'border-[#e2e8f0] bg-[#f7f8fa]' : 'border-[#d7dee8] bg-white'
+      }`}
+    >
+      <div className="flex items-center gap-2.5">
+        <Image src={d.emblem} alt="" width={40} height={40} className="h-10 w-10 shrink-0" aria-hidden />
+        <div className="min-w-0">
+          <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">{d.name}</div>
+          <div className="truncate text-xs text-[#64748b]">{d.meta}</div>
+        </div>
+        <span
+          className={`ml-auto shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide ${
+            space.state === 'active'
+              ? 'bg-[#dcfce7] text-[#166534]'
+              : space.state === 'expired'
+                ? 'bg-[#fee2e2] text-[#991b1b]'
+                : 'bg-[#e2e8f0] text-[#475569]'
+          }`}
+        >
+          {space.state === 'active' ? <T k="stActive" /> : space.state === 'expired' ? <T k="stExpired" /> : <T k="mhNotOwned" />}
+        </span>
+      </div>
+      {space.state === 'active' && space.validUntil && (
+        <p className="mt-2 text-xs text-[#64748b]">
+          <T k="stValidUntil" vars={{ date: fmtDate(space.validUntil) }} />
+        </p>
+      )}
+      {space.state === 'active' && space.lastActivityAt && (
+        <p className="mt-2 text-xs text-[#64748b]">
+          <T k="stLastStudied" vars={{ date: fmtDate(space.lastActivityAt) }} />
+        </p>
+      )}
+      {space.state === 'expired' && space.validUntil && (
+        <p className="mt-2 text-xs text-[#64748b]">
+          <T k="mhEnded" vars={{ date: fmtDate(space.validUntil) }} />
+        </p>
+      )}
+      {space.subject && (
+        <div className="mt-3">
+          <p className="text-sm font-semibold text-[#0d213f]">
+            <SubjectName space={space} />
+          </p>
+          <ContentLine space={space} />
+        </div>
+      )}
+      {!space.progressTracked && (
+        <p className="mt-3 text-xs leading-relaxed text-[#64748b]">
+          <T k="mhProgressNA" />
+        </p>
+      )}
+      <div className="mt-auto pt-4">
+        {space.state === 'expired' ? (
+          <Link
+            href="/pricing"
+            className="inline-flex h-10 items-center rounded-xl bg-[#0d213f] px-4 text-sm font-bold text-white transition hover:bg-[#162f57]"
+          >
+            <T k="mhRenew" />
+          </Link>
+        ) : (
+          <Link
+            href={space.state === 'active' ? d.home : '/pricing'}
+            className="inline-flex h-10 items-center rounded-xl bg-[#f59e0b] px-4 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+          >
+            {space.state === 'active' ? <T k="stOpenSpace" /> : <T k="mhExplorePlans" />}
+          </Link>
+        )}
+      </div>
+    </div>
+  );
+}

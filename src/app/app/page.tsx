@@ -3,92 +3,117 @@ import Image from 'next/image';
 import { redirect } from 'next/navigation';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
-import { getHubLobbyActivity, getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
-import { getForumDoorStats, getForumLobbyActivity } from '@/lib/forum/server';
-import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
-import { formatEditorialDate, getHistoryLobbyActivity, getHistoryTimeline, getLatestNews, getNewsLobbyActivity } from '@/lib/editorial';
-import ChooserDoors from '@/components/chooser/ChooserDoors';
-import CommunityStats from '@/components/community/CommunityStats';
-import HistoryCardSignal from '@/components/history/HistoryCardSignal';
-import NewsCardSignal from '@/components/news/NewsCardSignal';
+import { getHubLobbyActivity, getHubUser } from '@/lib/hub/server';
+import { getForumLobbyActivity } from '@/lib/forum/server';
+import { formatEditorialDate, getHistoryLobbyActivity, getLatestNews } from '@/lib/editorial';
+import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
+import { FAMILIES } from '@/lib/families';
+import { ContentLine, SpaceCard, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
 
 /**
- * ANTE-SALA do Hangar 101 (Charles, 2026-11-29): o destino pós-login.
- * Antes, quem logava caía direto dentro do AME One; agora cai no
- * saguão do guarda-chuva e ESCOLHE a porta — AME, FAM e Hub no ar;
- * FAA One e ANAC One entraram no ar em 30/nov/2026 e o EASA One em
- * 12/dez/2026: as cinco famílias estão no ar (o estado de cada porta
- * lê-se do registo lib/families). Uma conta,
- * um login; cada One é a sua própria área (portaria da família).
+ * STUDENT HOME (Etapa 2 do redesign, 16/dez/2026 — aprovação do dono
+ * "Manda ver"/"Aprovado"; mocks auditoria/mock-limpeza-2026-12-16
+ * home.html / home-1-compra.html / home-0-compras.html /
+ * home-regresso.html; veredicto §2, §8, §10). Substitui o Lobby
+ * (ChooserDoors) nesta rota: /app deixa de ser "escolhe um mundo" e
+ * passa a ser "continua a tua aprendizagem". As homes das famílias
+ * ficam INTOCADAS; a paridade de destinos do Lobby antigo é mantida
+ * pela sidebar + blocos desta página (guarda:
+ * scripts/test-site-reorg-phase2.mjs, contrato actualizado na Etapa 2).
  *
- * A ante-sala também é a porta da vida editorial do site: Aviation
- * News (últimas manchetes) e History of Aviation vivem no nível do
- * Hangar 101 e se entra por aqui. Superfícies editoriais são inglês
- * fixo (regra dele); o resto da cromagem segue o i18n EN/PT/ES.
- *
- * Nenhuma URL muda: /app continua /app — o que muda é o DESTINO do
- * login (e o conteúdo desta home), não os endereços das áreas.
+ * Quatro estados, o MESMO conjunto de componentes — só mudam as
+ * prioridades (lib/spaces.ts deriveHomeState):
+ *   A sem espaços activos · B um espaço · C ≥2 com actividade recente
+ *   · D regresso após 30 dias sem actividade (retoma da última posição
+ *   registada, nunca uma próxima actividade presumida).
+ * Os contadores crus registered/online SAÍRAM desta página: o bloco
+ * "Around the Hangar" mostra itens reais recentes como PORTAS.
  */
+
+function Achievements({ focus }: { focus: UserSpace }) {
+  if (!focus.latestExam && !focus.subject) return null;
+  return (
+    <section aria-label="Achievements" className="space-y-3">
+      <div className="eyebrow">
+        <T k="stAchT" />
+      </div>
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        {/* Cartão 1 — desempenho em exames (só testes qualificantes de deck inteiro). */}
+        {focus.latestExam ? (
+          <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+              <T k="stLatestExamT" />
+            </div>
+            <div className="mt-2 font-display text-2xl font-extrabold text-[#0d213f]">
+              {focus.latestExam.subjectNameKey ? <T k={focus.latestExam.subjectNameKey} /> : focus.def.name} — {focus.latestExam.pct}%
+            </div>
+            <p className="mt-1 text-sm text-[#64748b]">
+              {focus.latestExam.passMark !== null && (
+                <T k="stFullDeck" vars={{ mark: String(focus.latestExam.passMark) }} />
+              )}{' '}
+              · {fmtDate(focus.latestExam.at)}
+            </p>
+          </div>
+        ) : (
+          <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+              <T k="stLatestExamT" />
+            </div>
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+              <T k="stNoResults" />
+            </p>
+          </div>
+        )}
+        {/* Cartão 2 — progresso de conteúdo (seen/mastered), medida separada. */}
+        {focus.subject && (
+          <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+              <T k="stContentTPre" /> <SubjectName space={focus} />
+            </div>
+            <div className="mt-2">
+              <ContentLine space={focus} />
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
 export default async function AppHomePage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
-  const [profile, headlines, timeline, hubActivity, forumDoor, forumActivity, historyActivity, newsActivity] = await Promise.all([
-    getHubProfile(user),
-    getLatestNews(3),
-    getHistoryTimeline(),
+  const [model, headlines, hubActivity, forumActivity, historyActivity] = await Promise.all([
+    getUserSpaces({ id: user.id, email: user.email }),
+    getLatestNews(1),
     getHubLobbyActivity(user.id),
-    getForumDoorStats(),
     getForumLobbyActivity(user.id),
     getHistoryLobbyActivity(),
-    getNewsLobbyActivity(),
   ]);
-  const hubPins = hubPinDescriptors(profile);
-  // Trabalho esperando o especialista/moderador: a porta do Hub mostra
-  // a contagem e entra direto na fila (ver ChooserDoors).
-  const hubPendingCount = hasQueueRights(profile)
-    ? (await getValidationQueue(user, profile)).length
-    : 0;
-
-  const historyLine =
-    timeline.length === 0
-      ? 'The timeline is being built — the first entries are coming.'
-      : timeline.length === 1
-        ? `From ${timeline[0].year} — the first entry is on the timeline.`
-        : `From ${timeline[0].year} to ${timeline[timeline.length - 1].year} · ${timeline.length} entries on the timeline.`;
+  const { homeState, focus, active } = model;
+  const ownedFamilies = new Set(active.map((s) => s.def.family));
+  const exploreFamilies = FAMILIES.filter((f) => f.homeRoute && !ownedFamilies.has(f.id));
 
   return (
     <div className="py-2">
-      {/* AD-02 (Missão 4): largura ÚNICA da casa dentro do app =
-          os 1280px (max-w-7xl) do layout — cabeçalho e conteúdo
-          alinhados. O wrapper max-w-6xl aninhado que aqui vivia foi
-          removido; esta página herda a largura do <main> do layout.
-          (A landing é superfície própria e auto-consistente a
-          1152px — cabeçalho, herói, corpo e rodapé todos a
-          max-w-6xl; não foi unificada, ver registo da Missão 4.) */}
       <div className="space-y-8">
-        {/* Cabeçalho do saguão — o suricato recebe; os emblemas marcam os mundos. */}
+        {/* Cabeçalho — boas-vindas; no estado A, "sem espaço ainda". */}
         <div className="flex items-center gap-4">
           <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
             <Image src="/mascot.webp" alt="Hangar 101" width={64} height={64} priority />
           </div>
           <div className="space-y-0.5">
             <div className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
-              HANGAR 101
+              {homeState === 'A' ? <T k="stWelcome" /> : <T k="stWelcomeBack" />}
+              {user.username ? `, ${user.username}` : ''}
             </div>
             <div className="text-sm text-[#64748b]">
-              <T k="chSub" />
+              {homeState === 'A' ? <T k="stIntroA" /> : <T k="mhSub" />}
             </div>
-            <div className="text-base font-semibold text-[#0d213f]">
-              <T k="chChoose" />
-            </div>
-            {/* AD-13 (Missão 4): orientação de primeira vez — UMA
-                linha discreta no cabeçalho, no padrão de pílulas que
-                a casa já usa no rodapé do saguão (btn-amber), a
-                apontar para /instructions. Nada de tutorial novo. */}
             <div className="pt-1">
               <Button asChild size="sm" className="btn-amber h-10">
                 <Link href={ROUTES.instructions}>
@@ -99,145 +124,222 @@ export default async function AppHomePage() {
           </div>
         </div>
 
-        {/* NF-02 (dono, 3/dez): contadores públicos da comunidade —
-            os mesmos números reais da landing, de /api/community/stats;
-            o componente esconde-se em caso de erro. */}
-        <CommunityStats variant="light" />
-
-        {/* As portas — um controle por destino. */}
-        <ChooserDoors
-          hubPins={hubPins}
-          hubPoints={profile.pointsBalance}
-          hubValidated={profile.validatedTotal}
-          hubPendingCount={hubPendingCount}
-          hubActivity={hubActivity}
-          forumStats={forumDoor}
-          forumActivity={forumActivity}
-        />
-
-        {/* Vida editorial — inglês fixo, nível Hangar 101.
-            AD-01 (Missão 4): a faixa ganha o mesmo rótulo de grupo
-            das portas (eyebrow mono; chave hmEditorialLabel já usada
-            na landing) — o rótulo é cromagem da interface (traduzida,
-            como o cartão da Library); o CONTEÚDO editorial continua
-            em inglês fixo, regra do dono (ver AD-16). */}
-        <section aria-label="Editorial" className="space-y-4">
-          <div className="eyebrow">
-            <T k="hmEditorialLabel" />
-          </div>
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <Link href={ROUTES.news} className="card-link-focus block transition hover:-translate-y-0.5">
-            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-              <div className="flex items-center gap-2.5">
-                <Image
-                  src="/emblems/news.png"
-                  alt="Aviation News"
-                  width={48}
-                  height={48}
-                  className="h-12 w-12 shrink-0"
-                  aria-hidden
-                />
-                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-                  Aviation News
-                </div>
+        {/* ── Cartão primário — um por estado, acção evidente ── */}
+        {homeState === 'A' && (
+          <section className="space-y-4">
+            <div className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
+              <div className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                <T k="stSampleT" />
               </div>
-              {headlines.length === 0 ? (
-                <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
-                  No news yet — the first stories from the world of aviation are on their way.
-                </p>
-              ) : (
-                <ul className="mt-3 space-y-2.5">
-                  {headlines.map((h) => (
-                    <li key={h.id} className="flex items-baseline gap-3">
-                      <span className="shrink-0 text-xs font-bold uppercase tracking-wide text-[#d97706]">
-                        {formatEditorialDate(h.publishedAt ?? h.createdAt)}
-                      </span>
-                      <span className="text-sm font-semibold leading-snug text-[#0d213f]">{h.title}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {/* Sinal de novidade (AD-14, Missão 4): a mesma pílula
-                  verde do Hub/fórum/History — notícias novas desde a
-                  última visita à secção (NewsCardSignal). */}
-              {/* AD-03: sinal ancorado ao fundo do cartão. */}
-              <div className="mt-auto">
-                <NewsCardSignal activity={newsActivity} />
-              </div>
-            </div>
-          </Link>
-
-          <Link href={ROUTES.history} className="card-link-focus block transition hover:-translate-y-0.5">
-            <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-              <div className="flex items-center gap-2.5">
-                <Image
-                  src="/emblems/history.png"
-                  alt="History of Aviation"
-                  width={48}
-                  height={48}
-                  className="h-12 w-12 shrink-0"
-                  aria-hidden
-                />
-                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-                  History of Aviation
-                </div>
-              </div>
-              <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
-                Manufacturers and aircraft, in chronological order.
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">
+                <T k="stSampleD" />
               </p>
-              <p className="mt-2 text-sm font-semibold text-[#0d213f]">{historyLine}</p>
-              {/* Sinal de novidade (Charles, 2026-12-03): o mesmo selo
-                  verde + aperitivo dos cartões do Hub e do fórum —
-                  histórias novas desde a última visita à secção. */}
-              {/* AD-03: sinal ancorado ao fundo do cartão. */}
-              <div className="mt-auto">
-                <HistoryCardSignal activity={historyActivity} />
-              </div>
+              <Link
+                href={ROUTES.sampleQuiz}
+                className="mt-4 inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+              >
+                <T k="stTakeSample" />
+              </Link>
             </div>
-          </Link>
-        </div>
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+              <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                <div className="font-display text-base font-extrabold text-[#0d213f]">
+                  <T k="stFreeT" />
+                </div>
+                <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                  <T k="stFreeLimits" />
+                </p>
+              </div>
+              <Link href={ROUTES.handbook} className="card-link-focus block transition hover:-translate-y-0.5">
+                <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                  <div className="font-display text-base font-extrabold text-[#0d213f]">
+                    <T k="stHandbooksT" />
+                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                    <T k="stHandbooksD" />
+                  </p>
+                </div>
+              </Link>
+              <Link href={ROUTES.compassSheets} className="card-link-focus block transition hover:-translate-y-0.5">
+                <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                  <div className="font-display text-base font-extrabold text-[#0d213f]">
+                    <T k="stCompassT" />
+                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                    <T k="stCompassD" />
+                  </p>
+                </div>
+              </Link>
+            </div>
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+                <T k="stRecommendedT" />
+              </div>
+              <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                <T k="stRecommendedD" />
+              </p>
+              <Link href="/app/hub" className="mt-3 inline-flex h-10 items-center rounded-xl bg-[#0d213f] px-4 text-sm font-bold text-white transition hover:bg-[#162f57]">
+                <T k="stExplorePath" />
+              </Link>
+            </div>
+          </section>
+        )}
 
-        {/* Biblioteca de Referências — abaixo do History, no MESMO
-            layout das linhas editoriais (Charles, 2026-11-29: "coloca
-            o Library & Support abaixo do History com o mesmo layout").
-            Saiu da grade de portas: na ante-sala ela aparece UMA vez,
-            aqui. Documentos públicos hospedados pra download. */}
-        <Link href={ROUTES.library} className="card-link-focus block transition hover:-translate-y-0.5">
-          <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2.5">
-              <Image
-                src="/emblems/library.png"
-                alt="Library & Support"
-                width={48}
-                height={48}
-                className="h-12 w-12 shrink-0"
-                aria-hidden
-              />
-              <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-                <T k="chLibName" />
-              </div>
+        {homeState === 'B' && focus && (
+          <section className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#92400e]">
+              <T k="stStartT" />
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
-              <T k="chLibDesc" />
+            <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+              <T k="stSpaceReady" vars={{ space: focus.def.name }} />
+            </div>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">
+              <T k="stHowD" />
             </p>
-            <p className="mt-2 text-sm font-semibold text-[#0d213f]">
-              <T k="chLibState" />
+            {focus.subject && (
+              <p className="mt-2 text-sm font-semibold text-[#0d213f]">
+                <T k="stNextStepPre" /> <SubjectName space={focus} />
+              </p>
+            )}
+            <Link
+              href={focus.def.home}
+              className="mt-4 inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+            >
+              <T k="stOpenSpace" />
+            </Link>
+          </section>
+        )}
+
+        {homeState === 'C' && focus && (
+          <section className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#92400e]">
+              <T k="stContinueT" />
+            </div>
+            <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">{focus.def.name}</div>
+            {focus.subject ? (
+              <>
+                <p className="mt-2 text-sm font-semibold text-[#0d213f]">
+                  <T k="stNextStepPre" /> <SubjectName space={focus} />
+                </p>
+                <ContentLine space={focus} />
+              </>
+            ) : (
+              <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                <T k="stHowD" />
+              </p>
+            )}
+            <Link
+              href={focus.def.home}
+              className="mt-4 inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+            >
+              <T k="stResume" />
+            </Link>
+          </section>
+        )}
+
+        {homeState === 'D' && focus && (
+          <section className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#92400e]">
+              <T k="stPickUpT" />
+            </div>
+            <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">{focus.def.name}</div>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">
+              <T k="stPickUpD" />
             </p>
+            {focus.subject && (
+              <>
+                <p className="mt-2 text-sm font-semibold text-[#0d213f]">
+                  <T k="stLastActPre" /> <SubjectName space={focus} />
+                  {focus.lastActivityAt ? ` · ${fmtDate(focus.lastActivityAt)}` : ''}
+                </p>
+                <ContentLine space={focus} />
+              </>
+            )}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Link
+                href={focus.def.home}
+                className="inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+              >
+                <T k="stResume" />
+              </Link>
+              <Link
+                href={focus.def.home}
+                className="inline-flex h-11 items-center rounded-xl border border-[#d7dee8] bg-white px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#f7f8fa]"
+              >
+                <T k="stWarmUp" />
+              </Link>
+            </div>
+          </section>
+        )}
+
+        {/* ── My Hangar (prévia) — no estado A, honestamente vazio ── */}
+        <section aria-label="My Hangar" className="space-y-3">
+          <div className="flex items-baseline justify-between">
+            <div className="eyebrow">
+              <T k="stMyHangarT" />
+            </div>
+            <Link href="/app/my-hangar" className="text-sm font-bold text-[#92400e] hover:underline">
+              <T k="stOpenMyHangar" />
+            </Link>
           </div>
-        </Link>
+          {active.length === 0 ? (
+            <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5">
+              <div className="font-display text-base font-extrabold text-[#0d213f]">
+                <T k="stNoSpacesT" />
+              </div>
+              <p className="mt-1 text-sm leading-relaxed text-[#64748b]">
+                <T k="stNoSpacesD" />
+              </p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+              {active.slice(0, 3).map((s) => (
+                <SpaceCard key={s.def.id} space={s} />
+              ))}
+            </div>
+          )}
         </section>
 
-        {/* AD-12 (Missão 4): todas as pílulas desta página (cabeçalho
-            do saguão + recursos) têm h-10 = alvo de toque de 40px;
-            o `sm` global (32px) fica reservado a superfícies de
-            rato/admin e não foi alterado. */}
-        {/* Recursos — guias e utilidades em botões visíveis no rodapé
-            do saguão (Charles, 2026-12-01: a lista de links em texto
-            era praticamente invisível — "se o usuário não sabe, nunca
-            vai achar"). Mesmo estilo da fileira de botões do rodapé da
-            página de Help: guias em pílulas brancas de destaque e o
-            resto em pílulas menores da mesma família, com Instruções
-            em âmbar. Um controle por destino. */}
+        {/* ── Conquistas — dois cartões separados; escondido no estado A ── */}
+        {homeState !== 'A' && focus && <Achievements focus={focus} />}
+        {homeState === 'B' && focus && !focus.latestExam && !focus.subject && (
+          <section aria-label="Achievements" className="space-y-3">
+            <div className="eyebrow">
+              <T k="stAchT" />
+            </div>
+            <p className="text-sm leading-relaxed text-[#64748b]">
+              <T k="stNoResults" />
+            </p>
+            {!focus.progressTracked && (
+              <p className="text-sm leading-relaxed text-[#64748b]">
+                <T k="mhProgressNA" />
+              </p>
+            )}
+          </section>
+        )}
+
+        {/* ── Explore — famílias não detidas, abaixo dos espaços ── */}
+        {exploreFamilies.length > 0 && (
+          <section aria-label="Explore" className="space-y-3">
+            <div className="eyebrow">
+              <T k="stExploreT" />
+            </div>
+            <p className="text-sm text-[#64748b]">
+              <T k="stExploreD" />
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {exploreFamilies.map((f) => (
+                <Button key={f.id} asChild variant="outline" className="btn-outline-light h-10">
+                  <Link href={f.homeRoute!}>{f.name}</Link>
+                </Button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* ── Recursos — a fileira do Lobby antigo, mantida por paridade
+            de destinos (guias, instruções, ajuda, feedback, about,
+            termos, privacidade continuam a ≤1 clique de /app). ── */}
         <div className="border-t border-[#d7dee8] pt-5">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
             <T k="chResources" />
@@ -292,6 +394,56 @@ export default async function AppHomePage() {
             </Button>
           </div>
         </div>
+
+        {/* ── Around the Hangar — itens reais recentes, portas (sem contadores) ── */}
+        <section aria-label="Around the Hangar" className="space-y-3">
+          <div className="eyebrow">
+            <T k="stAroundT" />
+          </div>
+          <p className="text-sm text-[#64748b]">
+            <T k="stAroundD" />
+          </p>
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+            <Link href={forumActivity.latest ? ROUTES.forum : ROUTES.hubOne} className="card-link-focus block transition hover:-translate-y-0.5">
+              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">Hub One · Forum</div>
+                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
+                  {forumActivity.latest?.title ?? hubActivity.latest?.title ?? '—'}
+                </div>
+                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
+                  <T k="stJoin" />
+                </div>
+              </div>
+            </Link>
+            <Link href={ROUTES.history} className="card-link-focus block transition hover:-translate-y-0.5">
+              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">History of Aviation</div>
+                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
+                  {historyActivity.latest?.title ?? '—'}
+                </div>
+                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
+                  <T k="stRead" />
+                </div>
+              </div>
+            </Link>
+            <Link href={ROUTES.news} className="card-link-focus block transition hover:-translate-y-0.5">
+              <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">Aviation News</div>
+                <div className="mt-2 text-sm font-semibold leading-snug text-[#0d213f]">
+                  {headlines[0]
+                    ? `${formatEditorialDate(headlines[0].publishedAt ?? headlines[0].createdAt)} — ${headlines[0].title}`
+                    : '—'}
+                </div>
+                <p className="mt-1 text-sm text-[#64748b]">
+                  <T k="stNewsD" />
+                </p>
+                <div className="mt-auto pt-3 text-sm font-bold text-[#92400e]">
+                  <T k="stOpenNews" />
+                </div>
+              </div>
+            </Link>
+          </div>
+        </section>
       </div>
     </div>
   );

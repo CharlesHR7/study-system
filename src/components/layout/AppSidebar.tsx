@@ -173,6 +173,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
       tag: 'SHELF 05',
       items: [
         { label: 'Hub One', href: ROUTES.hubOne },
+        { label: t('rkTitle'), href: ROUTES.ranking },
         { label: t('sbForum'), href: ROUTES.forum },
         { label: 'History of Aviation', href: ROUTES.history },
         { label: 'Aviation News', href: ROUTES.news },
@@ -181,12 +182,34 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
     },
   ];
 
+  // Etapa 2 do redesign (16/dez/2026): a zona My Hangar passa a ser a
+  // rota real — "My learning spaces" → /app/my-hangar + os espaços
+  // ACTIVOS do aluno (da MESMA read-model da Student Home, via
+  // /api/me/spaces; o servidor limita a 6 e a lista completa vive na
+  // rota). Os duplicados pessoais antigos (Medals & progress, My
+  // plans, Account) saíram: a casa deles é a página da conta / painel
+  // do avatar. O Ranking vive na Shelf 05 (Community & Resources).
+  const [mySpaces, setMySpaces] = React.useState<SideItem[]>([]);
+  React.useEffect(() => {
+    let alive = true;
+    fetch('/api/me/spaces')
+      .then((r) => r.json())
+      .then((j) => {
+        if (!alive || !j?.ok || !Array.isArray(j.spaces)) return;
+        setMySpaces(j.spaces.map((sp: { name: string; home: string }) => ({ label: sp.name, href: sp.home })));
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   const myHangar: SideItem[] = [
-    { label: t('rkTitle'), href: ROUTES.ranking },
-    { label: t('sbMedals'), href: ROUTES.account },
-    { label: t('myPlans'), href: ROUTES.plans },
-    { label: t('hmProfLog'), href: ROUTES.logbook },
-    { label: t('myAccount'), href: ROUTES.account },
+    { label: t('sbMySpaces'), href: ROUTES.myHangar },
+    ...mySpaces,
+  ];
+
+  const houseHelp: SideItem[] = [
     { label: t('pgAppInstructions'), href: ROUTES.instructions },
     { label: t('pgSupportHelp'), href: ROUTES.help },
   ];
@@ -232,12 +255,22 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
 
       <div className="mx-1.5 mb-1 mt-6 h-px bg-[#d7dee8]" />
 
-      {/* My Hangar — as coisas do próprio aluno */}
+      {/* My Hangar — o índice de espaços do aluno (rota real) */}
       <div>
-        <GroupHead title={t('sbMyHangar')} tag="ACCOUNT" />
+        <GroupHead title={t('sbMyHangar')} tag="SPACES" />
         <div className="space-y-0.5">
           {myHangar.map((item) => (
             <ItemLink key={`hangar:${item.href}:${item.label}`} item={item} pathname={pathname} />
+          ))}
+        </div>
+      </div>
+
+      {/* Recursos da casa — Instruções + Ajuda, grupo final pequeno */}
+      <div className="mt-5">
+        <GroupHead title={t('chResources')} tag="HOUSE" />
+        <div className="space-y-0.5">
+          {houseHelp.map((item) => (
+            <ItemLink key={`house:${item.href}:${item.label}`} item={item} pathname={pathname} />
           ))}
         </div>
       </div>

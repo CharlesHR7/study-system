@@ -78,8 +78,12 @@ check('avatar: Sign Out é o POST /api/auth/logout (único da moldura)',
 check('sidebar: SEM item de caixa e SEM sign out na zona My Hangar',
   !sidebar.includes('ROUTES.notifications') && !sidebar.includes('sbSignOut') &&
   !sidebar.includes('/api/auth/logout'));
-check('sidebar: prateleiras e restantes itens My Hangar intactos',
-  sidebar.includes("id: 'exams'") && sidebar.includes('ROUTES.ranking') && sidebar.includes('ROUTES.account'));
+// Etapa 2 do redesign (16/dez/2026): a zona My Hangar da Etapa 1 foi
+// substituída pela rota real (ver test-redesign-stage2.mjs) — os itens
+// pessoais (conta) vivem agora na página da conta/painel do avatar e o
+// Ranking na Shelf 05. Da Etapa 1 fica: prateleiras + ranking presente.
+check('sidebar: prateleiras intactas e ranking presente (movido p/ Shelf 05 na Etapa 2)',
+  sidebar.includes("id: 'exams'") && sidebar.includes('ROUTES.ranking'));
 
 /* (4) conta — Refresh único + quatro secções */
 check('conta: Refresh da página incrementa o sinal de planos',
