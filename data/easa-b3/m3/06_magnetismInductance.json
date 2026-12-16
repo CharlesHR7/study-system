@@ -598,7 +598,7 @@
     "explanation": {
       "correct": "B = flux / area = 600 x 10^-6 / 0.003 = 0.2 T (webers per square metre).",
       "whyOthersAreWrong": {
-        "B": "1.8 T comes from multiplying flux by area in the wrong units instead of dividing flux by area.",
+        "B": "1.8 T comes from multiplying 600 by 0.003 — multiplying instead of dividing, and ignoring the micro prefix on the flux.",
         "C": "0.02 T is a factor-of-ten slip in converting 600 microwebers to 6 x 10^-4 Wb before dividing."
       }
     },
@@ -680,7 +680,7 @@
       },
       {
         "id": "B",
-        "text": "the energy lost as heat in the material during each cycle of magnetisation"
+        "text": "the energy lost as heat per unit volume in each cycle of magnetisation"
       },
       {
         "id": "C",
@@ -698,7 +698,7 @@
       }
     ],
     "explanation": {
-      "correct": "Each magnetisation cycle dissipates energy in re-aligning the domains; that hysteresis loss per cycle is proportional to the area of the B-H loop.",
+      "correct": "Each magnetisation cycle dissipates energy in re-aligning the domains; that hysteresis loss per unit volume per cycle is proportional to the area of the B-H loop.",
       "whyOthersAreWrong": {
         "A": "The maximum flux density is read from the top of the loop curve, not from its enclosed area.",
         "C": "The residual flux density is retentivity, read where the loop crosses the B axis, not the loop area."
