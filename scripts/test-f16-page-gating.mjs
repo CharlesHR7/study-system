@@ -44,6 +44,15 @@ const MUST_BE_DB_GATED = [
   'src/app/app/library/page.tsx',
   'src/app/app/news/page.tsx',
   'src/app/app/notifications/page.tsx',
+  // Etapa 3 do redesign (16/dez/2026): os cinco Learning Spaces
+  // (AME M + as quatro trilhas EASA) passaram a páginas de servidor
+  // que renderizam acesso efectivo e progresso da conta — entram no
+  // inventário DB-gated pelo mesmo motivo das restantes.
+  'src/app/app/m/page.tsx',
+  'src/app/app/easa-a/page.tsx',
+  'src/app/app/easa-b1/page.tsx',
+  'src/app/app/easa-b2/page.tsx',
+  'src/app/app/easa-b3/page.tsx',
 ];
 console.log('server pages serving paid/account/community content are DB-gated:');
 for (const p of MUST_BE_DB_GATED) check(p, dbGated(p));

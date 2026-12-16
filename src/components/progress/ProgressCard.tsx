@@ -58,13 +58,13 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // fabricados em estado nenhum.
 // ---------------------------------------------------------------------------
 
-type TrendSubject = {
+export type TrendSubject = {
   name: string;
   color: string;
   points: ProgressExamPoint[];
 };
 
-type TrendLicence = {
+export type TrendLicence = {
   world: string;
   label: string;
   passMark: number;
@@ -75,7 +75,12 @@ type TrendLicence = {
 
 const TREND_COLORS = ['#d97706', '#2563eb', '#059669', '#7c3aed', '#dc2626', '#0891b2'];
 
-function ExamTrendCard({
+// Exportado (Etapa 3 do redesign, 16/dez/2026): o espaço AME M
+// reutiliza EXACTAMENTE este gráfico de evolução — mesma régua de
+// provas qualificantes, mesma linha de corte — alimentado pelos
+// mesmos dados de getProgressSummary. Um só gráfico, três pontos de
+// acesso (conta, espaço; o resumo da Home usa os mesmos agregados).
+export function ExamTrendCard({
   licences,
   t,
   fmtDate,
