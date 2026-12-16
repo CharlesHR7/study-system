@@ -1,104 +1,62 @@
 // src/app/app/m/page.tsx
-'use client';
+import { redirect } from 'next/navigation';
 
-import React from 'react';
-import {
-  Wrench,
-  ShieldCheck,
-  Plane,
-  Cog,
-} from 'lucide-react';
-
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
-import LicenceStudyNote from '@/components/LicenceStudyNote';
-import UnlockCard from '@/components/student/UnlockCard';
-import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import MSpaceHome from '@/components/spaces/MSpaceHome';
 import { ROUTES } from '@/lib/routes';
+import { getHubUser } from '@/lib/hub/server';
+import { getUserSpaces } from '@/lib/spacesServer';
+import { getProgressSummary } from '@/lib/progressServer';
+import { progressWorld, type ProgressModuleSummary } from '@/lib/progress';
 
-export default function MMenuPage() {
-  return (
-    <div className="space-y-6">
-      {/* Header */}
-      <div className="flex items-start justify-between gap-4">
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-            <Wrench className="h-3 w-3 text-[#0d213f]" />
-            <span>Licence M — Airplane &amp; Helicopter</span>
-          </div>
+export const dynamic = 'force-dynamic';
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            M — Home
-          </h1>
+/**
+ * LEARNING SPACE piloto — AME Licence M (Etapa 3 do redesign,
+ * 16/dez/2026; mock auditoria/mock-limpeza-2026-12-16/espaco.html).
+ * A antiga "M — Home" (lista de atalhos) torna-se o espaço: a
+ * leitura faz-se UMA vez no servidor — read-model de espaços
+ * (lib/spacesServer: acesso efectivo + próxima actividade) e
+ * getProgressSummary (a MESMA função que alimenta o ProgressCard da
+ * conta e os agregados da Student Home — fonte única dos números).
+ * A renderização vive em components/spaces/MSpaceHome.
+ */
+export default async function MMenuPage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
 
-          <p className="text-sm text-[#334155] max-w-2xl">
-            Jump straight into your study modules (STDP, Airframe, Powerplant,
-            REGS) and the TC-style logbook.
-          </p>
-        </div>
-      </div>
+  const [model, summary] = await Promise.all([
+    getUserSpaces({ id: user.id, email: user.email }),
+    getProgressSummary(user.id).catch(() => null),
+  ]);
+  const space = model.spaces.find((s) => s.def.id === 'ame-m') ?? model.spaces[0];
 
-      {/* Cartão de desbloqueio (Esqueleto, estágio 2): a venda mora
-          aqui; quem já tem o passe vê só a linha de estado. */}
-      <UnlockCard productId="m" />
+  // Matérias do mundo 'm' na ordem do registo de progresso; sem
+  // resumo no servidor (tabelas por aplicar), as linhas nascem do
+  // registo com zeros de ACTIVIDADE reais (seen 0) — nunca notas.
+  const world = summary?.agencies.flatMap((a) => a.worlds).find((w) => w.world === 'm');
+  const reg = progressWorld('m');
+  const modules: ProgressModuleSummary[] = (reg?.modules ?? []).map((rm) => {
+    const found = world?.modules.find((m) => m.moduleId === rm.moduleId);
+    return (
+      found ?? {
+        moduleId: rm.moduleId,
+        total: null,
+        seen: 0,
+        mastered: 0,
+        pctMastered: null,
+        tests: 0,
+        practices: 0,
+        firstTestPct: null,
+        latestTestPct: null,
+        examCount: null,
+        bestExamPct: null,
+        avgExamPct: null,
+        recentAvgExamPct: null,
+        passMark: null,
+        examSeries: null,
+      }
+    );
+  });
 
-      {/* NF-03 (Missão 4, decisão do dono 3/dez): o cartão "M Hub" foi
-          REMOVIDO — era redundante com os atalhos directos abaixo. A
-          página do hub (/app/m/hub) continua a existir; o logbook que
-          ela listava continua alcançável pela porta Logbook do Lobby
-          (/app/logbook resolve o logbook do próprio utilizador). */}
-
-      {/* Direct module shortcuts */}
-      <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-          Direct module shortcuts
-        </h2>
-        <p className="text-xs text-[#64748b]">
-          If you already know what you want, jump straight in.
-        </p>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          <ModuleShortcutCard
-            title="Standard Practices (STDP)"
-            description="Hardware, tools, processes, measurements and best practices."
-            href={ROUTES.mStandardPractices}
-            moduleKey="m.standard-practices"
-            icon={<Cog className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Airframe (AF)"
-            description="Structures, flight controls, systems, and airframe maintenance topics."
-            href={ROUTES.mAirframe}
-            moduleKey="m.airframe"
-            icon={<Plane className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Powerplant (PP)"
-            description="Engines, fuel & lubrication systems, ignition, starting and performance."
-            href={ROUTES.mPowerplant}
-            moduleKey="m.powerplant"
-            icon={<Wrench className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Regulatory Requirements (CARs / REGS)"
-            description="Regulations & standards relevant to AME licensing and maintenance."
-            href={`${ROUTES.regs}?from=m`}
-            moduleKey="regs.core"
-            icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
-          />
-        </div>
-      </section>
-
-      {/* Bússola / Compass — entrada única deste mundo */}
-      <CompassEntryCard
-        world="m"
-        blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
-      />
-
-      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
-      <LicenceStudyNote variant="mes" />
-    </div>
-  );
+  return <MSpaceHome space={space} modules={modules} />;
 }
