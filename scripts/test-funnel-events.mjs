@@ -122,6 +122,10 @@ check(
 );
 const handbook = read('src/app/api/handbook/route.ts');
 check('handbook grava handbook_lead no servidor', handbook.includes("name: 'handbook_lead'"));
+check(
+  'handbook_lead distingue o guia pedido (meta.handbook)',
+  /meta: \{ handbook: handbookId \}/.test(handbook),
+);
 const checkout = read('src/app/api/checkout/route.ts');
 check('checkout grava checkout_start no servidor', checkout.includes("name: 'checkout_start'"));
 
