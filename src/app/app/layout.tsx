@@ -12,6 +12,8 @@ import {
   Award,
   LogOut,
   Check,
+  PanelLeftClose,
+  PanelLeftOpen,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -251,6 +253,45 @@ function AvatarMenu() {
   );
 }
 
+// Botão de recolher/expandir a barra lateral (pedido do dono,
+// 16/dez/2026: "que ela tenha uma função de abrir e fechar para o
+// lado, igual aqui na aba que converso contigo — livra a área de
+// visão do usuário, evita distrações na hora do estudo"). Vive no
+// cabeçalho, à esquerda da marca: está SEMPRE visível em desktop,
+// quer a barra esteja aberta quer fechada — nunca fica escondido
+// atrás do estado que controla. Só desktop (lg:): no móvel a barra
+// já vive atrás do botão Menu do próprio painel. O estado e a
+// persistência vivem no AppLayout (abaixo); aqui só apresentação.
+const SIDEBAR_STORAGE_KEY = 'h101.sidebar.collapsed';
+
+function SidebarToggle({
+  collapsed,
+  onToggle,
+}: {
+  collapsed: boolean;
+  onToggle: () => void;
+}) {
+  const { t } = useLang();
+  const label = collapsed ? t('sbExpand') : t('sbCollapse');
+  return (
+    <Button
+      variant="ghost"
+      size="sm"
+      onClick={onToggle}
+      aria-expanded={!collapsed}
+      aria-label={label}
+      title={label}
+      className="hidden h-10 w-10 shrink-0 p-0 text-white/80 hover:bg-white/10 hover:text-white lg:inline-flex"
+    >
+      {collapsed ? (
+        <PanelLeftOpen className="h-5 w-5" />
+      ) : (
+        <PanelLeftClose className="h-5 w-5" />
+      )}
+    </Button>
+  );
+}
+
 export default function AppLayout({
   children,
 }: {
@@ -259,6 +300,32 @@ export default function AppLayout({
   const { t } = useLang();
   const router = useRouter();
   const pathname = usePathname();
+
+  // Barra lateral recolhível (desktop): aberta por omissão; a
+  // escolha do aluno persiste NESTE aparelho (localStorage — é uma
+  // preferência da moldura, não um dado de conta) e é lida num
+  // efeito, depois da primeira pintura, para não haver desencontro
+  // de hidratação com o HTML do servidor (que nasce aberta).
+  const [sidebarCollapsed, setSidebarCollapsed] = React.useState(false);
+  React.useEffect(() => {
+    try {
+      if (window.localStorage.getItem(SIDEBAR_STORAGE_KEY) === '1') {
+        setSidebarCollapsed(true);
+      }
+    } catch {
+      // sem storage disponível — a barra fica aberta
+    }
+  }, []);
+  function toggleSidebar() {
+    const next = !sidebarCollapsed;
+    setSidebarCollapsed(next);
+    try {
+      window.localStorage.setItem(SIDEBAR_STORAGE_KEY, next ? '1' : '0');
+    } catch {
+      // a preferência simplesmente não persiste neste aparelho
+    }
+  }
+  const isAdminArea = pathname?.startsWith('/app/admin') ?? false;
 
   // ÁREAS IRMÃS sob o guarda-chuva Hangar 101 (Charles, 2026-11-29):
   // Hub One e FAM One NÃO vivem dentro da casca do AME One. As ROTAS não
@@ -360,8 +427,15 @@ export default function AppLayout({
       {/* Top App Header */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
         <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-          {/* Left: Brand — a moldura é a da ÁREA atual (ver area/brand acima) */}
-          <Link href={brand.href} className="flex items-center gap-2 min-w-0">
+          {/* Left: botão da barra lateral + Brand — a moldura é a da
+              ÁREA atual (ver area/brand acima). O botão só aparece
+              onde a barra existe (fora de /app/admin, que tem casca
+              própria) e só em desktop. */}
+          <div className="flex items-center gap-1.5 min-w-0">
+            {!isAdminArea && (
+              <SidebarToggle collapsed={sidebarCollapsed} onToggle={toggleSidebar} />
+            )}
+            <Link href={brand.href} className="flex items-center gap-2 min-w-0">
             <div className="h-9 w-9 shrink-0 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
               {/* ✅ Your logo in public/home/logo.svg */}
               <img
@@ -379,7 +453,8 @@ export default function AppLayout({
                 </div>
               )}
             </div>
-          </Link>
+            </Link>
+          </div>
 
           {/* Right: Actions — Etapa 1 do redesign: SÓ funções globais
               (caixa de correspondência, idioma compacto, avatar). O
@@ -405,8 +480,10 @@ export default function AppLayout({
           intactos; a sidebar omite-se sozinha em /app/admin) e o
           conteúdo na coluna flexível. */}
       <div className="mx-auto max-w-7xl px-4 py-6">
-        <div className="lg:flex lg:items-start lg:gap-6">
-          <AppSidebar />
+        <div
+          className={`lg:flex lg:items-start ${sidebarCollapsed ? 'lg:gap-0' : 'lg:gap-6'}`}
+        >
+          <AppSidebar collapsed={sidebarCollapsed} />
           <main className="min-w-0 flex-1">{children}</main>
         </div>
       </div>
