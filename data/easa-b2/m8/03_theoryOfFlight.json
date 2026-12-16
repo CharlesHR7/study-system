@@ -689,15 +689,15 @@
     "options": [
       {
         "id": "A",
-        "text": "the aircraft will stall before the structural limit load factor can be exceeded"
+        "text": "with a single full control deflection, it will stall before the limit load factor is exceeded"
       },
       {
         "id": "B",
-        "text": "the controls are far too heavy for the pilot to move with one hand"
+        "text": "the control forces become far too heavy for the pilot to apply full deflection with one hand"
       },
       {
         "id": "C",
-        "text": "the aircraft cannot be stalled at any control input"
+        "text": "the aircraft cannot be stalled at any control input or angle of attack"
       }
     ],
     "correctOptionId": "A",
@@ -711,7 +711,7 @@
       }
     ],
     "explanation": {
-      "correct": "VA is where the stall boundary meets the limit load factor. Below VA, full control deflection stalls the wing before the structure can be overloaded; above VA, structural damage can occur before the stall.",
+      "correct": "VA is where the stall boundary meets the limit load factor. Below VA, a single full control deflection stalls the wing before the structure can be overloaded; above VA, structural damage can occur before the stall. The protection assumes one full deflection in one axis — combined or repeated inputs can still overstress the aircraft.",
       "whyOthersAreWrong": {
         "B": "Control forces are not the basis of VA; it is defined by the intersection of the stall boundary and the structural limit.",
         "C": "The aircraft can certainly be stalled below VA — that is exactly the protection: the stall occurs before damaging load factors are reached."
