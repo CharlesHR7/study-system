@@ -16,7 +16,10 @@
    correspondência e LogoutButton do layout INTOCADOS; a sidebar
    omite-se em /app/admin;
    (6) família i18n sb* presente nos 4 dicionários (a paridade total
-   é da guarda test-i18n-parity).
+   é da guarda test-i18n-parity);
+   (7) barra recolhível (16/dez/2026): botão no cabeçalho sempre
+   visível, persistência no aparelho, barra fechada inert — a
+   paridade de (3) continua a medir-se sobre a barra aberta.
    Run from the repo root:  node scripts/test-site-reorg-phase2.mjs
 */
 import fs from 'node:fs';
@@ -223,8 +226,11 @@ check(
     !layout.includes('Trophy'),
 );
 check(
-  'layout: contentor mantém max-w-7xl (AD-02) e monta a AppSidebar',
-  layout.includes('max-w-7xl') && layout.includes('<AppSidebar />'),
+  // Contrato actualizado (16/dez/2026, barra recolhível — pedido do
+  // dono): o layout monta a AppSidebar COM a prop do estado de
+  // recolha; a montagem e o max-w-7xl (AD-02) mantêm-se.
+  'layout: contentor mantém max-w-7xl (AD-02) e monta a AppSidebar (com a prop collapsed)',
+  layout.includes('max-w-7xl') && layout.includes('<AppSidebar collapsed={sidebarCollapsed} />'),
 );
 check(
   'sidebar: omitida em /app/admin',
@@ -236,10 +242,56 @@ check(
 );
 
 /* (6) família sb* nos 4 dicionários */
-for (const key of ['sbHome', 'sbMyHangar', 'sbMedals', 'sbSheets', 'sbForum', 'sbSignOut', 'sbSigningOut', 'sbMenu']) {
+for (const key of ['sbHome', 'sbMyHangar', 'sbMedals', 'sbSheets', 'sbForum', 'sbSignOut', 'sbSigningOut', 'sbMenu', 'sbCollapse', 'sbExpand']) {
   const count = (i18n.match(new RegExp(`    ${key}:`, 'g')) ?? []).length;
   check(`i18n: ${key} presente ×4`, count === 4, `encontrado ×${count}`);
 }
+
+/* (7) barra lateral recolhível (pedido do dono, 16/dez/2026 — abrir e
+   fechar para o lado, como na aba da conversa, para estudar sem
+   distrações). Contrato: o botão vive no CABEÇALHO (sempre visível,
+   nunca escondido atrás do estado que controla), só em desktop e
+   fora de /app/admin; o estado persiste no aparelho (localStorage);
+   a barra fechada anima para largura 0 e fica inert; aberta, a
+   paridade da secção (3) mede-se sobre o mesmo SidebarNav de sempre;
+   o móvel (botão Menu + painel) não muda. */
+check(
+  'recolhível: botão SidebarToggle no cabeçalho, com os dois rótulos i18n e aria-expanded',
+  layout.includes('function SidebarToggle') &&
+    layout.includes("t('sbCollapse')") &&
+    layout.includes("t('sbExpand')") &&
+    layout.includes('aria-expanded') &&
+    layout.includes('PanelLeftClose') &&
+    layout.includes('PanelLeftOpen'),
+);
+check(
+  'recolhível: botão só em desktop (lg:inline-flex) e só onde a barra existe (fora de /app/admin)',
+  layout.includes('lg:inline-flex') &&
+    layout.includes('!isAdminArea &&') &&
+    layout.includes("startsWith('/app/admin')"),
+);
+check(
+  'recolhível: estado persiste no aparelho (localStorage h101.sidebar.collapsed), aberta por omissão',
+  layout.includes("SIDEBAR_STORAGE_KEY = 'h101.sidebar.collapsed'") &&
+    layout.includes('localStorage.getItem(SIDEBAR_STORAGE_KEY)') &&
+    layout.includes('localStorage.setItem(SIDEBAR_STORAGE_KEY') &&
+    layout.includes('useState(false)'),
+);
+check(
+  'recolhível: o contentor devolve o espaço à coluna de conteúdo (gap 0 quando fechada)',
+  layout.includes("sidebarCollapsed ? 'lg:gap-0' : 'lg:gap-6'"),
+);
+check(
+  'recolhível: a barra aceita a prop e anima (w-0 + deslize) ficando inert; aberta mantém os 264px',
+  sidebar.includes('{ collapsed = false }') &&
+    sidebar.includes("collapsed ? 'w-0 opacity-0' : 'w-[264px] opacity-100'") &&
+    sidebar.includes('inert={collapsed}') &&
+    sidebar.includes('transition-all duration-300'),
+);
+check(
+  'recolhível: móvel intacto (botão Menu + painel recolhível próprios, sem a prop)',
+  sidebar.includes('lg:hidden') && sidebar.includes('setMobileOpen') && sidebar.includes('aria-expanded={mobileOpen}'),
+);
 
 console.log(failures === 0 ? '\nPHASE2 GUARD: ALL PASS' : `\nPHASE2 GUARD: ${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);
