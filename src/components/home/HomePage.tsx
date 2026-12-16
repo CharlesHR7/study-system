@@ -153,18 +153,17 @@ const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
 };
 
 /**
- * Faixa de família da landing (design 3.4): a mesma verdade do
- * cartão-família do Overview do /pricing, em densidade menor —
- * medalhão, linha da agência, contagens reais do registro, "a
- * partir de" computado e UM link pro painel da família no
- * /pricing. Família 'coming' NÃO ganha faixa de venda.
+ * Cartão de família da landing — Etapa 1 do redesign (16/dez/2026,
+ * mock montra.html, padrão ATB aprovado): medalhão + nome + UMA linha
+ * (o regulador) + o preço inicial fundador REAL do registro ("passes
+ * from", computado) + UMA acção (View plans → painel da família no
+ * /pricing). Contagens de questões/licenças e números de detalhe
+ * SAÍRAM do cartão — vivem na página de detalhe/pricing, que carrega
+ * as inclusões e a condição de fundador com a data de fim
+ * (foundingEndsNote, 31/mai/2027). Família 'coming' NÃO ganha cartão.
  */
 function FamilyStrip({ family }: { family: Family }) {
   const { t, lang } = useLang();
-  const fmtNum = (n: number) =>
-    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA').format(n);
-  const licences = licenceProducts(family);
-  const counts = `${licences.length} ${t(family.id === 'faa' ? 'pvExams' : 'pvLicences')} · ${fmtNum(familyUniqueQuestions(family))} ${t('pvQuestions')}`;
   const regKey = REG_KEY[family.id];
   return (
     <div className="flex flex-col gap-4 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
@@ -183,15 +182,14 @@ function FamilyStrip({ family }: { family: Family }) {
           {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
         </div>
       </div>
-      <div className="text-sm font-medium text-[#334155] sm:ml-auto sm:text-right">
-        {counts}
-        <span className="mt-0.5 block font-mono text-base font-bold text-[#0d213f]">
+      <div className="sm:ml-auto sm:text-right">
+        <span className="block font-mono text-base font-bold text-[#0d213f]">
           {fill(t('pvPassesFrom'), { price: familyFromPrice(family, lang) })}
         </span>
       </div>
       <Button asChild className="shrink-0 rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
         <Link href={`${ROUTES.pricing}#${family.id}`} className="flex items-center gap-2">
-          {fill(t('pvSeePlans'), { family: family.name })} <ArrowRight className="h-4 w-4" />
+          {t('pvViewPlans')} <ArrowRight className="h-4 w-4" />
         </Link>
       </Button>
     </div>

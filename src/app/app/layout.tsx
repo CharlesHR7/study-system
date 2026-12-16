@@ -3,10 +3,18 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { User, Mail, ChevronDown, LayoutGrid, Trophy } from 'lucide-react';
+import {
+  User,
+  Mail,
+  ChevronDown,
+  Settings,
+  CreditCard,
+  Award,
+  LogOut,
+  Check,
+} from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { FAMILIES } from '@/lib/families';
 
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -17,9 +25,8 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import LogoutButton from '@/components/auth/LogoutButton';
 import AppSidebar from '@/components/layout/AppSidebar';
-import { LanguageSwitcher, useLang } from '@/lib/i18n';
+import { LANGS, useLang, type Lang } from '@/lib/i18n';
 
 // Envelope da caixa de correspondência (Charles, 2/dez/2026): a
 // caixa tem identidade de CORRESPONDÊNCIA — ícone de envelope, SEMPRE
@@ -66,45 +73,28 @@ function NotificationMailbox() {
   );
 }
 
-// Menu dos MUNDOS do Hangar 101 (Charles, 2026-11-29): o Hub One saiu
-// da barra como botão solto e "Meus Planos" foi pra dentro de Minha
-// Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
-// (a ante-sala /app continua sendo a casa/porteiro). AD-11 (Missão 4):
-// a ordem do menu é a ordem canónica do Lobby — licenças primeiro,
-// Hub depois; uma só ordem nas duas navegações oficiais.
-//
-// Etapa 0 do redesign (16/dez/2026): o menu deriva do REGISTO de
-// famílias (lib/families), como a sidebar e o Lobby — família `live`
-// é link, família `coming` é o selo "em breve" sem clique. Antes o
-// EASA estava hardcoded em `soon` e continuou "em breve" neste menu
-// depois de a família entrar no ar (12/dez/2026), contradizendo o
-// registo, a sidebar e a porta do Lobby (defeito de confiança D1 do
-// inventário de navegação da Etapa 0). Lançar uma família volta a
-// ser virar o `status` no registo — o menu acompanha sozinho.
-function WorldsMenu({
-  area,
-}: {
-  area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' | 'easa';
-}) {
-  const { t } = useLang();
-  const areaByFamily: Record<string, string> = {
-    ame: 'ame',
-    faa: 'faa',
-    anac: 'anac',
-    easa: 'easa',
-    fam: 'fam',
-  };
-  const live: { name: string; href: string; active: boolean }[] = [
-    ...FAMILIES.filter((f) => f.status === 'live').map((f) => ({
-      name: f.name,
-      // A porta do AME no menu é o hub das licenças (ROUTES.appHub),
-      // como sempre foi; as outras famílias usam a homeRoute do registo.
-      href: f.id === 'ame' ? ROUTES.appHub : f.homeRoute!,
-      active: area === areaByFamily[f.id],
-    })),
-    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
-  ];
-  const soon = FAMILIES.filter((f) => f.status === 'coming').map((f) => f.name);
+// Etapa 1 do redesign (16/dez/2026, aprovação do dono — "Manda ver" /
+// "Aprovado"; mock conta.html + mapa "uma função, uma casa principal"):
+// o cabeçalho enxuto carrega SÓ funções globais — marca contextual da
+// área, caixa de correspondência (única casa, com o selo fora de
+// qualquer menu), botão compacto de idioma e o avatar. Saíram: o menu
+// Worlds (a navegação global canónica é a sidebar), o troféu do
+// ranking (vive em Community & Resources), a fileira de 4 botões de
+// idioma, o botão "My Account" e o Logout do cabeçalho — o Sign Out
+// vive SÓ no painel do avatar.
+
+// Nomes das línguas na própria língua (padrão de selector de idioma —
+// não são texto de interface traduzível).
+const LANG_FULL: Record<Lang, string> = {
+  en: 'English',
+  pt: 'Português',
+  es: 'Español',
+  fr: 'Français',
+};
+
+function CompactLanguageMenu() {
+  const { t, lang, setLang } = useLang();
+  const current = LANGS.find((l) => l.code === lang) ?? LANGS[0];
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
@@ -112,40 +102,150 @@ function WorldsMenu({
           variant="ghost"
           size="sm"
           className="h-10 text-white/80 hover:text-white hover:bg-white/10"
-          aria-label={t('navWorlds')}
+          aria-label={t('hdrLanguage')}
         >
-          <LayoutGrid className="h-4 w-4 sm:mr-1" />
-          <span className="hidden sm:inline">{t('navWorlds')}</span>
-          <ChevronDown className="h-3.5 w-3.5 sm:ml-0.5 opacity-70" />
+          <span className="text-xs font-bold">{current.label}</span>
+          <ChevronDown className="h-3.5 w-3.5 ml-0.5 opacity-70" />
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="min-w-52">
-        {live.map((w) => (
+      <DropdownMenuContent align="end" className="min-w-44">
+        {LANGS.map(({ code }) => (
           <DropdownMenuItem
-            key={w.name}
-            asChild
-            className={w.active ? 'font-semibold text-[#0b1e3a]' : undefined}
+            key={code}
+            onSelect={() => setLang(code)}
+            className={code === lang ? 'font-semibold text-[#0b1e3a]' : undefined}
           >
-            <Link href={w.href}>
-              {w.name}
-              {w.active && (
-                <span className="ml-auto h-1.5 w-1.5 rounded-full bg-[#f59e0b]" />
-              )}
-            </Link>
+            {LANG_FULL[code]}
+            {code === lang && <Check className="ml-auto h-4 w-4" />}
           </DropdownMenuItem>
         ))}
-        {soon.length > 0 && <DropdownMenuSeparator />}
-        {soon.map((name) => (
-          <DropdownMenuItem key={name} disabled>
-            {name}
-            {/* AD-04 (Missão 4): o selo "em breve" do menu usa o
-                MESMO tratamento do padrão único (tracejado, como o
-                ramo `coming` de DoorCard) — sem redesenhar o menu. */}
-            <span className="ml-auto rounded-full border border-dashed border-[#cbd5e1] px-2 py-0.5 text-xs font-semibold uppercase tracking-wider text-[#64748b]">
-              {t('fmComingSoon')}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+
+function initialsOf(name: string | null, email: string): string {
+  const source = (name && name.trim()) || email.split('@')[0] || '';
+  const parts = source.replace(/[._-]+/g, ' ').split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return '?';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+// Painel do avatar (molde Google, mock conta.html): bloco de
+// identidade + atalhos para as secções da conta + o ÚNICO Sign Out
+// da moldura do app. A identidade vem de /api/me/profile (a rota
+// leve que devolve username/email da sessão); sem rede, o painel
+// degrada para o email desconhecido sem esconder os atalhos.
+function AvatarMenu() {
+  const { t } = useLang();
+  const router = useRouter();
+  const pathname = usePathname();
+  const [identity, setIdentity] = React.useState<{
+    name: string | null;
+    email: string;
+  } | null>(null);
+  const [signingOut, setSigningOut] = React.useState(false);
+
+  React.useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch('/api/me/profile', { cache: 'no-store' });
+        if (!alive || !res.ok) return;
+        const j = await res.json().catch(() => null);
+        if (!alive || !j?.ok || !j.user) return;
+        setIdentity({
+          name: j.user.username ?? null,
+          email: String(j.user.email ?? ''),
+        });
+      } catch {
+        // sem rede — o avatar fica com as iniciais de recurso
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [pathname]);
+
+  // Sign out com a lógica EXACTA do antigo LogoutButton do cabeçalho
+  // (POST /api/auth/logout → landing + refresh) — agora só aqui.
+  async function onSignOut() {
+    if (signingOut) return;
+    setSigningOut(true);
+    await fetch('/api/auth/logout', {
+      method: 'POST',
+      credentials: 'include',
+    }).catch(() => {});
+    setSigningOut(false);
+    router.push(ROUTES.landing);
+    router.refresh();
+  }
+
+  const initials = identity ? initialsOf(identity.name, identity.email) : '…';
+  const displayName = identity?.name || identity?.email || '';
+
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button
+          variant="ghost"
+          size="sm"
+          className="h-10 w-10 rounded-full p-0 hover:bg-white/10"
+          aria-label={t('myAccount')}
+          title={displayName || undefined}
+        >
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f59e0b] text-[13px] font-bold text-[#0b1e3a]">
+            {initials}
+          </span>
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="min-w-64">
+        <div className="flex items-center gap-3 px-2 py-2">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f59e0b] text-sm font-bold text-[#0b1e3a]">
+            {initials}
+          </span>
+          <span className="min-w-0">
+            <span className="block truncate text-sm font-semibold text-[#0d213f]">
+              {identity?.name || '—'}
             </span>
-          </DropdownMenuItem>
-        ))}
+            <span className="block truncate text-xs text-[#64748b]">
+              {identity?.email || ''}
+            </span>
+          </span>
+        </div>
+        <DropdownMenuSeparator />
+        <DropdownMenuItem asChild>
+          <Link href={ROUTES.account}>
+            <User className="mr-2 h-4 w-4" /> {t('hdrProfile')}
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link href={ROUTES.account}>
+            <Settings className="mr-2 h-4 w-4" /> {t('hdrSettings')}
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link href="/app/account#billing">
+            <CreditCard className="mr-2 h-4 w-4" /> {t('hdrBilling')}
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link href="/app/account#achievements">
+            <Award className="mr-2 h-4 w-4" /> {t('hdrAchievements')}
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuSeparator />
+        <DropdownMenuItem
+          onSelect={(e) => {
+            e.preventDefault();
+            onSignOut();
+          }}
+          disabled={signingOut}
+        >
+          <LogOut className="mr-2 h-4 w-4" />
+          {signingOut ? t('sbSigningOut') : t('sbSignOut')}
+        </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
   );
@@ -281,40 +381,17 @@ export default function AppLayout({
             </div>
           </Link>
 
-          {/* Right: Actions */}
+          {/* Right: Actions — Etapa 1 do redesign: SÓ funções globais
+              (caixa de correspondência, idioma compacto, avatar). O
+              ranking vive em Community & Resources; a navegação entre
+              áreas vive na sidebar; identidade/conta/Sign Out vivem no
+              painel do avatar. */}
           <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
             <NotificationMailbox />
 
-            {/* Ranking por licença (Charles, 30/nov/2026): UM ícone de
-                troféu, UM destino — a placa Top 10 de mérito. */}
-            <Button
-              variant="ghost"
-              size="sm"
-              asChild
-              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
-            >
-              <Link href={ROUTES.ranking} aria-label={t('rkTitle')}>
-                <Trophy className="h-4 w-4" />
-              </Link>
-            </Button>
+            <CompactLanguageMenu />
 
-            <WorldsMenu area={area} />
-
-            <Button
-              variant="ghost"
-              size="sm"
-              asChild
-              className="h-10 text-white/80 hover:text-white hover:bg-white/10"
-            >
-              <Link href={ROUTES.account}>
-                <User className="h-4 w-4 mr-1" />
-                {t('myAccount')}
-              </Link>
-            </Button>
-
-            <LanguageSwitcher />
-
-            <LogoutButton />
+            <AvatarMenu />
           </div>
         </div>
       </header>
