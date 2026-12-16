@@ -135,6 +135,9 @@ export const ROUTES = {
   becomeAme: '/become-ame',
   becomeAp: '/become-ap',
   becomeMma: '/become-mma',
+  // Quiz público de amostra AME (sem registo) — item 1 do plano de
+  // ataque aprovado pelo dono em 16/dez/2026 ("Arranca nessa ordem").
+  sampleQuiz: '/sample-quiz',
 
   terms: '/terms',
   privacy: '/privacy',

@@ -332,6 +332,18 @@ export default function HomePage() {
                 >
                   <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
                 </Button>
+
+                {/* Amostra pública sem registo (16/dez/2026): a porta
+                    de entrada gratuita — 10 questões reais AME com
+                    feedback imediato, antes de qualquer conta. */}
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="rounded-full border-2 border-[#f59e0b]/70 bg-[#f59e0b]/10 font-semibold text-[#fde68a] shadow-none hover:border-[#f59e0b] hover:bg-[#f59e0b]/20 hover:text-[#fef3c7]"
+                >
+                  <Link href={ROUTES.sampleQuiz}>{t('sqHeroCta')}</Link>
+                </Button>
               </div>
 
               {/* Linha-âncora de preço — computada do registro
