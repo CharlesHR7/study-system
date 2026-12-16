@@ -76,8 +76,13 @@ check(
 );
 
 /* (2b) conteúdos de My Hangar */
+/* CONTRATO NOVO — Etapa 1 do redesign (16/dez/2026, "uma função, uma
+   casa principal"): a caixa de correspondência e o Sign out SAÍRAM da
+   zona My Hangar da sidebar — a caixa vive SÓ no envelope do
+   cabeçalho e o Sign out SÓ no painel do avatar. Os restantes itens
+   da zona ficam até à Etapa 2. As verificações originais (caixa +
+   sign out na sidebar) foram substituídas por estas. */
 const myHangarBits = [
-  'ROUTES.notifications',
   'ROUTES.ranking',
   "'sbMedals'",
   'ROUTES.plans',
@@ -85,17 +90,22 @@ const myHangarBits = [
   'ROUTES.account',
   'ROUTES.instructions',
   'ROUTES.help',
-  "'sbSignOut'",
-  '/api/auth/logout',
 ];
 check(
-  'My Hangar: caixa, ranking, medalhas/progresso, planos, logbook, conta, instruções, ajuda e sign out',
+  'My Hangar: ranking, medalhas/progresso, planos, logbook, conta, instruções e ajuda continuam',
   myHangarBits.every((b) => sidebar.includes(b)),
   myHangarBits.filter((b) => !sidebar.includes(b)).join(', '),
 );
 check(
-  'My Hangar: selo de não lidos com o mesmo fetch /api/notifications do cabeçalho',
-  sidebar.includes("fetch('/api/notifications'"),
+  'My Hangar (Etapa 1): SEM caixa de correspondência e SEM sign out na sidebar',
+  !sidebar.includes('ROUTES.notifications') &&
+    !sidebar.includes('sbSignOut') &&
+    !sidebar.includes('/api/auth/logout') &&
+    !sidebar.includes("fetch('/api/notifications'"),
+);
+check(
+  'cabeçalho (Etapa 1): a caixa vive no envelope do header (fetch /api/notifications)',
+  layout.includes("fetch('/api/notifications'"),
 );
 
 /* (3) paridade de destinos — resolver ROUTES.* e literais nas fontes */
@@ -172,10 +182,14 @@ check(
   layout.includes("fetch('/api/auth/me'"),
 );
 check(
-  'layout: cabeçalho mantém caixa de correspondência, WorldsMenu e LogoutButton',
+  'layout: cabeçalho enxuto da Etapa 1 (caixa + idioma compacto + avatar; SEM Worlds, SEM LogoutButton, SEM troféu)',
   layout.includes('NotificationMailbox') &&
-    layout.includes('WorldsMenu') &&
-    layout.includes('<LogoutButton />'),
+    layout.includes('CompactLanguageMenu') &&
+    layout.includes('AvatarMenu') &&
+    !layout.includes('WorldsMenu') &&
+    !layout.includes('<LogoutButton />') &&
+    !layout.includes('LanguageSwitcher') &&
+    !layout.includes('Trophy'),
 );
 check(
   'layout: contentor mantém max-w-7xl (AD-02) e monta a AppSidebar',

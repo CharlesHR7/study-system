@@ -246,8 +246,11 @@ function PlanRowItem({ row }: { row: PlanRow }) {
 
 /**
  * Grupo de família (ou das ferramentas da casa): cartão branco com o
- * medalhão e o resumo "X de Y ativos" no cabeçalho. A régua do design
- * 7.4: mais de 6 linhas → nasce colapsado no resumo, com expandir.
+ * medalhão e o resumo "X de Y ativos" no cabeçalho. Etapa 1 do
+ * redesign (16/dez/2026, mock conta.html): TODOS os grupos nascem
+ * colapsados no resumo — o detalhe completo por passe vive dentro da
+ * expansão ("resumos primeiro; o detalhe está a uma expansão"). Antes
+ * só grupos com mais de 6 linhas colapsavam (régua do design 7.4).
  */
 function FamilyGroup({
   emblem,
@@ -267,7 +270,7 @@ function FamilyGroup({
   footer?: React.ReactNode;
 }) {
   const { t } = useLang();
-  const collapsible = rows.length > 6;
+  const collapsible = true;
   const [open, setOpen] = useState(false);
   const showRows = !collapsible || open;
 
@@ -388,7 +391,18 @@ const BUNDLE_NAME_KEY: Record<string, DictKey> = {
  * liberado no cliente. Navegação pras licenças mora nos cartões do
  * Study Hub (um controle por destino).
  */
-export default function PlansSection() {
+export default function PlansSection({
+  hideRefreshButton = false,
+  refreshSignal = 0,
+}: {
+  /** Etapa 1 do redesign: montada dentro de My Account, a secção NÃO
+   *  mostra o seu próprio Refresh — o Refresh único da página (que
+   *  actualiza conta + snapshot de planos) é o único controlo. */
+  hideRefreshButton?: boolean;
+  /** Incrementado pelo Refresh da página: cada incremento dispara um
+   *  refresh forçado do snapshot de planos. */
+  refreshSignal?: number;
+} = {}) {
   const { t, lang } = useLang();
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
@@ -409,6 +423,14 @@ export default function PlansSection() {
     refresh(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Refresh único da página da conta (Etapa 1): o sinal do pai
+  // actualiza ESTE snapshot também — a lógica de refresh fica, o
+  // controlo duplicado é que desaparece.
+  useEffect(() => {
+    if (refreshSignal > 0) refresh(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [refreshSignal]);
 
   const fmtDate = (iso: string | null | undefined) => {
     if (!iso) return null;
@@ -801,14 +823,16 @@ export default function PlansSection() {
           </p>
         </div>
 
-        <Button
-          variant="outline"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
-          onClick={() => refresh(true)}
-          disabled={!ready || refreshing}
-        >
-          {refreshing ? t('plRefreshing') : t('apRefresh')}
-        </Button>
+        {!hideRefreshButton && (
+          <Button
+            variant="outline"
+            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
+            onClick={() => refresh(true)}
+            disabled={!ready || refreshing}
+          >
+            {refreshing ? t('plRefreshing') : t('apRefresh')}
+          </Button>
+        )}
       </div>
 
       {/* While entitlements load, show a neutral skeleton — never render

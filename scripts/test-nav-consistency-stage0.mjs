@@ -1,6 +1,7 @@
 /* Etapa 0 do redesign (16/dez/2026, aprovação do dono — "Manda ver" /
    "Aprovado"): consistência da navegação. Guarda no código:
-   (1) o menu Worlds do cabeçalho DERIVA do registo de famílias
+   (1) [Etapa 0] o menu Worlds derivava do registo; [Etapa 1, contrato
+   novo] o menu Worlds foi REMOVIDO do cabeçalho — ver bloco (1) abaixo;
    (lib/families) — família `live` é link, família `coming` é o selo
    "em breve"; NENHUMA lista `soon` escrita à mão pode voltar (o
    defeito D1: "EASA One" ficou "coming soon" no menu depois de a
@@ -35,23 +36,25 @@ const sidebar = read('src/components/layout/AppSidebar.tsx');
 const chooser = read('src/components/chooser/ChooserDoors.tsx');
 const families = read('src/lib/families.ts');
 
-/* (1) WorldsMenu deriva do registo — sem lista `soon` hardcoded */
+/* (1) CONTRATO NOVO — Etapa 1 do redesign (16/dez/2026): o menu
+   Worlds foi REMOVIDO do cabeçalho (a navegação global canónica é a
+   sidebar, que deriva do registo). O defeito D1 ("EASA One — coming
+   soon" num menu) fica impossível por construção: já não há menu de
+   mundos no cabeçalho, nem lista `soon` escrita à mão em lado nenhum
+   do layout. As verificações originais da Etapa 0 (menu a derivar do
+   registo) foram substituídas por estas — o contrato mudou por
+   decisão aprovada do dono, não foi apagado. */
 check(
-  'layout: WorldsMenu importa FAMILIES do registo',
-  layout.includes("import { FAMILIES } from '@/lib/families'"),
-);
-check(
-  'layout: WorldsMenu deriva live/coming de FAMILIES por status',
-  layout.includes("FAMILIES.filter((f) => f.status === 'live')") &&
-    layout.includes("FAMILIES.filter((f) => f.status === 'coming')"),
+  'layout: menu Worlds removido do cabeçalho (Etapa 1)',
+  !layout.includes('WorldsMenu') && !layout.includes('navWorlds'),
 );
 check(
   'layout: nenhuma lista de mundos "em breve" escrita à mão',
   !/const soon = \[/.test(layout),
 );
 check(
-  'layout: o selo "em breve" do menu usa a chave fmComingSoon (padrão único)',
-  layout.includes("t('fmComingSoon')"),
+  'layout: cabeçalho não importa o registo de famílias para um menu',
+  !layout.includes("from '@/lib/families'"),
 );
 
 /* (2) área EASA no cabeçalho */
@@ -64,8 +67,8 @@ check(
   layout.includes("wordmark: 'EASA ONE'") && layout.includes('href: ROUTES.easa'),
 );
 check(
-  "layout: tipo da área do WorldsMenu inclui 'easa'",
-  layout.includes("'easa'"),
+  "layout: a detecção de área atribui 'easa' às páginas /app/easa*",
+  layout.includes("? 'easa'"),
 );
 
 /* (3) registo: famílias live com homeRoute real */

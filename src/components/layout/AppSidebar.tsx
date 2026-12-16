@@ -2,8 +2,8 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { usePathname, useRouter } from 'next/navigation';
-import { ChevronDown, Home, LogOut, Mail, Menu } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { ChevronDown, Home, Menu } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
@@ -33,10 +33,6 @@ import { FAM_COURSES } from '@/lib/fam/courses';
 interface SideItem {
   label: string;
   href: string;
-  /** Selo numérico (não lidos da caixa de correspondência). */
-  badge?: number;
-  /** Ícone opcional à esquerda (só casa e caixa, como no mock). */
-  icon?: 'mail';
 }
 
 interface SideGroup {
@@ -104,13 +100,7 @@ function ItemLink({
           : 'text-[#475569] hover:bg-[#f7f8fa] hover:text-[#0d213f]'
       }`}
     >
-      {item.icon === 'mail' && <Mail className="h-4 w-4 shrink-0" />}
       <span className="min-w-0 truncate">{item.label}</span>
-      {item.badge != null && item.badge > 0 && (
-        <span className="ml-auto flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#f59e0b] px-1.5 text-[10.5px] font-bold text-white">
-          {item.badge}
-        </span>
-      )}
     </Link>
   );
 }
@@ -118,45 +108,14 @@ function ItemLink({
 function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   const { t } = useLang();
   const pathname = usePathname() ?? '';
-  const router = useRouter();
-  const [unread, setUnread] = React.useState(0);
-  const [signingOut, setSigningOut] = React.useState(false);
 
-  // Selo de não lidos da caixa de correspondência — MESMO fetch do
-  // cabeçalho do app (NotificationMailbox em src/app/app/layout.tsx):
-  // envelope sempre visível, selo âmbar, atualiza a cada navegação.
-  React.useEffect(() => {
-    let alive = true;
-    (async () => {
-      try {
-        const res = await fetch('/api/notifications', { cache: 'no-store' });
-        if (!alive || !res.ok) return;
-        const j = await res.json().catch(() => ({}));
-        if (!alive || !j.ok) return;
-        setUnread(j.unread ?? 0);
-      } catch {
-        // sem rede — o item fica, só o selo não atualiza
-      }
-    })();
-    return () => {
-      alive = false;
-    };
-  }, [pathname]);
-
-  // Sign out com a lógica EXACTA do LogoutButton do cabeçalho
-  // (POST /api/auth/logout → landing + refresh) — mesmo comportamento,
-  // segunda porta.
-  async function onSignOut() {
-    if (signingOut) return;
-    setSigningOut(true);
-    await fetch('/api/auth/logout', {
-      method: 'POST',
-      credentials: 'include',
-    }).catch(() => {});
-    setSigningOut(false);
-    router.push(ROUTES.landing);
-    router.refresh();
-  }
+  // Etapa 1 do redesign (16/dez/2026): a caixa de correspondência e o
+  // Sign out SAÍRAM da zona My Hangar — a caixa vive SÓ no envelope do
+  // cabeçalho e o Sign out SÓ no painel do avatar ("uma função, uma
+  // casa principal"). O fetch de não lidos e a lógica de logout que
+  // aqui viviam foram removidos com os itens; nada mais muda nesta
+  // etapa (a zona pessoal é substituída pela rota My Hangar na
+  // Etapa 2).
 
   const licenceFamilies = FAMILIES.filter((f) => f.id !== 'fam');
   const famCourses = FAM_COURSES.filter((c) => c.category === 'fam');
@@ -223,7 +182,6 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   ];
 
   const myHangar: SideItem[] = [
-    { label: t('ntTitle'), href: ROUTES.notifications, badge: unread, icon: 'mail' },
     { label: t('rkTitle'), href: ROUTES.ranking },
     { label: t('sbMedals'), href: ROUTES.account },
     { label: t('myPlans'), href: ROUTES.plans },
@@ -281,15 +239,6 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
           {myHangar.map((item) => (
             <ItemLink key={`hangar:${item.href}:${item.label}`} item={item} pathname={pathname} />
           ))}
-          <button
-            type="button"
-            onClick={onSignOut}
-            disabled={signingOut}
-            className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm font-semibold text-[#475569] transition hover:bg-[#f7f8fa] hover:text-[#0d213f] disabled:opacity-60"
-          >
-            <LogOut className="h-4 w-4 shrink-0" />
-            {signingOut ? t('sbSigningOut') : t('sbSignOut')}
-          </button>
         </div>
       </div>
     </nav>

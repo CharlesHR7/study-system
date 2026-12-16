@@ -168,6 +168,10 @@ export default function MyAccountPage() {
   const [studyRows, setStudyRows] = useState<StudyRow[]>([]);
   const [deviceEntries, setDeviceEntries] = useState(0);
   const [famWings, setFamWings] = useState<HubPinDescriptor[]>([]);
+  // Etapa 1 do redesign: o Refresh ÚNICO da página actualiza a conta
+  // (/api/me/account) E o snapshot de planos (/api/me/student, via
+  // PlansSection) — cada clique incrementa o sinal da secção de planos.
+  const [plansRefreshSignal, setPlansRefreshSignal] = useState(0);
 
   const fmtDate = useMemo(
     () =>
@@ -184,6 +188,7 @@ export default function MyAccountPage() {
   );
 
   async function refresh() {
+    setPlansRefreshSignal((n) => n + 1);
     setReady(false);
     setLoadError(false);
     try {
@@ -321,7 +326,7 @@ export default function MyAccountPage() {
 
       <div>
         <h1 className="text-2xl font-semibold text-[#0d213f]">{t('myAccount')}</h1>
-        <p className="text-sm text-[#64748b]">{t('myPlans')} · {t('acnAccountSection')} · {t('acnAccessTitle')} · {t('acnBillingTitle')} · {t('acnHubTitle')}</p>
+        <p className="text-sm text-[#64748b]">{t('acnProfileSettings')} · {t('acnPurchasesAccess')} · {t('acnBillingTitle')} · {t('acnAchievementsTitle')}</p>
       </div>
 
       {!ready ? (
@@ -343,14 +348,17 @@ export default function MyAccountPage() {
         </Card>
       ) : (
         <>
-          {/* ── MY PLANS (TOPO) ───────────────────────────────────
-              "Meus Planos" mora aqui dentro desde 29/nov/2026 (antes
-              ficava no fim do Study Hub) e abre a página — ordem do
-              Charles: os cards das licenças primeiro. Estado dos
-              passes + compra, no componente PlansSection (id="plans"). */}
-          <PlansSection />
+          {/* ══ Etapa 1 do redesign (16/dez/2026, mock conta.html): a
+              página reorganiza-se em QUATRO secções primárias —
+              (a) Profile & Settings · (b) My Purchases & Access ·
+              (c) Billing · (d) Achievements — seguidas dos blocos
+              Hub One, Logbook e Admin, inalterados no conteúdo.
+              NENHUMA capacidade foi removida: só a ordem, os resumos
+              e as expansões mudaram. ══ */}
 
-          {/* ── ACCOUNT ─────────────────────────────────────────── */}
+          {/* ── (a) PROFILE & SETTINGS ──────────────────────────── */}
+          <section id="profile" className="space-y-4 scroll-mt-28">
+          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnProfileSettings')}</h2>
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
             <CardHeader className="pb-2">
               <CardTitle className="text-[#0d213f]">{t('acnAccountSection')}</CardTitle>
@@ -374,10 +382,27 @@ export default function MyAccountPage() {
               <div className="border-t border-[#e6ebf1] pt-4">
                 <ChangePassword />
               </div>
+
+              <div className="border-t border-[#e6ebf1] pt-4 text-sm text-[#334155]">
+                <span className="font-semibold text-[#0d213f]">{t('hdrLanguage')}</span>
+                {' · '}
+                <span className="text-[#64748b]">{t('acnLangNote')}</span>
+              </div>
             </CardContent>
           </Card>
+          </section>
 
-          {/* ── MY ACCESS & PURCHASES ───────────────────────────── */}
+          {/* ── (b) MY PURCHASES & ACCESS ─────────────────────────
+              PlansSection (id="plans") reapresentada como resumos por
+              família com o detalhe por passe dentro de expansões, SEM
+              o seu próprio Refresh (o da página chega para os dois
+              snapshots); a seguir, o cartão de acessos/compras com o
+              detalhe de direitos dentro de <details> e o grant de
+              revisor como linha discreta. */}
+          <section className="space-y-4">
+          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnPurchasesAccess')}</h2>
+          <PlansSection hideRefreshButton refreshSignal={plansRefreshSignal} />
+
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
             <CardHeader className="pb-2">
               <CardTitle className="text-[#0d213f]">{t('acnAccessTitle')}</CardTitle>
@@ -386,6 +411,12 @@ export default function MyAccountPage() {
               {paidItems.length === 0 && !standaloneLogbook && !data.reviewer.active ? (
                 <p className="text-sm text-[#64748b]">{t('acnNoPaid')}</p>
               ) : (
+                <>
+                {(paidItems.length > 0 || standaloneLogbook) && (
+                <details>
+                  <summary className="cursor-pointer text-sm font-semibold text-[#0d213f]">
+                    {t('acnAccessDetails')}
+                  </summary>
                 <ul className="divide-y divide-[#eef1f5]">
                   {paidItems.map((a) => (
                     <li key={a.licenseId} className="flex flex-wrap items-center justify-between gap-2 py-2">
@@ -421,18 +452,23 @@ export default function MyAccountPage() {
                       </span>
                     </li>
                   )}
-
-                  {data.reviewer.active && (
-                    <li className="flex flex-wrap items-center justify-between gap-2 py-2">
-                      <span className="text-sm font-medium text-[#0d213f]">{t('acnReviewerTitle')}</span>
-                      <span className="text-xs text-[#64748b]">
-                        {fmtDate(data.reviewer.expiresAt)
-                          ? `${t('acnValidUntil')} ${fmtDate(data.reviewer.expiresAt)}`
-                          : t('acnStatusActive')}
-                      </span>
-                    </li>
-                  )}
                 </ul>
+                </details>
+                )}
+
+                {/* Grant de revisor: linha discreta, fora do detalhe
+                    expansível (mock conta.html). */}
+                {data.reviewer.active && (
+                  <div className="flex flex-wrap items-center justify-between gap-2 py-1">
+                    <span className="text-sm text-[#334155]">{t('acnReviewerTitle')}</span>
+                    <span className="text-xs text-[#64748b]">
+                      {fmtDate(data.reviewer.expiresAt)
+                        ? `${t('acnValidUntil')} ${fmtDate(data.reviewer.expiresAt)}`
+                        : t('acnStatusActive')}
+                    </span>
+                  </div>
+                )}
+                </>
               )}
 
               {/* Histórico de compras (WS2): linhas gravadas pelo webhook
@@ -476,7 +512,11 @@ export default function MyAccountPage() {
             </CardContent>
           </Card>
 
-          {/* ── BILLING ─────────────────────────────────────────── */}
+          </section>
+
+          {/* ── (c) BILLING ─────────────────────────────────────── */}
+          <section id="billing" className="space-y-4 scroll-mt-28">
+          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnBillingTitle')}</h2>
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
             <CardHeader className="pb-2">
               <CardTitle className="text-[#0d213f]">{t('acnBillingTitle')}</CardTitle>
@@ -492,6 +532,42 @@ export default function MyAccountPage() {
               )}
             </CardContent>
           </Card>
+
+          </section>
+
+          {/* ── (d) ACHIEVEMENTS ────────────────────────────────
+              Resumo + os cartões completos (mérito, medalhas de
+              curso e o ProgressCard INTEIRO, com os dois indicadores
+              — vistos vs dominado — cirurgicamente separados, como
+              já vivem dentro dele). A mudança do ProgressCard para
+              os Learning Spaces é a Etapa 3 — aqui ele NÃO sai. */}
+          <section id="achievements" className="space-y-4 scroll-mt-28">
+          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnAchievementsTitle')}</h2>
+          <p className="text-sm text-[#64748b]">{t('acnAchSummary')}</p>
+          {/* ── MERIT BADGES (caixa de medalhas) ──────────────────
+              Badges de mérito por licença (ranking Top 10) + o
+              opt-out dos quadros públicos. Componente próprio: os
+              dados são de servidor (/api/merit/me). */}
+          <MeritCard />
+
+          {/* ── MEDALHAS DE CURSO (K-17) ──────────────────────────
+              Vitrine própria, distinta do mérito das licenças: por
+              curso, os quatro escalões (Latão→Ouro) com a coleção
+              acumulada do aluno. Dados de servidor
+              (/api/course-medals/me). */}
+          <CourseMedalsCard />
+
+          {/* ── MEU PROGRESSO (servidor; local = cache/fallback) ──
+              Evolução da antiga seção Study Progress (30/nov/2026):
+              o progresso vem do servidor, agrupado por agência →
+              licença → matéria, com histórico datado de sessões.
+              Enquanto as tabelas não forem aplicadas em produção, o
+              cartão mostra o progresso local deste aparelho, como
+              antes. As linhas locais (readStudyProgress) seguem como
+              fallback e como fonte da subseção "neste aparelho". */}
+          <ProgressCard localRows={studyRows} licenceTitle={licenceTitle} />
+
+          </section>
 
           {/* ── HUB ONE ─────────────────────────────────────────── */}
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
@@ -596,29 +672,6 @@ export default function MyAccountPage() {
               </div>
             </CardContent>
           </Card>
-
-          {/* ── MERIT BADGES (caixa de medalhas) ──────────────────
-              Badges de mérito por licença (ranking Top 10) + o
-              opt-out dos quadros públicos. Componente próprio: os
-              dados são de servidor (/api/merit/me). */}
-          <MeritCard />
-
-          {/* ── MEDALHAS DE CURSO (K-17) ──────────────────────────
-              Vitrine própria, distinta do mérito das licenças: por
-              curso, os quatro escalões (Latão→Ouro) com a coleção
-              acumulada do aluno. Dados de servidor
-              (/api/course-medals/me). */}
-          <CourseMedalsCard />
-
-          {/* ── MEU PROGRESSO (servidor; local = cache/fallback) ──
-              Evolução da antiga seção Study Progress (30/nov/2026):
-              o progresso vem do servidor, agrupado por agência →
-              licença → matéria, com histórico datado de sessões.
-              Enquanto as tabelas não forem aplicadas em produção, o
-              cartão mostra o progresso local deste aparelho, como
-              antes. As linhas locais (readStudyProgress) seguem como
-              fallback e como fonte da subseção "neste aparelho". */}
-          <ProgressCard localRows={studyRows} licenceTitle={licenceTitle} />
 
           {/* ── LOGBOOK ─────────────────────────────────────────── */}
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
