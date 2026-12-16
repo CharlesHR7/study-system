@@ -2110,6 +2110,14 @@ const dict = {
     shBuyTraining:
       'Continuing Training is free for registered accounts during the founding period — no purchase.',
     shBuyCareer: 'Career tools: the digital logbook and the licence path guides.',
+    sbHome: 'Home — Lobby',
+    sbMyHangar: 'My Hangar',
+    sbMedals: 'My medals & progress',
+    sbSheets: 'Compass — study sheets',
+    sbForum: 'Community Forum',
+    sbSignOut: 'Sign out',
+    sbSigningOut: 'Signing out...',
+    sbMenu: 'Menu',
 
   },
   pt: {
@@ -4209,6 +4217,14 @@ const dict = {
     shBuyTraining:
       'O Treinamento Continuado é grátis para contas registradas durante o período de fundação — sem compra.',
     shBuyCareer: 'Ferramentas de carreira: o logbook digital e os guias do caminho da licença.',
+    sbHome: 'Início — Lobby',
+    sbMyHangar: 'Meu Hangar',
+    sbMedals: 'Minhas medalhas e progresso',
+    sbSheets: 'Bússola — folhas de estudo',
+    sbForum: 'Fórum da comunidade',
+    sbSignOut: 'Sair',
+    sbSigningOut: 'Saindo...',
+    sbMenu: 'Menu',
 
   },
   es: {
@@ -6308,6 +6324,14 @@ const dict = {
     shBuyTraining:
       'La Formación Continua es gratis para cuentas registradas durante el período de fundación, sin compra.',
     shBuyCareer: 'Herramientas de carrera: el logbook digital y las guías del camino de licencia.',
+    sbHome: 'Inicio — Lobby',
+    sbMyHangar: 'Mi Hangar',
+    sbMedals: 'Mis medallas y progreso',
+    sbSheets: 'Brújula — hojas de estudio',
+    sbForum: 'Foro de la comunidad',
+    sbSignOut: 'Cerrar sesión',
+    sbSigningOut: 'Cerrando sesión...',
+    sbMenu: 'Menú',
 
   },
   fr: {
@@ -8400,6 +8424,14 @@ const dict = {
     shBuyTraining:
       'La Formation continue est gratuite pour les comptes inscrits pendant la période de fondation — aucun achat.',
     shBuyCareer: 'Outils de carrière : le logbook numérique et les guides du parcours de licence.',
+    sbHome: 'Accueil — Lobby',
+    sbMyHangar: 'Mon Hangar',
+    sbMedals: 'Mes médailles et progrès',
+    sbSheets: 'Compass — fiches d’étude',
+    sbForum: 'Forum de la communauté',
+    sbSignOut: 'Se déconnecter',
+    sbSigningOut: 'Déconnexion...',
+    sbMenu: 'Menu',
   },
 } as const;
 
