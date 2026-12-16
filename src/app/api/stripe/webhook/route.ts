@@ -33,6 +33,7 @@ import {
   DISPUTE_WON_KIND,
   notifyDispute,
 } from '@/lib/notifications';
+import { notifyOwnerOfPurchase } from '@/lib/purchaseNotify';
 
 // Alvos de concessão de um produto de checkout (lib/purchaseRules.ts,
 // partilhado com as guardas F17 do checkout): o pacote AME libera as
@@ -470,6 +471,16 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     // ramos de concessão abaixo.
     let purchaseExpiresAt: Date | null = null;
 
+    // Aviso ao dono (16/dez/2026): sinal de que ESTA entrega gravou a
+    // linha Purchase dentro da transacção — é ele, e só ele, que
+    // dispara a notificação ao dono depois da transacção (ver
+    // lib/purchaseNotify.ts). Reentregas da mesma sessão saem antes
+    // (registo de eventos + guarda por sessão) ou, se chegarem aqui
+    // com um evento novo, a guarda por sessão responde duplicado —
+    // em nenhum desses caminhos este sinal acende.
+    let purchaseRecorded = false;
+    let purchaseRecordedAt: Date | null = null;
+
     // Concessão ATÓMICA (Bloco 1, fecha os resíduos R1+R2 do CRIT-1):
     // as concessões E a linha Purchase da sessão gravam-se numa
     // ÚNICA transacção. Uma falha a meio desfaz TUDO — sem concessões
@@ -609,8 +620,46 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
             update: purchaseData,
             create: { ...purchaseData, stripeCheckoutSessionId: s.id },
           });
+          purchaseRecorded = true;
+          purchaseRecordedAt = new Date();
         }
       });
+    }
+
+    // Aviso ao dono de compra nova (despacho do proprietário,
+    // 16/dez/2026 — a venda do Rafael a 13/dez passou despercebida
+    // porque as compras não avisavam ninguém). Corre DEPOIS da
+    // transacção e só quando esta entrega gravou a Purchase:
+    // exactamente um aviso por compra, chaveado ao registo da
+    // compra/sessão. Fail-soft absoluto (lib/purchaseNotify nunca
+    // lança; a leitura do comprador é defensiva): uma falha aqui
+    // nunca desfaz a concessão nem parte a resposta 200.
+    if (purchaseRecorded && userId && licence) {
+      try {
+        const buyer = await prisma.user
+          .findUnique({
+            where: { id: userId },
+            select: { email: true, username: true },
+          })
+          .catch(() => null);
+        await notifyOwnerOfPurchase({
+          buyerUsername: buyer?.username ?? null,
+          buyerEmail:
+            buyer?.email ??
+            (typeof s?.customer_details?.email === 'string' ? s.customer_details.email : null) ??
+            (typeof s?.customer_email === 'string' ? s.customer_email : null),
+          userId,
+          productKey: licence,
+          planType,
+          amountCents,
+          currency,
+          purchasedAt: purchaseRecordedAt ?? new Date(),
+          stripeSubscriptionId: typeof s?.subscription === 'string' ? s.subscription : null,
+          stripeCheckoutSessionId: typeof s?.id === 'string' ? s.id : null,
+        });
+      } catch (e) {
+        console.error('[purchase-notify] owner notification failed:', e);
+      }
     }
 
     // F17 (decisão + emenda do dono, 3/dez/2026): um passe de 12 meses
