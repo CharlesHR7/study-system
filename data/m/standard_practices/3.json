@@ -1206,5 +1206,268 @@
     "D": "Sealant is applied to a properly cleaned, prepared surface (with primer only where the product instructions call for it), not over wet primer as a curing partner."
    }
   }
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "The Hi-Lok system sets its own torque: the collar is driven with a special driver until the hex wrenching element twists off at the breakneck groove, which happens at the designed preload. The sheared-off hex is the built-in indication of a correctly installed fastener.",
+   "whyOthersAreWrong": {
+    "A": "Hi-Lok preload is set by the break-off design of the collar, not by a torque wrench or a general torque table.",
+    "C": "Pin protrusion limits are checked, but they are not the torque indication — completion is shown by the collar shearing off.",
+    "D": "Hi-Lok collars are threaded on with a driver; they are never driven with a rivet gun like solid rivets."
+   }
+  },
+  "id": "SP-030-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "A torque wrench on the collar reads the value given in the general torque table for that diameter"
+   },
+   {
+    "id": "B",
+    "text": "The hex wrenching portion of the collar has sheared off at its designed break-off groove"
+   },
+   {
+    "id": "C",
+    "text": "The pin end protrudes exactly three full threads beyond the face of the collar"
+   },
+   {
+    "id": "D",
+    "text": "The collar has been driven down tightly against the sheet with a rivet gun and bucking bar"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Aircraft Hardware — lockbolt (Hi-Lok) fasteners",
+    "note": "The Hi-Lok collar is installed until its hex wrenching portion shears off at the break-off groove, which occurs at the designed preload.",
+    "topic": "3.0"
+   },
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 7, Section 1",
+    "note": "AC 43.13-1B Chapter 7 covers special fastener systems and their installation tooling.",
+    "topic": "3.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A Hi-Lok fastener is being installed in a structural joint. The installation is finished, with the correct preset torque applied, when:",
+  "tags": [],
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Special fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.4",
+    "title": "Special fasteners"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "A correct crimp leaves evidence of full insertion: the conductor 'brush' protrudes slightly from the end of the barrel and the strands are visible through the inspection hole. That proves the wire was fully seated in the barrel before the crimp was made.",
+   "whyOthersAreWrong": {
+    "A": "A completely hidden conductor usually means the wire was not fully inserted into the barrel before crimping.",
+    "B": "Strip length is set so the insulation butts against the barrel; 1/2 inch of bare conductor is far too much exposed wire.",
+    "D": "Cracks in the barrel are damage caused by a wrong die or over-crimping and are cause for rejection of the terminal."
+   }
+  },
+  "id": "SP-030-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "The conductor is completely hidden inside the barrel, with no strands visible anywhere"
+   },
+   {
+    "id": "B",
+    "text": "The insulation has been stripped back at least 1/2 inch from the barrel before crimping"
+   },
+   {
+    "id": "C",
+    "text": "The conductor strands show in the inspection hole and extend slightly beyond the end of the barrel"
+   },
+   {
+    "id": "D",
+    "text": "The barrel wall shows deep cracks where the crimping die compressed the metal"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter — electrical terminals and crimping",
+    "note": "A properly crimped terminal shows the conductor visible in the inspection hole with the strands extending slightly beyond the barrel.",
+    "topic": "3.0"
+   }
+  ],
+  "sheetIds": [
+   "V07"
+  ],
+  "status": "draft",
+  "stem": "A terminal lug has just been crimped onto an aircraft wire. Which inspection result shows a correctly made crimp connection?",
+  "tags": [],
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.8",
+  "tcTopicTitle": "Electrical hardware",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.8",
+    "title": "Electrical hardware"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Paragraph 7-153: adjust cable tension to the manufacturer's recommendations, taking the temperature of the immediate area into consideration when using a tension meter; for long cable sections, use the average of two or three temperature readings to obtain accurate tension values.",
+   "whyOthersAreWrong": {
+    "A": "Rigging chart values are selected or corrected for the actual temperature; assuming standard day regardless of conditions gives a wrong tension.",
+    "B": "Heating the cables is not an approved rigging practice and would itself change the tension being measured.",
+    "C": "Tension is set during rigging on the ground; a test flight is not part of the tensioning procedure."
+   }
+  },
+  "id": "SP-030-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the rigging chart value for 59 F (standard day) whatever the actual temperature in the hangar"
+   },
+   {
+    "id": "B",
+    "text": "Warm the cable runs with a heat gun until they reach standard-day temperature before measuring the tension"
+   },
+   {
+    "id": "C",
+    "text": "Measure the tension only after a test flight, when the cables have stretched to their working length"
+   },
+   {
+    "id": "D",
+    "text": "Take the temperature of the immediate area into account, using the average of two or three readings on long cable runs"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 7, Section 9 (para. 7-153), Cable Tension Adjustment",
+    "note": "Carefully adjust control cable tension in accordance with the manufacturer's recommendations, taking the temperature of the immediate area into consideration; for long cable sections use the average of two or three temperature readings.",
+    "topic": "3.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "Control cable tension is being adjusted on a large aircraft with a tensiometer. To obtain accurate tension values, AC 43.13-1B paragraph 7-153 requires the technician to:",
+  "tags": [],
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Cables and turnbuckles",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.5",
+    "title": "Cables and turnbuckles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Flexible hose is installed with 5 to 8 percent slack in its length. The slack lets the hose flex and change length slightly under pressure without pulling at the fittings; the lay line must run straight, showing the hose is not twisted.",
+   "whyOthersAreWrong": {
+    "B": "A hose installed taut is stressed at its fittings and can pull off, chafe or crack in service.",
+    "C": "Twist is prohibited in hose installation — it shortens hose life and is visible as a spiral in the lay line.",
+    "D": "Slack is specified as a percentage of the hose length, not as a fixed 2-inch allowance."
+   }
+  },
+  "id": "SP-030-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "With a slack of 5 to 8 percent of its total length, and without twist"
+   },
+   {
+    "id": "B",
+    "text": "Pulled tight between the fittings so that it cannot move or chafe in flight"
+   },
+   {
+    "id": "C",
+    "text": "With one full twist along its length, so it can absorb pressure surges"
+   },
+   {
+    "id": "D",
+    "text": "Exactly 2 inches longer than the distance between the fittings, whatever its length"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 9 — Fluid Lines and Fittings: flexible hose installation",
+    "note": "Flexible hose should be installed with a slack of 5 to 8 percent of its total length and must not be twisted.",
+    "topic": "3.0"
+   }
+  ],
+  "sheetIds": [
+   "C04"
+  ],
+  "status": "draft",
+  "stem": "A flexible hose is being installed between two fittings in an aircraft system. To allow for flexing and for length change under pressure, the hose must be installed:",
+  "tags": [],
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.9",
+  "tcTopicTitle": "Lines and fittings",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.9",
+    "title": "Lines and fittings"
+   }
+  ],
+  "version": 1
  }
 ]

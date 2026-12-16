@@ -1088,5 +1088,69 @@
     "D": "'Backfire' is a malfunction event (the flame popping back into the tip), not a flame type classified by gas proportions."
    }
   }
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "AC 43.13-1B, wood inspection: any moisture meter reading over 20 percent indicates the probability of fungus growth in the member. Moisture content of the wood should be 8 to 16 percent, preferably in the 10 to 12 percent range.",
+   "whyOthersAreWrong": {
+    "A": "22 percent is above the 20 percent threshold at which fungus growth becomes probable — it is not a normal condition.",
+    "C": "The finding is excess moisture, not dryness; humidifying the member would make the condition worse.",
+    "D": "Wood readily absorbs moisture well above 12 percent; the 10–12 percent range is the preferred condition, not a physical limit."
+   }
+  },
+  "id": "SP-100-018",
+  "options": [
+   {
+    "id": "A",
+    "text": "A normal in-service condition, because aircraft wood may safely reach 25 percent moisture content"
+   },
+   {
+    "id": "B",
+    "text": "The probability of fungus growth (decay) in the member, and the finding must be investigated"
+   },
+   {
+    "id": "C",
+    "text": "That the wood is too dry for service and must be humidified before the aircraft flies again"
+   },
+   {
+    "id": "D",
+    "text": "A faulty meter, because the moisture content of aircraft wood can never exceed 12 percent"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 1, Section 1 — wood inspection, moisture meters",
+    "note": "Any reading over 20 percent indicates the probability of fungus growth in the member; moisture content of the wood should be 8–16 percent, preferably 10–12 percent.",
+    "topic": "10.0"
+   }
+  ],
+  "sheetIds": [
+   "A03"
+  ],
+  "status": "draft",
+  "stem": "During inspection of a wooden wing spar, a moisture meter probe reads 22 percent moisture content in the member. According to AC 43.13-1B, this reading indicates:",
+  "tags": [],
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Wood structures",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.3",
+    "title": "Wood structures"
+   }
+  ],
+  "version": 1
  }
 ]

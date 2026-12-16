@@ -638,5 +638,200 @@
     "D": "Using the same thickness alone is not enough; the repair must follow approved data so strength, rigidity and the load path are restored."
    }
   }
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Table 2-1 (Cotton and linen fabrics): Grade A fabric has a minimum tensile strength when new of 80 pounds per inch, warp and fill. The 56 pounds per inch figure in the same table is the minimum strength allowed after deterioration in service.",
+   "whyOthersAreWrong": {
+    "A": "56 pounds per inch is the minimum deteriorated strength in Table 2-1, not the requirement for new fabric.",
+    "B": "65 pounds per inch is not a Table 2-1 value for Grade A fabric, new or deteriorated.",
+    "C": "100 pounds per inch exceeds the Grade A requirement; it is not the Table 2-1 minimum for new fabric."
+   }
+  },
+  "id": "ST-110-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "56 pounds per inch of width, warp and fill"
+   },
+   {
+    "id": "B",
+    "text": "65 pounds per inch of width, warp and fill"
+   },
+   {
+    "id": "C",
+    "text": "100 pounds per inch of width, warp and fill"
+   },
+   {
+    "id": "D",
+    "text": "80 pounds per inch of width, warp and fill"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 2, Table 2-1 — Cotton and Linen Fabrics",
+    "note": "Table 2-1: minimum tensile strength of Grade A fabric when new is 80 pounds per inch warp and fill; minimum deteriorated strength is 56 pounds per inch.",
+    "topic": "11.0"
+   }
+  ],
+  "sheetIds": [
+   "A01",
+   "D-TC03"
+  ],
+  "status": "draft",
+  "stem": "According to AC 43.13-1B Table 2-1, Grade A cotton aircraft fabric must have a minimum tensile strength, when new and undoped, of:",
+  "tags": [],
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Aircraft fabrics",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.2",
+    "title": "Aircraft fabrics"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "AC 43.13-1B Chapter 1: moisture meters are used to detect excessive moisture in wood members; any reading over 20 percent indicates the probability of fungus growth. The moisture content of the wood should be 8 to 16 percent, preferably in the 10 to 12 percent range.",
+   "whyOthersAreWrong": {
+    "A": "22 percent is above the 20 percent decay threshold; it is an adverse finding, not a within-limits condition.",
+    "C": "The problem at 22 percent is too much moisture, not too little; raising moisture would promote decay.",
+    "D": "Wood absorbs moisture well beyond 12 percent; 10–12 percent is the preferred in-service range, not an absorption limit."
+   }
+  },
+  "id": "ST-110-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "The member is within limits, because aircraft wood in service may safely reach 25 percent moisture"
+   },
+   {
+    "id": "B",
+    "text": "A reading over 20 percent indicates the probability of fungus growth (decay) in the member"
+   },
+   {
+    "id": "C",
+    "text": "The member is excessively dry and must be brought up to at least 20 percent moisture content"
+   },
+   {
+    "id": "D",
+    "text": "The reading must be false, because aircraft wood cannot absorb more than 12 percent moisture"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 1, Section 1 — Wood inspection, moisture meters",
+    "note": "Any moisture meter reading over 20 percent indicates the probability of fungus growth in the member; wood moisture content should be 8–16 percent, preferably 10–12 percent.",
+    "topic": "11.0"
+   }
+  ],
+  "sheetIds": [
+   "A01",
+   "D-TC03"
+  ],
+  "status": "draft",
+  "stem": "While inspecting a wooden structural member through an inspection opening, a technician's moisture meter reads 22 percent. AC 43.13-1B guidance for this finding is that:",
+  "tags": [],
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Wood",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.3",
+    "title": "Wood"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Sandwich structure can suffer barely visible impact damage: the face sheet flexes and springs back while the core underneath is crushed or disbonded. The panel has then lost strength with little surface evidence, so the area must be checked — tap testing reveals crushed or disbonded core by the change in sound.",
+   "whyOthersAreWrong": {
+    "A": "The opposite is true: the face sheet can remain almost unmarked over a crushed core, which is what makes the damage dangerous.",
+    "B": "Tap testing detects disbond and crushed core by the sound response of the panel; it has nothing to do with paint thickness.",
+    "D": "The core is structural: it separates and stabilizes the two faces and carries shear loads across the panel."
+   }
+  },
+  "id": "ST-110-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "The intact face proves the core is undamaged, because a crushed core would always puncture or crack the face sheet"
+   },
+   {
+    "id": "B",
+    "text": "Tap testing a composite panel is only a method of measuring the thickness of its paint coat"
+   },
+   {
+    "id": "C",
+    "text": "An impact can crush the honeycomb core beneath a nearly undamaged face sheet, leaving a hidden loss of strength"
+   },
+   {
+    "id": "D",
+    "text": "Core damage cannot occur in a sandwich panel, because the core carries no structural load at all"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 3, Section 1 — Composite structures, inspection",
+    "note": "Composite sandwich panels can have core damage under a face sheet that shows little external evidence; inspection methods such as tap testing are used to find it.",
+    "topic": "11.0"
+   }
+  ],
+  "sheetIds": [
+   "A01",
+   "D-TC03"
+  ],
+  "status": "draft",
+  "stem": "A composite sandwich panel shows a small dent in one face sheet, but the face is neither punctured nor cracked. Why must the panel still be inspected for core damage (for example, by tap testing) before return to service?",
+  "tags": [],
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Plastics, fiberglass and composite materials",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.4",
+    "title": "Plastics, fiberglass and composite materials"
+   }
+  ],
+  "version": 1
  }
 ]
