@@ -1,0 +1,998 @@
+[
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Many fine strands twisted together flex without breaking and survive vibration far better than a solid conductor of the same size.",
+   "whyOthersAreWrong": {
+    "A": "Cost is not the reason; stranding is a mechanical and fatigue requirement of the aircraft environment.",
+    "B": "Stranded aircraft wire carries both AC and DC; stranding is unrelated to the type of current.",
+    "D": "Stranding does not aim to add resistance; added resistance would waste energy as heat, the opposite of the goal."
+   }
+  },
+  "id": "EWIS1-M01-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Strands make the wire cheaper to manufacture in long lengths"
+   },
+   {
+    "id": "B",
+    "text": "Strands allow the wire to carry direct current only, not AC"
+   },
+   {
+    "id": "C",
+    "text": "Strands give flexibility and resistance to vibration fatigue"
+   },
+   {
+    "id": "D",
+    "text": "Strands increase the wire's resistance so circuits run cooler"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire sizing and current rating",
+    "note": "",
+    "topic": "1.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is aircraft wire normally stranded rather than solid?",
+  "tags": [
+   "conductor",
+   "stranding",
+   "fatigue"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Conductors and Gauges",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.1",
+    "title": "Conductors and Gauges"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "AWG runs inversely: the lower the gauge number, the larger the conductor and the greater its current-carrying capacity.",
+   "whyOthersAreWrong": {
+    "A": "That describes the relationship reversed; 12-gauge is the larger wire of the two.",
+    "C": "Gauge numbers define different conductor sizes; they are not a colour or marking code.",
+    "D": "Gauge expresses conductor size and current capacity, not a voltage rating scale."
+   }
+  },
+  "id": "EWIS1-M01-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Larger in diameter and able to carry more current safely"
+   },
+   {
+    "id": "B",
+    "text": "Smaller in diameter and able to carry less current safely"
+   },
+   {
+    "id": "C",
+    "text": "Identical in size, differing only in insulation colour used"
+   },
+   {
+    "id": "D",
+    "text": "Rated for higher voltage because its number is higher up"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire sizing and current rating",
+    "note": "",
+    "topic": "1.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the AWG system, a 22-gauge wire compared with a 12-gauge wire is…",
+  "tags": [
+   "gauge",
+   "AWG",
+   "sizing"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Conductors and Gauges",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.1",
+    "title": "Conductors and Gauges"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Broken strands reduce effective conductor size, current capacity and flexibility at the very point of highest stress; the termination must be remade.",
+   "whyOthersAreWrong": {
+    "A": "Continuity proves only that some path exists; it says nothing about capacity or fatigue life with strands missing.",
+    "B": "Load sharing does not restore the lost cross-section or stop the nicked point from failing in vibration.",
+    "C": "Strands are the conductor itself, not decoration; each cut strand removes real capacity."
+   }
+  },
+  "id": "EWIS1-M01-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Serviceable if a continuity check still shows a complete circuit"
+   },
+   {
+    "id": "B",
+    "text": "Serviceable, because the remaining strands share the load equally"
+   },
+   {
+    "id": "C",
+    "text": "Cosmetically damaged only, since strands are decorative wrapping"
+   },
+   {
+    "id": "D",
+    "text": "Unserviceable: its capacity and fatigue life are both reduced"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire sizing and current rating",
+    "note": "",
+    "topic": "1.1"
+   },
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Several strands are found nicked and cut at a terminal. The wire is…",
+  "tags": [
+   "strand damage",
+   "termination",
+   "serviceability"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Conductors and Gauges",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.1",
+    "title": "Conductors and Gauges"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Insulation and its conductor plating are rated for a maximum continuous temperature; exceeding it accelerates aging, cracking and eventual exposure of the conductor.",
+   "whyOthersAreWrong": {
+    "A": "Colour is an identification aid, never the selection criterion for an insulation's suitability.",
+    "C": "Weight matters in design, but it does not override temperature, fluid and abrasion limits for the location.",
+    "D": "Marking method is a real constraint on some families, but it follows the fundamental temperature suitability check."
+   }
+  },
+  "id": "EWIS1-M01-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its colour range, so the bundle matches the surrounding paintwork"
+   },
+   {
+    "id": "B",
+    "text": "Its temperature rating against the heat the location will impose"
+   },
+   {
+    "id": "C",
+    "text": "Its weight per metre, which always overrides every other property"
+   },
+   {
+    "id": "D",
+    "text": "Whether it can be marked with the same tools as household wiring"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the first limit to check when an insulation family is chosen for a location?",
+  "tags": [
+   "insulation",
+   "temperature rating",
+   "limits"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Insulation Families and Their Limits",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.2",
+    "title": "Insulation Families and Their Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Insulation families trade properties differently: one may resist hydraulic fluid and another may swell in it; identification must precede judgement and repair.",
+   "whyOthersAreWrong": {
+    "B": "Families are not interchangeable; treating them as equivalent is the root of many substitution errors.",
+    "C": "Family means material class with its own properties, not merely a different production source.",
+    "D": "Fading is trivial beside the real differences in temperature, chemical and cut-through behaviour."
+   }
+  },
+  "id": "EWIS1-M01-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Their fluid, heat and abrasion limits may differ significantly"
+   },
+   {
+    "id": "B",
+    "text": "It does not matter, because all aircraft insulations are equivalent"
+   },
+   {
+    "id": "C",
+    "text": "Different families differ only in the factory that produced them"
+   },
+   {
+    "id": "D",
+    "text": "The difference affects only the colour the wire fades to with age"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Two insulations look identical but belong to different families. Why does that matter?",
+  "tags": [
+   "insulation families",
+   "identification",
+   "limits"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Insulation Families and Their Limits",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.2",
+    "title": "Insulation Families and Their Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Insulation is not a pulling member; dragging a bundle around an edge stretches and thins the jacket and can damage strands invisibly, creating a delayed failure.",
+   "whyOthersAreWrong": {
+    "A": "The jacket is electrical and environmental protection, not a structural pulling element.",
+    "B": "Lost markings are a real but minor issue beside hidden conductor and insulation damage.",
+    "C": "Excess flexibility is not the failure mode; the damage is thinning, abrasion and internal strand injury."
+   }
+  },
+  "id": "EWIS1-M01-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "None, because insulation is designed to carry all pulling loads"
+   },
+   {
+    "id": "B",
+    "text": "The wire numbers will rub off, which is the only possible harm"
+   },
+   {
+    "id": "C",
+    "text": "The bundle will become too flexible and fail its stiffness check"
+   },
+   {
+    "id": "D",
+    "text": "Stretched, thinned insulation and strands nicked inside the jacket"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A mechanic pulls a bundle by its wires around a corner to gain slack. The risk is…",
+  "tags": [
+   "handling",
+   "insulation damage",
+   "mechanical limits"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Insulation Families and Their Limits",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.2",
+    "title": "Insulation Families and Their Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The printed wire number encodes system, circuit and segment, tying the physical wire to the diagram, the fault-isolation data and its repair specification.",
+   "whyOthersAreWrong": {
+    "A": "Bundle position is not recorded or stable; identification must be printed and permanent.",
+    "B": "Tie-wrap colour is a shop convenience, not an approved identification system.",
+    "D": "Installers do not mark wires with initials; the wire number is the traceable identity."
+   }
+  },
+  "id": "EWIS1-M01-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "The position of the wire inside the bundle, counted from outside"
+   },
+   {
+    "id": "B",
+    "text": "The colour of the tie wraps used to secure that particular bundle"
+   },
+   {
+    "id": "C",
+    "text": "The wire number printed on the jacket or applied by sleeve"
+   },
+   {
+    "id": "D",
+    "text": "The initials of the mechanic who installed the wire originally"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.3"
+   },
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1711 and §25.1719, component identification and accessibility provisions",
+    "note": "",
+    "topic": "1.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What connects a physical wire in a bundle to its entry in the wiring diagram?",
+  "tags": [
+   "wire number",
+   "identification",
+   "diagrams"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Wire Identification and Marking",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.3",
+    "title": "Wire Identification and Marking"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Identification must be restored as the SWPM specifies — noting that some jackets restrict hot stamping — so the wire stays traceable to its diagram and specification.",
+   "whyOthersAreWrong": {
+    "A": "No such property exists in any standard; the requirement is durable, correct identification.",
+    "B": "Wire numbers are assigned by the design data, never invented locally; a changed number breaks traceability.",
+    "D": "A functional test does not restore traceability; an anonymous wire is an incomplete repair."
+   }
+  },
+  "id": "EWIS1-M01-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The original factory smell of the insulation, for later checks"
+   },
+   {
+    "id": "B",
+    "text": "A new wire number chosen by the mechanic for easier reading"
+   },
+   {
+    "id": "C",
+    "text": "The wire's identification, applied by the approved method"
+   },
+   {
+    "id": "D",
+    "text": "Nothing else, provided the circuit passes its functional test"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.3"
+   },
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1711 and §25.1719, component identification and accessibility provisions",
+    "note": "",
+    "topic": "1.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "After replacing a section of wire, what must the repair restore besides continuity?",
+  "tags": [
+   "repair",
+   "identification",
+   "traceability"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Wire Identification and Marking",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.3",
+    "title": "Wire Identification and Marking"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "A disagreement may reveal an undocumented previous change; working from the wrong identity can power or signal the wrong circuit, so the discrepancy is resolved first.",
+   "whyOthersAreWrong": {
+    "A": "Either source alone could be the wrong one; the safe act is to establish which is correct, not to pick one blindly.",
+    "B": "Cutting on a disputed identity risks severing a live or wrong circuit — the exact harm the check prevents.",
+    "C": "Relabelling without investigation could hide an unairworthy undocumented modification."
+   }
+  },
+  "id": "EWIS1-M01-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trust the physical marking and ignore the diagram completely"
+   },
+   {
+    "id": "B",
+    "text": "Trust the diagram and cut the wire the marking identifies"
+   },
+   {
+    "id": "C",
+    "text": "Change the marking to match the diagram without investigating"
+   },
+   {
+    "id": "D",
+    "text": "Stop and resolve the discrepancy before working on the wire"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: insulation and wire identification",
+    "note": "",
+    "topic": "1.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "The physical wire marking and the wiring diagram disagree. You should…",
+  "tags": [
+   "diagrams",
+   "discrepancy",
+   "identification"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Wire Identification and Marking",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.3",
+    "title": "Wire Identification and Marking"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Twisting makes both wires receive interference equally and oppositely in effect; the receiver keeps the difference — the signal — and rejects the common noise.",
+   "whyOthersAreWrong": {
+    "B": "The twist is not a physical barrier; the cancellation is electrical, by symmetry of the pair.",
+    "C": "Both wires are active parts of the balanced circuit; neither is a spare.",
+    "D": "The signal level is unchanged; rejection comes from the receiver's differential action, not higher voltage."
+   }
+  },
+  "id": "EWIS1-M01-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both wires pick up the same noise, which the receiver cancels"
+   },
+   {
+    "id": "B",
+    "text": "The twist physically blocks noise from reaching the conductors"
+   },
+   {
+    "id": "C",
+    "text": "One wire carries the signal and the other is a spare conductor"
+   },
+   {
+    "id": "D",
+    "text": "Twisting raises the voltage until noise becomes negligible in it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does a twisted pair reject electrical interference?",
+  "tags": [
+   "twisted pair",
+   "interference",
+   "noise"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Shielded, Twisted and Coaxial Cables",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.4",
+    "title": "Shielded, Twisted and Coaxial Cables"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "A shield works only as terminated to the design; an unterminated shield cannot contain emissions or reject noise as designed, whatever a continuity check shows.",
+   "whyOthersAreWrong": {
+    "A": "Floating shields can worsen interference; termination points and method are engineering decisions, not conveniences.",
+    "C": "Shields are electrical devices for interference control; their mechanical contribution is incidental.",
+    "D": "The primary loss is electromagnetic performance — the very purpose of the shield — not only a fire concern."
+   }
+  },
+  "id": "EWIS1-M01-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Improved performance, since shields work best when fully floating"
+   },
+   {
+    "id": "B",
+    "text": "The shield no longer performs its designed interference function"
+   },
+   {
+    "id": "C",
+    "text": "No change, because shields are fitted for mechanical protection"
+   },
+   {
+    "id": "D",
+    "text": "A fire risk only, with no effect on the circuit's signal quality"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A shield is repaired but left unconnected at its backshell. The result is…",
+  "tags": [
+   "shield",
+   "termination",
+   "interference"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Shielded, Twisted and Coaxial Cables",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.4",
+    "title": "Shielded, Twisted and Coaxial Cables"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Coax impedance is set by the spacing of its conductors; deforming the cable changes that impedance and degrades the RF signal, sometimes intermittently.",
+   "whyOthersAreWrong": {
+    "A": "Clamping does not generate melting temperatures; the damage mechanism is geometric, not thermal.",
+    "B": "Coax does not store hazardous charge because it was crushed; the issue is signal integrity.",
+    "C": "The cable itself remains geometry-sensitive along its whole length, connectors or not."
+   }
+  },
+  "id": "EWIS1-M01-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Coax insulation melts at the temperatures clamping produces"
+   },
+   {
+    "id": "B",
+    "text": "Crushing a coax cable causes it to store a dangerous charge"
+   },
+   {
+    "id": "C",
+    "text": "Coax is fragile only until its connectors have been fitted"
+   },
+   {
+    "id": "D",
+    "text": "Its signal performance depends on its exact internal geometry"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why must coaxial cable never be crushed, kinked or tightly clamped?",
+  "tags": [
+   "coax",
+   "impedance",
+   "handling"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Shielded, Twisted and Coaxial Cables",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.4",
+    "title": "Shielded, Twisted and Coaxial Cables"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Bus cables are built to tight tolerances of impedance and termination; changing length, twist or shielding can corrupt data while continuity still checks good.",
+   "whyOthersAreWrong": {
+    "A": "Bus cables carry the signal electrically; that is precisely why their construction tolerances matter.",
+    "C": "Bus repair follows the specific SWPM procedure for that bus, not colour-and-gauge matching.",
+    "D": "The shield is functional for noise control and is part of the controlled construction."
+   }
+  },
+  "id": "EWIS1-M01-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "It carries no electrical signal, so its construction is unimportant"
+   },
+   {
+    "id": "B",
+    "text": "Controlled impedance, twist and termination are part of its function"
+   },
+   {
+    "id": "C",
+    "text": "It may be repaired with any wire of the same colour and gauge"
+   },
+   {
+    "id": "D",
+    "text": "Its shielding is decorative and may be removed to save weight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "What makes a data bus cable different from ordinary signal wire?",
+  "tags": [
+   "data bus",
+   "impedance",
+   "repair"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "Data Buses, Fibre Optics, Connectors and Backshells",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.5",
+    "title": "Data Buses, Fibre Optics, Connectors and Backshells"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Fibre loses light and can fracture if bent too tightly, and a contaminated end face blocks the signal; caps and approved cleaning materials protect both.",
+   "whyOthersAreWrong": {
+    "A": "Tight bends attenuate and can break the fibre; gentle, supported routing is required.",
+    "B": "Optical faces need approved materials; shop rags and general solvents contaminate or scratch them.",
+    "D": "Optical cable uses its own connectors and procedures; copper splicing tools and methods do not apply."
+   }
+  },
+  "id": "EWIS1-M01-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pull it tight around corners to keep the light path straight"
+   },
+   {
+    "id": "B",
+    "text": "Clean the end face with any available cloth and solvent spray"
+   },
+   {
+    "id": "C",
+    "text": "Respect its bend limits and keep end faces capped and clean"
+   },
+   {
+    "id": "D",
+    "text": "Strip and splice it with the tools used for copper conductors"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which handling rule applies to fibre optic cable?",
+  "tags": [
+   "fibre optics",
+   "handling",
+   "contamination"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "Data Buses, Fibre Optics, Connectors and Backshells",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.5",
+    "title": "Data Buses, Fibre Optics, Connectors and Backshells"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Without strain relief gripping the bundle, every pull and vibration reaches the crimped or soldered contacts — the classic source of intermittent faults.",
+   "whyOthersAreWrong": {
+    "B": "The coupling may stay mated; the damage appears as intermittent contacts long before any unscrewing.",
+    "C": "Intermittent electrical faults are functional failures, not cosmetic concerns.",
+    "D": "Contact count does not remove the need; if anything, dense connectors concentrate more joints at risk."
+   }
+  },
+  "id": "EWIS1-M01-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bundle movement is transferred directly into the contact joints"
+   },
+   {
+    "id": "B",
+    "text": "The connector will immediately unscrew itself in normal flight"
+   },
+   {
+    "id": "C",
+    "text": "Loose backshells only affect the appearance of the installation"
+   },
+   {
+    "id": "D",
+    "text": "Strain relief is optional on connectors with many contacts fitted"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Electrical wire",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: shielded cable, coax and connectors",
+    "note": "",
+    "topic": "1.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A connector's backshell strain relief is found loose. Why is that a defect?",
+  "tags": [
+   "backshell",
+   "strain relief",
+   "connectors"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EWIS One - Know the Wire",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "Data Buses, Fibre Optics, Connectors and Backshells",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EWIS One - Know the Wire"
+   },
+   {
+    "code": "1.5",
+    "title": "Data Buses, Fibre Optics, Connectors and Backshells"
+   }
+  ],
+  "version": 1
+ }
+]
