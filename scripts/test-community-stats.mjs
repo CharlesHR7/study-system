@@ -93,7 +93,10 @@ check('server counts non-expired sessions by distinct user', server.includes("gr
 const comp = fs.readFileSync('src/components/community/CommunityStats.tsx', 'utf8');
 check('component fetches the endpoint', comp.includes("fetch('/api/community/stats')"));
 check('component validates payload before showing', comp.includes('isCommunityStats'));
-check('landing renders CommunityStats (dark)', fs.readFileSync('src/app/page.tsx', 'utf8').includes('<CommunityStats variant="dark" />'));
+// A landing vive desde a Fase 1 (16/dez/2026) em
+// components/home/HomePage.tsx — src/app/page.tsx é o wrapper de
+// servidor da metadata.
+check('landing renders CommunityStats (dark)', fs.readFileSync('src/components/home/HomePage.tsx', 'utf8').includes('<CommunityStats variant="dark" />'));
 check('lobby renders CommunityStats (light)', fs.readFileSync('src/app/app/page.tsx', 'utf8').includes('<CommunityStats variant="light" />'));
 
 console.log(failures === 0 ? '\nALL CHECKS PASSED' : `\n${failures} CHECK(S) FAILED`);

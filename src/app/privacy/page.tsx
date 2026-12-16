@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
 
@@ -15,6 +16,14 @@ import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 const LAST_UPDATED = '2026-12-01';
+
+// Metadata da Fase 1 (decisão 6, 16/dez/2026): ver /instructions.
+export const metadata: Metadata = {
+  title: 'Privacy Policy',
+  description:
+    'How Hangar 101 handles your data: what we collect, why we collect it, and your rights over it.',
+  alternates: { canonical: '/privacy' },
+};
 
 export default async function PrivacyPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).

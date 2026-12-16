@@ -19,6 +19,7 @@ export const metadata = {
   title: 'Free AME Sample Quiz — 10 Real Exam Questions',
   description:
     'Try 10 real AME (Transport Canada) licence exam questions with commented explanations. Free, no sign-up: answer and see how the Hangar 101 study system works.',
+  alternates: { canonical: '/sample-quiz' },
 };
 
 export default function SampleQuizPage() {

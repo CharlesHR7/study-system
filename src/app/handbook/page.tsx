@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   title: 'The Part-66 Handbook — Free Guide | Hangar 101',
   description:
     'A free original guide to EASA Part-66: the modules, the licence categories, the real exam formats and a study plan that works.',
+  alternates: { canonical: '/handbook' },
 };
 
 const INSIDE_KEYS = ['pbInside1', 'pbInside2', 'pbInside3', 'pbInside4', 'pbInside5'] as const;

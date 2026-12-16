@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, FileText } from 'lucide-react';
 
@@ -15,6 +16,14 @@ import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 const LAST_UPDATED = '2026-12-05';
+
+// Metadata da Fase 1 (decisão 6, 16/dez/2026): ver /instructions.
+export const metadata: Metadata = {
+  title: 'Terms of Use',
+  description:
+    'The terms of use of Hangar 101: accounts, passes and subscriptions, the 7-day refund guarantee, and responsibilities.',
+  alternates: { canonical: '/terms' },
+};
 
 export default async function TermsPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).

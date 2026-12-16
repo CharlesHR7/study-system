@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   Info,
@@ -22,6 +23,14 @@ import {
   CardDescription,
   CardContent,
 } from '@/components/ui/card';
+
+// Metadata da Fase 1 (decisão 6, 16/dez/2026): ver /instructions.
+export const metadata: Metadata = {
+  title: 'About Hangar 101',
+  description:
+    'Hangar 101 is an independent study house for aircraft maintenance professionals: licence exam banks, aircraft familiarization and continuing training, built by a working AME.',
+  alternates: { canonical: '/about' },
+};
 
 export default async function AboutPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).

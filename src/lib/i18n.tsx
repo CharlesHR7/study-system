@@ -2062,6 +2062,54 @@ const dict = {
     cmRegisteredMany: "{n} aviators registered",
     cmOnlineOne: "{n} active session",
     cmOnlineMany: "{n} active sessions",
+    shExams: 'Licence Exams',
+    shFam: 'Aircraft Familiarization',
+    shTraining: 'Continuing Training',
+    shCareer: 'Career & Professional Tools',
+    shHouse: 'Community & Resources',
+    shHouseTitle: 'The House',
+    shMenu: 'Menu',
+    shPositioning:
+      'One house for your whole professional life in aircraft maintenance — pass the licence exam, learn the aircraft, keep your training current, and build the career.',
+    shStatTraining: 'continuing training questions',
+    shStatTotal: 'unique questions in total',
+    shCountsNote:
+      'Every question counted once: banks shared between licences are never double-counted.',
+    shExamsH: 'Preparing for a licence exam?',
+    shExamsP:
+      'Full question banks in the real exam format — Transport Canada (AME), FAA (A&P), ANAC (MMA) and EASA Part-66. Start free on every licence; pay only for unlimited access.',
+    shFactsCourses: '{n} courses',
+    shFactsModules: '{n} modules',
+    shFactsLessons: '{n} lessons',
+    shFactsQuestions: '{n} questions',
+    shTrainingH: 'Keeping your training current?',
+    shTrainingP:
+      'Short, focused courses for working technicians — human factors, dangerous goods, chemical safety and inspection — each with a final exam and a course medal.',
+    shTrainingFree: 'Free for registered accounts during the founding period',
+    shTrainingCta: 'See the courses',
+    shWave2T: 'On the drawing board',
+    shWave2P: 'More continuing training is in production:',
+    shCareerH: 'Building the career, not only passing?',
+    shCareerP:
+      'The guides for each licence path, the professional logbook that stays yours forever, and one-to-one guidance on the licence process.',
+    shGuidesT: 'Licence path guides',
+    shConsultT: 'Licence-process consultancy',
+    shConsultP:
+      'One-to-one guidance on the AME licence process — C$100/hour, paid in advance. Guidance on the process only: no guarantees, and not immigration advice.',
+    shConsultCta: 'Ask about consultancy',
+    shHouseP:
+      'The community and the resources around your study: the technical community by aircraft, the history of aviation, house news, the reference library and the ranking.',
+    shHandbookCta: 'Get the free handbook',
+    shRankT: 'Ranking & medals',
+    shRankP:
+      'The house Top 100 by personal best on full exams — medals start at the pass mark.',
+    shBuyExams:
+      'What you buy: unlimited study on the licence — flashcards, practice and full timed exams.',
+    shBuyFam:
+      'What you buy: one course per aircraft — one-time payment, 6 months of access.',
+    shBuyTraining:
+      'Continuing Training is free for registered accounts during the founding period — no purchase.',
+    shBuyCareer: 'Career tools: the digital logbook and the licence path guides.',
 
   },
   pt: {
@@ -4113,6 +4161,54 @@ const dict = {
     cmRegisteredMany: "{n} aviadores registados",
     cmOnlineOne: "{n} sessão activa",
     cmOnlineMany: "{n} sessões activas",
+    shExams: 'Exames de Licença',
+    shFam: 'Familiarização de Aeronaves',
+    shTraining: 'Treinamento Continuado',
+    shCareer: 'Carreira e Ferramentas Profissionais',
+    shHouse: 'Comunidade e Recursos',
+    shHouseTitle: 'A Casa',
+    shMenu: 'Menu',
+    shPositioning:
+      'Uma casa para toda a sua vida profissional na manutenção de aeronaves — passe no exame da licença, aprenda a aeronave, mantenha o treinamento em dia e construa a carreira.',
+    shStatTraining: 'questões de treinamento continuado',
+    shStatTotal: 'questões únicas no total',
+    shCountsNote:
+      'Cada questão contada uma só vez: bancos partilhados entre licenças nunca são contados duas vezes.',
+    shExamsH: 'Preparando-se para um exame de licença?',
+    shExamsP:
+      'Bancos completos de questões no formato real do exame — Transport Canada (AME), FAA (A&P), ANAC (MMA) e EASA Part-66. Comece grátis em todas as licenças; pague só pelo acesso ilimitado.',
+    shFactsCourses: '{n} cursos',
+    shFactsModules: '{n} módulos',
+    shFactsLessons: '{n} lições',
+    shFactsQuestions: '{n} questões',
+    shTrainingH: 'Mantendo o treinamento em dia?',
+    shTrainingP:
+      'Cursos curtos e focados para técnicos em atividade — fatores humanos, mercadorias perigosas, segurança química e inspeção — cada um com exame final e medalha do curso.',
+    shTrainingFree: 'Grátis para contas registradas durante o período de fundação',
+    shTrainingCta: 'Ver os cursos',
+    shWave2T: 'Na prancheta',
+    shWave2P: 'Mais treinamento continuado em produção:',
+    shCareerH: 'Construindo a carreira, não só passando?',
+    shCareerP:
+      'Os guias de cada caminho de licença, o logbook profissional que fica seu para sempre e orientação individual sobre o processo da licença.',
+    shGuidesT: 'Guias do caminho da licença',
+    shConsultT: 'Consultoria do processo de licença',
+    shConsultP:
+      'Orientação individual sobre o processo da licença AME — C$100/hora, pago antecipadamente. Só orientação sobre o processo: sem garantias e não é consultoria de imigração.',
+    shConsultCta: 'Perguntar sobre a consultoria',
+    shHouseP:
+      'A comunidade e os recursos em volta do seu estudo: a comunidade técnica por aeronave, a história da aviação, as notícias da casa, a biblioteca de referência e o ranking.',
+    shHandbookCta: 'Receber o handbook grátis',
+    shRankT: 'Ranking e medalhas',
+    shRankP:
+      'O Top 100 da casa por melhor marca pessoal em exames completos — as medalhas começam na nota de corte.',
+    shBuyExams:
+      'O que você compra: estudo ilimitado na licença — flashcards, prática e exames completos cronometrados.',
+    shBuyFam:
+      'O que você compra: um curso por aeronave — pagamento único, 6 meses de acesso.',
+    shBuyTraining:
+      'O Treinamento Continuado é grátis para contas registradas durante o período de fundação — sem compra.',
+    shBuyCareer: 'Ferramentas de carreira: o logbook digital e os guias do caminho da licença.',
 
   },
   es: {
@@ -6164,6 +6260,54 @@ const dict = {
     cmRegisteredMany: "{n} aviadores registrados",
     cmOnlineOne: "{n} sesión activa",
     cmOnlineMany: "{n} sesiones activas",
+    shExams: 'Exámenes de Licencia',
+    shFam: 'Familiarización de Aeronaves',
+    shTraining: 'Formación Continua',
+    shCareer: 'Carrera y Herramientas Profesionales',
+    shHouse: 'Comunidad y Recursos',
+    shHouseTitle: 'La Casa',
+    shMenu: 'Menú',
+    shPositioning:
+      'Una casa para toda tu vida profesional en el mantenimiento de aeronaves: aprueba el examen de licencia, aprende la aeronave, mantén tu formación al día y construye tu carrera.',
+    shStatTraining: 'preguntas de formación continua',
+    shStatTotal: 'preguntas únicas en total',
+    shCountsNote:
+      'Cada pregunta contada una sola vez: los bancos compartidos entre licencias nunca se cuentan dos veces.',
+    shExamsH: '¿Preparándote para un examen de licencia?',
+    shExamsP:
+      'Bancos completos de preguntas en el formato real del examen: Transport Canada (AME), FAA (A&P), ANAC (MMA) y EASA Part-66. Empieza gratis en todas las licencias; paga solo por el acceso ilimitado.',
+    shFactsCourses: '{n} cursos',
+    shFactsModules: '{n} módulos',
+    shFactsLessons: '{n} lecciones',
+    shFactsQuestions: '{n} preguntas',
+    shTrainingH: '¿Manteniendo tu formación al día?',
+    shTrainingP:
+      'Cursos cortos y enfocados para técnicos en activo — factores humanos, mercancías peligrosas, seguridad química e inspección — cada uno con examen final y medalla del curso.',
+    shTrainingFree: 'Gratis para cuentas registradas durante el período de fundación',
+    shTrainingCta: 'Ver los cursos',
+    shWave2T: 'En el tablero de dibujo',
+    shWave2P: 'Más formación continua en producción:',
+    shCareerH: '¿Construyendo la carrera, no solo aprobando?',
+    shCareerP:
+      'Las guías de cada camino de licencia, el logbook profesional que queda tuyo para siempre y orientación individual sobre el proceso de licencia.',
+    shGuidesT: 'Guías del camino de licencia',
+    shConsultT: 'Consultoría del proceso de licencia',
+    shConsultP:
+      'Orientación individual sobre el proceso de licencia AME: C$100/hora, pagado por adelantado. Solo orientación sobre el proceso: sin garantías y no es asesoría de inmigración.',
+    shConsultCta: 'Preguntar por la consultoría',
+    shHouseP:
+      'La comunidad y los recursos alrededor de tu estudio: la comunidad técnica por aeronave, la historia de la aviación, las noticias de la casa, la biblioteca de referencia y el ranking.',
+    shHandbookCta: 'Recibir el handbook gratis',
+    shRankT: 'Ranking y medallas',
+    shRankP:
+      'El Top 100 de la casa por mejor marca personal en exámenes completos: las medallas empiezan en la nota de corte.',
+    shBuyExams:
+      'Lo que compras: estudio ilimitado en la licencia — flashcards, práctica y exámenes completos cronometrados.',
+    shBuyFam:
+      'Lo que compras: un curso por aeronave — pago único, 6 meses de acceso.',
+    shBuyTraining:
+      'La Formación Continua es gratis para cuentas registradas durante el período de fundación, sin compra.',
+    shBuyCareer: 'Herramientas de carrera: el logbook digital y las guías del camino de licencia.',
 
   },
   fr: {
@@ -8208,6 +8352,54 @@ const dict = {
     cmRegisteredMany: '{n} aviateurs inscrits',
     cmOnlineOne: '{n} session active',
     cmOnlineMany: '{n} sessions actives',
+    shExams: 'Examens de licence',
+    shFam: "Familiarisation d'aéronefs",
+    shTraining: 'Formation continue',
+    shCareer: 'Carrière et outils professionnels',
+    shHouse: 'Communauté et ressources',
+    shHouseTitle: 'La Maison',
+    shMenu: 'Menu',
+    shPositioning:
+      "Une maison pour toute votre vie professionnelle en maintenance aéronautique — réussissez l'examen de licence, apprenez l'aéronef, gardez votre formation à jour et construisez votre carrière.",
+    shStatTraining: 'questions de formation continue',
+    shStatTotal: 'questions uniques au total',
+    shCountsNote:
+      'Chaque question comptée une seule fois : les banques partagées entre licences ne sont jamais comptées deux fois.',
+    shExamsH: 'Vous préparez un examen de licence ?',
+    shExamsP:
+      'Des banques de questions complètes au format réel de l’examen — Transports Canada (AME), FAA (A&P), ANAC (MMA) et EASA Part-66. Commencez gratuitement sur chaque licence ; ne payez que pour l’accès illimité.',
+    shFactsCourses: '{n} cours',
+    shFactsModules: '{n} modules',
+    shFactsLessons: '{n} leçons',
+    shFactsQuestions: '{n} questions',
+    shTrainingH: 'Votre formation reste à jour ?',
+    shTrainingP:
+      'Des cours courts et ciblés pour les techniciens en activité — facteurs humains, marchandises dangereuses, sécurité chimique et inspection — chacun avec un examen final et une médaille de cours.',
+    shTrainingFree: 'Gratuit pour les comptes inscrits pendant la période de fondation',
+    shTrainingCta: 'Voir les cours',
+    shWave2T: 'Sur la planche à dessin',
+    shWave2P: 'D’autres formations continues sont en production :',
+    shCareerH: 'Construire la carrière, pas seulement réussir ?',
+    shCareerP:
+      'Les guides de chaque parcours de licence, le logbook professionnel qui reste le vôtre pour toujours, et un accompagnement individuel sur le processus de licence.',
+    shGuidesT: 'Guides du parcours de licence',
+    shConsultT: 'Conseil sur le processus de licence',
+    shConsultP:
+      'Un accompagnement individuel sur le processus de licence AME — 100 $ CA/heure, payé à l’avance. Conseil sur le processus seulement : aucune garantie, et ce n’est pas un conseil en immigration.',
+    shConsultCta: 'Se renseigner sur le conseil',
+    shHouseP:
+      'La communauté et les ressources autour de votre étude : la communauté technique par aéronef, l’histoire de l’aviation, les nouvelles de la maison, la bibliothèque de référence et le classement.',
+    shHandbookCta: 'Recevoir le handbook gratuit',
+    shRankT: 'Classement et médailles',
+    shRankP:
+      'Le Top 100 de la maison par meilleure marque personnelle aux examens complets — les médailles commencent à la note de passage.',
+    shBuyExams:
+      'Ce que vous achetez : l’étude illimitée sur la licence — flashcards, entraînement et examens complets chronométrés.',
+    shBuyFam:
+      'Ce que vous achetez : un cours par aéronef — paiement unique, 6 mois d’accès.',
+    shBuyTraining:
+      'La Formation continue est gratuite pour les comptes inscrits pendant la période de fondation — aucun achat.',
+    shBuyCareer: 'Outils de carrière : le logbook numérique et les guides du parcours de licence.',
   },
 } as const;
 

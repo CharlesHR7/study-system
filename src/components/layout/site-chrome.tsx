@@ -4,10 +4,13 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, Mail, User } from 'lucide-react';
+import { ArrowRight, ChevronDown, Mail, Menu, User, X } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { useLang, LanguageSwitcher } from '@/lib/i18n';
+import { useLang, LanguageSwitcher, type DictKey } from '@/lib/i18n';
+import { FAMILIES, getFamily } from '@/lib/families';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import type { FunnelShelf } from '@/lib/funnel';
 import { FunnelClickTracker } from '@/components/analytics/FunnelClickTracker';
 
 import { Button } from '@/components/ui/button';
@@ -59,25 +62,128 @@ function NotificationMailbox() {
   );
 }
 
+/* ------------------------------------------------------------------ */
+/* Navegação por prateleiras (Fase 1 da reorganização, decisões do    */
+/* proprietário 16/dez/2026): o cabeçalho público passa a ser o mapa  */
+/* do site — 5 prateleiras na ordem aprovada, cada uma a apontar para */
+/* a secção da landing e para os destinos reais que já existem.       */
+/* NENHUM URL novo: âncoras da landing + rotas actuais. Os cliques    */
+/* levam data-funnel-shelf/target (D6 — o tracker delegado grava o    */
+/* shelf_click).                                                      */
+/* ------------------------------------------------------------------ */
+
+interface ShelfItem {
+  label: string;
+  href: string;
+  target: string;
+}
+interface Shelf {
+  id: FunnelShelf;
+  labelKey: DictKey;
+  href: string;
+  items: ShelfItem[];
+}
+
+function useShelves(): Shelf[] {
+  const { t } = useLang();
+  const licenceFamilies = FAMILIES.filter((f) => f.id !== 'fam');
+  const famCourses = FAM_COURSES.filter((c) => c.category === 'fam');
+  const trainingCourses = FAM_COURSES.filter((c) => c.category === 'training');
+  return [
+    {
+      id: 'exams',
+      labelKey: 'shExams',
+      href: '/#exams',
+      items: [
+        ...licenceFamilies.map((f) => ({
+          label: f.name,
+          href: `${ROUTES.pricing}#${f.id}`,
+          target: f.id,
+        })),
+        { label: 'Sample Quiz', href: ROUTES.sampleQuiz, target: 'sample-quiz' },
+        { label: t('rcTitle'), href: '/app/easa/readiness', target: 'readiness' },
+      ],
+    },
+    {
+      id: 'fam',
+      labelKey: 'shFam',
+      href: '/#fam',
+      items: [
+        {
+          label: getFamily('fam').name,
+          href: `${ROUTES.pricing}#fam`,
+          target: 'fam-overview',
+        },
+        ...famCourses.map((c) => ({
+          label: c.aircraft,
+          href: `${ROUTES.pricing}#fam`,
+          target: c.slug,
+        })),
+      ],
+    },
+    {
+      id: 'training',
+      labelKey: 'shTraining',
+      href: '/#training',
+      items: trainingCourses.map((c) => ({
+        label: c.title,
+        href: `/app/training/${c.slug}`,
+        target: c.slug,
+      })),
+    },
+    {
+      id: 'career',
+      labelKey: 'shCareer',
+      href: '/#career',
+      items: [
+        { label: t('baTitle'), href: ROUTES.becomeAme, target: 'guide-ame' },
+        { label: t('bpTitle'), href: ROUTES.becomeAp, target: 'guide-ap' },
+        { label: t('bmTitle'), href: ROUTES.becomeMma, target: 'guide-mma' },
+        { label: t('hmProfLog'), href: ROUTES.pricing, target: 'logbook' },
+        { label: t('shConsultT'), href: ROUTES.feedback, target: 'consultancy' },
+      ],
+    },
+    {
+      id: 'house',
+      labelKey: 'shHouse',
+      href: '/#house',
+      items: [
+        { label: 'Hub One', href: ROUTES.hubOne, target: 'hub' },
+        { label: 'History of Aviation', href: ROUTES.history, target: 'history' },
+        { label: 'Aviation News', href: ROUTES.news, target: 'news' },
+        { label: 'Reference Library', href: ROUTES.library, target: 'library' },
+        { label: 'Part-66 Handbook', href: ROUTES.handbook, target: 'handbook' },
+        { label: t('shRankT'), href: ROUTES.ranking, target: 'ranking' },
+      ],
+    },
+  ];
+}
+
 /**
  * SiteHeader / SiteFooter — the shared public chrome.
- * Markup mirrors the home page (src/app/page.tsx) exactly: navy header band
- * with logo, nav, language switcher and auth actions; navy footer band.
  * Navy is used ONLY as these bookends — page content lives on the light
  * blueprint background between them.
+ *
+ * Fase 1 (16/dez/2026): a navegação de texto (Pricing/Instructions/
+ * About/Help) dá lugar aos 5 menus de prateleira aprovados pelo dono;
+ * Instructions/About/Help descem para o rodapé. O comportamento de
+ * sessão NÃO muda:
  *
  * Session-aware (owner-approved Option A, Etapa C, 4 Dec 2026): with a
  * valid session the Entrar/Criar conta buttons give way to "Voltar ao
  * Lobby", account access and the mailbox envelope — the same actions the
- * app header offers. Without a session the guest header renders EXACTLY
- * as before. Pages that already resolve the session server-side pass it
- * in via the `signedIn` prop (no new server-side resolution anywhere);
- * the other pages leave the prop undefined and the header asks the
- * session endpoint client-side, like the app shell's session guard does.
+ * app header offers. Without a session the guest header renders the
+ * sign-in/create actions. Pages that already resolve the session
+ * server-side pass it in via the `signedIn` prop (no new server-side
+ * resolution anywhere); the other pages leave the prop undefined and
+ * the header asks the session endpoint client-side, like the app
+ * shell's session guard does.
  */
 export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
   const { t } = useLang();
+  const shelves = useShelves();
   const [signedIn, setSignedIn] = React.useState(!!signedInProp);
+  const [mobileOpen, setMobileOpen] = React.useState(false);
 
   // Session check for the pages that do NOT resolve the session
   // server-side. Mirrors the session guard in src/app/app/layout.tsx:
@@ -110,8 +216,8 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       {/* D6: ouvinte delegado dos cliques nas prateleiras
           (data-funnel-shelf) — não renderiza nada. */}
       <FunnelClickTracker />
-      <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
-        <Link href={ROUTES.landing} className="flex items-center gap-3">
+      <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-3">
+        <Link href={ROUTES.landing} className="flex items-center gap-3 shrink-0">
           <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">
             <Image src="/home/logo.svg" alt="HANGAR 101" width={26} height={26} priority />
           </div>
@@ -124,19 +230,37 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
           </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-6 text-sm text-white/80">
-          <Link className="hover:text-white" href={ROUTES.pricing}>
-            {t('hmPricing')}
-          </Link>
-          <Link className="hover:text-white" href={ROUTES.instructions}>
-            {t('hmInstructions')}
-          </Link>
-          <Link className="hover:text-white" href={ROUTES.about}>
-            {t('hmAbout')}
-          </Link>
-          <Link className="hover:text-white" href={ROUTES.help}>
-            {t('hmHelp')}
-          </Link>
+        {/* Prateleiras — desktop: o nome da prateleira é um link para
+            a sua secção da landing; o painel abre em hover/focus. */}
+        <nav className="hidden lg:flex items-center gap-1 text-sm text-white/80">
+          {shelves.map((shelf) => (
+            <div key={shelf.id} className="group relative">
+              <Link
+                href={shelf.href}
+                data-funnel-shelf={shelf.id}
+                data-funnel-target="menu"
+                className="flex items-center gap-1 rounded-full px-3 py-2 font-medium hover:bg-white/10 hover:text-white"
+              >
+                {t(shelf.labelKey)}
+                <ChevronDown className="h-3.5 w-3.5 opacity-70 transition-transform group-hover:rotate-180" />
+              </Link>
+              <div className="invisible absolute left-0 top-full z-40 w-80 pt-1 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d2547] shadow-2xl">
+                  {shelf.items.map((item) => (
+                    <Link
+                      key={item.target}
+                      href={item.href}
+                      data-funnel-shelf={shelf.id}
+                      data-funnel-target={item.target}
+                      className="block px-4 py-2.5 text-sm text-white/80 hover:bg-white/10 hover:text-white"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ))}
         </nav>
 
         <div className="flex items-center gap-2">
@@ -175,40 +299,133 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
               </Button>
             </>
           )}
+          <button
+            type="button"
+            onClick={() => setMobileOpen((v) => !v)}
+            aria-expanded={mobileOpen}
+            aria-label={t('shMenu')}
+            className="flex h-10 w-10 items-center justify-center rounded-full text-white/80 hover:bg-white/10 hover:text-white lg:hidden"
+          >
+            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
         </div>
       </div>
+
+      {/* Prateleiras — mobile: painel com as 5 prateleiras agrupadas. */}
+      {mobileOpen && (
+        <nav className="border-t border-white/10 px-4 py-4 lg:hidden">
+          <div className="grid gap-5 sm:grid-cols-2">
+            {shelves.map((shelf) => (
+              <div key={shelf.id}>
+                <Link
+                  href={shelf.href}
+                  data-funnel-shelf={shelf.id}
+                  data-funnel-target="menu"
+                  onClick={() => setMobileOpen(false)}
+                  className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]"
+                >
+                  {t(shelf.labelKey)}
+                </Link>
+                <div className="mt-2 space-y-1">
+                  {shelf.items.map((item) => (
+                    <Link
+                      key={item.target}
+                      href={item.href}
+                      data-funnel-shelf={shelf.id}
+                      data-funnel-target={item.target}
+                      onClick={() => setMobileOpen(false)}
+                      className="block py-1 text-sm text-white/80 hover:text-white"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </nav>
+      )}
     </header>
   );
 }
 
 export function SiteFooter() {
   const { t } = useLang();
+  const shelves = useShelves();
   return (
     <footer className="bg-[#0b1e3a]">
-      <div className="mx-auto max-w-6xl px-4 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-sm text-[#cbd5e1]">
-        <div>
-          © {new Date().getFullYear()} HANGAR 101 — {t('hmFooter')}
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        {/* Fase 1: o rodapé ganha as colunas das prateleiras; as
+            páginas institucionais (Instructions/About/Help) que saem
+            do cabeçalho vivem na linha de baixo, com Terms/Privacy. */}
+        <div className="grid gap-8 md:grid-cols-[1.2fr_repeat(5,1fr)]">
+          <div className="space-y-3">
+            <div className="flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-2xl border border-white/14 bg-white/10">
+                <Image src="/home/logo.svg" alt="HANGAR 101" width={26} height={26} />
+              </div>
+              <div className="text-sm font-semibold text-white">HANGAR 101</div>
+            </div>
+            <p className="max-w-xs text-sm leading-relaxed text-[#cbd5e1]">{t('hmFooter')}</p>
+          </div>
+          {shelves.map((shelf) => (
+            <div key={shelf.id}>
+              <Link
+                href={shelf.href}
+                data-funnel-shelf={shelf.id}
+                data-funnel-target="footer"
+                className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]"
+              >
+                {t(shelf.labelKey)}
+              </Link>
+              <div className="mt-3 space-y-1.5">
+                {shelf.items.slice(0, 5).map((item) => (
+                  <Link
+                    key={item.target}
+                    href={item.href}
+                    data-funnel-shelf={shelf.id}
+                    data-funnel-target={item.target}
+                    className="block text-sm text-[#cbd5e1] hover:text-white"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
-        <div className="flex items-center gap-4">
-          <Link className="hover:text-white" href={ROUTES.terms}>
-            {t('prTerms')}
-          </Link>
-          <Link className="hover:text-white" href={ROUTES.privacy}>
-            {t('prPrivacy')}
-          </Link>
-          <Link className="hover:text-white" href={ROUTES.feedback}>
-            {t('hmFeedback')}
-          </Link>
-          {SUPPORT_URL ? (
-            <a
-              className="hover:text-white"
-              href={SUPPORT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t('supFooter')}
-            </a>
-          ) : null}
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-sm text-[#cbd5e1] md:flex-row md:items-center">
+          <div>© {new Date().getFullYear()} HANGAR 101</div>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link className="hover:text-white" href={ROUTES.instructions}>
+              {t('hmInstructions')}
+            </Link>
+            <Link className="hover:text-white" href={ROUTES.about}>
+              {t('hmAbout')}
+            </Link>
+            <Link className="hover:text-white" href={ROUTES.help}>
+              {t('hmHelp')}
+            </Link>
+            <Link className="hover:text-white" href={ROUTES.terms}>
+              {t('prTerms')}
+            </Link>
+            <Link className="hover:text-white" href={ROUTES.privacy}>
+              {t('prPrivacy')}
+            </Link>
+            <Link className="hover:text-white" href={ROUTES.feedback}>
+              {t('hmFeedback')}
+            </Link>
+            {SUPPORT_URL ? (
+              <a
+                className="hover:text-white"
+                href={SUPPORT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t('supFooter')}
+              </a>
+            ) : null}
+          </div>
         </div>
       </div>
     </footer>

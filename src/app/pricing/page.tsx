@@ -495,24 +495,48 @@ function OverviewFamilyCard({
   );
 }
 
+/* Fase 1 da reorganização (16/dez/2026): cada painel do /pricing
+   declara a prateleira a que pertence + a linha "o que você compra"
+   da prateleira — o visitante sabe sempre onde está no mapa e o que
+   está a comprar, sem mudar preços, produtos nem acessos. */
+function ShelfCaption({ shelf, caption }: { shelf: string; caption: string }) {
+  return (
+    <div className="space-y-0.5">
+      <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+        {shelf}
+      </div>
+      <p className="text-sm text-[#64748b]">{caption}</p>
+    </div>
+  );
+}
+
 function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
   const { t } = useLang();
   const fam = getFamily('fam');
   const famFrom = minOneTimeFounding(fam);
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
       <div className="grid gap-4 sm:grid-cols-2">
         {FAMILIES.filter((f) => f.id !== 'fam').map((f) => (
           <OverviewFamilyCard key={f.id} family={f} onOpen={onOpen} />
         ))}
       </div>
-      {/* Faixa transversal: Logbook e FAM sem aba própria de planos. */}
+      {/* Faixa transversal: Logbook e FAM sem aba própria de planos.
+          Fase 1: cada faixa declara a sua prateleira (o logbook é
+          Career; o FAM é a Prateleira 2). */}
       <div className="space-y-3">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+          {t('shCareer')}
+        </div>
         <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
           <p className="flex-1 text-sm font-medium text-[#0d213f]">
             {fill(t('pvLogbookStrip'), { price: ONE_TIME_PRICE.logbook })}
           </p>
           <LogbookBuy />
+        </div>
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+          {t('shFam')}
         </div>
         <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
           <div className="flex flex-1 items-center gap-3">
@@ -536,6 +560,7 @@ function AmePanel() {
   const { t } = useLang();
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
         {t('pvAmeHeading')}
       </h2>
@@ -615,6 +640,7 @@ function FaaPanel() {
   const { t } = useLang();
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
         {t('prFaaHeading')}
       </h2>
@@ -649,6 +675,7 @@ function AnacPanel() {
   const { t } = useLang();
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
         {t('prAnacHeading')}
       </h2>
@@ -753,6 +780,7 @@ function EasaPanel() {
   const { t } = useLang();
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
         {t('prEasaHeading')}
       </h2>
@@ -787,6 +815,7 @@ function FamPanel() {
   const { t, lang } = useLang();
   return (
     <div className="space-y-4">
+      <ShelfCaption shelf={t('shFam')} caption={t('shBuyFam')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
         {t('pvFamHeading')}
       </h2>
@@ -868,8 +897,14 @@ function TrainingPanel() {
   if (!courses.length) return null;
   return (
     <div className="space-y-4">
+      {/* Fase 1 (decisão 1 do dono): o painel do Training passa a
+          chamar-se pelo nome da prateleira — Continuing Training —
+          com a linha "o que você compra" da prateleira (grátis na
+          fundação). A chave antiga pvTrainingHeading fica no
+          dicionário por compatibilidade. */}
+      <ShelfCaption shelf={t('shTraining')} caption={t('shBuyTraining')} />
       <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
-        {t('pvTrainingHeading')}
+        {t('shTraining')}
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('trNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">

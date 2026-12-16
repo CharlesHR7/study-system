@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -41,6 +42,16 @@ function Bullet({ children }: { children: React.ReactNode }) {
     </li>
   );
 }
+
+// Metadata da Fase 1 (decisão 6, 16/dez/2026): título/descrição
+// próprios + canonical; sem hreflang (a língua é preferência do
+// cliente sobre o mesmo URL).
+export const metadata: Metadata = {
+  title: 'How to Use Hangar 101',
+  description:
+    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization and Continuing Training — the complete guide to the house.',
+  alternates: { canonical: '/instructions' },
+};
 
 export default async function InstructionsPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
