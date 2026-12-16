@@ -8,6 +8,7 @@ import { ArrowRight, Mail, User } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, LanguageSwitcher } from '@/lib/i18n';
+import { FunnelClickTracker } from '@/components/analytics/FunnelClickTracker';
 
 import { Button } from '@/components/ui/button';
 
@@ -106,6 +107,9 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
   }, [signedInProp]);
   return (
     <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
+      {/* D6: ouvinte delegado dos cliques nas prateleiras
+          (data-funnel-shelf) — não renderiza nada. */}
+      <FunnelClickTracker />
       <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
         <Link href={ROUTES.landing} className="flex items-center gap-3">
           <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">

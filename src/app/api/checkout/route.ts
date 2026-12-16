@@ -3,6 +3,7 @@ import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
 import { getProduct } from '@/lib/families';
 import { resolveUpgrade } from '@/lib/upgradeServer';
+import { recordFunnelEvent } from '@/lib/funnel.server';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
 export async function POST(req: NextRequest) {
@@ -175,6 +176,16 @@ export async function POST(req: NextRequest) {
       : // Compras únicas também geram fatura no Stripe (assinatura já
         // fatura automaticamente) — é a fatura do histórico de compras.
         { invoice_creation: { enabled: true } }),
+  });
+
+  // D6: início de checkout (a sessão do Stripe nasceu). A compra em
+  // si vive em Purchase/webhook — aqui grava-se só o passo do funil.
+  // Fail-soft: nunca pode partir uma venda.
+  await recordFunnelEvent({
+    name: 'checkout_start',
+    userId,
+    path: '/app/checkout',
+    meta: { licence, planType },
   });
 
   return NextResponse.json({ ok: true, url: checkout.url });

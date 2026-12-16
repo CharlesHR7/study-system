@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/react';
 import './globals.css';
 import { LanguageProvider } from '@/lib/i18n';
 
@@ -61,6 +62,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.className} ame-bg antialiased`}>
         <LanguageProvider>{children}</LanguageProvider>
+        {/* D6 (16/dez/2026): pageviews via Vercel Analytics — sem
+            cookies nem fingerprinting; os eventos do topo do funil
+            são próprios (lib/funnel.ts → /api/events → FunnelEvent). */}
+        <Analytics />
       </body>
     </html>
   );

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 import { getSessionUser } from '@/lib/serverAuth';
+import { recordFunnelEvent } from '@/lib/funnel.server';
 import {
   READINESS_QUESTION_COUNT,
   READINESS_SECONDS,
@@ -27,6 +28,13 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ ok: false, error: 'Unknown track' }, { status: 400 });
   }
   const questions = await drawReadiness(track);
+  // D6: início do readiness (fail-soft — nunca parte o diagnóstico).
+  await recordFunnelEvent({
+    name: 'readiness_start',
+    userId: user.id,
+    path: '/app/easa/readiness',
+    meta: { track },
+  });
   return NextResponse.json({
     ok: true,
     track,
@@ -58,5 +66,17 @@ export async function POST(req: NextRequest) {
     : null;
 
   const score = await scoreReadiness(track, answers);
+  // D6: conclusão do readiness, com o resultado agregado (sem chave
+  // de respostas — o evento guarda só a nota e o veredicto).
+  await recordFunnelEvent({
+    name: 'readiness_complete',
+    userId: user.id,
+    path: '/app/easa/readiness',
+    meta: {
+      track,
+      pct: score.pct,
+      passed: score.passed,
+    },
+  });
   return NextResponse.json({ ok: true, track, elapsedSeconds, ...score });
 }

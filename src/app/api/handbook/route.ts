@@ -7,6 +7,7 @@ import {
   throttleLockMinutes,
 } from '@/lib/loginThrottle';
 import { sendSiteMessageMail } from '@/lib/contactMail';
+import { recordFunnelEvent } from '@/lib/funnel.server';
 
 // Captura do Handbook Part-66 (item 4 do plano de ataque, 16/dez/2026).
 //
@@ -81,6 +82,15 @@ export async function POST(req: NextRequest) {
       { status: 500 },
     );
   }
+
+  // D6: o lead também entra no funil como evento (a linha Feedback
+  // continua a ser o registo do pedido; o evento é só a contagem do
+  // passo do funil). Fail-soft — nunca parte a captura.
+  await recordFunnelEvent({
+    name: 'handbook_lead',
+    userId: user?.id ?? null,
+    path: '/handbook',
+  });
 
   // Camada 2 — notificação por email ao dono (nunca bloqueia).
   const mail = await sendSiteMessageMail({

@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, RotateCcw, XCircle } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
+import { trackFunnelEvent } from '@/lib/funnelClient';
 import { Button } from '@/components/ui/button';
 
 // Quiz público de amostra AME (sem registo) — cliente.
@@ -75,6 +76,25 @@ export default function SampleQuiz() {
   useEffect(() => {
     void load();
   }, [load]);
+
+  // D6: início/conclusão do quiz no funil (beacon anónimo, uma vez
+  // por entrada em cada fase — recomeçar volta a contar como início,
+  // que é o comportamento honesto). O GET da API é cacheável por
+  // desenho, por isso o evento nasce aqui, onde a pessoa está.
+  const funnelPhaseRef = React.useRef<Phase>('loading');
+  useEffect(() => {
+    if (funnelPhaseRef.current === phase) return;
+    funnelPhaseRef.current = phase;
+    if (phase === 'playing') {
+      trackFunnelEvent('sample_quiz_start');
+    } else if (phase === 'done') {
+      trackFunnelEvent('sample_quiz_complete', {
+        meta: { correct: correctCount, total: questions.length },
+      });
+    }
+    // correctCount/questions são lidos no momento da conclusão.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
 
   const current = questions[index];
 

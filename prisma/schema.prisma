@@ -457,6 +457,33 @@ model StudyUsage {
   @@index([userId, licenseId])
 }
 
+// Eventos do funil de aquisição (D6, decisão do proprietário
+// 16/dez/2026: instrumentar ANTES da Fase 1 da reorganização). Só o
+// TOPO ANÓNIMO do funil vive aqui — cliques nas prateleiras, sample
+// quiz, readiness, lead do handbook, início de checkout; do registo
+// para baixo o funil já são as tabelas User/StudySession/Purchase.
+// Acesso por RAW SQL (lib/funnel.server.ts), fail-soft por desenho:
+// sem a tabela (funnel-events-prod.sql por correr), os eventos
+// perdem-se em silêncio e nenhum fluxo do aluno é afectado.
+// visitorId = cookie first-party aleatório (h101_vid); sem
+// fingerprinting e sem dados pessoais — userId só entra nos eventos
+// com sessão (readiness/checkout), como chave opaca.
+model FunnelEvent {
+  id        String   @id @default(cuid())
+  name      String // 'shelf_click' | 'sample_quiz_start' | 'sample_quiz_complete' | 'readiness_start' | 'readiness_complete' | 'handbook_lead' | 'checkout_start'
+  visitorId String?
+  isNew     Boolean?
+  userId    String?
+  lang      String?
+  path      String?
+  shelf     String? // 'exams' | 'fam' | 'training' | 'career' | 'house'
+  meta      String? // JSON curto (alvo do clique, trilha, nota, licença…)
+  createdAt DateTime @default(now())
+
+  @@index([name, createdAt])
+  @@index([createdAt])
+}
+
 model Logbook {
   id        String   @id @default(cuid())
   createdAt DateTime @default(now())
