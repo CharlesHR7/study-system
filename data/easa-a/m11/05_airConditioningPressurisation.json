@@ -1229,7 +1229,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "In a reverse bootstrap air cycle system, the expansion turbine differs from a bootstrap turbine in that it drives:",
+    "stem": "In a reverse bootstrap air cycle system, the arrangement differs from the normal bootstrap arrangement in that the turbine drives:",
     "options": [
       {
         "id": "A",
@@ -1241,7 +1241,7 @@
       },
       {
         "id": "C",
-        "text": "a fan that draws cooling air through the heat exchanger, instead of a compressor"
+        "text": "a compressor, but the charge air passes through the turbine before it reaches the compressor"
       }
     ],
     "correctOptionId": "C",
@@ -1255,9 +1255,9 @@
       }
     ],
     "explanation": {
-      "correct": "In the reverse bootstrap arrangement there is no compressor stage: the turbine's shaft power drives a fan that pulls ram cooling air through the heat exchanger, which suits systems where supply pressure is already adequate.",
+      "correct": "In the reversed bootstrap the turbine still drives a compressor on the common shaft; what is reversed is the order of flow — the charge air passes through the turbine first and then through the compressor, which discharges it and creates suction downstream of the turbine.",
       "whyOthersAreWrong": {
-        "A": "Driving a compressor on the turbine shaft is exactly the bootstrap arrangement, not the reverse bootstrap.",
+        "A": "That is the normal bootstrap flow order — compressor before turbine. The reversed system reverses the order; it does not remove the compressor.",
         "B": "The ACM turbine is a pneumatic/mechanical device on a common shaft; it does not drive a generator."
       }
     },
