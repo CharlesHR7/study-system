@@ -616,15 +616,15 @@
    },
    {
     "id": "B",
-    "text": "Fill the crack with plastic cement under pressure"
+    "text": "Fill the crack with plastic cement under pressure, worked in to seal the surface"
    },
    {
     "id": "C",
-    "text": "Sand along the full length of the crack with coarse paper"
+    "text": "Sand along the full length of the crack with coarse paper, over the whole damaged area"
    },
    {
     "id": "D",
-    "text": "Heat the panel until the crack closes"
+    "text": "Heat the panel until the crack closes, until the softened edges flow back together"
    }
   ],
   "correctOptionId": "A",
@@ -676,11 +676,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Welding uses electricity and brazing always uses a torch"
+    "text": "Welding uses electricity and brazing always uses a torch, because each process is defined by the heat source it uses in the shop"
    },
    {
     "id": "B",
-    "text": "In welding the filler melts first; in brazing the base metal melts first"
+    "text": "In welding the filler melts first; in brazing the base metal melts first, with the filler rod melting well before any part of the work itself"
    },
    {
     "id": "C",
@@ -688,7 +688,7 @@
    },
    {
     "id": "D",
-    "text": "There is no difference; the terms describe the same process"
+    "text": "There is no difference; the terms describe the same process, and either word may be used for any heated metal joint in the shop"
    }
   ],
   "correctOptionId": "C",
@@ -740,7 +740,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Brazed joints are stronger than welds, so welding is unnecessary and pointless"
+    "text": "Brazed joints are stronger than welds, so welding is unnecessary and pointless, because brazing always produces the stronger joint anyway"
    },
    {
     "id": "D",
@@ -748,11 +748,11 @@
    },
    {
     "id": "B",
-    "text": "Grinding is permitted on a weld, but only with a brass brush"
+    "text": "Grinding is permitted on a weld, but only with a brass brush, provided the grinding is done slowly and the weld is kept cool"
    },
    {
     "id": "C",
-    "text": "Old weld material may be left in place if the new weld fully covers it and is sound"
+    "text": "Old weld material may be left in place if the new weld fully covers it and is sound, if the finished joint looks sound"
    }
   ],
   "correctOptionId": "D",
@@ -940,15 +940,15 @@
    },
    {
     "id": "A",
-    "text": "Blind rivets are acceptable there if one extra rivet is added for strength"
+    "text": "Blind rivets are acceptable there if one extra rivet is added for strength, to make up for the lower clamping strength of a blind fastener in that location"
    },
    {
     "id": "B",
-    "text": "Blind rivets are acceptable there if they are the same diameter as the original rivets that were removed"
+    "text": "Blind rivets are acceptable there if they are the same diameter as the original rivets that were removed, and installed with the same spacing as the rivets that were removed"
    },
    {
     "id": "D",
-    "text": "Blind rivets are acceptable there if safety wire is added after installation of the rivets"
+    "text": "Blind rivets are acceptable there if safety wire is added after installation of the rivets, passed through the rivet holes to lock each fastener in place after setting"
    }
   ],
   "correctOptionId": "C",
@@ -958,6 +958,134 @@
     "A": "Adding a rivet does not remove the prohibition for hinge brackets or the need for authorization.",
     "B": "Matching diameter does not change the locking characteristics that make blind rivets unsuitable for this location.",
     "D": "Safety wire is not a substitute for a driven rivet in a prohibited blind-rivet location."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Aircraft fabrics",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.2",
+    "title": "Aircraft fabrics"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 2 — Aircraft Fabric Covering, Table 2-1 (fabric grades)",
+    "note": "Grade A fabric is required for aircraft with a never-exceed speed of 160 mph or greater; intermediate grade is used below 160 mph."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "A03"
+  ],
+  "id": "SP-100-016",
+  "stem": "Under AC 43.13-1B, Grade A aircraft fabric is required on aircraft whose never-exceed speed (VNE) is in which range?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Less than 100 mph"
+   },
+   {
+    "id": "B",
+    "text": "160 mph or more"
+   },
+   {
+    "id": "C",
+    "text": "More than 200 mph only"
+   },
+   {
+    "id": "D",
+    "text": "More than 250 mph only"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B Table 2-1 selects fabric grade by aircraft speed: Grade A fabric is required for aircraft with a never-exceed speed of 160 mph or greater; intermediate-grade fabric is used on aircraft below 160 mph (lighter grades serve gliders and very slow aircraft).",
+   "whyOthersAreWrong": {
+    "A": "Aircraft below 100 mph VNE use intermediate or light-grade fabric, not Grade A.",
+    "C": "The Grade A threshold is 160 mph, not 200 mph; aircraft between 160 and 200 mph already require Grade A.",
+    "D": "250 mph is not an AC 43.13-1B fabric-grade boundary."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Basic welding",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.5",
+    "title": "Basic welding"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4 — Welding, oxy-acetylene flames",
+    "note": "The carburizing flame has excess acetylene and three zones with an intermediate feather; the neutral flame has balanced proportions; the oxidizing flame has excess oxygen."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "A05"
+  ],
+  "id": "SP-100-017",
+  "stem": "An oxy-acetylene welding flame shows three distinct zones, with a long, feathery intermediate cone of excess acetylene. What type of flame is this?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A neutral flame, with balanced oxygen and acetylene"
+   },
+   {
+    "id": "B",
+    "text": "An oxidizing flame, with a clear excess of oxygen"
+   },
+   {
+    "id": "C",
+    "text": "A carburizing (reducing) flame"
+   },
+   {
+    "id": "D",
+    "text": "A backfire flame, burning back inside the torch tip"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A carburizing (reducing) flame has excess acetylene and shows three zones, including the long intermediate 'feather'. A neutral flame — equal oxygen and acetylene — has a clean, well-defined inner cone and is the flame used for most aircraft welding.",
+   "whyOthersAreWrong": {
+    "A": "A neutral flame has a single well-defined inner cone with no feather; it is produced with balanced gas proportions.",
+    "B": "An oxidizing flame has excess oxygen, a short pointed inner cone and a hissing sound — the opposite imbalance to the one described.",
+    "D": "'Backfire' is a malfunction event (the flame popping back into the tip), not a flame type classified by gas proportions."
    }
   }
  }

@@ -166,7 +166,7 @@
   "options": [
    {
     "id": "B",
-    "text": "The screw is too hard; strike the screwdriver handle with a hammer while turning"
+    "text": "The screw is too hard; strike the screwdriver handle with a hammer while turning, to seat the tip in the recess"
    },
    {
     "id": "A",
@@ -174,11 +174,11 @@
    },
    {
     "id": "C",
-    "text": "The driver is too long; use the shortest driver available regardless of tip fit"
+    "text": "The driver is too long; use the shortest driver available regardless of tip fit, since a short driver grips better"
    },
    {
     "id": "D",
-    "text": "The recess is worn; use pliers on the screw head instead"
+    "text": "The recess is worn; use pliers on the screw head instead, and turn the screw out with them"
    }
   ],
   "correctOptionId": "A",
@@ -230,15 +230,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Use both tools carefully, because the damage is only cosmetic"
+    "text": "Use both tools carefully, because the damage is only cosmetic, since neither defect affects the working face of either tool"
    },
    {
     "id": "B",
-    "text": "Use the chisel but not the hammer, because the chisel head damage does not affect safety"
+    "text": "Use the chisel but not the hammer, because the chisel head damage does not affect safety, as its head is not a striking face"
    },
    {
     "id": "D",
-    "text": "Grind the chisel head while it is still hot from use and tape the hammer handle"
+    "text": "Grind the chisel head while it is still hot from use and tape the hammer handle, then return both tools to use"
    },
    {
     "id": "C",
@@ -342,7 +342,11 @@
   "version": 1,
   "references": [
    {
-    "locator": "Reference pending — a solid source for this item is being verified."
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "9.0",
+    "locator": "Shop safety — bench grinders and grinding wheels (ring test)",
+    "note": "Before mounting, a grinding wheel is ring-tested: suspended and tapped lightly, a sound wheel gives a clear ringing tone; a cracked wheel gives a dull thud and must not be used."
    }
   ],
   "difficulty": 1,
@@ -402,7 +406,11 @@
   "version": 1,
   "references": [
    {
-    "locator": "Reference pending — a solid source for this item is being verified."
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "9.0",
+    "locator": "Shop safety — bench grinders and grinding wheels (speed rating)",
+    "note": "A grinding wheel must never be operated above the maximum speed marked on the wheel; an underspeed-rated wheel can burst at grinder speed."
    }
   ],
   "difficulty": 3,
@@ -414,15 +422,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Mount the wheel and run it, because the rating includes a large safety margin"
+    "text": "Mount the wheel and run it, because the rating includes a large safety margin, covering the stresses of grinding"
    },
    {
     "id": "C",
-    "text": "Mount the wheel but grind only with light pressure to stay safe"
+    "text": "Mount the wheel but grind only with light pressure to stay safe, since light pressure is safer"
    },
    {
     "id": "D",
-    "text": "Mount the wheel and remove the guard so a failure is visible sooner"
+    "text": "Mount the wheel and remove the guard so a failure is visible sooner, so cracks can be seen early"
    },
    {
     "id": "B",
@@ -754,7 +762,7 @@
    "correct": "An outside micrometer is the precision instrument for an outside diameter with a 0.001-inch tolerance; it reads directly to 0.001 inch with a controlled measuring feel.",
    "whyOthersAreWrong": {
     "A": "A steel rule cannot resolve or guarantee 0.001 inch.",
-    "B": "A caliper used on a dirty part adds error, and caliper technique cannot reliably hold this tolerance.",
+    "B": "A vernier caliper resolves at best 0.001 inch — the same as the whole tolerance — so it cannot reliably verify a ±0.001 inch dimension; the micrometer's controlled measuring feel and finer discrimination are required.",
     "D": "Transferring with dividers adds a second reading error and cannot hold 0.001 inch."
    }
   }
@@ -926,7 +934,7 @@
   "options": [
    {
     "id": "B",
-    "text": "Another voltage check with a higher range, which will show the break directly"
+    "text": "Another voltage check with a higher range, which will show the break directly, using a higher range on the meter"
    },
    {
     "id": "A",
@@ -934,11 +942,11 @@
    },
    {
     "id": "C",
-    "text": "A current check with the meter leads placed in parallel across the load"
+    "text": "A current check with the meter leads placed in parallel across the load, across the load terminals"
    },
    {
     "id": "D",
-    "text": "A resistance check with the power on, which should show zero ohms for a good wire"
+    "text": "A resistance check with the power on, which should show zero ohms for a good wire, while the circuit is powered"
    }
   ],
   "correctOptionId": "A",

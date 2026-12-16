@@ -250,7 +250,7 @@
    "correct": "A NiCd cell produces about 1.2 V and uses potassium hydroxide as its electrolyte.",
    "whyOthersAreWrong": {
     "B": "2 V per cell and sulfuric acid describe a lead-acid battery, not a NiCd.",
-    "C": "That electrolyte behaviour is not the identifying NiCd characteristic, and cross-applying lead-acid behaviour leads to servicing errors.",
+    "C": "This reverses NiCd behaviour: on discharge the plates absorb electrolyte and the level falls; the level rises on charge and is highest at full charge — water is therefore added only to a fully charged NiCd battery.",
     "D": "NiCd and lead-acid batteries must be serviced separately; mixing tools or areas risks cross-contamination of electrolytes."
    }
   }
@@ -744,15 +744,15 @@
   "options": [
    {
     "id": "B",
-    "text": "The jumper is made extra long so it can flex, and it is attached over the painted surface"
+    "text": "The jumper is made extra long so it can flex, and it is attached over the painted surface, to allow for movement in service"
    },
    {
     "id": "C",
-    "text": "The jumper is attached with solder only, with no mechanical fastener"
+    "text": "The jumper is attached with solder only, with no mechanical fastener, and no other connection to the structure is provided"
    },
    {
     "id": "D",
-    "text": "Each connection may measure up to 0.3 ohm, because bonding carries no load current"
+    "text": "Each connection may measure up to 0.3 ohm, because bonding carries no load current, a value accepted for connections of this kind"
    },
    {
     "id": "A",
@@ -774,16 +774,16 @@
   "examCode": "SP",
   "tcSectionCode": "2.0",
   "tcSectionTitle": "Electricity and Electronics",
-  "tcTopicCode": "2.9",
-  "tcTopicTitle": "Semiconductors",
+  "tcTopicCode": "2.16",
+  "tcTopicTitle": "Diodes",
   "topicPath": [
    {
     "code": "2.0",
     "title": "Electricity and Electronics"
    },
    {
-    "code": "2.9",
-    "title": "Semiconductors"
+    "code": "2.16",
+    "title": "Diodes"
    }
   ],
   "questionType": "single_choice",
@@ -838,16 +838,16 @@
   "examCode": "SP",
   "tcSectionCode": "2.0",
   "tcSectionTitle": "Electricity and Electronics",
-  "tcTopicCode": "2.11",
-  "tcTopicTitle": "Motors",
+  "tcTopicCode": "2.12",
+  "tcTopicTitle": "AC and DC motors",
   "topicPath": [
    {
     "code": "2.0",
     "title": "Electricity and Electronics"
    },
    {
-    "code": "2.11",
-    "title": "Motors"
+    "code": "2.12",
+    "title": "AC and DC motors"
    }
   ],
   "questionType": "single_choice",
@@ -902,16 +902,16 @@
   "examCode": "SP",
   "tcSectionCode": "2.0",
   "tcSectionTitle": "Electricity and Electronics",
-  "tcTopicCode": "2.13",
-  "tcTopicTitle": "Circuit protection",
+  "tcTopicCode": "2.14",
+  "tcTopicTitle": "Fuses and circuit breakers",
   "topicPath": [
    {
     "code": "2.0",
     "title": "Electricity and Electronics"
    },
    {
-    "code": "2.13",
-    "title": "Circuit protection"
+    "code": "2.14",
+    "title": "Fuses and circuit breakers"
    }
   ],
   "questionType": "single_choice",
@@ -933,11 +933,11 @@
    "V07"
   ],
   "id": "SP-020-015",
-  "stem": "A circuit breaker keeps tripping on a newly installed circuit, and the load is within its limits. Analysis shows the breaker rating is higher than the current rating of the wire it feeds. What is the correct conclusion and action?",
+  "stem": "During an installation review of a newly installed circuit, the load is within its limits, but analysis shows the breaker rating is higher than the current rating of the wire it feeds. What is the correct conclusion and action?",
   "options": [
    {
     "id": "A",
-    "text": "This is acceptable, because circuit breakers are installed to protect the equipment, not the wire"
+    "text": "This is acceptable, because circuit breakers are installed to protect the equipment, not the wire, since the equipment protects itself internally"
    },
    {
     "id": "D",
@@ -945,11 +945,11 @@
    },
    {
     "id": "B",
-    "text": "Hold the breaker closed during operation, because aircraft breakers are designed to be used as switches"
+    "text": "Hold the breaker closed during operation, because aircraft breakers are designed to be used as switches, keeping it closed for the whole flight"
    },
    {
     "id": "C",
-    "text": "Replace the breaker with an automatic-reset type, which AC 43.13-1B recommends for aircraft"
+    "text": "Replace the breaker with an automatic-reset type, which AC 43.13-1B recommends for aircraft, since it resets itself when the fault clears"
    }
   ],
   "correctOptionId": "D",
@@ -959,6 +959,774 @@
     "A": "The purpose is reversed: breakers protect the wiring; equipment protection is secondary.",
     "B": "Using a breaker as a switch is not recommended and holding a trip-free breaker closed defeats its protection; trip-free breakers open regardless of control position (para 11-50).",
     "C": "Automatic-reset circuit breakers are specifically not recommended as aircraft circuit protection devices (para 11-50)."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.10",
+  "tcTopicTitle": "Boolean expression, logic gates and truth tables",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.10",
+    "title": "Boolean expression, logic gates and truth tables"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — digital logic fundamentals",
+    "note": "The AND gate output is high only when all inputs are high; the OR gate output is high when any input is high; the NOT gate inverts its input."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-016",
+  "stem": "In digital logic, what is the output of an AND gate when one input is high (1) and the other input is low (0)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1, because a single high input is enough to drive the output high"
+   },
+   {
+    "id": "B",
+    "text": "0, because an AND gate always inverts the state of its first input"
+   },
+   {
+    "id": "C",
+    "text": "1, because an AND gate adds its two inputs together"
+   },
+   {
+    "id": "D",
+    "text": "0, because an AND gate output is high only when all of its inputs are high"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "An AND gate produces a high (1) output only when every input is high. With inputs 1 and 0, one input is low, so the output is 0 — as shown in the AND truth table (00→0, 01→0, 10→0, 11→1).",
+   "whyOthersAreWrong": {
+    "A": "One high input driving the output high describes an OR gate, not an AND gate.",
+    "B": "Inversion is the NOT function; an AND gate does not invert any input.",
+    "C": "Logic gates do not add their inputs; the AND function is a logical product — all inputs must be present for an output."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.10",
+  "tcTopicTitle": "Boolean expression, logic gates and truth tables",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.10",
+    "title": "Boolean expression, logic gates and truth tables"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — digital logic fundamentals",
+    "note": "OR gate truth table: 00→0, 01→1, 10→1, 11→1. AND: high only at 11. NAND: low only at 11."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-017",
+  "stem": "A logic gate produces a high (1) output for input combinations 01, 10 and 11, and a low (0) output only for input combination 00. Which gate is it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An AND gate"
+   },
+   {
+    "id": "B",
+    "text": "A NOT gate"
+   },
+   {
+    "id": "C",
+    "text": "An OR gate"
+   },
+   {
+    "id": "D",
+    "text": "A NAND gate"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The described truth table — output high whenever at least one input is high, low only when both inputs are low — is the OR function.",
+   "whyOthersAreWrong": {
+    "A": "An AND gate is high only for input 11; it would be low for 01 and 10.",
+    "B": "A NOT gate has a single input and simply inverts it; it cannot have the two-input truth table described.",
+    "D": "A NAND gate is the inverse of AND: it is low only for input 11, the opposite pattern to the one described."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.16",
+  "tcTopicTitle": "Diodes",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.16",
+    "title": "Diodes"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — semiconductor devices",
+    "note": "A zener diode is operated in reverse breakdown at its rated zener voltage to provide voltage regulation or a stable reference voltage."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-018",
+  "stem": "What is a zener diode specifically designed to do in an aircraft electrical circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conduct in reverse breakdown at a controlled voltage, so it can be used for voltage regulation"
+   },
+   {
+    "id": "B",
+    "text": "Emit light whenever forward current passes through it, so it can be used as a panel indicator"
+   },
+   {
+    "id": "C",
+    "text": "Store electrical charge and release it slowly, so it can smooth out voltage spikes"
+   },
+   {
+    "id": "D",
+    "text": "Block current in both directions until a set voltage is reached, then fail open permanently"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A zener diode is designed to operate in its reverse-breakdown (zener) region at a precise, controlled voltage without damage. Connected in reverse across a supply, it holds that voltage nearly constant, which makes it useful as a simple voltage regulator or reference.",
+   "whyOthersAreWrong": {
+    "B": "Emitting light under forward current describes an LED, a different device; a zener's special property is controlled reverse breakdown.",
+    "C": "Storing and releasing charge describes a capacitor, not a diode of any type.",
+    "D": "A zener does not fail when it reaches its breakdown voltage — operating in that region is its normal, designed mode."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.17",
+  "tcTopicTitle": "Transistors",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.17",
+    "title": "Transistors"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — semiconductor devices",
+    "note": "A small base-emitter current controls a larger collector-emitter current; the ratio between them is the transistor's current gain."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-019",
+  "stem": "What is the basic operating principle of a transistor used in an aircraft electronic circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A large current between the emitter and the base is used to switch a small collector current"
+   },
+   {
+    "id": "B",
+    "text": "A small current at the base controls a much larger current between the collector and the emitter"
+   },
+   {
+    "id": "C",
+    "text": "Heat produced at the collector junction is converted directly into electrical energy"
+   },
+   {
+    "id": "D",
+    "text": "The emitter and collector are mechanically switched by a small electromagnet"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In a transistor, a small base current controls a much larger collector-to-emitter current. This current gain is what allows a transistor to amplify signals or to act as an electronically controlled switch.",
+   "whyOthersAreWrong": {
+    "A": "The relationship is the reverse: the base current is the small controlling current, and the collector current is the large controlled current.",
+    "C": "Converting heat into electricity describes a thermoelectric device, not a transistor.",
+    "D": "Mechanical switching by an electromagnet describes a relay; a transistor has no moving parts."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.17",
+  "tcTopicTitle": "Transistors",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.17",
+    "title": "Transistors"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — semiconductor devices",
+    "note": "A transistor used as a switch is driven between saturation (base current applied, device on) and cutoff (no base current, device off)."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-020",
+  "stem": "A transistor is used as an electronic switch in a control circuit. What happens when the base current is removed completely?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The transistor stays on, because it latches until its power supply is removed"
+   },
+   {
+    "id": "B",
+    "text": "The transistor turns fully on, because the collector takes over the base function"
+   },
+   {
+    "id": "C",
+    "text": "The transistor turns off (cutoff), and collector current stops flowing"
+   },
+   {
+    "id": "D",
+    "text": "The transistor is destroyed, because a transistor must never lose base current while powered"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A transistor switch has two states: with base current applied it is driven on (saturation); with base current removed it goes to cutoff and collector current stops. Removing base drive is the normal way to switch it off.",
+   "whyOthersAreWrong": {
+    "A": "Latching until power removal describes a thyristor/SCR behaviour, not an ordinary transistor switch.",
+    "B": "The collector cannot take over the base function; without base current there is no collector current path control and the device cuts off.",
+    "D": "Cutoff is a normal, non-destructive operating state of a transistor switch."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.19",
+  "tcTopicTitle": "Number systems",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.19",
+    "title": "Number systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — number systems",
+    "note": "Binary digits carry place values of 1, 2, 4, 8, 16… from right to left; the decimal value is the sum of the values of the 1 bits."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-021",
+  "stem": "What is the decimal (base 10) equivalent of the binary number 1010?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8"
+   },
+   {
+    "id": "B",
+    "text": "12"
+   },
+   {
+    "id": "C",
+    "text": "10"
+   },
+   {
+    "id": "D",
+    "text": "20"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Binary place values are powers of two: 1010 = (1 × 8) + (0 × 4) + (1 × 2) + (0 × 1) = 8 + 2 = 10 in decimal.",
+   "whyOthersAreWrong": {
+    "A": "8 is the value of the first bit alone (2³); the bit in the 2's place must also be added.",
+    "B": "12 would be binary 1100 (8 + 4); in 1010 the 4's place is 0.",
+    "D": "20 results from reading the binary digits as if they were decimal digits, which ignores the base-2 place values."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.19",
+  "tcTopicTitle": "Number systems",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.19",
+    "title": "Number systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — number systems",
+    "note": "Hexadecimal digits A–F represent 10–15; each hex place is worth 16 times the place to its right."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-022",
+  "stem": "What is the decimal (base 10) equivalent of the hexadecimal number 1A?",
+  "options": [
+   {
+    "id": "A",
+    "text": "16"
+   },
+   {
+    "id": "B",
+    "text": "26"
+   },
+   {
+    "id": "C",
+    "text": "20"
+   },
+   {
+    "id": "D",
+    "text": "32"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In hexadecimal, digits run 0–9 then A=10, B=11 … F=15. So 1A = (1 × 16) + (10 × 1) = 16 + 10 = 26 in decimal.",
+   "whyOthersAreWrong": {
+    "A": "16 is only the value of the '1' in the sixteens place; the A (= 10 units) must be added.",
+    "C": "20 would come from treating A as 4; in hexadecimal A has the value 10.",
+    "D": "32 would be hexadecimal 20 (2 × 16); the number given is 1A, not 20."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.18",
+  "tcTopicTitle": "Electrical load analysis",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.18",
+    "title": "Electrical load analysis"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — aircraft electrical systems",
+    "note": "A loadmeter indicates the load being placed on the generator/alternator in percent of its rated output; a centre-zero ammeter shows battery charging or discharging current."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-023",
+  "stem": "What does an aircraft loadmeter indicate, as opposed to a centre-zero ammeter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The loadmeter indicates the output of the generator or alternator as a percentage of its rated capacity"
+   },
+   {
+    "id": "B",
+    "text": "The loadmeter indicates whether the battery is charging or discharging, expressed in amperes"
+   },
+   {
+    "id": "C",
+    "text": "The loadmeter indicates the total resistance of all the electrical loads connected to the bus"
+   },
+   {
+    "id": "D",
+    "text": "The loadmeter indicates the voltage remaining in the battery immediately after engine start"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A loadmeter is calibrated in percentage of the generating source's rated output, so the crew can see directly how much of the alternator or generator capacity is in use. A centre-zero ammeter, by contrast, shows battery charge or discharge current.",
+   "whyOthersAreWrong": {
+    "B": "Charge/discharge indication in amperes is the function of the centre-zero ammeter, not the loadmeter.",
+    "C": "No cockpit instrument measures the combined resistance of the connected loads.",
+    "D": "Battery condition is read from a voltmeter or battery test equipment, not from a loadmeter."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.18",
+  "tcTopicTitle": "Electrical load analysis",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.18",
+    "title": "Electrical load analysis"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Chapter 11 — electrical load analysis",
+    "note": "An electrical load analysis determines the total load the system must carry; continuous loads should not exceed approximately 80 percent of the alternator or generator rated output."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-024",
+  "stem": "An electrical load analysis of an aircraft with a 60-ampere alternator shows a total continuous load of 52 amperes. What is the correct conclusion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The installation is acceptable, because the total load is still below the alternator's 60-ampere nameplate rating, and short peaks above the continuous figure are normal in service"
+   },
+   {
+    "id": "B",
+    "text": "The load must be reduced or the source capacity increased, because continuous loads should not exceed 80 percent of the alternator rating (48 amperes)"
+   },
+   {
+    "id": "C",
+    "text": "The installation is acceptable if the battery is fully charged before every flight, since the battery makes up any difference between load and alternator output in flight"
+   },
+   {
+    "id": "D",
+    "text": "The load must be reduced to below 30 amperes, because continuous electrical loads are limited to one half of the alternator rating under all operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Load analysis practice limits the total continuous electrical load to about 80 percent of the alternator's rated output, leaving margin for intermittent loads and battery charging. 80 percent of 60 A is 48 A; a 52 A continuous load exceeds it, so load must be shed or capacity increased.",
+   "whyOthersAreWrong": {
+    "A": "Staying below the nameplate rating is not enough: the 80 percent continuous-load limit preserves margin for intermittent loads and for recharging the battery.",
+    "C": "A charged battery does not change the continuous-load limit; in flight the alternator must carry the load and still recharge the battery.",
+    "D": "The limit is 80 percent of rating, not 50 percent; 30 A would be an unnecessarily severe restriction."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.15",
+  "tcTopicTitle": "Synchros",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.15",
+    "title": "Synchros"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — synchro systems",
+    "note": "Synchro systems transmit angular position information electrically from a transmitter at the sensed component to a receiver that drives a remote indicator."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-025",
+  "stem": "A cockpit flap position indicator must show the exact position of the flaps, but there is no mechanical linkage between the flap actuator and the instrument. Which system transmits the position to the indicator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A synchro system: a transmitter at the sensed component drives a receiver in the remote indicator"
+   },
+   {
+    "id": "B",
+    "text": "A propeller synchronising system, which matches the speeds of two rotating shafts"
+   },
+   {
+    "id": "C",
+    "text": "A transformer-rectifier unit, which converts the actuator voltage into an instrument signal"
+   },
+   {
+    "id": "D",
+    "text": "A generator paralleling system, which balances the output of two electrical sources"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A synchro system transmits angular position electrically: the transmitter, rotated by the sensed component (here the flap actuator), sends signals over wires to a receiver whose rotor reproduces the same angle and drives the indicator pointer.",
+   "whyOthersAreWrong": {
+    "B": "Propeller synchronising matches engine/propeller speeds; it transmits no position information to an indicator.",
+    "C": "A transformer-rectifier unit converts AC power to DC power; it does not sense or transmit mechanical position.",
+    "D": "Paralleling circuits balance generator outputs; they play no part in position indication."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.13",
+  "tcTopicTitle": "Switches and relays",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.13",
+    "title": "Switches and relays"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — switches and relays",
+    "note": "A relay is an electrically operated switch: a small coil current controls contacts that carry a much larger load current, as in battery and starter contactors."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-026",
+  "stem": "Why is a relay (contactor) used in a high-current aircraft circuit such as the starter or battery circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small control current energises a coil that closes contacts able to carry the much larger load current"
+   },
+   {
+    "id": "B",
+    "text": "A relay increases the voltage available in the circuit so the starter motor turns over faster"
+   },
+   {
+    "id": "C",
+    "text": "A relay stores electrical current while the engine is off and releases it at the next start"
+   },
+   {
+    "id": "D",
+    "text": "A relay converts the starter circuit from DC to AC so a smaller cable can be used for the run"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A relay lets a small current through a cockpit switch energise an electromagnetic coil, which pulls in contacts rated for the heavy load current. This keeps long runs of heavy cable out of the cockpit and lets a light switch control a high-current circuit.",
+   "whyOthersAreWrong": {
+    "B": "A relay does not change voltage; it is a remotely operated switch, not a converter or booster.",
+    "C": "Storing current is the battery's role; a relay stores nothing.",
+    "D": "A relay performs no AC/DC conversion; the circuit remains DC, switched by the relay contacts."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.12",
+  "tcTopicTitle": "AC and DC motors",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.12",
+    "title": "AC and DC motors"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Electricity and Electronics — DC motors",
+    "note": "Series-wound DC motors develop maximum torque at low speed and are used where high starting torque is required, such as engine starters."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C10"
+  ],
+  "id": "SP-020-027",
+  "stem": "Why are series-wound DC motors commonly used as aircraft engine starters?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because they produce their highest torque at low speed, which is what cranking an engine requires"
+   },
+   {
+    "id": "B",
+    "text": "Because they run at a perfectly constant speed regardless of the load applied to them"
+   },
+   {
+    "id": "C",
+    "text": "Because they draw almost no current when they are first switched on"
+   },
+   {
+    "id": "D",
+    "text": "Because they can also act as generators and recharge the battery while cranking"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In a series-wound DC motor the field windings carry the armature current, so torque is greatest at starting, when current is highest and speed is lowest — exactly the characteristic needed to crank an engine against compression.",
+   "whyOthersAreWrong": {
+    "B": "Constant speed under varying load is the characteristic of a shunt-wound motor, not a series motor, whose speed varies strongly with load.",
+    "C": "A series motor draws its highest current at switch-on, when it is stalled or turning slowly; that high current is what produces the cranking torque.",
+    "D": "A starter motor does not generate while cranking; charging is the alternator's or generator's separate function."
    }
   }
  }

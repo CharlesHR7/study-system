@@ -961,5 +961,262 @@
     "D": "9.00 uses a lapse rate of 1 degree per 1,000 ft, not the standard 1.98."
    }
   }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Mathematics and Physics",
+  "tcTopicCode": "1.6",
+  "tcTopicTitle": "Matter",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Mathematics and Physics"
+   },
+   {
+    "code": "1.6",
+    "title": "Matter"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.0",
+    "locator": "Physics — chemical and physical nature of matter",
+    "note": "Matter exists as elements, compounds and mixtures; an element is a substance that cannot be broken down into simpler substances by chemical means."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
+  "id": "SP-010-016",
+  "stem": "Which of the following substances is an element, rather than a compound or a mixture?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Water"
+   },
+   {
+    "id": "B",
+    "text": "Oxygen"
+   },
+   {
+    "id": "C",
+    "text": "Carbon dioxide"
+   },
+   {
+    "id": "D",
+    "text": "Brass"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Oxygen is an element — a substance made of only one kind of atom that cannot be broken down into simpler substances by chemical means. The others are combinations of elements.",
+   "whyOthersAreWrong": {
+    "A": "Water is a compound: two hydrogen atoms chemically combined with one oxygen atom (H₂O).",
+    "C": "Carbon dioxide is a compound of carbon and oxygen (CO₂).",
+    "D": "Brass is a mixture (alloy) of copper and zinc, not a single element."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Mathematics and Physics",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Gas laws and fluids",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Mathematics and Physics"
+   },
+   {
+    "code": "1.7",
+    "title": "Gas laws and fluids"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.0",
+    "locator": "Physics — gas laws and fluid mechanics",
+    "note": "Charles's law: at constant pressure, the volume of a gas varies directly with its absolute temperature (V₁/T₁ = V₂/T₂)."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
+  "id": "SP-010-017",
+  "stem": "A sealed quantity of gas is held at constant pressure. Its volume is 10 litres at 300 K. If it is heated to 600 K, what will its new volume be (Charles's law)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 litres"
+   },
+   {
+    "id": "B",
+    "text": "15 litres"
+   },
+   {
+    "id": "C",
+    "text": "20 litres"
+   },
+   {
+    "id": "D",
+    "text": "40 litres"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "By Charles's law, at constant pressure the volume of a gas is directly proportional to its absolute temperature: V₂ = V₁ × (T₂/T₁) = 10 × (600/300) = 20 litres.",
+   "whyOthersAreWrong": {
+    "A": "5 litres would result from halving the temperature, not doubling it; volume grows with absolute temperature at constant pressure.",
+    "B": "15 litres would correspond to a temperature of 450 K, not 600 K.",
+    "D": "40 litres would require the temperature to quadruple (to 1200 K); it only doubled."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Mathematics and Physics",
+  "tcTopicCode": "1.8",
+  "tcTopicTitle": "Atmosphere",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Mathematics and Physics"
+   },
+   {
+    "code": "1.8",
+    "title": "Atmosphere"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.0",
+    "locator": "Physics — properties of the atmosphere",
+    "note": "In the standard atmosphere, temperature decreases with altitude at approximately 1.98 °C (about 2 °C) per 1,000 feet from a sea-level value of 15 °C."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C01",
+   "C13"
+  ],
+  "id": "SP-010-018",
+  "stem": "Using the standard atmosphere lapse rate of approximately 2 °C per 1,000 feet, what is the standard temperature at 8,000 feet?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approximately −1 °C"
+   },
+   {
+    "id": "B",
+    "text": "Approximately 3 °C"
+   },
+   {
+    "id": "C",
+    "text": "Approximately −9 °C"
+   },
+   {
+    "id": "D",
+    "text": "Approximately 7 °C"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Standard sea-level temperature is 15 °C. At 8,000 ft the temperature falls by about 2 °C × 8 = 16 °C, giving 15 − 16 = −1 °C.",
+   "whyOthersAreWrong": {
+    "B": "3 °C results from using a lapse rate of about 1.5 °C per 1,000 ft; the standard rate is approximately 2 °C per 1,000 ft.",
+    "C": "−9 °C would require a drop of 24 °C, which corresponds to about 12,000 ft.",
+    "D": "7 °C corresponds to a drop of only 8 °C, about 4,000 ft."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Mathematics and Physics",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Speed, acceleration and motion",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Mathematics and Physics"
+   },
+   {
+    "code": "1.3",
+    "title": "Speed, acceleration and motion"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.0",
+    "locator": "Physics — speed, acceleration and motion",
+    "note": "Acceleration is the rate of change of velocity: a = (v − u) / t."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
+  "id": "SP-010-019",
+  "stem": "An aircraft accelerates uniformly from rest to 30 metres per second in 10 seconds during its take-off roll. What is its average acceleration?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.3 m/s²"
+   },
+   {
+    "id": "B",
+    "text": "3 m/s²"
+   },
+   {
+    "id": "C",
+    "text": "30 m/s²"
+   },
+   {
+    "id": "D",
+    "text": "300 m/s²"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Acceleration = change in velocity ÷ time = (30 − 0) ÷ 10 = 3 m/s².",
+   "whyOthersAreWrong": {
+    "A": "0.3 m/s² results from dividing 3 by 10 a second time; the correct division is 30 ÷ 10 = 3.",
+    "C": "30 m/s² is the final velocity value used as if it were the acceleration; the time must be divided in.",
+    "D": "300 m/s² results from multiplying velocity by time (30 × 10), which gives distance-related units, not acceleration."
+   }
+  }
  }
 ]

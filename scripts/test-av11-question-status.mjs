@@ -129,7 +129,14 @@ walk("data");
 // Training — plano de ataque item 2), aprovação do dono.
 // 17,407 → 17,524 a 16/dez/2026: +117 questões do Fuel Tank Safety
 // One (fts1, Training — plano de ataque item 2), aprovação do dono.
-check(draft === 17758, `draft count is 17,758 (got ${draft})`);
+// 17,758 → 17,803 a 16/dez/2026: +45 questões do reforço Standard
+// Practices (ordem do dono — primeira turma pagante, exame TC SP a
+// 13/jan/2027): +38 no deck M (170→208: lote tie-down/mooring SP-080
+// + lacunas de syllabus SPM 2.10–2.19/1.x/3.x/10.x) e +7 no deck S
+// (140→147: espelho tie-down ST-090-011..017). Dupla auditoria e
+// reequilíbrio de comprimento dos 170 existentes no relatório
+// auditoria/relatorio-reforco-standard-practices-2026-12-16.md.
+check(draft === 17803, `draft count is 17,803 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

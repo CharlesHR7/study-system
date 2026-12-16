@@ -89,9 +89,15 @@ export const FAMILIES: Family[] = [
       // produção Human Factors (+20 em cada banco TC, 6/dez/2026).
       // +4 a 14/dez/2026 (lote helicópteros batch 2, ordem do dono):
       // AF-140-033..036 na secção 14 do Airframe–M (32→36) — m 797→801.
-      { id: 'm', questions: 801, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +38 no M e +7 no S a 16/dez/2026 (reforço Standard Practices,
+      // ordem do dono — primeira turma pagante, exame TC a 13/jan/2027):
+      // SP-M 170→208 (lote tie-down/mooring + lacunas SPM 2.10–2.19,
+      // 1.x, 3.x, 10.x) e SP-S 140→147 (espelho tie-down) — m 801→839,
+      // s 284→291. Auditoria dupla e reequilíbrio de comprimento no
+      // relatório auditoria/relatorio-reforco-standard-practices-2026-12-16.md.
+      { id: 'm', questions: 839, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 284, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 291, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
