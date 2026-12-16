@@ -2964,7 +2964,7 @@
       "whyOthersAreWrong": {
         "B": "That describes a tractor propeller, mounted ahead of the engine.",
         "C": "A propeller is an external thrust producer, not an internal accessory drive.",
-        "D": "Propellers turn in a plane roughly perpendicular to the flight path, not vertically at a tip."
+        "D": "Location decides it: 'pusher' means the propeller sits aft of the structure that carries it. A wingtip is not a pusher installation, whatever plane the propeller turns in."
       }
     },
     "id": "PP-420-046",
@@ -3690,14 +3690,14 @@
       "whyOthersAreWrong": {
         "A": "30 x 0.364 = 10.9, and it also omits the 2 pi circumference factor.",
         "B": "R in the formula is the radius at the 75 percent station (30 in), not the diameter.",
-        "C": "Pi is used once, as 3.14; squaring it inflates the result wrongly."
+        "C": "Pi enters the formula once, as 3.14. Squaring it (about 9.87) inflates the result to roughly 215 inches."
       }
     },
     "id": "PP-420-057",
     "options": [
       {
         "id": "A",
-        "text": "21 inches, found by multiplying R by the tangent only"
+        "text": "11 inches, found by multiplying R by the tangent only"
       },
       {
         "id": "B",
@@ -3705,7 +3705,7 @@
       },
       {
         "id": "C",
-        "text": "43 inches, found by using pi equal to 3.14 squared"
+        "text": "215 inches, found by squaring pi in the formula"
       },
       {
         "id": "D",
@@ -4075,37 +4075,37 @@
     "version": 1
   },
   {
-    "correctOptionId": "B",
-    "difficulty": 1,
+    "correctOptionId": "C",
+    "difficulty": 2,
     "sheetIds": [
       "P08"
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "Feather is the high end of blade travel, about 85 to 90 degrees, where the chord is nearly aligned with the flight direction and drag is minimum.",
+      "correct": "Manufacturers publish a minimum diameter for each propeller model. A propeller may be cut down during an approved repair only as far as that limit; below it, the blade no longer delivers its rated performance and the repair is not permitted.",
       "whyOthersAreWrong": {
-        "A": "Zero degrees is about the ground-idle position, not feather.",
-        "C": "10 to 12 degrees corresponds to about flight idle.",
-        "D": "20 to 35 degrees is the normal power/flight range, well below feather."
+        "A": "Efficiency targets do not set repair limits — the manufacturer's approved data does.",
+        "B": "There is no universal percentage rule; the limit is a model-specific value in the manufacturer's data.",
+        "D": "Another model's dimensions are irrelevant; each model has its own published minimum."
       }
     },
     "id": "PP-420-063",
     "options": [
       {
         "id": "A",
-        "text": "0 degrees of blade angle"
+        "text": "the diameter that gives the best cruise efficiency for the aircraft"
       },
       {
         "id": "B",
-        "text": "85 to 90 degrees of blade angle"
+        "text": "a fixed five percent of the original diameter, in all cases"
       },
       {
         "id": "C",
-        "text": "10 to 12 degrees of blade angle"
+        "text": "the minimum diameter specified by the propeller manufacturer"
       },
       {
         "id": "D",
-        "text": "20 to 35 degrees of blade angle"
+        "text": "the diameter of the smallest propeller in the same model series"
       }
     ],
     "questionType": "multiple-choice",
@@ -4114,12 +4114,12 @@
       {
         "area": "Powerplant",
         "doc": "FAA-H-8083-32B",
-        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Basic Propeller Principles — propeller range positions",
+        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Propeller Maintenance — diameter reduction limits",
         "topic": "42"
       }
     ],
     "status": "approved",
-    "stem": "In the normal range of propeller blade positions, the feather position is approximately:",
+    "stem": "During an approved repair, a propeller's diameter has to be reduced. The reduction is limited by:",
     "tags": [
       "propellers",
       "onda2"
@@ -5197,37 +5197,37 @@
     "version": 1
   },
   {
-    "correctOptionId": "C",
-    "difficulty": 3,
+    "correctOptionId": "B",
+    "difficulty": 2,
     "sheetIds": [
       "P08"
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "Air in the oil-operated pitch-change system makes the pressure spongy, so the governor over-corrects back and forth and RPM hunts. The system must be purged/bled as the manual directs.",
+      "correct": "Hunting and surging — RPM rising and falling instead of holding steady — is checked, in the handbook's sequence, at the governor first, then the fuel control, and then the synchrophaser or synchronizer, because each of them can drive the RPM oscillation.",
       "whyOthersAreWrong": {
-        "A": "A correct blade-angle setting does not cause hunting.",
-        "B": "A correctly charged dome assists pitch change; it does not cause surging.",
-        "D": "A complete, secure spinner installation is normal and unrelated to hunting."
+        "A": "Tracking, bulkheads and cuffs are structural items; they cause vibration or cooling problems, not RPM hunting.",
+        "C": "The feathering circuit acts on demand to feather; it is not in the handbook's hunting checklist.",
+        "D": "Those are limiting and safety devices; none of them modulates RPM in normal governing."
       }
     },
     "id": "PP-420-080",
     "options": [
       {
         "id": "A",
-        "text": "Blade angle set exactly at the reference station value"
+        "text": "the blade tracking, the spinner bulkhead and the blade cuffs"
       },
       {
         "id": "B",
-        "text": "A correctly charged air dome in the propeller cylinder"
+        "text": "the governor, the fuel control, and the synchrophaser or synchronizer"
       },
       {
         "id": "C",
-        "text": "Air trapped in the governor or pitch-change oil system"
+        "text": "the feathering pump, the accumulator and the dome air charge"
       },
       {
         "id": "D",
-        "text": "Spinner backplate fitted with all screws installed"
+        "text": "the propeller brake, the pitch lock and the low-pitch stop"
       }
     ],
     "questionType": "multiple-choice",
@@ -5236,12 +5236,12 @@
       {
         "area": "Powerplant",
         "doc": "FAA-H-8083-32B",
-        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Troubleshooting Propellers — hunting and surging",
+        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Troubleshooting — hunting and surging",
         "topic": "42"
       }
     ],
     "status": "approved",
-    "stem": "A constant-speed propeller hunts (RPM surges up and down) during a ground run. A likely system cause is:",
+    "stem": "A constant-speed propeller hunts and surges during a ground run. Following the handbook, the systems to check for this condition are:",
     "tags": [
       "propellers",
       "onda2"
@@ -5593,37 +5593,37 @@
     "version": 1
   },
   {
-    "correctOptionId": "A",
-    "difficulty": 3,
+    "correctOptionId": "D",
+    "difficulty": 2,
     "sheetIds": [
       "P08"
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "Synchrophasing holds RPM equal and also holds a selected relative blade position (phase angle) between propellers. Choosing the phase angle minimises the combined noise and vibration in the cabin.",
+      "correct": "Autofeather watches engine torque during takeoff. If torque falls off as it does when an engine fails, the system feathers that engine's propeller by itself, cutting the drag of the windmilling propeller in the seconds when the crew workload is highest.",
       "whyOthersAreWrong": {
-        "B": "It matches RPM to the master, it does not drive engines to maximum.",
-        "C": "Phase is maintained while turning, not by stopping blades in position.",
-        "D": "Automatic feathering is a separate autofeather function, not synchrophasing."
+        "A": "Only the failed engine's propeller feathers; feathering the live engine's propeller too would remove all thrust.",
+        "B": "Reverse on a failed engine would add drag and yaw, the opposite of what is needed.",
+        "C": "Autofeather acts on the propeller, not on fuel flow; it does not attempt a restart."
       }
     },
     "id": "PP-420-086",
     "options": [
       {
         "id": "A",
-        "text": "Sets a chosen phase angle between the blades of the different propellers"
+        "text": "feather both propellers together to keep the drag symmetrical"
       },
       {
         "id": "B",
-        "text": "Raises all of the engines together to the same maximum RPM"
+        "text": "drive the failed propeller into reverse to slow the aircraft"
       },
       {
         "id": "C",
-        "text": "Stops the blades of all the propellers in exactly the same position"
+        "text": "increase fuel flow to the failed engine to restart it at once"
       },
       {
         "id": "D",
-        "text": "Feathers the propeller of the slowest engine automatically in flight"
+        "text": "feather the propeller of the failed engine automatically, without crew action"
       }
     ],
     "questionType": "multiple-choice",
@@ -5632,12 +5632,12 @@
       {
         "area": "Powerplant",
         "doc": "FAA-H-8083-32B",
-        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Propeller Auxiliary Systems — synchrophasing and phase angle",
+        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Turboprop Propeller Systems — autofeather",
         "topic": "42"
       }
     ],
     "status": "approved",
-    "stem": "The practical benefit the crew controls with a synchrophaser, beyond plain synchronization, is reduced cabin noise and vibration because it:",
+    "stem": "An autofeather system on a turboprop is armed for takeoff so that, if an engine loses power, it will:",
     "tags": [
       "propellers",
       "onda2"
@@ -6194,7 +6194,7 @@
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "Aluminum blade major repairs and alterations are restricted to the manufacturer or approved propeller repair stations with the required equipment and data; they are beyond line-mechanic privileges.",
+      "correct": "Aluminum blade major repairs and alterations are restricted to the manufacturer or an approved propeller repair station with the required equipment and data (an air carrier's own approved repair organisation works under the same approval route); they are beyond line-mechanic privileges.",
       "whyOthersAreWrong": {
         "A": "A powerplant rating alone does not authorise major propeller repairs.",
         "C": "Field straightening of a bent blade is expressly not permitted.",
@@ -6209,7 +6209,7 @@
       },
       {
         "id": "B",
-        "text": "Only by the manufacturer or an appropriately approved repair facility"
+        "text": "Only by the manufacturer or a facility approved for major propeller repairs"
       },
       {
         "id": "C",
@@ -6458,7 +6458,7 @@
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "The low-pitch (fine-pitch) stop is the mechanical floor for blade angle. Set correctly, the engine can reach — but not exceed — its rated takeoff RPM against that stop before the governor takes over.",
+      "correct": "The low-pitch (fine-pitch) stop is a mechanical limit, not a governing stage: at takeoff the governor is already governing, and the stop simply guarantees that the blades can never go fine enough — under any failure — to let the engine run away beyond its limit.",
       "whyOthersAreWrong": {
         "A": "Feathering is a separate high-angle function, not the low-pitch stop's job.",
         "C": "Flyweight position varies with RPM; the stop does not hold them out.",
@@ -6517,37 +6517,37 @@
     "version": 1
   },
   {
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "difficulty": 2,
     "sheetIds": [
       "P08"
     ],
     "examCode": "PP",
     "explanation": {
-      "correct": "In beta — the ground/flight-idle-to-reverse band — the power lever schedules blade angle directly through the PCU/beta valve. The constant-speed governor governs only in the alpha (flight) range above beta.",
+      "correct": "In an electrically operated propeller the pitch-change energy is electrical, not hydraulic: a motor mounted in the hub drives the blades through gearing, with power reaching the rotating hub through brushes and slip rings.",
       "whyOthersAreWrong": {
-        "A": "The feathering pump serves feathering, not beta scheduling.",
-        "B": "Synchrophasing matches engines to each other; it does not schedule beta angle.",
-        "D": "Twisting forces assist pitch change but do not schedule beta operation."
+        "B": "That is the hydraulic pitch-change principle used by oil-operated propellers.",
+        "C": "Counterweights supply a force in some designs, but they do not by themselves change the angle on an electric propeller.",
+        "D": "A governor-and-oil circuit is the hydraulic system again; the electric propeller replaces it with the hub motor."
       }
     },
     "id": "PP-420-100",
     "options": [
       {
         "id": "A",
-        "text": "By the feathering pump circuit, in the same way as in normal flight in that range"
+        "text": "an electric motor in the hub, driving the blades through reduction gearing"
       },
       {
         "id": "B",
-        "text": "Only by the synchrophaser control unit located on the flight deck in that range"
+        "text": "engine oil pressure admitted to either side of a piston in the hub"
       },
       {
         "id": "C",
-        "text": "Directly by the power lever through the propeller control unit, not by the governor"
+        "text": "centrifugal force acting on counterweights fitted to the blade roots"
       },
       {
         "id": "D",
-        "text": "By centrifugal twisting force acting alone on each of the blades in that range"
+        "text": "a hydraulic governor pumping oil through the hollow crankshaft"
       }
     ],
     "questionType": "multiple-choice",
@@ -6556,12 +6556,12 @@
       {
         "area": "Powerplant",
         "doc": "FAA-H-8083-32B",
-        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Turboprop Engines and Propeller Control Systems — beta range control",
+        "locator": "FAA-H-8083-32B, Chapter 7 — Propellers: Propeller Systems — electrically operated propellers",
         "topic": "42"
       }
     ],
     "status": "approved",
-    "stem": "In the beta range of a turboprop, blade angle is controlled:",
+    "stem": "On an electrically operated propeller, blade angle is changed by:",
     "tags": [
       "propellers",
       "onda2"
