@@ -1188,5 +1188,1985 @@
       }
     ],
     "version": 1
-  }
+  },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A centrifugal compressor — impeller, diffuser and manifold — gives a high pressure rise in a single stage, around 8:1, which is why one or two centrifugal stages can do the work of many axial stages.",
+   "whyOthersAreWrong": {
+    "B": "That modest per-stage rise is characteristic of a single axial stage, not of a centrifugal stage.",
+    "C": "A single centrifugal stage on its own produces a large pressure rise; combining stages is not required for it to work.",
+    "D": "Inlet temperature affects density and work input, but the high per-stage rise is a characteristic of the centrifugal design itself."
+   }
+  },
+  "id": "PP-360-019",
+  "options": [
+   {
+    "id": "A",
+    "text": "A high pressure rise per stage, around 8:1."
+   },
+   {
+    "id": "B",
+    "text": "A much lower pressure rise, of about 1.2:1 per stage."
+   },
+   {
+    "id": "C",
+    "text": "No pressure rise until several stages are combined."
+   },
+   {
+    "id": "D",
+    "text": "A pressure rise that depends only on inlet temperature."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Centrifugal-Flow Compressors",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "Compared with an axial-flow stage, a centrifugal-flow compressor stage produces:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "An axial-flow compressor is built from a rotor, carrying blades fixed on a spindle, and a stator, whose vanes control the direction of the air between rotor stages.",
+   "whyOthersAreWrong": {
+    "A": "Impeller and diffuser are the elements of a centrifugal-flow compressor, not an axial-flow one.",
+    "C": "A scroll and manifold collect air in centrifugal installations; they are not the working elements of an axial compressor.",
+    "D": "The turbine drives the compressor through the shaft, but neither is an element of the compressor itself."
+   }
+  },
+  "id": "PP-360-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "The impeller and the diffuser."
+   },
+   {
+    "id": "B",
+    "text": "The rotor and the stator."
+   },
+   {
+    "id": "C",
+    "text": "The scroll and the manifold."
+   },
+   {
+    "id": "D",
+    "text": "The turbine and the shaft."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Axial-Flow Compressor",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "The two main elements of an axial-flow compressor are:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The difference is position relative to the rotor blades: variable inlet guide vanes sit ahead of the rotor, while variable stator vanes sit behind the rotor blades they serve.",
+   "whyOthersAreWrong": {
+    "A": "The actuation method is not the defining difference between the two; both are scheduled by the engine control system.",
+    "B": "Both devices are features of axial-flow compressors; a centrifugal compressor has no stator rows of this kind.",
+    "D": "Neither device acts on the fuel schedule; both work on the airflow entering or leaving a rotor stage."
+   }
+  },
+  "id": "PP-360-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "VIGV are driven hydraulically; VSV are driven electrically."
+   },
+   {
+    "id": "B",
+    "text": "VIGV are fitted only on centrifugal compressors; VSV only on axial compressors."
+   },
+   {
+    "id": "C",
+    "text": "VIGV are in front of the rotor blades, and VSV are behind the rotor blades."
+   },
+   {
+    "id": "D",
+    "text": "VIGV change the fuel schedule; VSV change the airflow schedule."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - variable inlet guide vanes and variable stator vanes",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "What is the main difference between variable inlet guide vanes (VIGV) and variable stator vanes (VSV) on a turbine engine compressor?",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The four basic combustion chamber types are can, can-annular, annular and reverse-flow. 'Axial-flow' describes a compressor arrangement, not a combustion chamber type.",
+   "whyOthersAreWrong": {
+    "A": "The can-type is a genuine basic type, typical of turboshaft engines and APUs.",
+    "B": "The can-annular type is one of the four basic types.",
+    "C": "The annular type is one of the four basic types."
+   }
+  },
+  "id": "PP-360-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "Can-type."
+   },
+   {
+    "id": "B",
+    "text": "Can-annular type."
+   },
+   {
+    "id": "C",
+    "text": "Annular type."
+   },
+   {
+    "id": "D",
+    "text": "Axial-flow type."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Combustion Chambers, basic types",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "Which of the following is NOT one of the four basic types of gas turbine combustion chamber?",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Only the primary air enters the front of the liner to mix with fuel and burn. The secondary, or cooling, air flows in the space between the casing and the liner, then joins the burned gases to cool them.",
+   "whyOthersAreWrong": {
+    "B": "That describes the primary (combustion) air, not the secondary air.",
+    "C": "Secondary air is not dumped overboard; it passes along the liner and mixes with the combustion gases inside the engine.",
+    "D": "Compressor bleed for surge control is a separate system; combustor secondary air stays in the combustion section."
+   }
+  },
+  "id": "PP-360-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "Passes between the outer casing and the liner, cooling the liner and diluting the gases."
+   },
+   {
+    "id": "B",
+    "text": "Mixes with the fuel at the front of the liner and is burned in the primary zone of the chamber."
+   },
+   {
+    "id": "C",
+    "text": "Is discharged overboard through the exhaust nozzle without entering the liner area."
+   },
+   {
+    "id": "D",
+    "text": "Is returned to the compressor to prevent surge at low RPM."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Combustion Section, primary and secondary air",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "In a turbine engine combustion chamber, the air entering the chamber is divided into primary and secondary streams. The secondary air:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The impulse blade is nicknamed the bucket: the gas stream strikes the centre of the blade and changes direction, and that deflection drives the rotor.",
+   "whyOthersAreWrong": {
+    "A": "A reaction blade works by aerodynamic action of the gas flowing past it at an angle — a different blade type.",
+    "C": "Nozzle vanes are the fixed stator elements ahead of the rotor, not rotating impulse blades.",
+    "D": "A shroud is a tip feature fitted to some blades; it is not another name for an impulse blade."
+   }
+  },
+  "id": "PP-360-024",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reaction airfoil."
+   },
+   {
+    "id": "B",
+    "text": "Bucket."
+   },
+   {
+    "id": "C",
+    "text": "Nozzle vane."
+   },
+   {
+    "id": "D",
+    "text": "Shroud segment."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Turbine blades, impulse type",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "Because of the way the gas stream strikes and is deflected by it, an impulse turbine blade is also referred to as a:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "In a dual-spool engine the compressor and the high-pressure turbine are split into two segments; each segment is driven by its own turbine through its own shaft, the shafts running one inside the other so the spools can turn at different speeds.",
+   "whyOthersAreWrong": {
+    "A": "That is the single-spool (solid-spool) arrangement, not the dual-spool.",
+    "B": "The fan of a dual-spool engine is driven by the low-pressure turbine through the inner shaft, not by an electric motor.",
+    "D": "The whole point of two spools is that they are independent and run at different speeds suited to each compressor segment."
+   }
+  },
+  "id": "PP-360-025",
+  "options": [
+   {
+    "id": "A",
+    "text": "One turbine drives the whole compressor through a single solid shaft at all power settings."
+   },
+   {
+    "id": "B",
+    "text": "The fan is driven by an electric motor independent of the turbines."
+   },
+   {
+    "id": "C",
+    "text": "Each compressor segment is driven by its corresponding turbine through separate shafts, one inside the other."
+   },
+   {
+    "id": "D",
+    "text": "Both compressor segments are geared together and always turn at the same speed."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - dual-spool compressor arrangements",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "In a dual-spool (split-spool) axial-flow engine:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Bypass ratio compares flows: the amount of air, in lb/sec, driven by the fan around the core, divided by the amount of air flowing through the core itself — for example 100 lb/sec of fan flow over 20 lb/sec of core flow gives 5:1.",
+   "whyOthersAreWrong": {
+    "A": "Bypass ratio is an airflow ratio, not a ratio of physical diameters.",
+    "B": "Pressure rises are not compared in the bypass ratio; the mass flows are.",
+    "C": "Nozzle area does not enter the definition; the ratio is between the two airflows."
+   }
+  },
+  "id": "PP-360-026",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fan diameter at the tip to core diameter at the compressor face."
+   },
+   {
+    "id": "B",
+    "text": "Fan pressure rise to core compressor overall pressure rise."
+   },
+   {
+    "id": "C",
+    "text": "Total engine airflow in lb/sec to the exhaust nozzle area in square inches."
+   },
+   {
+    "id": "D",
+    "text": "The mass airflow through the fan bypass to the mass airflow through the core."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - turbofan bypass ratio",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "The bypass ratio of a turbofan engine is the ratio of:",
+  "tags": [
+   "theory-calculations",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine engines",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.1",
+    "title": "Turbine engines"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The gas temperature entering the first-stage turbine inlet guide vanes is the critical value, but measuring it directly is impractical in most engines. Thermocouples at the turbine discharge read a much lower temperature that still gives reliable surveillance of internal conditions relative to the inlet temperature.",
+   "whyOthersAreWrong": {
+    "B": "Discharge temperature is much lower than inlet temperature, not higher.",
+    "C": "Access is not the reason given; the measurement itself at the inlet is impractical, so a relative measurement is used.",
+    "D": "The limiting consideration is the temperature at the turbine inlet; the discharge reading is a relative stand-in for it."
+   }
+  },
+  "id": "PP-360-027",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is impractical to measure turbine inlet temperature in most engines, so discharge temperature is used as a relative indication of it."
+   },
+   {
+    "id": "B",
+    "text": "The discharge gas is hotter than the inlet gas and gives a stronger, more accurate thermocouple signal."
+   },
+   {
+    "id": "C",
+    "text": "The inlet guide vane assembly leaves no room to route thermocouple wiring from the hot section to the flight deck."
+   },
+   {
+    "id": "D",
+    "text": "Discharge temperature, not inlet temperature, is the actual limiting temperature for the turbine blades and discs."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Exhaust Gas Temperature Indicator",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "On most turbine engines, EGT thermocouples are placed at the turbine discharge rather than at the turbine inlet because:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Although each of these temperatures is sensed at a different location, every one of them is relative to the temperature of the gases entering the first-stage turbine inlet guide vanes — the most critical of all engine variables.",
+   "whyOthersAreWrong": {
+    "A": "Compressor discharge temperature is a separate parameter and is not the reference for turbine temperature indications.",
+    "C": "Oil inlet temperature indicates oil cooler operation; it has no relation to the turbine gas temperature scales.",
+    "D": "Ambient temperature is used for performance correction, not as the reference for EGT-family indications."
+   }
+  },
+  "id": "PP-360-028",
+  "options": [
+   {
+    "id": "A",
+    "text": "The temperature of the air leaving the compressor diffuser and entering the burners."
+   },
+   {
+    "id": "B",
+    "text": "The temperature of the gases entering the first-stage turbine inlet guide vanes."
+   },
+   {
+    "id": "C",
+    "text": "The oil temperature at the inlet to the pressure pump."
+   },
+   {
+    "id": "D",
+    "text": "Ambient air temperature at the engine inlet."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Exhaust Gas Temperature Indicator",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "EGT, TIT, TGT, ITT and TOT are measured at different locations on different engines, but all of them are relative to:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Fuel-flow instruments show lb/hr because it is the weight of the fuel that matters to a large turbine aircraft's aerodynamics and performance; the indication is also used to monitor consumption and check engine performance.",
+   "whyOthersAreWrong": {
+    "A": "Pump calibration units are not the reason; the choice of units follows the importance of fuel weight.",
+    "B": "Volume can be measured at altitude; weight is used because weight, not volume, is the operationally significant quantity.",
+    "D": "Fuel is not weighed load-by-load; the flowmeter measures mass flow in service."
+   }
+  },
+  "id": "PP-360-029",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel pumps and flowmeters are calibrated in pounds per hour at the factory test bench."
+   },
+   {
+    "id": "B",
+    "text": "Gallons cannot be measured accurately at altitude."
+   },
+   {
+    "id": "C",
+    "text": "The fuel weight is a major factor in the aerodynamics of large turbine aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Turbine fuel is always weighed before it is loaded."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Fuel-Flow Indicator",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "Fuel flow in turbine-powered aircraft is measured in pounds per hour rather than gallons per hour because:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "To guard against failure from inadequate lubrication and cooling, the oil supply is monitored, and the oil pressure indicator usually shows the discharge pressure of the engine oil pump.",
+   "whyOthersAreWrong": {
+    "A": "Tank pressure is a vent-system value and is not what the flight deck oil pressure gauge reads.",
+    "B": "Scavenge pressure is not the monitored supply pressure; the gauge reads the pressure pump's output.",
+    "C": "Individual jet pressure is not instrumented on the flight deck gauge."
+   }
+  },
+  "id": "PP-360-030",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pressure in the oil tank."
+   },
+   {
+    "id": "B",
+    "text": "The scavenge pump discharge pressure in the return line to the tank."
+   },
+   {
+    "id": "C",
+    "text": "The pressure at the last bearing jet."
+   },
+   {
+    "id": "D",
+    "text": "The engine oil pump discharge pressure."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Engine Oil Pressure Indicator",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "The turbine engine oil pressure indicator usually shows:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Each spool (N1, N2) has its own tachometer indication so RPM can be monitored in normal operation and during engine starting, and so an overspeed, if one occurs, is indicated.",
+   "whyOthersAreWrong": {
+    "B": "Shaft torque on a turboprop is measured by the torquemeter system, not the tachometer.",
+    "C": "The tachometer shows spool speed; thrust is set by EPR or N1 as a parameter, but the tachometer itself monitors RPM, starting and overspeed.",
+    "D": "Engine time recording is an administrative function, not the tachometer's purpose."
+   }
+  },
+  "id": "PP-360-031",
+  "options": [
+   {
+    "id": "A",
+    "text": "Monitor RPM under normal conditions and during a start, and recognise an overspeed condition."
+   },
+   {
+    "id": "B",
+    "text": "Measure the torque being applied to the propeller shaft and convert it to shaft horsepower."
+   },
+   {
+    "id": "C",
+    "text": "Set takeoff thrust directly by itself, replacing EPR or fan speed as the power-setting parameter."
+   },
+   {
+    "id": "D",
+    "text": "Record engine hours for the trend monitoring program."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Tachometer",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "The main purpose of the turbine engine tachometer system is to let the crew:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Torque moves a helical ring gear against a piston that controls a valve; the valve meters oil so that the resulting oil pressure is proportional to the torque at the propeller shaft, and a transducer converts that pressure to the flight deck readout.",
+   "whyOthersAreWrong": {
+    "A": "The governor controls blade angle with servo oil, but it is not what generates the torque-proportional signal.",
+    "C": "The system does not rely on shaft twist squeezing oil; it uses gear movement against a piston and valve.",
+    "D": "Fuel flow follows power demand but does not create the torquemeter's oil pressure signal."
+   }
+  },
+  "id": "PP-360-032",
+  "options": [
+   {
+    "id": "A",
+    "text": "The propeller governor pumps a greater volume of servo oil as the blade angle decreases in the beta range."
+   },
+   {
+    "id": "B",
+    "text": "A helical ring gear moves in response to applied torque and controls a valve that meters the oil pressure."
+   },
+   {
+    "id": "C",
+    "text": "The torque shaft twists and squeezes oil out of the reduction gearbox."
+   },
+   {
+    "id": "D",
+    "text": "The fuel control raises oil pressure in step with fuel flow."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: Torquemeter (Turboprop Engines)",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "In the oil-pressure type turboprop torquemeter, the indicated oil pressure is proportional to torque because:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Turbine EGT thermocouples use chromel and alumel, the metal pair suited to the high temperatures at the turbine; the indicator shows the average of the several thermocouples spaced around the exhaust duct.",
+   "whyOthersAreWrong": {
+    "A": "Iron-constantan is a common pairing for cylinder head temperature measurement, not turbine EGT.",
+    "B": "Copper-constantan is likewise used for lower-temperature (CHT) measurement.",
+    "D": "Copper-nickel is not the EGT thermocouple pairing; chromel-alumel is."
+   }
+  },
+  "id": "PP-360-033",
+  "options": [
+   {
+    "id": "A",
+    "text": "Iron and constantan."
+   },
+   {
+    "id": "B",
+    "text": "Copper and constantan."
+   },
+   {
+    "id": "C",
+    "text": "Chromel and alumel."
+   },
+   {
+    "id": "D",
+    "text": "Copper and nickel."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Engine Instruments: thermocouple materials for EGT",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P07"
+  ],
+  "status": "draft",
+  "stem": "The thermocouples used for turbine engine EGT measurement are made of:",
+  "tags": [
+   "instrumentation-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.2",
+  "tcTopicTitle": "Engine instruments",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.2",
+    "title": "Engine instruments"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The accessory gear train is driven from the high-pressure compressor through an accessory drive (tower) shaft gear coupling that splines with a gearbox gear and with the high-pressure compressor.",
+   "whyOthersAreWrong": {
+    "A": "The drive comes from the high-pressure spool, so accessories keep turning whenever the core rotates — including during starting.",
+    "B": "No separate exhaust-driven turbine drives the accessory train on this arrangement.",
+    "C": "The starter turns the engine, not the other way round; in operation the accessories are engine-driven mechanically."
+   }
+  },
+  "id": "PP-360-034",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the low-pressure compressor through a flexible coupling and a long extension shaft."
+   },
+   {
+    "id": "B",
+    "text": "Directly by the exhaust gases through a small turbine."
+   },
+   {
+    "id": "C",
+    "text": "By an electric motor that runs only during starting."
+   },
+   {
+    "id": "D",
+    "text": "By the engine high-pressure compressor through an accessory drive shaft (tower shaft)."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Accessory Section, gear train drive",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "The gear train inside a turbine engine accessory case is driven:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Every gas turbine accessory section, whatever its construction details, consists of the accessory case — which carries machined mounting pads for the engine-driven accessories — and the gear train housed within the case.",
+   "whyOthersAreWrong": {
+    "B": "The tank and fuel control are systems/components mounted or supplied, not the two basic elements of the section.",
+    "C": "The starter and generator are accessories driven by the section, not its basic elements.",
+    "D": "Inlet and exhaust cases belong to the gas path structure, not to the accessory section."
+   }
+  },
+  "id": "PP-360-035",
+  "options": [
+   {
+    "id": "A",
+    "text": "The accessory case, with machined mounting pads for the accessories, and the gear train housed in it."
+   },
+   {
+    "id": "B",
+    "text": "The oil tank and the fuel control unit, mounted together at the bottom of the engine in the accessory bay."
+   },
+   {
+    "id": "C",
+    "text": "The starter and the generator, together with the drives that turn them at engine speed."
+   },
+   {
+    "id": "D",
+    "text": "The inlet case and the exhaust case, joined by the accessory drive shaft between them."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Accessory Section, basic elements",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "The two basic elements of the accessory section of a gas turbine engine are:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The reduction gearing inside the accessory case provides a suitable drive speed for each accessory; because the engine rotor turns at very high RPM, the accessory reduction ratios are relatively high, and the drives are supported by ball bearings in the case mounting pad bores.",
+   "whyOthersAreWrong": {
+    "A": "Accessories turn slower than the rotor, not faster — the gearing reduces speed.",
+    "C": "Tooth size is a design detail, not the reason for the high ratios.",
+    "D": "The drive runs the other way: the starter turns the rotor, and the gearbox then reduces rotor speed for the accessories."
+   }
+  },
+  "id": "PP-360-036",
+  "options": [
+   {
+    "id": "A",
+    "text": "The accessories must turn faster than the engine rotor to generate enough electrical power."
+   },
+   {
+    "id": "B",
+    "text": "The rotor operating RPM is so high that the drives must reduce it to suitable speeds for each accessory."
+   },
+   {
+    "id": "C",
+    "text": "Gear teeth must be kept small to save weight."
+   },
+   {
+    "id": "D",
+    "text": "High ratios are needed so the accessories can drive the engine rotor during starting."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Accessory Section, drive speeds",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "Accessory drive reduction gear ratios in a turbine engine are relatively high because:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A free turbine has only an air link from the gas generator to the power turbines; there is no mechanical connection between the propeller and the gas generator, so the two can run at independent speeds.",
+   "whyOthersAreWrong": {
+    "A": "A solid mechanical connection describes the fixed-turbine turboprop, not the free turbine.",
+    "B": "The reduction gearbox connects the power turbine to the propeller; it does not mechanically link the gas generator to the power turbine.",
+    "D": "The coupling between the sections is the gas stream itself, not a hydraulic coupling."
+   }
+  },
+  "id": "PP-360-037",
+  "options": [
+   {
+    "id": "A",
+    "text": "A solid shaft through the centre of the compressor."
+   },
+   {
+    "id": "B",
+    "text": "A planetary reduction gear inside the compressor case."
+   },
+   {
+    "id": "C",
+    "text": "Only an air (gas) link — there is no mechanical link."
+   },
+   {
+    "id": "D",
+    "text": "A hydraulic coupling filled with engine oil."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - fixed turbine and free turbine turboprops",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "In a free-turbine turboprop engine, the connection between the gas generator and the power turbine/propeller is:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A turboprop is a gas turbine engine that turns a propeller through a speed reduction gearbox; the turbine runs at high RPM while the propeller is efficient at far lower RPM (the type is most efficient in the 300–400 mph range), so the gearing steps the speed down.",
+   "whyOthersAreWrong": {
+    "A": "Reversing rotation is not the gearbox's purpose; some planetary arrangements happen to reverse direction, others do not.",
+    "B": "The gearbox reduces speed toward the propeller; it does not raise turbine or compressor speed.",
+    "C": "Direct mounting is not the issue — speed matching between turbine and propeller is."
+   }
+  },
+  "id": "PP-360-038",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gearbox is needed to reverse the direction of propeller rotation."
+   },
+   {
+    "id": "B",
+    "text": "The gearbox increases turbine RPM to improve compressor efficiency."
+   },
+   {
+    "id": "C",
+    "text": "The propeller cannot be mounted directly on any turbine shaft for structural reasons."
+   },
+   {
+    "id": "D",
+    "text": "The propeller must turn much more slowly than the turbine for efficient operation."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - turboprop reduction gearbox",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "A turboprop engine uses a speed reduction gearbox between the turbine and the propeller because:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The sun gear rotates the planetary pinions; because the pinions also mesh with the stationary bell gear, they must walk or roll around it as they rotate, so the carrier ring in which they are mounted turns the propeller shaft in the same direction as the engine shaft, but at reduced speed.",
+   "whyOthersAreWrong": {
+    "B": "If the pinions only spun in place, the carrier and propeller shaft would not rotate at all.",
+    "C": "The ring gear is stationary and bolted to the housing; it does not drive anything by friction.",
+    "D": "There is no direct sun-to-shaft drive; the reduction happens precisely through the walking pinions and carrier."
+   }
+  },
+  "id": "PP-360-039",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pinions walk around the stationary gear, carrying their carrier and the propeller shaft around with them at reduced speed."
+   },
+   {
+    "id": "B",
+    "text": "The planetary pinions are locked to the sun gear and spin in place, so the carrier and propeller shaft turn at full engine speed."
+   },
+   {
+    "id": "C",
+    "text": "The ring gear rotates the carrier through a friction drive against the inside of the front case."
+   },
+   {
+    "id": "D",
+    "text": "The sun gear drives the propeller shaft directly through the hollow carrier, with no speed reduction."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - spur planetary reduction gearing",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P02"
+  ],
+  "status": "draft",
+  "stem": "In a spur planetary reduction gear with a stationary ring (bell) gear, power flows from the sun gear (on the engine shaft) to the propeller shaft because:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.3",
+  "tcTopicTitle": "Gear boxes and accessory drives",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.3",
+    "title": "Gear boxes and accessory drives"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Turbofan mounts support the engine and transmit its loads into the aircraft structure; most turbine engine mounts are made of stainless steel, typically with mounts supporting the forward end of the engine and a mount at the rear.",
+   "whyOthersAreWrong": {
+    "A": "Cooling and ventilation are functions of the nacelle airflow and zone ventilation, not of the mounts.",
+    "C": "Mounts carry no fluids; metering belongs to the fuel and oil systems.",
+    "D": "Mounts isolate the aircraft structure from engine vibration — the fuel tanks are not their concern."
+   }
+  },
+  "id": "PP-360-040",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cooling the engine core and ventilating the nacelle in all phases of flight."
+   },
+   {
+    "id": "B",
+    "text": "Supporting the engine and transmitting its loads to the aircraft structure."
+   },
+   {
+    "id": "C",
+    "text": "Metering fuel and oil to the engine accessories at the correct pressures."
+   },
+   {
+    "id": "D",
+    "text": "Isolating the fuel tanks and the wing structure from engine vibration."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Engine Mounts: Mounts for Turbofan Engines",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "The engine mounts on most turbofan engines perform the basic functions of:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.4",
+  "tcTopicTitle": "Engine mounts",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.4",
+    "title": "Engine mounts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The forward vibration isolator mounts carry the vertical, side and axial (thrust) loads, while still allowing the engine to grow with thermal expansion.",
+   "whyOthersAreWrong": {
+    "A": "The forward mounts do carry the axial thrust load — that is one of their defining duties.",
+    "B": "The mounts must accommodate thermal growth, not prevent it; rigid restraint would load the engine flanges.",
+    "D": "Load sharing is by design in normal operation, not a failure sequence."
+   }
+  },
+  "id": "PP-360-041",
+  "options": [
+   {
+    "id": "A",
+    "text": "Take only vertical loads and are isolated so they cannot carry any part of the thrust load."
+   },
+   {
+    "id": "B",
+    "text": "Are rigidly bolted to the structure so the engine cannot move at all as it heats up and expands in service."
+   },
+   {
+    "id": "C",
+    "text": "Carry vertical, side and axial (thrust) loads, and allow engine growth due to thermal expansion."
+   },
+   {
+    "id": "D",
+    "text": "Carry the thrust load only at high power, after the aft mounts reach their travel limits."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Engine Mounts: Turbine Vibration Isolation Engine Mounts",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "On a turbine engine using vibration isolator mounts, the forward isolator mounts:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.4",
+  "tcTopicTitle": "Engine mounts",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.4",
+    "title": "Engine mounts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The aft mounts take only vertical and side loads; they accommodate the engine's thermal expansion without imposing axial loads on the engine flanges, the thrust being carried at the forward mounts.",
+   "whyOthersAreWrong": {
+    "A": "Thrust is carried by the forward mounts; the aft mount deliberately does not take axial load.",
+    "B": "Nothing is removed in operation — the aft mount is designed to let the engine grow.",
+    "C": "The aft mount is a vibration isolator like the forward ones, with resilient material in a metal case."
+   }
+  },
+  "id": "PP-360-042",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carries the full thrust load of the engine plus all of the vertical loads at the rear."
+   },
+   {
+    "id": "B",
+    "text": "Must be disconnected from the engine before the engine is allowed to expand as it reaches operating temperature."
+   },
+   {
+    "id": "C",
+    "text": "Contains no resilient material at all and acts as a solid steel link between engine and pylon."
+   },
+   {
+    "id": "D",
+    "text": "Takes only vertical and side loads, and lets the engine expand without applying axial loads to its flanges."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Engine Mounts: Turbine Vibration Isolation Engine Mounts",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "The aft vibration isolator mount on a turbine engine differs from the forward mounts in that it:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.4",
+  "tcTopicTitle": "Engine mounts",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.4",
+    "title": "Engine mounts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The isolators damp vibration by slight deformation of the resilient material, but the metal case is fail-safe: even with complete failure or loss of the resilient material, the isolators continue to support the engine.",
+   "whyOthersAreWrong": {
+    "B": "Support is retained by the metal case; loss of the resilient material loses damping, not support.",
+    "C": "Thrust transmission through the mount structure continues; the mount does not lock or release.",
+    "D": "No such automatic shutdown design is described; the fail-safe feature is continued support."
+   }
+  },
+  "id": "PP-360-043",
+  "options": [
+   {
+    "id": "A",
+    "text": "The isolator continues to support the engine."
+   },
+   {
+    "id": "B",
+    "text": "The engine is no longer supported and will drop from the mount."
+   },
+   {
+    "id": "C",
+    "text": "The mount locks rigid and thrust can no longer be transmitted."
+   },
+   {
+    "id": "D",
+    "text": "The engine must be shut down immediately in all cases by design."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Engine Mounts: Turbine Vibration Isolation Engine Mounts",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "A turbine engine vibration isolator consists of resilient material permanently enclosed in a metal case. If the resilient material fails completely or is lost:",
+  "tags": [
+   "others-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.4",
+  "tcTopicTitle": "Engine mounts",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.4",
+    "title": "Engine mounts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Condition monitoring watches the health of the engine in service: selected engine parameters are monitored daily and watched for trend shifts or changes over time.",
+   "whyOthersAreWrong": {
+    "A": "The program is an on-condition monitoring activity in service, not a calendar removal scheme.",
+    "C": "Parts replacement follows findings and limits, not the monitoring activity itself.",
+    "D": "A single peak value per flight is not a trend; the method depends on watching parameters change over time."
+   }
+  },
+  "id": "PP-360-044",
+  "options": [
+   {
+    "id": "A",
+    "text": "Removing the engine at fixed calendar intervals for a full test-cell performance run."
+   },
+   {
+    "id": "B",
+    "text": "Monitoring certain engine parameters daily and watching for trend shifts or changes in those parameters."
+   },
+   {
+    "id": "C",
+    "text": "Replacing life-limited parts whenever oil consumption rises slightly above the fleet mean."
+   },
+   {
+    "id": "D",
+    "text": "Recording only the maximum EGT reached on each flight and comparing it with the redline."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Turbine Engine Condition Monitoring Programs",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "A turbine engine condition monitoring program (trend analysis performance monitoring) consists mainly of:",
+  "tags": [
+   "maintenance-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.5",
+  "tcTopicTitle": "Trend monitoring",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.5",
+    "title": "Trend monitoring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A change over time in key parameters is the warning the program exists to catch: it can mean serious internal deterioration has developed, pointing to overhaul.",
+   "whyOthersAreWrong": {
+    "A": "Instrument error is one possible cause to check, but the shift is treated as a warning about the engine, not proof about the instruments.",
+    "B": "A trend shift is never a sign to ignore the engine; it is the opposite — a call to investigate.",
+    "D": "The warning leads to evaluation of the engine's condition; an automatic immediate change is not what the program prescribes."
+   }
+  },
+  "id": "PP-360-045",
+  "options": [
+   {
+    "id": "A",
+    "text": "Proves that the indicating system is out of calibration and must be recalibrated first."
+   },
+   {
+    "id": "B",
+    "text": "Shows the engine is finally broken in and can be ignored."
+   },
+   {
+    "id": "C",
+    "text": "Could be a warning that the engine has serious internal deterioration and should be overhauled."
+   },
+   {
+    "id": "D",
+    "text": "Requires the engine to be changed immediately, before the aircraft is allowed to fly again."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Turbine Engine Condition Monitoring Programs",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "In a condition monitoring program, a shift in key engine parameters over time is significant because it:",
+  "tags": [
+   "maintenance-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.5",
+  "tcTopicTitle": "Trend monitoring",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.5",
+    "title": "Trend monitoring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Deposits reduce the aerodynamic efficiency of the blades much as icing degrades a wing; the results are deterioration in performance, unsatisfactory acceleration and high EGT — exactly the kind of change trend monitoring is meant to catch, remedied by periodic inspection and cleaning.",
+   "whyOthersAreWrong": {
+    "A": "Fouled blades lose efficiency, so EGT rises and acceleration worsens — the reverse of this option.",
+    "B": "The deposits have a real aerodynamic effect on blade efficiency, not merely a cosmetic one.",
+    "C": "Oil pressure and fuel flow are not the signature of compressor fouling; performance and EGT are."
+   }
+  },
+  "id": "PP-360-046",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lower EGT and faster acceleration than normal."
+   },
+   {
+    "id": "B",
+    "text": "No change in performance, because deposits on the blades affect only the appearance of the compressor."
+   },
+   {
+    "id": "C",
+    "text": "Increased oil pressure and reduced fuel flow."
+   },
+   {
+    "id": "D",
+    "text": "Deterioration in engine performance, with unsatisfactory acceleration and high exhaust gas temperature."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 10 - Turbine Engine Maintenance: Compressor Section",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "Dirt and foreign deposits accumulating on compressor blades and vanes in service will show up in engine performance as:",
+  "tags": [
+   "maintenance-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.5",
+  "tcTopicTitle": "Trend monitoring",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.5",
+    "title": "Trend monitoring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Oil circulating through the engine carries microscopic wear-metal particles in suspension; measuring them in PPM gives data on engine condition, and an increase beyond the normal rate is a sign of component wear or impending failure, calling for quick notification and a specific maintenance action.",
+   "whyOthersAreWrong": {
+    "B": "A rising trend is treated as real evidence about the engine, not automatically as a sampling error.",
+    "C": "Wear metals are grouped separately from additives; a rise in wear metal is not an additive success sign.",
+    "D": "The analysis detects particles far too small to judge by eye; visible discolouration is not required for the result to matter."
+   }
+  },
+  "id": "PP-360-047",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is a sign of component wear or impending failure, and the operator should be notified quickly."
+   },
+   {
+    "id": "B",
+    "text": "Means the oil sample was taken incorrectly, and the result must always be discarded and retaken."
+   },
+   {
+    "id": "C",
+    "text": "Indicates the oil additive package is working better than usual."
+   },
+   {
+    "id": "D",
+    "text": "Has no meaning unless the oil is also visibly discoloured."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Spectrometric Oil Analysis Program",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "In a spectrometric oil analysis used as part of engine health monitoring, wear metals in the oil are measured in parts per million (PPM). If the amount of a wear metal increases beyond a normal rate, it:",
+  "tags": [
+   "maintenance-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.5",
+  "tcTopicTitle": "Trend monitoring",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.5",
+    "title": "Trend monitoring"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Engines are removed for consistent operational problems — excessive vibration (especially with turbine engines), exceeding normal operating parameters, low power from internal deterioration or damage, or life-limited components exceeding their maximum time or cycles.",
+   "whyOthersAreWrong": {
+    "A": "A low-normal reading is not a problem condition; removals follow faults, exceedances and life limits.",
+    "C": "Inspections are normally performed with the engine installed; an inspection interval alone is not a removal reason.",
+    "D": "Administrative changes have nothing to do with engine condition or life limits."
+   }
+  },
+  "id": "PP-360-048",
+  "options": [
+   {
+    "id": "A",
+    "text": "A single EGT indication that sits slightly below the fleet average for that engine type."
+   },
+   {
+    "id": "B",
+    "text": "Excessive engine vibration, or life-limited components exceeding maximum time in service or cycles."
+   },
+   {
+    "id": "C",
+    "text": "Completion of any 100-hour inspection interval in the approved maintenance program."
+   },
+   {
+    "id": "D",
+    "text": "A change of the operator's livery, base or aircraft registration for commercial reasons."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 8 - Engine Operational Problems",
+    "topic": "36"
+   }
+  ],
+  "sheetIds": [
+   "P09"
+  ],
+  "status": "draft",
+  "stem": "Which of the following is a recognised reason for removing a turbine engine from an aircraft?",
+  "tags": [
+   "maintenance-cards",
+   "batch-1"
+  ],
+  "tcSectionCode": "36.0",
+  "tcSectionTitle": "Turbine Engines",
+  "tcTopicCode": "36.5",
+  "tcTopicTitle": "Trend monitoring",
+  "topicPath": [
+   {
+    "code": "36.0",
+    "title": "Turbine Engines"
+   },
+   {
+    "code": "36.5",
+    "title": "Trend monitoring"
+   }
+  ],
+  "version": 1
+ }
 ]

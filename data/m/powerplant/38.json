@@ -925,5 +925,1460 @@
       }
     ],
     "version": 1
-  }
+  },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Turbine fuel controls fall into three groups: purely hydromechanical, the hydromechanical/electronic hybrid, and full authority digital engine control (FADEC).",
+   "whyOthersAreWrong": {
+    "A": "Vacuum and float mechanisms belong to reciprocating-engine carburetion, not turbine fuel control.",
+    "C": "Float and throttle-body injection are reciprocating engine metering devices.",
+    "D": "Fly-by-wire describes flight control transmission, not a turbine fuel control group."
+   }
+  },
+  "id": "PP-380-035",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pneumatic, vacuum, and electric motor controls"
+   },
+   {
+    "id": "B",
+    "text": "Hydromechanical, hydromechanical/electronic, and FADEC"
+   },
+   {
+    "id": "C",
+    "text": "Float, pressure injection, and throttle body controls"
+   },
+   {
+    "id": "D",
+    "text": "Manual, semi-automatic, and fly-by-wire controls"
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - turbine fuel control groups",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "Turbine engine fuel controls are divided into which three basic groups?",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.1",
+  "tcTopicTitle": "Electronic and hydro-mechanical control",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.1",
+    "title": "Electronic and hydro-mechanical control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The hybrid control pairs electronic inputs and outputs with a hydromechanical metering section, and it can keep operating purely as a hydromechanical control.",
+   "whyOthersAreWrong": {
+    "A": "In dual mode its inputs and outputs are electronic, with fuel flow set by servo motors.",
+    "B": "It meters fuel across the whole operating range, not just for starting.",
+    "D": "Fuel metering is its central function; the electronic side commands the metering hardware."
+   }
+  },
+  "id": "PP-380-036",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses no electronic sensors or electronic outputs of any kind at any time in either automatic or manual operation."
+   },
+   {
+    "id": "B",
+    "text": "It meters fuel only during engine starting and acceleration, not in cruise"
+   },
+   {
+    "id": "C",
+    "text": "It can function solely as a hydromechanical control if the electronic side is lost"
+   },
+   {
+    "id": "D",
+    "text": "It has no fuel metering valve and relies on fixed orifices for all metering"
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - hydromechanical/electronic control",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "What distinguishes a hydromechanical/electronic fuel control from a full FADEC system?",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.1",
+  "tcTopicTitle": "Electronic and hydro-mechanical control",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.1",
+    "title": "Electronic and hydro-mechanical control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "In a true FADEC installation the electronic control has complete authority and there is no hydromechanical backup control behind it.",
+   "whyOthersAreWrong": {
+    "B": "There is no manual reversion; authority rests entirely with the electronic control.",
+    "C": "Float chambers are carburetor components and play no part in FADEC.",
+    "D": "Power lever arrangement is an airframe matter and does not define FADEC."
+   }
+  },
+  "id": "PP-380-037",
+  "options": [
+   {
+    "id": "A",
+    "text": "no hydromechanical fuel control backup system."
+   },
+   {
+    "id": "B",
+    "text": "a manual reversion lever for the crew."
+   },
+   {
+    "id": "C",
+    "text": "a float chamber to hold fuel pressure."
+   },
+   {
+    "id": "D",
+    "text": "two mechanically linked power levers."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - FADEC, no hydromechanical backup",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "A true FADEC fuel control system has",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.1",
+  "tcTopicTitle": "Electronic and hydro-mechanical control",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.1",
+    "title": "Electronic and hydro-mechanical control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The EEC does the computing from sensor inputs; the metering valve only moves as the EEC commands to deliver the scheduled flow.",
+   "whyOthersAreWrong": {
+    "A": "Computing is done by the EEC, the computing section of the system.",
+    "B": "Sensing is done by the electronic sensors feeding the EEC, not by the valve.",
+    "C": "The valve has no self-trimming mechanism; it follows EEC outputs."
+   }
+  },
+  "id": "PP-380-038",
+  "options": [
+   {
+    "id": "A",
+    "text": "It computes the required fuel flow from sensor inputs"
+   },
+   {
+    "id": "B",
+    "text": "It senses compressor discharge pressure directly"
+   },
+   {
+    "id": "C",
+    "text": "It trims itself mechanically at each power change"
+   },
+   {
+    "id": "D",
+    "text": "It simply reacts to the commands from the EEC"
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - FADEC metering valve and EEC",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In a FADEC system, what does the fuel metering valve do?",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.1",
+  "tcTopicTitle": "Electronic and hydro-mechanical control",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.1",
+    "title": "Electronic and hydro-mechanical control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The flyweight governor modulates a pneumatic servo to hold the gas generator at the speed set point selected by power lever angle.",
+   "whyOthersAreWrong": {
+    "A": "The pressurizing valve maintains minimum control pressure and shutoff sealing; it does not govern speed.",
+    "C": "The enrichment solenoid only adds fuel in parallel for cold starting or altitude relight.",
+    "D": "The servo pressure regulator supplies servo pressure; governing is the flyweight governor's job."
+   }
+  },
+  "id": "PP-380-039",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pressurizing valve."
+   },
+   {
+    "id": "B",
+    "text": "the flyweight governor."
+   },
+   {
+    "id": "C",
+    "text": "the start enrichment solenoid."
+   },
+   {
+    "id": "D",
+    "text": "the servo pressure regulator."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - flyweight governor, gas generator speed",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In the hydromechanical/electronic fuel control described in the handbook, all speed governing of the high-pressure spool (gas generator) is achieved by",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.2",
+  "tcTopicTitle": "Governors",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.2",
+    "title": "Governors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "With the manual mode solenoid energized, the mechanical governor cannot govern normally; it is held as an overspeed protection set above the electronic governing range.",
+   "whyOthersAreWrong": {
+    "A": "Idle governing in automatic mode is done electronically, not by the restricted mechanical governor.",
+    "B": "All-speed mechanical governing is what happens in manual mode, with the solenoid de-energized.",
+    "D": "Starting enrichment is a separate solenoid function, not the governor's restricted role."
+   }
+  },
+  "id": "PP-380-040",
+  "options": [
+   {
+    "id": "A",
+    "text": "governing the engine at ground idle speed only, with no other function in automatic mode."
+   },
+   {
+    "id": "B",
+    "text": "a full all-speed governing role exactly as it performs when the system is in manual mode."
+   },
+   {
+    "id": "C",
+    "text": "a single overspeed governor setting above the electronically controlled range."
+   },
+   {
+    "id": "D",
+    "text": "controlling the fuel flow during engine starting and acceleration limiting only."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - overspeed governor in automatic mode",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In automatic (electronic) mode, the mechanical speed governor of a hydromechanical/electronic control is restricted to",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.2",
+  "tcTopicTitle": "Governors",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.2",
+    "title": "Governors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Above the set speed, centrifugal force beats the speeder spring: the flyweights move out, lift the pilot valve, and metered oil drives the blades toward coarser pitch, loading the propeller and reducing rpm.",
+   "whyOthersAreWrong": {
+    "B": "Inward flyweights and a lowered pilot valve describe the underspeed response, which reduces pitch.",
+    "C": "The pilot valve must move to meter oil; locking it would defeat governing.",
+    "D": "In overspeed the flyweights overcome the speeder spring; the spring does not drive the correction."
+   }
+  },
+  "id": "PP-380-041",
+  "options": [
+   {
+    "id": "A",
+    "text": "tilt outward and raise the pilot valve, so oil increases blade pitch and rpm falls."
+   },
+   {
+    "id": "B",
+    "text": "tilt inward and lower the pilot valve, so oil flattens the pitch and rpm rises further."
+   },
+   {
+    "id": "C",
+    "text": "lock the pilot valve in the on-speed position so that blade pitch cannot change at all."
+   },
+   {
+    "id": "D",
+    "text": "drive the speeder spring to maximum compression so the pilot valve is forced fully down."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Propeller governor operation - overspeed condition (Ch. 7 governor section)",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "When a turboprop propeller governor senses an overspeed condition, the flyweights",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.2",
+  "tcTopicTitle": "Governors",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.2",
+    "title": "Governors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "As rpm falls, flyweight centrifugal force decreases and the speeder spring lowers the pilot valve, porting oil that decreases blade pitch and unloads the engine so speed recovers.",
+   "whyOthersAreWrong": {
+    "A": "Raising the pilot valve and increasing pitch is the overspeed response, the opposite correction.",
+    "B": "Oil flow is metered, not stopped; the governor ports oil to change pitch.",
+    "C": "Feathering is a separate commanded function, not the normal underspeed governing response."
+   }
+  },
+  "id": "PP-380-042",
+  "options": [
+   {
+    "id": "A",
+    "text": "raising the pilot valve so that metered oil drives the blades toward a coarser pitch angle."
+   },
+   {
+    "id": "B",
+    "text": "stopping all oil flow to the propeller hub so the blades stay at their last selected pitch."
+   },
+   {
+    "id": "C",
+    "text": "feathering the blades fully so that rotation stops and the engine can be restarted cleanly."
+   },
+   {
+    "id": "D",
+    "text": "letting the speeder spring lower the pilot valve, so oil moves the blades to lower pitch."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Propeller governor operation - underspeed condition (Ch. 7 governor section)",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In an underspeed condition, a propeller governor responds by",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.2",
+  "tcTopicTitle": "Governors",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.2",
+    "title": "Governors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "De-energizing the manual mode valve frees the mechanical speed governor to work as an all-speed governor responding to power lever angle, allowing continued operation at reduced capability.",
+   "whyOthersAreWrong": {
+    "A": "The design intent is continued engine operation, not an automatic shutdown.",
+    "C": "Fuel flow is not frozen; the hydromechanical section actively governs in manual mode.",
+    "D": "There is no float metering anywhere in a turbine fuel control."
+   }
+  },
+  "id": "PP-380-043",
+  "options": [
+   {
+    "id": "A",
+    "text": "shuts the engine down automatically by closing the fuel shutoff valve without crew action with the fuel condition lever locked out."
+   },
+   {
+    "id": "B",
+    "text": "can operate in manual mode, with the mechanical governor governing as an all-speed governor from power lever angle."
+   },
+   {
+    "id": "C",
+    "text": "holds the last commanded fuel flow completely frozen at its failure value until landing."
+   },
+   {
+    "id": "D",
+    "text": "reverts to a carburetor-style float chamber that meters fuel by inlet air pressure alone."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - manual mode, all-speed governor",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "If electrical power or the electronic fuel control unit (EFCU) fails on a hydromechanical/electronic system, the fuel control assembly",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.2",
+  "tcTopicTitle": "Governors",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.2",
+    "title": "Governors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The simplex nozzle has a single orifice arrangement fed by one manifold; dual manifolds and a flow divider belong to the duplex system.",
+   "whyOthersAreWrong": {
+    "B": "Dual manifolds with a flow divider are the defining hardware of the duplex system.",
+    "C": "Two-stage spray through a pressurizing valve describes duplex operation, not simplex.",
+    "D": "Nozzle type does not dictate duplicated fuel pumps."
+   }
+  },
+  "id": "PP-380-044",
+  "options": [
+   {
+    "id": "A",
+    "text": "only a single manifold for proper fuel delivery."
+   },
+   {
+    "id": "B",
+    "text": "a flow divider and dual manifolds."
+   },
+   {
+    "id": "C",
+    "text": "a pressurizing valve for two spray patterns."
+   },
+   {
+    "id": "D",
+    "text": "two engine-driven pumps in parallel."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - simplex fuel nozzle, single manifold",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "Compared with a duplex nozzle installation, a simplex fuel nozzle requires",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.3",
+  "tcTopicTitle": "Manifolds and nozzles",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.3",
+    "title": "Manifolds and nozzles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Acting as a discharge restrictor, the pressurizing valve keeps the control pressurized enough to work properly and seals fuel off from the nozzles when the manual valve is closed.",
+   "whyOthersAreWrong": {
+    "A": "Atomization happens in the nozzle itself, not in a valve inside the control.",
+    "B": "Fuel temperature is managed by the fuel heater and heat exchangers, not this valve.",
+    "D": "Filtration is done by the system's filters and screens upstream of the nozzles."
+   }
+  },
+  "id": "PP-380-045",
+  "options": [
+   {
+    "id": "A",
+    "text": "atomize the fuel into a fine spray as it leaves the tips of the fuel nozzles in the combustor during each combustion cycle."
+   },
+   {
+    "id": "B",
+    "text": "cool the fuel by expansion before it reaches the fuel manifold and the discharge nozzles."
+   },
+   {
+    "id": "C",
+    "text": "maintain minimum operating pressures throughout the control and give leak-tight shutoff to the nozzles."
+   },
+   {
+    "id": "D",
+    "text": "filter the metered fuel one final time before it is distributed to the fuel manifolds."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - pressurizing valve function",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In a hydromechanical fuel control, the pressurizing valve located downstream of the metering valve functions to",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.3",
+  "tcTopicTitle": "Manifolds and nozzles",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.3",
+    "title": "Manifolds and nozzles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Turbine fuel always carries some residual water; at or below freezing that water turns to ice crystals, which the filter then traps until flow is blocked.",
+   "whyOthersAreWrong": {
+    "A": "Warm fuel does not freeze; the problem appears when tank fuel reaches freezing temperatures.",
+    "C": "Selecting the heater on is the remedy for icing, not its cause.",
+    "D": "Water is a contaminant to be removed, never an additive in turbine fuel."
+   }
+  },
+  "id": "PP-380-046",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel is heated well above 100 °F in the aircraft tanks during ground operation in summer."
+   },
+   {
+    "id": "B",
+    "text": "fuel in the tanks cools to 32 °F or below and residual water in it freezes."
+   },
+   {
+    "id": "C",
+    "text": "the fuel heater is selected on at altitude and superheats the water dissolved in the fuel."
+   },
+   {
+    "id": "D",
+    "text": "water is deliberately blended into the fuel before uplift as an anti-icing additive."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel heater, ice formation in filters",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "Ice crystals form in turbine fuel and collect in the filter when",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.4",
+  "tcTopicTitle": "Fuel heaters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.4",
+    "title": "Fuel heaters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Fuel heaters are named for their heat source: bleed air heating the liquid fuel is an air-to-liquid exchanger, while hot oil heating fuel is liquid-to-liquid.",
+   "whyOthersAreWrong": {
+    "A": "Liquid-to-liquid describes the oil-heated type, where both fluids are liquids.",
+    "B": "A fuel-oil cooler is the oil-system heat exchanger; the bleed-air fuel heater is a separate classification.",
+    "C": "No electrical element is involved in the bleed-air heater."
+   }
+  },
+  "id": "PP-380-047",
+  "options": [
+   {
+    "id": "A",
+    "text": "a liquid-to-liquid heat exchanger."
+   },
+   {
+    "id": "B",
+    "text": "a fuel-oil cooler."
+   },
+   {
+    "id": "C",
+    "text": "an electric resistance heater."
+   },
+   {
+    "id": "D",
+    "text": "an air-to-liquid heat exchanger."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel heater types, air-to-liquid",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "A fuel heater that uses engine bleed air as its heat source is classified as",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.4",
+  "tcTopicTitle": "Fuel heaters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.4",
+    "title": "Fuel heaters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Heat applied after ice has collected melts the ice off the filter screen and restores free fuel flow, which is why the system can recover an iced filter in service.",
+   "whyOthersAreWrong": {
+    "B": "The heater warms fuel modestly; it does not remove the water content of the fuel.",
+    "C": "Fuel pressure is produced by the pumps, not by heating.",
+    "D": "Nozzle cleaning is a maintenance task done with brush and solvent, not by the heater."
+   }
+  },
+  "id": "PP-380-048",
+  "options": [
+   {
+    "id": "A",
+    "text": "thaw ice already formed on the fuel screen so fuel flows freely again."
+   },
+   {
+    "id": "B",
+    "text": "boil off all the water dissolved in the fuel so that no ice can ever form in the filter again."
+   },
+   {
+    "id": "C",
+    "text": "raise the fuel pressure delivered to the nozzles by heating the fuel in a sealed chamber."
+   },
+   {
+    "id": "D",
+    "text": "clean carbon deposits from the fuel nozzles by circulating heated fuel through them."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel heater thawing filter ice",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "Besides preventing ice from forming, a fuel heater can also be used to",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.4",
+  "tcTopicTitle": "Fuel heaters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.4",
+    "title": "Fuel heaters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Fuel deicing is an intermittent system: the crew selects it with a switch, or a thermostatic element in the heater opens and closes the air or oil shutoff valve as needed; FADEC systems control it from sensed fuel temperature.",
+   "whyOthersAreWrong": {
+    "A": "Continuous full heat is not the design; the system cycles as required.",
+    "B": "Fuel quantity gauging has no role in heater control.",
+    "D": "The propeller governor controls propeller speed, not fuel heating."
+   }
+  },
+  "id": "PP-380-049",
+  "options": [
+   {
+    "id": "A",
+    "text": "It runs continuously at full heat whenever the engine is running, regardless of fuel temperature and in all weather conditions."
+   },
+   {
+    "id": "B",
+    "text": "It is controlled only by the fuel quantity gauges through the tank float switches"
+   },
+   {
+    "id": "C",
+    "text": "It is used intermittently, manually by a flight deck switch or automatically by a thermostatic sensing element"
+   },
+   {
+    "id": "D",
+    "text": "It is controlled by the propeller governor on turboprops and by the EGT gauge on turbojets"
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel heater control, intermittent use",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "How is a typical fuel deicing (fuel heater) system controlled?",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.4",
+  "tcTopicTitle": "Fuel heaters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.4",
+    "title": "Fuel heaters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The thermostatic valve proportions oil flow: when the oil needs no cooling it can bypass the exchanger, while the fuel always passes through and is warmed.",
+   "whyOthersAreWrong": {
+    "A": "Oil flow through the cooler is deliberately variable; forcing it through always would overcool the oil.",
+    "C": "Bypass depends on oil temperature, not on the power setting.",
+    "D": "The oil flows around the fuel tubes, not through them."
+   }
+  },
+  "id": "PP-380-050",
+  "options": [
+   {
+    "id": "A",
+    "text": "must also pass through the exchanger at all times, with no means of bypassing it in service."
+   },
+   {
+    "id": "B",
+    "text": "may bypass the cooler, under control of a thermostatic valve, if no cooling is needed."
+   },
+   {
+    "id": "C",
+    "text": "bypasses the cooler automatically whenever the engine is at ground idle, regardless of its temperature."
+   },
+   {
+    "id": "D",
+    "text": "flows through the inside of the fuel tubes together with the fuel going to the engine."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Lubrication Systems chapter - fuel-oil cooler thermostatic bypass",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04",
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "In a fuel-oil heat exchanger, fuel flowing to the engine must pass through the exchanger, but the oil",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.5",
+  "tcTopicTitle": "Oil coolers",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.5",
+    "title": "Oil coolers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The valve continuously adjusts the split between cooled and bypassed oil so the oil temperature stays in its proper range.",
+   "whyOthersAreWrong": {
+    "A": "System pressure is held by the pressure regulating (relief) valve, a different unit.",
+    "B": "The bypass valve contains no filter element; filtration is done by the oil filter.",
+    "C": "It is a temperature control valve, not a leak shutoff device."
+   }
+  },
+  "id": "PP-380-051",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep the oil pressure at the bearings constant at all engine speeds and power settings."
+   },
+   {
+    "id": "B",
+    "text": "filter the oil each time it passes through the cooler so contaminants are removed there."
+   },
+   {
+    "id": "C",
+    "text": "shut off the oil flow through the cooler automatically if a leak develops in the core."
+   },
+   {
+    "id": "D",
+    "text": "maintain proper oil temperature by varying how much of the oil flow passes through the cooler."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Lubrication Systems chapter - thermostatic bypass valve purpose",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04",
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "The purpose of a thermostatic bypass valve in an oil cooler system is to",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.5",
+  "tcTopicTitle": "Oil coolers",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.5",
+    "title": "Oil coolers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The exchanger is a bundle of joined tubes: fuel runs inside the tubes while oil enters its port, moves around the tubes picking up the heat path, and leaves by the oil outlet port.",
+   "whyOthersAreWrong": {
+    "B": "Oil and fuel never share a passage; mixing the two fluids would be a serious defect.",
+    "C": "The valve controls oil routing to the cooler; the exchange itself happens around the tubes.",
+    "D": "The heat source is the oil/fuel temperature difference, not an electric element."
+   }
+  },
+  "id": "PP-380-052",
+  "options": [
+   {
+    "id": "A",
+    "text": "around the fuel tubes, entering and leaving through its own ports."
+   },
+   {
+    "id": "B",
+    "text": "through the same tubes as the fuel, in the opposite direction."
+   },
+   {
+    "id": "C",
+    "text": "only through the thermostatic valve body."
+   },
+   {
+    "id": "D",
+    "text": "across an electric heating element first."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Lubrication Systems chapter - fuel-oil heat exchanger construction",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04",
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Inside a fuel-oil heat exchanger, the oil flows",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.5",
+  "tcTopicTitle": "Oil coolers",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.5",
+    "title": "Oil coolers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Positioned ahead of the engine-driven pump, the low-pressure filter keeps tank-side contaminants out of the pump and the close-tolerance control units that follow it.",
+   "whyOthersAreWrong": {
+    "A": "Nozzle protection at the spray end is given by last chance filters at the nozzles.",
+    "B": "The filter strains flow going toward the engine; it is not a tank protection device.",
+    "D": "Ice protection is the fuel heater's role; the filter is itself the part ice blocks."
+   }
+  },
+  "id": "PP-380-053",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel nozzles from the carbon build-up that forms on them during combustion."
+   },
+   {
+    "id": "B",
+    "text": "the fuel tanks from the return pressure generated by the engine-driven pump."
+   },
+   {
+    "id": "C",
+    "text": "the engine-driven fuel pump and the control devices downstream of it."
+   },
+   {
+    "id": "D",
+    "text": "the fuel heater from the ice crystals that form in cold fuel at altitude."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - low-pressure fuel filter location",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "A low-pressure fuel filter is installed between the supply tanks and the engine fuel system primarily to protect",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.6",
+  "tcTopicTitle": "Filters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.6",
+    "title": "Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The indicator pin pops out to flag the excessive pressure drop visually during inspection, giving warning before the bypass valve opens and unfiltered fuel flows.",
+   "whyOthersAreWrong": {
+    "A": "The indicator described is a mechanical pin on the filter bowl, not a start-only caution light.",
+    "C": "The bypass valve opens on excessive pressure drop; the indicator does not close it.",
+    "D": "Fuel pressure is maintained by bypassing if necessary; it does not drop to zero as a warning."
+   }
+  },
+  "id": "PP-380-054",
+  "options": [
+   {
+    "id": "A",
+    "text": "illuminating the master caution light on the panel, but only during the pre-start checks and on every subsequent start until the filter is changed."
+   },
+   {
+    "id": "B",
+    "text": "extending a pin from the filter bowl when differential pressure becomes excessive, before bypassing occurs."
+   },
+   {
+    "id": "C",
+    "text": "closing the filter bypass valve automatically so that no unfiltered fuel can reach the control."
+   },
+   {
+    "id": "D",
+    "text": "dropping the fuel pressure to zero as an unmistakable signal that the filter is blocked."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - filter differential pressure indicator",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "On a fuel pump filter installation, the integral differential pressure indicator warns of a clogging filter by",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.6",
+  "tcTopicTitle": "Filters",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.6",
+    "title": "Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "As the filter face loads up, the pressure drop across it changes; at a predetermined value the warning switch lights the flight deck warning light.",
+   "whyOthersAreWrong": {
+    "A": "Fuel temperature indication serves heater control; it is not the filter blockage warning.",
+    "B": "Oil pressure is a lubrication system indication, unrelated to fuel filter condition.",
+    "C": "Quantity gauging measures tank contents and does not sense filter blockage."
+   }
+  },
+  "id": "PP-380-055",
+  "options": [
+   {
+    "id": "A",
+    "text": "a rising fuel temperature indication on the engine instrument panel in the flight deck."
+   },
+   {
+    "id": "B",
+    "text": "a sudden drop in the oil pressure gauge reading shown to the flight crew in flight."
+   },
+   {
+    "id": "C",
+    "text": "a rapid fluctuation of the fuel quantity gauge as the aircraft climbs to altitude."
+   },
+   {
+    "id": "D",
+    "text": "a pressure-drop warning switch that illuminates a warning light on the flight deck panel."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel filter pressure-drop warning switch",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "On most installations, the flight crew is warned that ice or contamination is building up on the fuel filter by",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.7",
+  "tcTopicTitle": "System indication",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.7",
+    "title": "System indication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A differential pressure switch across the filter element signals the EEC when the pressure drop shows the filter is almost clogged, after which unfiltered fuel can bypass.",
+   "whyOthersAreWrong": {
+    "B": "The flow transmitter measures metered fuel flow for indication and control; it does not detect filter clogging.",
+    "C": "Oil temperature is a lubrication parameter with no connection to the fuel filter.",
+    "D": "The power lever sensor reports the crew's thrust demand, not filter condition."
+   }
+  },
+  "id": "PP-380-056",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel filter differential pressure switch."
+   },
+   {
+    "id": "B",
+    "text": "the fuel flow transmitter, which compares flow before and after the filter element."
+   },
+   {
+    "id": "C",
+    "text": "the oil temperature probe, which is wired into the fuel system indicating circuit."
+   },
+   {
+    "id": "D",
+    "text": "the power lever angle sensor, which detects the extra lever travel a clogged filter causes."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Engine Fuel and Fuel Metering Systems chapter - filter differential pressure switch signal to EEC",
+    "topic": "38"
+   }
+  ],
+  "sheetIds": [
+   "P04"
+  ],
+  "status": "draft",
+  "stem": "In the FADEC fuel system described in the handbook, an almost clogged fuel filter is reported to the EEC by",
+  "tags": [
+   "fuel-carburetors",
+   "batch-1"
+  ],
+  "tcSectionCode": "38.0",
+  "tcSectionTitle": "Turbine Engine Fuel and Control",
+  "tcTopicCode": "38.7",
+  "tcTopicTitle": "System indication",
+  "topicPath": [
+   {
+    "code": "38.0",
+    "title": "Turbine Engine Fuel and Control"
+   },
+   {
+    "code": "38.7",
+    "title": "System indication"
+   }
+  ],
+  "version": 1
+ }
 ]

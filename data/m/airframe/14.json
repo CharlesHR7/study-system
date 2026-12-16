@@ -2267,5 +2267,2525 @@
         "D": "The rotating part of the swashplate is driven by a drive link attached to the mast; the stabilizer has no part in the swashplate drive."
       }
     }
-  }
+  },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Near the ground, the surface interferes with the airflow: downwash velocity is reduced, the relative wind is more horizontal, the lift vector is more vertical and induced drag falls — so the disc produces the same lift with less power.",
+   "whyOthersAreWrong": {
+    "A": "Ground effect decreases the downward velocity of the air through the disc, not increases it.",
+    "B": "Torque still acts on the fuselage in ground effect and still needs anti-torque thrust.",
+    "C": "Coning is set by the balance of lift and centrifugal force; it is not the reason IGE power is lower."
+   }
+  },
+  "id": "AF-140-037",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases the induced flow velocity through the disc and speeds up the downwash"
+   },
+   {
+    "id": "C",
+    "text": "increases the coning angle of the blades"
+   },
+   {
+    "id": "D",
+    "text": "reduces the induced drag and makes the rotor disc more efficient"
+   },
+   {
+    "id": "B",
+    "text": "eliminates the torque effect on the fuselage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, In Ground Effect (IGE)",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "When a helicopter hovers in ground effect (IGE), the power required is less than for an out-of-ground-effect hover at the same weight, mainly because ground effect",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Vortex ring state needs the rotor descending in its own disturbed air: a vertical or near-vertical descent of at least about 300 fpm, with some engine power being used (20–100 percent) and horizontal speed slower than effective translational lift.",
+   "whyOthersAreWrong": {
+    "B": "With power off the helicopter is in autorotation, and speed above translational lift keeps the disc in clean air — the vortex cannot form.",
+    "C": "In level cruise the rotor works in undisturbed air moving through the disc, so no vortex ring can develop.",
+    "D": "Vortex ring state is a descending condition; a climb does not create it."
+   }
+  },
+  "id": "AF-140-038",
+  "options": [
+   {
+    "id": "B",
+    "text": "A descent of over 300 fpm, power off, and airspeed above effective translational lift, in still air"
+   },
+   {
+    "id": "A",
+    "text": "A descent of over 300 fpm, 20–100% power applied, and airspeed below effective translational lift"
+   },
+   {
+    "id": "C",
+    "text": "Level flight at cruise speed with full power applied"
+   },
+   {
+    "id": "D",
+    "text": "A climb of over 300 fpm at very low airspeed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Vortex Ring State",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Which combination of conditions is most likely to put a helicopter into vortex ring state?",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "In vortex ring state the inboard blade sections are already stalled. Adding collective raises blade pitch, enlarges the stalled area and makes the descent worse; recovery is made by gaining airspeed and/or partially lowering collective (or the Vuichard lateral technique) to fly out of the vortex.",
+   "whyOthersAreWrong": {
+    "A": "The danger is aerodynamic — a growing stalled region — not an immediate loss of rotor rpm.",
+    "B": "Forward cyclic alone is not the cure, and it does not make a collective increase effective.",
+    "D": "The tail rotor keeps turning and producing thrust; the problem is the main rotor's stalled condition."
+   }
+  },
+  "id": "AF-140-039",
+  "options": [
+   {
+    "id": "A",
+    "text": "reduces rotor rpm below the minimum limit and lets the blades cone up excessively"
+   },
+   {
+    "id": "D",
+    "text": "stops the tail rotor from producing thrust and lets the fuselage spin freely"
+   },
+   {
+    "id": "B",
+    "text": "only works if the cyclic is pushed fully forward first to gain translational lift"
+   },
+   {
+    "id": "C",
+    "text": "increases the stalled area of the rotor and increases the rate of descent"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Vortex Ring State recovery",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A helicopter has entered vortex ring state. The pilot's first instinct — raising the collective to stop the descent — is wrong because increasing collective",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "When the retreating blade stalls and loses lift, the helicopter vibrates at low frequency, the nose pitches up and it rolls in the direction of the retreating blade — the classic warning signs of retreating blade stall.",
+   "whyOthersAreWrong": {
+    "A": "A pedal buzz at high frequency points to the tail rotor/drivetrain, not to a main-rotor blade stall.",
+    "C": "Retreating blade stall announces itself with vibration and pitch/roll, not a clean yaw alone.",
+    "D": "The nose pitches up, not down, and rotor rpm is not the primary symptom."
+   }
+  },
+  "id": "AF-140-040",
+  "options": [
+   {
+    "id": "C",
+    "text": "a sudden yaw toward the advancing blade side, with no vibration felt anywhere in the airframe"
+   },
+   {
+    "id": "A",
+    "text": "a high-frequency buzz in the anti-torque pedals, with no change in pitch or roll attitude"
+   },
+   {
+    "id": "B",
+    "text": "a low-frequency vibration, the nose pitching up, and a roll toward the retreating blade side"
+   },
+   {
+    "id": "D",
+    "text": "a gentle nose-down pitch, a smooth ride, and a steady increase in rotor rpm and airspeed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Retreating Blade Stall",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The onset of retreating blade stall at high forward speed is typically felt as",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The tail rotor pushes the tail sideways to counter torque, and that same thrust pushes the whole helicopter laterally in the direction of the tail rotor thrust — translating tendency, or drift.",
+   "whyOthersAreWrong": {
+    "A": "Translating tendency is a lateral drift, not a pitching tendency.",
+    "B": "Yaw from torque is the torque effect itself; translating tendency is the sideways push of the anti-torque thrust.",
+    "C": "Tail rotor thrust acts horizontally; it does not make the helicopter climb."
+   }
+  },
+  "id": "AF-140-041",
+  "options": [
+   {
+    "id": "D",
+    "text": "drift sideways in the direction of tail rotor thrust"
+   },
+   {
+    "id": "B",
+    "text": "yaw in the direction of main rotor rotation"
+   },
+   {
+    "id": "A",
+    "text": "pitch nose-up as power is increased"
+   },
+   {
+    "id": "C",
+    "text": "climb whenever the tail rotor thrust increases in the hover"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Translating Tendency (Drift)",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Translating tendency is the tendency of a single-main-rotor helicopter in a hover to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "With a single main rotor, the fuselage mass is suspended from one point and is free to oscillate longitudinally or laterally like a pendulum. The action is exaggerated by overcontrolling, so control movements should be smooth.",
+   "whyOthersAreWrong": {
+    "B": "Rotation about the mast under torque is the torque effect, countered by the tail rotor — not pendular action.",
+    "C": "Coning describes the rotor blades, not the fuselage.",
+    "D": "Pendular action exists at any in-limits CG; an out-of-limits CG is a separate control problem."
+   }
+  },
+  "id": "AF-140-042",
+  "options": [
+   {
+    "id": "B",
+    "text": "rotate slowly about the mast under torque reaction, until the tail rotor thrust balances it"
+   },
+   {
+    "id": "C",
+    "text": "cone upward together with the rotor blades under lift, following the tip-path plane exactly"
+   },
+   {
+    "id": "A",
+    "text": "oscillate like a pendulum, because it hangs suspended from a single point — the rotor mast"
+   },
+   {
+    "id": "D",
+    "text": "swing only when the centre of gravity is outside limits, and never within the approved range"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Pendular Action",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Pendular action in a helicopter refers to the tendency of the fuselage to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Coning is a balance between lift and centrifugal force. As rpm falls, centrifugal force becomes smaller, lift cones the blades up much further, and past a point the blades fold up with no chance of recovery.",
+   "whyOthersAreWrong": {
+    "A": "Lower rpm means less centrifugal force holding the blades out, so the coning angle increases, not decreases.",
+    "B": "Centrifugal force varies with rpm — it falls as rpm falls; it cannot grow.",
+    "D": "There is no automatic feathering lock; low rpm is a loss-of-lift emergency, not a protected state."
+   }
+  },
+  "id": "AF-140-043",
+  "options": [
+   {
+    "id": "A",
+    "text": "the coning angle decreases and the disc becomes flatter as the blades lose their lift as well"
+   },
+   {
+    "id": "B",
+    "text": "centrifugal force grows stronger and pulls the blades flatter against the droop stops"
+   },
+   {
+    "id": "D",
+    "text": "the blades automatically feather to flat pitch and lock there until power is restored"
+   },
+   {
+    "id": "C",
+    "text": "centrifugal force decreases, the coning angle grows much larger, and the blades may fold up"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Coning",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "If main rotor rpm is allowed to fall well below the minimum power-on rpm in flight,",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "In thinner air the blades must work at higher angles to make the same lift at a given airspeed, so the retreating blade — already at the highest angle — reaches its stall angle at a lower forward speed. This is why published VNE decreases with altitude.",
+   "whyOthersAreWrong": {
+    "A": "Rotor rpm is governed to essentially the same value; it does not increase with altitude.",
+    "C": "Air density decreases with altitude, not increases.",
+    "D": "Dissymmetry of lift exists in forward flight at any altitude."
+   }
+  },
+  "id": "AF-140-044",
+  "options": [
+   {
+    "id": "C",
+    "text": "the air is denser at altitude, increasing blade drag and slowing the retreating blade down"
+   },
+   {
+    "id": "D",
+    "text": "dissymmetry of lift disappears at altitude, so the retreating blade must carry all the lift entirely alone"
+   },
+   {
+    "id": "B",
+    "text": "higher blade pitch angles are required to maintain lift, so the retreating blade is closer to stalling"
+   },
+   {
+    "id": "A",
+    "text": "the rotor turns faster at altitude than at sea level, raising the retreating blade's speed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Retreating Blade Stall",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "As altitude increases, retreating blade stall is encountered at a lower forward airspeed than at sea level because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Rotary-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.1",
+    "title": "Rotary-wing aircraft — theory of flight"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The two blades of a semi-rigid head are rigidly mounted and teeter as a unit; with no drag hinge to swing on, lead/lag forces are absorbed and mitigated by the blades bending in their plane.",
+   "whyOthersAreWrong": {
+    "A": "Semi-rigid heads have no individual lead-lag hinges, so there are no lead-lag dampers of the articulated type.",
+    "C": "Feathering bearings allow pitch change; they are not the path that absorbs hunting forces on this head.",
+    "D": "Droop stops limit blade droop at rest/low rpm; they do not absorb in-flight lead-lag forces."
+   }
+  },
+  "id": "AF-140-045",
+  "options": [
+   {
+    "id": "B",
+    "text": "blade bending"
+   },
+   {
+    "id": "D",
+    "text": "the droop stops on the hub"
+   },
+   {
+    "id": "C",
+    "text": "the elastomeric feathering bearings"
+   },
+   {
+    "id": "A",
+    "text": "the lead-lag dampers fitted at each blade root"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Semirigid Rotor System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "On a semi-rigid (teetering) rotor system there is no vertical drag hinge. Lead-lag (hunting) forces in the blades are therefore absorbed by",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "In a rigid (hingeless) system the blades cannot flap or drag on hinges, but they can flex — and by flexing, the blades themselves compensate for the forces that previously required rugged hinges.",
+   "whyOthersAreWrong": {
+    "B": "A stabilizer bar is a feature of some semi-rigid training helicopters, not the load path of a rigid head.",
+    "C": "Transmission mounts do not absorb per-revolution blade forces; the blades do, by flexing.",
+    "D": "Swashplate movement is a control function, not a means of absorbing blade loads."
+   }
+  },
+  "id": "AF-140-046",
+  "options": [
+   {
+    "id": "A",
+    "text": "the blades flexing"
+   },
+   {
+    "id": "C",
+    "text": "free movement of the whole transmission on its mounts"
+   },
+   {
+    "id": "B",
+    "text": "a stabilizer bar and its dampers"
+   },
+   {
+    "id": "D",
+    "text": "the swashplate sliding on the mast"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Rigid Rotor System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A rigid rotor system has no flapping or drag hinges. The aerodynamic forces that hinges would otherwise accommodate are taken care of by",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Bearingless heads have no bearings or hinges at all and rely on the structure of blades and hub to absorb stresses. Unlike the rigid system, there is no feathering bearing: the composite material inside the cuff is twisted by the pitch change arm to change pitch.",
+   "whyOthersAreWrong": {
+    "A": "The bearingless design is defined by having no bearings — conventional ball bearings are exactly what it eliminates.",
+    "B": "A two-blade teetering arrangement is a semi-rigid system.",
+    "D": "Bearingless blades feather normally; the pitch change is produced by twisting the cuff material."
+   }
+  },
+  "id": "AF-140-047",
+  "options": [
+   {
+    "id": "D",
+    "text": "cannot change blade pitch in flight, pitch being set on the ground before flight by hand"
+   },
+   {
+    "id": "A",
+    "text": "uses conventional ball bearings at every blade grip, renewed at each overhaul"
+   },
+   {
+    "id": "C",
+    "text": "has no feathering bearing — pitch change twists the material inside the blade cuff"
+   },
+   {
+    "id": "B",
+    "text": "has two blades mounted on a teetering hinge above a single flapping hinge pin"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Bearingless Rotor System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A bearingless rotor system differs from a rigid rotor system mainly in that the bearingless system",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Coaxial rotors are a pair of rotors turning in opposite directions, mounted on one mast with the same axis of rotation, one above the other. Their torques cancel, so no tail rotor is needed.",
+   "whyOthersAreWrong": {
+    "A": "Front-and-rear rotors describe a tandem helicopter.",
+    "C": "A ducted fan in the fin is a Fenestron anti-torque system on a single-rotor helicopter.",
+    "D": "Angled masts with intermeshing blades describe a synchropter (intermeshing) arrangement."
+   }
+  },
+  "id": "AF-140-048",
+  "options": [
+   {
+    "id": "B",
+    "text": "two rotors turning in opposite directions on the same mast, one above the other"
+   },
+   {
+    "id": "A",
+    "text": "two rotors, one at the front and one at the rear of the fuselage"
+   },
+   {
+    "id": "D",
+    "text": "two rotors on separate angled masts whose blades intermesh"
+   },
+   {
+    "id": "C",
+    "text": "a main rotor and a ducted fan in the tail fin"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 1 — Introduction to the Helicopter, Coaxial Rotors",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A coaxial rotor helicopter has",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Tandem helicopters use two large counter-rotating rotors, each cancelling the other's torque. Because no power is spent on an anti-torque rotor, all the engine power can be used for lift.",
+   "whyOthersAreWrong": {
+    "A": "Tandem helicopters have no tail rotors at all; the second main rotor does the torque cancelling.",
+    "B": "Fuselage length does not absorb torque; counter-rotation does.",
+    "C": "If both rotors turned the same way, their torques would add together instead of cancelling."
+   }
+  },
+  "id": "AF-140-049",
+  "options": [
+   {
+    "id": "C",
+    "text": "the rear rotor is driven in the same direction as the front rotor, doubling the total thrust"
+   },
+   {
+    "id": "B",
+    "text": "the fuselage is long enough to absorb the torque reaction in its own structure without loss"
+   },
+   {
+    "id": "D",
+    "text": "the two rotors counter-rotate, each cancelling the other's torque, so no power is spent on anti-torque"
+   },
+   {
+    "id": "A",
+    "text": "each rotor is fitted with its own tail rotor, and the two tail rotors work in opposite senses at all times"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 1 — Introduction to the Helicopter, Tandem Rotor",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "On a tandem-rotor helicopter, torque is cancelled because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The Fenestron is a multi-blade fan shrouded within a circular duct in the vertical tail. Because the blades are inside the duct, they are far less likely to come into contact with people or objects on the ground.",
+   "whyOthersAreWrong": {
+    "A": "The Fenestron is a rotating fan — it simply works inside a duct instead of in the open.",
+    "B": "It is driven whenever the main rotor turns, on the ground or in the air.",
+    "D": "There is no proximity shut-off; the protection comes from the duct shrouding the blades."
+   }
+  },
+  "id": "AF-140-050",
+  "options": [
+   {
+    "id": "A",
+    "text": "it has no rotating parts anywhere in the tail, the thrust coming from a fixed jet nozzle"
+   },
+   {
+    "id": "D",
+    "text": "it stops automatically whenever a person approaches the tail, by means of a safety sensor system"
+   },
+   {
+    "id": "C",
+    "text": "its fan blades are shrouded inside a duct in the vertical tail, away from people and objects"
+   },
+   {
+    "id": "B",
+    "text": "it is driven only when the helicopter is airborne, and remains stationary on the ground"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Fenestron",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The Fenestron anti-torque system improves safety during ground operations because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "In the NOTAR system, a fan blows air through slots along the tailboom; the Coanda effect keeps the flow attached, the boom becomes a 'wing' flying in the rotor downwash and produces up to about 60 percent of the anti-torque in a hover. The rotating jet thruster nozzle provides the balance and directional control.",
+   "whyOthersAreWrong": {
+    "A": "NOTAR uses air from an internal fan driven through the transmission, not engine exhaust.",
+    "B": "NOTAR has no conventional tail rotor at all — that is the point of the design (NO TAil Rotor).",
+    "C": "The vertical stabilizers provide most of the anti-torque in forward flight, not in a hover."
+   }
+  },
+  "id": "AF-140-051",
+  "options": [
+   {
+    "id": "D",
+    "text": "the Coanda effect — air blown over the tailboom making the boom act like a wing in the rotor downwash"
+   },
+   {
+    "id": "C",
+    "text": "the vertical stabilizers alone, working in the downwash behind the main rotor disc"
+   },
+   {
+    "id": "A",
+    "text": "the exhaust gases of the turbine engine, ducted along the boom and blown out sideways at high power settings"
+   },
+   {
+    "id": "B",
+    "text": "a conventional tail rotor driven at reduced rpm inside a protective annular shroud"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, NOTAR Antitorque System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "In a hover, the NOTAR anti-torque system obtains up to about 60 percent of the required anti-torque force from",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Feathering is the rotation of the blade about its feathering (spanwise) axis, which is how its pitch angle is changed — by the collective all together, and by the cyclic differentially around the disc.",
+   "whyOthersAreWrong": {
+    "B": "Up-and-down movement about a hinge is flapping.",
+    "C": "Fore-and-aft movement in the plane of rotation is lead-lag (hunting).",
+    "D": "Tilting the disc is the result of cyclic feathering and flapping together, not feathering itself."
+   }
+  },
+  "id": "AF-140-052",
+  "options": [
+   {
+    "id": "B",
+    "text": "moves the blade up and down about the flapping hinge, in response to changes in lift"
+   },
+   {
+    "id": "C",
+    "text": "moves the blade forward and back in the plane of rotation, against its lead-lag damper unit"
+   },
+   {
+    "id": "D",
+    "text": "tilts the whole rotor disc in the direction of flight, by means of the cyclic control"
+   },
+   {
+    "id": "A",
+    "text": "changes the blade pitch angle by rotating the blade about its spanwise (feathering) axis"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Glossary — Feathering; Chapter 4, Fully Articulated Rotor System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Feathering of a rotor blade is the movement that",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Intermeshing rotors are two rotors turning in opposite directions, each mast angled slightly toward the other so the blades intermesh without colliding. The opposite torques cancel, so no tail rotor is required.",
+   "whyOthersAreWrong": {
+    "B": "Rotors stacked on one mast are coaxial, not intermeshing.",
+    "C": "A fin cannot absorb main-rotor torque; counter-rotation does the cancelling.",
+    "D": "Synchropters do not use Fenestrons; the second rotor replaces the anti-torque device."
+   }
+  },
+  "id": "AF-140-053",
+  "options": [
+   {
+    "id": "A",
+    "text": "its two rotors turn in opposite directions on slightly angled masts, their torques cancelling"
+   },
+   {
+    "id": "C",
+    "text": "the fuselage carries a large ventral fin that absorbs the torque reaction in forward flight alone"
+   },
+   {
+    "id": "D",
+    "text": "each rotor is fitted with a Fenestron in its pylon, and the two fans balance each other"
+   },
+   {
+    "id": "B",
+    "text": "its rotors are mounted one above the other on a single mast, turning about the same axis"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 1 — Introduction to the Helicopter, Intermeshing Rotors",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "An intermeshing rotor (synchropter) arrangement can operate without a tail rotor because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Types of rotor systems — characteristics, components, inspection and construction",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.2",
+    "title": "Types of rotor systems — characteristics, components, inspection and construction"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The swashplate sits on the mast and translates the non-rotating control inputs from the cockpit into rotating inputs, through its stationary and rotating parts, so that pitch links can work the blade pitch horns as the rotor turns.",
+   "whyOthersAreWrong": {
+    "A": "Speed reduction is the job of the main transmission, not the swashplate.",
+    "C": "Lead-lag motion is accommodated at the blade hinges/dampers, not by the swashplate.",
+    "D": "The right-angle tail drive is provided by the tail rotor gearbox."
+   }
+  },
+  "id": "AF-140-054",
+  "options": [
+   {
+    "id": "B",
+    "text": "convert the pilot's stationary control inputs into rotating inputs that can be connected to the rotor blades"
+   },
+   {
+    "id": "A",
+    "text": "reduce engine rpm to rotor rpm through a series of reduction gears inside the main gearbox casing, in two stages"
+   },
+   {
+    "id": "C",
+    "text": "absorb the lead-lag motion of the blades as they hunt about their vertical drag hinges"
+   },
+   {
+    "id": "D",
+    "text": "drive the tail rotor gearbox at a right angle through the length of the tailboom shaft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Swash Plate Assembly",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The purpose of the swashplate assembly is to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The swashplate has two main parts: the stationary (non-rotating) plate, which receives the control inputs, and the rotating plate, which turns with the rotor on its bearing and carries the pitch links out to each blade's pitch horn.",
+   "whyOthersAreWrong": {
+    "A": "The part connected to the cockpit controls and not turning is the stationary swashplate.",
+    "B": "Servos act on the stationary swashplate; they are not carried on the rotating ring.",
+    "D": "The rotating plate must turn freely with the rotor — locking it to the case would make control impossible."
+   }
+  },
+  "id": "AF-140-055",
+  "options": [
+   {
+    "id": "A",
+    "text": "is connected directly to the cockpit control rods and does not turn with the rotor at all"
+   },
+   {
+    "id": "D",
+    "text": "is locked to the transmission case by the anti-rotation link and the stationary scissor"
+   },
+   {
+    "id": "B",
+    "text": "carries the hydraulic servos on its outer ring, turning with the rotor at full rotor speed"
+   },
+   {
+    "id": "C",
+    "text": "turns with the rotor and connects, through the pitch links, to the blade pitch horns"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Swash Plate Assembly",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "In the swashplate assembly, the rotating swashplate is the part that",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Collective movement slides the swashplate up and down the mast without tilting it: raising the collective gives a simultaneous and equal increase in pitch angle on all main rotor blades; lowering it decreases all pitches equally.",
+   "whyOthersAreWrong": {
+    "B": "Tilting of the swashplate is the cyclic's function, not the collective's.",
+    "C": "The rotating swashplate turns at rotor speed with the mast; it never turns faster to sequence the pitch change.",
+    "D": "Raising the collective raises the swashplate; sliding it down reduces pitch."
+   }
+  },
+  "id": "AF-140-056",
+  "options": [
+   {
+    "id": "C",
+    "text": "rotate faster than the mast to add pitch progressively, blade by blade, around the disc"
+   },
+   {
+    "id": "A",
+    "text": "slide up the mast and increase the pitch of all blades equally and simultaneously"
+   },
+   {
+    "id": "B",
+    "text": "tilt forward so the disc leans into the direction of flight and the helicopter accelerates"
+   },
+   {
+    "id": "D",
+    "text": "slide down the mast to increase blade pitch, the linkage being reversed at the swashplate"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 3 — Helicopter Flight Controls, Collective Pitch Control",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "When the collective is raised during rigging checks, the swashplate should",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "A spinning rotor behaves like a gyroscope: a control input is realized on the rotor at a position about 90° later in the direction of rotation. Rigging and control geometry therefore apply the pitch change roughly 90° before the azimuth where the disc deflection is wanted.",
+   "whyOthersAreWrong": {
+    "A": "Phase lag is a gyroscopic property of the rotor, not a result of link elasticity.",
+    "C": "Bearing free play is a defect to be limited, not a designed-in phase angle.",
+    "D": "Maximum deflection occurs about a quarter-revolution (90°) after the input, not a full revolution."
+   }
+  },
+  "id": "AF-140-057",
+  "options": [
+   {
+    "id": "D",
+    "text": "the blades reach maximum pitch only after one full revolution of the rotor head assembly has fully elapsed"
+   },
+   {
+    "id": "B",
+    "text": "of gyroscopic precession — the rotor reacts to an input about 90° later in the direction of rotation"
+   },
+   {
+    "id": "A",
+    "text": "the pitch links stretch under load by that amount, and the stretch must be allowed for"
+   },
+   {
+    "id": "C",
+    "text": "the swashplate bearing has that much free play by design, and it is checked at overhaul"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Gyroscopic Precession; Chapter 4, Fully Articulated Rotor System",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Cyclic control rigging must build in a phase angle (typically about 90°) between the point where pitch is changed and the point of maximum blade deflection, because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Track is corrected at the individual blade: lengthening a blade's pitch link increases that blade's pitch angle, so it produces more lift and flies higher, bringing its tip into the same plane as the others. Adjustments are made in small increments and re-checked.",
+   "whyOthersAreWrong": {
+    "A": "Shortening the link reduces pitch and would make the low blade fly lower still.",
+    "B": "Changing all the other links would move the whole disc's pitch setting and destroy the collective rigging reference; the odd blade is the one adjusted.",
+    "C": "Tip weights address balance (mass distribution), not the tip-path plane of one blade."
+   }
+  },
+  "id": "AF-140-058",
+  "options": [
+   {
+    "id": "B",
+    "text": "shorten the pitch links of all the other blades by the same amount, to bring them down to it in one operation"
+   },
+   {
+    "id": "C",
+    "text": "leave the pitch link alone and add tip weight to the blade to change its mass balance"
+   },
+   {
+    "id": "A",
+    "text": "shorten its pitch link to reduce its pitch angle, so the blade settles into the plane"
+   },
+   {
+    "id": "D",
+    "text": "lengthen its pitch link to increase its pitch angle, so the blade climbs into the common tip-path plane"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-31B",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — helicopter rotor systems, flight controls and power train (tracking and pitch link adjustment)",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "During rotor tracking, one blade is found to be flying lower than the others. The normal pitch-link correction for that blade is to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Stops — at the controls and in the control runs — define the ends of the approved travel. Rigging sets the control movement between the stops so that full, correct deflection is available without the system being forced past its design limits.",
+   "whyOthersAreWrong": {
+    "A": "Holding controls at rest is done with control locks/gust locks, not with the travel stops used in rigging.",
+    "B": "Blade droop at rest is limited by droop stops on the rotor head, a different device from flight-control travel stops.",
+    "D": "Preventing the stationary swashplate from rotating is the job of the anti-rotation (scissor) link."
+   }
+  },
+  "id": "AF-140-059",
+  "options": [
+   {
+    "id": "A",
+    "text": "hold the controls in the neutral position while the engine is shut down, acting as control locks for parking"
+   },
+   {
+    "id": "B",
+    "text": "lock the rotor head so the blades cannot droop at rest, protecting the blades from wind damage"
+   },
+   {
+    "id": "D",
+    "text": "keep the swashplate from rotating with the mast, by means of a fixed link to the gearbox case"
+   },
+   {
+    "id": "C",
+    "text": "limit control travel to the approved range, so the pilot cannot drive the controls beyond the rigged limits"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "Jeppesen — Helicopter Maintenance",
+    "locator": "Jeppesen — Helicopter Maintenance, Chapter VI — Mast and Flight Controls, flight control rigging and control stops",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Control stops in a helicopter flight control system are fitted to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "One accepted method is to rig the flight controls so the rotor disc is tilted slightly toward the side opposite the tail rotor thrust when the cyclic is centred — for a counterclockwise main rotor, slightly to the left — so the hover is balanced without the pilot holding cyclic.",
+   "whyOthersAreWrong": {
+    "B": "Collective position does not counter a lateral drift; the disc tilt does.",
+    "C": "Tail rotor pitch must remain variable with power; fixing it at maximum would make yaw control impossible.",
+    "D": "A full aft tilt would drive the helicopter backward, not trim a sideways drift."
+   }
+  },
+  "id": "AF-140-060",
+  "options": [
+   {
+    "id": "C",
+    "text": "the tail rotor pitch is fixed at its maximum setting, so full thrust is always available"
+   },
+   {
+    "id": "D",
+    "text": "the swashplate is tilted fully aft, so the helicopter is trimmed against forward drift"
+   },
+   {
+    "id": "B",
+    "text": "the collective is pre-set two inches above its neutral position, to add lift in the hover at all times"
+   },
+   {
+    "id": "A",
+    "text": "the rotor disc is tilted slightly to the left (counterclockwise system), opposing tail rotor thrust"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Translating Tendency (Drift)",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "To counter translating tendency in the hover, some helicopters are rigged so that, with the cyclic centred,",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The correlator links the collective to the throttle: raising the collective automatically opens the throttle to meet the increased power demand, and lowering it closes the throttle — reducing the pilot's need to coordinate the twist grip with every collective movement.",
+   "whyOthersAreWrong": {
+    "A": "Stabilizer bar damping is done by the bar's own dampers; a correlator works between collective and throttle.",
+    "B": "Collective-to-tail-rotor mixing exists on some types, but the correlator is specifically the collective-to-throttle connection.",
+    "C": "The drive (scissor) link turns the rotating swashplate with the mast; it has nothing to do with throttle coordination."
+   }
+  },
+  "id": "AF-140-061",
+  "options": [
+   {
+    "id": "B",
+    "text": "a mixing unit that adds tail rotor pitch whenever the pedals move, to assist yaw control"
+   },
+   {
+    "id": "D",
+    "text": "a mechanical link between the collective lever and the throttle, opening the throttle as collective is raised"
+   },
+   {
+    "id": "C",
+    "text": "a scissor link that drives the rotating swashplate from the mast, at full rotor speed always"
+   },
+   {
+    "id": "A",
+    "text": "a damper that prevents the stabilizer bar from oscillating, fitted across the bar's dampers"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 3 — Helicopter Flight Controls, Governor/Correlator",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A correlator in a helicopter control system is",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Rigging of controls — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.3",
+    "title": "Rigging of controls — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The main rotor turns at roughly 320–500 rpm, so rotor-origin vibrations fall in the 100–500 cycles-per-minute band. A blade out of track or balance produces a vibration once per revolution, felt through the controls, the airframe, or both.",
+   "whyOthersAreWrong": {
+    "A": "Engine and accessory vibrations occur at much higher frequencies than the rotor band.",
+    "B": "Cooling fans are a medium-frequency source, between the rotor and engine bands.",
+    "C": "Tail rotor vibrations fall in the high-frequency range (about 2,100 cpm and above)."
+   }
+  },
+  "id": "AF-140-062",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engine and its accessories, which turn many times faster than the main rotor itself turns in every flight condition"
+   },
+   {
+    "id": "C",
+    "text": "the tail rotor, felt only through the pedals as a buzz at tail rotor rotational speed"
+   },
+   {
+    "id": "B",
+    "text": "the cooling fan of the transmission, drawing air through the gearbox oil cooler matrix"
+   },
+   {
+    "id": "D",
+    "text": "the main rotor disc — for example a blade out of track or out of balance, giving one cycle per rotor revolution"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Low-Frequency Vibrations",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Low-frequency helicopter vibrations, in the range of about 100–500 cycles per minute, usually originate from",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Between the low rotor frequencies and the high engine/tail-rotor frequencies lies the medium band. Its typical sources are cooling fans, accessories like air-conditioner compressors, and driveline components, and the vibration is felt through the entire airframe.",
+   "whyOthersAreWrong": {
+    "A": "An out-of-track blade vibrates once per rotor revolution — the low-frequency band.",
+    "B": "Ground resonance is a low-frequency, rotor/landing-gear coupled oscillation, not a medium-frequency buzz.",
+    "D": "Tail rotor vibration is high frequency (2,100 cpm or higher) and is typically felt through the pedals."
+   }
+  },
+  "id": "AF-140-063",
+  "options": [
+   {
+    "id": "D",
+    "text": "the tail rotor turning at its normal speed, felt as a buzz through the anti-torque pedals"
+   },
+   {
+    "id": "A",
+    "text": "a main rotor blade out of track, producing one bump for every revolution of the main rotor"
+   },
+   {
+    "id": "C",
+    "text": "engine and transmission cooling fans, accessories such as air-conditioning compressors, or driveline components"
+   },
+   {
+    "id": "B",
+    "text": "ground resonance on the landing gear, building up while the helicopter sits on the ground"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Medium- and High-Frequency Vibrations",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Medium-frequency vibrations (about 1,000–2,000 cycles per minute) in a helicopter most commonly come from sources such as",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Most tail rotor vibrations are high frequency — 2,100 cycles per minute or higher — and, where no hydraulic actuator damps them out, they are felt through the tail rotor pedals. Frequency plus location is the first diagnostic clue to the source.",
+   "whyOthersAreWrong": {
+    "B": "Out-of-track main rotor blades produce a low-frequency, once-per-revolution vibration.",
+    "C": "Landing gear servicing affects ground resonance tendency, not a high-frequency pedal buzz.",
+    "D": "Stabilizer bar damper problems show as stability/control-response complaints, not pedal buzz."
+   }
+  },
+  "id": "AF-140-064",
+  "options": [
+   {
+    "id": "B",
+    "text": "a main rotor blade out of track, felt once per revolution through the seat and the controls"
+   },
+   {
+    "id": "A",
+    "text": "the tail rotor, whose vibrations fall in the high-frequency range of about 2,100 cycles per minute or higher"
+   },
+   {
+    "id": "D",
+    "text": "the stabilizer bar dampers, which control the response of the bar above the rotor head"
+   },
+   {
+    "id": "C",
+    "text": "an improperly serviced landing gear strut, allowing the airframe to rock on its gear at rest"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Medium- and High-Frequency Vibrations",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "A high-frequency vibration felt mainly as a buzz through the anti-torque pedals most likely originates from",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "At normal operating rpm the escape from ground resonance is to lift off: once airborne, the blades rephase themselves automatically and the oscillation stops; the pilot then makes a normal touchdown. (At low rpm, by contrast, the action is to close the throttle and fully lower the collective.)",
+   "whyOthersAreWrong": {
+    "A": "Holding it on the ground at operating rpm lets the harmonic oscillation keep building — the helicopter can destroy itself in seconds.",
+    "C": "Staying in contact with the surface while changing pitch keeps feeding the resonance instead of breaking the coupling.",
+    "D": "A shutdown takes too long and the rotor brake must never be used to fight a resonance in progress."
+   }
+  },
+  "id": "AF-140-065",
+  "options": [
+   {
+    "id": "C",
+    "text": "increase collective slowly while keeping the skids in contact with the surface throughout the whole time"
+   },
+   {
+    "id": "B",
+    "text": "fly the helicopter off the ground and let the blades rephase themselves, then make a normal touchdown"
+   },
+   {
+    "id": "D",
+    "text": "shut down the engine and apply the rotor brake at once, holding the cyclic fully forward"
+   },
+   {
+    "id": "A",
+    "text": "fully lower the collective and hold the helicopter firmly on the ground until it stops"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Ground Resonance",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Ground resonance develops while the helicopter is on the ground at normal operating rotor rpm. The correct immediate action is to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Ground resonance is a self-excited coupling: blades displaced about their drag hinges (for example by a hard one-corner touchdown) unbalance the disc, the disc vibrates at the airframe's resonant frequency, and with the engine adding energy the amplitude grows until structures fail — potentially in seconds.",
+   "whyOthersAreWrong": {
+    "A": "Tail rotor thrust is not the coupling path; the main rotor/landing gear/airframe system is.",
+    "B": "Governor hunting is a power fluctuation, not the resonant mechanical coupling that defines ground resonance.",
+    "D": "Excessive coning is a low-rpm flight problem; ground resonance is a lead-lag/airframe frequency coupling on the ground."
+   }
+  },
+  "id": "AF-140-066",
+  "options": [
+   {
+    "id": "A",
+    "text": "the tail rotor thrust pushes the fuselage sideways at its resonant frequency, rocking it on the landing gear from side to side"
+   },
+   {
+    "id": "D",
+    "text": "the blades cone excessively until they strike the tailboom, beating the airframe at rotor frequency"
+   },
+   {
+    "id": "C",
+    "text": "the unbalanced rotor disc vibrates at the airframe's natural frequency, and the oscillation keeps increasing in amplitude"
+   },
+   {
+    "id": "B",
+    "text": "the engine governor hunts, surging power into the rotor once per revolution and shaking the whole airframe"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Ground Resonance",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Ground resonance becomes destructive because",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Track and balance equipment uses accelerometers mounted around the airframe to detect the direction, frequency and intensity of vibrations; the software then analyses the data, pinpoints the origin and suggests the corrective action.",
+   "whyOthersAreWrong": {
+    "B": "Pilot reports help, but the system's diagnosis comes from measured accelerometer data, not from the log entry.",
+    "C": "Flag tracking is an older manual method for track only; it cannot analyse vibration sources around the airframe.",
+    "D": "The accelerometers are mounted around the helicopter structure, not inside the engine."
+   }
+  },
+  "id": "AF-140-067",
+  "options": [
+   {
+    "id": "D",
+    "text": "strain gauges bonded inside the engine crankcase, wired to a warning light in the cockpit"
+   },
+   {
+    "id": "C",
+    "text": "a flag and chalk marks on the blade tips only, observed from beside the helicopter on the ground"
+   },
+   {
+    "id": "A",
+    "text": "accelerometers mounted around the helicopter to measure the direction, frequency and intensity of the vibration"
+   },
+   {
+    "id": "B",
+    "text": "the pilot's description of the vibration, as written in the journey log after the flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 11 — Helicopter Emergencies and Hazards, Tracking and Balance",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Modern electronic rotor track and balance systems (including HUMS installations) locate the source of a vibration by using",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Vibration analysis — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.4",
+    "title": "Vibration analysis — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Engines turn far faster than a rotor can: the main transmission reduces engine output rpm to the optimum rotor rpm — for example a 2,700 rpm engine driving a 450 rpm rotor is a 6:1 reduction.",
+   "whyOthersAreWrong": {
+    "A": "The engine already delivers rotary motion at its output shaft; no reciprocating conversion happens in the transmission.",
+    "B": "The transmission reduces speed for the main rotor; the tail rotor take-off is geared from that system, not the purpose of the box.",
+    "D": "Disconnection on overrun is the freewheeling unit's job, not the transmission's purpose."
+   }
+  },
+  "id": "AF-140-068",
+  "options": [
+   {
+    "id": "B",
+    "text": "increase engine output rpm to the speed required by the tail rotor"
+   },
+   {
+    "id": "C",
+    "text": "reduce engine output rpm to the optimum rotor rpm"
+   },
+   {
+    "id": "D",
+    "text": "disconnect the engine whenever the throttle is closed"
+   },
+   {
+    "id": "A",
+    "text": "convert reciprocating engine motion into rotary motion"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Main Rotor Transmission",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The primary purpose of the main rotor transmission is to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.5",
+  "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.5",
+    "title": "Power train — transmissions and clutches — theory and operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Chip detectors sit in the sump where debris collects; metal particles bridging the detector complete a circuit and light a cockpit warning, telling the crew of an internal failure beginning inside the gearbox. Some modern detectors can 'burn off' small fuzz and self-clear.",
+   "whyOthersAreWrong": {
+    "A": "Removing particles is the oil filter's job; the detector senses and warns, it does not clean the oil.",
+    "C": "Oil temperature is shown by a temperature sender/gauge, not by the chip detector.",
+    "D": "The detector cannot unmesh gears; it only warns so the crew can follow the emergency procedure."
+   }
+  },
+  "id": "AF-140-069",
+  "options": [
+   {
+    "id": "A",
+    "text": "filter metal particles out of the transmission oil as it circulates through the gearbox"
+   },
+   {
+    "id": "C",
+    "text": "measure the oil temperature inside the gearbox and display it on the instrument panel at all times and on the ground"
+   },
+   {
+    "id": "D",
+    "text": "prevent the gears from meshing when metal is present, by locking the input shaft solid"
+   },
+   {
+    "id": "B",
+    "text": "detect loose pieces of metal in the oil and light a warning lamp on the panel, indicating an internal problem"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Transmission System (chip detectors)",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "Chip detectors fitted in a helicopter transmission sump are there to",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.5",
+  "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.5",
+    "title": "Power train — transmissions and clutches — theory and operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "At low engine speed, springs hold the shoes of the inner assembly clear of the outer drum. As engine speed rises, centrifugal force moves the shoes outward until they slide against the drum; growing friction brings the transmission input — and the rotor — smoothly up to speed.",
+   "whyOthersAreWrong": {
+    "A": "Belt tensioning describes the belt-drive (idler) clutch, not the centrifugal type.",
+    "B": "The centrifugal clutch is purely mechanical — speed, not hydraulic pressure, engages it.",
+    "C": "Roller locking describes the freewheeling unit, which is a one-way device, not the start clutch."
+   }
+  },
+  "id": "AF-140-070",
+  "options": [
+   {
+    "id": "B",
+    "text": "hydraulic pressure forces the clutch plates together, in the same way as an automatic gearbox"
+   },
+   {
+    "id": "A",
+    "text": "the pilot tensions the drive belts with a cockpit lever, engaging the pulleys progressively by hand"
+   },
+   {
+    "id": "C",
+    "text": "the freewheeling rollers lock the two races together, making a solid drive from the engine shaft"
+   },
+   {
+    "id": "D",
+    "text": "increasing engine speed throws the spring-held shoes outward against the drum, and friction starts the input turning"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Centrifugal Clutch",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "In a centrifugal clutch, engagement of the drive as the engine starts is achieved when",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.5",
+  "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.5",
+    "title": "Power train — transmissions and clutches — theory and operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The belt drive uses a lower pulley on the engine, an upper pulley on the transmission input and a set of V-belts. With no tension the belts fit loosely and no drive is transmitted; applying tension engages the drive.",
+   "whyOthersAreWrong": {
+    "A": "Shoes and a drum are the centrifugal clutch, not the belt drive.",
+    "B": "The freewheeling unit works automatically and is never locked by a switch for engagement.",
+    "C": "A fluid coupling is a different device; the belt drive engages mechanically by belt tension."
+   }
+  },
+  "id": "AF-140-071",
+  "options": [
+   {
+    "id": "A",
+    "text": "moving the clutch shoes outward against a drum, as engine speed rises under centrifugal force"
+   },
+   {
+    "id": "D",
+    "text": "applying tension to the belts, which run loosely over the engine and transmission pulleys when disengaged"
+   },
+   {
+    "id": "B",
+    "text": "locking the freewheeling unit with a cockpit switch, so the drive is made solid for starting"
+   },
+   {
+    "id": "C",
+    "text": "filling a fluid coupling with oil, the flow of oil transmitting the drive between the shafts"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Belt Drive Clutch",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "In a belt-drive clutch installation, the drive between the engine and the transmission is engaged by",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.5",
+  "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.5",
+    "title": "Power train — transmissions and clutches — theory and operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The anti-torque drive shaft runs the length of the tailboom — often in sections joined by flexible couplings so it can flex with the boom — and the tail rotor gearbox turns that drive through a right angle to the tail rotor, with gearing to give the optimum tail rotor speed.",
+   "whyOthersAreWrong": {
+    "A": "The main engine-to-rotor reduction is done by the main transmission at the mast.",
+    "C": "Freewheeling is a unit in the main drive between engine and main transmission, not in the tail gearbox.",
+    "D": "Servo hydraulic pressure comes from the hydraulic pump/system, not from the tail gearbox."
+   }
+  },
+  "id": "AF-140-072",
+  "options": [
+   {
+    "id": "C",
+    "text": "the freewheeling function for autorotation, disconnecting the engine when the rotor overruns it"
+   },
+   {
+    "id": "A",
+    "text": "the main reduction from engine rpm to main rotor rpm, through the primary gear stages of the drive system as a whole"
+   },
+   {
+    "id": "B",
+    "text": "a right-angle drive for the tail rotor, and may include gearing to set the output to the optimum tail rotor rpm"
+   },
+   {
+    "id": "D",
+    "text": "hydraulic pressure for the flight control servos, generated by a pump inside the gearbox"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 4 — Helicopter Components, Sections, and Systems, Antitorque Drive Systems",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The tail rotor gearbox at the end of the tailboom provides",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.5",
+  "tcTopicTitle": "Power train — transmissions and clutches — theory and operation",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.5",
+    "title": "Power train — transmissions and clutches — theory and operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The driving region — roughly the middle of the blade, between about 25 and 70 percent of the radius — has its total aerodynamic force tilted slightly ahead of the axis of rotation. That forward tilt is the thrust component that continually accelerates the blade and sustains autorotation.",
+   "whyOthersAreWrong": {
+    "B": "Full stall describes the inner stall region, whose drag slows the blade rather than driving it.",
+    "C": "A force acting behind the axis is the driven (propeller) region near the tips — it decelerates the blade.",
+    "D": "The driving region produces both lift and the forward-tilted force; 'no forces' describes the points of equilibrium between regions."
+   }
+  },
+  "id": "AF-140-073",
+  "options": [
+   {
+    "id": "D",
+    "text": "no lift or drag is produced at all, the blade simply coasting through that part of its span"
+   },
+   {
+    "id": "B",
+    "text": "the blade is fully stalled over its whole chord, and produces drag only, with no lift at all"
+   },
+   {
+    "id": "A",
+    "text": "the total aerodynamic force is inclined slightly forward of the axis of rotation, producing an acceleration force"
+   },
+   {
+    "id": "C",
+    "text": "the total aerodynamic force acts well behind the axis of rotation, tending to slow the blade"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Autorotation — driving region",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "In a vertical autorotative descent, the driving (autorotative) region of the blade is the region that keeps the rotor turning because there",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.6",
+  "tcTopicTitle": "Auto rotation — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.6",
+    "title": "Auto rotation — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "The driven (propeller) region is the outer portion of the blade — normally about 30 percent of the radius nearest the tips. Its total aerodynamic force acts behind the axis of rotation, so although it makes some lift, the net effect is drag that decelerates the blade; the driving region's acceleration balances it at constant rpm.",
+   "whyOthersAreWrong": {
+    "A": "The inner 25 percent is the stall region, not the driven region.",
+    "C": "The three regions are divisions along the blade span, present on every blade, not a feature of one side of the disc.",
+    "D": "The middle 25–70 percent is the driving region."
+   }
+  },
+  "id": "AF-140-074",
+  "options": [
+   {
+    "id": "B",
+    "text": "nearest the blade tips, over roughly the outer 30 percent of the radius, where drag tends to slow the rotation"
+   },
+   {
+    "id": "C",
+    "text": "only on the retreating side of the disc, where the relative airflow is always slowest in flight"
+   },
+   {
+    "id": "A",
+    "text": "at the blade root, inside the first 25 percent of the radius, where the blade is fully stalled"
+   },
+   {
+    "id": "D",
+    "text": "in the middle of the blade, between 25 and 70 percent of the radius, driving the rotation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Autorotation — driven region",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The driven region of a blade in autorotation is located",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.6",
+  "tcTopicTitle": "Auto rotation — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.6",
+    "title": "Auto rotation — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Close to the root, rotational speed is low and the inflow angle high, so the inner 25 percent of the blade works above its stall angle. It contributes drag that tends to slow the rotation, balanced against the driving region to hold a steady autorotative rpm.",
+   "whyOthersAreWrong": {
+    "A": "The outer 30 percent is the driven region; the stall region is at the root.",
+    "B": "The stall region is defined for the basic vertical autorotation; forward flight shifts the regions but does not create the stall region.",
+    "D": "Acceleration comes from the driving region; the stall region opposes rotation."
+   }
+  },
+  "id": "AF-140-075",
+  "options": [
+   {
+    "id": "A",
+    "text": "the outer 30 percent of the blade, producing most of the lift that supports the helicopter in descent"
+   },
+   {
+    "id": "B",
+    "text": "a region that exists only in forward-flight autorotations, and never in a vertical descent in still air"
+   },
+   {
+    "id": "D",
+    "text": "the region that accelerates the blade to operating rpm, in the middle of the blade span of each blade"
+   },
+   {
+    "id": "C",
+    "text": "the inner 25 percent of the blade, which operates above its maximum angle of attack and whose drag slows the rotation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Autorotation — stall region",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "The stall region of a blade during autorotation is",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.6",
+  "tcTopicTitle": "Auto rotation — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.6",
+    "title": "Auto rotation — theory and application"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "AF",
+  "explanation": {
+   "correct": "Raising collective increases pitch angle everywhere along the blade. The equilibrium points move inboard, the driven and stall regions grow at the expense of the driving region, so the accelerating force falls and rotor rpm decreases — the pilot's means of controlling autorotative rpm with collective.",
+   "whyOthersAreWrong": {
+    "A": "The freewheeling unit is already disengaged in autorotation; the rpm change is aerodynamic, from the shift in blade regions.",
+    "B": "Raising the collective increases pitch, not reduces it.",
+    "C": "Collective does not tilt the disc — that is cyclic. The rpm change comes from the resizing of the blade regions."
+   }
+  },
+  "id": "AF-140-076",
+  "options": [
+   {
+    "id": "C",
+    "text": "tilts the disc forward and spills the upward airflow, reducing the flow through the disc"
+   },
+   {
+    "id": "D",
+    "text": "increases pitch in all regions, so the driven region grows and the driving region shrinks"
+   },
+   {
+    "id": "B",
+    "text": "reduces the pitch angle in all regions of the blade, unloading the rotor disc completely"
+   },
+   {
+    "id": "A",
+    "text": "disconnects the freewheeling unit and loads the rotor with engine drag, slowing it down"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Airframe",
+    "doc": "FAA-H-8083-21B",
+    "locator": "FAA-H-8083-21B, Chapter 2 — Aerodynamics of Flight, Autorotation — rotor rpm control",
+    "topic": "14.0"
+   }
+  ],
+  "sheetIds": [
+   "A08"
+  ],
+  "status": "draft",
+  "stem": "During an autorotative descent the pilot raises the collective to check a rising rotor rpm. The rpm falls because raising the collective",
+  "tags": [],
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Fundamentals of Rotary-Wing Aircraft",
+  "tcTopicCode": "14.6",
+  "tcTopicTitle": "Auto rotation — theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Fundamentals of Rotary-Wing Aircraft"
+   },
+   {
+    "code": "14.6",
+    "title": "Auto rotation — theory and application"
+   }
+  ],
+  "version": 1
+ }
 ]

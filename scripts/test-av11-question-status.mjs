@@ -148,7 +148,12 @@ walk("data");
 // (150→169: células SPS vazias 4.2/4.4/4.6/4.7/9.2/9.3/10.3/11.2/
 // 11.3/11.4/12.3/12.5 + espelhos). Relatório em
 // auditoria/relatorio-engrossamento-profundidade-sp-2026-12-16.md.
-check(draft === 17849, `draft count is 17,849 (got ${draft})`);
+// 17,849 → 17,977 a 16/dez/2026: +128 questões da Onda 1 do programa
+// Superar o M2 Canada (ordem do dono): turbinas Powerplant-M
+// §§36–39 (62→150: +30/+19/+22/+17) e helicópteros Airframe-M §14
+// (36→76: +40, incl. tópico 14.3 rigging construído do zero).
+// Relatório em auditoria/relatorio-onda1-turbinas-helicopteros-2026-12-16.md.
+check(draft === 17977, `draft count is 17,977 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

@@ -725,5 +725,1259 @@
       }
     ],
     "version": 1
-  }
+  },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The representative turbine lubrication system is a dry-sump, pressure-regulated, high-pressure design consisting of the pressure subsystem, the scavenge subsystem and the breather subsystem.",
+   "whyOthersAreWrong": {
+    "A": "No subsystem of this system is named 'venturi'.",
+    "B": "Tank, cooler and filter are components within the system, not its three subsystems.",
+    "D": "The subsystems are defined by oil-flow function, not by how they are powered."
+   }
+  },
+  "id": "PP-370-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Supply, return, and venturi."
+   },
+   {
+    "id": "B",
+    "text": "Tank, cooler, and filter."
+   },
+   {
+    "id": "C",
+    "text": "Pressure, scavenge, and breather."
+   },
+   {
+    "id": "D",
+    "text": "Electric, mechanical, and pneumatic."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Typical Dry-Sump Pressure Regulated Turbine Lubrication System",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "A typical turbine engine dry-sump, pressure-regulated lubrication system is made up of three subsystems:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The pressure system supplies oil to the main engine bearings and the accessory drives; pressurised oil is sprayed onto the bearings through fixed-orifice nozzles.",
+   "whyOthersAreWrong": {
+    "A": "Returning oil to the tank is the scavenge system's job.",
+    "B": "Trapping ferrous particles is the job of the magnetic chip detectors in the scavenge side.",
+    "C": "Moving vent air to the deoiler belongs to the breather pressurizing system."
+   }
+  },
+  "id": "PP-370-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Return used oil from the bearing compartments and the gearbox back to the oil tank."
+   },
+   {
+    "id": "B",
+    "text": "Trap ferrous particles in the scavenge lines."
+   },
+   {
+    "id": "C",
+    "text": "Vent air from the oil tank to the deoiler."
+   },
+   {
+    "id": "D",
+    "text": "Supply oil to the main engine bearings and to the accessory drives."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Typical Dry-Sump Pressure Regulated Turbine Lubrication System",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "In that system, the pressure subsystem's job is to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The bypass valve prevents oil flow from being stopped by a clogged element: it opens when a certain pressure is reached. Filtering is lost, but the bearings keep receiving oil; many engines have a pop-out mechanical indicator to show the filter is in bypass.",
+   "whyOthersAreWrong": {
+    "B": "Stopping the flow would starve the bearings — exactly what the bypass exists to prevent.",
+    "C": "The oil is not sent back to the tank; it continues on to the bearings, unfiltered.",
+    "D": "The valve relieves around the element; it does not try to clear the clog with pressure."
+   }
+  },
+  "id": "PP-370-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Opens at a set pressure and lets unfiltered oil reach the bearings, because unfiltered oil is better than no oil."
+   },
+   {
+    "id": "B",
+    "text": "Stops all oil flow at once, so that the bearings cannot be damaged by dirty, unfiltered oil."
+   },
+   {
+    "id": "C",
+    "text": "Diverts all of the oil back to the tank until a new filter element can be installed."
+   },
+   {
+    "id": "D",
+    "text": "Raises the system pressure steadily until the clog in the element is blown clear."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Oil Filters: filter bypass valve",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "If the main oil filter element becomes clogged, the filter bypass valve:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Beyond the main filter, fine-mesh last-chance filters strain the oil at the last possible point — just before it leaves the spray nozzles for the bearings — catching anything that could block the small jet orifices.",
+   "whyOthersAreWrong": {
+    "A": "Large-mesh finger screens are used for scavenged oil, the opposite end of the fineness scale from last-chance filters.",
+    "C": "The name refers to their position as the last chance to catch debris before the bearings, not to a maintenance interval.",
+    "D": "Magnetic plugs are chip detectors; last-chance filters are fine-mesh screens at the jets."
+   }
+  },
+  "id": "PP-370-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Large-mesh screens fitted in the oil tank outlet to catch debris before the pump."
+   },
+   {
+    "id": "B",
+    "text": "Fine-mesh screens that strain the oil just before it passes from the spray nozzles onto the bearings."
+   },
+   {
+    "id": "C",
+    "text": "The final filters to be changed at overhaul, after which no further filters may be fitted."
+   },
+   {
+    "id": "D",
+    "text": "Magnetic plugs fitted in the scavenge pump inlets to trap ferrous particles."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Oil Filters: last-chance filters",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Last-chance filters in a turbine engine oil system are:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Scavenge oil flows past the detectors so magnetic particles are attracted to and stick on them; at maintenance they are removed and inspected, and any metal found triggers an investigation into its source.",
+   "whyOthersAreWrong": {
+    "A": "Detectors are generally on the scavenge side, after the bearings — they catch what the bearings have shed.",
+    "B": "Measuring PPM content is spectrometric oil analysis of a sample, not the chip detector's function.",
+    "D": "They give no pressure indication; they are particle traps inspected on the ground."
+   }
+  },
+  "id": "PP-370-016",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pull metal particles out of the pressure oil before it reaches the main oil filter."
+   },
+   {
+    "id": "B",
+    "text": "Measure the iron content of the oil in parts per million."
+   },
+   {
+    "id": "C",
+    "text": "Detect and catch ferrous (magnetic) particles present in the oil."
+   },
+   {
+    "id": "D",
+    "text": "Indicate oil pressure loss in the scavenge pumps."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Magnetic Chip Detectors",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Magnetic chip detectors in a turbine oil system are placed mainly in the scavenge lines, tank and sumps in order to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The deaerator (often a can type, oil entering at a tangent) separates air from the scavenge return oil, the released air leaving through the vent; the check relief valve holds about 4 psi in the tank so a positive pressure ensures flow to the oil pump inlet.",
+   "whyOthersAreWrong": {
+    "A": "Cooling is done by the oil cooler, not by the tank deaerator or vent valve.",
+    "B": "Air is removed from the oil, never deliberately mixed in — aerated oil would harm lubrication.",
+    "C": "Servicing level is controlled by the filler and sight gauge arrangements, not the vent relief valve."
+   }
+  },
+  "id": "PP-370-017",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cool the oil that returns from the scavenge pumps before it reaches the bearings again."
+   },
+   {
+    "id": "B",
+    "text": "Mix air into the oil so the jets produce a finer spray."
+   },
+   {
+    "id": "C",
+    "text": "Prevent the tank from being serviced above the full mark."
+   },
+   {
+    "id": "D",
+    "text": "Separate air from the returned oil and keep a positive pressure on the oil pump inlet."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Oil Tanks: deaerator and vent check relief valve",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Many turbine engine oil tanks incorporate a deaerator, and the tank vent line runs through an adjustable check relief valve set at about 4 psi, in order to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Breather air enters an impeller turning in the deoiler housing; centrifugal force drives the oil to the outer wall, where it drains to a sump or tank, while the much lighter air goes through the centre of the impeller and is vented overboard.",
+   "whyOthersAreWrong": {
+    "B": "Condensation cooling plays no part in the deoiler's operation.",
+    "C": "There is no foam pad; the separation is done by the rotating impeller.",
+    "D": "No paper element is used; the separation is centrifugal."
+   }
+  },
+  "id": "PP-370-018",
+  "options": [
+   {
+    "id": "A",
+    "text": "Spinning the air in an impeller: centrifugal force throws the oil out to drain away, and the lighter air vents overboard."
+   },
+   {
+    "id": "B",
+    "text": "Cooling the breather air in a small radiator so that the oil condenses out and runs back into the tank."
+   },
+   {
+    "id": "C",
+    "text": "Absorbing the oil mist in a replaceable foam pad fitted inside the breather outlet pipe."
+   },
+   {
+    "id": "D",
+    "text": "Passing the breather air through a replaceable paper filter element in the gearbox."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Deoiler",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "The deoiler in the breather system removes oil from the breather air by:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The valve's purpose is always the same whatever its name: it regulates oil temperature by varying how much of the flow goes through the cooler. It is also spring-loaded so that if the cooler is dented or clogged and its pressure drop grows too great, the valve opens and bypasses oil around the cooler.",
+   "whyOthersAreWrong": {
+    "A": "Pump speed follows engine speed; the valve does not control it.",
+    "C": "The tank vent is part of the breather/pressurization arrangement, not temperature control.",
+    "D": "Fuel and oil are never deliberately mixed; fuel-oil coolers exchange heat through walls only."
+   }
+  },
+  "id": "PP-370-019",
+  "options": [
+   {
+    "id": "A",
+    "text": "Changing the speed of the engine oil pump as the oil temperature rises and falls."
+   },
+   {
+    "id": "B",
+    "text": "Varying the proportion of the total oil flow that passes through the oil cooler."
+   },
+   {
+    "id": "C",
+    "text": "Opening the tank vent when the oil gets hot."
+   },
+   {
+    "id": "D",
+    "text": "Adding cold fuel to the oil when temperature rises."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Lubrication System Thermostatic Bypass Valves",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "The thermostatic bypass valve fitted with an oil cooler maintains proper oil temperature by:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The spring-loaded antidrain check valve (needing about 4 to 6 psi to open) stops tank oil from draining into the engine sumps while the engine is shut down.",
+   "whyOthersAreWrong": {
+    "A": "Its purpose is preventing drain-down into the sumps, not keeping the filter hot or primed.",
+    "B": "It acts on the pressure supply side from the tank, not on scavenge return flow.",
+    "D": "It has no connection with holding the bypass valve open; the two valves have separate functions."
+   }
+  },
+  "id": "PP-370-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "Keep the filter element primed with hot oil so that the engine receives oil sooner at the next start."
+   },
+   {
+    "id": "B",
+    "text": "Stop scavenge oil from flowing back into the bearing compartments after shutdown."
+   },
+   {
+    "id": "C",
+    "text": "Prevent the oil in the tank from draining down into the engine sumps when the engine is not operating."
+   },
+   {
+    "id": "D",
+    "text": "Hold the filter bypass valve open for a short time after every filter element change."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Oil Filters: antidrain check valve",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "An antidrain check valve is incorporated in the main oil filter assembly in order to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.1",
+  "tcTopicTitle": "Engine lubrication",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.1",
+    "title": "Engine lubrication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A four-stroke reciprocating engine burns only on every fourth stroke, but the turbine's burning process is continuous, so the cooling problem is harder and nearly all cooling air must pass through the inside of the engine.",
+   "whyOthersAreWrong": {
+    "A": "The absence of fins is a design consequence, not the reason the cooling task is harder.",
+    "B": "Compressor temperature rise is part of the cycle in both engine types and is not the stated reason.",
+    "C": "The difficulty comes from continuous burning, not from a difference in fuel heat content."
+   }
+  },
+  "id": "PP-370-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "Turbine engines have no cooling fins cast onto the outside of their cases."
+   },
+   {
+    "id": "B",
+    "text": "The compressor raises the temperature of the air more than a piston-engine supercharger does."
+   },
+   {
+    "id": "C",
+    "text": "Turbine fuel releases more heat per pound than the aviation gasoline used in piston engines."
+   },
+   {
+    "id": "D",
+    "text": "Combustion is continuous, and nearly all of the cooling air must be passed through the inside of the engine."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Cooling a gas turbine engine is more demanding than cooling a reciprocating engine mainly because:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Far more air is admitted than combustion needs; the surplus air cools the hot sections down to an acceptable band of about 1,500–2,100 °F, which is why outside case temperatures are considerably lower than the internal gas temperatures.",
+   "whyOthersAreWrong": {
+    "B": "There is no second combustion stage in a normal turbine engine; the surplus air cools rather than burns.",
+    "C": "The surplus air lowers, not raises, the temperature the turbine must withstand.",
+    "D": "The surplus air does pass through the hot section — that passage is how it cools the liners and dilutes the gases."
+   }
+  },
+  "id": "PP-370-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cools the hot sections to acceptable temperatures, roughly 1,500 °F to 2,100 °F."
+   },
+   {
+    "id": "B",
+    "text": "Is all burned in a second combustion stage located behind the turbine section of the engine."
+   },
+   {
+    "id": "C",
+    "text": "Raises the turbine inlet temperature to improve efficiency."
+   },
+   {
+    "id": "D",
+    "text": "Is discharged at the compressor without entering the hot section."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "If only enough air for the ideal 15:1 air-fuel ratio were admitted to a turbine engine, internal temperatures would exceed 4,000 °F. In practice, the engine admits a large surplus of air, which:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The secondary air passing through the engine cools the liners, which are built to induce a thin, fast-moving film of air over both their inner and outer surfaces, keeping the metal within its temperature limits.",
+   "whyOthersAreWrong": {
+    "A": "The protective layer is moving air, not a stagnant plug — movement is what carries the heat away.",
+    "C": "The film is cooling air, not a burning fuel layer; combustion is completed in the primary zone.",
+    "D": "Swirl in the primary zone aids mixing and flame stability; the liner film's job is cooling, not moving the flame."
+   }
+  },
+  "id": "PP-370-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "A solid plug of still, stagnant air that insulates the outer casing from the hot liner."
+   },
+   {
+    "id": "B",
+    "text": "A thin, fast-moving film of air over both the inner and outer surfaces of the liner."
+   },
+   {
+    "id": "C",
+    "text": "A fuel-rich layer that burns slowly along the liner wall."
+   },
+   {
+    "id": "D",
+    "text": "A vortex that carries the flame away from the liner head."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling: combustion-chamber liners",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Combustion chamber liners are constructed so that the secondary air forms:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Dilution air mixes with the combustion gases downstream of the burners so the gas reaching the turbine is cooled to a temperature the turbine inlet guide vanes and blades can withstand.",
+   "whyOthersAreWrong": {
+    "A": "Mixing in cooler air does not raise pressure — pressure falls slightly through the combustion section.",
+    "B": "The air's purpose is cooling, not afterburning; combustion is complete in the burners.",
+    "D": "Guide vanes are fixed nozzle elements; the gas flow drives the turbine rotor, not the vanes."
+   }
+  },
+  "id": "PP-370-024",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increase the gas pressure at the turbine inlet to its maximum value."
+   },
+   {
+    "id": "B",
+    "text": "Re-ignite any unburned fuel before the exhaust."
+   },
+   {
+    "id": "C",
+    "text": "Cool the hot gases just before they enter the turbines."
+   },
+   {
+    "id": "D",
+    "text": "Drive the turbine nozzle guide vanes."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Aft of the burners, large amounts of relatively cool air join and mix with the burned gases in order to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Exterior cooling-air inlets let air reach and cool the turbine case, the bearings and the turbine nozzle; in addition, internal air bled from the compressor is vented to the bearings and other parts, and spent cooling air is ejected into the exhaust stream.",
+   "whyOthersAreWrong": {
+    "A": "Accessory cooling is handled by zone ventilation; these inlets serve the hot-section parts listed.",
+    "B": "Flight deck cooling is an aircraft air-conditioning function, unrelated to engine cooling inlets.",
+    "C": "The oil cooler has its own cooling arrangement (air or fuel); these inlets are for case, bearings and nozzle."
+   }
+  },
+  "id": "PP-370-025",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the fuel control unit and its linkages on the front of the engine."
+   },
+   {
+    "id": "B",
+    "text": "The flight deck instrument panel."
+   },
+   {
+    "id": "C",
+    "text": "The oil tank and the oil cooler only."
+   },
+   {
+    "id": "D",
+    "text": "The turbine case, the bearings, and the turbine nozzle."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Cooling-air inlets are frequently provided around the exterior of a turbine engine to admit air that cools:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Air cooling of a turbine bearing uses secondary airflow — cooling air provided by bleed air from the early stages of the compressor — supplementing the oil cooling of the bearing.",
+   "whyOthersAreWrong": {
+    "B": "Fuel vapour is never routed through bearing cavities.",
+    "C": "The cooling air is engine bleed air, not cabin or air-conditioning air.",
+    "D": "Exhaust gas is far too hot to cool a bearing; it is the heat source, not the coolant."
+   }
+  },
+  "id": "PP-370-026",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bleed air from the early stages of the compressor."
+   },
+   {
+    "id": "B",
+    "text": "Fuel vapour vented from the fuel tanks."
+   },
+   {
+    "id": "C",
+    "text": "Ram air taken from the aircraft's air-conditioning system."
+   },
+   {
+    "id": "D",
+    "text": "Exhaust gas recirculated through the bearing cavities."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Lubrication: bearing air cooling (secondary air flow)",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "Besides oil cooling, some turbine engine bearings receive air cooling. This secondary cooling air is:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "With the case cooled on its side by outside air flowing around it, the engine exterior and the nacelle are cooled by fan air passed around the engine and nacelle.",
+   "whyOthersAreWrong": {
+    "A": "Oil circulates inside the engine's own system; it is not pumped through the nacelle skin.",
+    "C": "Fuel is never sprayed on the case — that would be a severe fire hazard.",
+    "D": "Blankets insulate structure near the exhaust, but the nacelle and engine exterior are cooled by fan airflow."
+   }
+  },
+  "id": "PP-370-027",
+  "options": [
+   {
+    "id": "A",
+    "text": "Circulating engine oil through tubes in the nacelle skin."
+   },
+   {
+    "id": "B",
+    "text": "Passing fan air around the engine and the nacelle."
+   },
+   {
+    "id": "C",
+    "text": "Spraying fuel onto the hot case at high power."
+   },
+   {
+    "id": "D",
+    "text": "Insulating blankets alone, with no airflow."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "The exterior of the engine and the engine nacelle are cooled by:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Zone airflow keeps the temperatures around the engine acceptable and provides ventilation that prevents a buildup of harmful vapours — important because zones contain fuel and oil lines whose leaks must not accumulate.",
+   "whyOthersAreWrong": {
+    "A": "The zones are ventilated, not pressurised against oil migration; drains and seals handle leaks.",
+    "B": "Combustion air comes through the engine's own intake and compressor, not from zone ventilation.",
+    "D": "Zone ventilation is about temperature and vapour control, not duct pressure equalisation."
+   }
+  },
+  "id": "PP-370-028",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pressurise each zone in turn so that oil and fuel cannot leak from one zone into another at any time."
+   },
+   {
+    "id": "B",
+    "text": "Feed extra combustion air to the burners when the aircraft is operating at high altitude."
+   },
+   {
+    "id": "C",
+    "text": "Keep temperatures around the engine at acceptable levels and ventilate away any harmful vapours."
+   },
+   {
+    "id": "D",
+    "text": "Equalise the pressure between the fan duct and the core compartment in all flight phases."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Accessory Zone Cooling",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "In accessory zone cooling, the engine's primary zones are isolated from each other by fireproof bulkheads and seals, and calibrated airflows are supplied to each zone in order to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Because exhaust duct surface temperatures run quite high, blankets reduce the temperature of nearby structure and eliminate the possibility of fuel or oil coming into contact with the hot parts of the engine; the covering also keeps the blanket from becoming oil soaked.",
+   "whyOthersAreWrong": {
+    "A": "The blanket insulates the outside of the duct; it does not aim to change gas temperature or thrust.",
+    "B": "Weather sealing is not a purpose of the blanket.",
+    "C": "Noise suppression is a function of the exhaust/mixer design, not of insulation blankets."
+   }
+  },
+  "id": "PP-370-029",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increasing the exhaust gas temperature at the nozzle in order to improve the thrust produced at takeoff."
+   },
+   {
+    "id": "B",
+    "text": "Sealing the exhaust duct against rain and washing fluids while on the ground."
+   },
+   {
+    "id": "C",
+    "text": "Silencing the exhaust noise to a level acceptable for passenger comfort."
+   },
+   {
+    "id": "D",
+    "text": "Reducing the temperature of the structure near the exhaust duct and keeping fuel or oil from contacting hot engine parts."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Chapter 6 - Turbine Engine Insulation Blankets",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "An insulation blanket fitted on a turbine engine exhaust duct typically uses fiberglass as the low-conductance material and aluminum foil as a radiation shield. Its purposes include:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Cooling air bled onto the face of the disc reduces the temperature gradient between the hot rim — which absorbs heat from the gas stream and by conduction from the blades — and the cooler inner disc, relieving thermal stress. Blade-root notches in the rim also leave room for thermal expansion.",
+   "whyOthersAreWrong": {
+    "B": "Oversizing the centre bore is not a stress-relief method and would compromise the disc's attachment and strength.",
+    "C": "Operating technique is not the design method described; cooling air on the disc face is.",
+    "D": "Rim thickness is set by blade attachment and strength needs, not used as the thermal-stress remedy."
+   }
+  },
+  "id": "PP-370-030",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bleed cooling air back onto the face of the disc."
+   },
+   {
+    "id": "B",
+    "text": "Drill the disc centre oversize so it can expand freely."
+   },
+   {
+    "id": "C",
+    "text": "Slow the turbine down during climb."
+   },
+   {
+    "id": "D",
+    "text": "Make the disc rim thinner than the hub."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Turbine Section, disc thermal stresses",
+    "topic": "37"
+   }
+  ],
+  "sheetIds": [
+   "P06"
+  ],
+  "status": "draft",
+  "stem": "The rim of a turbine disc runs much hotter than the inner portion of the disc, setting up thermal stresses in addition to rotational stresses. One method used to relieve these stresses, at least partially, is to:",
+  "tags": [
+   "lubrication-systems",
+   "batch-1"
+  ],
+  "tcSectionCode": "37.0",
+  "tcSectionTitle": "Turbine Engine Lubrication and Cooling Systems",
+  "tcTopicCode": "37.2",
+  "tcTopicTitle": "Engine cooling",
+  "topicPath": [
+   {
+    "code": "37.0",
+    "title": "Turbine Engine Lubrication and Cooling Systems"
+   },
+   {
+    "code": "37.2",
+    "title": "Engine cooling"
+   }
+  ],
+  "version": 1
+ }
 ]
