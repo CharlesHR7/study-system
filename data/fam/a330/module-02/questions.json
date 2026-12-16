@@ -86,7 +86,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Only the ECAM warning texts, with no fault messages, sources or references of any kind"
+    "text": "Only the ECAM warning texts themselves, with no fault messages, no sources, no ATA references and no identifiers list provided to the mechanic in the report"
    },
    {
     "id": "C",
@@ -154,7 +154,7 @@
    },
    {
     "id": "A",
-    "text": "It cannot be retrieved at all"
+    "text": "It cannot be retrieved at all once the printed copy is unavailable to the mechanic"
    },
    {
     "id": "C",
@@ -219,7 +219,7 @@
    },
    {
     "id": "C",
-    "text": "They are the same mode with two different names, performing exactly the same functions"
+    "text": "They are the same mode under two different names, performing exactly the same functions in flight and on the ground, with no distinction between them"
    },
    {
     "id": "B",
@@ -283,7 +283,7 @@
    },
    {
     "id": "C",
-    "text": "When the parking brake is released for pushback at the start of the departure sequence"
+    "text": "When the parking brake is released for pushback at the start of the departure sequence, before any engine has been started for the flight"
    },
    {
     "id": "D",
@@ -351,7 +351,7 @@
    },
    {
     "id": "C",
-    "text": "Only after both engines are shut down for 10 minutes"
+    "text": "Only after both engines have been shut down and a full ten minutes have elapsed with the aircraft parked"
    },
    {
     "id": "D",
@@ -607,7 +607,7 @@
    },
    {
     "id": "C",
-    "text": "Only during the 180 seconds after touchdown"
+    "text": "Only during the 180 seconds after touchdown, while the aircraft is rolling out on the runway"
    },
    {
     "id": "D",
@@ -727,7 +727,7 @@
   "options": [
    {
     "id": "A",
-    "text": "They are never identified anywhere — neither by the crew nor by the maintenance team"
+    "text": "They are never identified anywhere at all — neither by the flight crew on their displays nor by the maintenance team in any report after the flight"
    },
    {
     "id": "C",
@@ -1051,7 +1051,7 @@
    },
    {
     "id": "A",
-    "text": "All the parts listed are faulty at the same time, and they appear in no particular order"
+    "text": "All the parts listed are faulty at the same time, and they appear in no particular order, with the separators carrying no meaning about probability"
    },
    {
     "id": "C",
@@ -1183,7 +1183,7 @@
    },
    {
     "id": "D",
-    "text": "Only the last flight"
+    "text": "Only the last flight, with no access to any earlier sector"
    },
    {
     "id": "B",
