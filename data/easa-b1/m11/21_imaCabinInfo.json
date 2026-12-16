@@ -271,7 +271,7 @@
       },
       {
         "id": "C",
-        "text": "functions can be re-hosted on spare capacity if a computing module fails"
+        "text": "functions are duplicated on separate modules, remaining available after a failure"
       }
     ],
     "correctOptionId": "C",
@@ -285,10 +285,10 @@
       }
     ],
     "explanation": {
-      "correct": "Common resources allow critical functions to be moved or duplicated, improving availability after a failure.",
+      "correct": "IMA platforms host critical functions with redundancy across modules, so the loss of one computing module does not mean the loss of the function. Reconfiguration of resources exists as a designed capability, but it is controlled and pre-configured — not an automatic in-flight transfer of functions to spare capacity.",
       "whyOthersAreWrong": {
         "A": "The architecture is designed so one module failure does not stop everything.",
-        "B": "Reconfiguration of resources is a designed feature of IMA systems."
+        "B": "Reconfiguration is a designed, controlled capability of IMA systems; configured capacity is not frozen forever."
       }
     },
     "difficulty": 2,
