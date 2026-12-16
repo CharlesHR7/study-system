@@ -128,6 +128,24 @@ export default function EasaHomePage() {
         </div>
       </section>
 
+      {/* Exam Readiness Check (item 3 do plano de ataque, 16/dez/2026):
+          diagnóstico cronometrado de 20 questões em 20 minutos sobre os
+          módulos abertos da trilha, pontuado no servidor contra o
+          corte real Part-66 de 75%. */}
+      <section>
+        <Link href="/app/easa/readiness" className="card-link-focus block transition hover:-translate-y-0.5">
+          <Card className="rounded-[30px] border-[#f59e0b]/50 bg-amber-50 shadow-sm">
+            <CardHeader>
+              <CardTitle className="flex items-center justify-between text-base text-[#0d213f]">
+                <span>{t('rcTitle')}</span>
+                <ArrowRight className="h-4 w-4 text-[#92400e]" />
+              </CardTitle>
+              <CardDescription className="text-sm text-[#334155]">{t('rcIntro')}</CardDescription>
+            </CardHeader>
+          </Card>
+        </Link>
+      </section>
+
       {/* Nota obrigatória: preparação; quem licencia é a autoridade. */}
       <section>
         <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
