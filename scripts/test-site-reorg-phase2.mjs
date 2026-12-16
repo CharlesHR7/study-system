@@ -249,24 +249,43 @@ for (const key of ['sbHome', 'sbMyHangar', 'sbMedals', 'sbSheets', 'sbForum', 's
 
 /* (7) barra lateral recolhível (pedido do dono, 16/dez/2026 — abrir e
    fechar para o lado, como na aba da conversa, para estudar sem
-   distrações). Contrato: o botão vive no CABEÇALHO (sempre visível,
-   nunca escondido atrás do estado que controla), só em desktop e
-   fora de /app/admin; o estado persiste no aparelho (localStorage);
-   a barra fechada anima para largura 0 e fica inert; aberta, a
-   paridade da secção (3) mede-se sobre o mesmo SidebarNav de sempre;
-   o móvel (botão Menu + painel) não muda. */
+   distrações). Contrato ORIGINAL: botão no cabeçalho, sempre visível.
+   REFINAMENTO do dono (16/dez/2026, 17:47 — "esse icone nao ficou tao
+   intuitivo" + "devíamos mover ele pra perto da barra lateral"), que
+   SUPERSEDE os dois primeiros checks desta secção: o botão sai do
+   cabeçalho e vive no TOPO DA ZONA DA BARRA, colado por cima do
+   cartão da AppSidebar, num invólucro sticky que acompanha a barra
+   (sempre visível, nos dois estados, nunca dentro do elemento que
+   recolhe); ícone ÚNICO PanelLeft (sem troca de glifo por estado) +
+   rótulo visível "Menu" (sbMenu) + tratamento de botão (borda/fundo/
+   sombra). O resto do contrato mantém-se: só desktop, fora de
+   /app/admin; o estado persiste no aparelho (localStorage); a barra
+   fechada anima para largura 0 e fica inert; aberta, a paridade da
+   secção (3) mede-se sobre o mesmo SidebarNav de sempre; o móvel
+   (botão Menu + painel) não muda. */
 check(
-  'recolhível: botão SidebarToggle no cabeçalho, com os dois rótulos i18n e aria-expanded',
+  'recolhível: botão SidebarToggle com ícone único PanelLeft, rótulo visível Menu, tratamento de botão e aria',
   layout.includes('function SidebarToggle') &&
     layout.includes("t('sbCollapse')") &&
     layout.includes("t('sbExpand')") &&
     layout.includes('aria-expanded') &&
-    layout.includes('PanelLeftClose') &&
-    layout.includes('PanelLeftOpen'),
+    layout.includes('<PanelLeft className="h-5 w-5" />') &&
+    !layout.includes('PanelLeftClose,') &&
+    !layout.includes('<PanelLeftClose') &&
+    !layout.includes('<PanelLeftOpen') &&
+    layout.includes("<span>{t('sbMenu')}</span>") &&
+    layout.includes('border border-[#d7dee8] bg-white'),
 );
 check(
-  'recolhível: botão só em desktop (lg:inline-flex) e só onde a barra existe (fora de /app/admin)',
-  layout.includes('lg:inline-flex') &&
+  'recolhível: botão montado UMA vez, DEPOIS do cabeçalho, colado à barra (invólucro sticky da zona)',
+  (layout.match(/<SidebarToggle/g) ?? []).length === 1 &&
+    layout.indexOf('<SidebarToggle') > layout.indexOf('</header>') &&
+    layout.indexOf('<SidebarToggle') < layout.indexOf('<AppSidebar') &&
+    layout.includes('lg:sticky lg:top-24 lg:shrink-0'),
+);
+check(
+  'recolhível: botão só em desktop (invólucro hidden lg:block) e só onde a barra existe (fora de /app/admin)',
+  layout.includes('mb-3 hidden lg:block') &&
     layout.includes('!isAdminArea &&') &&
     layout.includes("startsWith('/app/admin')"),
 );
