@@ -110,11 +110,11 @@
    },
    {
     "id": "C",
-    "text": "a three-dimensional view used only for advertising."
+    "text": "the location of a completed unit and how it is attached in the aircraft."
    },
    {
     "id": "D",
-    "text": "the internal electron flow inside a component."
+    "text": "the functional operation of a system, with symbols for its components."
    }
   ],
   "correctOptionId": "A",
@@ -122,8 +122,8 @@
    "correct": "An assembly drawing shows how parts go together and how they relate to each other in the finished assembly.",
    "whyOthersAreWrong": {
     "B": "Machining one part from raw stock is the job of a detail drawing.",
-    "C": "A pictorial view may help understanding, but an assembly drawing is a working drawing, not advertising material.",
-    "D": "Assembly drawings show mechanical fit, not electron flow inside a component."
+    "C": "That describes an installation drawing, which shows where a unit sits in the aircraft and how it is attached.",
+    "D": "That describes a schematic diagram, which shows how a system functions, not how parts fit together."
    }
   }
  },
@@ -230,7 +230,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The pilot's operating limitations for the aircraft"
+    "text": "The revision history, with the date and description of each change"
    },
    {
     "id": "B",
@@ -238,20 +238,20 @@
    },
    {
     "id": "C",
-    "text": "The complete maintenance history of the aircraft"
+    "text": "The list of parts and quantities required for the assembly"
    },
    {
     "id": "D",
-    "text": "The price list for replacement parts"
+    "text": "The zone numbers used to locate details on the sheet"
    }
   ],
   "correctOptionId": "B",
   "explanation": {
    "correct": "The title block identifies the drawing. It normally contains the drawing number and title, the scale, the company name, and signatures or approvals.",
    "whyOthersAreWrong": {
-    "A": "Operating limitations are found in flight manuals and placards, not in a drawing title block.",
-    "C": "Maintenance history is kept in aircraft records and logbooks, not in the title block.",
-    "D": "Prices belong to parts catalogues, not to the title block of a drawing."
+    "A": "Changes are recorded in the revision block, a separate block from the title block.",
+    "C": "Parts and quantities are listed in the bill of material, not in the title block.",
+    "D": "Zone numbers run along the border of the drawing as a location grid; they are not title-block entries."
    }
   }
  },
@@ -615,11 +615,11 @@
   "options": [
    {
     "id": "A",
-    "text": "shows each part in its exact installed position and true shape., in the position it occupies"
+    "text": "shows each part in its exact installed position and true shape, exactly as it sits in the aircraft structure."
    },
    {
     "id": "C",
-    "text": "gives the wire numbers and terminal connections for every conductor., for each circuit in the system"
+    "text": "gives the wire numbers and terminal connections for every conductor in the system, so each wire can be followed from end to end."
    },
    {
     "id": "B",
@@ -627,7 +627,7 @@
    },
    {
     "id": "D",
-    "text": "lists every part number and quantity needed to build the assembly., needed for one complete assembly"
+    "text": "lists every part number and quantity needed to build the assembly, together with the material specification for each part."
    }
   ],
   "correctOptionId": "B",
@@ -876,7 +876,7 @@
    },
    {
     "id": "B",
-    "text": "40 inches aft of the nose and 12 inches forward of the wing., counting from the wing root forward"
+    "text": "40 inches aft of the nose and 12 inches forward of the wing."
    },
    {
     "id": "C",
@@ -884,7 +884,7 @@
    },
    {
     "id": "D",
-    "text": "at fuselage station 40 on the right wing, spar number 12., where spar 12 crosses station 40"
+    "text": "at fuselage station 40 on the right wing, spar number 12."
    }
   ],
   "correctOptionId": "A",

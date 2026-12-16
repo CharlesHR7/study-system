@@ -25,7 +25,7 @@
     "doc": "FAA-H-8083-30B",
     "area": "Standard Practices",
     "topic": "1.0",
-    "locator": "Mathematics chapter",
+    "locator": "Chapter 3, Mathematics in Aviation Maintenance — Ratio: gear ratio and speed ratio",
     "note": "Gear speed varies inversely with the number of teeth: driven speed = driver speed x driver teeth / driven teeth."
    }
   ],
@@ -122,7 +122,7 @@
    "correct": "36 / 144 = 0.25, and 0.25 x 100 = 25%.",
    "whyOthersAreWrong": {
     "A": "40% of 144 is 57.6, not 36.",
-    "B": "4% comes from reading 0.25 incorrectly as a small percentage; 0.25 as a percentage is 25%.",
+    "B": "4% of 144 is 5.76, not 36.",
     "D": "20% of 144 is 28.8, not 36."
    }
   }
@@ -379,7 +379,7 @@
    "whyOthersAreWrong": {
     "A": "72 is only the first step, 104 - 32; the 5/9 step is still missing.",
     "B": "219 comes from using the Fahrenheit-to-Celsius formula in the wrong direction.",
-    "D": "130 comes from adding 32-type errors instead of subtracting 32 and multiplying by 5/9."
+    "D": "130 degrees Celsius is higher than the Fahrenheit reading; converting 104 degrees Fahrenheit to Celsius must give a lower number, and (104 - 32) x 5/9 = 40 degrees Celsius."
    }
   }
  },
@@ -635,7 +635,7 @@
   "explanation": {
    "correct": "Strain = stretch / original length = 0.06 / 30 = 0.002. Strain is a ratio, so it has no unit.",
    "whyOthersAreWrong": {
-    "A": "0.50 divides 30 by 60-type values and does not use stretch over original length.",
+    "A": "0.50 would require a stretch of 15 inches on the 30-inch rod (0.50 x 30); the actual stretch is 0.06 inch.",
     "B": "1.80 multiplies 0.06 by 30 instead of dividing.",
     "D": "0.02 is ten times too large; it comes from a decimal-place slip in 0.06 / 30."
    }
@@ -764,7 +764,7 @@
    "correct": "Work per minute = 99,000 / 3 = 33,000 ft-lb per minute. Horsepower = 33,000 / 33,000 = 1 hp.",
    "whyOthersAreWrong": {
     "A": "3 hp uses the 3 minutes as if it were the horsepower result and skips the division by 33,000.",
-    "B": "9 hp comes from dividing the total work by about 11,000, not by 3 minutes and then 33,000.",
+    "B": "9 hp would require 297,000 ft-lb of work per minute (9 x 33,000); the hoist delivers 99,000 / 3 = 33,000 ft-lb per minute, which is 1 hp.",
     "C": "33 hp divides 99,000 by 3,000 instead of completing both correct steps."
    }
   }
@@ -1117,7 +1117,7 @@
     "area": "Standard Practices",
     "topic": "1.0",
     "locator": "Physics — properties of the atmosphere",
-    "note": "In the standard atmosphere, temperature decreases with altitude at approximately 1.98 °C (about 2 °C) per 1,000 feet from a sea-level value of 15 °C."
+    "note": "Standard sea-level temperature is 15 °C (FAA-H-8083-30B, Physics chapter). The standard lapse rate of approximately 2 °C per 1,000 ft used in this item is a TC-scope value; it is not printed in FAA-H-8083-30B."
    }
   ],
   "difficulty": 2,

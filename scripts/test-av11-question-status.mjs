@@ -136,7 +136,12 @@ walk("data");
 // (140→147: espelho tie-down ST-090-011..017). Dupla auditoria e
 // reequilíbrio de comprimento dos 170 existentes no relatório
 // auditoria/relatorio-reforco-standard-practices-2026-12-16.md.
-check(draft === 17803, `draft count is 17,803 (got ${draft})`);
+// 17,803 → 17,809 a 16/dez/2026: +6 questões do pente fino Standard
+// Practices (adendo do dono): amarração de hidroavião EM TERRA —
+// +3 no deck M (SP-080-032..034, 208→211) e +3 no deck S
+// (ST-090-018..020, 147→150). Relatório em
+// auditoria/relatorio-pente-fino-standard-practices-2026-12-16.md.
+check(draft === 17809, `draft count is 17,809 (got ${draft})`);
 check(approved === 15, `approved count is 15 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

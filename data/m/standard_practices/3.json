@@ -251,7 +251,7 @@
    "whyOthersAreWrong": {
     "A": "Bolts with no markings are low-strength bolts, not AN aluminum-alloy bolts.",
     "B": "A raised or recessed triangle identifies close-tolerance NAS bolts.",
-    "C": "A single dash identifies corrosion-resistant steel; standard AN steel uses a raised dash or asterisk."
+    "C": "A single raised dash (or an asterisk) marks a standard AN steel bolt, and a single dash marks corrosion-resistant steel; two raised dashes mark aluminum alloy."
    }
   }
  },
@@ -724,8 +724,8 @@
     "doc": "FAA-H-8083-30B",
     "area": "Standard Practices",
     "topic": "3.0",
-    "locator": "Aircraft Materials, Hardware, and Processes chapter",
-    "note": "Gear ratio equals driven gear teeth divided by driver gear teeth: 60 / 20 = 3, a 3:1 reduction."
+    "locator": "Chapter 3 — Mathematics: ratios, gear ratio and speed ratio",
+    "note": "Gear ratio is stated from the teeth of the two gears, driver to driven (20:60 = 1:3 here); the speed ratio is the inverse of the gear ratio."
    }
   ],
   "difficulty": 2,
@@ -734,11 +734,11 @@
   "options": [
    {
     "id": "B",
-    "text": "1:3 reduction; the output gear turns three times faster than the input"
+    "text": "3:1; the output gear turns at one-third of the input speed"
    },
    {
     "id": "A",
-    "text": "3:1 reduction; the output gear turns at one-third of the input speed"
+    "text": "1:3; the output gear turns at one-third of the input speed"
    },
    {
     "id": "C",
@@ -746,16 +746,16 @@
    },
    {
     "id": "D",
-    "text": "3:1 increase; the output gear turns three times faster than the input"
+    "text": "1:3; the output gear turns three times faster than the input"
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "correct": "Gear ratio = driven teeth / driver teeth = 60 / 20 = 3, written 3:1. The larger driven gear turns more slowly, at one-third of the input speed, which is a speed reduction.",
+   "correct": "FAA-H-8083-30B states the gear ratio from the teeth of the two gears, driver to driven: 20:60 = 1:3. The speed ratio is the inverse of the gear ratio, so the larger driven gear turns more slowly, at one-third of the input speed.",
    "whyOthersAreWrong": {
-    "B": "This reverses the ratio and the speed change; a larger driven gear cannot turn faster than the smaller driver.",
+    "B": "3:1 reverses the tooth-count ratio; 20:60 reduces to 1:3, not 3:1, even though the speed statement is correct.",
     "C": "1:1 would require both gears to have the same number of teeth.",
-    "D": "A 3:1 ratio with a 60-tooth driven gear is a reduction, not a speed increase."
+    "D": "The 1:3 ratio is correct, but the speed change is reversed: the larger driven gear turns more slowly than the driver, not faster."
    }
   }
  },
@@ -1041,8 +1041,8 @@
     "doc": "FAA-H-8083-30B",
     "area": "Standard Practices",
     "topic": "3.0",
-    "locator": "Aircraft hardware — gears and gear ratios",
-    "note": "Gear ratio is the ratio of driven-gear teeth to drive-gear teeth; output speed varies inversely with the ratio."
+    "locator": "Chapter 3 — Mathematics: ratios, gear ratio and speed ratio",
+    "note": "Gear ratio is stated from the teeth of the two gears, driver to driven; the speed ratio is the inverse of the gear ratio, so output speed varies inversely with the tooth-count ratio."
    }
   ],
   "difficulty": 2,
@@ -1071,7 +1071,7 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "The gear ratio is 45 ÷ 15 = 3:1, so the driven gear turns at one third of the drive speed: 1,200 ÷ 3 = 400 RPM. The driven gear also turns in the opposite direction.",
+   "correct": "The driven gear has three times as many teeth as the drive gear (45 ÷ 15 = 3), and the speed ratio is the inverse of the gear ratio, so the driven gear turns at one third of the drive speed: 1,200 ÷ 3 = 400 RPM. The driven gear also turns in the opposite direction.",
    "whyOthersAreWrong": {
     "A": "3,600 RPM inverts the ratio (multiplying by 3); a larger driven gear turns more slowly, not faster.",
     "C": "1,200 RPM would require a 1:1 ratio — equal tooth counts on both gears.",
@@ -1102,11 +1102,11 @@
   "version": 1,
   "references": [
    {
-    "doc": "AC 43.13-1B",
+    "doc": "FAA-H-8083-30B",
     "area": "Standard Practices",
     "topic": "3.0",
-    "locator": "Chapter 9 — fluid lines and fittings, flareless fittings",
-    "note": "Flareless fittings seal without a flare on the tube: the fitting sleeve grips the outside of the tube and wedges against the fitting body when the nut is tightened, forming the pressure seal (AC 43.13-1B, Chapter 9 — fluid lines and fittings)."
+    "locator": "Chapter 9 — Fluid Lines and Fittings: flareless fittings and presetting",
+    "note": "Flareless fittings seal without a flare on the tube: the fitting is preset so the cutting edge of the sleeve grips the tube, and the sleeve seals against the fitting body when the nut is tightened."
    }
   ],
   "difficulty": 2,
