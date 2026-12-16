@@ -3738,69 +3738,10 @@ export function compassSubject(
 }
 
 // ---------------------------------------------------------------------
-// Camada da CASA (Charles, 30/nov/2026) — o resumão por cima dos mundos
+// Camada da CASA (30/nov/2026) — RETIRADA pelo proprietário
+// (Charles, 16/dez/2026): a página da casa (/app/compass) fica só com
+// as Fichas de Estudo, e a tabela COMPASS_HOUSE_AREAS que alimentava
+// os cartões-guia das quatro áreas saiu com ela. Os guias NÃO foram
+// tocados: continuam nos mundos de cada licença (COMPASS_WORLDS acima,
+// páginas /app/compass/[world]/[subject]).
 // ---------------------------------------------------------------------
-//
-// O conhecimento técnico é COMUM a todas as agências: muda o nome da
-// matéria, não o conteúdo (a regulamentação é a exceção — CARs, FARs e
-// RBACs NÃO são universais, e por isso REGS e Balloons NÃO entram aqui;
-// os guias de regulamentação ficam dentro de cada licença). A camada da
-// casa organiza as Bússolas existentes nas QUATRO ÁREAS UNIVERSAIS que
-// o Charles definiu, e APONTA pro conteúdo canônico que já existe nos
-// mundos — nada é duplicado nem removido: os cartões por licença e as
-// páginas de mundo continuam exatamente como estão.
-//
-// Os nomes das áreas são os nomes próprios de cada agência, na
-// formulação do dono — iguais em qualquer idioma da interface:
-//   General / Standard Practices / Básico · Powerplant / Grupo
-//   Motopropulsor · Airframe / Célula · Avionics / Aviônica.
-
-export type CompassHouseLink = {
-  /** Mundo dono do conteúdo canônico. */
-  world: string;
-  /** Assunto dentro do mundo. */
-  subject: string;
-  /** Aprofundamento dentro da área (ex.: Structures dentro de Airframe). */
-  deepDive?: boolean;
-};
-
-export type CompassHouseArea = {
-  key: string;
-  /** Título da área — nomes próprios das agências, formulação do dono. */
-  aliases: string;
-  /** Chave i18n da frase curta da área. */
-  introKey: DictKey;
-  links: CompassHouseLink[];
-};
-
-export const COMPASS_HOUSE_AREAS: CompassHouseArea[] = [
-  {
-    key: 'general',
-    aliases: 'General / Standard Practices / Básico',
-    introKey: 'cpAreaGeneralIntro',
-    // Canônico: o Standard Practices da Licença M (o piloto).
-    links: [{ world: 'm', subject: 'standard-practices' }],
-  },
-  {
-    key: 'powerplant',
-    aliases: 'Powerplant / Grupo Motopropulsor',
-    introKey: 'cpAreaPowerplantIntro',
-    links: [{ world: 'm', subject: 'powerplant' }],
-  },
-  {
-    key: 'airframe',
-    aliases: 'Airframe / Célula',
-    introKey: 'cpAreaAirframeIntro',
-    links: [
-      { world: 'm', subject: 'airframe' },
-      // Structures (Licença S) entra como o aprofundamento da área.
-      { world: 's', subject: 'rating-structures', deepDive: true },
-    ],
-  },
-  {
-    key: 'avionics',
-    aliases: 'Avionics / Aviônica',
-    introKey: 'cpAreaAvionicsIntro',
-    links: [{ world: 'e', subject: 'rating-avionics' }],
-  },
-];
