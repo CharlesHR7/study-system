@@ -635,5 +635,133 @@
     "C": "Age of a document does not decide precedence; the manufacturer's program for that aircraft governs."
    }
   }
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Jacks are placed only at the designated jack points shown in the maintenance manual, the aircraft is raised evenly and levelled as the manual specifies, and jack safety devices are used. A level aircraft is also the precondition for structural checks that depend on symmetry and plumb references.",
+   "whyOthersAreWrong": {
+    "B": "Jacking outdoors in wind is to be avoided; gusts can shift or topple a jacked aircraft.",
+    "C": "Jacks are raised together, a little at a time, keeping the aircraft level — never one at a time to full height.",
+    "D": "Safety collars/pins protect against a jack failing or leaking down; they are set, never removed, while the aircraft is up."
+   }
+  },
+  "id": "ST-120-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Place the jacks at the manufacturer's designated jack points and level the aircraft per the maintenance manual"
+   },
+   {
+    "id": "B",
+    "text": "Jack the aircraft outdoors on the ramp whenever possible, including in gusty wind and on sloped surfaces"
+   },
+   {
+    "id": "C",
+    "text": "Raise one jack to full height at a time, so the aircraft tilts clear of each jack in turn"
+   },
+   {
+    "id": "D",
+    "text": "Remove the jack safety collars once the aircraft is at working height, so the jacks can settle onto their seals"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 6, Weight and Balance — Jacking the Aircraft (jack points and procedure)",
+    "note": "Aircraft are jacked only at the manufacturer's designated jack points, raised evenly, and levelled in accordance with the maintenance manual.",
+    "topic": "12.0"
+   }
+  ],
+  "sheetIds": [
+   "C07"
+  ],
+  "status": "draft",
+  "stem": "An aircraft is to be raised on jacks so that a structural inspection requiring a level aircraft can be performed. Which practice follows standard jacking procedure?",
+  "tags": [],
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.3",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "The AC 43.13-1B splice example selects a rivet diameter of approximately three times the sheet thickness: 3 x 0.032 = 0.096 inch, so 1/8-inch (0.125 inch) 2117-T4 (AD) rivets are used.",
+   "whyOthersAreWrong": {
+    "A": "A rivet only as thick as the sheet is far too weak in shear and bearing for a structural splice.",
+    "B": "Twice the thickness is not the example's rule; it would give a rivet below the strength the splice requires.",
+    "C": "Five times the thickness removes too much sheet material at each hole and weakens the joint it is meant to restore."
+   }
+  },
+  "id": "ST-120-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Equal to the sheet thickness, 0.032 inch, so that the drilled holes stay as small as possible"
+   },
+   {
+    "id": "B",
+    "text": "Twice the sheet thickness, about 0.064 inch, so 1/16-inch rivets are used for the splice"
+   },
+   {
+    "id": "C",
+    "text": "Five times the sheet thickness, about 0.160 inch, so 3/16-inch rivets are used for the splice"
+   },
+   {
+    "id": "D",
+    "text": "Three times the sheet thickness, about 0.096 inch, so 1/8-inch rivets are used for the splice"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 5 — Splice design example (rivet size selection)",
+    "note": "Worked example: 'Use rivet diameter of approximately three times the sheet thickness, 3 x 0.032 = 0.096-inch. Use 1/8-inch 2117-T4 (AD) rivets.'",
+    "topic": "12.0"
+   }
+  ],
+  "sheetIds": [
+   "C07"
+  ],
+  "status": "draft",
+  "stem": "A single-lap splice is being designed for 0.032-inch thick 2024 sheet, following the method of the AC 43.13-1B worked example. The rivet diameter selected should be approximately:",
+  "tags": [],
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "Rivet layout pattern designs and installation",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.5",
+    "title": "Rivet layout pattern designs and installation"
+   }
+  ],
+  "version": 1
  }
 ]

@@ -630,5 +630,133 @@
     "D": "Undocumented replacement destroys the record the program requires."
    }
   }
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Repair material and paint add mass to the surface, much of it aft of the hinge line. A surface that is overbalanced (tail-heavy) can flutter in flight, so AC 43.13-1B Chapter 4, Section 3 requires the balance to be verified after repair or repainting, before return to service.",
+   "whyOthersAreWrong": {
+    "A": "A paint film does not measurably change the aerodynamic profile; the hazard created by repair and paint is mass balance, not shape.",
+    "B": "Paint adds very little total weight — far too little to force a reweighing; the real hazard is what the added mass does to the balance of the surface itself.",
+    "D": "Hinge bearings are inspected on removal; there is no rule requiring their replacement whenever a surface is painted."
+   }
+  },
+  "id": "ST-010-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fresh paint changes the aerodynamic profile of the surface beyond allowable limits"
+   },
+   {
+    "id": "B",
+    "text": "Repainting adds enough weight to require a new aircraft weighing and a revised empty weight"
+   },
+   {
+    "id": "C",
+    "text": "Weight added aft of the hinge line during repair or painting can make the surface flutter-prone"
+   },
+   {
+    "id": "D",
+    "text": "The hinge bearings of a control surface must be replaced every time it is removed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 3, Paragraph 4-36 — Flutter and Vibration Prevention",
+    "note": "Control surfaces must be balanced after repair or repainting so that added weight aft of the hinge line cannot provoke flutter.",
+    "topic": "1.0"
+   }
+  ],
+  "sheetIds": [
+   "A07"
+  ],
+  "status": "draft",
+  "stem": "A flight control surface has been repaired and repainted. Before the aircraft is returned to service, the static balance of the surface must be checked primarily because:",
+  "tags": [],
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices (Structures)",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Flight control systems",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices (Structures)"
+   },
+   {
+    "code": "1.11",
+    "title": "Flight control systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "In the AWG system the gauge number runs opposite to the size: a higher gauge number means a smaller wire diameter and a lower current-carrying capacity. A replacement wire must be of the same gauge (or larger, lower number) as the wire specified for the circuit.",
+   "whyOthersAreWrong": {
+    "B": "The relationship is the reverse: larger gauge numbers are smaller wires with less capacity.",
+    "C": "Gauge defines the conductor size itself, not the insulation thickness.",
+    "D": "Stranding varies by wire type, but gauge number directly sets the conductor diameter and its current capacity."
+   }
+  },
+  "id": "ST-010-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Becomes smaller in diameter and able to carry less current"
+   },
+   {
+    "id": "B",
+    "text": "Becomes larger in diameter and able to carry more current"
+   },
+   {
+    "id": "C",
+    "text": "Keeps the same diameter but gains a thicker insulation wall"
+   },
+   {
+    "id": "D",
+    "text": "Changes only in strand count, with no change in current capacity"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 11 — aircraft wire, sizes and gauge",
+    "note": "Aircraft wire is sized by the American Wire Gauge system, in which a larger gauge number indicates a smaller wire.",
+    "topic": "1.0"
+   }
+  ],
+  "sheetIds": [
+   "A07"
+  ],
+  "status": "draft",
+  "stem": "An aircraft wire is being replaced and the new wire must be selected from the wire gauge (AWG) system. In this system, as the gauge number increases, the wire:",
+  "tags": [],
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices (Structures)",
+  "tcTopicCode": "1.8",
+  "tcTopicTitle": "Aircraft electrical wiring",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices (Structures)"
+   },
+   {
+    "code": "1.8",
+    "title": "Aircraft electrical wiring"
+   }
+  ],
+  "version": 1
  }
 ]

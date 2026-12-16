@@ -628,5 +628,133 @@
     "D": "Microbial attack is linked to bacteria and fungi in damp, contaminated areas such as fuel systems; nothing in the scenario points to micro-organisms."
    }
   }
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Annealing heats the metal and allows it to cool slowly, removing the effects of strain hardening and relieving internal stress. The part is left in the soft, ductile 'O' condition, suitable for forming or straightening — its strength is reduced, not increased.",
+   "whyOthersAreWrong": {
+    "B": "Hardening and strengthening are produced by solution heat treatment and aging, the opposite treatment to annealing.",
+    "C": "Cladding is a surface layer applied during manufacture of the sheet; no heat treatment can restore it.",
+    "D": "Annealing produces the softest temper (O condition), not the strongest one."
+   }
+  },
+  "id": "ST-070-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Soften the metal and relieve internal stresses so it can be formed or straightened"
+   },
+   {
+    "id": "B",
+    "text": "Increase its hardness and tensile strength so the part can be used in primary structure"
+   },
+   {
+    "id": "C",
+    "text": "Restore the pure aluminum cladding that service wear has removed"
+   },
+   {
+    "id": "D",
+    "text": "Convert the alloy permanently into its strongest available temper"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 1 — Heat treatment of aluminum alloys",
+    "note": "Annealing softens aluminum alloy and relieves internal stresses, returning the metal to the soft 'O' temper condition.",
+    "topic": "7.0"
+   }
+  ],
+  "sheetIds": [
+   "C03"
+  ],
+  "status": "draft",
+  "stem": "Annealing an aluminum alloy structural part is performed primarily to:",
+  "tags": [],
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Heat treatment, annealing and temper designation",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.4",
+    "title": "Heat treatment, annealing and temper designation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "ST",
+  "explanation": {
+   "correct": "Alclad sheet is a high-strength 2024 core roll-bonded with thin layers of pure aluminum, which give the corrosion protection the copper-bearing core lacks. A scratch through the clad exposes the core to corrosion, so the damage must be blended out within limits and the surface protection restored.",
+   "whyOthersAreWrong": {
+    "A": "The cladding is not decorative: it is the corrosion protection of the sheet, and breaching it exposes the core it was protecting.",
+    "B": "Scratches are evaluated against the repair data and are normally blended out and re-protected within limits; they are not an automatic cause to scrap the sheet.",
+    "C": "The pure aluminum cladding is anodic to the core and corrodes preferentially, protecting it; the risk at a breach is corrosion of the exposed core itself, not rapid galvanic perforation."
+   }
+  },
+  "id": "ST-070-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "The scratch is only cosmetic, because the aluminum cladding is a surface finish with no protective function"
+   },
+   {
+    "id": "B",
+    "text": "The sheet must be scrapped, because any scratch through the cladding is beyond allowable repair limits"
+   },
+   {
+    "id": "C",
+    "text": "The exposed core and the cladding form a galvanic couple that will perforate the sheet within a few days"
+   },
+   {
+    "id": "D",
+    "text": "The pure aluminum cladding that protects the core from corrosion has been breached, exposing the core alloy"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "S",
+  "references": [
+   {
+    "area": "Structures",
+    "doc": "AC 43.13-1B",
+    "locator": "AC 43.13-1B, Chapter 4, Section 1 — Aluminum alloys and cladding",
+    "note": "Alclad products have a core of high-strength alloy bonded to a surface layer of pure aluminum for corrosion protection; damage through the cladding exposes the core.",
+    "topic": "7.0"
+   }
+  ],
+  "sheetIds": [
+   "C03"
+  ],
+  "status": "draft",
+  "stem": "On an Alclad 2024 sheet, a deep scratch is found that has cut through the surface layer into the core material. This damage is treated seriously because:",
+  "tags": [],
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.5",
+  "tcTopicTitle": "Ferrous and non ferrous metals – Types and properties",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.5",
+    "title": "Ferrous and non ferrous metals – Types and properties"
+   }
+  ],
+  "version": 1
  }
 ]

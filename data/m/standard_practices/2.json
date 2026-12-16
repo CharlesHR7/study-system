@@ -1729,5 +1729,972 @@
     "D": "A starter motor does not generate while cranking; charging is the alternator's or generator's separate function."
    }
   }
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "MOS and CMOS integrated circuits can be destroyed by electrostatic discharges far too small to feel. The technician wears a wrist strap connected to ground and works on a grounded dissipative surface so that technician, device and tools are all at the same electrical potential.",
+   "whyOthersAreWrong": {
+    "A": "An insulating mat lets charge accumulate instead of draining it; the work surface must be dissipative and grounded, not insulating.",
+    "B": "ICs are handled by the body or edges, never by the pins — and the body must be grounded first, or the discharge goes through the device.",
+    "D": "Compressed air does not equalize potentials and can itself generate static charge; it is not an ESD protection measure."
+   }
+  },
+  "id": "SP-020-028",
+  "options": [
+   {
+    "id": "A",
+    "text": "Work on a thick rubber insulating mat so that no path to ground exists at the bench"
+   },
+   {
+    "id": "B",
+    "text": "Hold the IC firmly by its pins so body charge and device charge equalize through the pins"
+   },
+   {
+    "id": "C",
+    "text": "Wear a grounded wrist strap and work at an ESD-protected (grounded, dissipative) workstation"
+   },
+   {
+    "id": "D",
+    "text": "Blow the circuit card clean with dry compressed air to remove any static charge present"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — digital integrated circuits, electrostatic discharge precautions",
+    "note": "Static-sensitive devices are handled at ESD-protected workstations with the technician grounded through a wrist strap.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "Before handling a digital integrated circuit, or a circuit card containing ICs, what must the technician do to protect the devices against electrostatic discharge (ESD)?",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.9",
+  "tcTopicTitle": "Digital integrated circuits",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.9",
+    "title": "Digital integrated circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "A CMOS input has an extremely high impedance, so a floating input picks up stray charge and noise and can sit halfway between logic levels. The gate then switches erratically and both output transistors can conduct at once, overheating the device. Unused inputs are tied to the supply or to ground as the design specifies.",
+   "whyOthersAreWrong": {
+    "A": "No such internal tie exists — that is exactly why the designer must terminate unused inputs externally.",
+    "B": "The output of a gate with a floating input is undefined and unstable, not locked at logic 1.",
+    "C": "The very high input impedance is the problem, not the solution: with almost no current drain, stray charge controls the input."
+   }
+  },
+  "id": "SP-020-029",
+  "options": [
+   {
+    "id": "A",
+    "text": "The input protection network inside the IC ties every unused input to ground automatically"
+   },
+   {
+    "id": "B",
+    "text": "A floating input locks the gate output permanently at logic 1 regardless of the other inputs"
+   },
+   {
+    "id": "C",
+    "text": "A floating input has no effect at all, because CMOS inputs never draw current under any condition"
+   },
+   {
+    "id": "D",
+    "text": "A floating input can drift between logic levels, causing erratic switching and possible device damage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — digital integrated circuits, CMOS input handling",
+    "note": "Unused CMOS inputs must be tied to a defined logic level; a floating input produces unpredictable operation.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "In a CMOS digital circuit, why must an unused logic input never be left unconnected (floating)?",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.9",
+  "tcTopicTitle": "Digital integrated circuits",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.9",
+    "title": "Digital integrated circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "In a bridge rectifier, one diagonal pair of diodes conducts on the positive half-cycle and the other pair on the negative half-cycle. The load current therefore flows in the same direction during both halves of the cycle.",
+   "whyOthersAreWrong": {
+    "B": "If all four diodes conducted at once, the AC supply would be short-circuited through the bridge.",
+    "C": "One diode conducting per half-cycle describes a half-wave rectifier, which uses a single diode in total.",
+    "D": "There is no three-diode conducting state in a bridge; conduction is always by one diagonal pair."
+   }
+  },
+  "id": "SP-020-030",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two diodes conduct on each half-cycle, the conducting pair alternating"
+   },
+   {
+    "id": "B",
+    "text": "All four diodes conduct during both half-cycles of the input"
+   },
+   {
+    "id": "C",
+    "text": "Only one diode conducts during each half-cycle of the input"
+   },
+   {
+    "id": "D",
+    "text": "Three diodes conduct while the fourth diode blocks the reverse voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — semiconductor devices, rectifier circuits",
+    "note": "In the bridge rectifier, alternate pairs of diodes conduct on successive half-cycles, giving full-wave rectification.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A full-wave bridge rectifier uses four diodes to change AC into pulsating DC. During each half-cycle of the AC input, how many of the four diodes conduct?",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.11",
+  "tcTopicTitle": "Basic semiconductor circuits",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.11",
+    "title": "Basic semiconductor circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "In the common-emitter stage, a rise in base current increases collector current, which drops more voltage across the collector load resistor — so the collector voltage falls as the input rises. The stage gives voltage gain with a 180-degree phase inversion between input and output.",
+   "whyOthersAreWrong": {
+    "A": "The stage produces voltage gain, not loss, and the output is inverted rather than in phase.",
+    "C": "Gain is correct, but the common-emitter configuration inverts the signal; it is not in phase.",
+    "D": "Inversion is correct, but the amplitudes are not equal — providing voltage gain is the purpose of the stage."
+   }
+  },
+  "id": "SP-020-031",
+  "options": [
+   {
+    "id": "A",
+    "text": "In phase with the input signal and smaller in amplitude than the input"
+   },
+   {
+    "id": "B",
+    "text": "Inverted, 180 degrees out of phase with the input, and larger in amplitude"
+   },
+   {
+    "id": "C",
+    "text": "In phase with the input signal and larger in amplitude than the input"
+   },
+   {
+    "id": "D",
+    "text": "Inverted, 180 degrees out of phase, and exactly equal in amplitude to the input"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — semiconductor circuits, transistor amplifier operation",
+    "note": "The common-emitter amplifier produces an output that is amplified and inverted (180 degrees out of phase) with respect to the input.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A single-stage common-emitter transistor amplifier receives a sine-wave signal at its base. The output signal, taken at the collector, is:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.11",
+  "tcTopicTitle": "Basic semiconductor circuits",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.11",
+    "title": "Basic semiconductor circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Filter capacitors can hold a dangerous charge for a long time after power is removed. Safe practice is to discharge them in a controlled manner through a suitable resistor and then prove, with a meter, that the voltage is gone before touching internal parts.",
+   "whyOthersAreWrong": {
+    "A": "Capacitors store energy independently of the supply connection; removing power does not discharge them.",
+    "B": "Heat is not the stored-energy hazard in a power supply — the charge held by the capacitors is.",
+    "D": "A direct short can damage the capacitor, weld the tool and produce a violent spark; discharge must be controlled through resistance."
+   }
+  },
+  "id": "SP-020-032",
+  "options": [
+   {
+    "id": "A",
+    "text": "Do nothing special, because disconnecting the unit from its power source makes every internal part safe"
+   },
+   {
+    "id": "B",
+    "text": "Wait until the case has cooled, because heat is the only stored hazard inside an electronic unit"
+   },
+   {
+    "id": "C",
+    "text": "Discharge the capacitors in a controlled way through a resistor and verify with a meter that no hazardous voltage remains"
+   },
+   {
+    "id": "D",
+    "text": "Short the capacitor terminals together with a screwdriver so the stored charge is dumped as quickly as possible"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — safety procedures around electrical equipment",
+    "note": "Capacitors in electronic equipment can retain a lethal charge after shutdown and must be discharged before servicing.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "An electronic power supply unit has been removed from the aircraft and is about to be opened on the bench. Because of the large filter capacitors inside the unit, the technician must first:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Electrical safety procedures",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.1",
+    "title": "Electrical safety procedures"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "A thermocouple joins two dissimilar metals at a measuring (hot) junction; the junction generates a small voltage proportional to its temperature. It converts heat energy directly into electrical energy, which is why thermocouples are used for EGT and cylinder head temperature indication.",
+   "whyOthersAreWrong": {
+    "A": "Conversion of chemical energy describes the action of a battery cell, not a thermocouple.",
+    "B": "Conversion of mechanical rotation in a magnetic field describes a generator or alternator.",
+    "C": "Conversion of light energy describes a photocell or solar cell, not a thermocouple."
+   }
+  },
+  "id": "SP-020-033",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chemical energy released by two electrolyte solutions"
+   },
+   {
+    "id": "B",
+    "text": "Mechanical energy of a coil rotating in a magnetic field"
+   },
+   {
+    "id": "C",
+    "text": "Light energy falling on a photosensitive junction"
+   },
+   {
+    "id": "D",
+    "text": "Heat energy at the junction of two dissimilar metals"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Fundamentals of Electricity and Electronics chapter — sources of electrical energy",
+    "note": "The thermocouple is a heat-actuated source of electrical energy: two dissimilar metals joined at a heated junction produce a voltage.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A thermocouple, as used in a turbine exhaust gas temperature (EGT) indicating system, produces its electrical output by converting which form of energy?",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Sources of electrical energy",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.2",
+    "title": "Sources of electrical energy"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Magnetic shielding does not block flux — it diverts it. A high-permeability enclosure (soft iron, mu-metal) offers the lines of force an easier path around the protected space, so very little flux passes through the instrument inside.",
+   "whyOthersAreWrong": {
+    "B": "Shielding depends on magnetic permeability, not on electrical resistance; an insulator shields nothing magnetically.",
+    "C": "A magnetized case would add a field of its own, disturbing the instrument instead of protecting it.",
+    "D": "Grounding drains electric charge, not magnetic flux; flux passes through non-magnetic materials almost as freely as through air, so such a case shields nothing."
+   }
+  },
+  "id": "SP-020-034",
+  "options": [
+   {
+    "id": "A",
+    "text": "Has high magnetic permeability, such as soft iron, so the flux is diverted around the instrument"
+   },
+   {
+    "id": "B",
+    "text": "Has very high electrical resistance, such as an insulating plastic, so the flux cannot enter the case"
+   },
+   {
+    "id": "C",
+    "text": "Is itself a strong permanent magnet, so its own field cancels any stray field reaching the instrument"
+   },
+   {
+    "id": "D",
+    "text": "Is non-magnetic and connected to ground, because an electrical ground drains magnetic flux away"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — magnetism/electromagnetism",
+    "note": "Magnetic shielding is accomplished by enclosing the device in a high-permeability material that diverts the flux around it.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A sensitive aircraft instrument must be protected from stray magnetic fields. The standard method of magnetic shielding is to enclose it in a case made of a material that:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Magnetism",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.4",
+    "title": "Magnetism"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "The equalizer circuit compares the load current of each paralleled generator and trims the voltage regulators so the machines divide the total load evenly (in proportion to their ratings), instead of one machine taking nearly all the load while the other idles.",
+   "whyOthersAreWrong": {
+    "A": "Paralleled generators regulate to bus voltage; they are not locked to battery voltage, which varies with charge state.",
+    "C": "Automatic disconnection is a protective function of relays and circuit breakers, not the purpose of the equalizer circuit.",
+    "D": "Paralleling DC generators produces DC. Conversion to AC is the job of inverters, not of the paralleling system."
+   }
+  },
+  "id": "SP-020-035",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hold both generator outputs exactly at battery voltage under all load conditions"
+   },
+   {
+    "id": "B",
+    "text": "Make the generators share the total bus load in proportion to their ratings"
+   },
+   {
+    "id": "C",
+    "text": "Disconnect the weaker generator whenever the total load passes 50 percent"
+   },
+   {
+    "id": "D",
+    "text": "Convert the paralleled DC output into constant-frequency AC for the bus"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — power distribution, paralleling of generators",
+    "note": "An equalizer circuit is used with paralleled generators so that each machine carries its proportionate share of the load.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "Two engine-driven DC generators are connected in parallel to supply a common bus. The purpose of the equalizer circuit in this paralleling system is to:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.7",
+  "tcTopicTitle": "Power distribution",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.7",
+    "title": "Power distribution"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Paragraph 11-117: the minimum radius for bends in wire groups or bundles is 10 times the outside diameter of the largest wire. The smaller 6-times radius is allowed only at breakouts or where the bundle reverses direction and is suitably supported.",
+   "whyOthersAreWrong": {
+    "A": "Three times the diameter is the minimum bend radius of a service loop at a connector (para. 11-139), not the minimum for a wire bundle in a run.",
+    "B": "Six times applies only at bundle breakouts or direction reversals with support (and as the minimum for RF cable), not to bends in general.",
+    "D": "No 20-times bend radius requirement exists in AC 43.13-1B for wire bundles."
+   }
+  },
+  "id": "SP-020-036",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 times the outside diameter of the largest wire in the bundle"
+   },
+   {
+    "id": "B",
+    "text": "6 times the outside diameter of the largest wire in the bundle"
+   },
+   {
+    "id": "C",
+    "text": "10 times the outside diameter of the largest wire in the bundle"
+   },
+   {
+    "id": "D",
+    "text": "20 times the outside diameter of the largest wire in the bundle"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 11, paragraph 11-117, Minimum Wire Bend Radii",
+    "note": "The minimum radii for bends in wire groups or bundles must not be less than 10 times the outside diameter of their largest wire.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A wire bundle is being routed around a bend in the airframe. According to AC 43.13-1B paragraph 11-117, the minimum bend radius for a wire group or bundle must not be less than:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.8",
+  "tcTopicTitle": "Wiring practices",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.8",
+    "title": "Wiring practices"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Starter contactors switch currents of hundreds of amperes. Arcing and overheating can weld the main contacts together, so the starter circuit stays made even with the coil de-energized and the switch off. The contactor must be replaced.",
+   "whyOthersAreWrong": {
+    "A": "An open coil de-energizes the relay and the return spring opens the contacts — the opposite of this failure.",
+    "B": "A stronger return spring would open the contacts more positively, not hold them closed.",
+    "C": "Residual magnetism in the frame cannot hold power contacts closed against the return spring."
+   }
+  },
+  "id": "SP-020-037",
+  "options": [
+   {
+    "id": "A",
+    "text": "The relay coil has burned open, so spring pressure is holding the contacts closed"
+   },
+   {
+    "id": "B",
+    "text": "The contact return spring has become too strong and is jamming the armature"
+   },
+   {
+    "id": "C",
+    "text": "The relay frame has become permanently magnetized by the battery current"
+   },
+   {
+    "id": "D",
+    "text": "The main contacts have welded together under the very high starter current"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — switches and relays",
+    "note": "High-current relays and contactors can fail with contacts welded by arcing, keeping the controlled circuit energized.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "Immediately after a normal engine shutdown, the starter remains engaged and keeps motoring the engine. The most probable cause, in the starter relay (contactor), is that:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.13",
+  "tcTopicTitle": "Switches and relays",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.13",
+    "title": "Switches and relays"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Paragraph 11-50: all resettable circuit breakers must open the circuit irrespective of the position of the operating control when an overload or circuit fault exists — such breakers are called 'trip free.' Holding the handle ON cannot defeat the protection.",
+   "whyOthersAreWrong": {
+    "B": "Automatic-reset breakers are specifically not recommended as aircraft circuit protection devices (paragraph 11-50).",
+    "C": "A breaker that carried twice its rating indefinitely would not protect the wiring, which is its purpose.",
+    "D": "'Trip-free' describes the breaker's behaviour during a fault; it says nothing about dispensing with inspection afterwards."
+   }
+  },
+  "id": "SP-020-038",
+  "options": [
+   {
+    "id": "A",
+    "text": "Open the circuit on overload even if its operating control is held in the ON position"
+   },
+   {
+    "id": "B",
+    "text": "Reset itself automatically as soon as the overload is removed from the circuit"
+   },
+   {
+    "id": "C",
+    "text": "Carry twice its rated current indefinitely without opening the circuit"
+   },
+   {
+    "id": "D",
+    "text": "Never need inspection or replacement after it has tripped on a circuit fault"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 11, paragraph 11-50, Resettable Circuit Protection Devices",
+    "note": "All resettable type circuit breakers must open the circuit irrespective of the position of the operating control when an overload or circuit fault exists. Such circuit breakers are referred to as 'trip free.'",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A 'trip-free' circuit breaker, as the term is used in AC 43.13-1B paragraph 11-50, is a breaker that will:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.14",
+  "tcTopicTitle": "Fuses and circuit breakers",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.14",
+    "title": "Fuses and circuit breakers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "The receiver rotor aligns itself with the magnetic field set up by the transmitter's stator currents. Interchanging two stator leads reverses the phase sequence of that field, so the receiver shaft turns in the opposite direction to the transmitter shaft.",
+   "whyOthersAreWrong": {
+    "A": "Stator lead identity is essential: the field pattern, and therefore the indicated position, depends on which winding receives which current.",
+    "C": "The receiver still follows the transmitter's field — it follows it in reverse, not not at all.",
+    "D": "Interchanged leads do not short the windings; the currents stay normal and only the direction of rotation is reversed."
+   }
+  },
+  "id": "SP-020-039",
+  "options": [
+   {
+    "id": "A",
+    "text": "Follow correctly, because the three stator leads of a synchro are interchangeable"
+   },
+   {
+    "id": "B",
+    "text": "Rotate in the opposite direction to the transmitter rotor"
+   },
+   {
+    "id": "C",
+    "text": "Remain at its zero position regardless of the transmitter rotor position"
+   },
+   {
+    "id": "D",
+    "text": "Burn out at once, because interchanging the leads short-circuits the stator"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Fundamentals of Electricity and Electronics chapter — synchro (selsyn) systems",
+    "note": "Interchanging two stator leads of a synchro reverses the direction of rotation of the receiver rotor relative to the transmitter.",
+    "topic": "2.0"
+   },
+   {
+    "area": "Standard Practices",
+    "doc": "TP 14038E",
+    "locator": "Section 2.15, Synchros",
+    "note": "TP 14038E study guide topic 2.15 — synchro systems: transmitter/receiver operation and connections.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "During installation of a synchro system, two of the three stator leads between the transmitter and the receiver are interchanged. When the transmitter rotor is turned, the receiver (indicator) rotor will:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.15",
+  "tcTopicTitle": "Synchros",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.15",
+    "title": "Synchros"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "A fully charged lead-acid cell has a specific gravity of about 1.275 to 1.300. The reading falls as the battery discharges; a reading around 1.150 or below indicates a discharged cell.",
+   "whyOthersAreWrong": {
+    "A": "1.100–1.150 is the range of a discharged cell, not a fully charged one.",
+    "B": "1.175–1.200 indicates a partially discharged battery, roughly half charged or less.",
+    "D": "1.350–1.400 is above the specific gravity of battery electrolyte in service; it is not an attainable charged reading."
+   }
+  },
+  "id": "SP-020-040",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.100 to 1.150"
+   },
+   {
+    "id": "B",
+    "text": "1.175 to 1.200"
+   },
+   {
+    "id": "C",
+    "text": "1.275 to 1.300"
+   },
+   {
+    "id": "D",
+    "text": "1.350 to 1.400"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Electricity and Electronics — batteries, primary cells and secondary cells",
+    "note": "The specific gravity of the electrolyte in a fully charged lead-acid cell is approximately 1.275 to 1.300.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "The electrolyte of a fully charged lead-acid aircraft battery is checked with a hydrometer, with the reading corrected to 80 F (26.7 C). A fully charged cell should show a specific gravity of approximately:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Batteries",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.3",
+    "title": "Batteries"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "Eighty percent of the 80-ampere rating is 64 amperes of allowable continuous load. The actual continuous load, 58 amperes, is 72.5 percent of the rating — within the limit, so the analysis is acceptable.",
+   "whyOthersAreWrong": {
+    "A": "The arithmetic does not support this: 58 amperes is less than the 64-ampere (80 percent) limit.",
+    "B": "The continuous-load limit used in load analysis is 80 percent of rating, not 50 percent.",
+    "C": "Removing the battery from the calculation is not what makes the installation acceptable — the continuous load itself is within the 80 percent limit."
+   }
+  },
+  "id": "SP-020-041",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unacceptable, because the continuous load exceeds 80 percent of the alternator rating"
+   },
+   {
+    "id": "B",
+    "text": "Unacceptable, because continuous loads may never exceed 50 percent of the alternator rating"
+   },
+   {
+    "id": "C",
+    "text": "Acceptable only if the battery is first removed from the load analysis calculation"
+   },
+   {
+    "id": "D",
+    "text": "Acceptable, because 58 amperes is 72.5 percent of the rating, inside the 80 percent limit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 11 — electrical load analysis",
+    "note": "Load analysis practice: the total continuous electrical load should not exceed 80 percent of the rated output of the alternator or generator.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "A load analysis of an aircraft with a single 80-ampere alternator lists continuous electrical loads totalling 58 amperes. Applying the rule that the continuous load should not exceed 80 percent of the alternator rating, the installation is:",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.18",
+  "tcTopicTitle": "Electrical load analysis",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.18",
+    "title": "Electrical load analysis"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "SP",
+  "explanation": {
+   "correct": "25 = 16 + 8 + 1, that is 2^4 + 2^3 + 2^0. Writing the place values 16, 8, 4, 2, 1 gives 1-1-0-0-1: binary 11001.",
+   "whyOthersAreWrong": {
+    "B": "10101 is 16 + 4 + 1 = 21 in decimal.",
+    "C": "11101 is 16 + 8 + 4 + 1 = 29 in decimal.",
+    "D": "10011 is 16 + 2 + 1 = 19 in decimal."
+   }
+  },
+  "id": "SP-020-042",
+  "options": [
+   {
+    "id": "A",
+    "text": "11001"
+   },
+   {
+    "id": "B",
+    "text": "10101"
+   },
+   {
+    "id": "C",
+    "text": "11101"
+   },
+   {
+    "id": "D",
+    "text": "10011"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Standard Practices",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 3, Mathematics in Aviation Maintenance — The Binary Number System",
+    "note": "Decimal values are converted to binary by expressing the number as a sum of powers of two.",
+    "topic": "2.0"
+   }
+  ],
+  "sheetIds": [
+   "C10"
+  ],
+  "status": "draft",
+  "stem": "What is the binary (base 2) equivalent of the decimal number 25?",
+  "tags": [],
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.19",
+  "tcTopicTitle": "Number systems",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.19",
+    "title": "Number systems"
+   }
+  ],
+  "version": 1
  }
 ]
