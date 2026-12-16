@@ -4,12 +4,13 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import { Minus, TrendingDown, TrendingUp } from 'lucide-react';
 
-import { useLang } from '@/lib/i18n';
+import { useLang, type DictKey } from '@/lib/i18n';
 import {
   FAM_WORLD_KEY,
   PROGRESS_AGENCIES,
   progressModule,
   progressWorld,
+  type ProgressExamPoint,
   type ProgressSummary,
 } from '@/lib/progress';
 import { getFamCourse } from '@/lib/fam/courses';
@@ -32,6 +33,193 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 //    aparecem numa subseção "neste aparelho" até o aluno abrir o
 //    módulo de novo e a mescla subir os scores.
 // ---------------------------------------------------------------------------
+
+// ---------------------------------------------------------------------------
+// Gráfico de evolução (dono, 16/dez/2026 — desenho final sobre a
+// referência do gráfico "Last 30 days" do CELPIP AI Coach): UM
+// gráfico por LICENÇA, com UMA LINHA POR MATÉRIA dessa licença —
+// cada ponto é uma prova qualificante (deck inteiro) da matéria, em
+// ordem de data; linha tracejada na nota de corte da licença.
+// Seletor de licenças (chips): o aluno vê uma licença de cada vez;
+// por defeito abre a licença com atividade qualificante mais
+// recente. SVG inline leve, sem dependência de gráficos. Escala
+// vertical fixa 0–100 (honesta para percentagens: a linha de corte
+// significa o mesmo em qualquer licença); o eixo horizontal é o
+// TEMPO, partilhado por todas as linhas da licença (se todas as
+// provas caírem no mesmo instante, cai para espaçamento uniforme).
+// Uma matéria só entra no gráfico com ≥2 provas — um ponto solto
+// não é uma linha, e a média por prova dessa matéria já aparece
+// nas estatísticas dela.
+// ---------------------------------------------------------------------------
+
+type TrendSubject = {
+  name: string;
+  color: string;
+  points: ProgressExamPoint[];
+};
+
+type TrendLicence = {
+  world: string;
+  label: string;
+  passMark: number;
+  subjects: TrendSubject[];
+  /** Instante da prova qualificante mais recente (defeito do seletor). */
+  lastActivity: number;
+};
+
+const TREND_COLORS = ['#d97706', '#2563eb', '#059669', '#7c3aed', '#dc2626', '#0891b2'];
+
+function ExamTrendCard({
+  licences,
+  t,
+  fmtDate,
+}: {
+  licences: TrendLicence[];
+  t: (key: DictKey) => string;
+  fmtDate: (iso: string) => string;
+}) {
+  const [selected, setSelected] = useState<string | null>(null);
+  const fallback = licences.reduce<TrendLicence | null>(
+    (best, l) => (best === null || l.lastActivity > best.lastActivity ? l : best),
+    null,
+  );
+  const active = licences.find((l) => l.world === selected) ?? fallback;
+  if (!active) return null;
+
+  const W = 520;
+  const H = 180;
+  const PAD_L = 8;
+  const PAD_R = 8;
+  const PAD_T = 16;
+  const PAD_B = 10;
+  const plotW = W - PAD_L - PAD_R;
+  const plotH = H - PAD_T - PAD_B;
+  const times = active.subjects.flatMap((s) => s.points.map((p) => Date.parse(p.date)));
+  const tMin = Math.min(...times);
+  const tMax = Math.max(...times);
+  const span = tMax - tMin;
+  const y = (pct: number) =>
+    PAD_T + plotH * (1 - Math.min(100, Math.max(0, pct)) / 100);
+  const x = (time: number, idx: number, n: number) =>
+    span > 0
+      ? PAD_L + plotW * ((time - tMin) / span)
+      : PAD_L + (n <= 1 ? plotW / 2 : (plotW * idx) / (n - 1));
+  const passY = y(active.passMark);
+
+  return (
+    <div className="space-y-2 rounded-[20px] border border-[#e6ebf1] p-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+          {t('pgTrendTitle')}
+        </div>
+        {licences.length > 1 && (
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label={t('pgTrendTitle')}>
+            {licences.map((l) => {
+              const isActive = l.world === active.world;
+              return (
+                <button
+                  key={l.world}
+                  type="button"
+                  onClick={() => setSelected(l.world)}
+                  aria-pressed={isActive}
+                  className={
+                    isActive
+                      ? 'rounded-full bg-[#0d213f] px-2.5 py-1 text-xs font-medium text-white'
+                      : 'rounded-full border border-[#d7dee8] bg-white px-2.5 py-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]'
+                  }
+                >
+                  {l.label}
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </div>
+
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        className="w-full"
+        role="img"
+        aria-label={`${t('pgTrendTitle')} — ${active.label}`}
+      >
+        <line
+          x1={PAD_L}
+          x2={W - PAD_R}
+          y1={passY}
+          y2={passY}
+          stroke="#94a3b8"
+          strokeWidth="1"
+          strokeDasharray="5 4"
+        />
+        <text
+          x={W - PAD_R}
+          y={Math.max(9, passY - 4)}
+          textAnchor="end"
+          fontSize="9"
+          fill="#64748b"
+        >
+          {t('pgPassMark')} {active.passMark}%
+        </text>
+        {active.subjects.map((s) => {
+          const coords = s.points.map((p, i) => ({
+            cx: x(Date.parse(p.date), i, s.points.length),
+            cy: y(p.pct),
+            date: p.date,
+            pct: p.pct,
+          }));
+          const line = coords
+            .map((c) => `${c.cx.toFixed(1)},${c.cy.toFixed(1)}`)
+            .join(' ');
+          return (
+            <g key={s.name}>
+              <polyline
+                points={line}
+                fill="none"
+                stroke={s.color}
+                strokeWidth="1.8"
+                strokeLinejoin="round"
+                strokeLinecap="round"
+              />
+              {coords.map((c, i) => (
+                <circle
+                  key={`${c.date}-${i}`}
+                  cx={c.cx}
+                  cy={c.cy}
+                  r={i === coords.length - 1 ? 3.2 : 2.6}
+                  fill={i === coords.length - 1 ? s.color : '#ffffff'}
+                  stroke={s.color}
+                  strokeWidth="1.6"
+                >
+                  <title>
+                    {s.name} · {fmtDate(c.date)} · {c.pct}%
+                  </title>
+                </circle>
+              ))}
+            </g>
+          );
+        })}
+      </svg>
+
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <ul className="flex flex-wrap gap-x-3 gap-y-1">
+          {active.subjects.map((s) => (
+            <li key={s.name} className="flex items-center gap-1.5 text-xs text-[#64748b]">
+              <span
+                className="inline-block h-2 w-2 rounded-full"
+                style={{ backgroundColor: s.color }}
+                aria-hidden
+              />
+              {s.name}
+            </li>
+          ))}
+        </ul>
+        <span className="text-[11px] text-[#94a3b8]">
+          {fmtDate(new Date(tMin).toISOString())} — {fmtDate(new Date(tMax).toISOString())}
+        </span>
+      </div>
+    </div>
+  );
+}
 
 export type LocalStudyRow = {
   key: string;
@@ -115,6 +303,41 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
   const localOnlyRows = localRows.filter((r) => !serverWorldKeys.has(r.key));
   const hasServer = available === true && (summary?.agencies.length ?? 0) > 0;
 
+  // Licenças com gráfico de evolução: pelo menos UMA matéria com
+  // ≥2 provas qualificantes (a linha dessa matéria) e nota de corte
+  // conhecida. O FAM fica de fora sozinho (examSeries null).
+  const trendLicences: TrendLicence[] = [];
+  for (const a of summary?.agencies ?? []) {
+    for (const w of a.worlds) {
+      const subjects: TrendSubject[] = [];
+      let passMark: number | null = null;
+      let lastActivity = 0;
+      for (const mod of w.modules) {
+        if (passMark === null && mod.passMark !== null) passMark = mod.passMark;
+        if (mod.examSeries && mod.examSeries.length >= 2) {
+          subjects.push({
+            name: moduleName(w.world, mod.moduleId),
+            color: TREND_COLORS[subjects.length % TREND_COLORS.length],
+            points: mod.examSeries,
+          });
+          for (const p of mod.examSeries) {
+            const ts = Date.parse(p.date);
+            if (Number.isFinite(ts) && ts > lastActivity) lastActivity = ts;
+          }
+        }
+      }
+      if (subjects.length > 0 && passMark !== null) {
+        trendLicences.push({
+          world: w.world,
+          label: worldName(w.world),
+          passMark,
+          subjects,
+          lastActivity,
+        });
+      }
+    }
+  }
+
   return (
     <Card className="rounded-[30px] border-[#d7dee8] bg-white">
       <CardHeader className="pb-2">
@@ -125,6 +348,9 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
           <p className="text-sm text-[#64748b]">{t('acnLoading')}</p>
         ) : hasServer ? (
           <>
+            {trendLicences.length > 0 && (
+              <ExamTrendCard licences={trendLicences} t={t} fmtDate={fmtDate} />
+            )}
             {(summary?.agencies ?? []).map((agencySummary) => {
               const agency = PROGRESS_AGENCIES.find((a) => a.key === agencySummary.agency);
               return (

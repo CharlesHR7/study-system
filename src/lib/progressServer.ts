@@ -10,6 +10,7 @@ import {
   isProgressTarget,
   progressModule,
   type ProgressAgencySummary,
+  type ProgressExamPoint,
   type ProgressModuleSummary,
   type ProgressSessionRow,
   type ProgressSummary,
@@ -412,10 +413,18 @@ export async function getProgressSummary(userId: string): Promise<ProgressSummar
       let avgExamPct: number | null = null;
       let recentAvgExamPct: number | null = null;
       let passMark: number | null = null;
+      let examSeries: ProgressExamPoint[] | null = null;
       const regModule = progressModule(worldKey, moduleId);
       if (regModule && total !== null && total > 0) {
         const expectedTotal = expectedFullDeckTestTotal(regModule.testQuestions, total);
         const qualifying = tests.filter((s) => s.total === expectedTotal);
+        // Série do gráfico de evolução: as mesmas qualificantes, em
+        // ordem de data CRESCENTE (qualifying vem mais recente →
+        // mais antiga, como allSessions).
+        examSeries = qualifying
+          .slice()
+          .reverse()
+          .map((s) => ({ date: s.createdAt.toISOString(), pct: s.pct }));
         examCount = qualifying.length;
         passMark = getExamConfig(worldKey).passMark;
         if (qualifying.length > 0) {
@@ -445,6 +454,7 @@ export async function getProgressSummary(userId: string): Promise<ProgressSummar
         avgExamPct,
         recentAvgExamPct,
         passMark,
+        examSeries,
       });
     }
 
