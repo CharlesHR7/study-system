@@ -4,13 +4,23 @@ import React, { useCallback, useState } from 'react';
 import { CheckCircle2, Download, Send } from 'lucide-react';
 
 import { useLang, type DictKey } from '@/lib/i18n';
+import type { HandbookId } from '@/lib/handbooks';
 import { Button } from '@/components/ui/button';
 
-// Formulário do Handbook Part-66: nome + email -> POST /api/handbook
-// -> a resposta traz o URL de download e o botão aparece. Sem conta,
-// sem muro: a troca é o nome e o email pelo guia.
+// Formulário dos guias gratuitos: nome + email -> POST /api/handbook
+// (com o id do guia) -> a resposta traz o URL de download daquele
+// guia e o botão aparece. Sem conta, sem muro: a troca é o nome e o
+// email pelo guia. Um formulário por cartão de guia na página
+// /handbook; o Part-66 é o guia assumido quando a prop falta.
 
-export default function HandbookForm() {
+const DOWNLOAD_KEYS: Record<HandbookId, DictKey> = {
+  part66: 'pbDownload',
+  ame: 'hbTcDownload',
+  ap: 'hbApDownload',
+  mma: 'hbMmaDownload',
+};
+
+export default function HandbookForm({ handbook = 'part66' }: { handbook?: HandbookId }) {
   const { t } = useLang();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -29,7 +39,7 @@ export default function HandbookForm() {
         const res = await fetch('/api/handbook', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, email, website }),
+          body: JSON.stringify({ name, email, website, handbook }),
         });
         const data = await res.json();
         if (!data?.ok || !data?.downloadUrl) throw new Error('failed');
@@ -40,7 +50,7 @@ export default function HandbookForm() {
         setSending(false);
       }
     },
-    [name, email, website, sending],
+    [name, email, website, sending, handbook],
   );
 
   if (downloadUrl) {
@@ -52,7 +62,7 @@ export default function HandbookForm() {
         <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
           <a href={downloadUrl} download>
             <span className="flex items-center gap-2">
-              <Download className="h-4 w-4" /> {t('pbDownload' as DictKey)}
+              <Download className="h-4 w-4" /> {t(DOWNLOAD_KEYS[handbook])}
             </span>
           </a>
         </Button>
