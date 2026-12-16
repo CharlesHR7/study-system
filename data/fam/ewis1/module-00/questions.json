@@ -1,0 +1,1018 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The EWIS definition is deliberately wide: any wire, wiring device and termination installed in any area to transmit electrical energy, signals or data between termination points.",
+   "whyOthersAreWrong": {
+    "B": "Power feeders are only one part of EWIS; signal and data wiring, connectors, clamps and protection are equally inside the definition.",
+    "C": "EWIS status does not depend on who installed the wiring; approved added wiring is part of the same system and the same discipline.",
+    "D": "Fuel-tank wiring is a specially protected subset, but EWIS covers wiring in every area of the aircraft."
+   }
+  },
+  "id": "EWIS1-M00-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "All wiring and its devices installed to carry energy, signals or data"
+   },
+   {
+    "id": "B",
+    "text": "Only the power cables that feed the aircraft's main bus bars"
+   },
+   {
+    "id": "C",
+    "text": "Only wiring that was installed by the manufacturer at build"
+   },
+   {
+    "id": "D",
+    "text": "Only the harnesses routed inside the aircraft's fuel tanks"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1701 and §25.1703, EWIS definition and function",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the term EWIS cover on a transport aircraft?",
+  "tags": [
+   "EWIS",
+   "definition",
+   "scope"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "Wiring as a System in Its Own Right",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.1",
+    "title": "Wiring as a System in Its Own Right"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "A bundle's behaviour emerges from the combination of its routing, clamping, surroundings and age, so design, inspection and repair must address the whole installation, not isolated wires.",
+   "whyOthersAreWrong": {
+    "A": "Wires carry many different part numbers and specifications; the system view comes from interaction, not commonality of parts.",
+    "B": "Most wiring is on-condition, not hard-life limited; it is inspected and repaired as its condition requires.",
+    "D": "System status adds discipline; local repairs remain necessary and must follow the standard wiring practices data."
+   }
+  },
+  "id": "EWIS1-M00-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because every wire on the aircraft shares one single part number"
+   },
+   {
+    "id": "B",
+    "text": "Because wires are replaced on a fixed life like rotating parts"
+   },
+   {
+    "id": "C",
+    "text": "Because routing, support, environment and age act together on it"
+   },
+   {
+    "id": "D",
+    "text": "Because system status removes the need for any local repairs"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1701 and §25.1703, EWIS definition and function",
+    "note": "",
+    "topic": "0.1"
+   },
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: wiring as a system",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is wiring treated as a system rather than as individual parts?",
+  "tags": [
+   "EWIS",
+   "system",
+   "failure modes"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "Wiring as a System in Its Own Right",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.1",
+    "title": "Wiring as a System in Its Own Right"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Clamps, sleeving and backshells are wiring devices within the EWIS definition; they support, protect and terminate the wiring and are maintained to the same approved standard.",
+   "whyOthersAreWrong": {
+    "A": "The definition explicitly includes wiring devices such as supports and protection, not just conductors.",
+    "C": "Omitting support or protection changes the approved installation and invites chafing; these items are not optional.",
+    "D": "Their function is wiring support and protection; attachment to structure does not reclassify them as structure."
+   }
+  },
+  "id": "EWIS1-M00-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hardware items that sit outside the EWIS definition entirely"
+   },
+   {
+    "id": "B",
+    "text": "Wiring devices that form part of the EWIS installation"
+   },
+   {
+    "id": "C",
+    "text": "Consumables that may be omitted if a bundle looks secure"
+   },
+   {
+    "id": "D",
+    "text": "Structure, because they attach the bundle to the airframe"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1701 and §25.1703, EWIS definition and function",
+    "note": "",
+    "topic": "0.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A clamp, a length of sleeving and a connector backshell are best described as…",
+  "tags": [
+   "wiring devices",
+   "definition",
+   "support"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "Wiring as a System in Its Own Right",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.1",
+    "title": "Wiring as a System in Its Own Right"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Investigations found wiring treated as permanent and uninspected: added installations without full design discipline, damage hidden behind panels, and arcing insulation able to ignite its surroundings.",
+   "whyOthersAreWrong": {
+    "A": "The problem was the opposite: wiring received too little structured attention, not too much inspection.",
+    "B": "No single material batch explained the events; the findings concerned installation, inspection and aging across fleets.",
+    "C": "The aircraft were in normal commercial service; the lessons applied to the whole transport fleet."
+   }
+  },
+  "id": "EWIS1-M00-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wiring had been inspected too often, which wore the insulation out early"
+   },
+   {
+    "id": "B",
+    "text": "Both events were traced to a single defective batch of copper conductor"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft involved were all experimental types with no type design"
+   },
+   {
+    "id": "D",
+    "text": "Wiring had been treated as fit-and-forget until damage accumulated unseen"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-22",
+    "locator": "EWIS training programme, subject: accident history and human factors",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What was the common thread in the 1990s accidents that drove the EWIS rules?",
+  "tags": [
+   "accidents",
+   "history",
+   "arcing"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Investigators could not exclude that damaged wiring within the fuel tank provided the energy that ignited fuel vapour, which drove new rules for wiring in and around fuel tanks.",
+   "whyOthersAreWrong": {
+    "A": "Wiring does not transport vapour; venting is a separate system, and the concern was electrical energy, not plumbing.",
+    "C": "The tank failure was an explosion from ignition of vapour, not an over-pressure event caused by wiring.",
+    "D": "Weight and balance played no part in the wiring findings of that investigation."
+   }
+  },
+  "id": "EWIS1-M00-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wiring carrying fuel vapour from one tank to another tank"
+   },
+   {
+    "id": "B",
+    "text": "Damaged wiring inside the tank acting as the ignition source"
+   },
+   {
+    "id": "C",
+    "text": "Wiring blocking the fuel vent and over-pressurising the tank"
+   },
+   {
+    "id": "D",
+    "text": "Wiring adding enough weight to change the aircraft's balance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-22",
+    "locator": "EWIS training programme, subject: accident history and human factors",
+    "note": "",
+    "topic": "0.2"
+   },
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1707 and §25.1721, system separation and protection of EWIS",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the 1996 fuel-tank explosion accident, what role could wiring not be excluded from?",
+  "tags": [
+   "fuel tank",
+   "ignition source",
+   "history"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "A fire developing in a hidden area grows unseen and unreachable; arcing can continue to supply ignition energy while the fire spreads along contaminated or damaged wiring and materials.",
+   "whyOthersAreWrong": {
+    "B": "Materials behind panels can sustain and spread fire; nothing guarantees rapid self-extinguishing in a hidden bay.",
+    "C": "Arcing is an electrical event driven by available power and damage, not something cabin pressure reliably stops.",
+    "D": "Hidden areas delay detection compared with occupied areas where people can see, smell and report a fire quickly."
+   }
+  },
+  "id": "EWIS1-M00-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The crew can neither see it nor reach it while it keeps growing"
+   },
+   {
+    "id": "B",
+    "text": "Panel materials always extinguish any fire within a few seconds"
+   },
+   {
+    "id": "C",
+    "text": "Arcing stops by itself as soon as the cabin is depressurised fully"
+   },
+   {
+    "id": "D",
+    "text": "Hidden fires are detected earlier than fires in open cabin areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-22",
+    "locator": "EWIS training programme, subject: accident history and human factors",
+    "note": "",
+    "topic": "0.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a fire fed by arcing wiring behind panels present a special danger?",
+  "tags": [
+   "fire",
+   "hidden areas",
+   "arcing"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Accidents That Changed the Rules",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.2",
+    "title": "The Accidents That Changed the Rules"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Teardowns of high-time aircraft revealed brittle and cracked insulation, bundles contaminated with dust, fluids and metal debris, and worn clamps — on aircraft passing their other inspections.",
+   "whyOthersAreWrong": {
+    "A": "The findings were the opposite: significant wiring degradation was present across the examined fleet.",
+    "B": "Degradation was found on aircraft still in normal service, not only after failures had occurred.",
+    "C": "Insulation embrittles with age, heat and environment; it does not gain flexibility over time."
+   }
+  },
+  "id": "EWIS1-M00-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wiring in perfect condition on every high-time aircraft examined closely"
+   },
+   {
+    "id": "B",
+    "text": "Damage only on aircraft that had already suffered electrical failures"
+   },
+   {
+    "id": "C",
+    "text": "Insulation that grew stronger and more flexible as the aircraft aged"
+   },
+   {
+    "id": "D",
+    "text": "Cracked insulation, contamination and worn supports on sound-looking aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wiring aging and inspection",
+    "note": "",
+    "topic": "0.3"
+   },
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: wiring as a system",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What did the aging-aircraft teardown programmes find about wiring condition?",
+  "tags": [
+   "aging",
+   "teardown",
+   "insulation"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The Aging-Aircraft Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.3",
+    "title": "The Aging-Aircraft Lesson"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Aging embrittles some insulation families; a bundle undisturbed for years can shed or crack its insulation when bent, so the inspection itself must move wiring the minimum amount.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft wiring insulation does not become a shock hazard through age in this way; the risk is mechanical cracking, not conductivity of the jacket.",
+    "B": "Stiffness reflects jacket embrittlement; it does not by itself show the conductors inside have fused.",
+    "D": "Forcing a stiff bundle does not restore it — it creates the cracking the inspection is meant to find, not cause."
+   }
+  },
+  "id": "EWIS1-M00-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Old insulation becomes conductive and will shock anyone touching it"
+   },
+   {
+    "id": "B",
+    "text": "A stiff bundle indicates the wires inside have already fused together"
+   },
+   {
+    "id": "C",
+    "text": "Embrittled insulation can crack the first time the bundle is flexed"
+   },
+   {
+    "id": "D",
+    "text": "Flexing an old bundle is the approved way to restore its flexibility"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wiring aging and inspection",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why must an aged, stiff bundle be handled with particular care during inspection?",
+  "tags": [
+   "aging",
+   "embrittlement",
+   "handling"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The Aging-Aircraft Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.3",
+    "title": "The Aging-Aircraft Lesson"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Metal shavings and offcuts left by structural work sit in bundles and, driven by vibration, cut through insulation until conductors are exposed or shorted.",
+   "whyOthersAreWrong": {
+    "A": "Sealant residue is a contamination concern, but it is not the sharp, cutting hazard that metal debris presents.",
+    "B": "Lint holds moisture and dirt, which matters, but it is an insulator, not a conductor between wires.",
+    "D": "Paint flakes are debris to remove, yet they do not stop bundle cooling in the way described; cutting damage is the metal risk."
+   }
+  },
+  "id": "EWIS1-M00-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dried sealant, because it dissolves insulation within a few flights"
+   },
+   {
+    "id": "B",
+    "text": "Cotton lint, because it conducts electricity between adjacent wires"
+   },
+   {
+    "id": "C",
+    "text": "Metal shavings, because vibration can saw them through insulation"
+   },
+   {
+    "id": "D",
+    "text": "Paint flakes, because they block the bundle's cooling airflow fully"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: wiring as a system",
+    "note": "",
+    "topic": "0.3"
+   },
+   {
+    "area": "EWIS",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wiring aging and inspection",
+    "note": "",
+    "topic": "0.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which material found in old bundles is singled out as especially dangerous, and why?",
+  "tags": [
+   "contamination",
+   "metal shavings",
+   "aging"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The Aging-Aircraft Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.3",
+    "title": "The Aging-Aircraft Lesson"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Subpart H of Part 25 (§§25.1701–25.1739) is the dedicated EWIS design rulebook, covering definition, function, separation, identification, protection and accessibility.",
+   "whyOthersAreWrong": {
+    "A": "Part 43 governs maintenance performance and records, not the EWIS type-design requirements.",
+    "B": "Subpart D addresses structure; EWIS was given its own subpart precisely so wiring is designed as a system.",
+    "C": "Part 121 contains operating rules; it does not contain the design standard the aircraft was certified to."
+   }
+  },
+  "id": "EWIS1-M00-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Part 43, in the appendix on major repairs and alterations"
+   },
+   {
+    "id": "B",
+    "text": "Part 25 Subpart D, in the sections on structural strength"
+   },
+   {
+    "id": "C",
+    "text": "Part 121, in the sections on operating rules for carriers"
+   },
+   {
+    "id": "D",
+    "text": "Part 25 Subpart H, sections 25.1701 through 25.1739"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1701 and §25.1703, EWIS definition and function",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Where are the EWIS design requirements for transport aeroplanes found in 14 CFR?",
+  "tags": [
+   "regulation",
+   "Part 25",
+   "Subpart H"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "EWIS in the Regulations",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.4",
+    "title": "EWIS in the Regulations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The EWIS ICA, developed through an enhanced zonal analysis, give the maintenance programme its wiring inspection tasks and intervals plus cleaning, protection and caution information.",
+   "whyOthersAreWrong": {
+    "B": "The ICA govern in-service maintenance for the aircraft's whole life, not a single delivery test.",
+    "C": "ICA tasks must be incorporated into the programme; they are mandatory content, not optional suggestions.",
+    "D": "The ICA are approved maintenance instructions, not descriptive or marketing material."
+   }
+  },
+  "id": "EWIS1-M00-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inspection tasks, cleaning and protection procedures for the wiring"
+   },
+   {
+    "id": "B",
+    "text": "A one-time factory test that wiring must pass before first delivery"
+   },
+   {
+    "id": "C",
+    "text": "Permission for operators to delete wiring tasks from the programme"
+   },
+   {
+    "id": "D",
+    "text": "The marketing description of the aircraft's electrical system design"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: wiring as a system",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What do the EWIS instructions for continued airworthiness (ICA) provide?",
+  "tags": [
+   "ICA",
+   "continued airworthiness",
+   "tasks"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "EWIS in the Regulations",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.4",
+    "title": "EWIS in the Regulations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Appendix IV organises personnel into target groups — from those who work directly on EWIS to those whose work can affect it — and sets training depth by group.",
+   "whyOthersAreWrong": {
+    "A": "Seniority alone does not place a person in a group; the deciding factor is the job's relationship to EWIS.",
+    "C": "Training depth is a regulatory allocation by target group, not a matter of personal preference.",
+    "D": "Aircraft size does not define the groups; job function and EWIS contact do."
+   }
+  },
+  "id": "EWIS1-M00-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "The number of years since the person first obtained a licence"
+   },
+   {
+    "id": "B",
+    "text": "The target group their job belongs to and its contact with EWIS"
+   },
+   {
+    "id": "C",
+    "text": "Whether the person volunteers for the longest available course"
+   },
+   {
+    "id": "D",
+    "text": "The size of the largest aircraft maintained by the organisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "Regulation (EU) No 1321/2014",
+    "locator": "Annex II (Part-145) Appendix IV, EWIS training target groups",
+    "note": "",
+    "topic": "0.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Under Part-145 Appendix IV, what decides the depth of a person's EWIS training?",
+  "tags": [
+   "training",
+   "target groups",
+   "Part-145"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.4",
+  "tcTopicTitle": "EWIS in the Regulations",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.4",
+    "title": "EWIS in the Regulations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Removing components, drilling, cleaning, servicing and loading all happen in zones where wiring runs, so every mechanic affects EWIS condition on almost every task.",
+   "whyOthersAreWrong": {
+    "A": "EWIS is present in every zone; restricting awareness to one trade is exactly the gap the target groups close.",
+    "B": "Damage is often caused during unrelated work, long before any wiring inspection is due.",
+    "C": "Waiting for a fault report misses the point: routine work both causes and reveals wiring damage."
+   }
+  },
+  "id": "EWIS1-M00-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only avionics technicians ever come into contact with EWIS"
+   },
+   {
+    "id": "B",
+    "text": "Wiring is contacted only during scheduled wiring inspections"
+   },
+   {
+    "id": "C",
+    "text": "Contact happens only when an electrical fault has been reported"
+   },
+   {
+    "id": "D",
+    "text": "Almost every job touches wiring in the zone, mentioned or not"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "Regulation (EU) No 1321/2014",
+    "locator": "Annex II (Part-145) Appendix IV, EWIS training target groups",
+    "note": "",
+    "topic": "0.5"
+   },
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-22",
+    "locator": "EWIS training programme, subject: accident history and human factors",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which statement best describes the mechanic's daily contact with EWIS?",
+  "tags": [
+   "daily contact",
+   "awareness",
+   "zones"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "The Mechanic's Daily Contact with EWIS",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.5",
+    "title": "The Mechanic's Daily Contact with EWIS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Stepped-on bundles, dangling connectors, unreplaced clamps and debris left in bays cause a large share of wiring damage — which makes it preventable by ground discipline.",
+   "whyOthersAreWrong": {
+    "A": "Lightning is a designed-for event with its own protections; it is not the main source of everyday wiring damage.",
+    "C": "Cabin wiring damage from passengers is not the significant fleet-wide mechanism identified by the programmes.",
+    "D": "Most of this damage is preventable through protection, care and housekeeping, as later modules teach."
+   }
+  },
+  "id": "EWIS1-M00-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Caused by lightning strikes on aircraft parked at the gate"
+   },
+   {
+    "id": "B",
+    "text": "Maintenance-induced, caused by work done around the wiring"
+   },
+   {
+    "id": "C",
+    "text": "Caused by passengers moving cabin wiring during the flight"
+   },
+   {
+    "id": "D",
+    "text": "Inevitable in flight and impossible to reduce by any means"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: wiring as a system",
+    "note": "",
+    "topic": "0.5"
+   },
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-22",
+    "locator": "EWIS training programme, subject: accident history and human factors",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Industry experience shows a large share of wiring damage is…",
+  "tags": [
+   "maintenance-induced damage",
+   "prevention"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "The Mechanic's Daily Contact with EWIS",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.5",
+    "title": "The Mechanic's Daily Contact with EWIS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "A look before work establishes the existing condition and what needs protection; a look after confirms your work left clamps, sleeving, separation and cleanliness restored.",
+   "whyOthersAreWrong": {
+    "A": "Covering wiring so it cannot be seen defeats inspection; protection must still allow the before-and-after check.",
+    "B": "Disconnecting unrelated wiring adds risk and work; only what the task requires is disturbed.",
+    "D": "Signing for condition you have not seen is a false record; the habit is precisely to look."
+   }
+  },
+  "id": "EWIS1-M00-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cover every bundle in the zone so that nothing can be seen"
+   },
+   {
+    "id": "B",
+    "text": "Disconnect all wiring in the zone until your own task ends"
+   },
+   {
+    "id": "C",
+    "text": "Look at the wiring in the zone both before and after your work"
+   },
+   {
+    "id": "D",
+    "text": "Record the wiring as serviceable without opening the panels"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wiring aging and inspection",
+    "note": "",
+    "topic": "0.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Before starting a job in a zone, and again after it, the EWIS habit is to…",
+  "tags": [
+   "habits",
+   "inspection",
+   "zones"
+  ],
+  "tcSectionCode": "00",
+  "tcSectionTitle": "EWIS One - Why Wiring Became a System",
+  "tcTopicCode": "0.5",
+  "tcTopicTitle": "The Mechanic's Daily Contact with EWIS",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "EWIS One - Why Wiring Became a System"
+   },
+   {
+    "code": "0.5",
+    "title": "The Mechanic's Daily Contact with EWIS"
+   }
+  ],
+  "version": 1
+ }
+]

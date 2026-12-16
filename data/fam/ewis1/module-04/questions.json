@@ -1,0 +1,1012 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Separation of redundant runs means a single chafe point, fire, fluid event or strike cannot remove both channels of a function at once.",
+   "whyOthersAreWrong": {
+    "A": "Colour coding is an identification aid; it does not drive the physical routing of redundant channels.",
+    "C": "Redundant runs may share zones; the requirement is separation so a single event cannot take both, not total isolation.",
+    "D": "Route length differences are accepted for safety; weight balancing is not the purpose of the separation."
+   }
+  },
+  "id": "EWIS1-M04-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that each channel can use a different wire colour code scheme"
+   },
+   {
+    "id": "B",
+    "text": "So one local event cannot disable both channels together"
+   },
+   {
+    "id": "C",
+    "text": "Because regulations forbid two bundles sharing any single zone"
+   },
+   {
+    "id": "D",
+    "text": "So the longer route can be used to balance the aircraft weight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1707 and §25.1715, system separation; electrical bonding and protection against static electricity",
+    "note": "",
+    "topic": "4.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are redundant channels of the same function routed apart from each other?",
+  "tags": [
+   "separation",
+   "redundancy",
+   "routing"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Separation from Systems and Structure",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.1",
+    "title": "Separation from Systems and Structure"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Contact happens at the extremes of travel; separation from moving systems must exist through the whole movement envelope, verified with the system moved.",
+   "whyOthersAreWrong": {
+    "B": "Controls move through their full travel in service; the parked gap can vanish at an extreme.",
+    "C": "Judging from outside cannot establish clearance at all positions of the moving run.",
+    "D": "Wear, sag and clamp condition change clearance over life, so it remains inspection content."
+   }
+  },
+  "id": "EWIS1-M04-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Through the full range of movement, not only in the parked position"
+   },
+   {
+    "id": "B",
+    "text": "At the parked position, since controls move only slightly in flight"
+   },
+   {
+    "id": "C",
+    "text": "By eye from outside the zone, to avoid disturbing the installation"
+   },
+   {
+    "id": "D",
+    "text": "Once at manufacture; it never needs checking again after delivery"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1707 and §25.1715, system separation; electrical bonding and protection against static electricity",
+    "note": "",
+    "topic": "4.1"
+   },
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A wire must cross a moving control run. Clearance is judged…",
+  "tags": [
+   "separation",
+   "clearance",
+   "moving systems"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Separation from Systems and Structure",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.1",
+    "title": "Separation from Systems and Structure"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Segregation between categories and channels is a designed safety feature; bridging runs for convenience defeats it without any analysis supporting the change.",
+   "whyOthersAreWrong": {
+    "A": "Weight is not the issue; the defeated separation is.",
+    "B": "Clamp and tie choices matter elsewhere, but the fundamental wrong here is destroying designed segregation.",
+    "C": "Neatness is no defect; the defect is the loss of the separation the design required."
+   }
+  },
+  "id": "EWIS1-M04-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adds too little weight for the change to be properly recorded in the log"
+   },
+   {
+    "id": "B",
+    "text": "Uses a tie wrap where the design preferred a metal clamp type"
+   },
+   {
+    "id": "C",
+    "text": "Makes the bundle too neat for inspectors to examine later on"
+   },
+   {
+    "id": "D",
+    "text": "Spends separation that the design analysis deliberately bought"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1707 and §25.1715, system separation; electrical bonding and protection against static electricity",
+    "note": "",
+    "topic": "4.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Tying an added wire into the nearest convenient bundle, across segregated runs, is wrong because it…",
+  "tags": [
+   "segregation",
+   "modification",
+   "separation"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Separation from Systems and Structure",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.1",
+    "title": "Separation from Systems and Structure"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "An oversized clamp lets the bundle move and rub within it under vibration, wearing insulation at the very point meant to protect it.",
+   "whyOthersAreWrong": {
+    "A": "Crushing is the failure of an undersized clamp, not an oversized one.",
+    "B": "Clamps do not meaningfully trap cooling air; the loose-clamp hazard is mechanical wear.",
+    "D": "A loose bundle still contacts the clamp band as it moves — that contact is the saw."
+   }
+  },
+  "id": "EWIS1-M04-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The insulation is crushed by the excessive clamping force"
+   },
+   {
+    "id": "B",
+    "text": "The bundle overheats because the clamp traps its cooling air"
+   },
+   {
+    "id": "C",
+    "text": "The bundle saws inside the loose clamp and chafes through"
+   },
+   {
+    "id": "D",
+    "text": "Nothing, because a loose clamp cannot touch the bundle at all"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A clamp that is too large for its bundle causes which failure?",
+  "tags": [
+   "clamps",
+   "sizing",
+   "chafing"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Clamping and Support Spacing",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.2",
+    "title": "Clamping and Support Spacing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Support spacing is specified; doubling a span lets the bundle flex and sag onto structure and fret at the remaining clamps, creating tomorrow's chafe finding.",
+   "whyOthersAreWrong": {
+    "A": "Spacing is a functional requirement protecting the bundle, not an appearance rule.",
+    "B": "Cooling is not the function of spacing, and the mechanical damage risk outweighs any airflow change.",
+    "D": "Bundles do not self-correct; the unsupported span stays unsupported until someone refits the clamp."
+   }
+  },
+  "id": "EWIS1-M04-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "None, because support spacing is a cosmetic standard only"
+   },
+   {
+    "id": "B",
+    "text": "Improved cooling of the bundle along the unsupported length"
+   },
+   {
+    "id": "C",
+    "text": "A longer unsupported span that flexes, sags and frets at supports"
+   },
+   {
+    "id": "D",
+    "text": "The bundle will migrate to the nearest remaining clamp by itself over time"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Two clamps are removed for access and only one is refitted. The consequence is…",
+  "tags": [
+   "clamping",
+   "support spacing",
+   "access"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Clamping and Support Spacing",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.2",
+    "title": "Clamping and Support Spacing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The cushion is the insulation's protection against the clamp band; a split, extruded or missing cushion turns the support into a cutting edge.",
+   "whyOthersAreWrong": {
+    "A": "Colour matching has no bearing on clamp serviceability.",
+    "B": "Correct spacing is the required condition, not a defect.",
+    "C": "A sound, correctly placed cushion is exactly the condition the inspection wants to find."
+   }
+  },
+  "id": "EWIS1-M04-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "A clamp whose band is the same colour as the bundle cushion"
+   },
+   {
+    "id": "B",
+    "text": "A clamp fitted at exactly the spacing the data specifies fully"
+   },
+   {
+    "id": "C",
+    "text": "A cushion that is firm, complete and correctly positioned in it"
+   },
+   {
+    "id": "D",
+    "text": "A cushion split or missing, letting the band bear on the bundle"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which clamp condition is itself an inspection finding?",
+  "tags": [
+   "clamps",
+   "cushion",
+   "inspection"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Clamping and Support Spacing",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.2",
+    "title": "Clamping and Support Spacing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Too sharp a bend stretches insulation thin on the outside, compresses it inside, strains strands and, in shielded or coax cable, distorts the geometry that sets performance.",
+   "whyOthersAreWrong": {
+    "B": "Marking wear is cosmetic beside the structural damage a sharp bend does to wire and cable.",
+    "C": "Interference is controlled by shielding and separation, not by bend radius.",
+    "D": "Excess flexibility is not the hazard; permanent deformation from a kink is."
+   }
+  },
+  "id": "EWIS1-M04-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Strained strands, thinned insulation and distorted cable geometry"
+   },
+   {
+    "id": "B",
+    "text": "Fading of the printed wire number on the outside of the bend"
+   },
+   {
+    "id": "C",
+    "text": "Interference from other bundles routed in the same raceway"
+   },
+   {
+    "id": "D",
+    "text": "The bundle becoming too flexible for its clamps to hold firmly in service"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: bend radius, slack and conduit",
+    "note": "",
+    "topic": "4.3"
+   },
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Minimum bend radius protects the wire against…",
+  "tags": [
+   "bend radius",
+   "handling",
+   "damage"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Bend Radius and Slack",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.3",
+    "title": "Bend Radius and Slack"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Designed slack absorbs vibration and structural movement and leaves length for servicing and one re-termination; without it, every movement pulls directly on the contacts.",
+   "whyOthersAreWrong": {
+    "A": "Bundle heating is governed by current and bundling derating, not by the presence of service slack.",
+    "C": "Slack is a functional requirement, not an appearance preference in either direction.",
+    "D": "Wire does not stretch into a different gauge in service; the failures occur at the strained terminations."
+   }
+  },
+  "id": "EWIS1-M04-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tight bundles overheat because air cannot circulate around them"
+   },
+   {
+    "id": "B",
+    "text": "Movement loads the terminations and no re-termination length remains"
+   },
+   {
+    "id": "C",
+    "text": "Slack is required only to make the installation look untidy enough"
+   },
+   {
+    "id": "D",
+    "text": "A tight bundle will stretch in service until its gauge changes"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: bend radius, slack and conduit",
+    "note": "",
+    "topic": "4.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is a drum-tight bundle, with no slack at its connectors, a defect?",
+  "tags": [
+   "slack",
+   "terminations",
+   "service loop"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Bend Radius and Slack",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.3",
+    "title": "Bend Radius and Slack"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Uncontrolled extra length rubs, collects contamination and can migrate toward moving parts or heat sources the designed routing deliberately avoided.",
+   "whyOthersAreWrong": {
+    "A": "The modest extra length of a coil does not change circuit resistance to a tripping degree.",
+    "B": "Aircraft wiring does not magnetise structure in this way; the risks are mechanical and environmental.",
+    "C": "Chafing and contact with hazards are functional failures in waiting, not cosmetic issues."
+   }
+  },
+  "id": "EWIS1-M04-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increase the wire's resistance enough to trip its circuit breaker in flight"
+   },
+   {
+    "id": "B",
+    "text": "Magnetise the surrounding structure over a long period of time"
+   },
+   {
+    "id": "C",
+    "text": "Only offend the eye; unsupported coils have no functional effect"
+   },
+   {
+    "id": "D",
+    "text": "Chafe against itself and neighbours and reach hazards it must avoid"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Excess slack coiled unsupported behind a panel is a defect because it can…",
+  "tags": [
+   "slack",
+   "routing",
+   "chafing"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Bend Radius and Slack",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.3",
+    "title": "Bend Radius and Slack"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The loop puts a low point before the termination; moisture travelling along the bundle drips from that low point instead of entering the backshell.",
+   "whyOthersAreWrong": {
+    "A": "Temperature plays no part in the drip loop's function; it is pure gravity management.",
+    "C": "Insulation must not absorb water; the design intent is that water leaves the run at the loop.",
+    "D": "The loop sheds water continuously in flight and on ground; it is not a storage trap."
+   }
+  },
+  "id": "EWIS1-M04-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "The connector stays warmer than the surrounding structure always"
+   },
+   {
+    "id": "B",
+    "text": "Water runs to the loop's low point and drips off before the connector"
+   },
+   {
+    "id": "C",
+    "text": "Water is absorbed by the insulation along the length of the loop"
+   },
+   {
+    "id": "D",
+    "text": "The loop traps water permanently so it can be drained on ground"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A drip loop protects a connector by ensuring that…",
+  "tags": [
+   "drip loops",
+   "water",
+   "connectors"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Drip Loops and Drainage",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.4",
+    "title": "Drip Loops and Drainage"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Straightening the run removes the low point that shed water; the bundle becomes a channel delivering moisture to the termination and its corrosion.",
+   "whyOthersAreWrong": {
+    "A": "The circuit still functions electrically at first; the damage arrives as corrosion over time.",
+    "B": "Coupling security is a connector matter; the loop's loss harms sealing against water, not torque.",
+    "D": "Drip loops are a current, functional protection in wet zones, not decoration."
+   }
+  },
+  "id": "EWIS1-M04-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The wire becomes too short for its circuit to function at all in any mode"
+   },
+   {
+    "id": "B",
+    "text": "The connector will unscrew itself without the loop's support"
+   },
+   {
+    "id": "C",
+    "text": "Moisture now travels along the bundle directly into the connector"
+   },
+   {
+    "id": "D",
+    "text": "None, because drip loops are decorative features of old designs"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.4"
+   },
+   {
+    "area": "EWIS installation",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: bend radius, slack and conduit",
+    "note": "",
+    "topic": "4.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A run in a wet zone is 'tidied' and pulled straight, removing its drip loop. The risk created is…",
+  "tags": [
+   "drip loops",
+   "maintenance",
+   "corrosion"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Drip Loops and Drainage",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.4",
+    "title": "Drip Loops and Drainage"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Drainage is the zone's half of moisture control; a blocked drain keeps bundles and terminations wet far beyond their design exposure, accelerating corrosion and degradation.",
+   "whyOthersAreWrong": {
+    "B": "The mechanism is moisture exposure, not temperature rise.",
+    "C": "Zonal and EWIS inspection includes drains precisely because they protect everything in the zone.",
+    "D": "Seals age and are a last line, not a licence to let wiring sit in pooled water."
+   }
+  },
+  "id": "EWIS1-M04-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pooling water bathes the zone's wiring and drives its corrosion"
+   },
+   {
+    "id": "B",
+    "text": "Blocked drains raise the zone's temperature beyond wire ratings"
+   },
+   {
+    "id": "C",
+    "text": "Drains are inspection items only for the structure organisation"
+   },
+   {
+    "id": "D",
+    "text": "Water pooling has no effect on wiring if connectors are sealed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: protection in high-risk zones",
+    "note": "",
+    "topic": "4.4"
+   },
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are blocked drain holes a wiring defect, though they are not part of the wiring?",
+  "tags": [
+   "drainage",
+   "wet zones",
+   "corrosion"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Drip Loops and Drainage",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.4",
+    "title": "Drip Loops and Drainage"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Added protection hardware is the design's answer to hostile exposure — abrasion, fluids, heat, impact — beyond what position and clamps alone can manage.",
+   "whyOthersAreWrong": {
+    "B": "Length problems are solved by correct wire length, not by protection hardware.",
+    "C": "Protection is functional equipment, not an administrative convenience.",
+    "D": "Current-carrying wiring is exactly what hostile zones endanger; protection follows exposure, not current."
+   }
+  },
+  "id": "EWIS1-M04-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Routing alone cannot protect the wiring from its environment"
+   },
+   {
+    "id": "B",
+    "text": "The bundle is too short to reach between its two end points"
+   },
+   {
+    "id": "C",
+    "text": "Inspectors need a place to attach their inspection task cards"
+   },
+   {
+    "id": "D",
+    "text": "The wiring carries no current and needs mechanical interest only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS installation",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: wire routing, clamping and protection",
+    "note": "",
+    "topic": "4.5"
+   },
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: protection in high-risk zones",
+    "note": "",
+    "topic": "4.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Raceways, conduits and sleeving are fitted where…",
+  "tags": [
+   "protection",
+   "raceways",
+   "conduit"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Raceways, Conduits, Sleeves and High-Risk Zones",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.5",
+    "title": "Raceways, Conduits, Sleeves and High-Risk Zones"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Sleeving condition mirrors exposure: a saturated or damaged sleeve means the wire inside has met the same fluid and wear and must be examined, and the protection restored.",
+   "whyOthersAreWrong": {
+    "A": "A failed sleeve no longer protects; leaving it invites the damage it was fitted to prevent.",
+    "B": "In a hostile zone, degraded protection is an active finding, not a cosmetic deferral.",
+    "D": "The wire may be undamaged — which is established by inspecting it, not assumed either way."
+   }
+  },
+  "id": "EWIS1-M04-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Proof that the sleeve has done its job and needs no attention at all now"
+   },
+   {
+    "id": "B",
+    "text": "A cosmetic item to be noted at the next heavy check only"
+   },
+   {
+    "id": "C",
+    "text": "A report on the wire beneath it as well as a defect of the sleeve"
+   },
+   {
+    "id": "D",
+    "text": "Evidence that the bundle inside is certainly destroyed already"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: protection in high-risk zones",
+    "note": "",
+    "topic": "4.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A fluid-soaked, frayed sleeve is found on a bundle. It should be read as…",
+  "tags": [
+   "sleeving",
+   "inspection",
+   "protection"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Raceways, Conduits, Sleeves and High-Risk Zones",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.5",
+    "title": "Raceways, Conduits, Sleeves and High-Risk Zones"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The wheel well attacks wiring from every direction at once — moisture, thrown debris, vibration, fluids and heat — which is why its protection and inspection standards are higher.",
+   "whyOthersAreWrong": {
+    "A": "Lighting is an inspection condition everywhere; the zone's risk is its physical environment.",
+    "C": "Distance from the flight deck does not change the physical attack on the wiring.",
+    "D": "Wheel wells contain extensive wiring for gear, brakes and sensors, all of it exposed."
+   }
+  },
+  "id": "EWIS1-M04-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Darkness alone, which is corrected by the inspector's torch use"
+   },
+   {
+    "id": "B",
+    "text": "Water, debris, vibration, hydraulic fluid and brake heat together"
+   },
+   {
+    "id": "C",
+    "text": "Its distance from the flight deck, which delays fault reporting"
+   },
+   {
+    "id": "D",
+    "text": "The absence of any wiring, which makes inspections unnecessary"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: protection in high-risk zones",
+    "note": "",
+    "topic": "4.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which set of conditions makes the wheel well a high-risk zone for EWIS?",
+  "tags": [
+   "high-risk zones",
+   "wheel well",
+   "environment"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EWIS One - Protection, Routing and Separation",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Raceways, Conduits, Sleeves and High-Risk Zones",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EWIS One - Protection, Routing and Separation"
+   },
+   {
+    "code": "4.5",
+    "title": "Raceways, Conduits, Sleeves and High-Risk Zones"
+   }
+  ],
+  "version": 1
+ }
+]

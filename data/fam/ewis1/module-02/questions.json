@@ -1,0 +1,1011 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Chafing is mechanical wear: vibration-driven rubbing against structure, clamps, lines or other bundles gradually removes insulation until conductor is exposed.",
+   "whyOthersAreWrong": {
+    "A": "Melting is a heat mechanism; chafing is abrasion and can occur at normal temperatures.",
+    "C": "Dissolution is chemical attack by fluids — contamination damage, a different mechanism.",
+    "D": "Age cracking happens without contact; chafing by definition needs a rubbing surface."
+   }
+  },
+  "id": "EWIS1-M02-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Insulation melted by the heat of an overloaded conductor"
+   },
+   {
+    "id": "B",
+    "text": "Insulation worn away by repeated rubbing against a surface"
+   },
+   {
+    "id": "C",
+    "text": "Insulation dissolved by contact with an aggressive fluid"
+   },
+   {
+    "id": "D",
+    "text": "Insulation cracked by age without any external contact"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: chafing, protection and inspection",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Chafing is best defined as…",
+  "tags": [
+   "chafing",
+   "definition",
+   "vibration"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Chafing and Vibration",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.1",
+    "title": "Chafing and Vibration"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Chafe is a geometry problem: restoring the wire without correcting the contact, support or protection returns fresh insulation to the same saw.",
+   "whyOthersAreWrong": {
+    "A": "Replacement insulation has the same rating as the original; nothing makes it immune to the same edge.",
+    "B": "The edge wears the wire, not the reverse; the bundle is the softer partner in the contact.",
+    "C": "Route changes are irrelevant — the mechanism is local contact plus vibration, present on every flight."
+   }
+  },
+  "id": "EWIS1-M02-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "No repeat, because new insulation is always harder than old"
+   },
+   {
+    "id": "B",
+    "text": "The edge will polish itself smooth against the new insulation"
+   },
+   {
+    "id": "C",
+    "text": "A repeat only if the aircraft changes to a different route"
+   },
+   {
+    "id": "D",
+    "text": "The same damage repeats, usually faster, at the same place"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: chafing, protection and inspection",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "A chafed wire is repaired, but the sharp edge that caused it is left as found. The likely result is…",
+  "tags": [
+   "chafing",
+   "repair",
+   "root cause"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Chafing and Vibration",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.1",
+    "title": "Chafing and Vibration"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Vibration drives chafing at contact points, frets terminations, fatigues strands at crimps and works contamination into bundles, so high-vibration zones degrade wiring faster.",
+   "whyOthersAreWrong": {
+    "A": "Washing is not the mechanism; vibration is, and it acts whether the zone is clean or dirty.",
+    "C": "The same wire specifications are used; the environment, not cheaper material, accelerates the damage.",
+    "D": "Engines and APUs vibrate in cruise as well; the exposure is continuous in operation."
+   }
+  },
+  "id": "EWIS1-M02-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Those zones are always washed, and water alone destroys wiring"
+   },
+   {
+    "id": "B",
+    "text": "Continuous vibration multiplies rubbing, fretting and fatigue"
+   },
+   {
+    "id": "C",
+    "text": "Their wiring is made of a cheaper material than elsewhere fitted"
+   },
+   {
+    "id": "D",
+    "text": "Vibration in those zones stops once the aircraft reaches cruise"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: chafing, protection and inspection",
+    "note": "",
+    "topic": "2.1"
+   },
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do zones near engines, APUs and pumps age their wiring faster?",
+  "tags": [
+   "vibration",
+   "zones",
+   "fatigue"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Chafing and Vibration",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.1",
+    "title": "Chafing and Vibration"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Fluid attack is selective: compatibility depends on the specific fluid and insulation family, and the degree of damage grows with exposure time.",
+   "whyOthersAreWrong": {
+    "B": "Colour and puddle size describe the leak, not the chemical compatibility that determines wiring damage.",
+    "C": "A tug test proves nothing about chemical degradation of the insulation.",
+    "D": "Aircraft age matters to condition generally, but fluid damage is decided by fluid, material and exposure."
+   }
+  },
+  "id": "EWIS1-M02-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Which fluid, on which insulation, and for how long it has acted"
+   },
+   {
+    "id": "B",
+    "text": "The colour of the fluid, the size of the puddle, the shift pattern"
+   },
+   {
+    "id": "C",
+    "text": "Whether the bundle still passes a quick tug test by the mechanic"
+   },
+   {
+    "id": "D",
+    "text": "The age of the aircraft alone, regardless of the materials involved"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Hydraulic fluid is found soaking a bundle. What three facts decide the action?",
+  "tags": [
+   "contamination",
+   "fluids",
+   "compatibility"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Contamination: Fluids, Dust and Debris",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.2",
+    "title": "Contamination: Fluids, Dust and Debris"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Contamination hides cracks, chafe and corrosion and can mimic damage that is not there; the bundle must be cleaned by an approved method before its condition is judged.",
+   "whyOthersAreWrong": {
+    "A": "No such exemption exists; contamination makes the inspection more necessary, not less.",
+    "B": "Dirt obscures fine damage and creates false impressions; it does not improve detection.",
+    "C": "Looking is never forbidden — judging condition through contamination is what cannot be done reliably."
+   }
+  },
+  "id": "EWIS1-M02-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contaminated wiring is legally exempt from any inspection task"
+   },
+   {
+    "id": "B",
+    "text": "Dirt improves contrast, so inspection is easier before cleaning"
+   },
+   {
+    "id": "C",
+    "text": "Inspectors are forbidden to look at any bundle that is dirty"
+   },
+   {
+    "id": "D",
+    "text": "Damage cannot be judged reliably through dirt, fluid and debris"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.2"
+   },
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: chafing, protection and inspection",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is contamination itself a barrier to a proper wiring inspection?",
+  "tags": [
+   "contamination",
+   "inspection",
+   "cleaning"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Contamination: Fluids, Dust and Debris",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.2",
+    "title": "Contamination: Fluids, Dust and Debris"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Contamination is a symptom with a source; cleaning without reporting the leak guarantees recontamination and leaves a system losing fluid unaddressed.",
+   "whyOthersAreWrong": {
+    "A": "Cleaning treats the evidence, not the cause; the task is incomplete while the leak continues.",
+    "B": "Any leaking fluid recontaminates and may also signal a system defect; the type does not excuse silence.",
+    "D": "Small leaks grow and still indicate a defect; quantity does not remove the duty to report."
+   }
+  },
+  "id": "EWIS1-M02-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "None, because cleaning the bundle fully closes the task itself"
+   },
+   {
+    "id": "B",
+    "text": "The cleaning was wasted only if the fluid was hydraulic type"
+   },
+   {
+    "id": "C",
+    "text": "The source remains, so contamination and damage will return"
+   },
+   {
+    "id": "D",
+    "text": "Reporting is unnecessary when the fluid quantity was quite small"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A bundle is cleaned but the fluid leak above it is not reported. The failure in this work is…",
+  "tags": [
+   "contamination",
+   "leak",
+   "reporting"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Contamination: Fluids, Dust and Debris",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.2",
+    "title": "Contamination: Fluids, Dust and Debris"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Corrosion products at a joint add variable resistance; heat, movement and load change that resistance, producing faults that come and go.",
+   "whyOthersAreWrong": {
+    "A": "Corrosion increases resistance; overload from lowered resistance is not the mechanism.",
+    "B": "Intermittence in operation is the classic symptom; parking does not define when corroded joints misbehave.",
+    "D": "Deposits disrupt and separate contact surfaces; they do not improve the electrical joint."
+   }
+  },
+  "id": "EWIS1-M02-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Corrosion lowers resistance until the circuit overloads itself"
+   },
+   {
+    "id": "B",
+    "text": "Corroded joints fail only when the aircraft is parked overnight"
+   },
+   {
+    "id": "C",
+    "text": "Corrosion raises joint resistance, which varies with conditions"
+   },
+   {
+    "id": "D",
+    "text": "Corrosion improves contact pressure as the deposits expand in it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: corrosion, heat damage and arcing",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "A circuit fails intermittently with temperature and vibration. A corroded termination is a prime suspect because…",
+  "tags": [
+   "corrosion",
+   "intermittent faults",
+   "terminations"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Corrosion on Wires and Terminations",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.3",
+    "title": "Corrosion on Wires and Terminations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Corrosion needs an electrolyte: it begins where water collects and lingers — low points, unsealed connector backs, bilges and zones below galleys and lavatories.",
+   "whyOthersAreWrong": {
+    "A": "Dry high points lack the moisture corrosion requires; exposure is lowest there.",
+    "B": "A properly sealed connector excludes moisture; it is the failed or absent seal that admits it.",
+    "C": "Internal wet zones are major corrosion sites; corrosion is not limited to exterior wiring."
+   }
+  },
+  "id": "EWIS1-M02-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "At the highest, driest points of the longest wire runs fitted"
+   },
+   {
+    "id": "B",
+    "text": "Inside sealed connectors that have never been opened in service"
+   },
+   {
+    "id": "C",
+    "text": "Only on wiring installed on the outside skin of the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Where moisture sits: low points, unsealed backs and below wet areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: corrosion, heat damage and arcing",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Where does wiring corrosion most often start?",
+  "tags": [
+   "corrosion",
+   "moisture",
+   "zones"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Corrosion on Wires and Terminations",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.3",
+    "title": "Corrosion on Wires and Terminations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Corrosion that has consumed strand material has removed cross-section and strength; cleaning cannot restore metal, so the approved data requires renewal of the affected part.",
+   "whyOthersAreWrong": {
+    "B": "A bright surface over thinned strands hides the loss; appearance is not restored strength.",
+    "C": "Grease may slow further attack but does not replace lost conductor or make the joint serviceable.",
+    "D": "Tightening a twist does not recreate cross-section and further works already weakened strands."
+   }
+  },
+  "id": "EWIS1-M02-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace the affected section or termination as the data directs"
+   },
+   {
+    "id": "B",
+    "text": "Clean it bright and return it, since the surface now looks new"
+   },
+   {
+    "id": "C",
+    "text": "Coat it with grease and record the circuit as fully serviceable"
+   },
+   {
+    "id": "D",
+    "text": "Twist the remaining strands tighter to restore the lost strength"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: corrosion, heat damage and arcing",
+    "note": "",
+    "topic": "2.3"
+   },
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 11, Aircraft Electrical Systems, subject: chafing, protection and inspection",
+    "note": "",
+    "topic": "2.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Corrosion has eaten into the strands of a wire at its terminal. The correct disposition is…",
+  "tags": [
+   "corrosion",
+   "repair",
+   "strands"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Corrosion on Wires and Terminations",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.3",
+    "title": "Corrosion on Wires and Terminations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "The arc's own resistance can hold current under the protection rating while concentrating extreme energy at one point, so protection is primarily physical: condition and separation.",
+   "whyOthersAreWrong": {
+    "A": "Nothing disconnects the breaker; the problem is that the fault may never reach its trip threshold.",
+    "C": "If arcing always drew huge current, breakers would clear it; the danger is precisely that it may not.",
+    "D": "Breakers are automatic overcurrent devices; they do not wait for crew reports."
+   }
+  },
+  "id": "EWIS1-M02-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Breakers are disconnected automatically whenever arcing begins"
+   },
+   {
+    "id": "B",
+    "text": "The arc can limit current below the breaker's trip rating"
+   },
+   {
+    "id": "C",
+    "text": "Arcing faults always draw far more current than any rating set"
+   },
+   {
+    "id": "D",
+    "text": "Circuit breakers respond only to faults reported by the crew"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1713 and §25.1729, EWIS fire protection and instructions for continued airworthiness",
+    "note": "",
+    "topic": "2.4"
+   },
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: corrosion, heat damage and arcing",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does an arcing fault not reliably trip the circuit breaker?",
+  "tags": [
+   "arcing",
+   "circuit protection",
+   "fire"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Heat Damage and Arcing",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.4",
+    "title": "Heat Damage and Arcing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Heat and arcing convert insulation into conductive carbon; the arc follows that path, generating more carbon and heat as it propagates along the bundle.",
+   "whyOthersAreWrong": {
+    "A": "Arcing produces extreme heat, not cooling; the damage mechanism is thermal and chemical.",
+    "B": "Vaporised metal and carbon sustain conduction; they do not insulate the fault away.",
+    "C": "Arcs damage neighbouring wires in the bundle; clamps are not barriers that end tracking."
+   }
+  },
+  "id": "EWIS1-M02-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The arc cools the insulation, which then cracks in straight lines"
+   },
+   {
+    "id": "B",
+    "text": "Copper vapour insulates the gap and forces the arc to move on"
+   },
+   {
+    "id": "C",
+    "text": "Tracking stops at the first clamp, so spread is never a concern"
+   },
+   {
+    "id": "D",
+    "text": "Carbonised insulation conducts, letting the arc restrike and spread"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1713 and §25.1729, EWIS fire protection and instructions for continued airworthiness",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What makes arc tracking self-sustaining once insulation is damaged?",
+  "tags": [
+   "arc tracking",
+   "carbonisation",
+   "fire"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Heat Damage and Arcing",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.4",
+    "title": "Heat Damage and Arcing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Heat ages insulation visibly: colour change, hardening, blistering and odour mark a bundle whose protective properties are already degraded.",
+   "whyOthersAreWrong": {
+    "A": "Heat damage hardens and embrittles most insulations; softening and flexibility are not its signature.",
+    "C": "Markings fade and degrade with heat; clarity does not improve.",
+    "D": "Heat-damaged areas come from a heat source or fault; a cooler bundle is not a heat symptom."
+   }
+  },
+  "id": "EWIS1-M02-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Insulation that has become noticeably softer and more flexible"
+   },
+   {
+    "id": "B",
+    "text": "Discoloration, stiffness, blistering and a burnt smell in the zone"
+   },
+   {
+    "id": "C",
+    "text": "Markings that become clearer and darker with gentle heating"
+   },
+   {
+    "id": "D",
+    "text": "A bundle that feels cooler than the structure surrounding it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical systems chapters, subject: corrosion, heat damage and arcing",
+    "note": "",
+    "topic": "2.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Signs of heat damage in a bundle include…",
+  "tags": [
+   "heat damage",
+   "signs",
+   "inspection"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Heat Damage and Arcing",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.4",
+    "title": "Heat Damage and Arcing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Pinching a loom under a panel is damage created by the maintenance act itself — the category that discipline and care can prevent entirely.",
+   "whyOthersAreWrong": {
+    "A": "Long-term embrittlement is aging, a background process, not an act of maintenance.",
+    "B": "Vibration wear over time is an operational mechanism, though inspection should catch it.",
+    "D": "Slow bilge corrosion is environmental; maintenance-induced damage is caused by the work itself."
+   }
+  },
+  "id": "EWIS1-M02-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Insulation embrittled by twenty years of heat cycles in service"
+   },
+   {
+    "id": "B",
+    "text": "A clamp worn through by normal vibration over a long period"
+   },
+   {
+    "id": "C",
+    "text": "A panel refitted over a pinched loom after unrelated work"
+   },
+   {
+    "id": "D",
+    "text": "Corrosion formed slowly in an unsealed connector in a bilge"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which of these is maintenance-induced wiring damage?",
+  "tags": [
+   "maintenance-induced damage",
+   "pinching"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Maintenance-Induced Damage and Aging",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.5",
+    "title": "Maintenance-Induced Damage and Aging"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Embrittled insulation and perished supports mean routine handling — bending, moving, disconnecting — can crack or break what would survive on a younger aircraft.",
+   "whyOthersAreWrong": {
+    "B": "Maintenance does not halt aging; careless maintenance accelerates its visible effects.",
+    "C": "Aging reduces flexibility, and the resulting fragility is exactly why gentle handling is required.",
+    "D": "They routinely combine: old aircraft are both aged and frequently maintained."
+   }
+  },
+  "id": "EWIS1-M02-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aged bundles tolerate disturbance poorly, so work damages them easily"
+   },
+   {
+    "id": "B",
+    "text": "Aging stops completely once any maintenance is performed nearby"
+   },
+   {
+    "id": "C",
+    "text": "Old wiring is more flexible, so mechanics handle it more roughly"
+   },
+   {
+    "id": "D",
+    "text": "The two mechanisms never occur on the same aircraft in practice"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS failure modes",
+    "doc": "EASA AMC 20-21",
+    "locator": "EWIS maintenance enhancement programme, subject: contamination and degradation",
+    "note": "",
+    "topic": "2.5"
+   },
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1713 and §25.1729, EWIS fire protection and instructions for continued airworthiness",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do aging and maintenance-induced damage reinforce each other?",
+  "tags": [
+   "aging",
+   "maintenance-induced damage",
+   "handling"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Maintenance-Induced Damage and Aging",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.5",
+    "title": "Maintenance-Induced Damage and Aging"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EWIS1",
+  "explanation": {
+   "correct": "Aging cautions come from teardown evidence: a brittle bundle that sags or swings when its connector is released can shed insulation at the bend points.",
+   "whyOthersAreWrong": {
+    "B": "Weight is not the issue; fragility of embrittled insulation is.",
+    "C": "Cautions in approved data are instructions, not formalities; skipping them is a deviation.",
+    "D": "The risk exists whenever the bundle is disturbed on the ground, not only during towing."
+   }
+  },
+  "id": "EWIS1-M02-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unsupported aged wiring can crack under its own weight and movement"
+   },
+   {
+    "id": "B",
+    "text": "Old bundles are heavier than new ones and need two mechanics"
+   },
+   {
+    "id": "C",
+    "text": "The caution is a formality that experienced staff may skip safely"
+   },
+   {
+    "id": "D",
+    "text": "Support is needed only while the aircraft is being towed around"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "EWIS",
+    "doc": "14 CFR Part 25 Subpart H",
+    "locator": "§25.1713 and §25.1729, EWIS fire protection and instructions for continued airworthiness",
+    "note": "",
+    "topic": "2.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "An ICA caution says to support an old bundle before disconnecting it. The caution exists because…",
+  "tags": [
+   "ICA",
+   "cautions",
+   "aging"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "EWIS One - How Wiring Fails",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Maintenance-Induced Damage and Aging",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "EWIS One - How Wiring Fails"
+   },
+   {
+    "code": "2.5",
+    "title": "Maintenance-Induced Damage and Aging"
+   }
+  ],
+  "version": 1
+ }
+]
