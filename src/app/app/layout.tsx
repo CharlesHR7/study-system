@@ -12,8 +12,7 @@ import {
   Award,
   LogOut,
   Check,
-  PanelLeftClose,
-  PanelLeftOpen,
+  PanelLeft,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -256,12 +255,31 @@ function AvatarMenu() {
 // Botão de recolher/expandir a barra lateral (pedido do dono,
 // 16/dez/2026: "que ela tenha uma função de abrir e fechar para o
 // lado, igual aqui na aba que converso contigo — livra a área de
-// visão do usuário, evita distrações na hora do estudo"). Vive no
-// cabeçalho, à esquerda da marca: está SEMPRE visível em desktop,
-// quer a barra esteja aberta quer fechada — nunca fica escondido
-// atrás do estado que controla. Só desktop (lg:): no móvel a barra
-// já vive atrás do botão Menu do próprio painel. O estado e a
-// persistência vivem no AppLayout (abaixo); aqui só apresentação.
+// visão do usuário, evita distrações na hora do estudo"). O estado e
+// a persistência vivem no AppLayout (abaixo); aqui só apresentação.
+//
+// Ajustes do mesmo dia (feedback do dono, 17:47):
+//  1. "esse icone de esconder a side bar nao ficou tao intuitivo" —
+//     o glifo sozinho (PanelLeftClose/Open a trocar conforme o
+//     estado) lia-se como um símbolo críptico, não como um botão.
+//     Agora o controlo tem tratamento de botão — borda visível,
+//     fundo subtil, área de toque confortável e estado hover — um
+//     ÚNICO ícone de painel (PanelLeft, que se lê como "barra
+//     lateral" nos dois estados) e o rótulo visível "Menu" ao lado:
+//     ninguém tem de adivinhar. O estado continua a ler-se no
+//     movimento da própria barra e no aria-expanded; os rótulos
+//     acessíveis Hide/Show (sbCollapse/sbExpand) mantêm-se.
+//  2. "devíamos mover ele pra perto da barra lateral" — o botão
+//     SAIU do cabeçalho e vive agora no TOPO DA ZONA DA BARRA,
+//     colado por cima do cartão da AppSidebar (ver a montagem no
+//     AppLayout): o olho liga o botão à barra que ele controla.
+//     A zona é sticky em desktop, por isso o botão acompanha a
+//     barra na rolagem e fica SEMPRE visível, aberta ou fechada —
+//     fechada, a zona encolhe para a largura do botão, que fica no
+//     mesmo sítio à esquerda, pronto a trazê-la de volta. Só desktop
+//     (lg:): no móvel a barra já vive atrás do botão Menu do
+//     próprio painel. Como a zona é clara (fundo da página), o
+//     tratamento do botão usa a cromagem do cartão da barra.
 const SIDEBAR_STORAGE_KEY = 'h101.sidebar.collapsed';
 
 function SidebarToggle({
@@ -281,13 +299,10 @@ function SidebarToggle({
       aria-expanded={!collapsed}
       aria-label={label}
       title={label}
-      className="hidden h-10 w-10 shrink-0 p-0 text-white/80 hover:bg-white/10 hover:text-white lg:inline-flex"
+      className="h-10 shrink-0 gap-2 rounded-xl border border-[#d7dee8] bg-white px-3 text-sm font-semibold text-[#0d213f] shadow-sm hover:bg-[#eef1f5] hover:text-[#0d213f]"
     >
-      {collapsed ? (
-        <PanelLeftOpen className="h-5 w-5" />
-      ) : (
-        <PanelLeftClose className="h-5 w-5" />
-      )}
+      <PanelLeft className="h-5 w-5" />
+      <span>{t('sbMenu')}</span>
     </Button>
   );
 }
@@ -427,14 +442,11 @@ export default function AppLayout({
       {/* Top App Header */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
         <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-          {/* Left: botão da barra lateral + Brand — a moldura é a da
-              ÁREA atual (ver area/brand acima). O botão só aparece
-              onde a barra existe (fora de /app/admin, que tem casca
-              própria) e só em desktop. */}
+          {/* Left: Brand — a moldura é a da ÁREA atual (ver
+              area/brand acima). O botão da barra lateral já NÃO vive
+              aqui: mudou-se para o topo da zona da barra (feedback do
+              dono, 16/dez/2026 17:47 — ver SidebarToggle acima). */}
           <div className="flex items-center gap-1.5 min-w-0">
-            {!isAdminArea && (
-              <SidebarToggle collapsed={sidebarCollapsed} onToggle={toggleSidebar} />
-            )}
             <Link href={brand.href} className="flex items-center gap-2 min-w-0">
             <div className="h-9 w-9 shrink-0 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
               {/* ✅ Your logo in public/home/logo.svg */}
@@ -483,7 +495,24 @@ export default function AppLayout({
         <div
           className={`lg:flex lg:items-start ${sidebarCollapsed ? 'lg:gap-0' : 'lg:gap-6'}`}
         >
-          <AppSidebar collapsed={sidebarCollapsed} />
+          {/* Zona da barra lateral (desktop): o botão de recolher
+              fica COLADO ao topo da barra que controla (feedback do
+              dono, 16/dez/2026 17:47), dentro de um invólucro sticky
+              que acompanha a barra na rolagem — o botão está sempre
+              visível, nos dois estados, e nunca dentro do elemento
+              que recolhe. Fechada a barra, o invólucro encolhe para a
+              largura do botão, que fica no mesmo sítio à esquerda.
+              Em /app/admin não há botão (casca própria; a AppSidebar
+              também se omite sozinha). No móvel o invólucro é um
+              bloco normal e só o painel da AppSidebar aparece. */}
+          <div className="lg:sticky lg:top-24 lg:shrink-0">
+            {!isAdminArea && (
+              <div className="mb-3 hidden lg:block">
+                <SidebarToggle collapsed={sidebarCollapsed} onToggle={toggleSidebar} />
+              </div>
+            )}
+            <AppSidebar collapsed={sidebarCollapsed} />
+          </div>
           <main className="min-w-0 flex-1">{children}</main>
         </div>
       </div>

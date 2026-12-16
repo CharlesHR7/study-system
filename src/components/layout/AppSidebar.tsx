@@ -317,8 +317,10 @@ export default function AppSidebar({ collapsed = false }: { collapsed?: boolean 
       {/* Desktop: cartão sticky à esquerda do conteúdo. Recolhível
           (pedido do dono, 16/dez/2026 — "uma função de abrir e fechar
           para o lado, igual à aba da conversa", para libertar a área
-          de estudo): o estado vive no layout (o botão vive no
-          cabeçalho, sempre visível) e chega por prop. Fechada, a
+          de estudo): o estado vive no layout (o botão vive no topo
+          da zona da barra, colado por cima deste cartão — mudança de
+          sítio a pedido do dono, 17:47 do mesmo dia) e chega por
+          prop. Fechada, a
           casca anima a largura para 0 e o cartão desliza para fora;
           o conteúdo interior mantém os 264px (não espreme durante a
           animação) e fica inert — fora da ordem de tabulação e da
