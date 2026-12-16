@@ -17,6 +17,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import LogoutButton from '@/components/auth/LogoutButton';
+import AppSidebar from '@/components/layout/AppSidebar';
 import { LanguageSwitcher, useLang } from '@/lib/i18n';
 
 // Envelope da caixa de correspondência (Charles, 2/dez/2026): a
@@ -290,8 +291,18 @@ export default function AppLayout({
 
       <Separator />
 
-      {/* Main App Content */}
-      <main className="mx-auto max-w-7xl px-4 py-6">{children}</main>
+      {/* Main App Content — Fase 2 da reorganização (16/dez/2026): o
+          contentor mantém max-w-7xl (AD-02 intacta); dentro dele, a
+          barra lateral das prateleiras + My Hangar (AppSidebar —
+          navegação ADITIVA: cabeçalho, guarda de sessão e Lobby
+          intactos; a sidebar omite-se sozinha em /app/admin) e o
+          conteúdo na coluna flexível. */}
+      <div className="mx-auto max-w-7xl px-4 py-6">
+        <div className="lg:flex lg:items-start lg:gap-6">
+          <AppSidebar />
+          <main className="min-w-0 flex-1">{children}</main>
+        </div>
+      </div>
     </div>
   );
 }
