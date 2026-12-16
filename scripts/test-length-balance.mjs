@@ -15,6 +15,10 @@
    e os bancos de licenças já reequilibrados no programa autorizado
    a 7/dez/2026 (lista BANKS abaixo — um banco entra quando o lote
    dele fecha, a começar pelo ANAC-CEL).
+   Desde 16/dez/2026 (achado HIGH 03-QUA-04, autorização do proprietário
+   no mesmo dia): também os 8 cursos FAM de aeronaves (lista FAM_AIRCRAFT
+   abaixo) — os 6 legados foram reequilibrados no lote dessa data e o
+   ATR 72 / B737 já cumpriam a régua desde a produção (12–13/dez/2026).
    Run from the repo root:  node scripts/test-length-balance.mjs
 */
 import fs from 'node:fs';
@@ -59,6 +63,23 @@ for (const slug of COURSES) {
     if (fs.existsSync(qf)) items.push(...JSON.parse(fs.readFileSync(qf, 'utf8')));
   }
   measure(slug, items);
+}
+
+// Cursos FAM de aeronaves — achado HIGH 03-QUA-04 (16/dez/2026): nos 6
+// cursos legados a chave era a opção unicamente mais longa em 69,9–86,7%
+// dos itens (603/1.166 com chave >1,25× o distractor mais longo).
+// Lote de reequilíbrio autorizado pelo proprietário a 16/dez/2026
+// (só alongamento de distratores, mesma proposição errada; chaves,
+// explicações e referências intocadas). ATR 72 e B737 já cumpriam.
+const FAM_AIRCRAFT = ['a220', 'a320', 'a330', 'a350', 'atr72', 'b737', 'b767', 'b727'];
+for (const slug of FAM_AIRCRAFT) {
+  const root = path.join('data', 'fam', slug);
+  const items = [];
+  for (const entry of fs.readdirSync(root).sort()) {
+    const qf = path.join(root, entry, 'questions.json');
+    if (fs.existsSync(qf)) items.push(...JSON.parse(fs.readFileSync(qf, 'utf8')));
+  }
+  measure(`fam-${slug}`, items);
 }
 
 // Bancos de licenças — programa de reequilíbrio autorizado pelo
