@@ -135,6 +135,10 @@ export const ROUTES = {
   becomeAme: '/become-ame',
   becomeAp: '/become-ap',
   becomeMma: '/become-mma',
+  // Guia da rota brasileira MMA → AME (16/dez/2026): a ponte que o
+  // Post 19 do Instagram anuncia — caminho completo + como montar o
+  // logbook de tarefas com o trabalho já feito no Brasil.
+  becomeAmeBrazil: '/become-ame-brazil',
   // Quiz público de amostra AME (sem registo) — item 1 do plano de
   // ataque aprovado pelo dono em 16/dez/2026 ("Arranca nessa ordem").
   sampleQuiz: '/sample-quiz',

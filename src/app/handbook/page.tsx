@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, BookOpen, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -133,6 +133,29 @@ export default function HandbookPage() {
               <GuideCard key={g.id} guide={g} />
             ))}
           </div>
+
+          {/* Ponte para a rota brasileira MMA → AME (16/dez/2026):
+              quem chega do carrossel do Instagram (Post 19) aterra
+              aqui; o guia completo do processo — com a secção do
+              logbook de tarefas — vive em /become-ame-brazil. */}
+          <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+            <CardContent className="flex flex-col gap-3 px-5 py-5 md:flex-row md:items-center md:justify-between">
+              <div className="space-y-1">
+                <h2 className="text-lg font-bold tracking-tight text-[#0d213f]">
+                  <T k="hbBrazilT" />
+                </h2>
+                <p className="max-w-2xl text-sm leading-relaxed text-[#334155]">
+                  <T k="hbBrazilP" />
+                </p>
+              </div>
+              <Button asChild className="btn-amber shrink-0">
+                <Link href={ROUTES.becomeAmeBrazil} className="flex items-center gap-2">
+                  <T k="hbBrazilLink" />
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </Button>
+            </CardContent>
+          </Card>
         </div>
       </div>
       <SiteFooter />

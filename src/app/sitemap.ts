@@ -10,6 +10,7 @@ const PUBLIC_PATHS = [
   '/about',
   '/help',
   '/become-ame',
+  '/become-ame-brazil',
   '/sample-quiz',
   '/handbook',
   '/become-ap',
