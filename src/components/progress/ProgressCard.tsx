@@ -47,9 +47,15 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // significa o mesmo em qualquer licença); o eixo horizontal é o
 // TEMPO, partilhado por todas as linhas da licença (se todas as
 // provas caírem no mesmo instante, cai para espaçamento uniforme).
-// Uma matéria só entra no gráfico com ≥2 provas — um ponto solto
-// não é uma linha, e a média por prova dessa matéria já aparece
-// nas estatísticas dela.
+// Visibilidade (dono, 16/dez/2026 — "deixa visível mesmo com
+// apenas uma e mostra onde o cara tá"; "antes também como
+// zerado"): o cartão NUNCA se esconde. Uma matéria entra com ≥1
+// prova qualificante — com 1 prova desenha o ponto solto contra a
+// linha de corte (a legenda mostra a nota mais recente); com ≥2
+// desenha a linha. Sem nenhuma prova qualificante, o cartão
+// aparece zerado (pgTrendEmpty): o aluno vê que a funcionalidade
+// existe e que a linha dele começa na primeira prova. Sem dados
+// fabricados em estado nenhum.
 // ---------------------------------------------------------------------------
 
 type TrendSubject = {
@@ -84,6 +90,21 @@ function ExamTrendCard({
     null,
   );
   const active = licences.find((l) => l.world === selected) ?? fallback;
+  if (licences.length === 0) {
+    // Estado zerado: nenhuma licença tem prova qualificante. O
+    // cartão aparece na mesma — título + o aviso honesto de que a
+    // linha começa na primeira prova (sem eixos nem pontos
+    // inventados: não há licença de contexto para ancorar a
+    // linha de corte).
+    return (
+      <div className="space-y-2 rounded-[20px] border border-[#e6ebf1] p-3">
+        <div className="text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+          {t('pgTrendTitle')}
+        </div>
+        <p className="text-sm text-[#64748b]">{t('pgTrendEmpty')}</p>
+      </div>
+    );
+  }
   if (!active) return null;
 
   const W = 520;
@@ -172,14 +193,16 @@ function ExamTrendCard({
             .join(' ');
           return (
             <g key={s.name}>
-              <polyline
-                points={line}
-                fill="none"
-                stroke={s.color}
-                strokeWidth="1.8"
-                strokeLinejoin="round"
-                strokeLinecap="round"
-              />
+              {coords.length >= 2 && (
+                <polyline
+                  points={line}
+                  fill="none"
+                  stroke={s.color}
+                  strokeWidth="1.8"
+                  strokeLinejoin="round"
+                  strokeLinecap="round"
+                />
+              )}
               {coords.map((c, i) => (
                 <circle
                   key={`${c.date}-${i}`}
@@ -210,11 +233,18 @@ function ExamTrendCard({
                 aria-hidden
               />
               {s.name}
+              {/* A nota mais recente na legenda: é o que torna o
+                  ponto solto (1 prova) legível sem passar o cursor. */}
+              <span className="font-medium text-[#0d213f]">
+                {s.points[s.points.length - 1].pct}%
+              </span>
             </li>
           ))}
         </ul>
         <span className="text-[11px] text-[#94a3b8]">
-          {fmtDate(new Date(tMin).toISOString())} — {fmtDate(new Date(tMax).toISOString())}
+          {tMin === tMax
+            ? fmtDate(new Date(tMin).toISOString())
+            : `${fmtDate(new Date(tMin).toISOString())} — ${fmtDate(new Date(tMax).toISOString())}`}
         </span>
       </div>
     </div>
@@ -304,8 +334,10 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
   const hasServer = available === true && (summary?.agencies.length ?? 0) > 0;
 
   // Licenças com gráfico de evolução: pelo menos UMA matéria com
-  // ≥2 provas qualificantes (a linha dessa matéria) e nota de corte
-  // conhecida. O FAM fica de fora sozinho (examSeries null).
+  // ≥1 prova qualificante (1 prova = o ponto solto dessa matéria;
+  // ≥2 = a linha) e nota de corte conhecida. O FAM fica de fora
+  // sozinho (examSeries null). Sem nenhuma licença qualificante,
+  // a lista vai vazia e o ExamTrendCard renderiza o estado zerado.
   const trendLicences: TrendLicence[] = [];
   for (const a of summary?.agencies ?? []) {
     for (const w of a.worlds) {
@@ -314,7 +346,7 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
       let lastActivity = 0;
       for (const mod of w.modules) {
         if (passMark === null && mod.passMark !== null) passMark = mod.passMark;
-        if (mod.examSeries && mod.examSeries.length >= 2) {
+        if (mod.examSeries && mod.examSeries.length >= 1) {
           subjects.push({
             name: moduleName(w.world, mod.moduleId),
             color: TREND_COLORS[subjects.length % TREND_COLORS.length],
@@ -348,9 +380,7 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
           <p className="text-sm text-[#64748b]">{t('acnLoading')}</p>
         ) : hasServer ? (
           <>
-            {trendLicences.length > 0 && (
-              <ExamTrendCard licences={trendLicences} t={t} fmtDate={fmtDate} />
-            )}
+            <ExamTrendCard licences={trendLicences} t={t} fmtDate={fmtDate} />
             {(summary?.agencies ?? []).map((agencySummary) => {
               const agency = PROGRESS_AGENCIES.find((a) => a.key === agencySummary.agency);
               return (
@@ -541,7 +571,16 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
             <p className="text-xs text-[#64748b]">{t('pgSyncedNote')}</p>
           </>
         ) : localRows.length === 0 ? (
-          <p className="text-sm text-[#64748b]">{t('pgEmpty')}</p>
+          <>
+            {/* Conta nova / sem progresso no servidor: o cartão de
+                evolução aparece ZERADO também aqui (nunca escondido)
+                — só quando a API respondeu (available true); com a
+                API em falha mantém-se o comportamento legado. */}
+            {available === true && (
+              <ExamTrendCard licences={trendLicences} t={t} fmtDate={fmtDate} />
+            )}
+            <p className="text-sm text-[#64748b]">{t('pgEmpty')}</p>
+          </>
         ) : null}
 
         {/* Histórico que só existe NESTE aparelho (anterior ao sync ou
