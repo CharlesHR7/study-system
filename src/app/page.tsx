@@ -344,6 +344,14 @@ export default function HomePage() {
                 >
                   <Link href={ROUTES.sampleQuiz}>{t('sqHeroCta')}</Link>
                 </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="rounded-full border-2 border-white/40 bg-white/5 font-semibold text-white shadow-none hover:border-white/70 hover:bg-white/10 hover:text-white"
+                >
+                  <Link href={ROUTES.handbook}>{t('pbBandTitle')}</Link>
+                </Button>
               </div>
 
               {/* Linha-âncora de preço — computada do registro
