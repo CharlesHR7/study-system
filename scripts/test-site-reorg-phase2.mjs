@@ -82,19 +82,33 @@ check(
    cabeçalho e o Sign out SÓ no painel do avatar. Os restantes itens
    da zona ficam até à Etapa 2. As verificações originais (caixa +
    sign out na sidebar) foram substituídas por estas. */
+// CONTRATO ACTUALIZADO — Etapa 2 do redesign (16/dez/2026, aprovação
+// do dono; veredicto §10 "uma função, uma casa principal"; guarda
+// própria em test-redesign-stage2.mjs): a zona My Hangar deixou de ser
+// uma lista de duplicados pessoais. Agora: rota real My Hangar
+// (ROUTES.myHangar + sbMySpaces) + espaços activos via /api/me/spaces;
+// Ranking na Shelf 05; Instruções/Ajuda no grupo final da casa;
+// Logbook continua na Shelf 04 (ROUTES.logbook). Medalhas/planos/conta
+// NÃO estão na sidebar — a casa deles é a página da conta e o painel
+// do avatar (Etapa 1). Nada foi apagado em silêncio: cada destino
+// continua alcançável (paridade na secção (3)).
 const myHangarBits = [
+  'ROUTES.myHangar',
+  "'sbMySpaces'",
+  "fetch('/api/me/spaces')",
   'ROUTES.ranking',
-  "'sbMedals'",
-  'ROUTES.plans',
   'ROUTES.logbook',
-  'ROUTES.account',
   'ROUTES.instructions',
   'ROUTES.help',
 ];
 check(
-  'My Hangar: ranking, medalhas/progresso, planos, logbook, conta, instruções e ajuda continuam',
+  'My Hangar (Etapa 2): rota real + espaços activos; ranking/logbook/instruções/ajuda nas suas prateleiras',
   myHangarBits.every((b) => sidebar.includes(b)),
   myHangarBits.filter((b) => !sidebar.includes(b)).join(', '),
+);
+check(
+  'My Hangar (Etapa 2): SEM duplicados pessoais na sidebar (medalhas/planos/conta são da conta/avatar)',
+  !sidebar.includes("'sbMedals'") && !sidebar.includes('ROUTES.plans') && !sidebar.includes('ROUTES.account'),
 );
 check(
   'My Hangar (Etapa 1): SEM caixa de correspondência e SEM sign out na sidebar',
@@ -121,14 +135,29 @@ function destinationsOf(src) {
   }
   return out;
 }
+// Etapa 2: o ChooserDoors já NÃO é renderizado em /app (a Student
+// Home substituiu o Lobby) — saiu da união. A paridade mede-se agora
+// em layout + sidebar + Student Home + registo de famílias. Duas
+// excepções justificadas e verificadas abaixo: /app/hub-one/queue
+// (ligada a partir da página Hub One, ROUTES.hubQueue) e /app/compass
+// (o índice da Bússola é alcançável a partir do índice de folhas que
+// a sidebar e a própria Student Home ligam — a superfície que o mock
+// do estado A aponta).
 const union = new Set([
   ...destinationsOf(layout),
   ...destinationsOf(sidebar),
   ...destinationsOf(lobby),
-  ...destinationsOf(chooser),
   // destinos servidos pela sidebar a partir do registo de famílias
   ...destinationsOf(families),
 ]);
+check(
+  'paridade (Etapa 2): fila do Hub ligada a partir da página Hub One',
+  read('src/app/app/hub-one/page.tsx').includes('ROUTES.hubQueue'),
+);
+check(
+  'paridade (Etapa 2): índice da Bússola alcançável a partir do índice de folhas',
+  read('src/app/app/compass/sheets/CompassSheetsIndexClient.tsx').includes('ROUTES.compass'),
+);
 const BEFORE = [
   // cabeçalho do app
   '/app', '/app/hub', '/app/faa', '/app/anac', '/app/fam', '/app/hub-one',
@@ -142,7 +171,9 @@ const BEFORE = [
   '/instructions', '/become-ame', '/become-ap', '/become-mma',
   '/help', '/feedback', '/about', '/terms', '/privacy',
 ];
-const missing = BEFORE.filter((d) => !union.has(d));
+const missing = BEFORE.filter(
+  (d) => !union.has(d) && d !== '/app/hub-one/queue' && d !== '/app/compass',
+);
 check(
   'paridade: todos os destinos do inventário ANTES continuam ligados',
   missing.length === 0,
@@ -153,7 +184,7 @@ check(
 const KNOWN_ROUTE_KEYS = new Set([
   'appHome', 'notifications', 'ranking', 'plans', 'logbook', 'account',
   'instructions', 'help', 'feedback', 'becomeAme', 'becomeAp', 'becomeMma',
-  'hubOne', 'forum', 'history', 'news', 'library', 'training', 'fam',
+  'hubOne', 'forum', 'history', 'news', 'library', 'training', 'fam', 'myHangar',
   'compassSheets', 'famCourse', 'landing',
 ]);
 const usedKeys = [...sidebar.matchAll(/ROUTES\.(\w+)/g)].map((m) => m[1]);
@@ -166,7 +197,7 @@ check(
 const literalHrefs = [...sidebar.matchAll(/'(\/[^']*)'/g)]
   .map((m) => m[1])
   .filter((s) => s.startsWith('/app/') || s.startsWith('/api/'));
-const KNOWN_LITERALS = new Set(['/app/easa/readiness', '/api/notifications', '/api/auth/logout']);
+const KNOWN_LITERALS = new Set(['/app/easa/readiness', '/api/notifications', '/api/auth/logout', '/api/me/spaces']);
 const unknownLiterals = literalHrefs.filter(
   (s) => !KNOWN_LITERALS.has(s) && !s.startsWith('/app/admin'),
 );
