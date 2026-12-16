@@ -344,7 +344,7 @@
       "correct": "Draw an arc centred on the vertex cutting one arm. With the SAME radius, centred where the arc cuts the arm, mark a point on the arc. Joining the vertex to that point gives 60° (the construction forms an equilateral triangle).",
       "whyOthersAreWrong": {
         "B": "Stepping half the radius along the arc gives an angle of about 29°, not 60°.",
-        "C": "A chord of double the radius is the diameter — it cannot be stepped along the arc to mark a 60° point."
+        "C": "Stepping double the radius (2r) cannot mark the 60° point: a chord of 2r equals the diameter, so no such point exists on the arc at that step length."
       }
     },
     "difficulty": 1,
@@ -758,7 +758,7 @@
       "correct": "Each graph shows all the (x, y) pairs satisfying its equation. The pair satisfying BOTH equations is the point the two graphs have in common — their intersection.",
       "whyOthersAreWrong": {
         "B": "A y-axis crossing gives a solution of one equation with x = 0 only; it says nothing about the second equation.",
-        "C": "Equal gradients mean the lines are parallel; parallel lines do not intersect and the equations have no common solution."
+        "C": "Equal gradients mean the lines are parallel (or the same line); either way there is no single intersection point giving the solution — the solution is the point where the two graphs cross."
       }
     },
     "difficulty": 2,
