@@ -139,6 +139,10 @@ export const ROUTES = {
   // Post 19 do Instagram anuncia — caminho completo + como montar o
   // logbook de tarefas com o trabalho já feito no Brasil.
   becomeAmeBrazil: '/become-ame-brazil',
+  // Guia da rota EASA Part-66 (16/dez/2026): o quarto guia da
+  // família become-* — faltava na fileira de Recursos da Student
+  // Home, ao lado de AME, A&P e MMA.
+  becomeEasa: '/become-easa',
   // Quiz público de amostra AME (sem registo) — item 1 do plano de
   // ataque aprovado pelo dono em 16/dez/2026 ("Arranca nessa ordem").
   sampleQuiz: '/sample-quiz',

@@ -355,6 +355,11 @@ export default async function AppHomePage() {
                 <T k="pgHowToBecomeMma" />
               </Link>
             </Button>
+            <Button asChild variant="outline" className="btn-outline-light h-10">
+              <Link href={ROUTES.becomeEasa}>
+                <T k="pgHowToBecomeEasa" />
+              </Link>
+            </Button>
           </div>
           <div className="mt-2 flex flex-wrap gap-2">
             <Button asChild size="sm" className="btn-amber h-10">
