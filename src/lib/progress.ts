@@ -257,6 +257,26 @@ export type ProgressModuleSummary = {
   /** Tendência simples: primeira × última nota de TESTE da matéria. */
   firstTestPct: number | null;
   latestTestPct: number | null;
+  /**
+   * Média por prova (dono, 16/dez/2026 — ideia vinda de dois alunos:
+   * a app concorrente mostra a percentagem média das provas feitas).
+   * Só contam as provas QUALIFICANTES: sessões de teste com o total
+   * da prova de deck inteiro (min(testQuestions, total do deck) — a
+   * MESMA régua de completude do Personal Best/mérito, em
+   * lib/meritEligibility.ts). Campos null = mundo sem régua de
+   * completude (FAM: módulos dinâmicos, sem total de deck) ou deck
+   * ilegível; examCount 0 = régua conhecida mas nenhuma prova
+   * qualificante ainda.
+   */
+  examCount: number | null;
+  /** Personal Best: a maior nota entre as provas qualificantes. */
+  bestExamPct: number | null;
+  /** Média aritmética (arredondada) das notas das provas qualificantes. */
+  avgExamPct: number | null;
+  /** Média das 10 provas qualificantes mais recentes. */
+  recentAvgExamPct: number | null;
+  /** Nota de corte do exame neste mundo (contexto da média). */
+  passMark: number | null;
 };
 
 export type ProgressWorldSummary = {

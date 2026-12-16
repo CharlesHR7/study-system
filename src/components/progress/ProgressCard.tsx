@@ -227,6 +227,55 @@ export default function ProgressCard({ localRows, licenceTitle }: Props) {
                                   )}
                                 </p>
                               )}
+
+                              {/* Média por prova (16/dez/2026): Best ·
+                                  Average · Last 10 · Pass mark sobre as
+                                  provas qualificantes (deck inteiro — a
+                                  régua do Personal Best, no servidor). */}
+                              {mod.avgExamPct !== null && mod.bestExamPct !== null && (
+                                <div className="space-y-0.5">
+                                  <p className="text-xs text-[#64748b]">
+                                    {t('acnBest')}:{' '}
+                                    <span className="font-medium text-[#0d213f]">
+                                      {mod.bestExamPct}%
+                                    </span>
+                                    {' · '}
+                                    {t('pgAverage')}:{' '}
+                                    <span className="font-medium text-[#0d213f]">
+                                      {mod.avgExamPct}%
+                                    </span>
+                                    {mod.examCount !== null &&
+                                      mod.examCount > 10 &&
+                                      mod.recentAvgExamPct !== null && (
+                                        <>
+                                          {' · '}
+                                          {t('pgLastTen')}:{' '}
+                                          <span className="font-medium text-[#0d213f]">
+                                            {mod.recentAvgExamPct}%
+                                          </span>
+                                        </>
+                                      )}
+                                    {mod.passMark !== null && (
+                                      <>
+                                        {' · '}
+                                        {t('pgPassMark')}:{' '}
+                                        <span className="font-medium text-[#0d213f]">
+                                          {mod.passMark}%
+                                        </span>
+                                      </>
+                                    )}
+                                  </p>
+                                  <p className="text-[11px] text-[#94a3b8]">
+                                    {t('pgAvgNote')}
+                                    {mod.examCount !== null && (
+                                      <>
+                                        {' · '}
+                                        {mod.examCount} {t('pgFullExams')}
+                                      </>
+                                    )}
+                                  </p>
+                                </div>
+                              )}
                             </li>
                           );
                         })}
