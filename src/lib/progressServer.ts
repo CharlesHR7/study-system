@@ -19,6 +19,7 @@ import {
 import { getDeckBuilder } from '@/lib/study/decks.server';
 import {
   expectedFullDeckTestTotal,
+  parseAnswerSheet,
   scoreAnswerSheet,
   type AnswerSheetEntry,
   type AnswerSheetScore,
@@ -237,18 +238,78 @@ export async function recordSession(
     return 'unavailable';
   }
   const pct = Math.round((correct / total) * 100);
+  // Persistência da folha (16/dez/2026): a folha que chegou (já no
+  // espaço do banco, pós-correcção do mesmo dia) fica guardada na
+  // sessão — nenhuma nota futura fica irreconstruível, e auditorias
+  // / reavaliações passam a poder recomputar a partir da BD. A
+  // coluna "answers" nasce de study-session-answers-prod.sql (o
+  // dono corre no Neon): ATÉ LÁ, o INSERT com a coluna falha e
+  // caímos para o INSERT sem ela — a sessão grava-se na mesma, só
+  // sem folha, e o mesmo código passa a persisti-la no dia em que
+  // a coluna existir, sem novo deploy.
+  const answersJson =
+    s.answers && s.answers.length > 0 ? JSON.stringify(s.answers) : null;
+  const insertSession = (withAnswers: boolean) =>
+    withAnswers
+      ? prisma.$queryRaw<{ id: string }[]>`
+          INSERT INTO "StudySession" ("id", "userId", "agency", "world", "moduleId", "mode", "total", "correct", "pct", "sessionKey", "createdAt", "answers")
+          VALUES (${'st_' + randomUUID()}, ${userId}, ${s.agency}, ${s.world},
+                  ${s.moduleId.slice(0, 80)}, ${s.mode}, ${total}, ${correct}, ${pct},
+                  ${s.sessionKey.slice(0, 80)}, ${new Date()}, ${answersJson}::jsonb)
+          ON CONFLICT ("userId", "sessionKey") DO NOTHING
+          RETURNING "id"
+        `
+      : prisma.$queryRaw<{ id: string }[]>`
+          INSERT INTO "StudySession" ("id", "userId", "agency", "world", "moduleId", "mode", "total", "correct", "pct", "sessionKey", "createdAt")
+          VALUES (${'st_' + randomUUID()}, ${userId}, ${s.agency}, ${s.world},
+                  ${s.moduleId.slice(0, 80)}, ${s.mode}, ${total}, ${correct}, ${pct},
+                  ${s.sessionKey.slice(0, 80)}, ${new Date()})
+          ON CONFLICT ("userId", "sessionKey") DO NOTHING
+          RETURNING "id"
+        `;
   try {
-    const rows = await prisma.$queryRaw<{ id: string }[]>`
-      INSERT INTO "StudySession" ("id", "userId", "agency", "world", "moduleId", "mode", "total", "correct", "pct", "sessionKey", "createdAt")
-      VALUES (${'st_' + randomUUID()}, ${userId}, ${s.agency}, ${s.world},
-              ${s.moduleId.slice(0, 80)}, ${s.mode}, ${total}, ${correct}, ${pct},
-              ${s.sessionKey.slice(0, 80)}, ${new Date()})
-      ON CONFLICT ("userId", "sessionKey") DO NOTHING
-      RETURNING "id"
-    `;
+    let rows: { id: string }[];
+    if (answersJson) {
+      try {
+        rows = await insertSession(true);
+      } catch {
+        rows = await insertSession(false);
+      }
+    } else {
+      rows = await insertSession(false);
+    }
     return rows.length > 0 ? 'stored' : 'duplicate';
   } catch {
     return 'unavailable';
+  }
+}
+
+/**
+ * Folha de respostas PERSISTIDA de uma sessão (16/dez/2026) — a
+ * fonte para reavaliações futuras (auditoria retroativa, seed do
+ * ranking) sem depender de o cliente a reapresentar. null = sessão
+ * sem folha guardada (prática, sessão anterior à persistência, ou
+ * coluna ainda inexistente em produção — fail-soft como o resto).
+ */
+export async function getStudySessionAnswers(
+  userId: string,
+  sessionKey: string,
+): Promise<AnswerSheetEntry[] | null> {
+  const key = String(sessionKey ?? '').slice(0, 80);
+  if (!key) return null;
+  try {
+    const rows = await prisma.$queryRaw<{ answers: unknown }[]>`
+      SELECT "answers"
+      FROM "StudySession"
+      WHERE "userId" = ${userId} AND "sessionKey" = ${key}
+      LIMIT 1
+    `;
+    const raw = rows[0]?.answers;
+    if (raw == null) return null;
+    const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
+    return parseAnswerSheet(parsed) ?? null;
+  } catch {
+    return null;
   }
 }
 

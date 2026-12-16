@@ -417,6 +417,12 @@ model StudySession {
   correct    Int
   pct        Int // 0..100
   sessionKey String
+  // Folha de respostas da prova (16/dez/2026): [{questionId, chosen}]
+  // no espaço do BANCO — permite recomputar/auditar qualquer nota
+  // futura a partir da BD. Coluna criada em produção por
+  // study-session-answers-prod.sql (o dono corre no Neon); o código
+  // grava-a com fallback sem ela até a coluna existir.
+  answers    Json?
   createdAt  DateTime @default(now())
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)

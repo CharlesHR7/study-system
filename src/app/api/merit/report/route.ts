@@ -7,6 +7,7 @@ import { evaluateMeritSession, parseAnswerSheet } from '@/lib/meritEligibility';
 import { progressModule, progressWorld } from '@/lib/progress';
 import {
   deckTotalForProgressModule,
+  getStudySessionAnswers,
   getStudySessionByKey,
   recomputeSessionScore,
 } from '@/lib/progressServer';
@@ -41,6 +42,11 @@ export const runtime = 'nodejs';
 // utilizável ou sem deck conhecido: recorded:false — sem prova,
 // sem medalha. A sessão gravada continua a ser exigida (existência,
 // dono, mundo/módulo/modo e deduplicação).
+//
+// PERSISTÊNCIA (16/dez/2026): a folha passou a ficar guardada na
+// StudySession (coluna "answers"). Se o reporte não trouxer folha
+// mas a sessão a tiver guardada, o veredicto corre sobre a folha
+// persistida — a mesma que o recordSession recomputou ao gravar.
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
   if (!user) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
@@ -70,7 +76,16 @@ export async function POST(req: NextRequest) {
   // a sessão sozinha (números declarados na origem) já não prova
   // nada. Com folha, o veredicto corre sobre os números
   // RECOMPUTADOS; a sessão continua a provar existência/dono/modo.
-  const answers = parseAnswerSheet(body?.answers);
+  let answers = parseAnswerSheet(body?.answers);
+  if (!answers && session) {
+    // Folha PERSISTIDA (16/dez/2026): se o cliente não a apresenta
+    // mas a sessão gravada a guardou, o veredicto corre sobre ela.
+    // É a mesma folha que o recordSession recomputou ao gravar a
+    // sessão — recomputá-la dá o mesmo veredicto, e o modelo de
+    // prova do HIGH-1 (a folha tem de valer a nota contra o deck)
+    // não muda; muda só quem a transporta.
+    answers = (await getStudySessionAnswers(user.id, sessionKey)) ?? undefined;
+  }
   if (!answers) {
     return NextResponse.json({ ok: true, recorded: false, reason: 'answers_required' });
   }
