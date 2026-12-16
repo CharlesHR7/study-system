@@ -19,6 +19,9 @@
    no mesmo dia): também os 8 cursos FAM de aeronaves (lista FAM_AIRCRAFT
    abaixo) — os 6 legados foram reequilibrados no lote dessa data e o
    ATR 72 / B737 já cumpriam a régua desde a produção (12–13/dez/2026).
+   Desde 16/dez/2026: também os decks AME Standard Practices M e S
+   (secção AME_SP_DECKS abaixo), fechados no reforço e no lote de
+   reequilíbrio dessa data, ambos autorizados pelo proprietário.
    Run from the repo root:  node scripts/test-length-balance.mjs
 */
 import fs from 'node:fs';
@@ -97,6 +100,30 @@ for (const bank of BANKS) {
     if (Array.isArray(parsed)) items.push(...parsed);
   }
   measure(bank, items);
+}
+
+// Bancos AME — Standard Practices (M e S). O reforço de 16/dez/2026
+// (lote de amarração/ancoragem + mapa de lacunas SPM) fechou o M com
+// 0 itens >1,25× (55 violações corrigidas no próprio lote) e deixou o
+// S com 79 itens >1,25×; o lote de reequilíbrio do S, autorizado pelo
+// proprietário a 16/dez/2026 (só alongamento de distratores, mesma
+// proposição errada; chaves, enunciados, explicações e referências
+// intocados — verificado por diff programático), fechou o S com
+// 0 violações e taxa de chave unicamente mais longa de 30,6%.
+// Os dois decks entram na guarda permanente a partir desse fecho.
+// Ficheiros servidos = *.json da raiz do deck (sem metadata.json).
+const AME_SP_DECKS = [
+  ['ame-m-standard-practices', path.join('data', 'm', 'standard_practices')],
+  ['ame-s-standard-practices', path.join('data', 's', 'standardpractices')],
+];
+for (const [label, root] of AME_SP_DECKS) {
+  const items = [];
+  for (const entry of fs.readdirSync(root).sort()) {
+    if (!entry.endsWith('.json') || entry === 'metadata.json') continue;
+    const parsed = JSON.parse(fs.readFileSync(path.join(root, entry), 'utf8'));
+    if (Array.isArray(parsed)) items.push(...parsed);
+  }
+  measure(label, items);
 }
 
 // Bancos EASA One — Lote 1 (núcleo comum), fechado a 12/dez/2026 com
