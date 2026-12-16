@@ -1,0 +1,977 @@
+[
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Repeated cranking overheats the starter and drains a cold-weakened battery; limits and rests keep both alive for a successful attempt.",
+   "whyOthersAreWrong": {
+    "A": "Fuel quantity does not change with cranking; the limits protect electrical and starter hardware.",
+    "B": "No daily start quota exists; the limits are per-sequence equipment protections in the manual.",
+    "C": "De-icing fluid plays no role in starter limits; the constraint is heat and battery charge."
+   }
+  },
+  "id": "WOPS1-M05-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "To give the fuel pumps time to refill the aircraft's tanks"
+   },
+   {
+    "id": "B",
+    "text": "Because regulations allow only three starts per aircraft per day, no matter which crew is on duty that day"
+   },
+   {
+    "id": "C",
+    "text": "To let the de-ice fluid on the engine cowling take effect"
+   },
+   {
+    "id": "D",
+    "text": "To protect the starter and let the battery recover between attempts"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Engines and Fuel",
+    "doc": "FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant",
+    "locator": "Engine and APU starting and cold weather operation",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do cold-start procedures impose cranking limits and rest periods between attempts?",
+  "tags": [
+   "cold-start",
+   "battery",
+   "starter"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Cold Starts: Engine and APU",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.1",
+    "title": "Cold Starts: Engine and APU"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "In a hung start the engine fails to accelerate to idle and sits at low rpm, overheating without progressing — the manual's abort procedure applies.",
+   "whyOthersAreWrong": {
+    "B": "Overspeed is a different malfunction; a hung start is defined by stagnation below idle, not excess speed.",
+    "C": "A queue for power is a logistics delay, not an engine start malfunction.",
+    "D": "Noise alone does not define the condition; the stagnating rpm and rising temperature do."
+   }
+  },
+  "id": "WOPS1-M05-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rpm stagnates below idle; the start is aborted per the manual"
+   },
+   {
+    "id": "B",
+    "text": "A start so fast the engine overspeeds before idle"
+   },
+   {
+    "id": "C",
+    "text": "A start delayed by a queue for external power carts"
+   },
+   {
+    "id": "D",
+    "text": "An engine that starts normally but with a loud exhaust note, on every aircraft type and at every station"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Engines and Fuel",
+    "doc": "FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant",
+    "locator": "Engine and APU starting and cold weather operation",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a hung start, and what does it demand?",
+  "tags": [
+   "hung-start",
+   "engines",
+   "abort"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Cold Starts: Engine and APU",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.1",
+    "title": "Cold Starts: Engine and APU"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "A working APU powers the aircraft's recovery from cold soak — so its own inlet, doors and fuel feed are cleared and proven first.",
+   "whyOthersAreWrong": {
+    "A": "No sunrise rule exists; the priority is functional, not regulatory theatre.",
+    "C": "APU exhaust does not de-ice wings; fluid and procedure do that work.",
+    "D": "The reason is practical dependency: everything else on a cold turn draws on what the APU provides."
+   }
+  },
+  "id": "WOPS1-M05-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the only engine allowed to run before sunrise"
+   },
+   {
+    "id": "B",
+    "text": "It supplies the heat, power and air the rest of the turn depends on"
+   },
+   {
+    "id": "C",
+    "text": "Its exhaust melts snow off the wings while it runs"
+   },
+   {
+    "id": "D",
+    "text": "Regulations require it to be started before any checks"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is the APU attended to early in a cold-morning sequence?",
+  "tags": [
+   "APU",
+   "cold-start",
+   "sequence"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Cold Starts: Engine and APU",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.1",
+    "title": "Cold Starts: Engine and APU"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Low friction lengthens every stop and weakens every turn; the universal answer is to slow down and plan stops early.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft and vehicle tyres lose most of their grip on ice; design does not repeal friction physics.",
+    "B": "Speed on ice increases slide distance and impact energy — exposure time is not the danger, energy is.",
+    "D": "Experience informs technique; it does not restore the grip the surface has taken away."
+   }
+  },
+  "id": "WOPS1-M05-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal speeds, because aircraft tyres are designed for ice"
+   },
+   {
+    "id": "B",
+    "text": "Faster movement, to spend less time on the slippery area"
+   },
+   {
+    "id": "C",
+    "text": "Slower speeds, earlier braking, gentler inputs throughout"
+   },
+   {
+    "id": "D",
+    "text": "No adjustment, if the driver has winter experience"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the correct general adjustment for all movement on a contaminated ramp?",
+  "tags": [
+   "ground-handling",
+   "friction",
+   "safety"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Ground Handling on Contaminated Surfaces",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.2",
+    "title": "Ground Handling on Contaminated Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Jet blast on a winter ramp creates whiteout, hurls ice and snow, and can contaminate or de-protect a treated aircraft behind.",
+   "whyOthersAreWrong": {
+    "A": "The exhaust area is hot, not cold — the hazard is what the blast does to snow, ice and neighbours.",
+    "B": "Noise is a year-round consideration; the winter-specific hazard is blast-driven contamination.",
+    "C": "Meltwater is a minor housekeeping issue beside blast throwing debris and stripping fluid."
+   }
+  },
+  "id": "WOPS1-M05-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "The exhaust is the only part of the aircraft that gets cold"
+   },
+   {
+    "id": "B",
+    "text": "Noise complaints are more likely during winter months"
+   },
+   {
+    "id": "C",
+    "text": "Snow behind the aircraft melts and floods the ramp drains"
+   },
+   {
+    "id": "D",
+    "text": "Blast can strip fluid and throw contamination onto others"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Ground Icing",
+    "doc": "Transport Canada TP 14073, Guidelines for Aircraft Ground Icing Operations",
+    "locator": "Ground operations in icing conditions",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does winter engine-run discipline care about what is behind the aircraft?",
+  "tags": [
+   "jet-blast",
+   "ground-handling",
+   "contamination"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Ground Handling on Contaminated Surfaces",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.2",
+    "title": "Ground Handling on Contaminated Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "On ice a chock can slide rather than wedge, so placement and securing follow the programme's winter method to keep the aircraft held.",
+   "whyOthersAreWrong": {
+    "B": "Weight is not the issue; friction loss between chock, tyre and ice is.",
+    "C": "Chocks remain required and used; the technique adapts, the duty does not disappear.",
+    "D": "Expansion jamming is not the mechanism; sliding on the low-friction surface is."
+   }
+  },
+  "id": "WOPS1-M05-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "They can skate on ice instead of biting against the tyre"
+   },
+   {
+    "id": "B",
+    "text": "Ice makes chocks heavier than one person can lift"
+   },
+   {
+    "id": "C",
+    "text": "Chocks are prohibited on contaminated surfaces entirely, in all conditions the operation may face"
+   },
+   {
+    "id": "D",
+    "text": "The cold makes wooden chocks expand and jam the gear"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do chocks need a winter technique on icy ramps?",
+  "tags": [
+   "chocks",
+   "ground-handling",
+   "winter"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Ground Handling on Contaminated Surfaces",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.2",
+    "title": "Ground Handling on Contaminated Surfaces"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "A high-speed abort spends the runway's friction completely; the report is the crew's advance knowledge of whether that friction exists.",
+   "whyOthersAreWrong": {
+    "A": "Aborts happen on contaminated runways too — which is precisely why the report's numbers feed the decision beforehand.",
+    "C": "The report concerns movement surfaces in use, not parking allocation.",
+    "D": "Braking action is as critical for departure aborts as for landing rollouts."
+   }
+  },
+  "id": "WOPS1-M05-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rejected takeoffs are only permitted on dry runways"
+   },
+   {
+    "id": "B",
+    "text": "Stopping from high speed needs the friction the report describes"
+   },
+   {
+    "id": "C",
+    "text": "The report determines which runway the aircraft parks on"
+   },
+   {
+    "id": "D",
+    "text": "Braking action only affects aircraft after they land"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Operations",
+    "doc": "Transport Canada Aeronautical Information Manual (AIM)",
+    "locator": "Runway surface condition reporting and winter operations",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a runway surface report matter most in the rejected-takeoff case?",
+  "tags": [
+   "braking-action",
+   "runway",
+   "reports"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Braking Action and Runway Surface Reports",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.3",
+    "title": "Braking Action and Runway Surface Reports"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Reports age with the weather; in worsening conditions the safe assumption is that the surface has changed and fresher information governs.",
+   "whyOthersAreWrong": {
+    "A": "Validity is physical, not administrative — the paper lasts longer than the surface it describes.",
+    "B": "Accumulating snow degrades friction; time in active snowfall makes reports worse, not better.",
+    "D": "Apron and taxiway conditions matter additionally, but the runway report remains central to the departure."
+   }
+  },
+  "id": "WOPS1-M05-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "As valid until the airport issues a replacement report"
+   },
+   {
+    "id": "B",
+    "text": "As conservative, because snow improves braking over time"
+   },
+   {
+    "id": "C",
+    "text": "As describing a runway that may no longer exist — seek current data"
+   },
+   {
+    "id": "D",
+    "text": "As irrelevant, because only the apron condition matters"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Operations",
+    "doc": "Transport Canada Aeronautical Information Manual (AIM)",
+    "locator": "Runway surface condition reporting and winter operations",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "A runway report is an hour old and the snow has since intensified. How should it be treated?",
+  "tags": [
+   "reports",
+   "currency",
+   "runway"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Braking Action and Runway Surface Reports",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.3",
+    "title": "Braking Action and Runway Surface Reports"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Open means available; whether this aircraft, at this weight and crosswind, on this contamination should use it is a performance decision.",
+   "whyOthersAreWrong": {
+    "A": "Limits vary by aircraft and condition; an open status cannot certify every departure.",
+    "B": "A contaminated open runway may offer a fraction of dry friction — the report, not the status, carries the truth.",
+    "C": "Responsibility for the departure decision stays with the operator and crew, informed by the report."
+   }
+  },
+  "id": "WOPS1-M05-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Every aircraft can depart from it safely at any weight"
+   },
+   {
+    "id": "B",
+    "text": "The surface is equivalent to a dry runway in summer"
+   },
+   {
+    "id": "C",
+    "text": "The airport accepts responsibility for departure decisions"
+   },
+   {
+    "id": "D",
+    "text": "The runway may be used within each aircraft's own limits"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Ground Icing",
+    "doc": "Transport Canada TP 14073, Guidelines for Aircraft Ground Icing Operations",
+    "locator": "Ground operations in icing conditions",
+    "note": "",
+    "topic": "5.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "An airport reports its runway open. What does 'open' actually promise?",
+  "tags": [
+   "runway",
+   "limits",
+   "decision"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Braking Action and Runway Surface Reports",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.3",
+    "title": "Braking Action and Runway Surface Reports"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "On ice, a fast or tight turn lets the aircraft's momentum fold the tug combination or start an uncorrectable slide.",
+   "whyOthersAreWrong": {
+    "B": "Towbars are rated for towing manoeuvres; the winter limit is traction and momentum, not the bar's steering rating.",
+    "C": "Refreezing meltwater is a surface issue, not the mechanism that loses control of a tow in a turn.",
+    "D": "Wing walkers are essential during turns — that is when clearances close fastest."
+   }
+  },
+  "id": "WOPS1-M05-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Momentum and low grip can jackknife the tug or slide the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "The towbar is only rated for straight movement in winter"
+   },
+   {
+    "id": "C",
+    "text": "Turning melts the snow and refreezes it under the tyres"
+   },
+   {
+    "id": "D",
+    "text": "Wing walkers are not permitted to work during turns"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are turns the critical phase of a winter tow?",
+  "tags": [
+   "towing",
+   "turns",
+   "safety"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Towing and Pushback in Snow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.4",
+    "title": "Towing and Pushback in Snow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "A tow through slush and snow sprays contamination onto lower surfaces and gear, undoing the treatment the departure depends on.",
+   "whyOthersAreWrong": {
+    "A": "Paint damage is not the concern; re-contamination of critical and lower surfaces is.",
+    "C": "Tugs connect to treated aircraft routinely; the issue is what the movement does to the surfaces.",
+    "D": "Boarding at the gate is normal; the sequencing reason is protecting the treatment, not the passengers."
+   }
+  },
+  "id": "WOPS1-M05-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "De-ice fluid damages towbar paint during the pushback"
+   },
+   {
+    "id": "B",
+    "text": "Towing through snow re-contaminates the treated surfaces"
+   },
+   {
+    "id": "C",
+    "text": "The tug cannot connect while fluid is on the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Passengers may not board a treated aircraft at the gate, whatever the precipitation type or intensity"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Ground Icing",
+    "doc": "Transport Canada TP 14073, Guidelines for Aircraft Ground Icing Operations",
+    "locator": "Ground operations in icing conditions",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is de-icing sequenced after final positioning wherever possible?",
+  "tags": [
+   "towing",
+   "de-icing",
+   "sequence"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Towing and Pushback in Snow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.4",
+    "title": "Towing and Pushback in Snow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "A walker watching clearances is also standing on ice; positioning rules keep them out of the slide and fall path of the moving aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Static is not the wing walker's winter hazard; falling under or beside moving equipment is.",
+    "B": "Walking technique varies by operation; the constant winter addition is the footing hazard.",
+    "D": "No fluid is stored in wingtips; the walker's real exposures are movement and surface."
+   }
+  },
+  "id": "WOPS1-M05-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Static discharge from the aircraft's snow-covered skin"
+   },
+   {
+    "id": "B",
+    "text": "The need to walk backwards for the entire pushback"
+   },
+   {
+    "id": "C",
+    "text": "Their own footing on ice while working beside a moving aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Exposure to de-ice fluid stored in the wingtip tanks"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What extra hazard does a wing walker face in winter that the role must plan for?",
+  "tags": [
+   "wing-walker",
+   "towing",
+   "safety"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Towing and Pushback in Snow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.4",
+    "title": "Towing and Pushback in Snow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Drains, potable and lavatory systems, vents and masts all fail by freezing; the rules control where water is, and prove it can flow.",
+   "whyOthersAreWrong": {
+    "A": "Crew comfort matters for the humans, but the servicing rules exist to stop ice forming inside systems.",
+    "B": "The task count does not shrink; several tasks gain verification steps in winter.",
+    "C": "Hotter water is not the control; draining, timing, heating verification and flow checks are."
+   }
+  },
+  "id": "WOPS1-M05-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Keeping the cabin warm for the servicing crew's comfort"
+   },
+   {
+    "id": "B",
+    "text": "Reducing the number of servicing tasks in winter months"
+   },
+   {
+    "id": "C",
+    "text": "Using hotter water so servicing finishes more quickly"
+   },
+   {
+    "id": "D",
+    "text": "Managing water before it can freeze inside the aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the unifying theme of most cold-weather servicing rules?",
+  "tags": [
+   "servicing",
+   "water",
+   "freezing"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cold-Weather Servicing Traps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.5",
+    "title": "Cold-Weather Servicing Traps"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Valve movement without observed flow proves nothing; a blocked drain discovered later becomes a leak, overflow or burst on thaw.",
+   "whyOthersAreWrong": {
+    "B": "The task is a drained system, not a moved valve — the distinction is the whole lesson.",
+    "C": "In winter the physical verification is the point of the task, not an optional extra.",
+    "D": "Repeating the valve motion does not melt an ice plug; the blockage must be found and cleared properly."
+   }
+  },
+  "id": "WOPS1-M05-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "Verification — an ice plug may be blocking the drain entirely"
+   },
+   {
+    "id": "B",
+    "text": "Nothing; moving the valve completes the servicing task"
+   },
+   {
+    "id": "C",
+    "text": "Only the paperwork; the physical check is optional in winter, on every departure, without exception at all"
+   },
+   {
+    "id": "D",
+    "text": "A second valve operation, which always clears ice plugs"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "A drain valve is opened and closed on schedule, but no flow is ever observed. What is missing?",
+  "tags": [
+   "drains",
+   "verification",
+   "servicing"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cold-Weather Servicing Traps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.5",
+    "title": "Cold-Weather Servicing Traps"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-WOPS1",
+  "explanation": {
+   "correct": "Ice at a seal can hold a panel in a closed-looking position without the latch engaging — the pull is what proves it secure.",
+   "whyOthersAreWrong": {
+    "A": "Shrinkage is not the mechanism; ice masking an unlatched state is.",
+    "C": "The test proves latching, not insulation; its purpose is security of the panel in flight.",
+    "D": "The pull check exists because panels have departed aircraft that 'looked shut' — a documented failure mode."
+   }
+  },
+  "id": "WOPS1-M05-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "Panels shrink in the cold and need reseating by hand"
+   },
+   {
+    "id": "B",
+    "text": "Iced seals can make a panel look shut while it is unlatched"
+   },
+   {
+    "id": "C",
+    "text": "The pull test measures the panel's insulation value"
+   },
+   {
+    "id": "D",
+    "text": "It is a traditional gesture with no technical purpose"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Cold Weather Servicing",
+    "doc": "FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe",
+    "locator": "Cold weather servicing, ground handling and servicing traps",
+    "note": "",
+    "topic": "5.5"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does the winter close-out include a physical pull on serviced panels?",
+  "tags": [
+   "panels",
+   "close-out",
+   "servicing"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Winter Operations One - Ground Operations in Deep Winter",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Cold-Weather Servicing Traps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Winter Operations One - Ground Operations in Deep Winter"
+   },
+   {
+    "code": "5.5",
+    "title": "Cold-Weather Servicing Traps"
+   }
+  ],
+  "version": 1
+ }
+]

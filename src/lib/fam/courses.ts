@@ -21,6 +21,7 @@ import hf1Meta from '../../../data/fam/hf1/metadata.json';
 import dgr1Meta from '../../../data/fam/dgr1/metadata.json';
 import cs1Meta from '../../../data/fam/cs1/metadata.json';
 import insp1Meta from '../../../data/fam/insp1/metadata.json';
+import wops1Meta from '../../../data/fam/wops1/metadata.json';
 import ewis1Meta from '../../../data/fam/ewis1/metadata.json';
 import fts1Meta from '../../../data/fam/fts1/metadata.json';
 
@@ -171,6 +172,13 @@ export const FAM_COURSES: FamCourse[] = [
   // during the founding period. NOT purchasable — no Stripe price
   // mapping exists for 'fam-ewis1'. See src/lib/fam/foundingAccess.ts.
   toCourse('ewis1', ewis1Meta),
+  // Winter Operations One — FULL production (16 Dec 2026, attack plan item 2,
+  // owner approval): the next Training course, on the same pattern
+  // (8 modules, 39 lessons, 117 questions + house Final Test of 40).
+  // Same Alternative F access model: free for registered accounts
+  // during the founding period. NOT purchasable — no Stripe price
+  // mapping exists for 'fam-wops1'. See src/lib/fam/foundingAccess.ts.
+  toCourse('wops1', wops1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {

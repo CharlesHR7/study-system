@@ -225,6 +225,19 @@ export const COURSE_MEDAL_COURSES: CourseMedalCourse[] = [
     boundaryKey: 'cmBoundaryTrainingInsp1',
   },
   {
+    // Winter Operations One (produção integral 16/dez/2026, plano de ataque
+    // item 2): entra no mesmo sistema K-17 — Prova Final da casa
+    // (40 quest\u00f5es, 5/módulo), corte 70, acumulação —
+    // com a sua variante de fronteira (cmBoundaryTrainingWops1).
+    slug: 'wops1',
+    shortLabel: 'WOPS',
+    nameKey: 'cmCourseWops1',
+    passMark: 70,
+    finalSize: 40,
+    perModule: 5,
+    boundaryKey: 'cmBoundaryTrainingWops1',
+  },
+  {
     // EWIS One (produção integral 16/dez/2026, plano de ataque
     // item 2): entra no mesmo sistema K-17 — Prova Final da casa
     // (40 quest\u00f5es, 5/módulo), corte 70, acumulação —

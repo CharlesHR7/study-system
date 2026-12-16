@@ -72,6 +72,15 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 O mesmo para o Winter Operations One (produção integral
+  // 16/dez/2026, plano de ataque item 2): a casa canónica \u00e9
+  // /app/training/wops1.
+  if (pathname === '/app/fam/wops1' || pathname.startsWith('/app/fam/wops1/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/training/wops1${pathname.slice('/app/fam/wops1'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   // 🔀 O mesmo para o EWIS One (produção integral
   // 16/dez/2026, plano de ataque item 2): a casa canónica \u00e9
   // /app/training/ewis1.
