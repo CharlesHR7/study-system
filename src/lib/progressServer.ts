@@ -16,7 +16,13 @@ import {
   type ProgressWorldSummary,
 } from '@/lib/progress';
 import { getDeckBuilder } from '@/lib/study/decks.server';
-import { scoreAnswerSheet, type AnswerSheetEntry, type AnswerSheetScore } from '@/lib/meritEligibility';
+import {
+  expectedFullDeckTestTotal,
+  scoreAnswerSheet,
+  type AnswerSheetEntry,
+  type AnswerSheetScore,
+} from '@/lib/meritEligibility';
+import { getExamConfig } from '@/lib/examConfig';
 
 // src/lib/progressServer.ts
 //
@@ -397,6 +403,32 @@ export async function getProgressSummary(userId: string): Promise<ProgressSummar
       // allSessions vem em ordem decrescente de data.
       const latestTestPct = tests.length > 0 ? tests[0].pct : null;
       const firstTestPct = tests.length > 0 ? tests[tests.length - 1].pct : null;
+      // Média por prova (16/dez/2026): só provas QUALIFICANTES —
+      // teste com o total da prova de deck inteiro, a mesma régua de
+      // completude do Personal Best (expectedFullDeckTestTotal).
+      // Sem registro (FAM) ou sem total de deck legível: campos null.
+      let examCount: number | null = null;
+      let bestExamPct: number | null = null;
+      let avgExamPct: number | null = null;
+      let recentAvgExamPct: number | null = null;
+      let passMark: number | null = null;
+      const regModule = progressModule(worldKey, moduleId);
+      if (regModule && total !== null && total > 0) {
+        const expectedTotal = expectedFullDeckTestTotal(regModule.testQuestions, total);
+        const qualifying = tests.filter((s) => s.total === expectedTotal);
+        examCount = qualifying.length;
+        passMark = getExamConfig(worldKey).passMark;
+        if (qualifying.length > 0) {
+          bestExamPct = Math.max(...qualifying.map((s) => s.pct));
+          avgExamPct = Math.round(
+            qualifying.reduce((sum, s) => sum + s.pct, 0) / qualifying.length,
+          );
+          const recent = qualifying.slice(0, 10); // já vem mais recente → mais antiga
+          recentAvgExamPct = Math.round(
+            recent.reduce((sum, s) => sum + s.pct, 0) / recent.length,
+          );
+        }
+      }
       if (seen === 0 && modSessions.length === 0) continue;
       moduleSummaries.push({
         moduleId,
@@ -408,6 +440,11 @@ export async function getProgressSummary(userId: string): Promise<ProgressSummar
         practices: modSessions.length - tests.length,
         firstTestPct,
         latestTestPct,
+        examCount,
+        bestExamPct,
+        avgExamPct,
+        recentAvgExamPct,
+        passMark,
       });
     }
 
