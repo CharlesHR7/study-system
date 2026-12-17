@@ -19,6 +19,16 @@
 // Consequência honesta: o pin de conclusão é POR APARELHO enquanto o
 // progresso não for server-side — concluir no celular não acende o pin
 // no PC. Nada aqui inventa dado de servidor.
+//
+// Fase 1 do enquadramento FAA (16/dez/2026): o registo no servidor
+// AGORA EXISTE (lib/fam/completionServer.ts) e este ficheiro continua
+// a ser o CACHE local — lib/fam/completionClient.ts sincroniza os
+// instantâneos (aulas + testes de lição + melhor prova de módulo)
+// para o servidor, que passa a ser o registo de verdade das
+// CONCLUSÕES (certificado). O pin local continua a ler daqui, e a
+// sincronização é fail-soft: sem as tabelas de produção, tudo fica
+// local como antes. Cada escrita local emite 'fam:progressDirty'
+// para a sincronização acordar.
 
 import { useEffect, useState } from 'react';
 
@@ -57,6 +67,16 @@ export function loadLessonsDone(courseSlug: string, moduleId: string): LessonsDo
   }
 }
 
+/** Avisa a sincronização com o servidor (Fase 1 FAA) que houve escrita. */
+function notifyProgressDirty(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.dispatchEvent(new CustomEvent('fam:progressDirty'));
+  } catch {
+    // sem DOM de eventos — a sincronização também corre na montagem
+  }
+}
+
 export function saveLessonsDone(
   courseSlug: string,
   moduleId: string,
@@ -68,6 +88,7 @@ export function saveLessonsDone(
   } catch {
     // storage cheio/indisponível — o progresso só não persiste
   }
+  notifyProgressDirty();
 }
 
 // ── Provas ────────────────────────────────────────────────────────────
@@ -149,6 +170,21 @@ export function loadLessonTests(
   }
 }
 
+/** Grava o mapa inteiro de testes rápidos de lição (usado pela mescla com o servidor). */
+export function saveLessonTests(
+  courseSlug: string,
+  moduleId: string,
+  rec: Record<string, LessonTestRecord>,
+): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(lessonTestsKey(courseSlug, moduleId), JSON.stringify(rec));
+  } catch {
+    // storage indisponível — o progresso só não persiste
+  }
+  notifyProgressDirty();
+}
+
 /** Regista uma tentativa do teste rápido e devolve o registro actualizado. */
 export function recordLessonTest(
   courseSlug: string,
@@ -171,6 +207,7 @@ export function recordLessonTest(
       // storage indisponível — o progresso só não persiste
     }
   }
+  notifyProgressDirty();
   return rec;
 }
 

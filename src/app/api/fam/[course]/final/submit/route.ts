@@ -5,6 +5,7 @@ import { getFamCourse } from '@/lib/fam/courses';
 import { getFamQuestions } from '@/lib/fam/questions.server';
 import { courseMedalCourse } from '@/lib/courseMedals';
 import { submitCourseFinal } from '@/lib/courseMedalsServer';
+import { evaluateAndRecordCompletion } from '@/lib/fam/completionServer';
 import type { FinalAnswer } from '@/lib/courseFinal';
 
 export const runtime = 'nodejs';
@@ -72,6 +73,18 @@ export async function POST(
     );
   }
 
+  // Fase 1 do enquadramento FAA (16/dez/2026): uma Prova Final
+  // aprovada pode fechar a régua da conclusão do curso — avalia a
+  // partir dos registos do servidor e regista a conclusão se for o
+  // caso. Fail-soft: nunca pode partir a submissão da prova.
+  let courseComplete = false;
+  try {
+    const evalResult = await evaluateAndRecordCompletion(user.id, slug);
+    courseComplete = evalResult?.completion != null;
+  } catch {
+    courseComplete = false;
+  }
+
   return NextResponse.json({
     ok: true,
     pct: result.pct,
@@ -82,5 +95,6 @@ export async function POST(
     totalAttempts: result.totalAttempts,
     position: result.position,
     passMark: reg.passMark,
+    courseComplete,
   });
 }

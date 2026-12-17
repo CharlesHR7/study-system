@@ -15,6 +15,7 @@ import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
 import FamLessonFlow, { type FlowSection } from '@/components/fam/FamLessonFlow';
 import FamLessonTracker from '@/components/fam/FamLessonTracker';
+import FamProgressSync from '@/components/fam/FamProgressSync';
 
 import { Button } from '@/components/ui/button';
 
@@ -159,6 +160,10 @@ export default async function FamLessonsPage({
               ))}
           </div>
         </div>
+
+        {/* Sincronização do progresso com o servidor (Fase 1 FAA):
+            invisível, fail-soft — o registo de verdade das conclusões. */}
+        <FamProgressSync courseSlug={course.slug} />
 
         {/* Module progress: mark lessons done + module test state.
             Feeds the FAM course-completion rule (wings pin). */}

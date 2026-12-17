@@ -14,6 +14,8 @@ import { LevelPins } from '@/components/hub/LevelPin';
 import PlansSection from '@/components/student/PlansSection';
 import MeritCard from '@/components/merit/MeritCard';
 import CourseMedalsCard from '@/components/merit/CourseMedalsCard';
+import CertificatesCard from '@/components/merit/CertificatesCard';
+import LegalNameField from '@/components/student/LegalNameField';
 import ProgressCard from '@/components/progress/ProgressCard';
 
 import { Button } from '@/components/ui/button';
@@ -39,7 +41,7 @@ import { Badge } from '@/components/ui/badge';
 // ---------------------------------------------------------------------------
 
 type AccountData = {
-  user: { name: string | null; email: string; memberSince: string };
+  user: { name: string | null; fullName?: string | null; email: string; memberSince: string };
   access: {
     licenseId: string;
     plan: 'basic' | 'standard' | 'premium';
@@ -379,6 +381,13 @@ export default function MyAccountPage() {
                 </div>
               </dl>
 
+              {/* Nome legal (Fase 1 FAA): o nome impresso nos
+                  certificados de conclusão. Sem ele, o certificado
+                  cai pro nome da conta com aviso. */}
+              <div className="border-t border-[#e6ebf1] pt-4">
+                <LegalNameField initial={data.user.fullName ?? null} />
+              </div>
+
               <div className="border-t border-[#e6ebf1] pt-4">
                 <ChangePassword />
               </div>
@@ -556,6 +565,13 @@ export default function MyAccountPage() {
               acumulada do aluno. Dados de servidor
               (/api/course-medals/me). */}
           <CourseMedalsCard />
+
+          {/* ── CERTIFICADOS DE CONCLUSÃO (Fase 1 FAA) ───────────
+              Documento formal de conclusão, distinto da medalha
+              K-17: lista as conclusões registadas no servidor e liga
+              ao certificado dos cursos já com horas declaradas.
+              Sem conclusões, o cartão não renderiza. */}
+          <CertificatesCard />
 
           {/* ── MEU PROGRESSO (servidor; local = cache/fallback) ──
               Evolução da antiga seção Study Progress (30/nov/2026):

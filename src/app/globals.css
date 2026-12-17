@@ -567,6 +567,26 @@
     display: none !important;
   }
 
+  /* Certificado de conclusão (Fase 1 FAA): ao imprimir a página do
+     certificado, só o documento sai — a moldura da app fica invisível
+     e o certificado ocupa a folha. */
+  body:has(.cert-print-root) * {
+    visibility: hidden;
+  }
+
+  body:has(.cert-print-root) .cert-print-root,
+  body:has(.cert-print-root) .cert-print-root * {
+    visibility: visible;
+  }
+
+  .cert-print-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+  }
+
   .print-only {
     display: block !important;
   }

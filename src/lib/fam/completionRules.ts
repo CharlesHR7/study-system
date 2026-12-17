@@ -1,0 +1,184 @@
+// src/lib/fam/completionRules.ts
+//
+// Regras PURAS de progresso/conclusão de curso FAM/Training — a
+// metade sem servidor da Fase 1 do enquadramento FAA (decisão do
+// proprietário, 16/dez/2026 20:53 CST; parecer:
+// auditoria/parecer-criterios-faa-training-2026-12-16.md).
+//
+// Até aqui a conclusão de um curso vivia SÓ no localStorage do
+// aparelho (src/lib/fam/completion.ts). A Fase 1 cria o registo no
+// servidor (lib/fam/completionServer.ts) sem mudar a REGRA da casa:
+//   módulo concluído = TODAS as aulas marcadas + prova do módulo
+//   aprovada (≥70%, o FAM_PASS_MARK de completion.ts);
+//   curso concluído  = TODOS os módulos concluídos E, nos cursos com
+//   Prova Final da casa (registro K-17, lib/courseMedals.ts), a Prova
+//   Final aprovada no corte do curso — essa nota vem do servidor
+//   (CourseFinalStanding), nunca do cliente.
+//
+// Este ficheiro não importa nada além de tipos: é partilhado pelo
+// servidor, pelo cliente (sincronização) e pelos testes.
+
+import type { FamCourse } from './courses';
+
+/** Corte das provas de módulo — o FAM_PASS_MARK de completion.ts. */
+export const MODULE_PASS_MARK = 70;
+
+// Limites de sanidade dos instantâneos que o cliente envia: o total de
+// aulas de um módulo é declarado pela página (a fonte da verdade do
+// que foi renderizado), mas o servidor não aceita números absurdos.
+export const MAX_LESSONS_TOTAL = 80;
+export const MAX_LESSON_ID_LEN = 120;
+export const MAX_MODULES_PER_PUSH = 40;
+
+export type LessonTestSnapshot = { best: number; attempts: number; passed: boolean };
+
+export type ModuleProgressSnapshot = {
+  moduleId: string;
+  lessonsTotal: number;
+  lessonsDone: string[];
+  lessonTests: Record<string, LessonTestSnapshot>;
+  moduleTestBest: number | null;
+};
+
+function clampPct(v: unknown): number | null {
+  const n = Math.round(Number(v));
+  if (!Number.isFinite(n)) return null;
+  return Math.min(100, Math.max(0, n));
+}
+
+function cleanId(v: unknown): string {
+  return typeof v === 'string' ? v.slice(0, MAX_LESSON_ID_LEN) : '';
+}
+
+/** Valida/normaliza um instantâneo vindo do cliente ou da BD. */
+export function sanitizeModuleSnapshot(raw: unknown): ModuleProgressSnapshot | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const r = raw as Record<string, unknown>;
+  const moduleId = typeof r.moduleId === 'string' ? r.moduleId.slice(0, 8) : '';
+  if (!/^\d{1,2}$/.test(moduleId)) return null;
+
+  const totalRaw = Math.round(Number(r.lessonsTotal));
+  const lessonsTotal = Number.isFinite(totalRaw)
+    ? Math.min(MAX_LESSONS_TOTAL, Math.max(0, totalRaw))
+    : 0;
+
+  const doneRaw = Array.isArray(r.lessonsDone) ? r.lessonsDone : [];
+  const lessonsDone = [...new Set(doneRaw.map(cleanId).filter(Boolean))].slice(
+    0,
+    MAX_LESSONS_TOTAL,
+  );
+
+  const lessonTests: Record<string, LessonTestSnapshot> = {};
+  if (r.lessonTests && typeof r.lessonTests === 'object') {
+    for (const [k, v] of Object.entries(r.lessonTests as Record<string, unknown>)) {
+      const key = cleanId(k);
+      if (!key || !v || typeof v !== 'object') continue;
+      const rec = v as Record<string, unknown>;
+      const best = clampPct(rec.best) ?? 0;
+      const attemptsRaw = Math.round(Number(rec.attempts));
+      lessonTests[key] = {
+        best,
+        attempts: Number.isFinite(attemptsRaw) ? Math.min(9999, Math.max(0, attemptsRaw)) : 0,
+        passed: rec.passed === true || best >= MODULE_PASS_MARK,
+      };
+      if (Object.keys(lessonTests).length >= MAX_LESSONS_TOTAL) break;
+    }
+  }
+
+  return {
+    moduleId,
+    lessonsTotal,
+    lessonsDone,
+    lessonTests,
+    moduleTestBest: clampPct(r.moduleTestBest),
+  };
+}
+
+/**
+ * Mescla dois instantâneos do mesmo módulo com a régua "nunca
+ * rebaixa": união das aulas feitas, maior total conhecido, melhor
+ * nota em cada teste, passed = OU lógico, melhor prova de módulo.
+ * É a mesma filosofia da mescla do progresso de estudo
+ * (lib/progressServer.ts): quem estudou offline ou noutro aparelho
+ * não perde nada.
+ */
+export function mergeModuleSnapshots(
+  a: ModuleProgressSnapshot,
+  b: ModuleProgressSnapshot,
+): ModuleProgressSnapshot {
+  const lessonTests: Record<string, LessonTestSnapshot> = {};
+  const keys = new Set([...Object.keys(a.lessonTests), ...Object.keys(b.lessonTests)]);
+  for (const k of keys) {
+    const x = a.lessonTests[k];
+    const y = b.lessonTests[k];
+    if (x && y) {
+      lessonTests[k] = {
+        best: Math.max(x.best, y.best),
+        attempts: Math.max(x.attempts, y.attempts),
+        passed: x.passed || y.passed,
+      };
+    } else {
+      lessonTests[k] = (x ?? y)!;
+    }
+  }
+  return {
+    moduleId: a.moduleId,
+    lessonsTotal: Math.max(a.lessonsTotal, b.lessonsTotal),
+    lessonsDone: [...new Set([...a.lessonsDone, ...b.lessonsDone])],
+    lessonTests,
+    moduleTestBest:
+      a.moduleTestBest === null
+        ? b.moduleTestBest
+        : b.moduleTestBest === null
+          ? a.moduleTestBest
+          : Math.max(a.moduleTestBest, b.moduleTestBest),
+  };
+}
+
+/** Módulo concluído na régua da casa (aulas todas + prova ≥70%). */
+export function isModuleComplete(snap: ModuleProgressSnapshot | undefined): boolean {
+  if (!snap) return false;
+  if (snap.lessonsTotal <= 0) return false;
+  if (snap.lessonsDone.length < snap.lessonsTotal) return false;
+  return snap.moduleTestBest !== null && snap.moduleTestBest >= MODULE_PASS_MARK;
+}
+
+export type CompletionEvaluation = {
+  complete: boolean;
+  modulesComplete: number;
+  modulesTotal: number;
+  finalRequired: boolean;
+  finalPassed: boolean | null; // null = curso sem Prova Final da casa
+};
+
+/**
+ * Avalia a conclusão de um curso a partir dos instantâneos do
+ * servidor. `finalBestPct` é a melhor nota da Prova Final LIDA DO
+ * SERVIDOR (CourseFinalStanding) — nunca declarada pelo cliente.
+ * Cursos fora do registro K-17 não têm Prova Final verificável no
+ * servidor: a conclusão deles é a regra de completion.ts (módulos).
+ */
+export function evaluateCourseCompletion(args: {
+  course: FamCourse;
+  snapshots: ModuleProgressSnapshot[];
+  finalRequired: boolean;
+  finalPassMark: number;
+  finalBestPct: number | null;
+}): CompletionEvaluation {
+  const byModule = new Map(args.snapshots.map((s) => [s.moduleId, s]));
+  let modulesComplete = 0;
+  for (const mod of args.course.modules) {
+    if (isModuleComplete(byModule.get(mod.id))) modulesComplete++;
+  }
+  const allModules = modulesComplete === args.course.modules.length;
+  const finalPassed = args.finalRequired
+    ? args.finalBestPct !== null && args.finalBestPct >= args.finalPassMark
+    : null;
+  return {
+    complete: allModules && (finalPassed === null || finalPassed),
+    modulesComplete,
+    modulesTotal: args.course.modules.length,
+    finalRequired: args.finalRequired,
+    finalPassed,
+  };
+}

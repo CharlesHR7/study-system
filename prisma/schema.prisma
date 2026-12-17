@@ -11,6 +11,13 @@ model User {
   id            String         @id @default(cuid())
   email         String         @unique
   username      String?
+  // Nome legal completo (Fase 1 do enquadramento FAA, 16/dez/2026):
+  // o aluno escreve-o nas definições da conta e é o nome que o
+  // certificado de conclusão imprime. Coluna criada por
+  // ~/workspace/hangar101/faa-fase1-prod.sql; o acesso em código é
+  // RAW SQL fail-soft (lib/userNameServer.ts) — sem a coluna, o
+  // certificado cai pro username com aviso ao aluno.
+  fullName      String?
   passwordHash  String
   createdAt     DateTime       @default(now())
 
@@ -374,6 +381,49 @@ model CourseFinalStanding {
 
   @@id([userId, course])
   @@index([course])
+}
+
+// Registo de progresso de curso NO SERVIDOR (Fase 1 do enquadramento
+// FAA, 16/dez/2026): uma linha por (aluno, curso, módulo) com as
+// aulas concluídas, os testes rápidos de lição e a melhor nota da
+// prova do módulo — o espelho server-side do que vivia só no
+// localStorage (lib/fam/completion.ts). O acesso em código é RAW SQL
+// fail-soft (lib/fam/completionServer.ts, padrão CourseMedal) e as
+// tabelas são criadas por ~/workspace/hangar101/faa-fase1-prod.sql.
+// lessonsDone/lessonTests viajam como JSON (texto), como as folhas
+// de respostas do StudySession.
+model CourseModuleProgress {
+  id             String   @id @default(cuid())
+  userId         String
+  course         String // slug do curso: 'hf1', 'a220', ...
+  moduleId       String // id do módulo no metadata: '00'..'16'
+  lessonsTotal   Int      @default(0)
+  lessonsDone    String   @default("[]") // JSON: ids das secções concluídas
+  lessonTests    String   @default("{}") // JSON: { topicCode: {best, attempts, passed} }
+  moduleTestBest Int? // melhor % da prova do módulo (declarada pelo motor local)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([userId, course, moduleId])
+  @@index([userId, course])
+}
+
+// Conclusão de curso registada no servidor: nasce UMA vez, quando a
+// avaliação (lib/fam/completionRules.ts) confirma todos os módulos
+// concluídos + Prova Final aprovada (nos cursos do registro K-17, com
+// a nota lida de CourseFinalStanding). É a linha que o certificado de
+// conclusão (lib/fam/courseCompliance.ts) imprime. certificateId é o
+// número público do certificado.
+model CourseCompletion {
+  id            String   @id @default(cuid())
+  userId        String
+  course        String
+  certificateId String   @unique
+  finalPct      Int? // melhor % da Prova Final à data da conclusão (cursos K-17)
+  completedAt   DateTime @default(now())
+
+  @@unique([userId, course])
+  @@index([userId])
 }
 
 // Progresso do aluno no servidor (Charles, 30/nov/2026): espelho do

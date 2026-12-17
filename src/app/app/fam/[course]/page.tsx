@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 
 import { getFamCourse } from '@/lib/fam/courses';
+import FamProgressSync from '@/components/fam/FamProgressSync';
 import CoursePageClient from './CoursePageClient';
 
 export default async function FamCoursePage({
@@ -11,5 +12,11 @@ export default async function FamCoursePage({
   const { course: slug } = await params;
   const course = getFamCourse(slug);
   if (!course) notFound();
-  return <CoursePageClient slug={course.slug} />;
+  return (
+    <>
+      {/* Sincronização do progresso com o servidor (Fase 1 FAA). */}
+      <FamProgressSync courseSlug={course.slug} />
+      <CoursePageClient slug={course.slug} />
+    </>
+  );
 }

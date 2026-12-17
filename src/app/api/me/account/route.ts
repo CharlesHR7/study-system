@@ -9,6 +9,7 @@ import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
 import { getReviewerGrantScope } from '@/lib/grants';
 import { isSiteAdmin } from '@/lib/siteAdmin';
+import { getUserFullName } from '@/lib/userNameServer';
 
 // Painel completo do usuário ("My Account"): agrega SOMENTE o que o
 // schema realmente guarda — conta, acessos/compras (entitlements e
@@ -148,10 +149,15 @@ export async function GET() {
   // servidor — a página só desenha a entrada quando isto é true.
   const siteAdmin = await isSiteAdmin(user.email);
 
+  // Nome legal (Fase 1 FAA, 16/dez/2026): RAW SQL fail-soft — sem a
+  // coluna em produção, fullName volta null e a conta renderiza igual.
+  const fullName = await getUserFullName(userId);
+
   return NextResponse.json({
     ok: true,
     user: {
       name: user.username,
+      fullName,
       email: user.email,
       memberSince: user.createdAt.toISOString(),
     },
