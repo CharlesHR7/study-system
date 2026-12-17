@@ -135,7 +135,12 @@ console.log('static guards');
 const schema = fs.readFileSync('prisma/schema.prisma', 'utf8');
 check('schema declares CourseModuleProgress', schema.includes('model CourseModuleProgress'));
 check('schema declares CourseCompletion', schema.includes('model CourseCompletion'));
-check('schema declares User.fullName', /model User \{[\s\S]*?fullName\s+String\?/.test(schema));
+// HOTFIX 16/dez/2026 (incidente /app): enquanto o faa-fase1-prod.sql
+// NÃO tiver corrido em produção, o schema NÃO pode declarar as
+// colunas novas de User — o cliente gerado incluí-las-ia em todos os
+// SELECT por omissão e a BD sem as colunas responde P2022, derrubando
+// as páginas autenticadas. Quando o SQL correr, inverter esta guarda.
+check('schema does NOT declare User.fullName before the prod SQL runs (hotfix guard)', !/model User \{[\s\S]*?fullName\s+String\?/.test(schema));
 
 const sql = fs.readFileSync('../faa-fase1-prod.sql', 'utf8');
 check('prod SQL creates CourseModuleProgress', sql.includes('CREATE TABLE IF NOT EXISTS "CourseModuleProgress"'));
@@ -171,7 +176,7 @@ check('certificate keeps the K-17 boundary (no medal confusion in doc)', !certPa
 
 console.log('profile extension (owner: "os dois", 16/dez/2026 21:13 CST)');
 for (const col of ['country', 'licenceType', 'licenceNumber', 'employer']) {
-  check(`schema declares User.${col}`, new RegExp(`model User \\{[\\s\\S]*?${col}\\s+String\\?`).test(schema));
+  check(`schema does NOT declare User.${col} before the prod SQL runs (hotfix guard)`, !new RegExp(`model User \\{[\\s\\S]*?${col}\\s+String\\?`).test(schema));
   check(`prod SQL adds "${col}" column`, sql.includes(`ADD COLUMN IF NOT EXISTS "${col}"`));
 }
 
