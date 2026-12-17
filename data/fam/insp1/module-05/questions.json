@@ -1028,5 +1028,396 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "For life-limited parts the paper is the airworthiness: a history gap means the life is unproven, and unproven life cannot be averaged, estimated, or signed for.",
+   "whyOthersAreWrong": {
+    "A": "Appearance cannot prove consumed cycles or hours.",
+    "B": "Life is not discounted by guesswork; it is proven or it is not usable.",
+    "D": "A telephone assurance is not a certified record and breaks the chain it claims to repair."
+   }
+  },
+  "id": "INSP1-M05-016",
+  "options": [
+   {
+    "id": "A",
+    "text": "if it passes a detailed visual inspection when examined on the receiving bench"
+   },
+   {
+    "id": "B",
+    "text": "if its remaining life is reduced by the full length of the two-year history gap"
+   },
+   {
+    "id": "C",
+    "text": "only when its life is proven from certified sources — unproven life cannot be signed for"
+   },
+   {
+    "id": "D",
+    "text": "if the previous operator confirms its complete history verbally by telephone"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "A life-limited part is offered with complete paperwork except a two-year gap in its history. The part may be installed…",
+  "tags": [
+   "records",
+   "life-limited parts"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.6",
+  "tcTopicTitle": "Inspecting the Records: Logbooks, Status and Life",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.6",
+    "title": "Inspecting the Records: Logbooks, Status and Life"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Records inspection works the chain: serial identity matches the plates, history is complete, directives show compliance, and inspections are current and properly signed.",
+   "whyOthersAreWrong": {
+    "B": "Presentation is not proof; a tidy binder can hide a broken chain.",
+    "C": "Those are commercial and operational matters outside the maintenance record's proof.",
+    "D": "Those belong to flight preparation, not records inspection."
+   }
+  },
+  "id": "INSP1-M05-017",
+  "options": [
+   {
+    "id": "A",
+    "text": "Identity, history, compliance, and currency of the records against the hardware"
+   },
+   {
+    "id": "B",
+    "text": "Handwriting, binding, filing order, and page count"
+   },
+   {
+    "id": "C",
+    "text": "The operator's insurance, leasing terms, and crew qualifications"
+   },
+   {
+    "id": "D",
+    "text": "Fuel state, payload, and the next sector's weather"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.6"
+   },
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "5.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which set correctly lists what a records inspection verifies?",
+  "tags": [
+   "records",
+   "inspection"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.6",
+  "tcTopicTitle": "Inspecting the Records: Logbooks, Status and Life",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.6",
+    "title": "Inspecting the Records: Logbooks, Status and Life"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Receiving inspection is where a bad chain is cheapest to break: the part waits while tag, card, and release documents are reconciled from evidence.",
+   "whyOthersAreWrong": {
+    "A": "Recency does not outrank a serial-number conflict.",
+    "B": "Age does not outrank it either; neither witness wins by seniority.",
+    "D": "Quiet correction destroys the evidence needed to find which document is wrong."
+   }
+  },
+  "id": "INSP1-M05-018",
+  "options": [
+   {
+    "id": "A",
+    "text": "accept the tag at face value, since it is the most recent document"
+   },
+   {
+    "id": "B",
+    "text": "accept the card at face value, since it is the older document"
+   },
+   {
+    "id": "C",
+    "text": "quarantine the part and resolve the disagreement from independent evidence first"
+   },
+   {
+    "id": "D",
+    "text": "correct whichever of the two documents appears to be in the wrong"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "A serviceable tag on a received component disagrees with its history card on serial number. The receiving inspector should…",
+  "tags": [
+   "records",
+   "receiving inspection"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.6",
+  "tcTopicTitle": "Inspecting the Records: Logbooks, Status and Life",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.6",
+    "title": "Inspecting the Records: Logbooks, Status and Life"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Work that exists in metal but not in any record is orphan work: its standard cannot be proven, and it is as serious as its mirror image, phantom work.",
+   "whyOthersAreWrong": {
+    "A": "Phantom work is the reverse — an entry for work the evidence contradicts.",
+    "C": "A transparent amendment is a legible, signed correction, not missing paperwork.",
+    "D": "Sampling is a programme technique, not a name for unrecorded maintenance."
+   }
+  },
+  "id": "INSP1-M05-019",
+  "options": [
+   {
+    "id": "A",
+    "text": "phantom work — a record entry for work that was not performed"
+   },
+   {
+    "id": "B",
+    "text": "orphan work — maintenance performed but nowhere recorded"
+   },
+   {
+    "id": "C",
+    "text": "a transparent amendment — a dated, signed correction that leaves the original entry legible"
+   },
+   {
+    "id": "D",
+    "text": "a sampling finding — a condition found on selected aircraft under a sampling programme"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "Fresh sealant and disturbed fasteners show a component was replaced, but no entry exists anywhere. This is…",
+  "tags": [
+   "records",
+   "orphan work"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.7",
+  "tcTopicTitle": "When Paper and Metal Disagree",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.7",
+    "title": "When Paper and Metal Disagree"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Freeze, compare, escalate: silent correction converts a discrepancy into a deception and destroys the evidence the resolution needs.",
+   "whyOthersAreWrong": {
+    "A": "Rewriting a figure is exactly the quiet correction the method forbids.",
+    "C": "An informal fix by the author erases the trail and the independence of the check.",
+    "D": "A totals conflict is a present finding, not a future observation."
+   }
+  },
+  "id": "INSP1-M05-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "rewrite the lower figure neatly so that it matches the higher one shown"
+   },
+   {
+    "id": "B",
+    "text": "freeze the state — no quiet corrections — compare all witnesses and escalate in writing"
+   },
+   {
+    "id": "C",
+    "text": "ask the person who wrote the original entry to fix it before the next flight"
+   },
+   {
+    "id": "D",
+    "text": "note the difference mentally and check it again at the next scheduled check"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "On discovering that a logbook total decreases between two documents, the inspector's first act is to…",
+  "tags": [
+   "records",
+   "discrepancy"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.7",
+  "tcTopicTitle": "When Paper and Metal Disagree",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.7",
+    "title": "When Paper and Metal Disagree"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Most discrepancies are haste and transcription, not forgery; factual, evidence-first questioning gets the truth and keeps evidence flowing in future.",
+   "whyOthersAreWrong": {
+    "A": "Accusation first teaches people to hide discrepancies, and most are honest errors.",
+    "C": "Withholding leaves an unproven aircraft flying on a known question.",
+    "D": "The resolution belongs to the system — quality and engineering — not to a private conversation."
+   }
+  },
+  "id": "INSP1-M05-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "announcing at once that a record has been falsified, and demanding to know the culprit"
+   },
+   {
+    "id": "B",
+    "text": "showing the documents and the part, stating the difference factually, and asking what explains it"
+   },
+   {
+    "id": "C",
+    "text": "withholding the finding quietly until the annual audit at the end of the current year"
+   },
+   {
+    "id": "D",
+    "text": "discussing it only in private with the one person suspected of making the error"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "A discrepancy is most likely to be resolved truthfully when the inspector raises it by…",
+  "tags": [
+   "records",
+   "communication"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.7",
+  "tcTopicTitle": "When Paper and Metal Disagree",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.7",
+    "title": "When Paper and Metal Disagree"
+   }
+  ],
+  "version": 1
  }
 ]

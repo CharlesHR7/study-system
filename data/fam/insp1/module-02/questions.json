@@ -1037,5 +1037,414 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Penetrant works by capillary action into openings at the surface; a defect that does not break the surface holds no penetrant and gives no indication.",
+   "whyOthersAreWrong": {
+    "A": "Penetrant has no subsurface reach at all, shallow or otherwise.",
+    "C": "Penetrant works on almost any non-porous material, magnetic or not.",
+    "D": "Echoes belong to ultrasonic inspection, not penetrant."
+   }
+  },
+  "id": "INSP1-M02-016",
+  "options": [
+   {
+    "id": "A",
+    "text": "lie within the first millimetre below the surface"
+   },
+   {
+    "id": "B",
+    "text": "are open to the surface of the part"
+   },
+   {
+    "id": "C",
+    "text": "occur in ferromagnetic materials only"
+   },
+   {
+    "id": "D",
+    "text": "reflect sound back to a transducer"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.6"
+   },
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "A penetrant inspection can only find defects that…",
+  "tags": [
+   "ndt",
+   "penetrant"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "The NDT Toolbox I: Surface Methods",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.6",
+    "title": "The NDT Toolbox I: Surface Methods"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Magnetic particle inspection depends on flux leakage in a magnetised ferromagnetic material; aluminium cannot be magnetised, so the method is blind on it.",
+   "whyOthersAreWrong": {
+    "A": "Particle adherence is not the issue; there is no leakage field to gather them.",
+    "C": "Ultraviolet light is used with fluorescent media on suitable materials without restriction of that kind.",
+    "D": "Radiography is one option among several; the reason MPI fails is the missing magnetism."
+   }
+  },
+  "id": "INSP1-M02-017",
+  "options": [
+   {
+    "id": "A",
+    "text": "aluminium is too soft for the particles to adhere"
+   },
+   {
+    "id": "B",
+    "text": "the method requires a ferromagnetic material to carry the field"
+   },
+   {
+    "id": "C",
+    "text": "the ultraviolet light cannot be used near aluminium"
+   },
+   {
+    "id": "D",
+    "text": "aluminium parts are always inspected by radiography instead"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "Magnetic particle inspection gives no useful result on an aluminium fitting because…",
+  "tags": [
+   "ndt",
+   "magnetic particle"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "The NDT Toolbox I: Surface Methods",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.6",
+    "title": "The NDT Toolbox I: Surface Methods"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Eddy current results are interpreted against a reference standard with known defects; the setup is proven on the standard before and after the work.",
+   "whyOthersAreWrong": {
+    "B": "Using the aircraft itself as the standard destroys the comparison the method depends on.",
+    "C": "A penetrant pass says nothing about eddy current sensitivity or settings.",
+    "D": "A certificate documents the probe; it does not calibrate the setup on the day."
+   }
+  },
+  "id": "INSP1-M02-018",
+  "options": [
+   {
+    "id": "A",
+    "text": "a reference standard containing known defects"
+   },
+   {
+    "id": "B",
+    "text": "the first aircraft hole, used as its own standard"
+   },
+   {
+    "id": "C",
+    "text": "a part that has already passed a penetrant check"
+   },
+   {
+    "id": "D",
+    "text": "the calibration certificate supplied with the probe"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.6"
+   }
+  ],
+  "status": "draft",
+  "stem": "Before an eddy current inspection of fastener holes, the setup must be proven on…",
+  "tags": [
+   "ndt",
+   "eddy current",
+   "calibration"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "The NDT Toolbox I: Surface Methods",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.6",
+    "title": "The NDT Toolbox I: Surface Methods"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Bond testing uses ultrasonic echoes to check that bonded faces remain joined; a disbond changes the echo the instrument reads.",
+   "whyOthersAreWrong": {
+    "A": "Paint thickness is a coating measurement, not a bond test.",
+    "C": "Ultrasonics can suggest water in some setups, but the bond test's question is the joint itself.",
+    "D": "Fastener torque is verified by mechanical means, not by a bond test."
+   }
+  },
+  "id": "INSP1-M02-019",
+  "options": [
+   {
+    "id": "A",
+    "text": "the surface paint has the correct thickness"
+   },
+   {
+    "id": "B",
+    "text": "the layers of the structure are still joined along the bond line"
+   },
+   {
+    "id": "C",
+    "text": "the core contains no trapped moisture at all"
+   },
+   {
+    "id": "D",
+    "text": "the fasteners around the panel are correctly torqued"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.7"
+   },
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "An ultrasonic bond test on a sandwich panel primarily answers whether…",
+  "tags": [
+   "ndt",
+   "ultrasonic",
+   "bond test"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.7",
+  "tcTopicTitle": "The NDT Toolbox II: Volume, Bonds and the Borescope",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.7",
+    "title": "The NDT Toolbox II: Volume, Bonds and the Borescope"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Coverage is part of the evidence. An unexamined area is a gap to be closed by access, a complementary method, or disassembly — not ignored.",
+   "whyOthersAreWrong": {
+    "A": "A pass on part of the area says nothing about the part never examined.",
+    "B": "The valid results stand; what is missing is coverage, not the whole task.",
+    "D": "Confidence is not evidence; the gap must be closed physically or by another method."
+   }
+  },
+  "id": "INSP1-M02-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "complete, because the area that was examined passed without any findings at all"
+   },
+   {
+    "id": "B",
+    "text": "invalid in full, requiring the whole inspection task to be repeated from the start"
+   },
+   {
+    "id": "C",
+    "text": "incomplete evidence: the unexamined area must be closed by access, another method, or disassembly"
+   },
+   {
+    "id": "D",
+    "text": "acceptable if the specialist signs a formal statement of confidence in the result"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "An NDT report states results for a gear rib but is silent about one face that could not be reached. The inspector should treat the report as…",
+  "tags": [
+   "ndt",
+   "coverage",
+   "reporting"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.7",
+  "tcTopicTitle": "The NDT Toolbox II: Volume, Bonds and the Borescope",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.7",
+    "title": "The NDT Toolbox II: Volume, Bonds and the Borescope"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Recorded images let condition be trended: a nick growing between intervals is actionable information before it reaches a limit.",
+   "whyOthersAreWrong": {
+    "B": "Borescope findings are judged against limits on the day as well; trending adds to, not replaces, that judgement.",
+    "C": "Records support the aircraft's history, but the inspection purpose is the trend, not a sale.",
+    "D": "A single image is interpretable; comparison adds the dimension of change over time."
+   }
+  },
+  "id": "INSP1-M02-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "To build a trend: change across intervals can matter before a limit is reached"
+   },
+   {
+    "id": "B",
+    "text": "Because the regulations forbid any pass/fail decision from a borescope"
+   },
+   {
+    "id": "C",
+    "text": "To allow the images to be transferred with the aircraft at lease return"
+   },
+   {
+    "id": "D",
+    "text": "Because a single image cannot be interpreted without a second one"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.7"
+   },
+   {
+    "area": "Nondestructive inspection",
+    "doc": "FAA AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are borescope images recorded and compared between intervals, rather than simply passed or failed on the day?",
+  "tags": [
+   "ndt",
+   "borescope",
+   "trend"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.7",
+  "tcTopicTitle": "The NDT Toolbox II: Volume, Bonds and the Borescope",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.7",
+    "title": "The NDT Toolbox II: Volume, Bonds and the Borescope"
+   }
+  ],
+  "version": 1
  }
 ]
