@@ -169,7 +169,13 @@ walk("data");
 // Partes VI/VII (+85). Auditoria técnica independente de 100% das
 // chaves novas antes da consolidação. Relatório em
 // auditoria/relatorio-onda3-superar-m2canada-2026-12-16.md.
-check(draft === 18938, `draft count is 18,938 (got ${draft})`);
+// Piloto INSP One nível de referência (16/dez/2026, branch
+// piloto-insp-nivel-referencia-2026-12-16): +36 draft → 18,974.
+// O curso Training piloto do enquadramento FAA cresce de 117 para
+// 153 questões (12 lições novas: NDT I/II, medição, sentidos,
+// corrosão I/II, registos I/II, eventos anormais, reparações,
+// heavy check, capstone de registos) rumo às ≥8 h medidas.
+check(draft === 18974, `draft count is 18,974 (got ${draft})`);
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 
