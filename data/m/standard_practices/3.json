@@ -1469,5 +1469,575 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Specifications and standards",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.1",
+    "title": "Specifications and standards"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter — standard parts",
+    "note": "A standard part is manufactured in complete conformance to an established industry or U.S. Government specification."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C04"
+  ],
+  "id": "SP-030-024",
+  "stem": "A part qualifies as a 'standard part' for aircraft use when it is manufactured in complete conformance with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The installing technician's own shop drawing, using material certified to be of equivalent strength and hardness"
+   },
+   {
+    "id": "B",
+    "text": "A written approval issued by the aircraft owner accepting the part for that one specific installation only"
+   },
+   {
+    "id": "C",
+    "text": "Any commercial catalogue specification written for general industrial hardware of the same size and thread form"
+   },
+   {
+    "id": "D",
+    "text": "An established industry or U.S. Government specification covering design, manufacture, and uniform identification"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A standard part is one manufactured in complete conformance to an established industry or U.S. Government specification that includes design, manufacturing, and uniform identification requirements — for example AN, MS, and NAS hardware.",
+   "whyOthersAreWrong": {
+    "A": "A shop drawing made by the installer is not an established specification and gives no uniform identification or traceability.",
+    "B": "An owner's approval cannot turn a nonstandard part into a standard part; conformance to the specification is what qualifies it.",
+    "C": "General industrial hardware specifications are not established aircraft standard-part specifications, even if the part looks identical."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Rivets",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Rivets"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "2017-T4 and 2024-T4 rivets are icebox rivets: refrigerated after heat treatment to retard natural age hardening."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C04"
+  ],
+  "id": "SP-030-025",
+  "stem": "Rivets made of 2017-T4 or 2024-T4 alloy are called 'icebox rivets' because, after solution heat treatment, they must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Driven while still frozen solid, so that the manufactured head forms without cracking"
+   },
+   {
+    "id": "B",
+    "text": "Annealed in an ice-water quench immediately before each individual rivet is driven"
+   },
+   {
+    "id": "C",
+    "text": "Kept refrigerated to retard age hardening, and driven promptly after removal from refrigeration"
+   },
+   {
+    "id": "D",
+    "text": "Stored at room temperature for at least 30 days so that age hardening is fully complete"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "These alloys age-harden at room temperature soon after quenching. Refrigeration retards that hardening, keeping the rivets soft enough to drive; once removed, they must be driven within the time limit given in the data before they harden.",
+   "whyOthersAreWrong": {
+    "A": "Rivets are not driven frozen; refrigeration only slows hardening, and the rivet is driven after removal, not while frozen solid.",
+    "B": "No ice-water anneal is performed before driving; annealing is a separate furnace process and is not part of icebox rivet use.",
+    "D": "Thirty days at room temperature would leave the rivets fully age-hardened and too hard to drive properly — the opposite of the intent."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Threaded fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Threaded fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 3",
+    "note": "A self-locking nut that has lost its prevailing torque must not be reused."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C04"
+  ],
+  "id": "SP-030-026",
+  "stem": "A friction-type self-locking nut that has been removed from a bolt may be reused only if:",
+  "options": [
+   {
+    "id": "A",
+    "text": "It has been installed fewer than three times, regardless of the locking torque it now develops"
+   },
+   {
+    "id": "B",
+    "text": "It is heated before installation so that the locking feature expands back to size"
+   },
+   {
+    "id": "C",
+    "text": "A new fibre or nylon insert is pressed into the nut body before it is installed again"
+   },
+   {
+    "id": "D",
+    "text": "Its locking element still develops at least the specified minimum prevailing torque on the bolt"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Reuse depends on condition, not on a count of installations: the nut must still grip the bolt with at least the minimum prevailing (friction) torque specified for its size. If it can be run down past the locking element without that resistance, it is rejected.",
+   "whyOthersAreWrong": {
+    "A": "There is no fixed number of permitted reuses; a nut is judged by the prevailing torque it still develops.",
+    "B": "Heating does not restore a self-locking nut and can damage the insert and the nut's temper.",
+    "C": "Inserts in this type of nut are not replaceable; a nut with a worn-out locking element is discarded as a unit."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Special fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.4",
+    "title": "Special fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Friction-lock blind rivets: stems may loosen in service; use is restricted."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C04"
+  ],
+  "id": "SP-030-027",
+  "stem": "The use of friction-lock (non-structural) blind rivets in aircraft is restricted mainly because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Their stems may work loose and drop out in service, leaving the rivet with little of its rated strength"
+   },
+   {
+    "id": "B",
+    "text": "They can only be installed with a powered rivet gun that most maintenance shops do not possess"
+   },
+   {
+    "id": "C",
+    "text": "They are made only in one diameter, which prevents their use in most standard repair layouts"
+   },
+   {
+    "id": "D",
+    "text": "Their heads corrode rapidly in contact with aluminum sheet, even when the finish is intact"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In a friction-lock blind rivet the stem is held only by friction. Vibration can loosen it, and if the stem drops out the rivet loses most of its strength — so these rivets are limited to approved, non-critical applications and are not used where a lost stem could cause damage.",
+   "whyOthersAreWrong": {
+    "B": "They are installed with ordinary hand or powered pull tools; tooling availability is not the reason for the restriction.",
+    "C": "They are produced in several standard diameters; size availability is not the limiting factor.",
+    "D": "Their materials are compatible with aluminum structure when correctly selected; galvanic attack is not the stated reason for restricting them."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Cables and turnbuckles",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.5",
+    "title": "Cables and turnbuckles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 8",
+    "note": "A correctly swaged terminal develops 100 percent of the cable breaking strength."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "id": "SP-030-028",
+  "stem": "A properly swaged terminal fitted to an aircraft control cable develops what proportion of the cable's rated breaking strength?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 75 percent of the cable's breaking strength"
+   },
+   {
+    "id": "B",
+    "text": "About 80 percent of the cable's breaking strength"
+   },
+   {
+    "id": "C",
+    "text": "About 90 percent of the cable's breaking strength"
+   },
+   {
+    "id": "D",
+    "text": "The full 100 percent of the cable's breaking strength"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Swaged terminals are designed and proof-tested so that a correctly made swage develops the full rated breaking strength of the cable — the terminal is not the weak link in the assembly.",
+   "whyOthersAreWrong": {
+    "A": "75 percent would make the terminal the weak point of the run; a correct swage develops full cable strength.",
+    "B": "80 percent understates it; the swaged terminal is rated at the full strength of the cable.",
+    "C": "90 percent is closer but still wrong; the standard for a proper swage is 100 percent of cable strength."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Bearings and seals",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.6",
+    "title": "Bearings and seals"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter — bearing inspection",
+    "note": "A bearing that is rough, noisy, or binds when rotated slowly by hand after cleaning must be rejected."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-029",
+  "stem": "After cleaning, a ball bearing is rotated slowly by hand during inspection. It feels rough, binds slightly, and is noisy. The correct action is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reject the bearing and remove it from service"
+   },
+   {
+    "id": "B",
+    "text": "Pack it with extra grease to quiet it and return it to service"
+   },
+   {
+    "id": "C",
+    "text": "Run it at high speed for several minutes to polish the races smooth"
+   },
+   {
+    "id": "D",
+    "text": "Soak it in penetrating oil overnight and install it if it feels smoother"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Roughness, binding, or noise on slow hand rotation indicates damaged balls, rollers, or races. Such a bearing is unserviceable and must be rejected; no amount of lubricant or running-in restores a damaged race.",
+   "whyOthersAreWrong": {
+    "B": "Extra grease can mask the noise temporarily but does not repair brinelled or spalled races, and the bearing will fail in service.",
+    "C": "Running a damaged bearing at speed worsens the damage and can destroy the bearing outright.",
+    "D": "Penetrating oil does not repair surface damage; a bearing that only 'feels smoother' is still unserviceable."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.7",
+  "tcTopicTitle": "Gears and ratios",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.7",
+    "title": "Gears and ratios"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 3 — Mathematics: ratios, gear ratio and speed ratio",
+    "note": "Output speed = input speed x (driver teeth / driven teeth) = 1600 x 24/96 = 400 RPM; ratio 4:1 reduction."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-030",
+  "stem": "A 24-tooth gear turning at 1,600 RPM drives a 96-tooth gear. What are the output speed and the gear ratio?",
+  "options": [
+   {
+    "id": "A",
+    "text": "400 RPM, a 4:1 speed reduction"
+   },
+   {
+    "id": "B",
+    "text": "400 RPM, a 1:4 speed increase"
+   },
+   {
+    "id": "C",
+    "text": "533 RPM, a 3:1 speed reduction"
+   },
+   {
+    "id": "D",
+    "text": "6,400 RPM, a 4:1 speed increase"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Gear ratio = driven teeth / driver teeth = 96 / 24 = 4, so the ratio is 4:1. Output speed = 1,600 x (24 / 96) = 400 RPM. The larger gear turns more slowly, so it is a reduction.",
+   "whyOthersAreWrong": {
+    "B": "The speed figure is right but the direction is wrong: the big gear turns slower, which is a reduction, not an increase.",
+    "C": "533 RPM would come from a 3:1 ratio (72 driven teeth); with 96 teeth the ratio is 4:1 and the speed is 400 RPM.",
+    "D": "6,400 RPM reverses the ratio — that would be the speed if the 96-tooth gear drove the 24-tooth gear."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.8",
+  "tcTopicTitle": "Electrical hardware",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.8",
+    "title": "Electrical hardware"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter — aircraft wire sizes",
+    "note": "In the AWG system, a larger gauge number means a smaller wire diameter and lower current capacity."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "V07"
+  ],
+  "id": "SP-030-031",
+  "stem": "Aircraft wire is sized by the American Wire Gauge (AWG) system. As the AWG number of a wire increases, its diameter and current-carrying capacity:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both increase, in direct proportion to the gauge number"
+   },
+   {
+    "id": "B",
+    "text": "Remain unchanged, because the number identifies insulation type only"
+   },
+   {
+    "id": "C",
+    "text": "Both decrease, because a larger gauge number means a smaller wire"
+   },
+   {
+    "id": "D",
+    "text": "Change in opposite directions, the diameter rising as capacity falls"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AWG runs counter to intuition: the higher the gauge number, the smaller the wire. A 22 AWG wire is much thinner, and carries far less current, than a 10 AWG wire.",
+   "whyOthersAreWrong": {
+    "A": "The relationship is inverse, not direct; a bigger number is a smaller wire with less capacity.",
+    "B": "The gauge number is the conductor size designation, not an insulation code.",
+    "D": "Diameter and capacity fall together as the number rises; they do not move in opposite directions."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.9",
+  "tcTopicTitle": "Lines and fittings",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.9",
+    "title": "Lines and fittings"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 9 — Fluid Lines and Fittings: flexible hose installation",
+    "note": "The lay line along a hose must run straight after installation; a spiralled lay line shows the hose is twisted."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-032",
+  "stem": "A flexible hose has a coloured stripe, called the lay line, running along its length. During installation this line is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measure the exact length of hose to be cut from bulk stock"
+   },
+   {
+    "id": "B",
+    "text": "Mark the end of the hose that must face the direction of flow"
+   },
+   {
+    "id": "C",
+    "text": "Identify the maximum operating pressure rating of the hose"
+   },
+   {
+    "id": "D",
+    "text": "Show whether the hose has been twisted during installation"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The lay line is laid straight along the hose when it is manufactured. After installation it must still run straight; if it spirals around the hose, the hose is twisted, which shortens its service life and can loosen the fittings.",
+   "whyOthersAreWrong": {
+    "A": "Hose length is measured with a tape or rule, allowing the required slack; the lay line is not a measuring scale.",
+    "B": "The lay line carries no flow-direction information; flow direction, where it matters, is shown by other markings.",
+    "C": "Pressure rating is identified by the markings printed on the hose cover, not by the lay line."
+   }
+  },
+  "sheetIds": [
+   "C05"
+  ]
  }
 ]

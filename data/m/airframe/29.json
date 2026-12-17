@@ -943,5 +943,1076 @@
         "D": "The CVR records during flight operations generally, not only with the gear down."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.1",
+    "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.1",
+        "title": "Radio transceivers — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — VHF communication — line of sight"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-016",
+    "stem": "VHF radio communication range is essentially limited to line of sight because VHF signals",
+    "options": [
+      {
+        "id": "A",
+        "text": "are absorbed completely by the metal skin of the aircraft fuselage"
+      },
+      {
+        "id": "B",
+        "text": "require a satellite relay to carry every transmission between stations"
+      },
+      {
+        "id": "C",
+        "text": "can only be received by aircraft flying at the same altitude"
+      },
+      {
+        "id": "D",
+        "text": "travel in straight lines and do not follow the Earth's curvature"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "VHF waves travel straight and pass on into space rather than bending with the Earth, so range grows with altitude and is blocked by terrain — the familiar line-of-sight limit.",
+      "whyOthersAreWrong": {
+        "A": "The fuselage does not absorb the signal completely; external antennas radiate it freely.",
+        "C": "Aircraft at different altitudes communicate routinely within line of sight.",
+        "B": "Satellite relay is a separate satcom function; ordinary VHF airband is direct."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.1",
+    "tcTopicTitle": "Radio transceivers — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.1",
+        "title": "Radio transceivers — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — receiver squelch"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-017",
+    "stem": "The squelch control of a communication receiver is adjusted to",
+    "options": [
+      {
+        "id": "A",
+        "text": "tune the receiver automatically to the international emergency frequency"
+      },
+      {
+        "id": "B",
+        "text": "select automatically between the main antenna and the standby antenna"
+      },
+      {
+        "id": "C",
+        "text": "increase the output power of the transmitter for long-range calling"
+      },
+      {
+        "id": "D",
+        "text": "silence receiver noise until a signal strong enough to open the squelch arrives"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Squelch mutes the audio when only noise is present and opens when a real signal exceeds the set threshold, so the crew is not worn down by constant hiss.",
+      "whyOthersAreWrong": {
+        "A": "Frequency selection is done with the tuning controls, not the squelch.",
+        "C": "Squelch is a receiver function; it does not change transmitter power.",
+        "B": "Antenna selection is a separate switching function."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.2",
+    "tcTopicTitle": "Antennas — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.2",
+        "title": "Antennas — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — antenna polarisation — VHF"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-018",
+    "stem": "Aircraft VHF communication antennas are normally short vertical blades or whips because VHF airband signals are",
+    "options": [
+      {
+        "id": "A",
+        "text": "horizontally polarised, so the antenna elements must lie flat to catch them"
+      },
+      {
+        "id": "B",
+        "text": "vertically polarised, so the antenna must be vertical to match them"
+      },
+      {
+        "id": "C",
+        "text": "circularly polarised by every ground station that transmits on the airband"
+      },
+      {
+        "id": "D",
+        "text": "transmitted only by ground stations situated below the level of the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "An antenna works best when its orientation matches the polarisation of the signal; airband VHF is vertically polarised, so the airborne antenna stands vertical.",
+      "whyOthersAreWrong": {
+        "A": "Airband VHF is vertically, not horizontally, polarised.",
+        "C": "Ground airband stations do not use circular polarisation for ordinary voice communication.",
+        "D": "Signals arrive from stations at many bearings and elevations, not only from below."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.2",
+    "tcTopicTitle": "Antennas — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.2",
+        "title": "Antennas — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — GPS antenna placement"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-019",
+    "stem": "A GPS (GNSS) antenna is mounted on top of the fuselage, clear of obstructions, because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it needs a clear view of the sky to receive weak satellite signals from several directions"
+      },
+      {
+        "id": "B",
+        "text": "GPS signals are strong enough to penetrate the whole of the airframe structure easily"
+      },
+      {
+        "id": "C",
+        "text": "the upper fuselage stays cooler in the sun than any other part of the airframe"
+      },
+      {
+        "id": "D",
+        "text": "the regulations require every aircraft antenna to be fitted on the upper fuselage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Satellite navigation signals are extremely weak and effectively line-of-sight; a top mounting keeps wings, fuselage and tail from shadowing the satellites the receiver must track.",
+      "whyOthersAreWrong": {
+        "C": "Temperature is not the reason for the top mounting.",
+        "D": "Several antenna types (for example marker and some comm antennas) are mounted underneath; there is no such blanket rule.",
+        "B": "GPS signals are in fact very weak and are readily blocked by structure — that is why placement matters."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.2",
+    "tcTopicTitle": "Antennas — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.2",
+        "title": "Antennas — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — antenna length and frequency"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-020",
+    "stem": "Other things being equal, an antenna designed for a much higher frequency will be physically shorter than one for a low frequency because",
+    "options": [
+      {
+        "id": "A",
+        "text": "transmitters at higher frequencies are always built with much less output power"
+      },
+      {
+        "id": "B",
+        "text": "antennas for high frequencies can safely be made from much thinner material"
+      },
+      {
+        "id": "C",
+        "text": "antenna dimensions follow the wavelength, and higher frequency means a shorter wavelength"
+      },
+      {
+        "id": "D",
+        "text": "antennas for low frequencies must always be insulated from the aircraft structure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Efficient antennas are sized as a fraction of the wavelength (a quarter-wave whip, for example); as frequency rises the wavelength shortens, so the antenna shortens with it.",
+      "whyOthersAreWrong": {
+        "A": "Transmitter power does not set antenna length.",
+        "D": "Insulation from the airframe is a mounting detail common to many antennas, not the cause of length differences.",
+        "B": "Material thickness is a structural/aerodynamic matter, not the reason for the length difference."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.3",
+    "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.3",
+        "title": "Weather radar — theory, installation, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — weather radar — range measurement"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-021",
+    "stem": "Airborne weather radar finds the range of a storm cell by",
+    "options": [
+      {
+        "id": "A",
+        "text": "timing the return of its transmitted pulse as an echo from the target"
+      },
+      {
+        "id": "B",
+        "text": "measuring the strength of the echo returned from the precipitation area"
+      },
+      {
+        "id": "C",
+        "text": "comparing the colour of the cell with a printed calibration chart card"
+      },
+      {
+        "id": "D",
+        "text": "measuring the frequency shift in the signal returned from the rainfall"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The radar knows the speed of its own radio waves, so the delay between pulse and echo gives the distance to the reflecting weather — the same timing principle as DME.",
+      "whyOthersAreWrong": {
+        "C": "Colours display intensity levels; range comes from echo timing.",
+        "D": "Frequency (Doppler) shift is used for wind-shear/turbulence functions, not basic range measurement.",
+        "B": "Echo strength relates to precipitation intensity (the colours shown), not to distance."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.3",
+    "tcTopicTitle": "Weather radar — theory, installation, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.3",
+        "title": "Weather radar — theory, installation, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — radome — approved coatings"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-022",
+    "stem": "Only approved paints and coatings may be used on a weather radar radome because an unsuitable (for example metallic) paint can",
+    "options": [
+      {
+        "id": "A",
+        "text": "add so much extra weight that the radome latches can no longer hold it"
+      },
+      {
+        "id": "B",
+        "text": "alter the deviation of the aircraft's magnetic compasses by several degrees"
+      },
+      {
+        "id": "C",
+        "text": "reflect or absorb the radar energy, blinding or distorting the radar picture"
+      },
+      {
+        "id": "D",
+        "text": "block the cooling airflow and overheat the radar transmitter in its rack"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The radome must be transparent to the radar's microwaves; metallic or wrong coatings reflect or soak up the energy and seriously degrade the displayed weather picture.",
+      "whyOthersAreWrong": {
+        "A": "A coat of paint adds negligible weight; the issue is radio transparency, not the latches.",
+        "D": "The transmitter is cooled inside the fuselage; radome paint does not block its cooling.",
+        "B": "Radome paint does not affect the magnetic compass."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.4",
+    "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.4",
+        "title": "Navigation systems — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — ILS components"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-023",
+    "stem": "An instrument landing system (ILS) guides the aircraft on approach with two main radio beams:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the ADF needle, giving lateral guidance, and the transponder, giving vertical guidance"
+      },
+      {
+        "id": "B",
+        "text": "the outer marker, giving speed guidance, and the inner marker, giving heading guidance"
+      },
+      {
+        "id": "C",
+        "text": "the VOR, giving distance from the station, and the DME, giving the height"
+      },
+      {
+        "id": "D",
+        "text": "the localizer for lateral guidance, and the glide slope for vertical guidance"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The localizer keeps the aircraft aligned with the centreline and the glide slope keeps it on the correct descent angle; together they give the precision approach guidance the autopilot can also couple to.",
+      "whyOthersAreWrong": {
+        "B": "Marker beacons give position fixes along the approach, not speed or heading guidance.",
+        "C": "VOR and DME are enroute/terminal aids providing bearing and distance, not an ILS.",
+        "A": "ADF gives relative bearing to a beacon and the transponder is a surveillance device; neither provides ILS guidance."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.4",
+    "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.4",
+        "title": "Navigation systems — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — ADF/NDB operation"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-024",
+    "stem": "An automatic direction finder (ADF) tuned to a non-directional beacon (NDB) shows the pilot",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exact distance to the beacon, shown in nautical miles on a counter"
+      },
+      {
+        "id": "B",
+        "text": "the height of the aircraft above the beacon as it passes overhead"
+      },
+      {
+        "id": "C",
+        "text": "the relative bearing to the beacon, its needle pointing toward the station"
+      },
+      {
+        "id": "D",
+        "text": "a course deviation bar showing displacement from a selected radial"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The ADF's loop/sense antenna system finds the direction the beacon's signal comes from, and the needle points to the station so the crew can home to it or fix a bearing.",
+      "whyOthersAreWrong": {
+        "A": "ADF gives no distance information; that requires DME or GPS.",
+        "D": "A deviation bar against a selected course is the VOR/ILS display, not the ADF's basic output.",
+        "B": "It senses radio direction, not altitude."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.4",
+    "tcTopicTitle": "Navigation systems — theory, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.4",
+        "title": "Navigation systems — theory, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — GPS position determination"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-025",
+    "stem": "A GPS receiver computes the aircraft's three-dimensional position and accurate time from",
+    "options": [
+      {
+        "id": "A",
+        "text": "timing signals from at least four satellites and their travel times"
+      },
+      {
+        "id": "B",
+        "text": "the signals broadcast by one single geostationary navigation satellite"
+      },
+      {
+        "id": "C",
+        "text": "the radar replies sent by ground air traffic control radar stations"
+      },
+      {
+        "id": "D",
+        "text": "the bearing and distance signals of the aircraft's VOR and DME sets"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Distances from several satellites, found by signal travel time, intersect at one point; four satellites are needed to solve for latitude, longitude, altitude and the receiver clock error.",
+      "whyOthersAreWrong": {
+        "C": "GPS is satellite-based; it does not use ATC radar replies.",
+        "D": "VOR/DME fixing is a separate radio-navigation method, not GPS.",
+        "B": "One satellite gives only a distance sphere, not a position fix."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.5",
+    "tcTopicTitle": "TCAS — theory",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.5",
+        "title": "TCAS — theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — TCAS — advisories"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-026",
+    "stem": "The two levels of TCAS alerting are the traffic advisory (TA) and the resolution advisory (RA). The difference is that an RA additionally",
+    "options": [
+      {
+        "id": "A",
+        "text": "identifies the airline and flight number of the other aircraft involved"
+      },
+      {
+        "id": "B",
+        "text": "turns the aircraft automatically onto a new heading away from the traffic"
+      },
+      {
+        "id": "C",
+        "text": "commands a vertical manoeuvre to resolve the conflict with the traffic"
+      },
+      {
+        "id": "D",
+        "text": "switches off the aircraft's own transponder to avoid further interference"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "A TA warns the crew and shows the traffic; an RA goes further and gives a specific vertical-speed command, flown by the crew, that will increase separation from the threat.",
+      "whyOthersAreWrong": {
+        "A": "TCAS displays range, bearing and relative altitude, not the operator's identity.",
+        "D": "The transponder must keep replying — TCAS depends on it.",
+        "B": "TCAS commands are vertical only; it does not steer the aircraft onto new headings."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.5",
+    "tcTopicTitle": "TCAS — theory",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.5",
+        "title": "TCAS — theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — TCAS — Mode S coordination"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V03"
+    ],
+    "id": "AF-290-027",
+    "stem": "When two TCAS-equipped aircraft meet head-on, their systems coordinate the resolution advisories through the Mode S data link so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the manoeuvres are complementary — one aircraft climbs, the other descends"
+      },
+      {
+        "id": "B",
+        "text": "both aircraft receive exactly the same command and climb together"
+      },
+      {
+        "id": "C",
+        "text": "one of the two aircraft has its TCAS switched off by the other system"
+      },
+      {
+        "id": "D",
+        "text": "the advisories are both delayed until air traffic control issues an instruction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The Mode S link lets the two systems agree who climbs and who descends, so the commanded manoeuvres increase separation instead of cancelling each other out.",
+      "whyOthersAreWrong": {
+        "C": "Neither system switches off; coordination needs both working.",
+        "D": "RAs are immediate; waiting for ATC would defeat the system's purpose.",
+        "B": "Both climbing together would not increase vertical separation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.6",
+    "tcTopicTitle": "Emergency frequencies and safety procedures — application and operating principles",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.6",
+        "title": "Emergency frequencies and safety procedures — application and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — ELT frequencies"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V02"
+    ],
+    "id": "AF-290-028",
+    "stem": "A modern emergency locator transmitter (ELT) transmits its main distress signal on 406 MHz because that frequency",
+    "options": [
+      {
+        "id": "A",
+        "text": "it is the voice guard frequency that all control towers monitor continuously"
+      },
+      {
+        "id": "B",
+        "text": "the Cospas-Sarsat satellites detect it and identify the beacon by its coded signal"
+      },
+      {
+        "id": "C",
+        "text": "it gives the beacon a longer range than any frequency in the VHF band"
+      },
+      {
+        "id": "D",
+        "text": "it is reserved exclusively for communication with maritime rescue boats"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "406 MHz beacons are detected by satellite, and their coded message identifies the specific beacon/aircraft, greatly speeding the rescue response; 121.5 MHz is retained as a homing frequency.",
+      "whyOthersAreWrong": {
+        "A": "121.5 MHz is the VHF voice guard frequency; 406 MHz is a data distress beacon frequency, not a voice channel.",
+        "C": "Range is not the point — satellite detection and identification are.",
+        "D": "The system serves aviation, maritime and land beacons generally, not boats only."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.7",
+    "tcTopicTitle": "FDR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.7",
+        "title": "FDR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — FDR — recording duration"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-029",
+    "stem": "A flight data recorder is required to keep recording, and to retain, the most recent portion of the flight for at least",
+    "options": [
+      {
+        "id": "A",
+        "text": "the last 25 hours of operation"
+      },
+      {
+        "id": "B",
+        "text": "the last 30 minutes of flight"
+      },
+      {
+        "id": "C",
+        "text": "the last 2 hours of flight"
+      },
+      {
+        "id": "D",
+        "text": "the last 100 hours of operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "FDR installations are required to retain at least the last 25 hours of recorded data, so a complete recent flight (and usually several) is available to investigators.",
+      "whyOthersAreWrong": {
+        "C": "Two hours is the modern CVR retention figure, not the FDR's.",
+        "D": "No rule requires 100 hours; the FDR standard retention is 25 hours.",
+        "B": "30 minutes is associated with older cockpit voice recorder loops, not the FDR."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.7",
+    "tcTopicTitle": "FDR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.7",
+        "title": "FDR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — underwater locator beacon"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-030",
+    "stem": "The underwater locator beacon attached to the flight recorders helps investigators after a water accident by",
+    "options": [
+      {
+        "id": "A",
+        "text": "floating to the surface and transmitting a radio distress call"
+      },
+      {
+        "id": "B",
+        "text": "recording the final position of the aircraft on a small removable data card"
+      },
+      {
+        "id": "C",
+        "text": "releasing a bright dye that colours the sea surface above the wreckage site"
+      },
+      {
+        "id": "D",
+        "text": "emitting acoustic pings in the water that search vessels can detect and home on"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The beacon is water-activated and sends out ultrasonic pings for a set period, letting searchers home on the recorder even in deep water.",
+      "whyOthersAreWrong": {
+        "A": "The beacon stays with the recorder and works acoustically underwater; it does not float up or transmit radio through water.",
+        "C": "Dye markers are a separate survival item, not part of the recorder's locator.",
+        "B": "Position recording is done by the aircraft's systems; the beacon's job is purely to be found."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.8",
+    "tcTopicTitle": "CVR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.8",
+        "title": "CVR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — CVR — cockpit area microphone"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-031",
+    "stem": "Besides the crew's headset and radio channels, a cockpit voice recorder records the cockpit area microphone channel in order to capture",
+    "options": [
+      {
+        "id": "A",
+        "text": "the private conversations of the passengers seated in the forward cabin"
+      },
+      {
+        "id": "B",
+        "text": "ambient flight deck sounds — warnings, switch movements and other cockpit noises"
+      },
+      {
+        "id": "C",
+        "text": "everything said by the controllers in the tower cab at the departure airport"
+      },
+      {
+        "id": "D",
+        "text": "music played on the public address system"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The area microphone gives investigators the sound environment of the flight deck — warnings, checklist callouts not on headset, and abnormal noises — which is often decisive evidence.",
+      "whyOthersAreWrong": {
+        "A": "The CVR covers the flight deck only, not the passenger cabin.",
+        "C": "Controllers are heard through the crew's radio channels, which are recorded separately; the area mic is in the cockpit.",
+        "D": "Public address content is not what the area microphone channel exists to record."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "29.0",
+    "tcSectionTitle": "Communication, Navigation & Recording Systems",
+    "tcTopicCode": "29.8",
+    "tcTopicTitle": "CVR — theory, components and inspection/test",
+    "topicPath": [
+      {
+        "code": "29.0",
+        "title": "Communication, Navigation & Recording Systems"
+      },
+      {
+        "code": "29.8",
+        "title": "CVR — theory, components and inspection/test"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "29.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 11, Communication and Navigation Systems — CVR — bulk erase safeguards"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V06"
+    ],
+    "id": "AF-290-032",
+    "stem": "On most installations the CVR bulk-erase function can only be operated when the aircraft is on the ground (typically with the parking brake set). This safeguard exists to",
+    "options": [
+      {
+        "id": "A",
+        "text": "reduce the electrical power consumed by the recorder while in flight"
+      },
+      {
+        "id": "B",
+        "text": "stop an occurrence recording being erased in the air before it can be secured"
+      },
+      {
+        "id": "C",
+        "text": "leave the erase pushbutton free to be used in flight as an event marker switch"
+      },
+      {
+        "id": "D",
+        "text": "comply with the airport noise abatement rules in force at the home base"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Erasing is deliberately inhibited in flight so that the record of any incident is preserved; erasure is a ground, post-flight maintenance/operational action under procedure.",
+      "whyOthersAreWrong": {
+        "A": "Power saving is not the reason for the interlock.",
+        "C": "The erase control is not used as an event marker; markers are a separate function where fitted.",
+        "D": "Noise regulations have nothing to do with CVR erasure."
+      }
+    }
   }
 ]

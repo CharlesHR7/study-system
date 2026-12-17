@@ -2234,5 +2234,1061 @@
       }
     ],
     "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "At cranking speed the impulse coupling winds up and releases, momentarily spinning the magneto rotor fast enough for a strong spark, while its flyweights delay (retard) the spark to near top dead center so the slow-turning engine does not kick back. Above cranking speed the coupling locks solid and normal timing resumes.",
+      "whyOthersAreWrong": {
+        "A": "Spark advance with RPM is a timing function of the installation, not the impulse coupling; the coupling's starting action actually retards the spark.",
+        "C": "Grounding the primary is the P-lead/ignition switch function, and it stops the spark entirely rather than helping starting.",
+        "D": "Distributor speed is fixed by the magneto gearing at all times; the coupling only changes rotor speed momentarily during cranking."
+      }
+    },
+    "id": "PP-330-035",
+    "options": [
+      {
+        "id": "A",
+        "text": "It advances the spark at high engine RPM to improve power output during takeoff and climb."
+      },
+      {
+        "id": "C",
+        "text": "It grounds the magneto primary circuit during starting so the engine cannot kick back against the starter."
+      },
+      {
+        "id": "B",
+        "text": "It retards the spark and spins the magneto fast at cranking speed to give a strong starting spark."
+      },
+      {
+        "id": "D",
+        "text": "It drives the distributor at half crankshaft speed during normal running."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - impulse coupling",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the purpose of the impulse coupling fitted to many reciprocating-engine magnetos?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The shower-of-sparks system uses an electrically operated vibrator that rapidly interrupts battery DC to the magneto primary while the start switch is held. Combined with a retard breaker, this produces a continuous shower of sparks at the retarded (late) timing position for reliable starting.",
+      "whyOthersAreWrong": {
+        "B": "Spinning the magneto with a spring describes the impulse coupling, a different starting aid.",
+        "C": "A single capacitor discharge describes turbine-type capacitor ignition, not the shower-of-sparks vibrator system.",
+        "D": "The vibrator feeds the magneto primary circuit through the points/retard breaker; battery current never goes directly to the plugs, which need high voltage from the coil."
+      }
+    },
+    "id": "PP-330-036",
+    "options": [
+      {
+        "id": "A",
+        "text": "It supplies a continuous buzzing DC input so the magneto produces a shower of sparks at the retarded plug."
+      },
+      {
+        "id": "B",
+        "text": "It spins the magneto through a spring-loaded coupling to raise its output voltage at low cranking speed."
+      },
+      {
+        "id": "C",
+        "text": "It charges a capacitor that discharges once through the coil at top dead center."
+      },
+      {
+        "id": "D",
+        "text": "It bypasses the breaker points completely so that battery current flows straight to the spark plugs."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - shower of sparks starting system",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a 'shower of sparks' ignition system, what does the starting vibrator do during engine cranking?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The primary capacitor absorbs the self-induced voltage surge when the points open, preventing an arc that would burn the points, and it speeds the collapse of the primary field. A fast collapse induces the highest possible voltage in the secondary winding.",
+      "whyOthersAreWrong": {
+        "A": "Energy for the spark comes from the collapsing magnetic field of the coil, not from a charge stored in the primary capacitor.",
+        "C": "Voltage step-up is done by the turns ratio of the primary and secondary coil windings (transformer action).",
+        "B": "Radio interference is suppressed by shielding of the harness and leads, not by the breaker-point capacitor."
+      }
+    },
+    "id": "PP-330-037",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stores high-voltage energy during cranking and releases it to the spark plug at the timed instant."
+      },
+      {
+        "id": "D",
+        "text": "It prevents arcing at the points and helps the primary magnetic field collapse quickly."
+      },
+      {
+        "id": "C",
+        "text": "It steps up the primary voltage to the level needed to jump the plug gap at high manifold pressure."
+      },
+      {
+        "id": "B",
+        "text": "It filters the radio interference generated by the ignition harness before it reaches the airframe."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - magneto primary capacitor",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the primary function of the capacitor (condenser) connected across the magneto breaker points?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "After the spark jumps the gap, a capacitive discharge component of the spark erodes the electrodes. The built-in resistor limits that after-current, greatly reducing electrode wear and extending service life; resistor plugs are identified and their resistance is checked during servicing.",
+      "whyOthersAreWrong": {
+        "A": "The resistor does not raise gap voltage; if anything it slightly reduces total spark energy while protecting the electrodes.",
+        "C": "Each plug is fired by one assigned magneto through its own lead; the resistor plays no part in magneto selection.",
+        "D": "Deposit removal depends on plug heat range and engine operation, not on the resistor, which produces no useful electrode heating."
+      }
+    },
+    "id": "PP-330-038",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the voltage available at the plug gap when the engine is at high manifold pressure."
+      },
+      {
+        "id": "B",
+        "text": "To limit the capacitive after-current, reducing electrode erosion and extending plug life."
+      },
+      {
+        "id": "C",
+        "text": "To allow either plug in a cylinder to be fired by whichever magneto is selected on the switch."
+      },
+      {
+        "id": "D",
+        "text": "To heat the centre electrode during cruise so that lead deposits are burned off the insulator nose."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - resistor spark plugs",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why do most aviation spark plugs contain a built-in resistor in the centre electrode lead?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Each ignition lead radiates electromagnetic energy as the high-voltage pulse travels to the plug. The grounded metal braid shielding contains that radiation so it does not interfere with radio and navigation equipment, and it also gives the lead mechanical protection.",
+      "whyOthersAreWrong": {
+        "A": "The shield is grounded and is not the current return path; the spark circuit returns through the engine structure to the magneto.",
+        "B": "Heat protection is provided by lead routing, sleeves and clamping; the braid's electrical purpose is interference suppression.",
+        "D": "Voltage insulation is provided by the lead's insulating core material, not by the outer braid."
+      }
+    },
+    "id": "PP-330-039",
+    "options": [
+      {
+        "id": "A",
+        "text": "To carry the high-tension current back to the magneto through the braid as its electrical return path."
+      },
+      {
+        "id": "B",
+        "text": "To protect the leads from exhaust heat and from chafing against the engine in the compartment."
+      },
+      {
+        "id": "C",
+        "text": "To prevent the high-voltage pulses from radiating interference that affects radio equipment."
+      },
+      {
+        "id": "D",
+        "text": "To increase the insulation voltage rating of the silicone lead core."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - ignition harness shielding",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why are ignition harness leads shielded with a metal braid?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Engine timing sets the piston of the reference cylinder at the manufacturer's specified firing position — a stated number of crankshaft degrees before top dead center on the compression stroke — and the magneto, internally timed to its E-gap, is then secured with its distributor aligned to that cylinder's lead.",
+      "whyOthersAreWrong": {
+        "A": "At the end of the exhaust stroke the next event is intake, not ignition; firing there would be a full cycle out of time.",
+        "C": "Bottom dead center on the power stroke is far past the firing point and is not a timing reference.",
+        "D": "Distributor alignment alone is meaningless without the piston at the specified firing position; both conditions must be met together."
+      }
+    },
+    "id": "PP-330-040",
+    "options": [
+      {
+        "id": "A",
+        "text": "At top dead center at the end of the exhaust stroke, with both valves fully closed at that point."
+      },
+      {
+        "id": "B",
+        "text": "At the specified number of degrees before top dead center on the compression stroke."
+      },
+      {
+        "id": "C",
+        "text": "At bottom dead center on the power stroke, where the crankshaft timing marks are aligned."
+      },
+      {
+        "id": "D",
+        "text": "At any position at all, provided the distributor finger points to the No. 1 terminal of the cap."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - timing magneto to engine",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "When timing a magneto to a reciprocating engine, the No. 1 cylinder piston must be positioned:",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "With two plugs firing, two flame fronts propagate through the charge, shortening the burn time and burning the mixture more completely and evenly. This improves power and smoothness — which is why RPM drops slightly when either magneto is switched off alone during the run-up check.",
+      "whyOthersAreWrong": {
+        "A": "Dual ignition does not change the detonation limits of the fuel or authorise leaner operation than the manual allows.",
+        "B": "Each magneto still produces full spark voltage for its own set of plugs; neither is unloaded by the other.",
+        "D": "Both magnetos are run together in normal operation (BOTH position); running on one in cruise is not a wear-saving practice."
+      }
+    },
+    "id": "PP-330-041",
+    "options": [
+      {
+        "id": "A",
+        "text": "It allows the engine to run on a much leaner mixture at altitude without detonation during cruise flight."
+      },
+      {
+        "id": "B",
+        "text": "It halves the voltage each magneto must produce for its plugs, so both magnetos last about twice as long."
+      },
+      {
+        "id": "C",
+        "text": "Two flame fronts burn the charge more completely and evenly, giving smoother, more efficient combustion."
+      },
+      {
+        "id": "D",
+        "text": "It permits one magneto to be switched off in cruise to save wear on its breaker points and its coil."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - dual ignition",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Besides redundancy if one system fails, what is the main performance benefit of dual ignition (two spark plugs per cylinder)?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The voltage required to fire a plug rises with both gap width and cylinder gas pressure. An eroded, over-wide gap may still fire at low power, but at high manifold pressure the required voltage exceeds what the magneto can deliver and the plug misfires.",
+      "whyOthersAreWrong": {
+        "A": "At idle the cylinder pressure is low, so even a wide gap usually still fires; low magneto speed is compensated by the wide voltage margin at low pressure.",
+        "B": "Starting problems from an impulse coupling concern coupling condition; the classic in-flight symptom of an eroded gap appears under high-pressure, high-power conditions.",
+        "C": "The spark takes the easiest path; a wide gap raises required voltage but does not automatically break down sound harness insulation."
+      }
+    },
+    "id": "PP-330-042",
+    "options": [
+      {
+        "id": "A",
+        "text": "At idle, because the magneto output voltage is at its lowest when the engine turns at low RPM."
+      },
+      {
+        "id": "B",
+        "text": "During starting, because the impulse coupling cannot spin the magneto fast enough for a wide gap."
+      },
+      {
+        "id": "C",
+        "text": "At any speed, because an eroded gap always breaks down the ignition harness insulation first."
+      },
+      {
+        "id": "D",
+        "text": "At high power, because high cylinder pressure raises the voltage needed to jump the wider gap."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - spark plug gap and required voltage",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "A spark plug gap that has eroded well beyond limits is most likely to cause misfiring:",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A magneto generates its own primary current with a rotating magnet and coil, so it needs no external electrical power. The engine keeps its ignition even if the aircraft battery and generator system fail completely, which is a fundamental safety feature.",
+      "whyOthersAreWrong": {
+        "B": "Magneto output does vary with rotational speed — that is exactly why impulse couplings or vibrator systems assist starting at cranking speed.",
+        "C": "A conventional magneto system still uses breaker points, a distributor and high-tension leads to distribute the spark.",
+        "D": "Charging is the job of the engine-driven generator or alternator; the magneto supplies ignition only."
+      }
+    },
+    "id": "PP-330-043",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a self-contained unit that makes its spark independently of the aircraft battery system."
+      },
+      {
+        "id": "B",
+        "text": "It produces a constant-voltage spark whose strength does not vary with engine speed at any RPM, from cranking to takeoff power."
+      },
+      {
+        "id": "C",
+        "text": "It eliminates the need for breaker points, a distributor block and high-tension spark plug leads in the ignition system entirely."
+      },
+      {
+        "id": "D",
+        "text": "It can also charge the aircraft battery once the engine is running at cruise power."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Ignition Systems - magneto principle",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why is the magneto widely used as the ignition source on reciprocating aircraft engines?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.1",
+    "tcTopicTitle": "Ignition systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.1",
+        "title": "Ignition systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A cranking motor draws very high current and is built light for intermittent duty, with no provision for continuous cooling. Exceeding the stated cranking limit (for example 30 seconds on, then a cooling period) overheats and can permanently damage the windings and brushes.",
+      "whyOthersAreWrong": {
+        "C": "The drive engages only while cranking and disengages on engine start; tooth damage comes from engaging a rotating engine, not from cranking duration.",
+        "D": "Impulse couplings are designed for repeated starting cycles; heat in the starter motor is the limiting factor.",
+        "B": "Battery recovery is a secondary consideration; the published duty cycle exists to protect the starter motor itself from heat."
+      }
+    },
+    "id": "PP-330-044",
+    "options": [
+      {
+        "id": "B",
+        "text": "To allow the battery plates and electrolyte to recover fully between successive start attempts on the engine."
+      },
+      {
+        "id": "A",
+        "text": "Because the starter has no cooling of its own and its windings overheat rapidly under cranking load."
+      },
+      {
+        "id": "C",
+        "text": "To prevent the starter drive pinion from staying engaged long enough to damage the starter ring gear teeth."
+      },
+      {
+        "id": "D",
+        "text": "Because the magneto impulse coupling wears out quickly if it operates for more than a few seconds at a time."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter duty cycle",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why do manufacturers impose cranking time limits and cooling periods on electric engine starters?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "When the engine fires, the ring gear begins driving the pinion faster than the starter. The overrunning (one-way) clutch allows this overrun without driving the starter armature, and the drive then disengages from the ring gear, protecting the starter from being spun to destruction.",
+      "whyOthersAreWrong": {
+        "A": "No centrifugal switch is fitted for this purpose; protection is mechanical, by the overrunning clutch in the drive.",
+        "B": "Prompt release of the switch is good practice, but the drive is designed to overrun safely the moment the engine outruns the starter.",
+        "D": "Pinion material is chosen for strength and wear life against the ring gear, not as a sacrificial element."
+      }
+    },
+    "id": "PP-330-045",
+    "options": [
+      {
+        "id": "A",
+        "text": "A centrifugal switch in the starter circuit cuts the current the instant the first cylinder fires on the start."
+      },
+      {
+        "id": "B",
+        "text": "The pilot must release the start switch before the engine reaches 500 RPM or the starter drive will be destroyed."
+      },
+      {
+        "id": "C",
+        "text": "An overrunning clutch lets the ring gear overrun the pinion, and the pinion is then thrown out of mesh."
+      },
+      {
+        "id": "D",
+        "text": "The pinion is made of a softer metal than the ring gear so it wears away instead of damaging the starter motor."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - starter drive and overrunning clutch",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a reciprocating engine with an electrically engaged starter drive (Bendix-type), how is the starter pinion protected once the engine starts and accelerates?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The inertia starter first accelerates a flywheel — by hand cranking or a small electric motor — storing kinetic energy. When the starter is engaged, the flywheel's energy is delivered through reduction gearing and a jaw/clutch to crank the engine, giving high cranking torque from a small power source.",
+      "whyOthersAreWrong": {
+        "A": "That describes the pneumatic (air turbine) starter, which uses air directly rather than stored flywheel energy.",
+        "C": "No spring cartridge wound by the propeller is used; the energy store is the spinning flywheel.",
+        "D": "Reverse-driving a generator describes neither the inertia starter nor a normal starter-generator, which has a dedicated starter winding and drive."
+      }
+    },
+    "id": "PP-330-046",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressed air spins a small turbine that is geared directly to the engine crankshaft through the accessory drive."
+      },
+      {
+        "id": "B",
+        "text": "A flywheel is spun up to speed (by hand or electric motor), then engaged so its stored energy cranks the engine."
+      },
+      {
+        "id": "C",
+        "text": "A wound spring cartridge is released by the starter control against the crankshaft gear to turn the engine over."
+      },
+      {
+        "id": "D",
+        "text": "Battery current drives the generator in reverse as a motor through the accessory case."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - inertia starter",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does an inertia starter crank the engine?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The electrically or manually operated start valve controls the supply of compressed air (from the APU, ground cart or crossbleed) to the air turbine starter. It opens for the start, and closes — automatically at starter cutout speed or when deselected — to stop the starter.",
+      "whyOthersAreWrong": {
+        "A": "Cabin bleed air is controlled by the air-conditioning/pressure regulating valves, not by the starter control valve.",
+        "B": "Fuel scheduling during start is the job of the fuel control unit, sequenced by the crew, not the start valve.",
+        "D": "Starter exhaust simply exits through the starter's exhaust duct; the control valve works on the supply side."
+      }
+    },
+    "id": "PP-330-047",
+    "options": [
+      {
+        "id": "A",
+        "text": "It regulates bleed air pressure supplied to the cabin air system while the starter is operating on the ground."
+      },
+      {
+        "id": "B",
+        "text": "It meters fuel to the engine in proportion to starter turbine speed throughout the starting sequence."
+      },
+      {
+        "id": "C",
+        "text": "It opens to admit air to the starter turbine when starting and closes to shut the starter off."
+      },
+      {
+        "id": "D",
+        "text": "It vents the starter turbine exhaust overboard once the engine has reached its ground idle speed."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - pneumatic starter control valve",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the function of the starter control (start) valve on a pneumatic starting system?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "An alternator's output depends on its rotating field and multiple stator windings, so it can deliver charging current at much lower rotational speeds than a comparable DC generator, whose output falls off sharply at idle. This keeps the battery charged during ground operation.",
+      "whyOthersAreWrong": {
+        "B": "Alternator output still varies with speed and load and is controlled by a voltage regulator acting on the field current.",
+        "C": "The alternator produces AC internally; diodes (rectifiers) convert it to DC for the aircraft bus.",
+        "D": "The battery is still required for starting and as an emergency/backup source regardless of the charging machine fitted."
+      }
+    },
+    "id": "PP-330-048",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can produce usable charging output even at low engine RPM, such as during idle and taxi."
+      },
+      {
+        "id": "B",
+        "text": "It needs no voltage regulation at all because its output is inherently constant at every engine speed."
+      },
+      {
+        "id": "C",
+        "text": "It produces DC directly at its output terminals without any form of rectification being required."
+      },
+      {
+        "id": "D",
+        "text": "It eliminates the need for a battery in the aircraft electrical system under all operating conditions."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Electrical Systems - alternator characteristics",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "Compared with a DC generator, an engine-driven alternator has the advantage that it:",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Output voltage rises with speed and falls with load. The regulator senses system voltage and adjusts the current through the generator/alternator field winding to hold the bus at the regulated value (for example about 28 volts on a 24-volt system) across the operating range.",
+      "whyOthersAreWrong": {
+        "A": "Starter current is not passed through or limited by the voltage regulator; the starting circuit is separate.",
+        "C": "Battery connection is controlled by the battery switch/master relay, not by the regulator.",
+        "D": "AC-to-DC conversion in an alternator is done by its rectifier diodes; the regulator only controls the field."
+      }
+    },
+    "id": "PP-330-049",
+    "options": [
+      {
+        "id": "A",
+        "text": "It limits the starter current during cranking to protect the battery cables and contactor from overheating."
+      },
+      {
+        "id": "B",
+        "text": "It varies the field current to hold system voltage at the set value as speed and load change."
+      },
+      {
+        "id": "C",
+        "text": "It disconnects the battery from the aircraft bus whenever the engine is shut down on the ground."
+      },
+      {
+        "id": "D",
+        "text": "It converts the alternator's AC output into the DC required by the aircraft electrical system."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Electrical Systems - voltage regulator",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the voltage regulator do in an engine-driven generator or alternator charging system?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "A circuit can show full voltage with no current flowing yet lose most of it across a corroded terminal, pitted contactor or damaged cable once cranking current flows. Voltage-drop testing of the starting circuit under load finds the faulty point; the motor itself is proven good by the bench check.",
+      "whyOthersAreWrong": {
+        "A": "P-leads affect ignition only; they have no connection to starter cranking speed.",
+        "B": "The impulse coupling affects spark production during cranking, not the speed at which the starter turns the engine.",
+        "C": "The motor was bench-checked, but a bench no-load check would not fully exclude brushes — however the classic cause of slow cranking with a proven motor and good battery is resistance in the installed circuit, found by voltage-drop tests."
+      }
+    },
+    "id": "PP-330-050",
+    "options": [
+      {
+        "id": "A",
+        "text": "The magneto P-leads, because a partially grounded primary circuit slows the starter motor during cranking."
+      },
+      {
+        "id": "B",
+        "text": "The impulse coupling, because a weak coupling spring absorbs torque and reduces cranking speed noticeably."
+      },
+      {
+        "id": "C",
+        "text": "The starter brushes and commutator, because worn brushes pass full current only when the motor is under load."
+      },
+      {
+        "id": "D",
+        "text": "High resistance in the starting circuit — corroded terminals, a faulty contactor or damaged cables dropping voltage under load."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Starting Systems - slow cranking troubleshooting",
+        "topic": "33"
+      }
+    ],
+    "status": "draft",
+    "stem": "An electric starter motor spins at normal speed when bench-checked with no load, but cranks the installed engine very slowly. Voltage at the battery is normal. What is the most likely area to check?",
+    "tags": [
+      "ignition-starting",
+      "onda-3"
+    ],
+    "tcSectionCode": "33.0",
+    "tcSectionTitle": "Reciprocating Engine Ignition and Starting Systems",
+    "tcTopicCode": "33.2",
+    "tcTopicTitle": "Starting systems",
+    "topicPath": [
+      {
+        "code": "33.0",
+        "title": "Reciprocating Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "33.2",
+        "title": "Starting systems"
+      }
+    ],
+    "version": 1
   }
 ]

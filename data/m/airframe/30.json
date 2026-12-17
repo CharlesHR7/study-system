@@ -938,5 +938,951 @@
         "D": "Mechanical force on the controls comes from the pilots or the servo actuators, never from a data bus."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot servos"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-016",
+    "stem": "An autopilot servo's job in the control chain is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "convert autopilot electrical commands into movement of a control surface"
+      },
+      {
+        "id": "B",
+        "text": "compute the steering commands from the navigation data received"
+      },
+      {
+        "id": "C",
+        "text": "display the autopilot modes selected by the crew on the annunciator"
+      },
+      {
+        "id": "D",
+        "text": "sense the attitude of the aircraft directly from the airflow around it"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The autopilot computer decides what correction is needed; the servos (electric motors or hydraulic actuators) do the physical work of moving the controls through cables or linkages.",
+      "whyOthersAreWrong": {
+        "C": "Mode display is the annunciator/display function.",
+        "D": "Attitude sensing belongs to the gyros and air data sensors feeding the system.",
+        "B": "Computing commands is the autopilot computer's function, not the servo's."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot feedback"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-017",
+    "stem": "Autopilot control channels use position feedback from the servo or control surface so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the servo motor keeps driving the control until the pilot finally intervenes"
+      },
+      {
+        "id": "B",
+        "text": "the passengers in the cabin can feel each movement the autopilot makes"
+      },
+      {
+        "id": "C",
+        "text": "the system knows the actual control position and stops the servo at the command"
+      },
+      {
+        "id": "D",
+        "text": "the flight data recorder receives its primary supply of parameter data"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Feedback closes the loop: the autopilot compares the actual control position with the command and drives the servo only until the two agree, which is what makes the control smooth and accurate.",
+      "whyOthersAreWrong": {
+        "A": "Without feedback the servo would indeed run on — feedback is exactly what prevents that.",
+        "D": "The recorder takes many parameters; feedback exists for control, not for recording.",
+        "B": "Cabin feel is not a system function."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — yaw damper"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-018",
+    "stem": "A yaw damper improves ride and stability by",
+    "options": [
+      {
+        "id": "A",
+        "text": "holding the aircraft on a selected heading by using the rudder alone"
+      },
+      {
+        "id": "B",
+        "text": "small rudder inputs that damp the Dutch roll, without changing the heading"
+      },
+      {
+        "id": "C",
+        "text": "banking the aircraft automatically whenever a turn entry is required"
+      },
+      {
+        "id": "D",
+        "text": "trimming the elevator continuously while flying through turbulence"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The yaw damper senses yaw rate and feeds in opposing rudder to stop the wallowing Dutch roll motion; it works continuously and does not steer the aircraft onto headings.",
+      "whyOthersAreWrong": {
+        "A": "Heading hold is an autopilot lateral mode using ailerons (and coordinated rudder), not the yaw damper's job.",
+        "C": "The yaw damper acts on the rudder only and does not bank the aircraft.",
+        "D": "Elevator trimming belongs to the pitch/trim system, not the yaw damper."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — flight director"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-019",
+    "stem": "A flight director differs from an autopilot in that the flight director",
+    "options": [
+      {
+        "id": "A",
+        "text": "can only be operated on the ground, during autopilot maintenance tests"
+      },
+      {
+        "id": "B",
+        "text": "displays steering commands for the pilot to follow, but does not move the controls"
+      },
+      {
+        "id": "C",
+        "text": "is a system fitted only to helicopters and light training aircraft"
+      },
+      {
+        "id": "D",
+        "text": "takes the place of the attitude indicator in every aircraft fitted"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The flight director is the guidance brain shown on the display: the pilot flies the commands manually, or couples the autopilot to fly the same commands automatically.",
+      "whyOthersAreWrong": {
+        "A": "Flight directors are flight instruments in everyday use, not ground test equipment.",
+        "C": "Flight directors are standard on aeroplanes as well as helicopters.",
+        "D": "It is usually presented within or overlaid on the attitude display, not a universal replacement for it."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot altitude hold"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-020",
+    "stem": "In altitude-hold mode, a basic autopilot keeps the selected altitude by sensing",
+    "options": [
+      {
+        "id": "A",
+        "text": "the radio altitude measured directly above the terrain below"
+      },
+      {
+        "id": "B",
+        "text": "the differential pressure maintained inside the passenger cabin"
+      },
+      {
+        "id": "C",
+        "text": "the GPS altitude computed by the aircraft's navigation receiver"
+      },
+      {
+        "id": "D",
+        "text": "changes in static pressure, and pitching the aircraft to correct them"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Altitude hold works from the static system (directly, or through the air data computer): a pressure change means the altitude has drifted, and the pitch channel corrects it.",
+      "whyOthersAreWrong": {
+        "A": "Radio altitude measures height above terrain, which changes with the ground even in level flight.",
+        "C": "GPS altitude is a navigation output, not the sensing source of a basic altitude hold.",
+        "B": "Cabin pressure is controlled by the pressurisation system and does not represent altitude."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot automatic trim"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-021",
+    "stem": "On aircraft with automatic trim, the autopilot trims the aircraft (for example in pitch) while it is engaged in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "unload the servo so that disconnect leaves the aircraft near trim"
+      },
+      {
+        "id": "B",
+        "text": "test the trim motors once per flight"
+      },
+      {
+        "id": "C",
+        "text": "make the controls too heavy for the pilot to move"
+      },
+      {
+        "id": "D",
+        "text": "allow the trim to be used as the primary autopilot output"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "If the servo had to hold a large out-of-trim force, disconnecting would let the aircraft pitch abruptly; auto-trim keeps the forces near zero so hand-over is smooth.",
+      "whyOthersAreWrong": {
+        "C": "Auto-trim keeps the forces near zero; making the controls too heavy for the pilot to move is the opposite of its purpose.",
+        "D": "The servo moves the controls; trim follows to unload it — trim is not the primary output.",
+        "B": "Trim motors run whenever the system commands them, not on a once-per-flight test schedule."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — control wheel steering"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-022",
+    "stem": "Control wheel steering (CWS), where fitted, lets the pilot",
+    "options": [
+      {
+        "id": "A",
+        "text": "manoeuvre through the autopilot with control force, then hold the new attitude"
+      },
+      {
+        "id": "B",
+        "text": "disconnect the autopilot permanently until maintenance action"
+      },
+      {
+        "id": "C",
+        "text": "steer the nosewheel along the taxiway while the autopilot is engaged"
+      },
+      {
+        "id": "D",
+        "text": "bypass the autopilot servo motors completely during the takeoff roll"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "CWS is a temporary manual input through the engaged autopilot: the pilot changes the attitude with normal control feel, and on release the system synchronises to and holds the new attitude.",
+      "whyOthersAreWrong": {
+        "C": "It works on the flight controls in flight, not on nosewheel steering.",
+        "D": "It is available in flight generally, not a takeoff-only servo bypass.",
+        "B": "CWS is a normal flight function, not a permanent disconnect."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.1",
+    "tcTopicTitle": "Autopilot systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.1",
+        "title": "Autopilot systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot self-test and engagement"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-023",
+    "stem": "Before or during engagement, many autopilot systems run a self-test and will refuse to engage, or will disconnect, if a fault is detected. The maintenance significance is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "a system that fails its self-test can be engaged anyway by holding the engage switch"
+      },
+      {
+        "id": "B",
+        "text": "the autopilot may be protecting the aircraft; the fault must be found, not overridden"
+      },
+      {
+        "id": "C",
+        "text": "the self-test does no more than check that the cockpit warning lights work"
+      },
+      {
+        "id": "D",
+        "text": "faults found by the self-test never need an entry in the aircraft logbook"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The self-test is a safety monitor: refusal to engage is the system working as designed, and troubleshooting must find the failed channel or sensor instead of defeating the protection.",
+      "whyOthersAreWrong": {
+        "A": "Holding the switch to defeat a failed self-test defeats a safety function and is not an approved practice.",
+        "C": "Self-test monitors servos, sensors and computers, far more than warning lights.",
+        "D": "Any autopilot defect, like any defect, must be recorded and dealt with under the maintenance programme."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS — control display unit"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V04",
+      "V05"
+    ],
+    "id": "AF-300-024",
+    "stem": "The crew communicates with the flight management system — entering the flight plan, selecting functions and reading its data — mainly through the",
+    "options": [
+      {
+        "id": "A",
+        "text": "the circuit breaker panel on the flight deck pedestal"
+      },
+      {
+        "id": "B",
+        "text": "the fire protection panel on the overhead panel"
+      },
+      {
+        "id": "C",
+        "text": "the control panel of the aircraft's ATC transponder"
+      },
+      {
+        "id": "D",
+        "text": "control display unit (CDU/MCDU) with its screen and keyboard"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The CDU is the FMS interface: pages of data are shown on its screen and the crew types and line-selects entries such as waypoints, performance data and route changes.",
+      "whyOthersAreWrong": {
+        "A": "Circuit breakers only supply and protect power; nothing is entered through them.",
+        "C": "The transponder panel controls surveillance functions only.",
+        "B": "The fire panel is for engine/APU fire protection, unrelated to flight management."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS — performance and predictions"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-025",
+    "stem": "Using the entered aircraft weight, route, winds and cost data, an FMS makes predictions such as",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exact braking action that will be found on the arrival runway"
+      },
+      {
+        "id": "B",
+        "text": "the maintenance tasks falling due at the aircraft's next check"
+      },
+      {
+        "id": "C",
+        "text": "the names of the operating crew rostered for the following sector"
+      },
+      {
+        "id": "D",
+        "text": "the time and fuel predicted at the destination and at each waypoint"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Fuel and time predictions along the programmed route are a core FMS performance function, letting the crew monitor progress against the plan continuously.",
+      "whyOthersAreWrong": {
+        "A": "Braking action depends on the actual runway state and cannot be predicted by the FMS.",
+        "C": "Crew rostering is an airline operations function, not an FMS output.",
+        "B": "Maintenance scheduling is handled by maintenance control systems, not the FMS."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS — cost index"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-026",
+    "stem": "The cost index entered in the FMS expresses the balance between time-related costs and fuel cost. A higher cost index makes the FMS",
+    "options": [
+      {
+        "id": "A",
+        "text": "plan the slowest possible speeds so that the fuel burn is minimised"
+      },
+      {
+        "id": "B",
+        "text": "begin the descent much earlier than normal at every destination"
+      },
+      {
+        "id": "C",
+        "text": "compute faster ECON speeds, accepting higher fuel burn to save time"
+      },
+      {
+        "id": "D",
+        "text": "disregard the wind data that the crew has entered into the system"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Cost index is time cost divided by fuel cost: raise it and time matters more, so the FMS targets higher speeds and burns more fuel to arrive sooner.",
+      "whyOthersAreWrong": {
+        "A": "Slower, fuel-saving profiles come from a low cost index, not a high one.",
+        "D": "Wind data is always used in the computations; cost index does not switch it off.",
+        "B": "Descent point is computed from the profile and winds, not set earlier simply by cost index."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS — radio position updating"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-027",
+    "stem": "An FMS/inertial installation keeps its computed position accurate over a long flight by radio updating, which means",
+    "options": [
+      {
+        "id": "A",
+        "text": "the crew makes regular telephone position reports to the company dispatch"
+      },
+      {
+        "id": "B",
+        "text": "it automatically uses DME/DME or GPS to correct the drift of the inertial position"
+      },
+      {
+        "id": "C",
+        "text": "replies from the aircraft's transponder reset the inertial platform datum"
+      },
+      {
+        "id": "D",
+        "text": "the compass swinging data is re-entered by the crew at each waypoint"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Inertial position drifts slowly with time; automatic tuning and use of radio navaids (classically DME/DME) lets the FMS measure and remove that drift without crew action.",
+      "whyOthersAreWrong": {
+        "A": "Voice position reports play no part in the system's internal navigation.",
+        "C": "Transponder replies are surveillance signals and do not update the inertial position.",
+        "D": "Compass data concerns heading reference, not position updating."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — inertial alignment — initial position"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-028",
+    "stem": "Before flight, an inertial reference system must be told the aircraft's present position during alignment because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it sets its Earth reference from that known point; a wrong entry corrupts the solution"
+      },
+      {
+        "id": "B",
+        "text": "it needs the position in order to tune all of the aircraft radios automatically"
+      },
+      {
+        "id": "C",
+        "text": "the position is printed on the departure paperwork by the FMS"
+      },
+      {
+        "id": "D",
+        "text": "the alignment sequence is carried out only as a battery conservation measure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The platform levels itself and finds its reference starting from the entered latitude/longitude; if that starting point is wrong, every computed position carries the error.",
+      "whyOthersAreWrong": {
+        "C": "Paperwork printing is not an alignment function.",
+        "D": "Alignment is essential navigation preparation, not a power-saving mode.",
+        "B": "Radio tuning does not depend on the alignment entry."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS — direct-to"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-029",
+    "stem": "Using the DIRECT TO function in flight, the crew can",
+    "options": [
+      {
+        "id": "A",
+        "text": "abandon the FMS route completely and hand-fly a magnetic heading"
+      },
+      {
+        "id": "B",
+        "text": "increase the transmitter power of the aircraft's navigation radio receivers"
+      },
+      {
+        "id": "C",
+        "text": "replan the route directly to a chosen waypoint, skipping those in between"
+      },
+      {
+        "id": "D",
+        "text": "erase the whole navigation database so that it can be loaded again"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Direct-to replans the active route from where the aircraft is now straight to the selected waypoint — a routine ATC-driven change in everyday operation.",
+      "whyOthersAreWrong": {
+        "A": "Direct-to is an FMS route function; hand-flying a heading does not use it.",
+        "D": "Database loading is a maintenance/ground data-load task, not the direct-to function.",
+        "B": "Radio power is not controlled by FMS route functions."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "30.0",
+    "tcSectionTitle": "Autopilot Systems",
+    "tcTopicCode": "30.2",
+    "tcTopicTitle": "Flight management systems — theory and operating principles",
+    "topicPath": [
+      {
+        "code": "30.0",
+        "title": "Autopilot Systems"
+      },
+      {
+        "code": "30.2",
+        "title": "Flight management systems — theory and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "30.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — navigation database cycle"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V05"
+    ],
+    "id": "AF-300-030",
+    "stem": "FMS navigation databases are updated on the standard AIRAC cycle, which repeats every",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 days"
+      },
+      {
+        "id": "B",
+        "text": "7 days"
+      },
+      {
+        "id": "C",
+        "text": "6 months"
+      },
+      {
+        "id": "D",
+        "text": "24 hours"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Worldwide aeronautical data changes take effect on the 28-day AIRAC cycle, and the FMS database must be kept in step with the current cycle to fly valid routes and procedures.",
+      "whyOthersAreWrong": {
+        "C": "Six months would leave procedures and airways badly out of date.",
+        "D": "Daily replacement is neither the cycle nor practical for database loading.",
+        "B": "Weekly updates are not the AIRAC rhythm."
+      }
+    }
   }
 ]

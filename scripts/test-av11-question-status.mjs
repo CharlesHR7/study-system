@@ -159,7 +159,17 @@ walk("data");
 // independente de 100% das chaves novas das duas ondas antes do
 // merge. Relatório em
 // auditoria/relatorio-onda2-superar-m2canada-2026-12-16.md.
-check(draft === 18087, `draft count is 18,087 (got ${draft})`);
+// Onda 3 do mesmo programa (16/dez/2026, em branch — deploy único
+// final à palavra do dono, instrução das 18:06): +851 draft →
+// 18,938. Frentes: §§11/13 controlos e aerodinâmica (+160), §§22/23
+// hidráulica/trem/freios (+100), estruturas §§12,16–20 (+44),
+// eléctrica/instrumentos §§27–30 + combustível §25 (+75), hardware
+// SP §§3,6,7,9,10 + peso e balanceamento §5 (+64), sistemas de
+// motor §§33,35,40 (+46), REGS Partes I/II/IV (+159), Parte V (+118),
+// Partes VI/VII (+85). Auditoria técnica independente de 100% das
+// chaves novas antes da consolidação. Relatório em
+// auditoria/relatorio-onda3-superar-m2canada-2026-12-16.md.
+check(draft === 18938, `draft count is 18,938 (got ${draft})`);
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

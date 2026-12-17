@@ -104,7 +104,12 @@ console.log('REGS — r34 content gap (registered for the owner, no questions in
   const empties = counts.filter((c) => c.n === 0);
   check('r34 is the ONLY empty REGS section', empties.length === 1, JSON.stringify(empties));
   const total = counts.reduce((a, c) => a + c.n, 0);
-  check('REGS still serves 176 questions in total', total === 176, `got ${total}`);
+  // Total actualizado 16/dez/2026: Onda 3 do programa «Superar o M2
+  // Canada» engrossou o REGS 176 → 538 (Partes I/II/IV +159, Parte V
+  // +118, Partes VI/VII +85; CARs.json 425 + Standards.json 113),
+  // em branch para o deploy único final. Relatório em
+  // auditoria/relatorio-onda3-superar-m2canada-2026-12-16.md.
+  check('REGS still serves 538 questions in total', total === 538, `got ${total}`);
 }
 
 if (failures > 0) {

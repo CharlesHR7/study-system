@@ -958,5 +958,709 @@
   "sheetIds": [
    "C07"
   ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 5 (Penetrant Inspection — Procedure)",
+    "note": "Penetrant dwell time lets capillary action draw penetrant into surface-opening discontinuities."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-016",
+  "stem": "During liquid penetrant inspection, after the penetrant is applied to a clean, dry part, it must be left undisturbed for a specified dwell period. The purpose of the dwell period is to allow the penetrant to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dry to a hard film that can be measured for thickness with a gauge"
+   },
+   {
+    "id": "B",
+    "text": "Etch the surface lightly so that hidden subsurface defects become visible"
+   },
+   {
+    "id": "C",
+    "text": "React chemically with the developer that will be applied in the next step"
+   },
+   {
+    "id": "D",
+    "text": "Be drawn into discontinuities that open to the surface by capillary action"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Penetrant works by capillary action: given enough dwell time, the low-viscosity liquid seeps into cracks and other discontinuities that break the surface, so that after excess penetrant is removed and developer applied, the trapped penetrant bleeds out and marks the defect.",
+   "whyOthersAreWrong": {
+    "A": "Penetrant is not a coating and is never dried to a measurable film; it must stay liquid to enter and bleed out of a discontinuity.",
+    "B": "Penetrant does not etch, and it cannot reveal subsurface defects — it only detects discontinuities open to the surface.",
+    "C": "The developer is applied only after dwell and excess-penetrant removal; no reaction between penetrant and developer is intended during dwell."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 5 (Penetrant Inspection — Fluorescent Method)",
+    "note": "Fluorescent penetrant indications are viewed under ultraviolet (black) light in a darkened area."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-017",
+  "stem": "A part has been processed with a fluorescent penetrant and developer. The indications must be examined:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Under ultraviolet (black) light in a darkened area"
+   },
+   {
+    "id": "B",
+    "text": "Under ordinary white light of at least 100 foot-candles"
+   },
+   {
+    "id": "C",
+    "text": "Under polarised light with the part heated to 60 °C"
+   },
+   {
+    "id": "D",
+    "text": "In direct sunlight, which contains all the needed wavelengths"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Fluorescent penetrant glows bright green-yellow under ultraviolet light, and the inspection is done in a darkened area so the glowing indications stand out against the dark background.",
+   "whyOthersAreWrong": {
+    "B": "White-light examination at high intensity is the method for visible (red dye) penetrant, and it would wash out fluorescent indications.",
+    "C": "Polarised light and heating play no part in fluorescent penetrant inspection.",
+    "D": "Sunlight overwhelms the fluorescence with visible light; a darkened booth and a UV lamp are required."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4 (Magnetic Particle Inspection — Demagnetization)",
+    "note": "Parts are demagnetized after MPI so residual magnetism does not attract debris or disturb instruments."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-018",
+  "stem": "After magnetic particle inspection, steel parts are normally demagnetized before they are returned to service because residual magnetism can:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Weaken the part by reversing the grain structure of the steel"
+   },
+   {
+    "id": "B",
+    "text": "Cause the part to fail its next magnetic particle inspection automatically"
+   },
+   {
+    "id": "C",
+    "text": "Prevent the protective oil film from adhering to the surface of the part"
+   },
+   {
+    "id": "D",
+    "text": "Make the part attract ferrous particles and interfere with instruments such as the compass"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A part left magnetized picks up and holds iron particles and machining chips that accelerate wear, and its stray field can disturb nearby instruments. Demagnetization after inspection removes the residual field.",
+   "whyOthersAreWrong": {
+    "A": "Magnetization does not alter the grain structure or the strength of the steel.",
+    "B": "A previously magnetized part can be inspected again after proper demagnetization and re-magnetizing; it does not fail automatically.",
+    "C": "Oil films adhere to magnetized steel normally; coating adhesion is not the reason for demagnetizing."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4 (Magnetic Particle Inspection — Circular Magnetization)",
+    "note": "Passing current directly through a part produces circular magnetization around it."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-019",
+  "stem": "Circular magnetization of a steel part for magnetic particle inspection is produced by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Placing the part inside a coil and energising the coil with direct current"
+   },
+   {
+    "id": "B",
+    "text": "Wrapping the part in a yoke and rotating it in the earth's magnetic field"
+   },
+   {
+    "id": "C",
+    "text": "Resting two permanent magnets on opposite faces of the part for ten minutes"
+   },
+   {
+    "id": "D",
+    "text": "Passing electric current directly through the part itself, from end to end"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "When current passes directly through the part (head shot on a wet bench, or prods), the magnetic field circles around the current path inside the part — circular magnetization — which reveals cracks running lengthwise along the part.",
+   "whyOthersAreWrong": {
+    "A": "A coil shot produces longitudinal magnetization, with the field running along the axis of the coil, not circular magnetization.",
+    "B": "The earth's field is far too weak for magnetic particle inspection, and a yoke does not work by rotation.",
+    "C": "Permanent magnets are not a standard means of magnetizing parts for this inspection and give no controlled field."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 3 (Eddy Current Inspection — Depth of Penetration)",
+    "note": "Eddy current penetration depth decreases as test frequency increases (skin effect)."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-070-020",
+  "stem": "In eddy current inspection, the depth below the surface to which the inspection is effectively sensitive becomes shallower — that is, the depth of penetration decreases — when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The test frequency is decreased toward the bottom of the instrument's range"
+   },
+   {
+    "id": "B",
+    "text": "The probe is lifted slightly farther away from the surface of the part"
+   },
+   {
+    "id": "C",
+    "text": "The test frequency is increased, concentrating the currents nearer the surface"
+   },
+   {
+    "id": "D",
+    "text": "The part under test is made from a thicker section of the same alloy"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Eddy currents crowd toward the surface as frequency rises (the skin effect), so higher test frequencies give shallower penetration and are used for surface cracks, while lower frequencies penetrate deeper for subsurface work.",
+   "whyOthersAreWrong": {
+    "A": "Lowering the frequency increases the depth of penetration; it does not decrease it.",
+    "B": "Lift-off reduces signal strength and sensitivity overall, but it is the frequency that sets the depth of penetration.",
+    "D": "Part thickness does not set the penetration depth; the currents occupy the same surface layer regardless of how thick the part is."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 3 (Eddy Current Inspection — Conductivity Measurement)",
+    "note": "Eddy current conductivity measurement verifies alloy/temper and detects heat damage in aluminum."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-021",
+  "stem": "Eddy current conductivity meters are used on aluminum aircraft structure to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measure the thickness of the paint and primer system applied to the skin"
+   },
+   {
+    "id": "B",
+    "text": "Determine the remaining fatigue life of the part from a single surface reading"
+   },
+   {
+    "id": "C",
+    "text": "Find the exact depth of every pit by reading the conductivity at the bottom of the pit"
+   },
+   {
+    "id": "D",
+    "text": "Verify the alloy and temper of the material and to detect loss of strength from heat damage"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Each aluminum alloy and temper has a characteristic electrical conductivity. Measuring it with an eddy current conductivity meter confirms material and temper, and a conductivity shift reveals structure that has been overheated, for example by an engine fire or exhaust leak.",
+   "whyOthersAreWrong": {
+    "A": "Coating thickness is measured with dedicated film-thickness gauges; a conductivity meter reads the metal, not the paint.",
+    "B": "No NDI reading converts directly into remaining fatigue life; conductivity only flags material condition.",
+    "C": "Conductivity measurement identifies material condition over an area; it does not profile individual pits."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 7 (Ultrasonic Inspection — Pulse-Echo Method)",
+    "note": "In pulse-echo UT, reflector depth is found from the time for the pulse to travel to the reflector and back."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-022",
+  "stem": "In pulse-echo ultrasonic inspection, the depth of an internal reflector below the entry surface is determined from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The time taken for the sound pulse to reach the reflector and return to the transducer"
+   },
+   {
+    "id": "B",
+    "text": "The height of the echo signal displayed on the screen, measured in percent of full scale"
+   },
+   {
+    "id": "C",
+    "text": "The frequency of the transducer selected for the inspection of that particular material"
+   },
+   {
+    "id": "D",
+    "text": "The thickness of the couplant layer applied between the transducer and the part"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The instrument measures elapsed time between sending the pulse and receiving the echo. Knowing the sound velocity in the material, that time converts directly into the distance to the reflector, which is what the calibrated screen displays.",
+   "whyOthersAreWrong": {
+    "B": "Echo height relates mainly to the size and orientation of the reflector, not to its depth.",
+    "C": "Transducer frequency affects resolution and penetration, not the depth calculation, which is a time measurement.",
+    "D": "Couplant only transfers sound into the part; its thickness does not enter the depth determination."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 7 (Ultrasonic Inspection — Limitations)",
+    "note": "UT requires skilled operators and calibration reference standards; results are not self-interpreting."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-023",
+  "stem": "Which of the following is a recognised limitation of ultrasonic inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It can only be used on materials that are ferromagnetic, such as carbon steel"
+   },
+   {
+    "id": "B",
+    "text": "It leaves the part slightly radioactive, so the part must be quarantined after testing"
+   },
+   {
+    "id": "C",
+    "text": "It requires a skilled operator and calibration against reference standards to interpret results"
+   },
+   {
+    "id": "D",
+    "text": "It cannot detect any discontinuity that lies below the surface of the part under test"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Ultrasonic signals must be interpreted: echo patterns depend on geometry, material, and equipment settings, so the method depends on a trained operator and on reference standards with known reflectors for calibration.",
+   "whyOthersAreWrong": {
+    "A": "Ultrasonics works on any material that transmits sound — aluminum, composites, and titanium included — not only ferromagnetic metals.",
+    "B": "Ultrasonic inspection uses sound waves, not ionising radiation, and leaves nothing radioactive behind.",
+    "D": "Detecting subsurface discontinuities is precisely what ultrasonic inspection is for; surface-only detection describes penetrant inspection."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 6 (Radiographic Inspection — Image Quality)",
+    "note": "The penetrameter (IQI) verifies that the radiograph has the required sensitivity/quality."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-024",
+  "stem": "During radiographic inspection, a penetrameter (image quality indicator) made of material similar to the part is placed on the source side of the part before the exposure. Its purpose is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Verify on the finished radiograph that the required image sensitivity and quality were achieved"
+   },
+   {
+    "id": "B",
+    "text": "Shield the film from scatter radiation coming from surrounding structure"
+   },
+   {
+    "id": "C",
+    "text": "Measure the exact thickness of the part so the exposure time can be calculated"
+   },
+   {
+    "id": "D",
+    "text": "Absorb the radiation after exposure so the film can be handled safely at once"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The penetrameter's holes or wires must be visible on the radiograph. If the required penetrameter image shows clearly, the technique — exposure, film, and processing — had the sensitivity to reveal discontinuities of the size the inspection must find.",
+   "whyOthersAreWrong": {
+    "B": "Scatter is controlled with lead screens and masking, not with the penetrameter.",
+    "C": "Part thickness is measured directly with calipers or from drawings to set the exposure; the penetrameter does not measure it.",
+    "D": "The penetrameter is a small metal shim with no shielding or absorbing role after the exposure."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 5 (Penetrant Inspection — Removal of Excess Penetrant)",
+    "note": "Over-washing water-washable penetrant can remove penetrant from shallow discontinuities and cause missed indications."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-070-025",
+  "stem": "When removing excess water-washable penetrant from a part, the wash must be kept as short and gentle as the process allows, because overwashing can:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dissolve the developer and leave the part impossible to inspect afterwards"
+   },
+   {
+    "id": "B",
+    "text": "Harden the penetrant inside deep cracks so that it can no longer bleed out"
+   },
+   {
+    "id": "C",
+    "text": "Remove penetrant from shallow discontinuities, so real defects give no indication"
+   },
+   {
+    "id": "D",
+    "text": "Drive the penetrant deeper and make every indication appear larger than it is"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Penetrant held in a shallow, wide discontinuity is easily flushed out by an aggressive or prolonged wash. The result is a false-clean part: the defect is real, but no penetrant remains to bleed out into the developer.",
+   "whyOthersAreWrong": {
+    "A": "The developer has not been applied yet at the washing step, so there is no developer on the part to dissolve.",
+    "B": "Washing does not harden penetrant; the risk is removal of penetrant from the defect, not curing of it.",
+    "D": "Washing acts at the surface and cannot drive penetrant deeper into a discontinuity."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4 (Magnetic Particle Inspection — Principle)",
+    "note": "A crack in a magnetized part creates a flux leakage field that attracts magnetic particles."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-026",
+  "stem": "In magnetic particle inspection, the particles gather at a crack in a magnetized steel part because the crack creates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A local magnetic leakage field at the discontinuity, which attracts the particles"
+   },
+   {
+    "id": "B",
+    "text": "A rough surface edge that traps the particles mechanically as they flow past it"
+   },
+   {
+    "id": "C",
+    "text": "A static electric charge along the crack that pulls the dry powder out of the air"
+   },
+   {
+    "id": "D",
+    "text": "A local hot spot that melts the carrier fluid and leaves the particles behind"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A crack interrupts the magnetic flux in the part, forcing some flux to leak out at the surface and form tiny north and south poles along the crack. The applied particles are drawn to that leakage field and outline the discontinuity.",
+   "whyOthersAreWrong": {
+    "B": "Particles are held by magnetic attraction at the leakage field, not by mechanical trapping on a rough edge.",
+    "C": "No electrostatic effect is involved; the method is entirely magnetic.",
+    "D": "The inspection is done at ambient temperature; no melting of the carrier takes place."
+   }
+  },
+  "sheetIds": [
+   "C07"
+  ]
  }
 ]

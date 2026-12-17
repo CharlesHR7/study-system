@@ -943,5 +943,446 @@
     "sheetIds": [
       "A05"
     ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.1",
+    "tcTopicTitle": "Inspection of welds — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.1",
+        "title": "Inspection of welds — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4, par. 4-78/4-79 — weld defects: undercutting"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-016",
+    "stem": "Undercutting in a completed weld appears as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a raised bead of excess filler metal standing well above the surface of the joint"
+      },
+      {
+        "id": "B",
+        "text": "a groove melted into the base metal along the toe of the weld, reducing the thickness there"
+      },
+      {
+        "id": "C",
+        "text": "a row of small round holes trapped inside the metal of the completed weld"
+      },
+      {
+        "id": "D",
+        "text": "a crack running straight across the centre of the finished weld bead"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Undercut is base metal melted away at the toe of the weld and not replaced by filler. It thins the joint at exactly the point of stress concentration and is cause for rejection.",
+      "whyOthersAreWrong": {
+        "A": "A raised, oversize bead describes excess reinforcement, not metal removed at the toe.",
+        "C": "Small round holes in the weld metal are porosity, a different defect.",
+        "D": "A crack across the bead is a crack — serious, but not the groove at the toe called undercut."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.1",
+    "tcTopicTitle": "Inspection of welds — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.1",
+        "title": "Inspection of welds — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4, par. 4-79 — weld defects: porosity"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-017",
+    "stem": "Porosity found in a weld — small cavities and pinholes in the weld metal — is caused by",
+    "options": [
+      {
+        "id": "A",
+        "text": "welding too slowly over the joint while using a large, soft, carburizing flame"
+      },
+      {
+        "id": "B",
+        "text": "using a filler rod of exactly the same composition as the base metal being welded"
+      },
+      {
+        "id": "C",
+        "text": "allowing the finished weld to cool slowly in still air after the welding is done"
+      },
+      {
+        "id": "D",
+        "text": "gas trapped in the molten metal as it solidifies, usually from oil, rust or moisture at the joint"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Dirt, oil, rust, paint or moisture at the joint vaporise in the arc or flame and the gas bubbles are frozen into the weld as it solidifies, leaving porous, weakened metal. Thorough cleaning before welding prevents it.",
+      "whyOthersAreWrong": {
+        "A": "A slow weld with a large flame may cause other defects (burn-through, distortion), not gas porosity.",
+        "B": "Matching filler composition is correct practice and does not cause porosity.",
+        "C": "Slow cooling in air is normal for steel welds and does not trap gas in the metal."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.1",
+    "tcTopicTitle": "Inspection of welds — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.1",
+        "title": "Inspection of welds — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4, par. 4-79 — weld defects: lack of fusion (cold weld)"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-018",
+    "stem": "A \"cold\" weld that shows lack of fusion is dangerous mainly because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the filler was deposited without fusing to the base metal, so the joint is weak although it may look acceptable"
+      },
+      {
+        "id": "B",
+        "text": "the weld metal has become far too hard in service and must be annealed before the part is used"
+      },
+      {
+        "id": "C",
+        "text": "the surface of the weld is left rough and must be filed smooth before it can be inspected"
+      },
+      {
+        "id": "D",
+        "text": "the weld simply contains too much filler metal and is heavier than it needs to be"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "In a cold weld the puddle never properly melted the base metal, so the deposit sits on the surface without a true metallurgical bond. The joint can look finished yet carry little load.",
+      "whyOthersAreWrong": {
+        "B": "Hardness is a separate metallurgical issue; lack of fusion is about the bond never forming.",
+        "C": "Filing a weld for appearance is prohibited practice and would not create fusion in any case.",
+        "D": "Excess metal is a workmanship defect, but the hidden weakness of a cold weld is the missing fusion."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.2",
+    "tcTopicTitle": "Tubular repairs — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.2",
+        "title": "Tubular repairs — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4 — tubular structure joints: fishmouth"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-019",
+    "stem": "At a welded tube cluster, the end of a joining tube is cut to a saddle shape that matches the contour of the tube it meets. This cut is called a",
+    "options": [
+      {
+        "id": "A",
+        "text": "rosette weld"
+      },
+      {
+        "id": "B",
+        "text": "scarf joint"
+      },
+      {
+        "id": "C",
+        "text": "fishmouth"
+      },
+      {
+        "id": "D",
+        "text": "gusset plate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Fishmouthing shapes the tube end to the curve of the mating tube so the joint fits closely all around, giving a full, even weld at the cluster.",
+      "whyOthersAreWrong": {
+        "A": "A rosette is a plug weld through a hole in an outer tube or sleeve, not a shaped tube end.",
+        "B": "A scarf is a long tapered splice cut, used in wood and some metal joints, not a cluster fit-up cut.",
+        "D": "A gusset is a flat reinforcing plate added at a joint, not the cut made in the tube end."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.2",
+    "tcTopicTitle": "Tubular repairs — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.2",
+        "title": "Tubular repairs — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4, par. 4-91 — protection of the inside of welded steel tubing"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-020",
+    "stem": "After a welded repair to steel tubing, the inside of the tube is protected against corrosion by",
+    "options": [
+      {
+        "id": "A",
+        "text": "coating the interior with hot linseed oil (or an approved equivalent) and draining the excess"
+      },
+      {
+        "id": "B",
+        "text": "filling the tube completely with oil and then sealing it permanently inside the structure"
+      },
+      {
+        "id": "C",
+        "text": "packing the tube full of grease through the nearest convenient bolt hole in the cluster"
+      },
+      {
+        "id": "D",
+        "text": "spraying a coat of primer over the outside surface of the tube and nothing more"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Welding burns off the tube's internal protective coating and the inside cannot be inspected afterwards. Flushing the interior with hot linseed oil re-coats the inner wall; the excess is drained and the holes are closed.",
+      "whyOthersAreWrong": {
+        "B": "The tube is coated, not filled — a tube full of oil would add weight and the oil is drained out.",
+        "C": "Grease packing is not the specified internal treatment for welded steel tubing.",
+        "D": "External primer does nothing for the hidden internal surface that welding left bare."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.2",
+    "tcTopicTitle": "Tubular repairs — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.2",
+        "title": "Tubular repairs — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4, par. 4-96 — splicing tubing: location of splices"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-021",
+    "stem": "A splice in a structural steel tube should NOT be located",
+    "options": [
+      {
+        "id": "A",
+        "text": "in a straight bay, midway between two cluster joints, where the bending stress is at its lowest"
+      },
+      {
+        "id": "B",
+        "text": "where the tube can be fully supported while it is welded"
+      },
+      {
+        "id": "C",
+        "text": "at a cluster joint or at a point where fittings attach or bending stress is concentrated"
+      },
+      {
+        "id": "D",
+        "text": "in a place that remains accessible for later inspection"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Splices belong in the low-stress part of a bay. At clusters and fitting attachments the loads and stresses are concentrated, and adding a splice there stacks a repair on the most critical point of the structure.",
+      "whyOthersAreWrong": {
+        "A": "Mid-bay, between clusters, is exactly where a splice should be placed.",
+        "B": "Being able to support and align the tube during welding is a requirement, not a prohibition.",
+        "D": "Accessibility for inspection is desirable for any repair, including a splice."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "19.0",
+    "tcSectionTitle": "Welding and Tubular Structure",
+    "tcTopicCode": "19.2",
+    "tcTopicTitle": "Tubular repairs — theory and application",
+    "topicPath": [
+      {
+        "code": "19.0",
+        "title": "Welding and Tubular Structure"
+      },
+      {
+        "code": "19.2",
+        "title": "Tubular repairs — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "19.0",
+        "locator": "AC 43.13-1B, Chapter 4 — tubular structure repair: checking alignment"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A05"
+    ],
+    "id": "AF-190-022",
+    "stem": "After a welded tubular repair is completed and before the aircraft is returned to service, the structure must be checked to confirm that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the weld bead has been filed to a smooth, polished finish"
+      },
+      {
+        "id": "B",
+        "text": "welding heat has not pulled the structure out of alignment"
+      },
+      {
+        "id": "C",
+        "text": "the repair area has been painted to match the surrounding colour"
+      },
+      {
+        "id": "D",
+        "text": "all rosette weld holes have been filled with body filler"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Welding shrinks as it cools and can warp a tubular structure. Alignment of the repaired bay — and of the aircraft's symmetry where the manual requires it — must be verified after welding.",
+      "whyOthersAreWrong": {
+        "A": "Welds must not be filed or ground for appearance; that weakens the joint.",
+        "C": "Matching paint is cosmetic finishing, done after the structural checks, not instead of them.",
+        "D": "Rosette holes are welded shut with rosette welds themselves, never filled with body filler."
+      }
+    }
   }
 ]
