@@ -1292,7 +1292,7 @@
     "options": [
       {
         "id": "A",
-        "text": "reduce the force the servo must hold, so that on disconnect the aircraft stays near its trimmed state"
+        "text": "unload the servo so that disconnect leaves the aircraft near trim"
       },
       {
         "id": "B",
@@ -1307,11 +1307,11 @@
         "text": "allow the trim to be used as the primary autopilot output"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "explanation": {
       "correct": "If the servo had to hold a large out-of-trim force, disconnecting would let the aircraft pitch abruptly; auto-trim keeps the forces near zero so hand-over is smooth.",
       "whyOthersAreWrong": {
-        "A": "Trim is adjusted precisely so the pilot can still move the controls, not to lock them.",
+        "C": "Auto-trim keeps the forces near zero; making the controls too heavy for the pilot to move is the opposite of its purpose.",
         "D": "The servo moves the controls; trim follows to unload it — trim is not the primary output.",
         "B": "Trim motors run whenever the system commands them, not on a once-per-flight test schedule."
       }
