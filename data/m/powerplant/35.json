@@ -724,5 +724,995 @@
       }
     ],
     "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In the Kidde continuous loop, two conductors are separated by a temperature-sensitive insulation whose electrical resistance falls as it is heated. The control unit monitors the resulting current change and triggers the alarm at the set temperature; the element recovers when it cools.",
+      "whyOthersAreWrong": {
+        "A": "The element is not destroyed by an alarm; it is a resetting resistance system, not a one-shot fusible link.",
+        "C": "Gas expansion in a sealed tube describes the pneumatic (Lindberg) detector, a different principle.",
+        "D": "Differential expansion bending describes a bimetallic spot switch, not the continuous resistance loop."
+      }
+    },
+    "id": "PP-350-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "The insulation between the wires melts at the alarm temperature and the two wires fuse together, shorting the loop out permanently."
+      },
+      {
+        "id": "B",
+        "text": "The resistance of the insulation between the wires decreases as temperature rises, changing the loop current."
+      },
+      {
+        "id": "C",
+        "text": "Gas sealed inside the tube expands when heated and closes a pressure switch mounted at the far end of the sensing element."
+      },
+      {
+        "id": "D",
+        "text": "One wire expands faster than the other when heated and bends the element until a pair of contacts inside it touch together."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - Kidde continuous-loop detector",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a Kidde-type continuous-loop fire detector, the sensing element contains two wires embedded in a special insulation. How does it signal an overheat?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The Fenwal element is a tube with a centre wire surrounded by a eutectic salt mixture. Below the alarm temperature the salt is an insulator; at the set temperature it melts and conducts, completing the circuit to the control unit. On cooling it solidifies and the system resets.",
+      "whyOthersAreWrong": {
+        "B": "The tube does not collapse; conduction is through the melted salt, and the element must remain intact to reset.",
+        "C": "No thermocouple voltage is involved; the element is a temperature-actuated switch in a powered circuit.",
+        "D": "Mercury is not used in the Fenwal sensing element."
+      }
+    },
+    "id": "PP-350-013",
+    "options": [
+      {
+        "id": "A",
+        "text": "A eutectic salt filling melts at the set temperature and becomes electrically conductive, completing the circuit."
+      },
+      {
+        "id": "B",
+        "text": "The outer tube softens at the alarm temperature and collapses onto the centre wire, making direct metal-to-metal contact."
+      },
+      {
+        "id": "C",
+        "text": "A thermocouple junction formed in the element generates enough voltage at the alarm temperature to operate the warning relay."
+      },
+      {
+        "id": "D",
+        "text": "Mercury sealed inside the element boils at the set temperature and its vapour carries current between the two electrodes."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - Fenwal detector element",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a Fenwal-type continuous fire detector element, what makes the element conduct at the alarm temperature?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The pneumatic detector is a sealed stainless tube filled with gas (with a helium core material that releases gas when heated). A general overheat raises the average gas pressure, and a localised fire releases additional gas; the resulting pressure rise closes the responder switch and sounds the alarm.",
+      "whyOthersAreWrong": {
+        "A": "Melting eutectic salt is the Fenwal resistance/switch principle, not the pneumatic system.",
+        "C": "A semiconductor bead whose resistance falls with heat describes a thermistor-type spot detector.",
+        "B": "Bimetallic expansion describes thermal spot switches, not the gas-filled pneumatic loop."
+      }
+    },
+    "id": "PP-350-014",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat melts a eutectic salt core inside the tube, which then completes an electrical circuit through the length of the detector tube."
+      },
+      {
+        "id": "D",
+        "text": "Heat raises the pressure of the gas sealed in the detector tube, closing a pressure (responder) switch."
+      },
+      {
+        "id": "C",
+        "text": "Heat lowers the electrical resistance of a semiconductor bead in the detector, which the control unit senses and treats as an alarm."
+      },
+      {
+        "id": "B",
+        "text": "Heat expands a bimetallic coil inside the detector housing, which mechanically trips the contacts of the warning circuit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - pneumatic fire detector",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "How does a pneumatic (Lindberg-type) continuous fire detector respond to a fire or overheat?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Fire is the highest-level warning: the red FIRE light (usually in the fire handle/switch for the affected engine) illuminates and an audible bell or horn sounds. The audible part can be silenced, but the red light stays on while the fire signal persists.",
+      "whyOthersAreWrong": {
+        "A": "Fire warnings are red warnings demanding immediate action, not amber cautions.",
+        "C": "Some aircraft add voice alerts, but a dedicated red visual fire warning is always provided.",
+        "D": "Detection does not shut the engine down automatically; shutdown and extinguishing are crew actions using the fire handle."
+      }
+    },
+    "id": "PP-350-015",
+    "options": [
+      {
+        "id": "A",
+        "text": "An amber caution light only, which the crew may cancel permanently for the rest of the flight at their own discretion."
+      },
+      {
+        "id": "B",
+        "text": "A steady red fire warning light in the fire switch/handle plus an audible warning (bell or horn)."
+      },
+      {
+        "id": "C",
+        "text": "A spoken voice message only, repeated three times, with no visual indication provided on the fire panel at all."
+      },
+      {
+        "id": "D",
+        "text": "Automatic shutdown of the affected engine, with the fire warning light coming on only after the engine has stopped."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - fire warning indications",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "When an engine fire detection system alarms in flight, the typical cockpit warning is:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 3,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Supervised systems monitor loop integrity: a broken element or loss of power produces a fault/detector-inoperative indication, distinct from the fire warning. This prevents a wiring failure from being mistaken for a fire — and warns the crew that protection on that loop is degraded.",
+      "whyOthersAreWrong": {
+        "A": "Designs deliberately avoid giving a fire warning for a simple open circuit; that discrimination is the point of supervision.",
+        "B": "A silent failure would leave the engine unprotected without the crew knowing, which supervision is specifically meant to prevent.",
+        "D": "Extinguisher discharge is never triggered automatically by a detector fault; discharge is a deliberate crew action."
+      }
+    },
+    "id": "PP-350-016",
+    "options": [
+      {
+        "id": "A",
+        "text": "A full fire warning, because an open loop is deliberately interpreted as the highest temperature the element can sense."
+      },
+      {
+        "id": "B",
+        "text": "No indication of any kind in the cockpit, because the detection system simply stops working silently when the loop breaks."
+      },
+      {
+        "id": "C",
+        "text": "A fault indication (or loss of that loop's protection) rather than a fire warning, so the crew is not misled."
+      },
+      {
+        "id": "D",
+        "text": "Immediate automatic discharge of the engine extinguisher bottle into the nacelle to protect against an undetected fire."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - detector loop supervision and faults",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Many fire detection loops are supervised so the system can distinguish a fire signal from a fault in the loop itself. If the sensing loop develops an open circuit (broken element), the expected result is:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Thermal switches are connected in parallel across the warning circuit so that heat at any one protected point closes its switch and energises the warning light. Requiring all to close (series wiring) would defeat detection of a localised fire.",
+      "whyOthersAreWrong": {
+        "A": "Series wiring would require every switch to be hot at once — the opposite of what fire detection needs.",
+        "C": "Parallel wiring does not isolate shorts; system protection against faults is provided by supervision/fusing design, not by the parallel arrangement itself.",
+        "D": "The test switch simulates an alarm for the whole circuit; individual switch testing is a maintenance function, not the reason for parallel wiring."
+      }
+    },
+    "id": "PP-350-017",
+    "options": [
+      {
+        "id": "A",
+        "text": "So that every switch in the protected area must close together before any fire warning is given to the flight crew."
+      },
+      {
+        "id": "B",
+        "text": "So that the closing of any single switch at its set temperature completes the warning circuit."
+      },
+      {
+        "id": "C",
+        "text": "So that a short circuit developing in one switch cannot affect the operation of the rest of the detection system."
+      },
+      {
+        "id": "D",
+        "text": "So that each individual switch can be tested in turn from the cockpit fire test panel before every flight."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - thermal switch detectors",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a thermal-switch (spot) fire detection system, several switches are wired in parallel. Why?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Designated fire zones are areas where flammable fluids, ignition sources and airflow combine to create a serious fire risk — principally the engine and APU compartments. Regulations require these zones to have fire detection, extinguishing, fireproof barriers and controlled ventilation/drainage.",
+      "whyOthersAreWrong": {
+        "A": "Routing of lines alone does not designate a fire zone; the zone is defined by fire risk and is formally designated in the design.",
+        "B": "No zone is allowed to sustain a fire safely; the requirement is to detect, contain and extinguish it.",
+        "C": "Designated fire zones are exactly the areas that must have detection and extinguishing fitted."
+      }
+    },
+    "id": "PP-350-018",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any area of the airframe where fuel lines and oil lines happen to be routed together in the same bundle or clamp."
+      },
+      {
+        "id": "B",
+        "text": "An area in which a fire could be allowed to burn indefinitely without causing damage to the aircraft structure."
+      },
+      {
+        "id": "C",
+        "text": "A sealed compartment that needs no fire detection at all because the engine installed in it is fireproof by design."
+      },
+      {
+        "id": "D",
+        "text": "An area with a high potential for ignition and flammable leakage, such as the engine nacelle, requiring detection and extinguishing."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - designated fire zones",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "A 'designated fire zone' in a powerplant installation is best described as:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.1",
+    "tcTopicTitle": "Engine fire detection",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.1",
+        "title": "Engine fire detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Halogenated hydrocarbon agents such as Halon 1301 work primarily by chemical chain-breaking: the released halogen interferes with the combustion reaction itself. This makes them effective at low concentrations in the ventilated airflow of an engine nacelle.",
+      "whyOthersAreWrong": {
+        "B": "Cooling is the main mechanism of water; halon is not discharged as a cooling agent.",
+        "C": "Complete oxygen exclusion is impractical in a ventilated nacelle and is not halon's primary mechanism, though some dilution occurs.",
+        "D": "Foam formation describes aqueous film-forming foam used on ground fuel fires, not gaseous halon in an engine system."
+      }
+    },
+    "id": "PP-350-019",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemically interrupting the combustion chain reaction, rather than by cooling or smothering alone."
+      },
+      {
+        "id": "B",
+        "text": "Cooling the burning material well below its ignition temperature by means of a very cold, expanding discharge."
+      },
+      {
+        "id": "C",
+        "text": "Blanketing the fuel surface and excluding all oxygen from the whole fire zone for several minutes after discharge."
+      },
+      {
+        "id": "D",
+        "text": "Reacting chemically with aviation fuel to form a thick, non-flammable foam layer over the surface of the fuel."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - halogenated extinguishing agents",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Halon 1301 (bromotrifluoromethane) extinguishes a fire mainly by:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "CO2 floods the protected zone and reduces the oxygen concentration below that needed to support combustion (a smothering/dilution effect), with a minor cooling contribution. Because the zone is ventilated, the concentration must be reached quickly and the fuel supply shut off.",
+      "whyOthersAreWrong": {
+        "A": "CO2 discharge is cold, but its extinguishing effect is oxygen dilution, not bulk cooling of the structure.",
+        "D": "CO2 leaves no solid residue or crust; it is a clean gaseous agent.",
+        "B": "CO2 does not change the fuel chemically; once the gas disperses, the fuel can burn again if an ignition source remains."
+      }
+    },
+    "id": "PP-350-020",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cooling the whole engine structure down below the auto-ignition temperature of the fuel in the affected zone."
+      },
+      {
+        "id": "C",
+        "text": "Diluting the air in the zone until the oxygen concentration will no longer support combustion."
+      },
+      {
+        "id": "B",
+        "text": "Chemically neutralising the fuel in the zone so that it can no longer burn even after the discharge has ended."
+      },
+      {
+        "id": "D",
+        "text": "Forming a solid crust over the burning components that seals them off from the cooling airflow in the nacelle."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - carbon dioxide extinguishing",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Carbon dioxide (CO2) extinguishes an engine fire primarily by:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "HRD bottles are sealed by a frangible disc. Firing the system detonates a small explosive cartridge (squib) in the discharge head, shattering the disc so the pressurised agent discharges at a high rate — typically within a second or two — through the distribution plumbing.",
+      "whyOthersAreWrong": {
+        "A": "HRD systems are fired electrically from the cockpit fire switch; there is no manual needle valve operation in flight.",
+        "B": "The whole point of HRD is near-instantaneous discharge to build extinguishing concentration before the airflow dilutes it.",
+        "D": "Fusible plugs are associated with thermal (overpressure) relief discharge, not with the commanded firing of the bottle."
+      }
+    },
+    "id": "PP-350-021",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hand-operated needle valve on the neck of the bottle is pulled open by a control cable from the cockpit."
+      },
+      {
+        "id": "B",
+        "text": "The bottle pressure bleeds the agent out slowly through a small metering orifice over a period of about one minute."
+      },
+      {
+        "id": "C",
+        "text": "An electrically fired squib (cartridge) ruptures the frangible disc sealing the bottle outlet."
+      },
+      {
+        "id": "D",
+        "text": "A fusible plug in the discharge head melts from the heat of the fire itself and opens the bottle automatically."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - HRD extinguisher bottles",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a high-rate-of-discharge (HRD) extinguisher bottle, how is the agent released when the system is fired?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The discharge indicators give external evidence of bottle state: the yellow indicator signals that the bottle was discharged through the normal (commanded) discharge path into the engine, while the red indicator signals a thermal/overpressure relief discharge overboard. Checking them is part of the walk-around.",
+      "whyOthersAreWrong": {
+        "B": "A thermal relief discharge is shown by the red disc, which in this case is normal — so this was not an overpressure discharge.",
+        "C": "With the yellow disc indicating discharge, the bottle is not fully charged; it must be replaced before flight.",
+        "D": "The discs are mechanical discharge indicators; they say nothing about squib circuit continuity, which is checked electrically."
+      }
+    },
+    "id": "PP-350-022",
+    "options": [
+      {
+        "id": "A",
+        "text": "The bottle has been discharged normally by firing the system (the yellow disc signals a commanded discharge)."
+      },
+      {
+        "id": "B",
+        "text": "The bottle has discharged overboard through its thermal relief valve because of overpressure or overheating on the ground."
+      },
+      {
+        "id": "C",
+        "text": "The bottle is fully charged and serviceable, and the state of both discs confirms normal bottle pressure before flight."
+      },
+      {
+        "id": "D",
+        "text": "The bottle's squib circuit has failed the electrical continuity test carried out during the pre-flight inspection."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - extinguisher discharge indicators",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "An extinguisher bottle discharge indicator shows a missing or protruding YELLOW disc and a normal RED disc. This indicates:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The fire handle is the engine isolation control: pulling it closes the fuel shutoff valve (firewall shutoff), usually also closes hydraulic and bleed-air valves and trips the generator field, and arms the extinguisher discharge switches. This starves the fire and removes ignition/energy sources before the agent is fired.",
+      "whyOthersAreWrong": {
+        "A": "The valves are closed, not opened — the aim is to cut off everything feeding the fire zone.",
+        "C": "Crossfeed and pump management are separate fuel-panel actions, not part of the fire handle function.",
+        "D": "Bottles are discharged deliberately, one at a time, by the separate discharge switch after the engine is isolated; pulling the handle only arms them."
+      }
+    },
+    "id": "PP-350-023",
+    "options": [
+      {
+        "id": "A",
+        "text": "It opens the fuel, hydraulic and bleed-air shutoff valves so that all engine systems are depressurised for firefighting."
+      },
+      {
+        "id": "B",
+        "text": "Shuts off fuel (and typically hydraulic fluid and bleed air) to the engine and trips its generator."
+      },
+      {
+        "id": "C",
+        "text": "It starts the standby electric fuel pump so that fuel can be cross-fed to the other engine immediately after the fire."
+      },
+      {
+        "id": "D",
+        "text": "It discharges both extinguisher bottles into the affected nacelle automatically as soon as the handle is pulled."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - fire handle functions",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "Pulling (operating) the engine fire handle/switch on a typical turbine aircraft does more than arm the extinguisher. It also:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In a two-shot/shared system, selector valving lets the crew discharge either bottle into either engine. If the first shot does not extinguish the fire, the second bottle can also be fired into the same engine; if both engines are affected, one bottle can go to each.",
+      "whyOthersAreWrong": {
+        "B": "Dedicated one-bottle-per-engine plumbing is a different, simpler installation; the shared two-shot design exists precisely to allow cross-selection.",
+        "C": "Bottles cannot be refilled or recharged in flight; a discharged bottle is replaced on the ground.",
+        "D": "Extinguisher bottles contain agent under pressure for firefighting only; they are not connected to the starting system."
+      }
+    },
+    "id": "PP-350-024",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both bottles to be discharged into one engine, or one bottle into each engine, as the situation requires."
+      },
+      {
+        "id": "B",
+        "text": "Each bottle can serve only its own engine, because no cross-connection between the two sides is permitted by design."
+      },
+      {
+        "id": "C",
+        "text": "A bottle discharged into one engine can be refilled in flight from the other engine's still-pressurised bottle."
+      },
+      {
+        "id": "D",
+        "text": "The two bottles can double as the pneumatic starting air supply for an emergency engine restart at altitude."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - two-shot extinguishing systems",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a twin-engine aircraft with two extinguisher bottles shared between the engines (a 'two-shot' system), the arrangement allows:",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Bottle condition is verified non-destructively: the pressure gauge reading is compared with the minimum/maximum chart for the ambient temperature, and bottles are also weighed against the charged weight stamped on the container. A bottle outside limits is removed and replaced.",
+      "whyOthersAreWrong": {
+        "A": "The squib is checked for continuity and life limits, not weighed to determine the agent charge.",
+        "B": "Test firing a flight bottle is not a servicing method, and the indicator discs do not reset after a discharge.",
+        "C": "The system is never test-discharged to measure the agent; pressure and weight checks exist precisely to avoid that."
+      }
+    },
+    "id": "PP-350-025",
+    "options": [
+      {
+        "id": "A",
+        "text": "By weighing the explosive squib cartridge and comparing its weight with the value stamped on the neck of the bottle."
+      },
+      {
+        "id": "B",
+        "text": "By timing how long the discharge indicator disc takes to reset itself after a short test firing of the bottle."
+      },
+      {
+        "id": "C",
+        "text": "By firing a small test discharge from the bottle into a container and measuring the volume of agent recovered."
+      },
+      {
+        "id": "D",
+        "text": "By reading its pressure gauge (corrected for temperature) and/or weighing the bottle against its stamped limits."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - extinguisher bottle servicing checks",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is the serviceability (charge state) of a stored-pressure extinguisher bottle checked during maintenance?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P10"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "An extinguishing agent only knocks the fire down momentarily in a ventilated nacelle. If fuel keeps flowing and the engine keeps running (hot surfaces, ignition, exhaust), the fire will re-establish. The procedure therefore couples discharge with fuel shutoff and engine shutdown.",
+      "whyOthersAreWrong": {
+        "A": "Full rich adds more fuel to the fire zone — the opposite of what is required.",
+        "C": "Opening cowl flaps increases ventilation and dilutes/disperses the agent faster, reducing its effectiveness.",
+        "D": "A windmilling propeller keeps the engine turning, pumping fuel/air and maintaining ignition sources; the engine is shut down and, where applicable, feathered."
+      }
+    },
+    "id": "PP-350-026",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mixture control must be left at full rich so that unburned fuel helps to cool the nacelle after the discharge."
+      },
+      {
+        "id": "B",
+        "text": "Fuel to the engine must be shut off and the engine stopped, otherwise the fire will simply re-ignite or burn on."
+      },
+      {
+        "id": "C",
+        "text": "The cowl flaps must be opened fully so that the slipstream draws the CO2 through the whole nacelle as quickly as possible."
+      },
+      {
+        "id": "D",
+        "text": "The propeller must be kept windmilling at high RPM so that the airflow distributes the agent evenly around the engine."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fire Protection - extinguishing procedure principles",
+        "topic": "35"
+      }
+    ],
+    "status": "draft",
+    "stem": "A reciprocating engine has a built-in CO2 extinguishing system for the nacelle. For the discharge to be effective against an engine fire in flight, what must accompany it?",
+    "tags": [
+      "fire-protection",
+      "onda-3"
+    ],
+    "tcSectionCode": "35.0",
+    "tcSectionTitle": "Engine Fire Protection Systems",
+    "tcTopicCode": "35.2",
+    "tcTopicTitle": "Engine fire extinguishing",
+    "topicPath": [
+      {
+        "code": "35.0",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "35.2",
+        "title": "Engine fire extinguishing"
+      }
+    ],
+    "version": 1
   }
 ]
