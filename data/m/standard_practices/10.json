@@ -1152,5 +1152,581 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Sheet metal materials",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.1",
+    "title": "Sheet metal materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4 — Bend Allowance",
+    "note": "Bend allowance for 90 deg = (pi/2)(R + K t) = 1.5708 x (0.125 + 0.44 x 0.050) = 1.5708 x 0.147 = 0.231 in."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "A02"
+  ],
+  "id": "SP-100-019",
+  "stem": "A 90-degree bend is to be made in 0.050-inch sheet with a bend radius of 0.125 inch. Using the bend allowance formula BA = (π/2)(R + Kt) with a neutral-axis factor K of 0.44, the bend allowance is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.196 inch"
+   },
+   {
+    "id": "B",
+    "text": "0.231 inch"
+   },
+   {
+    "id": "C",
+    "text": "0.275 inch"
+   },
+   {
+    "id": "D",
+    "text": "0.314 inch"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "R + Kt = 0.125 + (0.44 x 0.050) = 0.125 + 0.022 = 0.147 inch. For 90 degrees: BA = (π/2) x 0.147 = 1.5708 x 0.147 = 0.231 inch of flat stock is consumed in the bend.",
+   "whyOthersAreWrong": {
+    "A": "0.196 inch uses the inside radius alone (1.5708 x 0.125) and ignores the neutral-axis shift into the material thickness.",
+    "C": "0.275 inch uses R + t (1.5708 x 0.175), i.e., the outside of the bend, instead of the neutral axis at 0.44t.",
+    "D": "0.314 inch is the setback for these dimensions (R + t doubled is not used either); it is not the bend allowance."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Sheet metal materials",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.1",
+    "title": "Sheet metal materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4 — Clad Aluminum Alloy Sheet",
+    "note": "Alclad: high-strength alloy core with a pure aluminum surface layer for corrosion protection."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "id": "SP-100-020",
+  "stem": "Alclad aluminum alloy sheet is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A sheet of pure aluminum that has been anodized on both faces before delivery"
+   },
+   {
+    "id": "B",
+    "text": "An aluminum alloy core with a layer of pure aluminum rolled onto its surfaces"
+   },
+   {
+    "id": "C",
+    "text": "A steel sheet coated with zinc to protect the underlying metal from rusting"
+   },
+   {
+    "id": "D",
+    "text": "Two alloy sheets bonded together with a layer of synthetic rubber between them"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Alclad combines a strong aluminum alloy core with a thin surface layer of pure (or sacrificial) aluminum rolled onto it. The pure layer gives the sheet the corrosion resistance the core alloy lacks on its own.",
+   "whyOthersAreWrong": {
+    "A": "Anodizing is an electrolytic oxide treatment, not a rolled-on layer, and Alclad starts from an alloy core, not pure sheet.",
+    "C": "A zinc coating on steel is galvanizing — a different product for a different metal.",
+    "D": "No rubber interlayer is used; the pure aluminum layer is metallurgically bonded by rolling."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Aircraft fabrics",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.2",
+    "title": "Aircraft fabrics"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 2, Section 1 — Fabric Strength Testing",
+    "note": "In-service fabric strength is screened with a punch tester; doubtful results are confirmed by a tensile pull test of cut strips."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-021",
+  "stem": "The strength of fabric covering that is already in service on an aircraft is checked first with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A punch-type fabric tester, with a laboratory tensile test of cut strips used to confirm a doubtful result"
+   },
+   {
+    "id": "B",
+    "text": "A rebound hammer tapped on the taut covering, comparing the bounce against samples of new fabric of the same type"
+   },
+   {
+    "id": "C",
+    "text": "A micrometer measurement of the fabric thickness taken at several stations along the upper wing surface"
+   },
+   {
+    "id": "D",
+    "text": "A moisture meter reading taken through the finish, on the basis that wet fabric is always weak fabric"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The punch tester gives a quick field indication of fabric condition. Because it is only an approximation, a result near the minimum is confirmed by the definitive test: cutting sample strips and pull-testing them to measure actual breaking strength.",
+   "whyOthersAreWrong": {
+    "B": "No rebound test exists for fabric strength; bounce tells nothing about the tensile strength of the fibres.",
+    "C": "Fabric loses strength by fibre degradation, not by thinning in a way a micrometer could judge.",
+    "D": "Moisture alone does not define fabric strength, and a moisture meter cannot measure tensile strength at all."
+   }
+  },
+  "sheetIds": [
+   "A03"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Wood",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.3",
+    "title": "Wood"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 1, Section 1 — Wood Scarf Joints",
+    "note": "A long, shallow scarf slope provides enough glued area to develop the full strength of the wood member."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "A03"
+  ],
+  "id": "SP-100-022",
+  "stem": "Scarf joints in the repair of wooden aircraft members are cut to a long, shallow slope (for example 12:1) primarily in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Let condensed moisture drain out of the joint before the glue has cured"
+   },
+   {
+    "id": "B",
+    "text": "Provide enough glued surface area for the joint to develop the full strength of the member"
+   },
+   {
+    "id": "C",
+    "text": "Reduce the weight of the repair by removing the greatest possible amount of wood"
+   },
+   {
+    "id": "D",
+    "text": "Allow the joint to be clamped with standard clamps without any special pressure pads"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Glue is strong in shear over a large area. A long scarf spreads the load over many times the cross-section of the member, so the glued joint can be as strong as the wood itself; a short, steep scarf would not have enough area and would fail in the glue line.",
+   "whyOthersAreWrong": {
+    "A": "Drainage is not a function of a glued scarf joint, which is sealed by the glue line itself.",
+    "C": "The scarf removes no more wood than the damaged section requires; weight saving is not its purpose.",
+    "D": "Scarf joints in fact need carefully fitted pressure pads or clamps to suit the slope; clamping convenience is not the reason for the slope."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Plastics, fiberglass and composites",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.4",
+    "title": "Plastics, fiberglass and composites"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 3, Section 1 — Composite Materials",
+    "note": "In a fibre-reinforced laminate the matrix (resin) binds the fibres, transfers load between them, and protects them."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-023",
+  "stem": "In a fibre-reinforced composite laminate, the resin matrix serves mainly to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carry the entire structural load by itself, with the fibres acting only as filler"
+   },
+   {
+    "id": "B",
+    "text": "Hold the fibres in position, transfer loads between them, and protect them from the environment"
+   },
+   {
+    "id": "C",
+    "text": "Conduct electrical current from one end of the laminate to the other for bonding purposes"
+   },
+   {
+    "id": "D",
+    "text": "Form the hollow core of the panel so that the two face sheets can be kept apart"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The fibres provide most of the strength and stiffness, but they can only work as a unit because the matrix surrounds them, keeps them aligned, transfers load from fibre to fibre, and shields them from moisture and abrasion.",
+   "whyOthersAreWrong": {
+    "A": "The fibres, not the resin, carry the great majority of the structural load; resin alone is comparatively weak.",
+    "C": "Most structural resins are electrical insulators; the matrix is not a bonding conductor.",
+    "D": "The core of a sandwich panel is a separate material (honeycomb or foam); the matrix is the resin within each face laminate."
+   }
+  },
+  "sheetIds": [
+   "A04"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Plastics, fiberglass and composites",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.4",
+    "title": "Plastics, fiberglass and composites"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 3, Section 1 — Composite Material Storage",
+    "note": "Prepreg is stored frozen to retard the resin cure and preserve its working (out) life."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-024",
+  "stem": "Preimpregnated (prepreg) composite material is kept in a freezer until shortly before it is used because freezing:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Makes the fibres themselves stronger by aligning their molecular structure"
+   },
+   {
+    "id": "B",
+    "text": "Removes all moisture from the resin so that no drying cycle is ever needed"
+   },
+   {
+    "id": "C",
+    "text": "Retards the curing reaction of the resin and so preserves the material's working life"
+   },
+   {
+    "id": "D",
+    "text": "Prevents the material from sticking to the freezer shelves during long storage"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Prepreg resin is already mixed with its curing agent and cures slowly even at room temperature. Freezer storage slows that reaction to a stop, preserving the material's certified out-time; once thawed, its remaining working life must be tracked.",
+   "whyOthersAreWrong": {
+    "A": "Freezing does not change fibre strength or molecular alignment.",
+    "B": "Prepreg must in fact be thawed in its sealed bag so moisture does not condense on it; freezing is about cure control, not drying.",
+    "D": "Sticking is prevented by the backing film on the material, not by the freezer temperature."
+   }
+  },
+  "sheetIds": [
+   "A04"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Basic welding",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.5",
+    "title": "Basic welding"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5 — Gas Welding of Aluminum",
+    "note": "Flux is required in gas welding aluminum to dissolve the oxide film so the base metals can fuse."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-025",
+  "stem": "When aluminum is gas welded, a suitable chemical flux must be used on the joint because the flux:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adds alloying elements that raise the finished weld to the strength of the parent sheet"
+   },
+   {
+    "id": "B",
+    "text": "Dissolves the aluminum oxide film on the surface so the molten metals can fuse together"
+   },
+   {
+    "id": "C",
+    "text": "Cools the weld area rapidly after the pass so that the grain structure stays fine"
+   },
+   {
+    "id": "D",
+    "text": "Colours the flame so the welder can judge the temperature of the puddle accurately"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Aluminum is covered by a refractory oxide film whose melting point is far above that of the metal beneath it. The flux dissolves and lifts that film so the molten edges can flow together; without it, the weld cannot fuse properly.",
+   "whyOthersAreWrong": {
+    "A": "Flux contributes no strength-giving alloy; filler rod supplies the weld metal, and flux is a cleaning agent.",
+    "C": "Flux does not quench the weld; cooling rate is governed by the part and the process, not by the flux.",
+    "D": "Flame colour judgement is not a flux function; fluxes are judged by their cleaning action, and residues must be washed off after welding."
+   }
+  },
+  "sheetIds": [
+   "A05"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Rivet layout patterns and installation",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.6",
+    "title": "Rivet layout patterns and installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4, para. 4-57 — Rivet Spacing",
+    "note": "Pitch = 6D = 6 x 3/16 in = 1.125 in."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-026",
+  "stem": "A sheet metal repair layout calls for rivet spacing of 6D using 3/16-inch diameter rivets. The rivet pitch (centre-to-centre spacing) is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.750 inch"
+   },
+   {
+    "id": "B",
+    "text": "0.938 inch"
+   },
+   {
+    "id": "C",
+    "text": "1.125 inches"
+   },
+   {
+    "id": "D",
+    "text": "1.500 inches"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Pitch = 6 x D = 6 x 3/16 inch = 18/16 = 1.125 inches between rivet centres.",
+   "whyOthersAreWrong": {
+    "A": "0.750 inch is 4D spacing (4 x 3/16), tighter than the 6D called for.",
+    "B": "0.938 inch is 5D spacing (5 x 3/16 = 15/16), not the specified 6D.",
+    "D": "1.500 inches is 8D spacing (8 x 3/16), wider than the specified 6D."
+   }
+  },
+  "sheetIds": [
+   "A02"
+  ]
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Rivet layout patterns and installation",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.6",
+    "title": "Rivet layout patterns and installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4 — Driven Rivet Dimensions",
+    "note": "A properly driven universal-head rivet: bucktail diameter about 1.5D, height about 0.5D."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-027",
+  "stem": "A solid rivet has been driven correctly when its formed (bucktail) head measures approximately:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.0 times the shank diameter wide and 1.0 times the shank diameter high"
+   },
+   {
+    "id": "B",
+    "text": "1.5 times the shank diameter wide and 0.5 times the shank diameter high"
+   },
+   {
+    "id": "C",
+    "text": "2.0 times the shank diameter wide and 0.5 times the shank diameter high"
+   },
+   {
+    "id": "D",
+    "text": "1.5 times the shank diameter wide and 1.5 times the shank diameter high"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The standard for a properly driven rivet is a bucktail about 1-1/2 times the shank diameter in width and about 1/2 the shank diameter in height. Departures beyond the allowed tolerances mean the rivet was over- or under-driven and must be replaced.",
+   "whyOthersAreWrong": {
+    "A": "A head only 1.0D wide and 1.0D high is a tall, narrow upset — under-driven in diameter and not acceptable.",
+    "C": "A head 2.0D wide has been driven too flat; too much material has been spread and the head is too thin.",
+    "D": "A head 1.5D high contains far too much protruding shank material; correct height is about 0.5D."
+   }
+  },
+  "sheetIds": [
+   "A02"
+  ]
  }
 ]
