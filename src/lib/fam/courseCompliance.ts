@@ -12,8 +12,10 @@
 // 2026-12-16.md §1): leitura técnica a 150 palavras/min sobre o
 // texto real das lições + 117 questões a ~1 min + Prova Final de 40
 // questões a 75 s/questão. NÃO são inflacionados para tocar nas 8 h
-// da rota IA — nenhum curso Training chega lá sozinho hoje, e
-// declarar horas sem lastro medido é exactamente o que não se faz.
+// da rota IA — à data do parecer só o insp1, depois da reconstrução
+// ao nível de referência (v2, 51 lições/153 questões), mede acima
+// das 8 h (8,1 h); os restantes ficam abaixo, e declarar horas sem
+// lastro medido é exactamente o que não se faz.
 // Só entram neste registo os cursos com horas medidas; os restantes
 // ganham registo de conclusão no servidor na mesma, mas o
 // certificado só nasce quando houver horas declaradas com base.
@@ -77,12 +79,13 @@ export const COURSE_COMPLIANCE: Record<string, CourseCompliance> = {
     location: 'Online',
   },
   insp1: {
-    courseIdNumber: 'H101-INSP1-v1',
-    version: 1,
-    declaredHours: 6.0,
-    hoursBasis: HOURS_BASIS,
+    courseIdNumber: 'H101-INSP1-v2',
+    version: 2,
+    declaredHours: 8.1,
+    hoursBasis:
+      'Measured estimate (16 Dec 2026, reference-level rebuild): technical reading at 150 words/min over the actual lesson text (41,618 words by wc; 42,400+ by the audit counting convention) + 153 lesson/module questions at ~1 min each + the 40-question Final Test at 75 s/question = 480–486 min.',
     syllabusSummary:
-      'Aircraft inspection: why we inspect; inspection types — the line and the MSG-3 grammar; how to look; where to look; raising the snag; the decision; capstone — receiving the aircraft.',
+      'Aircraft inspection: why we inspect; inspection types — the line (transit, daily, weekly, phase and heavy checks) and the MSG-3 grammar (GVI, DET, SDI, zonal, structural, CPCP, EWIS and fuel-tank safety); nondestructive testing (surface and volumetric methods, borescope); how to look (light, mirrors, reading the dirt, measuring the finding, the other senses); where to look (gear, engines, flight controls, structure, corrosion and its control programme); raising the snag and inspecting the records; the decision — including abnormal-event inspections and inspecting repairs and alterations; capstone — receiving the aircraft.',
     location: 'Online',
   },
 };

@@ -119,11 +119,12 @@ check('sanitize rejects bad moduleId', R.sanitizeModuleSnapshot({ moduleId: 'xx'
 check('sanitize rejects non-object', R.sanitizeModuleSnapshot(42) === null);
 
 console.log('compliance registry');
-const expectedHours = { hf1: 4.9, dgr1: 5.5, cs1: 5.6, insp1: 6.0 };
+const expectedHours = { hf1: 4.9, dgr1: 5.5, cs1: 5.6, insp1: 8.1 };
+const expectedVersion = { hf1: 1, dgr1: 1, cs1: 1, insp1: 2 };
 for (const [slug, hours] of Object.entries(expectedHours)) {
   const entry = C.courseCompliance(slug);
   check(`${slug} declared hours = ${hours} (parecer, not inflated)`, entry?.declaredHours === hours);
-  check(`${slug} course id follows H101-<SLUG>-v1`, entry?.courseIdNumber === `H101-${slug.toUpperCase()}-v1`);
+  check(`${slug} course id follows H101-<SLUG>-v${expectedVersion[slug]}`, entry?.courseIdNumber === `H101-${slug.toUpperCase()}-v${expectedVersion[slug]}`);
   check(`${slug} has a syllabus summary`, typeof entry?.syllabusSummary === 'string' && entry.syllabusSummary.length > 60);
   check(`${slug} location is Online`, entry?.location === 'Online');
 }
