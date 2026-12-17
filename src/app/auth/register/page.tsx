@@ -34,6 +34,7 @@ function RegisterPageForm() {
       ? nextParam
       : null;
 
+  const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -50,6 +51,13 @@ function RegisterPageForm() {
       setError(t('auErrRequired'));
       return;
     }
+    // Nome completo obrigatório (16/dez/2026): alimenta User.fullName,
+    // o nome impresso nos certificados de conclusão.
+    const cleanFullName = fullName.trim();
+    if (!cleanFullName) {
+      setError(t('auErrFullName'));
+      return;
+    }
 
     setLoading(true);
     setError(null);
@@ -61,6 +69,7 @@ function RegisterPageForm() {
         email: cleanEmail,
         username: username.trim() || undefined,
         password,
+        fullName: cleanFullName,
       }),
     });
 
@@ -98,6 +107,17 @@ function RegisterPageForm() {
 
         <CardContent>
           <form onSubmit={onSubmit} className="space-y-3">
+            <div className="space-y-1">
+              <label className="text-sm text-[#64748b]">{t('auFullName')}</label>
+              <Input
+                value={fullName}
+                onChange={(e) => setFullName(e.target.value)}
+                autoComplete="name"
+                placeholder="Jane A. Smith"
+                required
+              />
+            </div>
+
             <div className="space-y-1">
               <label className="text-sm text-[#64748b]">{t('auEmail')}</label>
               <Input

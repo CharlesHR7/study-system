@@ -168,5 +168,39 @@ check('certificate makes NO FAAST claim', !certPage.includes('FAAST'));
 check('certificate makes NO Form 8610 claim', !certPage.includes('8610'));
 check('certificate keeps the K-17 boundary (no medal confusion in doc)', !certPage.includes('Latão'));
 
+console.log('profile extension (owner: "os dois", 16/dez/2026 21:13 CST)');
+for (const col of ['country', 'licenceType', 'licenceNumber', 'employer']) {
+  check(`schema declares User.${col}`, new RegExp(`model User \\{[\\s\\S]*?${col}\\s+String\\?`).test(schema));
+  check(`prod SQL adds "${col}" column`, sql.includes(`ADD COLUMN IF NOT EXISTS "${col}"`));
+}
+
+const nameServer = fs.readFileSync('src/lib/userNameServer.ts', 'utf8');
+check('profile details accessors exist (fail-soft raw SQL)', nameServer.includes('getUserProfileDetails') && nameServer.includes('setUserProfileDetails') && nameServer.includes('catch'));
+check('profile details are sanitized with caps', nameServer.includes('sanitizeProfileDetails'));
+
+const registerRoute = fs.readFileSync('src/app/api/auth/register/route.ts', 'utf8');
+check('register API requires the full name', registerRoute.includes("'Full name is required.'"));
+check('register API stores it via the fail-soft setter', registerRoute.includes('setUserFullName(user.id, cleanFullName)'));
+
+const registerPage = fs.readFileSync('src/app/auth/register/page.tsx', 'utf8');
+check('register form has the Full name field', registerPage.includes("t('auFullName')") && registerPage.includes('fullName: cleanFullName'));
+check('register form validates the full name', registerPage.includes("t('auErrFullName')"));
+
+const profileRoute = fs.readFileSync('src/app/api/me/profile/route.ts', 'utf8');
+check('profile API reads + writes the certificate details', profileRoute.includes('getUserProfileDetails') && profileRoute.includes('setUserProfileDetails'));
+
+check('certificate prints the declared licence line', certPage.includes('Licence (declared by the student)') && certPage.includes('getUserProfileDetails'));
+check('certificate licence line makes NO verification claim', !certPage.includes('verified licence'));
+
+const accountPage = fs.readFileSync('src/app/app/account/page.tsx', 'utf8');
+check('account renders the certificate profile form', accountPage.includes('CertificateProfileFields'));
+check('account shows the dismissible name prompt only without a name', accountPage.includes("t('profilePromptName')") && accountPage.includes('h101_profile_name_prompt_dismissed') && accountPage.includes('!data.user.fullName'));
+
+const i18n = fs.readFileSync('src/lib/i18n.tsx', 'utf8');
+for (const key of ['auFullName', 'auErrFullName', 'certCountry', 'certLicenceType', 'certLicenceNumber', 'certEmployer', 'certDetailsHint', 'profilePromptName', 'profilePromptBody', 'profilePromptDismiss']) {
+  const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) ?? []).length;
+  check(`i18n key ${key} exists in all 4 languages`, n === 4, `(found ${n})`);
+}
+
 console.log(failures === 0 ? '\nALL OK' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

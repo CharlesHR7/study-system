@@ -9,7 +9,7 @@ import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
 import { getReviewerGrantScope } from '@/lib/grants';
 import { isSiteAdmin } from '@/lib/siteAdmin';
-import { getUserFullName } from '@/lib/userNameServer';
+import { getUserFullName, getUserProfileDetails } from '@/lib/userNameServer';
 
 // Painel completo do usuário ("My Account"): agrega SOMENTE o que o
 // schema realmente guarda — conta, acessos/compras (entitlements e
@@ -151,13 +151,17 @@ export async function GET() {
 
   // Nome legal (Fase 1 FAA, 16/dez/2026): RAW SQL fail-soft — sem a
   // coluna em produção, fullName volta null e a conta renderiza igual.
+  // Detalhes do certificado (extensão 16/dez/2026): idem — o formulário
+  // de perfil da conta inicializa deles; nunca são públicos.
   const fullName = await getUserFullName(userId);
+  const profileDetails = await getUserProfileDetails(userId);
 
   return NextResponse.json({
     ok: true,
     user: {
       name: user.username,
       fullName,
+      ...profileDetails,
       email: user.email,
       memberSince: user.createdAt.toISOString(),
     },

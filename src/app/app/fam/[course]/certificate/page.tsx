@@ -16,7 +16,7 @@ import {
   evaluateAndRecordCompletion,
   getCourseCompletion,
 } from '@/lib/fam/completionServer';
-import { getUserFullName } from '@/lib/userNameServer';
+import { getUserFullName, getUserProfileDetails } from '@/lib/userNameServer';
 import PrintButton from '@/components/fam/PrintButton';
 
 import { Button } from '@/components/ui/button';
@@ -122,6 +122,14 @@ export default async function FamCertificatePage({
   }
 
   const fullName = await getUserFullName(sessionUser.id);
+  // Licença declarada pelo aluno (extensão da Fase 1, 16/dez/2026):
+  // se ele preencheu tipo/número no perfil, o certificado ganha uma
+  // linha — rotulada como DECLARADA pelo aluno, sem qualquer alegação
+  // de verificação pela casa. Sem os campos, o documento não muda.
+  const profileDetails = await getUserProfileDetails(sessionUser.id);
+  const declaredLicence = [profileDetails.licenceType, profileDetails.licenceNumber]
+    .filter((v): v is string => !!v)
+    .join(' · ');
   const userRow = await prisma.user.findUnique({
     where: { id: sessionUser.id },
     select: { username: true, email: true },
@@ -228,6 +236,14 @@ export default async function FamCertificatePage({
               <dd className="font-medium text-[#0d213f]">
                 {completion.finalPct}% (pass mark {passMark}%)
               </dd>
+            </div>
+          )}
+          {declaredLicence && (
+            <div>
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
+                Licence (declared by the student)
+              </dt>
+              <dd className="font-medium text-[#0d213f]">{declaredLicence}</dd>
             </div>
           )}
         </dl>

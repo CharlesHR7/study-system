@@ -8,13 +8,31 @@ import {
   recordThrottleFailure,
   throttleLockMinutes,
 } from '@/lib/loginThrottle';
+import { setUserFullName } from '@/lib/userNameServer';
 
 export async function POST(req: Request) {
-  const { email, username, password } = await req.json().catch(() => ({}));
+  const { email, username, password, fullName } = await req.json().catch(() => ({}));
 
   if (!email || !password) {
     return NextResponse.json(
       { message: 'Email and password are required.' },
+      { status: 400 },
+    );
+  }
+
+  // Nome completo OBRIGATÓRIO no cadastro (decisão do proprietário,
+  // 16/dez/2026 21:13 CST): é o nome que os certificados de conclusão
+  // imprimem — nasce com a conta em User.fullName (Fase 1 FAA).
+  const cleanFullName = fullName ? String(fullName).trim() : '';
+  if (!cleanFullName) {
+    return NextResponse.json(
+      { message: 'Full name is required.' },
+      { status: 400 },
+    );
+  }
+  if (cleanFullName.length > 120) {
+    return NextResponse.json(
+      { message: 'Full name is too long.' },
       { status: 400 },
     );
   }
@@ -88,6 +106,12 @@ export async function POST(req: Request) {
       },
     },
   });
+
+  // Grava o nome completo na coluna da Fase 1 — RAW SQL fail-soft
+  // como todo o acesso ao fullName: se a coluna ainda não existir em
+  // produção, a conta nasce igual e o aviso suave da conta pede o
+  // nome depois; nunca se bloqueia um cadastro por causa disto.
+  await setUserFullName(user.id, cleanFullName);
 
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30); // 30d
   // Sessão única por conta (anti-sharing, 30/nov/2026): o registro

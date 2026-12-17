@@ -18,6 +18,18 @@ model User {
   // RAW SQL fail-soft (lib/userNameServer.ts) — sem a coluna, o
   // certificado cai pro username com aviso ao aluno.
   fullName      String?
+  // Detalhes do perfil que alimentam o certificado (extensão da
+  // Fase 1, decisão do proprietário 16/dez/2026 21:13 CST — "os
+  // dois": nome completo no cadastro E perfil completo na conta).
+  // Todos opcionais; país/licença/empregador são declarados pelo
+  // próprio aluno, sem verificação da casa, e só aparecem no perfil
+  // e no certificado dele — nunca publicamente. Colunas criadas pelo
+  // mesmo faa-fase1-prod.sql; acesso RAW SQL fail-soft
+  // (lib/userNameServer.ts), como o fullName.
+  country       String?
+  licenceType   String?
+  licenceNumber String?
+  employer      String?
   passwordHash  String
   createdAt     DateTime       @default(now())
 

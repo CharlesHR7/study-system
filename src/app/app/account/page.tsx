@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, RefreshCw } from 'lucide-react';
+import { ArrowLeft, RefreshCw, X } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -15,7 +15,7 @@ import PlansSection from '@/components/student/PlansSection';
 import MeritCard from '@/components/merit/MeritCard';
 import CourseMedalsCard from '@/components/merit/CourseMedalsCard';
 import CertificatesCard from '@/components/merit/CertificatesCard';
-import LegalNameField from '@/components/student/LegalNameField';
+import CertificateProfileFields from '@/components/student/CertificateProfileFields';
 import ProgressCard from '@/components/progress/ProgressCard';
 
 import { Button } from '@/components/ui/button';
@@ -41,7 +41,16 @@ import { Badge } from '@/components/ui/badge';
 // ---------------------------------------------------------------------------
 
 type AccountData = {
-  user: { name: string | null; fullName?: string | null; email: string; memberSince: string };
+  user: {
+    name: string | null;
+    fullName?: string | null;
+    country?: string | null;
+    licenceType?: string | null;
+    licenceNumber?: string | null;
+    employer?: string | null;
+    email: string;
+    memberSince: string;
+  };
   access: {
     licenseId: string;
     plan: 'basic' | 'standard' | 'premium';
@@ -174,6 +183,29 @@ export default function MyAccountPage() {
   // (/api/me/account) E o snapshot de planos (/api/me/student, via
   // PlansSection) — cada clique incrementa o sinal da secção de planos.
   const [plansRefreshSignal, setPlansRefreshSignal] = useState(0);
+  // Aviso suave de perfil (extensão da Fase 1, 16/dez/2026): quem
+  // ainda não tem nome legal guardado vê um convite dispensável a
+  // completá-lo — sem nome, o certificado cai pro nome da conta.
+  // Dispensa guardada neste aparelho (localStorage); começa
+  // escondido pra não piscar antes da leitura do estado.
+  const [namePromptDismissed, setNamePromptDismissed] = useState(true);
+
+  useEffect(() => {
+    try {
+      if (!window.localStorage.getItem('h101_profile_name_prompt_dismissed')) {
+        setNamePromptDismissed(false);
+      }
+    } catch {
+      setNamePromptDismissed(false);
+    }
+  }, []);
+
+  function dismissNamePrompt() {
+    setNamePromptDismissed(true);
+    try {
+      window.localStorage.setItem('h101_profile_name_prompt_dismissed', '1');
+    } catch { /* aparelho sem storage = aviso some só nesta visita */ }
+  }
 
   const fmtDate = useMemo(
     () =>
@@ -361,6 +393,28 @@ export default function MyAccountPage() {
           {/* ── (a) PROFILE & SETTINGS ──────────────────────────── */}
           <section id="profile" className="space-y-4 scroll-mt-28">
           <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnProfileSettings')}</h2>
+
+          {/* Convite dispensável (sem gate): só aparece enquanto não
+              houver nome legal guardado. Quem dispensa não volta a
+              ver neste aparelho; o certificado mantém o aviso âmbar
+              da Fase 1 até o nome existir. */}
+          {!data.user.fullName && !namePromptDismissed && (
+            <div className="flex items-start justify-between gap-3 rounded-[20px] border border-amber-300 bg-amber-50 px-4 py-3">
+              <div className="text-sm text-amber-900">
+                <p className="font-semibold">{t('profilePromptName')}</p>
+                <p>{t('profilePromptBody')}</p>
+              </div>
+              <button
+                type="button"
+                onClick={dismissNamePrompt}
+                aria-label={t('profilePromptDismiss')}
+                className="rounded-full p-1 text-amber-900 hover:bg-amber-100"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+          )}
+
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
             <CardHeader className="pb-2">
               <CardTitle className="text-[#0d213f]">{t('acnAccountSection')}</CardTitle>
@@ -381,11 +435,21 @@ export default function MyAccountPage() {
                 </div>
               </dl>
 
-              {/* Nome legal (Fase 1 FAA): o nome impresso nos
-                  certificados de conclusão. Sem ele, o certificado
-                  cai pro nome da conta com aviso. */}
+              {/* Perfil do certificado (Fase 1 FAA + extensão
+                  16/dez/2026): nome legal — o nome impresso nos
+                  certificados de conclusão — e os detalhes opcionais
+                  (país, licença, empregador) que o alimentam. Sem o
+                  nome, o certificado cai pro nome da conta com aviso. */}
               <div className="border-t border-[#e6ebf1] pt-4">
-                <LegalNameField initial={data.user.fullName ?? null} />
+                <CertificateProfileFields
+                  initial={{
+                    fullName: data.user.fullName ?? null,
+                    country: data.user.country ?? null,
+                    licenceType: data.user.licenceType ?? null,
+                    licenceNumber: data.user.licenceNumber ?? null,
+                    employer: data.user.employer ?? null,
+                  }}
+                />
               </div>
 
               <div className="border-t border-[#e6ebf1] pt-4">
