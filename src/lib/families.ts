@@ -118,10 +118,22 @@ export const FAMILIES: Family[] = [
       // aquecimento/oxigénio §24 15→80 (+65) e física/matemática
       // SP §1 20→65 (+45) — m 994→1169. Relatório em
       // auditoria/relatorio-onda2-superar-m2canada-2026-12-16.md.
-      { id: 'm', questions: 1169, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +851 a 16/dez/2026 (Onda 3 do programa Superar o M2
+      // Canada — deploy único, palavra do dono 18:30 CST):
+      // aerodinâmica §11 e controlos §13 15→95 cada, hidráulica/
+      // trem/freios §§22–23 30→130, estruturas 91→135, eléctrica/
+      // instrumentos §§27–30 60→125, hardware SP 86→135, sistemas
+      // de motor 64→110 e REGS 176→538 (ver 'regs' abaixo) —
+      // caminho M (m + regs) 1345→2193, acima dos 2.169 do
+      // M2 Canada. Contagens verificadas nos ficheiros servidos
+      // (metadata): SP 341 + AF 806 + PP 508 = m 1655 (a figura
+      // anterior, 1169, estava +3 sobre os ficheiros servidos,
+      // 1166 — corrigido aqui). Relatório em
+      // auditoria/relatorio-onda3-superar-m2canada-2026-12-16.md.
+      { id: 'm', questions: 1655, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 's', questions: 316, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'regs', questions: 538, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
         id: 'bundle',
