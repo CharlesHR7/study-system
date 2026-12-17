@@ -1269,5 +1269,995 @@
       }
     ],
     "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "CHT systems use a thermocouple junction at the cylinder head — either a bayonet-type probe seated in a boss in the head or a ring/gasket thermocouple under a spark plug. The small voltage generated is read on the cockpit gauge, usually for the hottest cylinder or selectable cylinders.",
+      "whyOthersAreWrong": {
+        "B": "Bourdon/capillary systems are used for some vapour-pressure temperature gauges, not for standard CHT thermocouple indication.",
+        "C": "A resistance bulb in the crankcase would sense oil/case temperature, not cylinder head temperature.",
+        "D": "Infrared cowling sensors are not the standard certified CHT installation on these engines."
+      }
+    },
+    "id": "PP-400-020",
+    "options": [
+      {
+        "id": "A",
+        "text": "By a thermocouple, often a bayonet probe in the cylinder head or a gasket probe under a spark plug."
+      },
+      {
+        "id": "B",
+        "text": "By a Bourdon tube connected to a long capillary filled with expanding gas led from the cylinder barrel to the gauge."
+      },
+      {
+        "id": "C",
+        "text": "By an oil-wetted resistance bulb screwed into the top of the crankcase casting above the hottest cylinder."
+      },
+      {
+        "id": "D",
+        "text": "By an infrared temperature sensor mounted in the cowling and aimed at the cooling fins of the hottest cylinder."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - cylinder head temperature",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "How is cylinder head temperature (CHT) most commonly sensed on an air-cooled reciprocating engine?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "As the mixture is leaned from full rich, EGT rises to a peak at approximately the stoichiometric mixture, then falls again as leaning continues. Peak EGT is therefore a repeatable reference point from which the manufacturer's recommended rich-or-lean-of-peak setting is made.",
+      "whyOthersAreWrong": {
+        "B": "CHT is a separate indication with its own limits; peak EGT is a mixture reference, not a CHT limit.",
+        "C": "Detonation is abnormal combustion to be avoided; it is not the mechanism that produces the normal leaning peak.",
+        "D": "Fuel flow falls steadily as the mixture is leaned; the EGT peak is a temperature phenomenon, not a flow maximum."
+      }
+    },
+    "id": "PP-400-021",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mixture is at its chemically correct (stoichiometric) point, giving the highest exhaust temperature."
+      },
+      {
+        "id": "B",
+        "text": "The engine has just reached the maximum cylinder head temperature permitted for takeoff power at that altitude."
+      },
+      {
+        "id": "C",
+        "text": "Detonation is just beginning in the hottest cylinder of the engine, which raises the exhaust temperature sharply."
+      },
+      {
+        "id": "D",
+        "text": "The fuel flow has reached the maximum value that the carburetor or injector can deliver at that power setting."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - EGT mixture leaning",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a reciprocating engine equipped with an exhaust gas temperature (EGT) gauge, the pilot leans the mixture by reference to 'peak EGT'. What is happening at the peak?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The MAP gauge is an absolute-pressure instrument connected to the induction manifold. With the engine stopped, manifold pressure equals ambient pressure, so the gauge reads the local barometric pressure — a useful pre-start serviceability check against a known barometer.",
+      "whyOthersAreWrong": {
+        "A": "Zero would be a perfect vacuum; the manifold contains air at ambient pressure when the engine is stopped.",
+        "C": "29.92 inHg appears only when ambient pressure happens to be standard sea-level pressure; the gauge follows actual ambient pressure.",
+        "D": "The gauge reads actual absolute pressure at the field, not a corrected altimeter setting value."
+      }
+    },
+    "id": "PP-400-022",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero inches of mercury, because there can be no pressure in the induction system with the engine stopped."
+      },
+      {
+        "id": "B",
+        "text": "The local atmospheric (barometric) pressure, because the gauge measures absolute pressure."
+      },
+      {
+        "id": "C",
+        "text": "Exactly 29.92 inHg at all times, because the gauge capsule is sealed at standard sea-level pressure on manufacture."
+      },
+      {
+        "id": "D",
+        "text": "The same value as the altimeter setting converted into inches, regardless of the elevation of the airfield."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - manifold pressure gauge",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "With the engine stopped, a serviceable manifold pressure (MAP) gauge should indicate approximately:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The common electric temperature system uses a resistance-type bulb (temperature probe) installed in the oil line or tank. Its resistance varies predictably with temperature, and the cockpit indicator — a ratiometer or bridge circuit — converts that resistance change into a temperature reading.",
+      "whyOthersAreWrong": {
+        "A": "Thermocouples are used for high-temperature measurement such as EGT and CHT, not for typical oil temperature ranges.",
+        "B": "Bourdon tubes measure pressure; vapour-pressure capillary systems exist but are not the standard electric oil temperature system described.",
+        "D": "No flexible shaft drives the temperature gauge; the signal is electrical from the resistance bulb."
+      }
+    },
+    "id": "PP-400-023",
+    "options": [
+      {
+        "id": "A",
+        "text": "A thermocouple junction of chromel and alumel immersed in the oil cooler outlet line from the engine."
+      },
+      {
+        "id": "B",
+        "text": "A Bourdon tube flexed by the thermal expansion of the oil itself as it circulates through the cooler."
+      },
+      {
+        "id": "C",
+        "text": "A resistance bulb in the oil line whose electrical resistance changes with temperature."
+      },
+      {
+        "id": "D",
+        "text": "A bimetallic spiral inside the cockpit gauge, driven by a flexible shaft from the engine oil pump."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - oil temperature indication",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Most electric oil temperature indicating systems on aircraft engines sense temperature with:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Turbine spool speeds are very high and differ greatly between engines. Indicating speed as a percentage of the defined 100-percent reference speed lets crews use the same kind of limits, settings and cross-checks (for example start, idle and takeoff percentages) on any engine type.",
+      "whyOthersAreWrong": {
+        "A": "Actual RPM values are published in manuals; classification has nothing to do with the indication format.",
+        "B": "Percent tachometers are powered indicating systems like any other; the format is about readability, not power source.",
+        "C": "Tachometer generators and speed probes operate across the full spool speed range, far above 3,000 RPM."
+      }
+    },
+    "id": "PP-400-024",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the actual RPM figures of a turbine spool are classified information for most modern engine types in service."
+      },
+      {
+        "id": "B",
+        "text": "Because a percent indication needs no electrical power at all and works on residual magnetism in the tachometer generator alone."
+      },
+      {
+        "id": "C",
+        "text": "Because the tachometer generator fitted to a turbine engine cannot produce a usable signal at speeds above 3,000 RPM."
+      },
+      {
+        "id": "D",
+        "text": "Because 100 percent corresponds to the spool's reference (rated) speed, making limits and settings easy to use across engine types."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - percent RPM indication",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why do turbine engine tachometers usually indicate in percent of RPM rather than in actual RPM?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.1",
+    "tcTopicTitle": "Speed/temperature/pressure indication",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.1",
+        "title": "Speed/temperature/pressure indication"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Fuel pressure at the engine-driven pump/fuel control inlet confirms the boost and engine pumps are delivering fuel. A pressure switch or transmitter drives a cockpit indication, and low pressure — risking fuel starvation and flameout/power loss — is annunciated as a warning so the crew can switch pumps or tanks.",
+      "whyOthersAreWrong": {
+        "A": "Tank venting, not engine fuel pressure indication, protects tanks from overpressure; and low fuel pressure is a live crew warning, not a post-flight item.",
+        "C": "Tank contents/balance is shown by quantity gauges; fuel pressure is measured in the feed line to the engine.",
+        "B": "Extinguisher bottle pressure is a separate check with its own gauge/indicators, unrelated to fuel pressure annunciation."
+      }
+    },
+    "id": "PP-400-025",
+    "options": [
+      {
+        "id": "A",
+        "text": "It protects the fuel tanks against overpressure in flight, and low pressure is shown only on a maintenance page after landing at the destination."
+      },
+      {
+        "id": "D",
+        "text": "Adequate pressure confirms fuel is reaching the engine control; abnormally low pressure triggers a warning light/annunciation for the crew."
+      },
+      {
+        "id": "C",
+        "text": "It measures the pressure inside each fuel tank directly so that the crew can balance the tanks against each other in flight."
+      },
+      {
+        "id": "B",
+        "text": "It confirms that the fire extinguisher bottles are correctly pressurised, and low pressure brings on the red fire warning light."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - fuel pressure indication",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does an engine fuel pressure indication protect against, and how is low fuel pressure usually annunciated?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Where in-flight oil quantity indication is fitted, a transmitter in the tank — float-operated or capacitance type — sends an electrical signal to a cockpit quantity gauge. On many smaller engines quantity is checked on the ground by dipstick or sight gauge, but that is not an in-flight indicating system.",
+      "whyOthersAreWrong": {
+        "B": "A dipstick is a ground servicing tool; it cannot be used in flight.",
+        "C": "Oil pressure stays normal until quantity is nearly exhausted, so pressure is not a usable quantity indication.",
+        "D": "A sight glass is a ground check; the question asks for an indicating method usable in flight, which is the transmitter-and-gauge system."
+      }
+    },
+    "id": "PP-400-026",
+    "options": [
+      {
+        "id": "A",
+        "text": "A transmitter (float or capacitance type) in the oil tank driving an electric cockpit gauge."
+      },
+      {
+        "id": "B",
+        "text": "A direct-reading dipstick that the flight crew can pull out during flight through an access panel in the cowling."
+      },
+      {
+        "id": "C",
+        "text": "Estimating the quantity from the oil pressure reading, since oil pressure falls in direct proportion to quantity used."
+      },
+      {
+        "id": "D",
+        "text": "A float-operated sight glass on the side of the crankcase that a crew member reads from the cockpit in flight."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - oil quantity indication",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which of the following is a common method of indicating engine oil quantity in flight?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Fuel-flow transmitters are installed in the line to the engine (after the fuel control in many systems). Fuel passing through spins a rotor or acts on a mass-flow sensing element, producing an electrical signal proportional to flow, displayed as pounds or kilograms per hour.",
+      "whyOthersAreWrong": {
+        "A": "Pump speed follows engine speed, not actual metered flow, which varies with control scheduling and conditions.",
+        "B": "Pressure drop across components is not the standard flow measurement; the transmitter senses the moving fuel itself.",
+        "D": "Tank weighing is not used; quantity systems measure level/capacitance, and flow is measured in the feed line."
+      }
+    },
+    "id": "PP-400-027",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counting the revolutions of the engine-driven fuel pump over a timed period and converting the count into a flow rate."
+      },
+      {
+        "id": "B",
+        "text": "Measuring the pressure drop across the fuel control unit and displaying that pressure difference directly as flow rate on the cockpit indicator."
+      },
+      {
+        "id": "C",
+        "text": "Using a rotor/vane in the fuel stream whose rotation (or a mass-flow sensing element) generates a signal proportional to flow."
+      },
+      {
+        "id": "D",
+        "text": "Weighing the fuel in the tanks continuously and differentiating the measured weight change over a period of time."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - fuel flow transmitter",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a typical turbine engine fuel-flow indicating system, the transmitter in the fuel line measures flow by:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.2",
+    "tcTopicTitle": "Fuel and Oil",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.2",
+        "title": "Fuel and Oil"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "In the oil-pressure torquemeter, torque transmitted through a helical gear produces an axial thrust proportional to torque. That thrust is balanced by oil pressure in a piston/cylinder arrangement, and the balancing pressure — proportional to torque — is transmitted to the cockpit torquemeter gauge.",
+      "whyOthersAreWrong": {
+        "B": "Propeller governor oil pressure controls blade angle; it is not the torque measurement in this system.",
+        "C": "Strain-gauge/phase-shift systems are a different (electronic) torquemeter type, not the oil-pressure type described.",
+        "D": "Bearing oil pressure differential is not used as a torque signal."
+      }
+    },
+    "id": "PP-400-028",
+    "options": [
+      {
+        "id": "A",
+        "text": "The axial reaction of a helical gear in the reduction gearbox, balanced by (and read as) an oil pressure."
+      },
+      {
+        "id": "B",
+        "text": "The pressure of the oil supplied to the propeller governor, which rises in direct proportion to the propeller blade angle."
+      },
+      {
+        "id": "C",
+        "text": "A strain gauge bonded to the propeller shaft whose electrical resistance is displayed in pressure units on the gauge."
+      },
+      {
+        "id": "D",
+        "text": "The difference between the engine oil inlet pressure and the oil outlet pressure measured across the main bearings."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - oil-pressure torquemeter",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Some turboprop torquemeter systems are of the oil-pressure type. In these systems, torque is indicated by:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "EPR is the ratio of turbine discharge total pressure to inlet total pressure. Probes at the engine inlet measure Pt2 and probes in the exhaust/turbine discharge measure Pt7; the indicator (or FADEC/air data system) forms the ratio Pt7/Pt2 for thrust setting.",
+      "whyOthersAreWrong": {
+        "A": "Nose static ports serve the aircraft air data system, not the engine's EPR probes.",
+        "C": "Compressor delivery and burner pressures are fuel-control sensing parameters, not the two EPR pressures.",
+        "D": "EPR uses total pressures sensed by engine probes at the inlet and discharge, not aircraft pitot-static sources."
+      }
+    },
+    "id": "PP-400-029",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static pressure ports on either side of the aircraft nose, whose outputs are averaged by the air data computer."
+      },
+      {
+        "id": "B",
+        "text": "Inlet total pressure probes (Pt2) at the engine face and turbine discharge total pressure probes (Pt7) in the exhaust."
+      },
+      {
+        "id": "C",
+        "text": "The compressor delivery pressure tapping on the engine and the burner pressure sensing line of the fuel control unit."
+      },
+      {
+        "id": "D",
+        "text": "A pitot tube mounted in the exhaust cone and the ambient static pressure taken from the aircraft altimeter system."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - EPR sensing",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "An EPR indicating system obtains its two pressures from:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Vibration monitoring systems process accelerometer signals into a quantitative level — commonly velocity (in/sec) or displacement (mils) — and may band-filter the signal so the fan/LP and core/HP contributions can be assessed separately against limits and trends.",
+      "whyOthersAreWrong": {
+        "A": "The system measures overall vibration amplitude from pickups; it does not count individual unbalanced blades.",
+        "B": "Quantitative displays are standard on turbine installations precisely so levels can be compared with limits and trended.",
+        "D": "Vibration is its own parameter; it is never folded into the EGT indication as a correction."
+      }
+    },
+    "id": "PP-400-030",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a direct count of the unbalanced fan blades detected during each revolution of the fan rotor by the pickup."
+      },
+      {
+        "id": "B",
+        "text": "Only as a simple pass/fail warning light, because no quantitative vibration display is ever provided to the crew on any turbine installation."
+      },
+      {
+        "id": "C",
+        "text": "In velocity units (for example inches per second, or 'mils' of displacement on some systems), often filtered for each spool."
+      },
+      {
+        "id": "D",
+        "text": "As an equivalent correction value that the crew adds to the EGT indication before comparing it with the limit."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - vibration indication",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Engine vibration indicating systems measure the signal from accelerometers (vibration pickups) and typically display it:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.3",
+    "tcTopicTitle": "Ratio/torque/vibration",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.3",
+        "title": "Ratio/torque/vibration"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Alerting levels are standardised: red warnings demand immediate action (for example fire, engine failure, low oil pressure), amber cautions require timely awareness and action but are less urgent, and lower-level advisories/status messages are for information. Colour and level tell the crew how fast they must respond.",
+      "whyOthersAreWrong": {
+        "B": "Ignoring a red warning until scheduled maintenance would defeat the alerting system; warnings are the highest urgency level.",
+        "C": "Warnings are primarily in-flight crew alerts; BITE results are maintenance information, a different function.",
+        "D": "A failed power-up test generates a fault/status message; it does not by itself constitute a red warning, nor is a failed system 'fully serviceable'."
+      }
+    },
+    "id": "PP-400-031",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indicates a condition requiring immediate crew awareness and immediate corrective action."
+      },
+      {
+        "id": "B",
+        "text": "It is purely advisory in nature and may safely be ignored until the next scheduled maintenance check on the aircraft."
+      },
+      {
+        "id": "C",
+        "text": "It can appear only on the ground while BITE is running, and is never presented to the crew during flight operations."
+      },
+      {
+        "id": "D",
+        "text": "It means the associated system has failed its power-up test but remains fully serviceable for the coming flight."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Instruments - warning and caution alerting levels",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "In a typical annunciator/alerting philosophy, a red WARNING differs from an amber CAUTION in that a warning:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.5",
+    "tcTopicTitle": "Fault detection",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.5",
+        "title": "Fault detection"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "BITE works in layers: a power-up test verifies the unit when power is applied, continuous monitoring supervises inputs and internal health during operation and records faults, and an initiated (interactive) test on the ground runs more extensive checks and interrogates connected units when the mechanic commands it.",
+      "whyOthersAreWrong": {
+        "A": "The modes are reversed in that option: power-up and initiated tests are ground functions, continuous monitoring is the in-operation one.",
+        "C": "The three modes perform genuinely different depths of test at different times; they are not mere naming differences.",
+        "B": "Initiated BITE is by definition commanded by the mechanic; what runs automatically is power-up BITE and continuous monitoring."
+      }
+    },
+    "id": "PP-400-032",
+    "options": [
+      {
+        "id": "A",
+        "text": "Power-up BITE runs only in flight at altitude, while continuous BITE runs only on the ground with the engines shut down and the system de-energised for maintenance."
+      },
+      {
+        "id": "D",
+        "text": "Power-up BITE checks the system at energising, continuous monitoring watches it in operation, and ground (initiated) BITE runs deeper tests on demand."
+      },
+      {
+        "id": "C",
+        "text": "All three BITE modes perform exactly the same tests; the different names are used only by different manufacturers."
+      },
+      {
+        "id": "B",
+        "text": "Initiated BITE is performed automatically once every flight cycle whether or not maintenance has requested it."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fault Detection - BITE modes",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which of the following correctly distinguishes the main BITE operating modes in an engine fault system?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.4",
+    "tcTopicTitle": "Built In Test Equipment (BITE)",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.4",
+        "title": "Built In Test Equipment (BITE)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 3,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "The alerting system separates what the crew must know and act on now (warnings, cautions and advisories tied to procedures) from maintenance information: faults with no immediate operational effect are logged by the central maintenance system with their context for ground troubleshooting, without distracting the crew in flight.",
+      "whyOthersAreWrong": {
+        "A": "Presenting every detected fault to the crew would overload them; the systems deliberately filter by operational relevance.",
+        "C": "Maintenance messages are by definition the non-urgent category; urgency is what makes a message a crew alert.",
+        "D": "It is the reverse arrangement: crew alerts appear on the flight-deck alerting displays, and maintenance messages are retrieved from the maintenance system."
+      }
+    },
+    "id": "PP-400-033",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is no difference at all; every fault the system detects is displayed to the flight crew in flight in the same way."
+      },
+      {
+        "id": "B",
+        "text": "Crew alerts concern the current flight and required crew action; maintenance messages are recorded for ground troubleshooting and are not shown as flight-deck alerts."
+      },
+      {
+        "id": "C",
+        "text": "Maintenance messages are more urgent than crew alerts and always require the crew to land at the nearest suitable airport."
+      },
+      {
+        "id": "D",
+        "text": "Crew alerts are stored only in the central maintenance computer memory, while maintenance messages appear on the primary flight display and on the navigation display in flight."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fault Detection - crew alerts vs maintenance messages",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "On an aircraft with EICAS/ECAM, what is the difference between a crew alerting message and a maintenance message?",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.4",
+    "tcTopicTitle": "Built In Test Equipment (BITE)",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.4",
+        "title": "Built In Test Equipment (BITE)"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "sheetIds": [
+      "P07"
+    ],
+    "examCode": "PP",
+    "explanation": {
+      "correct": "Exceedance monitoring captures the event — peak value, time above limit and associated parameters — in the fault/recording memory. Maintenance then follows the engine manual's exceedance inspection table, which depends on how high and how long the exceedance was; without the recorded snapshot that decision cannot be made.",
+      "whyOthersAreWrong": {
+        "A": "Exceedance records are deliberately retained; automatic erasure would remove the evidence needed for the required inspection.",
+        "B": "Monitoring systems record and alert; they do not shut the engine down automatically for an exceedance.",
+        "D": "Limits are certification values and are never raised by the recording system to suppress future flags."
+      }
+    },
+    "id": "PP-400-034",
+    "options": [
+      {
+        "id": "A",
+        "text": "It erases the event record automatically as soon as the exceeded parameter returns to a value below the limit."
+      },
+      {
+        "id": "B",
+        "text": "It shuts the affected engine down automatically at once to prevent any further damage to the turbine section and to the compressor of the engine."
+      },
+      {
+        "id": "C",
+        "text": "It records a snapshot of the parameters (peak value, duration, engine data) so maintenance can apply the manual's exceedance inspection."
+      },
+      {
+        "id": "D",
+        "text": "It raises the displayed limit value so that the same event will not be flagged again on subsequent flights."
+      }
+    ],
+    "questionType": "multiple-choice",
+    "ratingCode": "M",
+    "references": [
+      {
+        "area": "Powerplant",
+        "doc": "FAA-H-8083-32B",
+        "locator": "Engine Fault Detection - exceedance recording",
+        "topic": "40"
+      }
+    ],
+    "status": "draft",
+    "stem": "When an engine exceedance (for example EGT above the takeoff limit) is detected, a modern recording system typically:",
+    "tags": [
+      "instrumentation-cards",
+      "onda-3"
+    ],
+    "tcSectionCode": "40.0",
+    "tcSectionTitle": "Power Plant Recording and Indicating Systems",
+    "tcTopicCode": "40.5",
+    "tcTopicTitle": "Fault detection",
+    "topicPath": [
+      {
+        "code": "40.0",
+        "title": "Power Plant Recording and Indicating Systems"
+      },
+      {
+        "code": "40.5",
+        "title": "Fault detection"
+      }
+    ],
+    "version": 1
   }
 ]
