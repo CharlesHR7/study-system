@@ -943,5 +943,446 @@
         "C": "Automotive coatings are not approved finishing materials for aircraft fabric and are not a substitute for rejuvenation."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Aircraft fabric — terminology, specification and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.1",
+        "title": "Aircraft fabric — terminology, specification and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2, Section 1 — aircraft fabric terminology: selvedge"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-016",
+    "stem": "The \"selvedge\" edge of a roll of aircraft fabric is",
+    "options": [
+      {
+        "id": "A",
+        "text": "the first two feet of cloth found at the very start of every roll of fabric"
+      },
+      {
+        "id": "B",
+        "text": "the tightly woven finished edge of the cloth, which is trimmed off and not used"
+      },
+      {
+        "id": "C",
+        "text": "a narrow strip of reinforcing tape that is sewn along every seam of the covering"
+      },
+      {
+        "id": "D",
+        "text": "the edge of the fabric that is left with a pinked finish after it has been cut"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The selvedge is the firm, dense edge woven into the cloth so it does not ravel on the roll. Because its weave differs from the rest of the fabric, it is cut away before the fabric is used.",
+      "whyOthersAreWrong": {
+        "A": "The selvedge runs along both long edges of the roll, not just at its start.",
+        "C": "Reinforcing tape is a separate material applied over seams and ribs after covering.",
+        "D": "Pinking is a zigzag cut made when trimming tape or patches; the selvedge is a woven edge."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Aircraft fabric — terminology, specification and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.1",
+        "title": "Aircraft fabric — terminology, specification and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2 — attaching fabric to the structure: rib lacing"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-017",
+    "stem": "Rib lacing (rib stitching) is used on a fabric-covered wing to",
+    "options": [
+      {
+        "id": "A",
+        "text": "join two separate pieces of fabric together along a sewn seam in the covering"
+      },
+      {
+        "id": "B",
+        "text": "attach the surface tape over the ribs once all of the doping has been completed"
+      },
+      {
+        "id": "C",
+        "text": "fasten the fabric securely along the trailing edge of the wing and nowhere else"
+      },
+      {
+        "id": "D",
+        "text": "tie the fabric to each rib so the covering cannot balloon or pull away in flight"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Air pressure in flight tries to lift the fabric off the ribs. Rib lacing passes cord through the fabric and around each rib at the specified spacing, transferring the air loads into the structure.",
+      "whyOthersAreWrong": {
+        "A": "Joining fabric pieces is done by sewn seams, not by rib lacing.",
+        "B": "Surface tape is doped over the lacing to protect it; the tape does not do the attaching.",
+        "C": "Lacing is done at every rib along the chord, not only at the trailing edge."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.2",
+    "tcTopicTitle": "Repairs and inspection of fabric coverings — theory and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.2",
+        "title": "Repairs and inspection of fabric coverings — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2 — drainage and ventilation of fabric-covered structures"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-018",
+    "stem": "Drainage grommets are installed in the lower surfaces of fabric-covered wings and fuselages in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "let moisture drain out and air circulate, protecting the internal structure from trapped water"
+      },
+      {
+        "id": "B",
+        "text": "provide the holes through which the rib-lacing cord is passed at every wing rib"
+      },
+      {
+        "id": "C",
+        "text": "act as small inspection panels through which the inside of the wing can be viewed"
+      },
+      {
+        "id": "D",
+        "text": "reduce the overall weight of the covering by removing unnecessary material"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Sealed grommets are doped onto the underside and their centres opened, giving moisture an escape path and ventilating the structure; the specified locations are typically at the low points of each bay.",
+      "whyOthersAreWrong": {
+        "B": "Rib lacing has its own holes, made with a lacing needle through the fabric and around the rib.",
+        "C": "Grommet holes are far too small for inspection; access is through inspection openings.",
+        "D": "Weight saving is not their purpose — the material removed is negligible."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.2",
+    "tcTopicTitle": "Repairs and inspection of fabric coverings — theory and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.2",
+        "title": "Repairs and inspection of fabric coverings — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2, para. 2-33 — deterioration of fabric coverings"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-019",
+    "stem": "On an aircraft that is parked outdoors, the fabric covering normally deteriorates fastest",
+    "options": [
+      {
+        "id": "A",
+        "text": "on the lower surfaces, simply because they are the surfaces closest to the ground"
+      },
+      {
+        "id": "B",
+        "text": "inside the fuselage, where no light ever reaches the fabric at any time"
+      },
+      {
+        "id": "C",
+        "text": "on the upper surfaces, where sunlight and weather act directly on the dope and fabric"
+      },
+      {
+        "id": "D",
+        "text": "at the trailing edges, because the fabric is woven thinnest in those places"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Ultraviolet light and weather break down the dope film and then the fibres themselves, and the top surfaces receive the exposure — which is why strength-test samples are taken from a top surface.",
+      "whyOthersAreWrong": {
+        "A": "Lower surfaces are largely shaded and protected, so they deteriorate more slowly.",
+        "B": "Covered internal fabric is shielded from ultraviolet and weathers least.",
+        "D": "Fabric thickness is uniform; deterioration follows exposure, not the trailing edge."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.2",
+    "tcTopicTitle": "Repairs and inspection of fabric coverings — theory and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.2",
+        "title": "Repairs and inspection of fabric coverings — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2 — inspection of natural-fibre coverings: mildew and rot"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-020",
+    "stem": "Dark staining on cotton fabric, accompanied by a musty smell and loss of strength in the affected area, is characteristic of",
+    "options": [
+      {
+        "id": "A",
+        "text": "mildew and rot attacking the natural fibres, encouraged by damp storage conditions"
+      },
+      {
+        "id": "B",
+        "text": "blushing of the dope film, a defect that occurs while dope is being applied"
+      },
+      {
+        "id": "C",
+        "text": "the normal, harmless aging of the aluminum-pigmented protective dope coats"
+      },
+      {
+        "id": "D",
+        "text": "ringworm cracking of a dope film that has become over-tautened with age"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Natural fibres are food for mildew fungi. Damp, unventilated conditions let mildew and rot develop, staining the fabric and destroying its strength, so affected fabric cannot be passed as airworthy.",
+      "whyOthersAreWrong": {
+        "B": "Blushing is a milky appearance in a fresh dope coat caused by moisture during spraying, not fibre decay.",
+        "C": "Aluminum-pigmented coats protect the fabric; their aging does not stain it dark with a musty smell.",
+        "D": "Ringworm is a pattern of cracks in the dope film, not a fungal attack on the fibres."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.3",
+    "tcTopicTitle": "Dope and finishing materials — theory and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.3",
+        "title": "Dope and finishing materials — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2 — dope materials: retarder"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-021",
+    "stem": "A dope \"retarder\" is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a fast-evaporating thinner used to make the dope dry as quickly as it possibly can in cold weather"
+      },
+      {
+        "id": "B",
+        "text": "a pigment added to the dope to protect the fabric against ultraviolet light damage"
+      },
+      {
+        "id": "C",
+        "text": "a slow-evaporating thinner added to slow the dope's drying, preventing blushing and improving flow-out"
+      },
+      {
+        "id": "D",
+        "text": "a plasticizer sprayed onto old, brittle dope films to rejuvenate the aged finish"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Retarder evaporates slowly, keeping the sprayed coat wet longer so moisture is not trapped in the film (blushing) and the coat can level out — it is used sparingly, mainly in hot or humid conditions.",
+      "whyOthersAreWrong": {
+        "A": "Fast evaporation is what ordinary thinner balances; retarder does the opposite — it slows drying.",
+        "B": "Ultraviolet protection comes from aluminum pigment in the dope, not from retarder.",
+        "D": "Rejuvenating a brittle film is done with rejuvenator, a different product applied to old finishes."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Fabric Covering",
+    "tcTopicCode": "18.3",
+    "tcTopicTitle": "Dope and finishing materials — theory and application",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Fabric Covering"
+      },
+      {
+        "code": "18.3",
+        "title": "Dope and finishing materials — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 2 — dope application defects: runs and sags"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A03"
+    ],
+    "id": "AF-180-022",
+    "stem": "Runs and sags in a freshly sprayed dope coat are most commonly the result of",
+    "options": [
+      {
+        "id": "A",
+        "text": "using dope that has been thinned far too much for spraying in an effort to save material"
+      },
+      {
+        "id": "B",
+        "text": "applying the coat too heavily, or holding the spray gun too close to the surface"
+      },
+      {
+        "id": "C",
+        "text": "spraying in air that is too dry for the dope to flow"
+      },
+      {
+        "id": "D",
+        "text": "applying the dope over fabric that has not been doped before"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Excess material in one pass cannot hold to the surface and flows downward before it dries. Correct technique is several lighter coats at the proper gun distance rather than one heavy coat.",
+      "whyOthersAreWrong": {
+        "A": "Over-thinned dope tends to spray dry and cover poorly rather than sag in heavy runs.",
+        "C": "Dry air speeds evaporation; runs come from too much wet material, not from dry air.",
+        "D": "A first coat on bare fabric is normal practice and does not by itself cause runs."
+      }
+    }
   }
 ]

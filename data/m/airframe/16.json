@@ -949,5 +949,512 @@
       "C03",
       "A02"
     ]
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: solid rivets and rivet alloys"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "AF-160-016",
+    "stem": "The rivets most commonly used in aircraft structure are the 2117-T4 (\"AD\") rivets, because they",
+    "options": [
+      {
+        "id": "A",
+        "text": "must be refrigerated after quenching and driven within a short time of removal from the cold box"
+      },
+      {
+        "id": "B",
+        "text": "can be driven as received, with no heat treatment or refrigeration needed beforehand"
+      },
+      {
+        "id": "C",
+        "text": "must be annealed in the shop immediately before every use, whatever the job may be"
+      },
+      {
+        "id": "D",
+        "text": "are made of pure aluminum and are restricted to non-structural, secondary parts only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "2117-T4 rivets age-harden at a controlled rate and are supplied ready to drive; their strength and ease of use make them the standard general-purpose aircraft rivet.",
+      "whyOthersAreWrong": {
+        "A": "Refrigeration after quenching applies to the 'icebox' rivets (2017 and 2024 alloys), not to 2117 AD rivets.",
+        "C": "AD rivets need no shop annealing before use; that is their main advantage.",
+        "D": "2117 is an aluminum alloy, not pure aluminum, and AD rivets are used in primary structure."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 4 — Metal Structural Repair: flush (countersunk) rivets"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "AF-160-017",
+    "stem": "Flush riveting of aircraft skin normally uses countersunk-head rivets (AN426 / MS20426) whose head angle is",
+    "options": [
+      {
+        "id": "A",
+        "text": "82 degrees"
+      },
+      {
+        "id": "B",
+        "text": "120 degrees"
+      },
+      {
+        "id": "C",
+        "text": "90 degrees"
+      },
+      {
+        "id": "D",
+        "text": "100 degrees"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Aircraft flush rivets use a 100° countersunk head, matched by 100° countersinks or dimples, so the head sits flush with the skin for a smooth aerodynamic surface.",
+      "whyOthersAreWrong": {
+        "A": "82° is a common screw/fastener countersink angle in general hardware, not the aircraft rivet standard.",
+        "B": "120° is not the standard head angle for aircraft countersunk rivets.",
+        "C": "90° is a general machine-shop countersink angle, not used for these rivets."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Sheet metal structures — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.1",
+        "title": "Sheet metal structures — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4 — riveted joints: edge distance and rivet pitch"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01",
+      "D-TC03"
+    ],
+    "id": "AF-160-018",
+    "stem": "For a riveted sheet-metal joint, the generally accepted minimum edge distance and minimum rivet pitch are",
+    "options": [
+      {
+        "id": "A",
+        "text": "edge distance of 2 rivet diameters and pitch of 3 rivet diameters"
+      },
+      {
+        "id": "B",
+        "text": "edge distance of 1 rivet diameter and pitch of 2 rivet diameters"
+      },
+      {
+        "id": "C",
+        "text": "edge distance of 3 rivet diameters and pitch of 2 rivet diameters"
+      },
+      {
+        "id": "D",
+        "text": "edge distance of 1/2 rivet diameter and pitch of 1 rivet diameter"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Standard practice keeps at least 2D from the rivet centre to the edge of the sheet (so the sheet does not tear out) and at least 3D between rivet centres (so the sheet between holes keeps its strength).",
+      "whyOthersAreWrong": {
+        "B": "1D edge distance and 2D pitch leave too little material and invite tear-out and cracking.",
+        "C": "The values are reversed: edge distance is 2D and pitch is 3D, not the other way round.",
+        "D": "Half-diameter edge distance would put the hole almost at the edge of the sheet."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 1 — Aircraft Structures: types of stress"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "AF-160-019",
+    "stem": "Shear stress in a structure is produced by forces that tend to",
+    "options": [
+      {
+        "id": "A",
+        "text": "pull the material directly apart along its axis"
+      },
+      {
+        "id": "B",
+        "text": "push the ends of the material directly toward each other"
+      },
+      {
+        "id": "C",
+        "text": "slide one part of the material past another part, in parallel planes"
+      },
+      {
+        "id": "D",
+        "text": "twist the material about its own longitudinal axis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Shear is the sliding action between parallel planes — the action that tries to cut a rivet across its shank when a joint is loaded.",
+      "whyOthersAreWrong": {
+        "A": "Pulling apart along the axis is tension.",
+        "B": "Pushing the ends together is compression.",
+        "D": "Twisting about the axis is torsion, which itself sets up shear in a particular pattern."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.2",
+    "tcTopicTitle": "Types of structural stress — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.2",
+        "title": "Types of structural stress — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 1 — Aircraft Structures: bending stress"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A01"
+    ],
+    "id": "AF-160-020",
+    "stem": "When a structural beam (such as a spar) bends, the fibres along the neutral axis",
+    "options": [
+      {
+        "id": "A",
+        "text": "are neither stretched nor compressed by the bending — they carry no bending stress"
+      },
+      {
+        "id": "B",
+        "text": "carry the highest tensile stress found anywhere in the depth of the beam"
+      },
+      {
+        "id": "C",
+        "text": "carry the highest compressive stress found anywhere in the depth of the beam"
+      },
+      {
+        "id": "D",
+        "text": "are always the first fibres to fail whenever a beam fails in bending"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "In bending, stress varies through the depth of the beam: maximum tension on one face, maximum compression on the other, and zero at the neutral axis between them.",
+      "whyOthersAreWrong": {
+        "B": "Maximum tension occurs at the outer face on the convex side, not at the neutral axis.",
+        "C": "Maximum compression occurs at the outer face on the concave side, not at the neutral axis.",
+        "D": "The neutral axis is the least stressed part in bending, so it is not where bending failures start."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — Basic temper designations for aluminum alloys"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C03"
+    ],
+    "id": "AF-160-021",
+    "stem": "In the aluminum temper designation system, the suffix \"-F\" (for example, 2024-F) means the material is",
+    "options": [
+      {
+        "id": "A",
+        "text": "fully annealed by heating and slow cooling to the softest possible condition"
+      },
+      {
+        "id": "B",
+        "text": "solution heat-treated, quenched and artificially aged to its peak strength"
+      },
+      {
+        "id": "C",
+        "text": "as fabricated, with no special control over temper or mechanical properties"
+      },
+      {
+        "id": "D",
+        "text": "strain-hardened by cold working to a carefully controlled degree of hardness"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "\"-F\" denotes the as-fabricated condition: the product is shaped by whatever process was used, with no guarantee of temper properties — it should not be relied on where a specified temper is required.",
+      "whyOthersAreWrong": {
+        "A": "The fully annealed (softest) condition is designated -O.",
+        "B": "Solution heat-treated and artificially aged is the -T6 condition.",
+        "D": "Strain hardening by cold work is designated by the -H series of tempers."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4, Table 4-4 — strain-hardened (H) tempers"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C03"
+    ],
+    "id": "AF-160-022",
+    "stem": "The \"-H\" temper designations (for example, 5052-H32) apply to alloys whose strength is increased by",
+    "options": [
+      {
+        "id": "A",
+        "text": "solution heat treatment followed by rapid quenching in cold water"
+      },
+      {
+        "id": "B",
+        "text": "strain hardening (cold working), as these alloys are not heat-treatable"
+      },
+      {
+        "id": "C",
+        "text": "artificial aging in a heated oven for several hours after quenching"
+      },
+      {
+        "id": "D",
+        "text": "annealing at high temperature followed by slow cooling in the furnace"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Non-heat-treatable alloys such as 5052 gain strength only from cold work; the -H temper series records the amount of strain hardening (and any stabilizing treatment) applied.",
+      "whyOthersAreWrong": {
+        "A": "Solution heat treatment and quenching produce the -T tempers of heat-treatable alloys.",
+        "C": "Artificial aging after quenching is part of the -T6 temper, not an -H temper.",
+        "D": "Annealing softens an alloy — it removes strength rather than adding it."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Metal Structural",
+    "tcTopicCode": "16.3",
+    "tcTopicTitle": "Heat treatment, annealing and temper designation — theory and application",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Metal Structural"
+      },
+      {
+        "code": "16.3",
+        "title": "Heat treatment, annealing and temper designation — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 4 — heat treatment of rivets: refrigeration of 2017 and 2024 rivets"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C03"
+    ],
+    "id": "AF-160-023",
+    "stem": "\"Icebox\" rivets made of 2017 or 2024 alloy are kept in a refrigerator after solution heat treatment and quenching in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase their hardness to full strength before they are driven into the structure"
+      },
+      {
+        "id": "B",
+        "text": "prevent corrosion of the rivets while they are held in storage before being used"
+      },
+      {
+        "id": "C",
+        "text": "anneal the rivets permanently so that they never age-harden again afterwards"
+      },
+      {
+        "id": "D",
+        "text": "delay age hardening, so the rivets stay soft enough to drive until they are used"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "After quenching, 2017 and 2024 begin to age-harden at room temperature. Refrigeration slows that precipitation so the rivets remain in the soft, freshly quenched condition until they are driven, after which they harden in place.",
+      "whyOthersAreWrong": {
+        "A": "Cold storage delays hardening; it does not bring the rivets to full strength before driving.",
+        "B": "The purpose is controlling temper, not corrosion protection in storage.",
+        "C": "The delay is temporary — once removed and driven, the rivets age-harden normally."
+      }
+    }
   }
 ]
