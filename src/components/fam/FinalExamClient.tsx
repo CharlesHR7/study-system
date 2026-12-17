@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Award, ClipboardCheck } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Award, ClipboardCheck, Flame } from 'lucide-react';
 
 import { getFamCourse, type FamCourse } from '@/lib/fam/courses';
 import { useFamCourseComplete } from '@/lib/fam/completion';
@@ -15,6 +15,7 @@ import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import { useFamAccess } from '@/components/fam/FamGate';
 import { CourseMedalPin } from '@/components/fam/CourseMedalPin';
+import WarmupReview from '@/components/fam/WarmupReview';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -72,7 +73,14 @@ export default function FinalExamClient({ slug }: { slug: string }) {
   const courseComplete = useFamCourseComplete(course);
 
   const [phase, setPhase] = useState<
-    'intro' | 'starting' | 'running' | 'submitting' | 'result' | 'error' | 'gone'
+    | 'intro'
+    | 'warmup'
+    | 'starting'
+    | 'running'
+    | 'submitting'
+    | 'result'
+    | 'error'
+    | 'gone'
   >('intro');
   const [status, setStatus] = useState<Status | null>(null);
   const [retryAt, setRetryAt] = useState<string | null>(null);
@@ -231,6 +239,32 @@ export default function FinalExamClient({ slug }: { slug: string }) {
             <p className="border-t border-[#e6ebf1] pt-3 text-xs text-[#64748b]">{boundary}</p>
           </CardContent>
         </Card>
+      )}
+
+      {/* Aquecimento (camada de revisão, 16/dez/2026): oferecido a
+          quem tem o acesso da Prova Final, quer o curso esteja
+          completo ou não — é treino, não desbloqueia nada. */}
+      {phase === 'intro' && ready && premium && (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+              <Flame className="h-5 w-5" /> {t('cmWarmupTitle')}
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-4 text-sm text-[#334155]">
+            <p>{t('cmWarmupIntro')}</p>
+            <Button
+              onClick={() => setPhase('warmup')}
+              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            >
+              {t('cmWarmupStart')}
+            </Button>
+          </CardContent>
+        </Card>
+      )}
+
+      {phase === 'warmup' && (
+        <WarmupReview slug={slug} onExit={() => setPhase('intro')} />
       )}
 
       {phase === 'starting' && <p className="text-sm text-[#334155]">…</p>}

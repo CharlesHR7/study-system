@@ -157,6 +157,33 @@ And if you sign a release, sign it as what it is: your personal, professional at
 
 ---
 
+## Lesson 6.8 — Key Points: The Decision
+
+**The module in one line.** Every finding ends at the same three questions — what did I find, what does the data say, what follows — and the decision fails almost exactly when the middle question is skipped.
+
+**The points that decide.**
+
+- **Airworthy is a definition, not a feeling.** An aircraft is airworthy when it conforms to its approved design *and* is in a condition for safe operation. Both halves must hold; a finding is judged against approved data, never against what experience suggests the aircraft would tolerate.
+- **Within limits is a three-part record.** When a measurement lands near a limit, write all three: the limit's source, the method you used, and the value you found. A borderline result is decided by technique and repeat measurement, not by optimism. Where the data gives several limits — continued service, repair within a period, immediate action — do not choose silently in your wording: record the condition accurately and let the authorised assessment apply the category.
+- **Deferral has three gates, in order.** Is the defect *covered* by the approved framework? Are *all* its provisos met — read to the very end, because combined defects are judged against the aircraft state the framework assumes? And *which repair interval category* applies? Stop at the first gate that fails: a deferral that cannot pass all three is a repair, not a debate. The category clock starts at discovery, and expiry grounds the deferral, not the conversation.
+- **Escalation is a decision too.** Call NDT when the question lives inside the material. Call a second inspector for critical work and significant findings — and let them form their own conclusion *before* hearing yours, or you have hired an echo. Call MCC when the decision is bigger than one task. Know the names and numbers before the shift, not during the argument.
+- **Pressure is answered with a sentence.** Rehearse it now: "The finding is X, the data requires Y, and that is the disposition I can sign." Then protect the decision with its trail: finding, data, escalation, disposition — recorded so the decision can be reviewed and defended later, by people who were not in the room.
+- **After an abnormal event, the procedure decides the scope.** A hard landing, a lightning strike, a bird strike: each triggers the conditional inspection the approved data defines, organised in graduated levels as severity grows. Work the scope to the end — including the areas the event never seemed to touch — because hidden damage is exactly what the procedure exists to hunt.
+- **Repairs and alterations ask two questions together.** Does the metal match the data? Does the record match the metal? Conformity is the state where all three agree. Remember that a repair can change load paths and hide the very target a programme must keep watching — which is why approved repair data carries follow-up inspection tasks, and why those tasks belong in the aircraft's programme, not just its work pack.
+
+**Traps.**
+
+- Deciding from experience because the data is in the hangar and the aircraft is on the ramp.
+- Granting the deferral first and reading the provisos afterwards, if at all.
+- Briefing the second inspector with your conclusion and calling their agreement independent.
+- Signing a disposition you cannot state in one factual sentence.
+
+**On the ramp:** Find, data, decision — out loud, in that order, every time. The module you have just finished is the whole course in miniature: everything before it taught you to find and to measure; this one exists so the finding meets the data before it meets the schedule.
+
+**Key terms:** *Airworthy* — conforming to approved design and in a condition for safe operation. *Proviso* — a condition that must be satisfied for a deferral to be valid. *Repair interval category* — the time classification setting how long a deferred defect may remain. *Decision trail* — the recorded sequence of finding, data, escalation, and disposition.
+
+---
+
 ## Module 6 Glossary (entry layer)
 
 - **Airworthy** — conforming to approved design and in a condition for safe operation.

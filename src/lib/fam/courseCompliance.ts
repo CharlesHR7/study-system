@@ -13,9 +13,10 @@
 // texto real das lições + 117 questões a ~1 min + Prova Final de 40
 // questões a 75 s/questão. NÃO são inflacionados para tocar nas 8 h
 // da rota IA — à data do parecer só o insp1, depois da reconstrução
-// ao nível de referência (v2, 51 lições/153 questões), mede acima
-// das 8 h (8,1 h); os restantes ficam abaixo, e declarar horas sem
-// lastro medido é exactamente o que não se faz.
+// ao nível de referência (v2, 51 lições/153 questões), media acima
+// das 8 h (8,1 h); com a camada de revisão de 16/dez/2026 (v3,
+// 60 lições/180 questões) mede 9,4 h. Os restantes ficam abaixo, e
+// declarar horas sem lastro medido é exactamente o que não se faz.
 // Só entram neste registo os cursos com horas medidas; os restantes
 // ganham registo de conclusão no servidor na mesma, mas o
 // certificado só nasce quando houver horas declaradas com base.
@@ -79,13 +80,13 @@ export const COURSE_COMPLIANCE: Record<string, CourseCompliance> = {
     location: 'Online',
   },
   insp1: {
-    courseIdNumber: 'H101-INSP1-v2',
-    version: 2,
-    declaredHours: 8.1,
+    courseIdNumber: 'H101-INSP1-v3',
+    version: 3,
+    declaredHours: 9.4,
     hoursBasis:
-      'Measured estimate (16 Dec 2026, reference-level rebuild): technical reading at 150 words/min over the actual lesson text (41,618 words by wc; 42,400+ by the audit counting convention) + 153 lesson/module questions at ~1 min each + the 40-question Final Test at 75 s/question = 480–486 min.',
+      'Measured estimate (16 Dec 2026, reference-level rebuild + review layer): technical reading at 150 words/min over the actual lesson text (49,656 words by wc; ~50,600 by the audit counting convention) + 180 lesson/module questions at ~1 min each + the 40-question Final Test at 75 s/question = 561–567 min.',
     syllabusSummary:
-      'Aircraft inspection: why we inspect; inspection types — the line (transit, daily, weekly, phase and heavy checks) and the MSG-3 grammar (GVI, DET, SDI, zonal, structural, CPCP, EWIS and fuel-tank safety); nondestructive testing (surface and volumetric methods, borescope); how to look (light, mirrors, reading the dirt, measuring the finding, the other senses); where to look (gear, engines, flight controls, structure, corrosion and its control programme); raising the snag and inspecting the records; the decision — including abnormal-event inspections and inspecting repairs and alterations; capstone — receiving the aircraft.',
+      'Aircraft inspection: why we inspect; inspection types — the line (transit, daily, weekly, phase and heavy checks) and the MSG-3 grammar (GVI, DET, SDI, zonal, structural, CPCP, EWIS and fuel-tank safety); nondestructive testing (surface and volumetric methods, borescope); how to look (light, mirrors, reading the dirt, measuring the finding, the other senses); where to look (gear, engines, flight controls, structure, corrosion and its control programme); raising the snag and inspecting the records; the decision — including abnormal-event inspections and inspecting repairs and alterations; capstone — receiving the aircraft. Each module closes with a Key Points review lesson, and a dedicated Final Review lesson recaps the whole course — decision rules, anchors and typical traps — before the Final Test.',
     location: 'Online',
   },
 };

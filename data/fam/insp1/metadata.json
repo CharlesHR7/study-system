@@ -2,32 +2,33 @@
  "accessModel": "founding-free",
  "aircraft": "The Inspector's Craft",
  "category": "training",
- "declaredHours": 8.1,
+ "declaredHours": 9.4,
  "foundingPrice": "C$28.20",
  "freeModules": [
   0,
   1
  ],
- "hoursBasis": "Measured estimate, parecer model of 16 Dec 2026 (auditoria/parecer-criterios-faa-training-2026-12-16.md): technical reading at 150 words/min over the actual lesson text (41,618 words by wc; 42,400+ by the parecer's counting convention) + 153 lesson/module questions at ~1 min each + the 40-question Final Test at 75 s/question = 480-486 min. Declared 8.1 h. Feeds the Phase 1 certificate hours field (courseCompliance.ts on branch faa-enquadramento-fase1-2026-12-16: update insp1 declaredHours 6.0 -> 8.1 and courseIdNumber H101-INSP1-v1 -> H101-INSP1-v2 when the branches merge).",
- "lessonCount": 51,
+ "hoursBasis": "Measured estimate, parecer model of 16 Dec 2026 (auditoria/parecer-criterios-faa-training-2026-12-16.md): technical reading at 150 words/min over the actual lesson text (49,656 words by wc; ~50,600 by the parecer's counting convention) + 180 lesson/module questions at ~1 min each + the 40-question Final Test at 75 s/question = 561-567 min. Declared 9.4 h. The 16 Dec 2026 review layer (branch insp-revisao-referencia-2026-12-16) added the per-module Key Points summary lessons (8) and the dedicated Final Review lesson (course: 51 -> 60 lessons, 153 -> 180 questions, 8.1 h -> 9.4 h measured); the certificate entry for insp1 in courseCompliance.ts moves to H101-INSP1-v3 with these figures.",
+ "lessonCount": 60,
  "line": "FAM One",
  "moduleCount": 8,
  "modules": [
   {
    "free": true,
    "id": "00",
-   "lessonCount": 5,
+   "lessonCount": 6,
    "lessons": [
     "Lesson 0.1 — Finding Failure Before It Flies",
     "Lesson 0.2 — The Inspector's Mindset",
     "Lesson 0.3 — Required Inspection Items",
     "Lesson 0.4 — Inspection as a System",
     "Lesson 0.5 — Your Signature, Your Licence",
+    "Lesson 0.6 — Key Points: Why We Inspect",
     "Module 0 Glossary (entry layer)"
    ],
    "lessonsFile": "module-00/lessons.md",
    "num": 0,
-   "questionCount": 15,
+   "questionCount": 18,
    "questionsFile": "module-00/questions.json",
    "slug": "module-00",
    "title": "Why We Inspect"
@@ -35,7 +36,7 @@
   {
    "free": true,
    "id": "01",
-   "lessonCount": 6,
+   "lessonCount": 7,
    "lessons": [
     "Lesson 1.1 — Arrival and Transit Check",
     "Lesson 1.2 — The Daily Check",
@@ -43,11 +44,12 @@
     "Lesson 1.4 — The Check Ladder",
     "Lesson 1.5 — Outstation and ETOPS-Aware Operations",
     "Lesson 1.6 — Phase and Heavy Checks: The Deep Look",
+    "Lesson 1.7 — Key Points: The Line",
     "Module 1 Glossary (entry layer)"
    ],
    "lessonsFile": "module-01/lessons.md",
    "num": 1,
-   "questionCount": 18,
+   "questionCount": 21,
    "questionsFile": "module-01/questions.json",
    "slug": "module-01",
    "title": "Inspection Types I: The Line"
@@ -55,7 +57,7 @@
   {
    "free": false,
    "id": "02",
-   "lessonCount": 7,
+   "lessonCount": 8,
    "lessons": [
     "Lesson 2.1 — General Visual Inspection (GVI)",
     "Lesson 2.2 — Detailed Inspection (DET)",
@@ -64,11 +66,12 @@
     "Lesson 2.5 — Zonal, Structural, CPCP, EWIS and Fuel Tank Safety Inspections",
     "Lesson 2.6 — The NDT Toolbox I: Surface Methods",
     "Lesson 2.7 — The NDT Toolbox II: Volume, Bonds and the Borescope",
+    "Lesson 2.8 — Key Points: The MSG-3 Grammar",
     "Module 2 Glossary (entry layer)"
    ],
    "lessonsFile": "module-02/lessons.md",
    "num": 2,
-   "questionCount": 21,
+   "questionCount": 24,
    "questionsFile": "module-02/questions.json",
    "slug": "module-02",
    "title": "Inspection Types II: The MSG-3 Grammar"
@@ -76,7 +79,7 @@
   {
    "free": false,
    "id": "03",
-   "lessonCount": 7,
+   "lessonCount": 8,
    "lessons": [
     "Lesson 3.1 — Light and Angles",
     "Lesson 3.2 — Mirrors, Magnifiers and Access",
@@ -85,11 +88,12 @@
     "Lesson 3.5 — Touch, Distance and Close Visual: Criteria and Limits",
     "Lesson 3.6 — Measure What You See",
     "Lesson 3.7 — The Other Senses: Sound, Smell, Touch and Movement",
+    "Lesson 3.8 — Key Points: How to Look",
     "Module 3 Glossary (entry layer)"
    ],
    "lessonsFile": "module-03/lessons.md",
    "num": 3,
-   "questionCount": 21,
+   "questionCount": 24,
    "questionsFile": "module-03/questions.json",
    "slug": "module-03",
    "title": "How to Look"
@@ -97,7 +101,7 @@
   {
    "free": false,
    "id": "04",
-   "lessonCount": 7,
+   "lessonCount": 8,
    "lessons": [
     "Lesson 4.1 — Landing Gear, Wheels and Brakes",
     "Lesson 4.2 — Engines, Intakes and Exhausts",
@@ -106,11 +110,12 @@
     "Lesson 4.5 — Antennas, Probes, Lightning and FOD-Prone Areas",
     "Lesson 4.6 — Corrosion: Reading the Attack",
     "Lesson 4.7 — Corrosion: Control, Treatment and the CPCP",
+    "Lesson 4.8 — Key Points: Where to Look",
     "Module 4 Glossary (entry layer)"
    ],
    "lessonsFile": "module-04/lessons.md",
    "num": 4,
-   "questionCount": 21,
+   "questionCount": 24,
    "questionsFile": "module-04/questions.json",
    "slug": "module-04",
    "title": "Where to Look"
@@ -118,7 +123,7 @@
   {
    "free": false,
    "id": "05",
-   "lessonCount": 7,
+   "lessonCount": 8,
    "lessons": [
     "Lesson 5.1 — What, Where and How Much",
     "Lesson 5.2 — Measurements and Photos",
@@ -127,11 +132,12 @@
     "Lesson 5.5 — The Deferral Paperwork Trail",
     "Lesson 5.6 — Inspecting the Records: Logbooks, Status and Life",
     "Lesson 5.7 — When Paper and Metal Disagree",
+    "Lesson 5.8 — Key Points: Raising the Snag",
     "Module 5 Glossary (entry layer)"
    ],
    "lessonsFile": "module-05/lessons.md",
    "num": 5,
-   "questionCount": 21,
+   "questionCount": 24,
    "questionsFile": "module-05/questions.json",
    "slug": "module-05",
    "title": "Raising the Snag"
@@ -139,7 +145,7 @@
   {
    "free": false,
    "id": "06",
-   "lessonCount": 7,
+   "lessonCount": 8,
    "lessons": [
     "Lesson 6.1 — Airworthy or Not — The Frame",
     "Lesson 6.2 — Within Limits vs. Beyond Limits",
@@ -148,11 +154,12 @@
     "Lesson 6.5 — Commercial Pressure vs. Your Signature; Documenting the Decision",
     "Lesson 6.6 — After the Abnormal Event",
     "Lesson 6.7 — Inspecting Repairs and Alterations",
+    "Lesson 6.8 — Key Points: The Decision",
     "Module 6 Glossary (entry layer)"
    ],
    "lessonsFile": "module-06/lessons.md",
    "num": 6,
-   "questionCount": 21,
+   "questionCount": 24,
    "questionsFile": "module-06/questions.json",
    "slug": "module-06",
    "title": "The Decision"
@@ -160,18 +167,20 @@
   {
    "free": false,
    "id": "07",
-   "lessonCount": 5,
+   "lessonCount": 7,
    "lessons": [
     "Lesson 7.1 — The Arrival, End to End",
     "Lesson 7.2 — Find-and-Decide Cases I",
     "Lesson 7.3 — Find-and-Decide Cases II",
     "Lesson 7.4 — The Night the Pressure Came",
     "Lesson 7.5 — Find-and-Decide Cases III: The Paper Aeroplane",
+    "Lesson 7.6 — Key Points: Receiving the Aircraft",
+    "Lesson 7.7 — Final Review: The Whole Course in One Reading",
     "Module 7 Glossary (entry layer)"
    ],
    "lessonsFile": "module-07/lessons.md",
    "num": 7,
-   "questionCount": 15,
+   "questionCount": 21,
    "questionsFile": "module-07/questions.json",
    "slug": "module-07",
    "title": "Capstone: Receiving the Aircraft"
@@ -179,7 +188,7 @@
  ],
  "price": "C$38.40",
  "product": "fam-insp1",
- "questionCount": 153,
+ "questionCount": 180,
  "subtitle": "The craft of looking, for aircraft maintenance: the line checks (arrival, transit, daily, weekly) and the check ladder; the MSG-3 grammar of inspection — GVI, DET, SDI, zonal, structural and CPCP, EWIS and fuel-tank safety; how to look (light and angles, mirrors, reading the dirt before you clean it, then cleaning before you judge) and where to look (the hot zones: gear, engines, flight controls, structure, drains, probes); how to raise a snag the next mechanic and the auditor can act on; and how to make the call — release, defer or ground — with the approved data as the only authority. A study and professional-development course: it is not approved training, it does not replace your employer's approved maintenance programme or the current approved data for the aircraft in front of you, and it grants no certification.",
  "title": "Aircraft Inspection One"
 }

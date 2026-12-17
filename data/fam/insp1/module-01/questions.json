@@ -1193,5 +1193,200 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "The daily check's recorded values exist so change can be seen across days: a system consuming or wearing faster than expected is a finding even while each value remains within limits.",
+   "whyOthersAreWrong": {
+    "A": "A rising trend inside the limits is precisely the early warning the check is designed to catch.",
+    "B": "Altering a recorded value destroys the trend record and falsifies the aircraft's history.",
+    "C": "The trend is information now; deferring its record to a heavier check discards the warning."
+   }
+  },
+  "id": "INSP1-M01-019",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing: every value is within limits, so there is nothing to record or raise"
+   },
+   {
+    "id": "B",
+    "text": "Record a mid-range value instead, so the record does not cause questions"
+   },
+   {
+    "id": "C",
+    "text": "Wait and raise it at the next heavy check, when the system is opened up"
+   },
+   {
+    "id": "D",
+    "text": "Record the real values and raise the trend: the change itself is the finding"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "1.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "Across four daily checks, a system's consumption rises steadily, though every individual reading stays within its limit. What is the correct response?",
+  "tags": [
+   "daily check",
+   "trend",
+   "key points"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types I: The Line",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Key Points: The Line",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "Aircraft Inspection One - Inspection Types I: The Line"
+   },
+   {
+    "code": "1.7",
+    "title": "Key Points: The Line"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A functional check is quantitative: the system is operated and its performance measured against specified limits. An operational check only confirms that the system operates normally.",
+   "whyOthersAreWrong": {
+    "B": "That describes an operational check — operation without measurement of output.",
+    "C": "Watching a self-test result is still observation, not a measured performance check.",
+    "D": "A crew report is information for the check, not the functional check itself."
+   }
+  },
+  "id": "INSP1-M01-020",
+  "options": [
+   {
+    "id": "A",
+    "text": "The system is operated and its performance is measured against specified limits"
+   },
+   {
+    "id": "B",
+    "text": "The system is operated and observed to work normally, with no measurement taken"
+   },
+   {
+    "id": "C",
+    "text": "The system's built-in test is run and its pass message is read on the display"
+   },
+   {
+    "id": "D",
+    "text": "The flight crew is asked whether the system behaved normally in service"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "1.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "What makes a check a functional check rather than an operational check?",
+  "tags": [
+   "functional check",
+   "operational check",
+   "key points"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types I: The Line",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Key Points: The Line",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "Aircraft Inspection One - Inspection Types I: The Line"
+   },
+   {
+    "code": "1.7",
+    "title": "Key Points: The Line"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "With areas open across the aircraft, the close-out inspection — a task in its own right, with a named inspector — is what confirms nothing is left open, unsecured, or foreign before access is restored.",
+   "whyOthersAreWrong": {
+    "A": "Assumption is the failure mode the close-out exists to defeat: diffusion of responsibility.",
+    "C": "Panel security is part of close-out, but the task is wider: open items, tools, and disturbed systems included.",
+    "D": "The release certifies the work; it does not replace the physical close-out inspection of each area."
+   }
+  },
+  "id": "INSP1-M01-021",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each team can close its own areas, since the area's own inspector already saw the work during the check"
+   },
+   {
+    "id": "B",
+    "text": "Every opened area receives its close-out inspection as a task in its own right before panels return"
+   },
+   {
+    "id": "C",
+    "text": "Only the panels themselves need checking, since the internal work was separately inspected"
+   },
+   {
+    "id": "D",
+    "text": "Close-out is covered by the final release signature at the end of the check"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "1.7"
+   }
+  ],
+  "status": "draft",
+  "stem": "During a heavy check, dozens of areas stand open at once and panels are about to be refitted. What protects against an area being closed uninspected?",
+  "tags": [
+   "heavy check",
+   "close-out",
+   "key points"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types I: The Line",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Key Points: The Line",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "Aircraft Inspection One - Inspection Types I: The Line"
+   },
+   {
+    "code": "1.7",
+    "title": "Key Points: The Line"
+   }
+  ],
+  "version": 1
  }
 ]

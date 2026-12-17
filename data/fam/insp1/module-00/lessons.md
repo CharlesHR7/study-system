@@ -146,6 +146,41 @@ If any element is missing, your signature must wait. A signature cannot create a
 
 ---
 
+## Lesson 0.6 — Key Points: Why We Inspect
+
+**The module in one line.** Inspection exists to find change while it is still cheap to fix, and everything else in this module — mindset, independence, programme, signature — is machinery for making sure the finding is seen, judged against data, and honestly recorded.
+
+**The points that decide.**
+
+- **Purpose.** Inspection finds change and damage before they fail in flight. It does not prove that nothing is wrong; it shows that a deliberate method looked in the right places, in the right way, and judged what it found against an approved limit.
+- **A finding is a question, not a verdict.** Any condition that differs from the expected condition and needs a decision is a finding — whether or not it exceeds a limit. It is not automatically a grounding defect, and it is not automatically acceptable wear. The unexplained condition is a finding in full: "probably nothing" is not an assessment.
+- **Defects develop in stages.** A crack starts small, corrosion spreads under paint, a leak begins as dampness. The interval between a detectable sign and functional failure is your opportunity — and whether you take it depends on interval, access, lighting, and method, not on effort alone.
+- **Mindset beats eyesight.** Expectation bias makes you see what you expect. Work a system, not a wander: task first, a set route, one area finished before the next. After any interruption, mark your place or restart the section — most missed items are lost to interruption and assumption, not laziness. Fatigue, cold, noise, and familiarity all narrow attention; slow down, improve the light, or ask for a second pair of eyes.
+- **Independence is the point of RII.** A required inspection item is not just "important work": it is work formally designated for inspection by an authorised person who did not perform it, because the performer's blind spot for their own work is exactly the risk. The list comes from the approved programme — never from opinion on the day — and the inspector needs access before close-up and the authority to reject.
+- **Your check is one layer of a system.** The programme (built on manufacturer programme logic, applied by effectivity) assigns tasks and intervals; reliability monitoring feeds your findings back to test whether those tasks still work. A task done early, late, partially, or on the wrong aircraft provides none of the protection the programme assumes.
+- **A signature is personal.** A licence proves you met a standard; an authorisation defines what you may actually certify, for that organisation, in that scope. They are not the same thing. Sign only what you know was done, to the data you can name. If you discover a record you signed was wrong, disclose and correct it at once — concealment turns one error into a question about every signature you have made.
+
+**Licence or authorisation?**
+
+| | Licence | Authorisation |
+|---|---|---|
+| Shows | You met a regulatory standard of knowledge and experience | What you may certify for this organisation, in this scope, now |
+| Granted by | The authority | The organisation, within its approvals |
+| Enough alone? | No — it does not let you sign anything, anywhere | Only inside its stated scope |
+
+**Traps.**
+
+- Trying to prove a negative ("nothing is wrong") instead of demonstrating a method.
+- Signing on trust for work you did not see, because reopening would cost time.
+- Treating every RII as a formality and inspecting your own work "independently."
+- Assuming yesterday's condition on the aircraft you signed yesterday.
+
+**On the ramp:** Before any task, run the module in your head: look for change, name what you actually observe, judge it against data, and sign only what you can stand behind. The rest of this course is those four acts, practised area by area.
+
+**Key terms:** *Finding* — a condition differing from the expected that requires a decision. *Required inspection item (RII)* — a designated task requiring independent inspection by someone other than the performer. *Effectivity* — the aircraft or configuration to which data applies. *Authorisation scope* — the defined range of work you may certify for an organisation.
+
+---
+
 ## Module 0 Glossary (entry layer)
 
 - **Authorisation** — formal permission, within a defined scope, to perform or inspect specific work.

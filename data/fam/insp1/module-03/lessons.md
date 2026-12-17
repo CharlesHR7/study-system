@@ -169,6 +169,33 @@ Seeing is the primary sense of inspection, but it is not the only one, and it is
 
 ---
 
+## Lesson 3.8 — Key Points: How to Look
+
+**The module in one line.** Looking is a method, not a talent: light arranged on purpose, dirt read before it is removed, areas worked in a fixed order, and every finding finished with a measurement judged against written criteria.
+
+**The points that decide.**
+
+- **Two passes of light.** First pass with general light, to learn the area; second pass with a low, raking beam, which throws surface defects into shadow and makes them stand out. Any glint, shadow, or colour that looks out of family gets interrogated — change angles until you can explain it. Unexplained means not cleared: it is a finding in progress.
+- **Mirrors and magnifiers have a sequence.** Orient yourself in the mirror on a known feature first; light the surface, not the glass; and clean before you magnify — magnification of dirt produces confident nonsense. Access is part of the instrument: footing and platform you would not trust your weight to will not produce an inspection worth your signature.
+- **Read the dirt first.** Trails lead from where a leak appears back — and usually up and forward — toward its source. Hands off, torch on: walk the trail to its origin, compare sides, note colour and wetness, and photograph the significant ones in their as-found state. The dirt is evidence; the rag destroys it.
+- **Then clean — in that order, and only in that order.** Read it, clean it, then inspect it. Cleaning uses only the methods the data allows, because the wrong method is itself maintenance-induced damage. At a suspected leak, the method is fixed: clean the area dry, run the system as directed, and watch for the first fresh wetness — that is the source, found by method rather than by guessing.
+- **Work distance, close, touch.** Distance shows relationships — alignment, symmetry, sag, a panel line that no longer sits true — and is your safety scan before you commit close in. Close visual judges feature by feature, with aids as required. Touch confirms what the eye suspects. Every finding then faces the same question: what do the criteria say about exactly this, measured exactly so?
+- **Replace adjectives with numbers.** *Slight, minor, small* are opinions wearing a uniform. Measure in the grammar of the data — the quantity the limit actually expresses — because a perfect measurement of the wrong quantity is still the wrong answer. Depth is read from sound metal with a gauge; fine features are sized with a comparator; photographs are taken square-on, because an angled shot foreshortens and lies.
+- **The other senses are instruments too.** Smell is most valuable in the first breath at the door — adaptation fades it within minutes. Sound (a bearing that growls, a latch that clicks without seating), smell, and touch (lost motion in a control path, felt by hand and then measured against its limit) produce findings that deserve the same discipline as the eye's: located, measured where they can be, and written down.
+
+**Traps.**
+
+- Reaching for the rag before the trail has been read — the source is wiped away with the symptom.
+- Grading a finding with an adjective because the gauge was back at the bench.
+- Measuring precisely the quantity that was easy to reach instead of the one the limit names.
+- Trusting your nose ten minutes into a compartment, when adaptation has already switched it off.
+
+**On the ramp:** Distance, close, touch; read, clean, inspect; number, criteria, record. If your inspection of an area cannot be retold in that order, it was a walk, not an inspection.
+
+**Key terms:** *Raking light* — a low, oblique beam that makes surface defects cast shadows. *As-found condition* — the state of an area before cleaning, adjustment, or repair. *Allowable damage* — damage the data permits to remain, within stated type, size, and location limits. *Foreshortening* — the apparent shortening of a feature in a photograph taken at an angle.
+
+---
+
 ## Module 3 Glossary (entry layer)
 
 - **Raking light** — Light aimed at a low, oblique angle so shallow defects cast shadows and become visible.

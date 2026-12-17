@@ -212,6 +212,33 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 ---
 
+## Lesson 4.8 — Key Points: Where to Look
+
+**The module in one line.** Defects hide in predictable places — the far side of the wheel, the inside of the intake, the middle hinge, the joint under the paint — and each area of the aircraft has a small set of findings that decide its airworthiness.
+
+**The points that decide.**
+
+- **Gear, wheels, and brakes.** Use the same top-to-bottom path on every leg, every time — and walk to the far side of the tyre and the back of the wheel, where the missed findings live. Read the oleo in its extension, leakage, and travel. Remember what the hardware means: tie bolts join the wheel halves, and fine fretting dust at a joint is looseness announcing itself.
+- **Engines, intakes, and exhausts.** Read the intake as found, before anything is removed or photographed evidence is disturbed: the pattern of damage and debris in the first minute often tells more than the cleaned engine ever will. Drain masts exist to betray internal leakage at a known external point — check them. Compare sides and compare engines: asymmetry is information.
+- **Flight controls and hinges.** Work hinge by hinge in a fixed order and physically point at each one as you clear it. Free play is not a feeling; it is a measurement compared against the limit in the data.
+- **Structure, doors, seals, and drains.** Carry the light low across the belly and lower fuselage: the grazing beam finds the dent, the blister, and the blocked drain the overhead glance walked past. Pillowing — skin bulging between fasteners — is corrosion product building inside the joint. And a blocked drain rarely fails anything today; it writes the corrosion finding of two years from now.
+- **Antennas, probes, and protection.** These are inspected at arm's length, not from the centre of the apron: from five metres away, every probe looks serviceable. Static ports must stay flush, clean, smooth, and unobstructed. Static wicks and bonding jumpers are not decoration — they are the lightning and static protection path, and they are inspected like it.
+- **Corrosion: know the forms.** *Pitting* digs deep, narrow cavities beneath small surface openings. *Intergranular* attack runs along grain boundaries with little surface evidence. *Exfoliation* is that attack advanced, forcing layers apart and lifting the surface. *Galvanic* attack consumes the less noble of two dissimilar metals in contact, given an electrolyte. The faying surfaces inside lap joints hide all of them.
+- **Corrosion: the discipline.** Never grade corrosion through its paint — blistering and powder are the damage reporting itself, not the damage. Open, clean to sound metal, and measure the true depth; then treat the task as three tasks: remove the attack, restore the protection, and feed the programme. A CPCP-grade report states the area and zone, the form and extent, the measured depth after removal, the level the programme assigns, the treatment and protection applied, and the suspected source. Corrosion arriving deep, widespread, or well ahead of its interval is the programme being told its prediction was wrong — escalate it promptly.
+
+**Traps.**
+
+- Grading corrosion by the size of the paint blister over it.
+- Inspecting only the near side of wheels and gears, every time, for years.
+- Treating and closing a corrosion finding without recording it — the programme goes blind and the finding will be made again, in metal that had less to give.
+- Clearing a static port or probe "from a distance" and signing the line.
+
+**On the ramp:** Far side, inside, middle hinge, under the paint. If your route never takes you to the side nobody walks to, that is precisely where your next finding is waiting.
+
+**Key terms:** *Pillowing* — skin bulging between fasteners, signalling corrosion product in the joint. *Faying surface* — a surface in contact with another, as inside a lap joint. *Blend out* — smooth, gradual removal of corrosion or damage to a fair surface within stated limits. *Free play* — movement at a joint before the system responds, measured against the data's limit.
+
+---
+
 ## Module 4 Glossary (entry layer)
 
 - **Fretting** — fine wear debris produced when clamped surfaces move slightly against each other, signalling looseness.

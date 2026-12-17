@@ -166,6 +166,42 @@ Never decide yourself that a defect "does not affect ETOPS," or that a required 
 
 ---
 
+## Lesson 1.7 — Key Points: The Line
+
+**The module in one line.** The line checks form a ladder of increasing depth and interval — transit, daily, weekly/service, phase and heavy — and the inspector's craft is knowing which rung you are on, what it can reach, and what it honestly cannot.
+
+**The points that decide.**
+
+- **Start from the record.** Crew reports and the aircraft's recent history expand and aim the task before you touch the aircraft. A reported event is part of the check, not an interruption to it.
+- **The transit check is short by design.** Between arrival and departure, it detects obvious damage and confirms readiness *within its defined scope*. Its value is focus, the same route every time, and honesty about what it does not cover — it is not a substitute for deeper rungs.
+- **The daily check reads trends.** Broader than the transit, it is where recorded values earn their keep: record real values, not rounded courtesies. A single reading may sit within limits while the trend across days shows a system consuming, leaking, or wearing faster than it should — the trend is the finding.
+- **The weekly/service check catches slow change.** Lubrication dries and washes away over days and weeks, not hours; this rung exists for what degrades on that clock. Its findings are the bridge that lets the hangar plan work instead of inheriting surprises.
+- **Know the two kinds of system check.** An *operational* check confirms a system operates normally, with no detailed measurement. A *functional* check is quantitative: the system is operated and its performance measured against specified limits. Naming which one the task requires is part of doing the task.
+- **Outstations change the logistics, never the standard.** Capability is thinner away from base, so plan earlier, escalate sooner, and write fuller records. Where a finding touches extended-range (ETOPS) programme controls, the approved procedure and the owning function decide — not the person on the ramp, however experienced.
+- **Heavy checks are a system of work.** With everything open at once, the risks are diffusion (an area assumed inspected by everyone, inspected by no one) and maintenance-induced damage. The defences are task-card discipline — every opened area has a named task and a named inspector — and the close-out inspection before panels return, which is a task in its own right, not a courtesy. Sampling programmes use selected aircraft to learn the condition of the whole fleet.
+
+**The ladder at a glance.**
+
+| Rung | Interval character | Depth character |
+|---|---|---|
+| Transit | Between flights | Obvious damage, readiness, reported items |
+| Daily | Daily | Broader scope, values and trends |
+| Weekly / service | Longer line interval | Slow-change items, lubrication, deeper look |
+| Phase / heavy | Hangar visits | Deep access, structure opened, overhaul-level work |
+
+**Traps.**
+
+- Letting a transit check silently stand in for a deeper inspection the finding actually needs.
+- Recording the value you expected instead of the value you measured — trends die first.
+- Closing an opened area without a close-out inspection because "someone checked it earlier."
+- Holding an ETOPS-relevant finding locally instead of escalating it to the owning function.
+
+**On the ramp:** Name your rung before you start, work its written task in sequence, and write every finding so the next rung up can act on it without guessing. The ladder only protects the aircraft if each rung is honest about its own depth.
+
+**Key terms:** *Transit check* — the between-flights line inspection of defined, limited scope. *Trend* — change in recorded values over time, visible before any single value breaks a limit. *Functional check* — a quantitative check against specified limits. *Close-out inspection* — the final check of an opened area before access is restored.
+
+---
+
 ## Module 1 Glossary (entry layer)
 
 - **Check ladder** — the generic concept of maintenance packages of increasing depth and interval, traditionally labelled A through D.

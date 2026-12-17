@@ -1446,5 +1446,201 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A GVI is a visual examination for obvious damage, failure or irregularity at touching distance — close enough to reach the surface — under normally available lighting.",
+   "whyOthersAreWrong": {
+    "A": "Distance from the item is the opposite of the GVI standard; the definition demands touching distance.",
+    "B": "That is a Detailed Inspection: one specific item, intensively, against criteria.",
+    "D": "Techniques and equipment belong to an SDI, not to the definition of a GVI."
+   }
+  },
+  "id": "INSP1-M02-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "An examination from wherever the item can be seen, using any lighting available"
+   },
+   {
+    "id": "B",
+    "text": "An intensive examination of one specific item, judged against written criteria"
+   },
+   {
+    "id": "C",
+    "text": "A visual examination at touching distance, under normally available lighting"
+   },
+   {
+    "id": "D",
+    "text": "An examination using special techniques and equipment to look inside a part"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which statement correctly defines a General Visual Inspection (GVI)?",
+  "tags": [
+   "gvi",
+   "msg-3",
+   "key points"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.8",
+  "tcTopicTitle": "Key Points: The MSG-3 Grammar",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.8",
+    "title": "Key Points: The MSG-3 Grammar"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Penetrant works by capillary action in defects that break the surface; a discontinuity that never reaches the surface gives the penetrant no path and produces no indication.",
+   "whyOthersAreWrong": {
+    "B": "Surface-breaking cracks are exactly what penetrant is designed to reveal.",
+    "C": "Porosity open to the surface is a classic penetrant application.",
+    "D": "Penetrant is routinely used on non-ferromagnetic materials where MT cannot work."
+   }
+  },
+  "id": "INSP1-M02-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "A crack lying wholly below the surface, with no opening to the surface"
+   },
+   {
+    "id": "B",
+    "text": "A tight fatigue crack that breaks the surface of a machined aluminium part"
+   },
+   {
+    "id": "C",
+    "text": "Surface porosity in a casting that is open to the surface"
+   },
+   {
+    "id": "D",
+    "text": "A surface crack in a non-ferromagnetic stainless component"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "NDT",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 5, Nondestructive Inspection (NDI)",
+    "note": "",
+    "topic": "2.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "Penetrant inspection cannot be relied on to find which defect?",
+  "tags": [
+   "ndt",
+   "penetrant",
+   "key points"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.8",
+  "tcTopicTitle": "Key Points: The MSG-3 Grammar",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.8",
+    "title": "Key Points: The MSG-3 Grammar"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "An SDI does not start until the procedure, technique, equipment, and qualified person are all in place, calibration included; a missing element is an escalation, not an invitation to improvise.",
+   "whyOthersAreWrong": {
+    "A": "An uncalibrated setup produces results that cannot be trusted or defended.",
+    "B": "A visual look is a different, lesser task than the SDI the card calls for.",
+    "C": "Borrowed equipment without confirmed calibration leaves the same gap unclosed."
+   }
+  },
+  "id": "INSP1-M02-024",
+  "options": [
+   {
+    "id": "A",
+    "text": "Start the inspection and note the calibration gap in the report afterwards, so the gap can be followed up by the next shift"
+   },
+   {
+    "id": "B",
+    "text": "Do a careful visual inspection instead and sign the task off as complete"
+   },
+   {
+    "id": "C",
+    "text": "Borrow similar equipment from another shift and proceed with the task"
+   },
+   {
+    "id": "D",
+    "text": "Do not start: escalate until procedure, technique, equipment and calibration are all confirmed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "2.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "A task calls for an SDI, but the required equipment's calibration cannot be confirmed. What is the correct action?",
+  "tags": [
+   "sdi",
+   "ndt",
+   "escalation",
+   "key points"
+  ],
+  "tcSectionCode": "02",
+  "tcSectionTitle": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar",
+  "tcTopicCode": "2.8",
+  "tcTopicTitle": "Key Points: The MSG-3 Grammar",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "Aircraft Inspection One - Inspection Types II: The MSG-3 Grammar"
+   },
+   {
+    "code": "2.8",
+    "title": "Key Points: The MSG-3 Grammar"
+   }
+  ],
+  "version": 1
  }
 ]
