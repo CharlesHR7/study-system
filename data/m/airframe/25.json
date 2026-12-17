@@ -943,5 +943,637 @@
         "D": "Boost pump priming is not affected by a full tank."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel pumps — submerged boost pump"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-016",
+    "stem": "In many pressure-feed systems the electric boost pump is mounted inside, or at the outlet of, a fuel tank so that it pushes fuel toward the engine. A benefit of this arrangement is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "it raises the fuel grade to a higher octane"
+      },
+      {
+        "id": "B",
+        "text": "it allows the engine-driven pump to be removed from the system"
+      },
+      {
+        "id": "C",
+        "text": "it removes water from the fuel before the fuel leaves the tank"
+      },
+      {
+        "id": "D",
+        "text": "it helps prevent vapour lock by keeping the fuel in the line under pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "A pump that pushes fuel, rather than pulling it, keeps the supply line pressurised, which suppresses vapour bubble formation and helps prevent vapour lock.",
+      "whyOthersAreWrong": {
+        "A": "Pushing fuel does not change its grade or octane rating.",
+        "C": "The pump does not separate water; sumps, drains and filters do that work.",
+        "B": "The engine-driven pump remains the main pump in normal operation; the boost pump backs it up."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — engine-driven fuel pump — pressure relief"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-017",
+    "stem": "In a vane-type engine-driven fuel pump, the built-in relief (bypass) valve serves to",
+    "options": [
+      {
+        "id": "A",
+        "text": "return excess fuel to the tank vent line whenever the tanks are filled to capacity"
+      },
+      {
+        "id": "B",
+        "text": "bypass fuel back toward the pump inlet to hold the outlet pressure at its set value"
+      },
+      {
+        "id": "C",
+        "text": "shut off all fuel flow to the engine whenever the mixture control is leaned for cruise"
+      },
+      {
+        "id": "D",
+        "text": "prime the engine cylinders automatically before starting whenever the starter is engaged"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "When outlet pressure rises above the set value, the relief valve opens and bypasses fuel back toward the pump inlet, regulating the pump's output pressure.",
+      "whyOthersAreWrong": {
+        "A": "The relief valve is inside the pump circuit; it is not part of the tank venting or fuelling system.",
+        "D": "Priming is done by a separate primer system or boost pump procedure, not by the pump relief valve.",
+        "C": "The valve responds to pressure, not to mixture control position."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel selector valve"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-018",
+    "stem": "In addition to letting the pilot choose which tank feeds the engine, the fuel selector valve provides",
+    "options": [
+      {
+        "id": "A",
+        "text": "an automatic crossfeed between the tanks"
+      },
+      {
+        "id": "B",
+        "text": "a positive shutoff of the fuel supply"
+      },
+      {
+        "id": "C",
+        "text": "a means of jettisoning fuel in an emergency"
+      },
+      {
+        "id": "D",
+        "text": "an indication of the total fuel quantity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The selector has an OFF position that positively shuts off fuel flow, as well as positions that select the tank or tanks to feed the engine.",
+      "whyOthersAreWrong": {
+        "A": "Crossfeed is a separate valve function on aircraft so equipped; a basic selector does not crossfeed automatically.",
+        "C": "Fuel jettison, where fitted, uses its own valves and dump chutes.",
+        "D": "Fuel quantity is shown by the quantity indicating system, not by the selector valve."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel lines — installation and inspection"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-019",
+    "stem": "During inspection of aircraft fuel lines, clamps and support points are checked carefully because a poorly supported line can",
+    "options": [
+      {
+        "id": "A",
+        "text": "vibrate and chafe until it leaks or fails"
+      },
+      {
+        "id": "B",
+        "text": "change the octane rating of the fuel inside it"
+      },
+      {
+        "id": "C",
+        "text": "pressurise the fuel tank through the vent line"
+      },
+      {
+        "id": "D",
+        "text": "cause the fuel quantity probe to read incorrectly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Unsupported lines vibrate in service; the resulting chafing and fatigue can wear through the line and cause a fuel leak or failure.",
+      "whyOthersAreWrong": {
+        "B": "Line support has no effect on the fuel's chemical grade.",
+        "C": "Vent pressurisation is a function of the vent system, not of line clamping.",
+        "D": "Quantity probe errors come from the probe and indicating system, not from line supports."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.1",
+    "tcTopicTitle": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.1",
+        "title": "Gravity and pressure-feed systems — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel system troubleshooting — starvation with fuel aboard"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-020",
+    "stem": "An engine loses power from fuel starvation even though the gauges show fuel in the tanks. Which group lists sensible first checks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propeller pitch stops, governor rigging and adjustment, and engine oil pressure"
+      },
+      {
+        "id": "B",
+        "text": "Magneto timing, spark plug condition and gaps, and compression of each cylinder"
+      },
+      {
+        "id": "C",
+        "text": "Selector position, blocked tank vent, and whether the boost pump restores pressure"
+      },
+      {
+        "id": "D",
+        "text": "Carburetor heat rigging, idle mixture, and throttle cable travel"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Fuel aboard but not reaching the engine points first to the supply path: a wrong selector position, a blocked vent starving the tank of air, or a pump problem that the boost pump test can reveal.",
+      "whyOthersAreWrong": {
+        "B": "These are ignition and valve-train items; they do not explain fuel failing to reach the engine.",
+        "D": "These affect starting and idling quality, not a total loss of fuel supply with fuel aboard.",
+        "A": "Propeller and oil items do not interrupt the fuel supply path."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel tanks — bladder cells"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-021",
+    "stem": "A bladder-type fuel tank (fuel cell) consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a part of the wing structure itself, sealed with sealant to hold the fuel directly"
+      },
+      {
+        "id": "B",
+        "text": "a rigid metal tank built as part of the fuselage centre section structure"
+      },
+      {
+        "id": "C",
+        "text": "a flexible rubberised cell fitted inside a structural cavity in the wing or fuselage"
+      },
+      {
+        "id": "D",
+        "text": "a foam-filled flexible bag installed inside a bay in the engine cowling"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "A bladder tank is a flexible cell installed inside a prepared structural cavity; the structure supports it and fasteners or lacing keep it in position.",
+      "whyOthersAreWrong": {
+        "A": "That describes an integral (wet wing) tank, not a bladder cell.",
+        "D": "Bladders are installed in wings or fuselage bays, not in the engine cowling, and are not foam-filled.",
+        "B": "A rigid removable tank is a separate hard tank; a bladder is flexible."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel tank repair — safety preparation"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11",
+      "C11"
+    ],
+    "id": "AF-250-022",
+    "stem": "Before a fuel tank is opened for internal repair, the essential safety preparation is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "fill the tank completely with water and leave it full of water during the whole repair"
+      },
+      {
+        "id": "B",
+        "text": "drain the fuel, purge the tank of vapour, and test the atmosphere before and during work"
+      },
+      {
+        "id": "C",
+        "text": "pressurise the tank with shop air at high pressure to force all the fumes out quickly"
+      },
+      {
+        "id": "D",
+        "text": "spray the inside of the tank with a coat of engine oil to seal the vapours in safely"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Residual fuel vapour is explosive; the tank must be drained, purged (steamed, ventilated or inerted as prescribed) and the atmosphere tested before anyone works inside it.",
+      "whyOthersAreWrong": {
+        "A": "Filling with water is not the standard purge, and a full tank cannot be repaired internally.",
+        "C": "Shop air can spread vapour, add oxygen and create static; purging follows the prescribed method, not air pressure.",
+        "D": "Oil does not make a vapour-filled tank safe to open or work in."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel jettison (dump) system"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-023",
+    "stem": "Where a fuel jettison system is fitted, its purpose is to allow the crew to",
+    "options": [
+      {
+        "id": "A",
+        "text": "reduce aircraft weight to the maximum landing weight for an emergency return"
+      },
+      {
+        "id": "B",
+        "text": "feed any engine from any tank automatically during the takeoff and climb"
+      },
+      {
+        "id": "C",
+        "text": "transfer fuel between the wing tanks in flight to correct a lateral imbalance"
+      },
+      {
+        "id": "D",
+        "text": "drain contaminated fuel from the tanks overboard during a maintenance flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Large aircraft may take off heavier than their maximum landing weight; jettisoning fuel lets the crew reduce weight quickly for an early landing.",
+      "whyOthersAreWrong": {
+        "B": "Jettisoning discharges fuel overboard; it is not a feed function.",
+        "D": "Contaminated fuel is drained on the ground during maintenance, not jettisoned in flight.",
+        "C": "Transfer between tanks is done with crossfeed and transfer pumps, not by jettisoning."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuel quantity — float-type gauge"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11"
+    ],
+    "id": "AF-250-024",
+    "stem": "In a simple float-type fuel quantity system, the float's movement as the fuel level changes works by",
+    "options": [
+      {
+        "id": "A",
+        "text": "moving a variable resistor linked to the float, so the gauge current shows the level"
+      },
+      {
+        "id": "B",
+        "text": "changing the capacitance of a probe tube immersed in the fuel in the tank"
+      },
+      {
+        "id": "C",
+        "text": "opening and closing a pressure relief valve fitted in the top of the tank"
+      },
+      {
+        "id": "D",
+        "text": "timing radar pulses reflected back from the surface of the fuel in the tank"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The float rises and falls with the fuel and mechanically varies a resistance (or magnetic coupling), changing the current that positions the indicator needle.",
+      "whyOthersAreWrong": {
+        "C": "The float does not operate any relief valve.",
+        "D": "Pulse timing is the DME/radar principle, not a float gauge principle.",
+        "B": "Capacitance sensing is the principle of capacitance-type quantity systems, a different design."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "25.0",
+    "tcSectionTitle": "Aircraft Fuel Systems",
+    "tcTopicCode": "25.2",
+    "tcTopicTitle": "Storage and distribution — safety, theory, components, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "25.0",
+        "title": "Aircraft Fuel Systems"
+      },
+      {
+        "code": "25.2",
+        "title": "Storage and distribution — safety, theory, components, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "25.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 14, Aircraft Fuel Systems — fuelling — filler placards"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "A11",
+      "C11"
+    ],
+    "id": "AF-250-025",
+    "stem": "Fuel filler openings are placarded with the fuel grade and tank capacity mainly so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "passengers can check the fuel load before boarding"
+      },
+      {
+        "id": "B",
+        "text": "customs officers can verify the fuel for international flights"
+      },
+      {
+        "id": "C",
+        "text": "the tank can be filled faster during a quick turnaround"
+      },
+      {
+        "id": "D",
+        "text": "the correct grade and a known amount of fuel are put into that tank"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The placard states the approved fuel (and capacity) for that tank at the point of fuelling, guarding against misfuelling with the wrong grade.",
+      "whyOthersAreWrong": {
+        "A": "The placard is a fuelling safety marking for servicing personnel, not a passenger information item.",
+        "C": "It does not change the fuelling rate.",
+        "B": "Fuel verification for customs is not the purpose of the filler placard."
+      }
+    }
   }
 ]

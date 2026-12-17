@@ -944,5 +944,1077 @@
         "D": "Dynamic pressure comes from the difference between pitot and static pressure; the correction fixes the static value, it does not convert it."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.1",
+    "tcTopicTitle": "Instrument systems — theory and application",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.1",
+        "title": "Instrument systems — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — turn coordinator — sensing"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-016",
+    "stem": "The turn coordinator differs from the older turn needle in that its gyro is mounted tilted (canted), so the instrument responds to",
+    "options": [
+      {
+        "id": "A",
+        "text": "pitch attitude changes as well as changes of the aircraft's heading"
+      },
+      {
+        "id": "B",
+        "text": "roll as well as yaw, showing rate of roll-in and rate of turn"
+      },
+      {
+        "id": "C",
+        "text": "airspeed changes as well as the rate at which the aircraft turns"
+      },
+      {
+        "id": "D",
+        "text": "cabin pressure changes that occur while the aircraft is turning"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The canted gyro makes the turn coordinator react first to roll and then to yaw, so it shows how fast the aircraft rolls into and out of a turn as well as the turn rate itself.",
+      "whyOthersAreWrong": {
+        "C": "The turn coordinator has no connection to the pitot-static system or airspeed.",
+        "D": "It is a gyroscopic instrument with no cabin pressure sensing.",
+        "A": "Pitch and heading are the jobs of the attitude and heading indicators."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.1",
+    "tcTopicTitle": "Instrument systems — theory and application",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.1",
+        "title": "Instrument systems — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — inclinometer"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-017",
+    "stem": "The ball in the inclinometer (slip/skid indicator) moves because",
+    "options": [
+      {
+        "id": "A",
+        "text": "a small gyroscope inside the instrument precesses in the direction of the turn"
+      },
+      {
+        "id": "B",
+        "text": "an electric motor drives the ball steadily toward the inside of every turn"
+      },
+      {
+        "id": "C",
+        "text": "the ball, free in its curved liquid-filled tube, responds to gravity and centrifugal force"
+      },
+      {
+        "id": "D",
+        "text": "static pressure admitted to the case pushes the ball toward the inside of the turn"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The inclinometer is not gyroscopic: the ball settles where gravity and centrifugal force balance, so it centres in a coordinated turn and slides toward the inside in a slip or the outside in a skid.",
+      "whyOthersAreWrong": {
+        "A": "There is no gyroscope in the inclinometer; it is a simple gravity/force device.",
+        "D": "Static pressure plays no part in the ball's movement.",
+        "B": "No motor drives the ball; it moves freely in its tube."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.1",
+    "tcTopicTitle": "Instrument systems — theory and application",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.1",
+        "title": "Instrument systems — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — vacuum system — suction regulation"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-018",
+    "stem": "In a vacuum-driven gyro instrument system, the suction regulator (relief valve) is adjusted so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the highest possible vacuum is applied to the instruments at all times"
+      },
+      {
+        "id": "B",
+        "text": "the venturi tube takes over from the engine-driven pump at cruising altitude"
+      },
+      {
+        "id": "C",
+        "text": "vacuum is applied to the instruments only during the takeoff and landing phases"
+      },
+      {
+        "id": "D",
+        "text": "vacuum stays at the value the instruments need across the range of engine speeds"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Gyro rotors need a set suction to spin at the right speed; the regulator bleeds off excess so the suction stays in the normal range shown on the gauge as engine rpm varies.",
+      "whyOthersAreWrong": {
+        "A": "Too much vacuum overspeeds and wears the gyros; the system regulates to a set value, not a maximum.",
+        "C": "Vacuum is needed whenever the gyro instruments are used, not only at takeoff and landing.",
+        "B": "The regulator does not substitute one vacuum source for another."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.1",
+    "tcTopicTitle": "Instrument systems — theory and application",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.1",
+        "title": "Instrument systems — theory and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — attitude indicator — erection"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-019",
+    "stem": "A vacuum-driven attitude indicator keeps its gyro axis vertical in normal flight by an erection mechanism that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pilot re-cages and re-erects the gyro by hand every few minutes in flight"
+      },
+      {
+        "id": "B",
+        "text": "locks the gimbals whenever the aircraft banks more than a set angle"
+      },
+      {
+        "id": "C",
+        "text": "the erection torque is supplied electrically by the turn coordinator's gyro signal"
+      },
+      {
+        "id": "D",
+        "text": "pendulous vanes control air jets to apply small correcting forces to the housing"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Pendulous vanes sense any tilt of the rotor housing and meter the exhaust air so the resulting forces slowly erect the gyro back to the vertical.",
+      "whyOthersAreWrong": {
+        "B": "Gimbals are caged only for protection or after tumbling, not as the normal erection method.",
+        "C": "The attitude indicator is self-erecting; it takes no signal from the turn coordinator.",
+        "A": "Normal erection is automatic and continuous; the pilot does not re-cage the gyro in flight."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.2",
+    "tcTopicTitle": "Pitot-static systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.2",
+        "title": "Pitot-static systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — altimeter — aneroid principle"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-020",
+    "stem": "A pressure altimeter indicates altitude because its sealed aneroid wafers",
+    "options": [
+      {
+        "id": "A",
+        "text": "expand and contract as static pressure changes, moving the pointers through a linkage"
+      },
+      {
+        "id": "B",
+        "text": "fill gradually with pitot air admitted to the case as the aircraft climbs higher"
+      },
+      {
+        "id": "C",
+        "text": "heat up and expand as the outside air temperature falls with increasing altitude"
+      },
+      {
+        "id": "D",
+        "text": "rotate slowly in step with the changing indications of the vertical speed indicator"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The wafers are evacuated and sealed; rising altitude lowers the static pressure in the case, the wafers expand, and the linkage drives the pointers to show the higher altitude.",
+      "whyOthersAreWrong": {
+        "C": "The mechanism is pressure-driven, not temperature-driven.",
+        "D": "Vertical speed has its own instrument; the altimeter responds to static pressure itself.",
+        "B": "The altimeter case receives static pressure only; pitot air goes to the airspeed indicator."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.2",
+    "tcTopicTitle": "Pitot-static systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.2",
+        "title": "Pitot-static systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — altimeter — barometric (Kollsman) setting"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-021",
+    "stem": "Setting the current altimeter setting in the barometric (Kollsman) window is done so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the vertical speed indicator can be made to read exactly zero in level flight"
+      },
+      {
+        "id": "B",
+        "text": "the altimeter reads the aerodrome elevation when the aircraft is on the ground there"
+      },
+      {
+        "id": "C",
+        "text": "the airspeed indicator corrects itself automatically for temperature error"
+      },
+      {
+        "id": "D",
+        "text": "the magnetic compass deviation is compensated before the start of the flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The subscale setting references the altimeter to the current sea-level pressure, so on the ground at that aerodrome the instrument reads the field elevation.",
+      "whyOthersAreWrong": {
+        "A": "The VSI reads zero in steady level flight regardless of the altimeter subscale setting.",
+        "C": "Airspeed temperature error is not corrected by the altimeter setting.",
+        "D": "Compass deviation is corrected by compass swinging and the correction card, not by the altimeter."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.2",
+    "tcTopicTitle": "Pitot-static systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.2",
+        "title": "Pitot-static systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — airspeed indicator — operating principle"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-022",
+    "stem": "Inside the airspeed indicator, the diaphragm (capsule) is connected to pitot pressure and the instrument case is connected to static pressure, so the diaphragm responds to",
+    "options": [
+      {
+        "id": "A",
+        "text": "the difference between pitot and static pressure — the dynamic pressure"
+      },
+      {
+        "id": "B",
+        "text": "the static pressure acting alone inside the sealed instrument case"
+      },
+      {
+        "id": "C",
+        "text": "the total air temperature measured at the heated pitot head probe"
+      },
+      {
+        "id": "D",
+        "text": "the differential pressure between the cabin and the outside air"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Dynamic pressure (pitot minus static) is what grows with airspeed; the diaphragm expands against case static pressure in proportion to that difference and drives the needle.",
+      "whyOthersAreWrong": {
+        "C": "The diaphragm is a pressure device; it does not sense temperature.",
+        "D": "Cabin differential pressure is not connected to the airspeed indicator.",
+        "B": "Static pressure alone drives the altimeter, not the airspeed indication."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.2",
+    "tcTopicTitle": "Pitot-static systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.2",
+        "title": "Pitot-static systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — vertical speed indicator — calibrated leak"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-023",
+    "stem": "The vertical speed indicator shows rate of climb or descent because its case is connected to static pressure through a calibrated leak, while its diaphragm senses static pressure directly. In a climb,",
+    "options": [
+      {
+        "id": "A",
+        "text": "both pressures stay equal, so the needle is moved by the altimeter linkage"
+      },
+      {
+        "id": "B",
+        "text": "pitot pressure is admitted to the case and pushes directly on the back of the diaphragm"
+      },
+      {
+        "id": "C",
+        "text": "case pressure lags the falling static pressure, and the difference shows the rate of climb"
+      },
+      {
+        "id": "D",
+        "text": "the calibrated leak opens fully and vents the whole case straight to the atmosphere"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The leak delays the case pressure change; the temporary difference between diaphragm and case pressure is proportional to how fast the static pressure — and therefore the altitude — is changing.",
+      "whyOthersAreWrong": {
+        "A": "If both pressures stayed equal the needle would stay at zero; the lag is the whole principle.",
+        "D": "The calibrated leak is a fixed restriction; it does not open fully.",
+        "B": "The VSI is connected to the static system only, never to pitot pressure."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.2",
+    "tcTopicTitle": "Pitot-static systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.2",
+        "title": "Pitot-static systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — pitot blockage — trapped pressure"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-024",
+    "stem": "In flight the pitot tube becomes completely blocked — inlet and drain hole both obstructed — while the static system stays open. Trapped pressure in the pitot line makes the airspeed indicator",
+    "options": [
+      {
+        "id": "A",
+        "text": "behave like an altimeter: reading higher in a climb and lower in a descent, at a constant actual speed"
+      },
+      {
+        "id": "B",
+        "text": "freeze at whatever speed was shown when the blockage happened, in climbs and descents alike"
+      },
+      {
+        "id": "C",
+        "text": "read zero at all altitudes"
+      },
+      {
+        "id": "D",
+        "text": "read correctly, because the static system compensates for it"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "With the pitot pressure trapped and static pressure still changing, the diaphragm sees a growing difference in a climb (lower static) and a shrinking one in a descent, so the indicated speed rises and falls like an altimeter.",
+      "whyOthersAreWrong": {
+        "C": "The trapped pressure does not escape — the drain is blocked too — so the reading is not zero.",
+        "D": "Static pressure cannot compensate; its change is exactly what produces the false readings.",
+        "B": "The indication does not freeze, because the static side of the diaphragm keeps changing with altitude."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.3",
+    "tcTopicTitle": "Compass systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.3",
+        "title": "Compass systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — compass — variation"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-025",
+    "stem": "Magnetic variation is the angular difference between",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compass reading and the aircraft's heading"
+      },
+      {
+        "id": "B",
+        "text": "true north and magnetic north at a given place"
+      },
+      {
+        "id": "C",
+        "text": "the lubber line and the compass card"
+      },
+      {
+        "id": "D",
+        "text": "magnetic north and the aircraft's longitudinal axis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Variation is a property of the Earth's field at that location: the angle between the true meridian and the magnetic meridian. It is charted and applied when converting between true and magnetic headings.",
+      "whyOthersAreWrong": {
+        "A": "Compass error from the aircraft's own fields is deviation, not variation.",
+        "C": "The lubber line alignment is an installation matter, not variation.",
+        "D": "The angle to the aircraft axis describes heading relationships, not variation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.3",
+    "tcTopicTitle": "Compass systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.3",
+        "title": "Compass systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — compass swinging — procedure"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-026",
+    "stem": "When a compass is swung on a compass rose, the aircraft is aligned on a series of known magnetic headings (commonly every 30 degrees) in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "demagnetise the whole airframe structure by turning it through the headings"
+      },
+      {
+        "id": "B",
+        "text": "align the flux valve assembly accurately with the heading of the runway in use"
+      },
+      {
+        "id": "C",
+        "text": "recharge the compass magnets back to their full original magnetic strength"
+      },
+      {
+        "id": "D",
+        "text": "measure deviation on each heading so compensators are adjusted and a card is made out"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Swinging measures the compass error heading by heading; the compensator screws are adjusted to minimise deviation and the residual error is recorded on the compass correction card.",
+      "whyOthersAreWrong": {
+        "A": "Swinging measures and compensates deviation; it does not demagnetise the airframe.",
+        "C": "The compass magnets are not recharged during a swing.",
+        "B": "A standby magnetic compass has no flux valve; that belongs to remote compass systems."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.3",
+    "tcTopicTitle": "Compass systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.3",
+        "title": "Compass systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — compass — damping fluid"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-027",
+    "stem": "The liquid filling a direct-reading magnetic compass bowl serves mainly to",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide lubrication for the small electric motor that drives the compass rose"
+      },
+      {
+        "id": "B",
+        "text": "absorb the heat generated by the compass lighting bulb during night flying"
+      },
+      {
+        "id": "C",
+        "text": "conduct the Earth's magnetic field from the bowl directly to the card magnets"
+      },
+      {
+        "id": "D",
+        "text": "damp the card's oscillations and buoy it up, reducing load and wear on the pivot"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The fluid steadies the card against vibration and turbulence and supports much of its weight, so the pivot carries little load and the card moves freely and lasts.",
+      "whyOthersAreWrong": {
+        "A": "A direct-reading compass has no motor; the card turns with its magnets in the Earth's field.",
+        "C": "The field acts on the magnets through the bowl regardless of the fluid; conduction is not its purpose.",
+        "B": "Lighting heat is negligible; cooling is not a function of the fluid."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.3",
+    "tcTopicTitle": "Compass systems — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.3",
+        "title": "Compass systems — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — compass — magnetic dip errors"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-028",
+    "stem": "Because the Earth's magnetic lines of force dip toward the ground at higher latitudes, a magnetic compass is subject to turning and acceleration errors. These errors arise because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the dipped field tilts the card, so bank and acceleration swing it from its reading"
+      },
+      {
+        "id": "B",
+        "text": "the compass damping fluid becomes thicker and sluggish in cold northern air"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft's electrical system is stronger in northern latitudes"
+      },
+      {
+        "id": "D",
+        "text": "true north and magnetic north move closer together and finally meet at the poles"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The card aligns with the total field, including its vertical (dip) component; when the aircraft banks or accelerates, that vertical component twists the tilted card and produces the familiar northerly turning and acceleration errors.",
+      "whyOthersAreWrong": {
+        "C": "Aircraft electrics cause deviation, which compensation handles — dip errors are inherent to the Earth's field.",
+        "D": "At the magnetic pole the horizontal field vanishes, which is a compass unreliability problem, not the cause described.",
+        "B": "The errors occur in warm climates too; fluid temperature is not their cause."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.4",
+    "tcTopicTitle": "Air data computer — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.4",
+        "title": "Air data computer — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — air data computer — Mach computation"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-029",
+    "stem": "An air data computer derives Mach number from",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rate of change of static pressure"
+      },
+      {
+        "id": "B",
+        "text": "the difference between total and static air temperature"
+      },
+      {
+        "id": "C",
+        "text": "the ratio between pitot (total) pressure and static pressure"
+      },
+      {
+        "id": "D",
+        "text": "the ground speed divided by the local wind speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Mach depends on the relationship between total and static pressure, so the ADC computes it from the pitot-to-static pressure ratio, without needing a separate Mach sensor.",
+      "whyOthersAreWrong": {
+        "B": "Temperatures are used for airspeed and temperature outputs, not as the basis of the Mach computation.",
+        "D": "Ground speed over wind is not how Mach — speed relative to the speed of sound in the air mass — is obtained.",
+        "A": "Rate of static pressure change gives vertical speed information, not Mach."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.4",
+    "tcTopicTitle": "Air data computer — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.4",
+        "title": "Air data computer — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — air data computer — true airspeed"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-030",
+    "stem": "To compute true airspeed, an air data computer corrects calibrated airspeed using",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft's magnetic heading together with the local magnetic variation"
+      },
+      {
+        "id": "B",
+        "text": "altitude (static pressure) and outside air temperature, to account for air density"
+      },
+      {
+        "id": "C",
+        "text": "the total fuel quantity on board and the aircraft's current gross weight"
+      },
+      {
+        "id": "D",
+        "text": "the radio altitude together with the glide slope deviation on approach"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "True airspeed is calibrated airspeed corrected for density: the ADC uses measured altitude and temperature to find the actual density and convert the pressure-based speed into true speed through the air.",
+      "whyOthersAreWrong": {
+        "A": "Heading and variation affect navigation direction, not the airspeed computation.",
+        "C": "Weight and fuel do not enter the airspeed correction.",
+        "D": "Radio altitude and glide slope data are approach aids, unrelated to TAS computation."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.4",
+    "tcTopicTitle": "Air data computer — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.4",
+        "title": "Air data computer — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — air data computer — temperature correction"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V01",
+      "V03"
+    ],
+    "id": "AF-280-031",
+    "stem": "An air data computer is supplied with total air temperature (TAT) from a probe, yet it outputs static (ambient) air temperature. It obtains the static value by",
+    "options": [
+      {
+        "id": "A",
+        "text": "correcting TAT for ram rise — the heating from bringing the air to rest at the probe"
+      },
+      {
+        "id": "B",
+        "text": "reading a second thermometer that is mounted in the air inside the cabin"
+      },
+      {
+        "id": "C",
+        "text": "using the surface temperature reported by the nearest ground weather station"
+      },
+      {
+        "id": "D",
+        "text": "applying the standard lapse rate down from the reported sea-level temperature"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Air compressed and stopped at the probe warms up (ram rise); the ADC removes that computed heating, which grows with Mach, to recover the true ambient temperature.",
+      "whyOthersAreWrong": {
+        "C": "Ground station reports are not an ADC input.",
+        "D": "A standard lapse rate would only give an estimate; the ADC corrects the measured TAT instead.",
+        "B": "Cabin temperature has no relation to outside ambient temperature in flight."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "28.0",
+    "tcSectionTitle": "Aircraft Instrument Systems",
+    "tcTopicCode": "28.4",
+    "tcTopicTitle": "Air data computer — theory and application, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "28.0",
+        "title": "Aircraft Instrument Systems"
+      },
+      {
+        "code": "28.4",
+        "title": "Air data computer — theory and application, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "28.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — air data modules"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "id": "AF-280-032",
+    "stem": "In a modern installation, an air data module (ADM) fitted close to the pressure ports performs the first step of the air data task by",
+    "options": [
+      {
+        "id": "A",
+        "text": "regulating the electrical heating element built into the pitot head assembly"
+      },
+      {
+        "id": "B",
+        "text": "storing a history of the flight's altitudes for the flight data recorder"
+      },
+      {
+        "id": "C",
+        "text": "converting pitot and static pressures into digital signals for the air data system"
+      },
+      {
+        "id": "D",
+        "text": "driving the pointer of the standby altimeter directly through a linkage"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The ADM is a pressure transducer: it turns the air pressures into digital data that can travel on a data bus to the ADC and displays, shortening the pneumatic plumbing.",
+      "whyOthersAreWrong": {
+        "A": "Pitot heat regulation is a separate electrical function, not the ADM's job.",
+        "D": "Standby instruments are independent backups, not driven by the ADM.",
+        "B": "Recording history is the FDR's function, not the air data module's."
+      }
+    }
   }
 ]
