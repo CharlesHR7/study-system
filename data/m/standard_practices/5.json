@@ -958,5 +958,965 @@
     "C": "135% uses the CG arm itself as a percentage; percent MAC is measured from the leading edge of the MAC, not from the datum."
    }
   }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-3 — Datum Selection",
+    "note": "The datum is established by the aircraft manufacturer; all arms are measured from it."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-016",
+  "stem": "The datum from which all weight and balance arms are measured is established by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft manufacturer, as an imaginary vertical plane fixed for that aircraft design"
+   },
+   {
+    "id": "B",
+    "text": "The AME performing the weighing, who chooses the most convenient point each time"
+   },
+   {
+    "id": "C",
+    "text": "Transport Canada, which assigns the same datum location to every aircraft type"
+   },
+   {
+    "id": "D",
+    "text": "The pilot in command, who selects it during the preflight weight and balance check"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The datum is chosen by the manufacturer when the aircraft is designed and is published in the type certificate data sheet and flight manual. Every arm in the aircraft's records is measured from that one fixed reference, so it never changes between weighings.",
+   "whyOthersAreWrong": {
+    "B": "If each weighing used a different datum, arms and CG results could not be compared with the published limits.",
+    "C": "The regulator approves the data but does not assign a common datum; locations differ by design — at the nose, at the firewall, or even ahead of the aircraft.",
+    "D": "The pilot uses the manufacturer's datum and published arms; selecting a datum is not part of a preflight check."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2 — Percent of Mean Aerodynamic Chord",
+    "note": "CG %MAC = (CG - LEMAC) / MAC x 100 = (112 - 80) / 80 x 100 = 40 percent."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-017",
+  "stem": "An aircraft's CG is at station 112 inches. Its mean aerodynamic chord begins at station 80 inches and is 80 inches long. Express the CG position as a percentage of the MAC.",
+  "options": [
+   {
+    "id": "A",
+    "text": "28.6 percent of MAC"
+   },
+   {
+    "id": "B",
+    "text": "32.0 percent of MAC"
+   },
+   {
+    "id": "C",
+    "text": "40.0 percent of MAC"
+   },
+   {
+    "id": "D",
+    "text": "140.0 percent of MAC"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Distance of the CG behind the leading edge of the MAC = 112 − 80 = 32 inches. Percent MAC = 32 / 80 x 100 = 40.0 percent of MAC.",
+   "whyOthersAreWrong": {
+    "A": "28.6 percent divides the 32 inches by the CG station itself (32 / 112) instead of by the MAC length.",
+    "B": "32.0 percent simply restates the distance behind the LEMAC in inches as if it were already a percentage.",
+    "D": "140.0 percent divides the CG station by the MAC (112 / 80) without first subtracting the LEMAC station."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2 — Empty Weight",
+    "note": "Empty weight includes the airframe, engines, fixed equipment, unusable fuel, and full engine oil and other full operating fluids."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-018",
+  "stem": "The empty weight of an aircraft includes:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The airframe, engines, and all fixed equipment, plus unusable fuel and full engine oil"
+   },
+   {
+    "id": "B",
+    "text": "The airframe and engines only, with all fluids drained including the engine oil"
+   },
+   {
+    "id": "C",
+    "text": "Everything on board at takeoff, including the crew, passengers, and usable fuel"
+   },
+   {
+    "id": "D",
+    "text": "The airframe, engines, crew, and full usable fuel, but no baggage or cargo items"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Empty weight is the weight of the airframe, powerplants, and all fixed operating equipment, and it includes unusable fuel, full engine oil, and full hydraulic fluid — the fluids that remain part of the aircraft. Crew, passengers, usable fuel, and payload are added on top of empty weight.",
+   "whyOthersAreWrong": {
+    "B": "Full engine oil is part of empty weight by definition; draining it would understate the empty weight.",
+    "C": "Crew, passengers, and usable fuel belong to the loaded (gross) weight, not to empty weight.",
+    "D": "Crew and usable fuel are operating load items; they are never part of empty weight."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10 — Fixed (Permanent) Ballast",
+    "note": "Permanent ballast must be secured, marked with its weight, and recorded in the weight and balance records."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-019",
+  "stem": "Permanent ballast is installed in an aircraft to bring its empty-weight CG into the acceptable range. The ballast must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Painted red and left loose in the baggage compartment so it can be moved as needed"
+   },
+   {
+    "id": "B",
+    "text": "Secured to the structure, marked with its weight, and entered in the weight and balance records"
+   },
+   {
+    "id": "C",
+    "text": "Recorded only in the journey log entry for the flight on which it was first carried"
+   },
+   {
+    "id": "D",
+    "text": "Made of any heavy material available, provided the total weight is approximately correct"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Permanent ballast becomes part of the aircraft's empty weight: it must be firmly attached to structure so it cannot shift, marked so its weight is known, and recorded in the permanent weight and balance records with its arm.",
+   "whyOthersAreWrong": {
+    "A": "Ballast that can move is a hazard and cannot be part of a certified empty-weight condition; permanent ballast is fixed, not loose.",
+    "C": "A journey log entry is not the permanent record; ballast is entered in the weight and balance records that stay with the aircraft.",
+    "D": "Ballast weight must be exact, not approximate, because it is part of the certified empty weight and CG."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2 — Effects of Forward CG",
+    "note": "A CG ahead of the forward limit gives excess stability, higher stall speed, and heavy elevator forces/difficulty flaring."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-020",
+  "stem": "An aircraft is loaded so that its CG is ahead of the forward CG limit. The expected result is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reduced longitudinal stability and a tendency for the nose to pitch up uncommanded"
+   },
+   {
+    "id": "B",
+    "text": "A lower stalling speed, because the nose-heavy condition unloads the wing in flight"
+   },
+   {
+    "id": "C",
+    "text": "Excess stability with a higher stalling speed and difficulty raising the nose to flare"
+   },
+   {
+    "id": "D",
+    "text": "No change in handling at all, provided the total weight is below the maximum allowed"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A forward CG makes the aircraft very stable but nose-heavy: the tail must produce more download, which raises the stalling speed, and at low speed the elevator may not have enough authority to flare for landing, with heavy stick forces throughout.",
+   "whyOthersAreWrong": {
+    "A": "Reduced stability and pitch-up tendency describe a CG behind the aft limit, not ahead of the forward limit.",
+    "B": "The extra tail download acts like added weight on the wing, so the stall speed increases, not decreases.",
+    "D": "CG position affects handling and performance even when total weight is within limits; both weight and CG must be inside their envelopes."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, Section 2 — Preparation for Weighing",
+    "note": "Before weighing: weigh indoors out of the wind, drain usable fuel, and check installed equipment against the equipment list."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-021",
+  "stem": "An aircraft is about to be weighed to establish its empty weight. Which preparation is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Weigh it outdoors on a calm ramp with the fuel tanks full, and subtract nothing from the readings afterwards"
+   },
+   {
+    "id": "B",
+    "text": "Weigh it indoors out of the wind, with usable fuel drained and the installed equipment checked against the equipment list"
+   },
+   {
+    "id": "C",
+    "text": "Weigh it with all loose equipment, baggage, tools, and the crew's personal gear left on board exactly as found"
+   },
+   {
+    "id": "D",
+    "text": "Weigh it on its jacks with the hangar doors wide open, so that the scale dials can be read from outside the hangar"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Accurate weighing requires a sheltered, wind-free location, scales zeroed with tare accounted for, the aircraft levelled, usable fuel drained (or full and deducted per the approved procedure), and a check that everything on board belongs to the aircraft's equipment list.",
+   "whyOthersAreWrong": {
+    "A": "Wind disturbs scale readings, and full usable fuel is not part of empty weight; it must be drained or deducted by an approved method.",
+    "C": "Loose and personal items are not part of the aircraft and would falsify the empty weight; they are removed before weighing.",
+    "D": "Open doors admit wind that makes the scale readings wander; weighing is done with the aircraft sheltered."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, Section 2 — Determining CG from Scale Reactions",
+    "note": "CG = total moment / total weight = (700x90 + 700x90 + 250x30) / 1650 = 133500 / 1650 = 80.9 in."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-022",
+  "stem": "An aircraft is weighed with the datum at the nose. Reactions: left main gear 700 lb at station 90, right main gear 700 lb at station 90, nose gear 250 lb at station 30. The empty-weight CG is at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "70.0 inches aft of the datum"
+   },
+   {
+    "id": "B",
+    "text": "80.9 inches aft of the datum"
+   },
+   {
+    "id": "C",
+    "text": "84.2 inches aft of the datum"
+   },
+   {
+    "id": "D",
+    "text": "90.0 inches aft of the datum"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Total weight = 700 + 700 + 250 = 1,650 lb. Total moment = (700 x 90) + (700 x 90) + (250 x 30) = 63,000 + 63,000 + 7,500 = 133,500 in-lb. CG = 133,500 / 1,650 = 80.9 inches.",
+   "whyOthersAreWrong": {
+    "A": "70.0 inches is the simple average of the three stations ((90 + 90 + 30) / 3), which ignores how much weight is on each gear.",
+    "C": "84.2 inches would require a total moment of about 138,900 in-lb; the correct moment sum is 133,500 in-lb.",
+    "D": "90.0 inches is the main gear station; the nose gear reaction pulls the CG forward of the mains."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, Section 2 — Deduction of Usable Fuel",
+    "note": "Weighed 1,890 lb with 40 gal usable avgas at 6 lb/gal = 240 lb to deduct: empty weight = 1,650 lb."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-023",
+  "stem": "An aircraft is weighed and the scales total 1,890 lb. The tanks contain 40 US gallons of usable avgas, which is not part of empty weight and must be deducted (avgas = 6 lb per US gallon). The empty weight is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1,590 lb"
+   },
+   {
+    "id": "B",
+    "text": "1,650 lb"
+   },
+   {
+    "id": "C",
+    "text": "1,850 lb"
+   },
+   {
+    "id": "D",
+    "text": "2,130 lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Fuel weight = 40 gal x 6 lb/gal = 240 lb. Empty weight = 1,890 − 240 = 1,650 lb.",
+   "whyOthersAreWrong": {
+    "A": "1,590 lb deducts 300 lb, which uses 7.5 lb/gal — the weight of oil, not avgas.",
+    "C": "1,850 lb subtracts the 40 gallons as if each gallon weighed only 1 lb.",
+    "D": "2,130 lb adds the fuel weight instead of deducting it from the scale total."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10 — Weight Change Calculation (Addition)",
+    "note": "New CG = (2000x36 + 50x12) / 2050 = 72600 / 2050 = 35.4 in."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-024",
+  "stem": "An aircraft weighs 2,000 lb with its CG at 36.0 inches. A 50 lb radio rack is installed at station 12 inches. The new CG is at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "34.0 inches"
+   },
+   {
+    "id": "B",
+    "text": "35.4 inches"
+   },
+   {
+    "id": "C",
+    "text": "36.0 inches"
+   },
+   {
+    "id": "D",
+    "text": "37.5 inches"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Original moment = 2,000 x 36.0 = 72,000 in-lb. Added moment = 50 x 12 = 600 in-lb. New CG = (72,000 + 600) / (2,000 + 50) = 72,600 / 2,050 = 35.4 inches. The CG moves forward, toward the added weight.",
+   "whyOthersAreWrong": {
+    "A": "34.0 inches overstates the shift; a 50 lb item cannot move the CG of a 2,000 lb aircraft by 2 full inches from station 12.",
+    "C": "36.0 inches assumes the CG does not move, but any weight added away from the CG shifts it.",
+    "D": "37.5 inches moves the CG aft, away from the added weight — added weight always pulls the CG toward itself."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10 — Weight Change Calculation (Removal)",
+    "note": "New CG = (2400x42 − 60x95) / 2340 = 95100 / 2340 = 40.6 in."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-025",
+  "stem": "An aircraft weighs 2,400 lb with its CG at 42.0 inches. A 60 lb item located at station 95 inches is removed. The new CG is at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "39.5 inches"
+   },
+   {
+    "id": "B",
+    "text": "40.6 inches"
+   },
+   {
+    "id": "C",
+    "text": "42.0 inches"
+   },
+   {
+    "id": "D",
+    "text": "43.4 inches"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Original moment = 2,400 x 42.0 = 100,800 in-lb. Removed moment = 60 x 95 = 5,700 in-lb. New CG = (100,800 − 5,700) / (2,400 − 60) = 95,100 / 2,340 = 40.6 inches. Removing weight from behind the CG moves the CG forward.",
+   "whyOthersAreWrong": {
+    "A": "39.5 inches would require removing about 5,700 in-lb more moment than the item actually had.",
+    "C": "42.0 inches assumes no change; removing weight away from the CG always shifts the CG.",
+    "D": "43.4 inches moves the CG toward the removed item; removal shifts the CG away from the item's location."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10 — Shifting Weight",
+    "note": "CG shift = weight moved x distance moved / total weight = 80 x 80 / 2000 = 3.2 in aft."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-026",
+  "stem": "Baggage weighing 80 lb is relocated from a forward hold at station 30 to an aft hold at station 110, in an aircraft with a total weight of 2,000 lb. By how much does the CG move, and in which direction?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.32 inch forward"
+   },
+   {
+    "id": "B",
+    "text": "1.6 inches aft"
+   },
+   {
+    "id": "C",
+    "text": "3.2 inches aft"
+   },
+   {
+    "id": "D",
+    "text": "6.4 inches forward"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Distance moved = 110 − 30 = 80 inches. CG shift = (weight moved x distance moved) / total weight = (80 x 80) / 2,000 = 3.2 inches. The item moved aft, so the CG moves aft.",
+   "whyOthersAreWrong": {
+    "A": "0.32 inch is a decimal-place error, and the direction is wrong — the CG follows the weight, which moved aft.",
+    "B": "1.6 inches uses only half the distance moved (40 inches instead of 80).",
+    "D": "6.4 inches doubles the correct shift, and the direction is wrong; the CG moves aft, not forward."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10 — Ballast Calculation",
+    "note": "Solve (1800x44 + 120W)/(1800+W) = 45 → 79200 + 120W = 81000 + 45W → 75W = 1800 → W = 24 lb."
+   }
+  ],
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-027",
+  "stem": "An aircraft weighs 1,800 lb with its CG at 44.0 inches. Ballast is to be added at station 120 inches to move the CG to exactly 45.0 inches. How much ballast is required?",
+  "options": [
+   {
+    "id": "A",
+    "text": "12 lb"
+   },
+   {
+    "id": "B",
+    "text": "24 lb"
+   },
+   {
+    "id": "C",
+    "text": "36 lb"
+   },
+   {
+    "id": "D",
+    "text": "48 lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Let W be the ballast weight: (1,800 x 44.0 + 120W) / (1,800 + W) = 45.0 → 79,200 + 120W = 81,000 + 45W → 75W = 1,800 → W = 24 lb. Check: (79,200 + 2,880) / 1,824 = 82,080 / 1,824 = 45.0 inches.",
+   "whyOthersAreWrong": {
+    "A": "12 lb gives (79,200 + 1,440) / 1,812 = 44.5 inches — only half the required CG movement.",
+    "C": "36 lb gives (79,200 + 4,320) / 1,836 = 45.5 inches — it overshoots the target CG.",
+    "D": "48 lb gives (79,200 + 5,760) / 1,848 = 46.0 inches — a full inch past the target."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, Section 2 — Levelling the Aircraft for Weighing",
+    "note": "Arms are measured in the level-flight attitude; an unlevel aircraft gives false reaction geometry and CG error."
+   }
+  ],
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-028",
+  "stem": "Before the scale reactions are recorded, the aircraft must be placed in its level (rigging) attitude using the manufacturer's levelling points. This is necessary because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The platform scales only give accurate readings when the aircraft is resting in a pronounced nose-up attitude"
+   },
+   {
+    "id": "B",
+    "text": "The published arms are only valid in the level attitude, so an unlevel aircraft gives a false CG"
+   },
+   {
+    "id": "C",
+    "text": "Levelling the aircraft drains the remaining usable fuel out of the tanks and into the sumps for removal"
+   },
+   {
+    "id": "D",
+    "text": "The levelling points marked on the airframe are the only places where the jacks may legally be attached"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Arms in the aircraft's data are horizontal distances measured with the aircraft in its specified level attitude. If the aircraft sits nose-high or nose-low, the gear reactions act at different effective stations, and the calculated CG will not match the published reference.",
+   "whyOthersAreWrong": {
+    "A": "Scales read the vertical load regardless of small attitude changes; accuracy of the CG computation, not scale function, is the issue.",
+    "C": "Levelling is not a fuel-draining step; unusable/usable fuel handling is a separate preparation item.",
+    "D": "Jacks are attached at the manufacturer's jacking points, which are not the same thing as the levelling points."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2 — Moment and CG",
+    "note": "CG = total moment / total weight = 96600 / 2100 = 46.0 in."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-029",
+  "stem": "An aircraft's loading produces a total weight of 2,100 lb and a total moment of 96,600 inch-pounds. The CG is located at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "44.0 inches"
+   },
+   {
+    "id": "B",
+    "text": "45.0 inches"
+   },
+   {
+    "id": "C",
+    "text": "46.0 inches"
+   },
+   {
+    "id": "D",
+    "text": "47.0 inches"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "CG = total moment / total weight = 96,600 / 2,100 = 46.0 inches aft of the datum.",
+   "whyOthersAreWrong": {
+    "A": "44.0 inches would give a moment of 2,100 x 44 = 92,400 in-lb, less than the stated total moment.",
+    "B": "45.0 inches would give 2,100 x 45 = 94,500 in-lb, still short of 96,600 in-lb.",
+    "D": "47.0 inches would give 2,100 x 47 = 98,700 in-lb, more than the stated total moment."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, Section 2 — Weighing Instructions and Records",
+    "note": "Type-specific weighing and levelling instructions are in the TCDS and the manufacturer's maintenance manual data."
+   }
+  ],
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "id": "SP-050-030",
+  "stem": "The weighing procedure, levelling means, and CG limits that apply to a specific aircraft type are found in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft's type certificate data sheet and the manufacturer's weight and balance / maintenance manual data"
+   },
+   {
+    "id": "B",
+    "text": "A single table in the Canadian Aviation Regulations that lists the same limits for all aircraft"
+   },
+   {
+    "id": "C",
+    "text": "The personal notebook of the AME who performed the last weighing of that aircraft"
+   },
+   {
+    "id": "D",
+    "text": "The fuel supplier's delivery documents kept with the aircraft's journey log book"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Datum location, levelling means, weighing points, and the certified weight and CG limits are type-specific data published in the TCDS and the manufacturer's manuals. Those documents govern every weighing and every loading check for that aircraft.",
+   "whyOthersAreWrong": {
+    "B": "Limits and procedures differ for every design; no single regulation table lists them for all aircraft.",
+    "C": "Personal notes have no authority; only the approved type data and manuals may be used.",
+    "D": "Fuel delivery documents record quantities uplifted, not weighing procedures or CG limits."
+   }
+  }
  }
 ]
