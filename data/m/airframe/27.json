@@ -945,5 +945,1018 @@
         "D": "Taping a breaker closed is dangerous and prohibited; it defeats the circuit protection."
       }
     }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.1",
+    "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.1",
+        "title": "Batteries — theory, construction, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — nickel-cadmium batteries — cell voltage"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-016",
+    "stem": "Each nickel-cadmium cell has a nominal voltage of about 1.2 volts. A NiCad battery for a 24-volt aircraft system therefore contains approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 cells in series"
+      },
+      {
+        "id": "B",
+        "text": "20 cells in series"
+      },
+      {
+        "id": "C",
+        "text": "24 cells in series"
+      },
+      {
+        "id": "D",
+        "text": "10 cells in series"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "20 cells at about 1.2 volts each, connected in series, give the nominal 24 volts of the battery.",
+      "whyOthersAreWrong": {
+        "A": "12 cells suit a lead-acid 24-volt battery (12 x 2 V), not a NiCad.",
+        "D": "10 cells at 1.2 V give only about 12 volts.",
+        "C": "24 cells at 1.2 V would give about 28.8 volts, too high for a nominal 24-volt battery."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.1",
+    "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.1",
+        "title": "Batteries — theory, construction, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — nickel-cadmium batteries — thermal runaway"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-017",
+    "stem": "A nickel-cadmium battery in thermal runaway is a condition in which the battery",
+    "options": [
+      {
+        "id": "A",
+        "text": "slowly self-discharges in storage over several weeks until it reads zero volts"
+      },
+      {
+        "id": "B",
+        "text": "freezes its electrolyte at low temperature and cracks the plastic battery case"
+      },
+      {
+        "id": "C",
+        "text": "overheats as its resistance falls and it draws ever more charging current"
+      },
+      {
+        "id": "D",
+        "text": "reverses its terminal polarity after being left in a deeply discharged state"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "In thermal runaway, heat lowers the cells' internal resistance, the battery accepts still more charge current, and the temperature climbs in a self-feeding cycle that can melt or vent the battery.",
+      "whyOthersAreWrong": {
+        "A": "Self-discharge in storage is a normal, slow effect, not thermal runaway.",
+        "D": "Deep discharge can damage cells, but polarity reversal of the whole battery is not thermal runaway.",
+        "B": "NiCad electrolyte does not freeze and crack the case in the way described."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.1",
+    "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.1",
+        "title": "Batteries — theory, construction, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — lead-acid batteries — electrolyte level"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-018",
+    "stem": "When servicing a lead-acid aircraft battery, distilled water added to bring the electrolyte to the correct level is normally added",
+    "options": [
+      {
+        "id": "A",
+        "text": "before charging, so the level can be topped to the brim first"
+      },
+      {
+        "id": "B",
+        "text": "after charging, because the electrolyte level rises during charge"
+      },
+      {
+        "id": "C",
+        "text": "only with the battery removed and turned on its side"
+      },
+      {
+        "id": "D",
+        "text": "never — lead-acid aircraft batteries are sealed for life"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Electrolyte level rises as the battery charges, so water is added after charging to avoid overfilling and spilling acid during the charge.",
+      "whyOthersAreWrong": {
+        "A": "Filling to the brim before charging invites overflow as the level rises.",
+        "D": "Vented lead-acid aircraft batteries do require level checks and water additions.",
+        "C": "Batteries are serviced upright; tipping one spills electrolyte."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.1",
+    "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.1",
+        "title": "Batteries — theory, construction, inspection and operating principles"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — battery capacity rating"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-019",
+    "stem": "A battery's capacity rating, expressed in ampere-hours, tells you",
+    "options": [
+      {
+        "id": "A",
+        "text": "the maximum voltage the battery can produce while supplying a heavy load"
+      },
+      {
+        "id": "B",
+        "text": "the total weight of the electrolyte and plates inside the battery case"
+      },
+      {
+        "id": "C",
+        "text": "how much current it can deliver, and for how long, before being discharged"
+      },
+      {
+        "id": "D",
+        "text": "the exact charging voltage that the generator must apply to the battery"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Capacity in ampere-hours is current multiplied by time: it expresses the electrical charge the battery can deliver over a discharge period.",
+      "whyOthersAreWrong": {
+        "A": "Voltage is set by the cell chemistry and number of cells, not by the ampere-hour rating.",
+        "D": "Charging voltage is a separate figure set by the charging system, not the capacity rating.",
+        "B": "Electrolyte weight is not what the rating measures."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.2",
+    "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.2",
+        "title": "AC and DC electrical systems — theory, construction, inspection and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — DC generators — commutator and brushes"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-020",
+    "stem": "Inside a DC generator, the current induced in the rotating armature windings is alternating. The output at the terminals is direct current because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the field magnets reverse the induced current every half turn of the armature"
+      },
+      {
+        "id": "B",
+        "text": "the voltage regulator converts AC to DC electronically"
+      },
+      {
+        "id": "C",
+        "text": "a transformer fitted inside the generator frame converts the current to DC"
+      },
+      {
+        "id": "D",
+        "text": "the commutator and brushes mechanically rectify the armature current"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The segmented commutator, contacted by the brushes, switches the armature coil connections each half turn so the external current always flows in the same direction.",
+      "whyOthersAreWrong": {
+        "A": "The field provides the magnetic flux; it does not switch the output current.",
+        "C": "A generator contains no transformer, and transformers work only on AC in any case.",
+        "B": "The regulator controls voltage; the rectification in a DC generator is done by the commutator."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.2",
+    "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.2",
+        "title": "AC and DC electrical systems — theory, construction, inspection and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — alternators — rectification and field control"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-021",
+    "stem": "In a typical aircraft alternator installation, direct current output for the bus is obtained by",
+    "options": [
+      {
+        "id": "A",
+        "text": "passing the stator's AC output through diodes that rectify it to DC"
+      },
+      {
+        "id": "B",
+        "text": "taking DC directly from the rotating field winding"
+      },
+      {
+        "id": "C",
+        "text": "using a commutator and brushes on the main shaft"
+      },
+      {
+        "id": "D",
+        "text": "stepping the AC down with a transformer and storing it in the battery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The alternator's stator produces AC, and a diode rectifier converts it to DC; the regulator controls the rotor field current to hold the output voltage steady.",
+      "whyOthersAreWrong": {
+        "C": "Alternators have slip rings for the field, not a commutator for the output.",
+        "D": "A transformer cannot produce DC, and the battery is a load and reserve, not a converter.",
+        "B": "The field winding receives DC excitation; it is not the source of the main output."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.2",
+    "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.2",
+        "title": "AC and DC electrical systems — theory, construction, inspection and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — AC generation — constant speed drive"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-022",
+    "stem": "Engine-driven AC generators on larger aircraft are commonly turned through a constant speed drive (CSD) so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "generator speed, and therefore AC frequency, stays constant as engine speed changes"
+      },
+      {
+        "id": "B",
+        "text": "the generator output voltage can be varied freely by the crew in flight"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft battery can be charged directly without using a rectifier"
+      },
+      {
+        "id": "D",
+        "text": "the generator can also be used to crank the engine during the start cycle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Aircraft AC is supplied at a fixed frequency (commonly 400 Hz); the CSD holds generator speed constant so the frequency stays constant despite engine speed changes.",
+      "whyOthersAreWrong": {
+        "C": "Battery charging still needs rectified DC; the CSD does not provide it.",
+        "D": "Starting is done by a starter or starter-generator, not by a CSD-driven AC generator.",
+        "B": "Output voltage is set by the regulator and system design, not varied by the crew through the CSD."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.2",
+    "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.2",
+        "title": "AC and DC electrical systems — theory, construction, inspection and application"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — bus systems — essential bus"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C10"
+    ],
+    "id": "AF-270-023",
+    "stem": "The essential (emergency) bus in an aircraft electrical system is the bus that",
+    "options": [
+      {
+        "id": "A",
+        "text": "carries only the galley, cabin lighting and entertainment loads for passenger comfort"
+      },
+      {
+        "id": "B",
+        "text": "remains powered from the battery if generation is lost, feeding loads needed for safe flight"
+      },
+      {
+        "id": "C",
+        "text": "is used only while the aircraft is on the ground and connected to external power"
+      },
+      {
+        "id": "D",
+        "text": "disconnects the battery from the whole system automatically during engine starting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The essential bus is arranged so that, with generation lost, the battery alone feeds the minimum instruments, radios and lights needed to continue and land safely.",
+      "whyOthersAreWrong": {
+        "A": "Galley and entertainment loads are non-essential and are shed first, not carried on the essential bus.",
+        "C": "The essential bus works in flight as well; it is not a ground-only bus.",
+        "D": "During starting the battery is very much connected; the essential bus is not a battery disconnect device."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Wiring — construction and inspection",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Wiring — construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — bonding"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10",
+      "V07"
+    ],
+    "id": "AF-270-024",
+    "stem": "Bonding jumpers fitted across hinges, control surface joints and equipment mounts serve mainly to",
+    "options": [
+      {
+        "id": "A",
+        "text": "hold the hinged parts together mechanically if their main fasteners should fail"
+      },
+      {
+        "id": "B",
+        "text": "insulate the control surfaces electrically so lightning cannot strike them"
+      },
+      {
+        "id": "C",
+        "text": "provide a low-resistance path so parts stay at the same potential and currents pass safely"
+      },
+      {
+        "id": "D",
+        "text": "increase the stiffness of the control surface so that it cannot flutter in flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Bonding keeps metal parts at equal electrical potential, giving static, fault and lightning currents a controlled low-resistance path and preventing sparking between parts.",
+      "whyOthersAreWrong": {
+        "A": "Bonding straps are not structural backups for failed fasteners.",
+        "D": "Flutter prevention is a matter of structure, balance and rigging, not bonding.",
+        "B": "Bonding does the opposite of insulating: it deliberately connects the parts electrically."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Wiring — construction and inspection",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Wiring — construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — static dischargers"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "V07"
+    ],
+    "id": "AF-270-025",
+    "stem": "Static discharger wicks fitted to trailing edges of wings and control surfaces work by",
+    "options": [
+      {
+        "id": "A",
+        "text": "collecting rain water on the surface and draining it off at the trailing edge"
+      },
+      {
+        "id": "B",
+        "text": "grounding the aircraft automatically to the ramp as soon as it touches down"
+      },
+      {
+        "id": "C",
+        "text": "measuring the static air pressure and sending it to the flight instruments"
+      },
+      {
+        "id": "D",
+        "text": "discharging static charge quietly into the air, which reduces radio interference"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Precipitation static builds up on the airframe; the wicks bleed it off gradually at low energy, preventing the noisy, spark-like discharges that interfere with radio reception.",
+      "whyOthersAreWrong": {
+        "A": "Wicks are electrical devices; they are not water drains.",
+        "C": "Static pressure is sensed by static ports, not by discharger wicks.",
+        "B": "A parked aircraft is grounded with a grounding cable; wicks do not ground it."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Wiring — construction and inspection",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Wiring — construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — wire identification"
+      }
+    ],
+    "difficulty": 1,
+    "sheetIds": [
+      "C10",
+      "V07"
+    ],
+    "id": "AF-270-026",
+    "stem": "Aircraft wires are marked with identification codes printed along the wire mainly so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the wire's age and its date of manufacture can be read during any inspection"
+      },
+      {
+        "id": "B",
+        "text": "the crew can identify the faulty circuit quickly during an in-flight emergency"
+      },
+      {
+        "id": "C",
+        "text": "stores can issue the wire by length using the part number printed on the reel"
+      },
+      {
+        "id": "D",
+        "text": "a technician can trace the wire's circuit and function during installation and repair"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The printed code identifies the circuit, wire number and gauge, letting the technician follow the wiring diagram and find the right wire anywhere in the aircraft.",
+      "whyOthersAreWrong": {
+        "A": "The code identifies the circuit, not the wire's age or manufacture date.",
+        "C": "Part numbering for stores is a separate marking and not the purpose of the in-service code.",
+        "B": "Crew and passengers have no need to identify individual wires."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.3",
+    "tcTopicTitle": "Wiring — construction and inspection",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.3",
+        "title": "Wiring — construction and inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — wiring practice — drip loops"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10",
+      "V07"
+    ],
+    "id": "AF-270-027",
+    "stem": "A drip loop is formed in wiring just before it enters a connector or junction box so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "a store of extra wire is kept ready at the connector for future modifications"
+      },
+      {
+        "id": "B",
+        "text": "the bundle can be pulled tight and rigid against the surrounding aircraft structure"
+      },
+      {
+        "id": "C",
+        "text": "the wire can expand and contract safely whenever the circuit becomes overheated"
+      },
+      {
+        "id": "D",
+        "text": "moisture running along the wire drips off at the low point, clear of the connector"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Water travelling along a wire stops at the bottom of the loop and drips away, instead of following the wire into the connector and causing corrosion or shorts.",
+      "whyOthersAreWrong": {
+        "A": "Slack for repair is provided at terminals, but the drip loop's purpose is moisture control.",
+        "C": "Overheat expansion is not a wiring design consideration of this kind.",
+        "B": "Bundles are supported with controlled slack, not pulled tight against structure."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.4",
+    "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.4",
+        "title": "Aircraft electrical systems — troubleshooting"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — troubleshooting — short to ground"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "V07"
+    ],
+    "id": "AF-270-028",
+    "stem": "A circuit blows its fuse (or trips its breaker) the instant it is switched on, every time. The most probable type of fault is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a short circuit to ground in the feed wire, drawing excessive current"
+      },
+      {
+        "id": "B",
+        "text": "an open circuit somewhere inside the winding of the component itself"
+      },
+      {
+        "id": "C",
+        "text": "a high-resistance, corroded connection in the component's ground lead"
+      },
+      {
+        "id": "D",
+        "text": "a weak aircraft battery that cannot supply the load current demanded"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Instant protection operation on switch-on means current is far above normal — the classic sign of the feed shorting to ground before or at the load.",
+      "whyOthersAreWrong": {
+        "C": "A high-resistance ground limits current; it causes weak operation, not instant tripping.",
+        "D": "A weak battery lowers system voltage; it does not make a healthy circuit trip its protection instantly.",
+        "B": "An open winding draws no current at all, so the protection would not operate."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.4",
+    "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.4",
+        "title": "Aircraft electrical systems — troubleshooting"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — troubleshooting — intermittent faults"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "C10",
+      "V07"
+    ],
+    "id": "AF-270-029",
+    "stem": "An electrical fault appears only in flight, in turbulence, and cannot be reproduced on the ground. The most likely cause is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a wire that has been completely severed at some point inside the bundle"
+      },
+      {
+        "id": "B",
+        "text": "a discharged aircraft battery with a low electrolyte level in its cells"
+      },
+      {
+        "id": "C",
+        "text": "a loose connector pin or a chafed wire making and breaking contact with vibration"
+      },
+      {
+        "id": "D",
+        "text": "an incorrectly rated circuit breaker fitted at the last check"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Vibration-sensitive faults that come and go point to a connection or damaged wire that makes and breaks contact as the airframe moves — found by inspection and by flexing the harness during checks.",
+      "whyOthersAreWrong": {
+        "A": "A completely severed wire fails permanently, on the ground as well.",
+        "D": "A wrong breaker rating causes tripping or lack of protection, not vibration-dependent intermittency.",
+        "B": "Battery condition does not produce a single vibration-dependent circuit fault."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.4",
+    "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.4",
+        "title": "Aircraft electrical systems — troubleshooting"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — troubleshooting — ohmmeter safety"
+      }
+    ],
+    "difficulty": 2,
+    "sheetIds": [
+      "C10",
+      "V07"
+    ],
+    "id": "AF-270-030",
+    "stem": "Before using an ohmmeter to check the continuity or resistance of an aircraft circuit, the circuit must be de-energised (power off and, where required, disconnected) because",
+    "options": [
+      {
+        "id": "A",
+        "text": "an ohmmeter will only give accurate readings at temperatures above freezing point"
+      },
+      {
+        "id": "B",
+        "text": "applying the meter to a live circuit can damage the meter and give false readings"
+      },
+      {
+        "id": "C",
+        "text": "the meter's internal battery would otherwise try to charge the aircraft battery"
+      },
+      {
+        "id": "D",
+        "text": "resistance readings in a circuit change considerably with the aircraft's altitude"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "An ohmmeter supplies its own small test current; external voltage in a live circuit can destroy the meter and makes any resistance reading meaningless.",
+      "whyOthersAreWrong": {
+        "A": "Temperature limits are not the reason for the power-off rule.",
+        "C": "The meter's small battery cannot charge the aircraft battery.",
+        "D": "Altitude does not affect circuit resistance readings in this way."
+      }
+    }
+  },
+  {
+    "ratingCode": "M",
+    "examCode": "AF",
+    "tcSectionCode": "27.0",
+    "tcSectionTitle": "Aircraft Electrical Systems",
+    "tcTopicCode": "27.4",
+    "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+    "topicPath": [
+      {
+        "code": "27.0",
+        "title": "Aircraft Electrical Systems"
+      },
+      {
+        "code": "27.4",
+        "title": "Aircraft electrical systems — troubleshooting"
+      }
+    ],
+    "questionType": "single_choice",
+    "tags": [],
+    "status": "draft",
+    "version": 1,
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "27.0",
+        "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 9, Aircraft Electrical Systems — troubleshooting — voltage drop testing"
+      }
+    ],
+    "difficulty": 3,
+    "sheetIds": [
+      "V07"
+    ],
+    "id": "AF-270-031",
+    "stem": "A starter motor cranks slowly although the battery tests good and full voltage is present with no load. A voltage-drop test across the starter cable connections, made while cranking, shows a large drop at one connection. This indicates",
+    "options": [
+      {
+        "id": "A",
+        "text": "a high-resistance connection there — corrosion or looseness — that only shows under load"
+      },
+      {
+        "id": "B",
+        "text": "that the starter cable run is far too short for this particular installation"
+      },
+      {
+        "id": "C",
+        "text": "that the aircraft battery must have developed an internal short circuit fault"
+      },
+      {
+        "id": "D",
+        "text": "that the starter relay and its contacts are operating completely correctly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Resistance that is invisible at rest reveals itself as a voltage drop when current flows; a large drop at one connection locates the corroded or loose joint wasting the starter's power.",
+      "whyOthersAreWrong": {
+        "B": "Cable length is fixed by the installation and does not create a drop concentrated at one connection.",
+        "C": "The battery already tested good, and an internal short would not localise a drop at a cable joint.",
+        "D": "A large drop at the connection is a fault finding, not evidence that the relay is healthy."
+      }
+    }
   }
 ]
