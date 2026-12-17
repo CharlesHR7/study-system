@@ -107,7 +107,13 @@ export const FAMILIES: Family[] = [
       // SP-S 150→169 (células SPS vazias + espelhos) — m 845→866,
       // s 297→316. Relatório em
       // auditoria/relatorio-engrossamento-profundidade-sp-2026-12-16.md.
-      { id: 'm', questions: 866, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +128 no M a 16/dez/2026 (Onda 1 do programa Superar o M2
+      // Canada, ordem do dono): turbinas Powerplant-M §§36–39
+      // 62→150 (+30/+19/+22/+17) e helicópteros Airframe-M §14
+      // 36→76 (+40, incl. 14.3 rigging construído do zero) —
+      // m 866→994. Relatório em
+      // auditoria/relatorio-onda1-turbinas-helicopteros-2026-12-16.md.
+      { id: 'm', questions: 994, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 's', questions: 316, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
