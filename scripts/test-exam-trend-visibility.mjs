@@ -5,10 +5,13 @@
    guardada aqui, nos três estados:
    (a) ZERO provas qualificantes → o ExamTrendCard renderiza o
        estado zerado (título + pgTrendEmpty), nunca some;
-   (b) UMA prova numa matéria → a matéria entra no gráfico e
-       desenha o ponto solto; a legenda mostra nome + nota mais
-       recente, para o ponto ser legível sem cursor;
-   (c) DUAS+ provas → a linha (polyline) como sempre.
+   (b) UMA prova numa matéria → a matéria entra no gráfico e a
+       linha sobe da origem (0%) até à nota (dono, 16/dez/2026 —
+       "uma linha traçando do zero até onde a pessoa já está",
+       sobre o print da própria conta; substitui o ponto solto);
+       a legenda mostra nome + nota mais recente;
+   (c) DUAS+ provas → a linha continua de prova em prova, sempre
+       a nascer da mesma origem no zero.
    E o cartão está presente também no ramo "sem progresso no
    servidor" (conta nova) quando a API respondeu.
    Run from the repo root:  node scripts/test-exam-trend-visibility.mjs
@@ -71,14 +74,26 @@ check(
   /available === true && \(\s*<ExamTrendCard/.test(card),
 );
 
-/* --- (b) um ponto: sem polyline, com círculo e legenda legível --- */
+/* --- (b) um ponto: linha desde a origem, círculo só na prova --- */
 check(
-  'a polyline só desenha com >= 2 pontos (o ponto solto não finge linha)',
-  card.includes('coords.length >= 2'),
+  'cada linha nasce na origem 0% (ponto de origem antes das provas)',
+  card.includes('const lineCoords = [{ cx: PAD_L, cy: y(0) }, ...coords];'),
 );
 check(
-  'os círculos desenham para qualquer nº de pontos (incl. 1)',
+  'a polyline desenha com origem + provas (lineCoords.length >= 2: há linha já com 1 prova)',
+  card.includes('lineCoords.length >= 2'),
+);
+check(
+  'a régua antiga (coords.length >= 2, ponto solto sem linha) desapareceu',
+  !card.includes('coords.length >= 2'),
+);
+check(
+  'os círculos desenham só nas provas reais (a origem não leva círculo)',
   card.includes('<circle') && card.includes('coords.map((c, i) =>'),
+);
+check(
+  'sem amplitude temporal, as provas deslocam um lugar (o lugar 0 é da origem)',
+  card.includes('cx: x(Date.parse(p.date), i + 1, s.points.length + 1),'),
 );
 check(
   'legenda mostra nome + nota mais recente da matéria',
@@ -107,6 +122,23 @@ check(
 check(
   'simulação: sem nota de corte conhecida a licença não entra (FAM, examSeries null)',
   qualifies([null], null) === false,
+);
+
+/* --- simulação da geometria da origem (espelho das fórmulas do
+   componente: PAD_L=8, PAD_T=16, plotW=504, plotH=154) --- */
+const ySim = (pct) => 16 + 154 * (1 - Math.min(100, Math.max(0, pct)) / 100);
+const xUniformSim = (idx, n) => 8 + (n <= 1 ? 504 / 2 : (504 * idx) / (n - 1));
+check(
+  'simulação origem: 0% fica no fundo do gráfico e a nota sobe (87% acima da origem)',
+  ySim(0) === 170 && ySim(87) < ySim(0),
+);
+check(
+  'simulação (b): 1 prova sem amplitude temporal — origem à esquerda (x=8), prova à direita',
+  xUniformSim(0 + 1, 1 + 1) === 512,
+);
+check(
+  'simulação (c): 2 provas sem amplitude temporal — lugares 1 e 2 de 3, origem no lugar 0',
+  xUniformSim(1, 3) === 260 && xUniformSim(2, 3) === 512,
 );
 
 console.log(failures === 0 ? '\nALL EXAM-TREND VISIBILITY CHECKS PASSED' : `\n${failures} FAILURE(S)`);

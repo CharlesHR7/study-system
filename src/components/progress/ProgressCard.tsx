@@ -50,11 +50,17 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // Visibilidade (dono, 16/dez/2026 — "deixa visível mesmo com
 // apenas uma e mostra onde o cara tá"; "antes também como
 // zerado"): o cartão NUNCA se esconde. Uma matéria entra com ≥1
-// prova qualificante — com 1 prova desenha o ponto solto contra a
-// linha de corte (a legenda mostra a nota mais recente); com ≥2
-// desenha a linha. Sem nenhuma prova qualificante, o cartão
-// aparece zerado (pgTrendEmpty): o aluno vê que a funcionalidade
-// existe e que a linha dele começa na primeira prova. Sem dados
+// prova qualificante (a legenda mostra a nota mais recente).
+// Origem no zero (dono, 16/dez/2026, sobre o print da própria
+// conta): cada linha NASCE no 0% — um ponto de origem no início
+// do eixo, antes da primeira prova — e sobe até à nota atual;
+// com 1 prova só, o aluno vê a subida 0 → nota em vez de um
+// ponto solto a flutuar sobre a linha de corte. A origem é
+// construção do desenho (não é uma prova): não leva círculo nem
+// data, e a faixa de datas do rodapé continua a ser a das provas
+// reais. Sem nenhuma prova qualificante, o cartão aparece
+// zerado (pgTrendEmpty): o aluno vê que a funcionalidade existe
+// e que a linha dele começa na primeira prova. Sem dados
 // fabricados em estado nenhum.
 // ---------------------------------------------------------------------------
 
@@ -126,9 +132,15 @@ export function ExamTrendCard({
   const span = tMax - tMin;
   const y = (pct: number) =>
     PAD_T + plotH * (1 - Math.min(100, Math.max(0, pct)) / 100);
+  // A origem (0%) mora na borda esquerda do gráfico; com tempo
+  // real (span > 0) as provas mapeiam no resto da largura, para a
+  // subida desde o zero se ver sempre. Sem amplitude temporal,
+  // cai para espaçamento uniforme — e os chamadores passam
+  // idx/n já deslocados de um lugar, o lugar 0 é o da origem.
+  const ORIGIN_LEAD = plotW * 0.12;
   const x = (time: number, idx: number, n: number) =>
     span > 0
-      ? PAD_L + plotW * ((time - tMin) / span)
+      ? PAD_L + ORIGIN_LEAD + (plotW - ORIGIN_LEAD) * ((time - tMin) / span)
       : PAD_L + (n <= 1 ? plotW / 2 : (plotW * idx) / (n - 1));
   const passY = y(active.passMark);
 
@@ -188,17 +200,22 @@ export function ExamTrendCard({
         </text>
         {active.subjects.map((s) => {
           const coords = s.points.map((p, i) => ({
-            cx: x(Date.parse(p.date), i, s.points.length),
+            cx: x(Date.parse(p.date), i + 1, s.points.length + 1),
             cy: y(p.pct),
             date: p.date,
             pct: p.pct,
           }));
-          const line = coords
+          // Origem no zero (dono, 16/dez/2026): a linha de cada
+          // matéria começa em 0%, na borda esquerda do eixo,
+          // antes da primeira prova — com ≥1 prova há sempre
+          // linha (origem + provas), mesmo com uma prova só.
+          const lineCoords = [{ cx: PAD_L, cy: y(0) }, ...coords];
+          const line = lineCoords
             .map((c) => `${c.cx.toFixed(1)},${c.cy.toFixed(1)}`)
             .join(' ');
           return (
             <g key={s.name}>
-              {coords.length >= 2 && (
+              {lineCoords.length >= 2 && (
                 <polyline
                   points={line}
                   fill="none"
@@ -238,8 +255,8 @@ export function ExamTrendCard({
                 aria-hidden
               />
               {s.name}
-              {/* A nota mais recente na legenda: é o que torna o
-                  ponto solto (1 prova) legível sem passar o cursor. */}
+              {/* A nota mais recente na legenda: é o que torna a
+                  subida (1 prova) legível sem passar o cursor. */}
               <span className="font-medium text-[#0d213f]">
                 {s.points[s.points.length - 1].pct}%
               </span>
