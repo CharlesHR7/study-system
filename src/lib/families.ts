@@ -130,9 +130,23 @@ export const FAMILIES: Family[] = [
       // anterior, 1169, estava +3 sobre os ficheiros servidos,
       // 1166 — corrigido aqui). Relatório em
       // auditoria/relatorio-onda3-superar-m2canada-2026-12-16.md.
+      // Correcção 17/dez/2026 (achado 08-QUI-01 da equipa; palavra
+      // do dono 10:27 CST): recontagem por walk de TODOS os
+      // ficheiros servidos (data/, drafts/ e metadata excluídos),
+      // IDs deduplicados globalmente — a única duplicação entre
+      // bancos é a dos módulos EASA partilhados entre trilhos
+      // (2.592 IDs). O S tem 313 questões SERVIDAS (SP 169 +
+      // Structures 144), não 316: o registo carregava +3 herdados
+      // da cadeia de lotes, a mesma espécie de erro corrigida no
+      // M a 16/dez. Todos os outros bancos conferem ao item com
+      // este registo. Total ÚNICO verdadeiro da plataforma:
+      // exames 9.494 (AME 3.542 + FAA 1.545 + ANAC 1.815 + EASA
+      // 2.592 contadas uma vez) + FAM 1.701 + Training 882 =
+      // 12.077 — é esse o número que a landing computa daqui e
+      // rotula "unique questions in total".
       { id: 'm', questions: 1655, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 316, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 313, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 538, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       {

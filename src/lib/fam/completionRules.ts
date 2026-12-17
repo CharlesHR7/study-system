@@ -135,6 +135,79 @@ export function mergeModuleSnapshots(
   };
 }
 
+/**
+ * Mapa REAL das lições de um módulo, derivado dos títulos das
+ * secções da página de aulas (os `## ` de lessons.md): os IDs são os
+ * slugs que o FamLessonTracker grava e os topicCodes são os que os
+ * testes rápidos de lição usam. É a fonte da verdade do servidor
+ * para validar instantâneos — construído em completionServer.ts a
+ * partir de lib/fam/lessons.ts.
+ */
+export type ModuleLessonMap = {
+  moduleId: string;
+  lessonsTotal: number;
+  lessonIds: ReadonlySet<string>;
+  topicCodes: ReadonlySet<string>;
+};
+
+/** Slug de secção — espelho exacto do slugify de lib/fam/lessons.ts. */
+export function lessonSectionId(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80);
+}
+
+/** "Lesson 0.1 — …" → "0.1" (a mesma extracção da página de aulas). */
+export function lessonTopicCode(title: string): string | null {
+  const m = title.match(/^Lesson\s+(\d+)\.(\d+)/);
+  return m ? `${Number(m[1])}.${Number(m[2])}` : null;
+}
+
+export function buildModuleLessonMap(
+  moduleId: string,
+  titles: string[],
+): ModuleLessonMap {
+  const lessonIds = new Set<string>();
+  const topicCodes = new Set<string>();
+  for (const title of titles) {
+    lessonIds.add(lessonSectionId(title));
+    const tc = lessonTopicCode(title);
+    if (tc) topicCodes.add(tc);
+  }
+  return { moduleId, lessonsTotal: lessonIds.size, lessonIds, topicCodes };
+}
+
+/**
+ * Valida um instantâneo contra o curso REAL (correcção do achado
+ * 05-QUI-01 da equipa, autorizada pelo proprietário a 17/dez/2026):
+ * o total de aulas passa a ser o do curso servido — nunca o
+ * declarado pelo cliente — e só contam aulas/testes que existem
+ * nesse módulo. Um instantâneo forjado (IDs inventados, total 1)
+ * valida para vazio e nunca fecha um módulo. O moduleTestBest
+ * continua a ser o reporte do motor local (as provas de módulo não
+ * correm no servidor — nota de confiança em completionServer.ts);
+ * o que o cerca agora é: entitlement no POST + aulas validadas +
+ * Prova Final recomputada no servidor nos cursos com certificado.
+ */
+export function validateModuleSnapshot(
+  snap: ModuleProgressSnapshot,
+  map: ModuleLessonMap,
+): ModuleProgressSnapshot {
+  const lessonTests: Record<string, LessonTestSnapshot> = {};
+  for (const [k, v] of Object.entries(snap.lessonTests)) {
+    if (map.topicCodes.has(k)) lessonTests[k] = v;
+  }
+  return {
+    moduleId: snap.moduleId,
+    lessonsTotal: map.lessonsTotal,
+    lessonsDone: [...new Set(snap.lessonsDone.filter((id) => map.lessonIds.has(id)))],
+    lessonTests,
+    moduleTestBest: snap.moduleTestBest,
+  };
+}
+
 /** Módulo concluído na régua da casa (aulas todas + prova ≥70%). */
 export function isModuleComplete(snap: ModuleProgressSnapshot | undefined): boolean {
   if (!snap) return false;
