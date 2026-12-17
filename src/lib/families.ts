@@ -113,7 +113,12 @@ export const FAMILIES: Family[] = [
       // 36→76 (+40, incl. 14.3 rigging construído do zero) —
       // m 866→994. Relatório em
       // auditoria/relatorio-onda1-turbinas-helicopteros-2026-12-16.md.
-      { id: 'm', questions: 994, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // +175 no M a 16/dez/2026 (Onda 2 do programa Superar o M2
+      // Canada): hélices §42 45→110 (+65), pressurização/AC/
+      // aquecimento/oxigénio §24 15→80 (+65) e física/matemática
+      // SP §1 20→65 (+45) — m 994→1169. Relatório em
+      // auditoria/relatorio-onda2-superar-m2canada-2026-12-16.md.
+      { id: 'm', questions: 1169, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 's', questions: 316, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
