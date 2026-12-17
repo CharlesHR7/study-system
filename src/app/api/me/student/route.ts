@@ -163,12 +163,23 @@ export async function GET() {
         ...meta,
       };
     } else {
+      // Ramo final FECHADO (17/dez/2026, achado 05-QUI-04 do Agente 05;
+      // correcção autorizada pelo proprietário às 12:31 CST): IDs fora
+      // da lista conhecida e dos prefixos fam-/faa-/anac-/easa-
+      // devolviam o plan cru e as colunas cruas de acesso, SEM
+      // verificar expiresAt — o mesmo padrão do achado P2 do EASA
+      // (12/dez). Agora aplica a MESMA régua dos outros ramos:
+      // vigência por effectiveEntitlement (fail-closed — vencido cai
+      // pra basic; sem relógio nunca expira) e limites SEMPRE do
+      // mapeamento central experienceForPlan sobre o plano efetivo.
+      const eff = effectiveEntitlement(r);
+      const exp = experienceForPlan(eff.plan);
       licenseEntitlements[key] = {
-        plan: r.plan,
-        flashcards: r.flashcards,
-        practice: r.practice,
-        test: r.test,
-        logbook: !!r.logbook,
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: eff.logbook,
         ...meta,
       };
     }

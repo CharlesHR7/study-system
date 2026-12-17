@@ -133,7 +133,19 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
       const eff = effectiveEntitlement(r);
       licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
     } else {
-      licenseEntitlements[key] = { plan: r.plan, logbook: !!r.logbook };
+      // Ramo final FECHADO (17/dez/2026, achado 05-QUI-04 do Agente 05;
+      // correcção autorizada pelo proprietário às 12:31 CST): IDs fora
+      // da lista conhecida e dos prefixos fam-/faa-/anac-/easa- caíam
+      // aqui e devolviam o plan cru, SEM verificar expiresAt — foi
+      // exactamente assim que o achado P2 do EASA (12/dez) aconteceu:
+      // um prefixo novo no checkout antes de o resolvedor o conhecer
+      // ficaria premium para sempre, em silêncio. Agora o ramo final
+      // aplica a MESMA régua de vigência (effectiveEntitlement,
+      // fail-closed): ID desconhecido ou vencido resolve pela régua
+      // geral — vencido cai pra basic; linha sem relógio (null) nunca
+      // expira, como nas licenças.
+      const eff = effectiveEntitlement(r);
+      licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
     }
   }
 
