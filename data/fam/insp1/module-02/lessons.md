@@ -177,6 +177,45 @@ Some programme families organise inspection by theme rather than by single item.
 
 ---
 
+## Lesson 2.8 — Key Points: The MSG-3 Grammar
+
+**The module in one line.** Every inspection task speaks one of three dialects — GVI, DET, or SDI — and the words of the task tell you how close to get, what access is expected, and what technique must be in the room before you may sign.
+
+**The points that decide.**
+
+- **GVI — General Visual Inspection.** A visual examination for obvious damage, failure, or irregularity, carried out at *touching distance* under *normally available lighting*. It may still require panels opened, doors removed, or stands and ladders to reach the area: "visual" describes the sense used, not a licence to stay far away.
+- **DET — Detailed Inspection.** An intensive, close visual examination of *one specific item*, judged against written criteria, with the access the task specifies. The classic DET failure is drift: the eyes wander to the whole bay and the task quietly becomes a GVI. If you are sweeping, stop, return to the item, and finish the task that was assigned.
+- **SDI — Special Detailed Inspection.** An intensive examination using special techniques or equipment — in practice, NDT. Before starting, confirm four things: the procedure, the technique, the equipment, and the qualified person, with calibration status checked up front. If any is missing, your job at that moment is to escalate, not to improvise.
+- **Operational vs. functional.** An operational check asks *does it work*; a functional check asks *how well, against which limits* — it is quantitative. Record the as-found result before any adjustment, and record failures and marginal passes with the same care as passes: they are the results the system most needs.
+- **Themed tasks add a third question.** Zonal, structural, CPCP, EWIS, and fuel-tank tasks are still performed at a GVI, DET, or SDI level. Before starting, answer all three: what level is it, what exactly is the subject or zone, and what theme rules apply — structural criteria, corrosion prevention, wiring cleanliness and condition, or fuel-tank configuration control?
+- **An indication is not a defect.** It is a signal that must be evaluated against acceptance criteria. Treating every indication as damage wastes aircraft; treating one as nothing, unevaluated, wastes the technique.
+
+**The NDT toolbox at a glance.**
+
+| Method | What it sees | Hard limit |
+|---|---|---|
+| Penetrant (PT) | Defects open to the surface | Nothing below the surface; surface must be fit |
+| Magnetic particle (MT) | Surface and near-surface flaws | Ferromagnetic materials only |
+| Eddy current (ET) | Cracks, thickness and material-condition change | Conductive materials; setup and standard decide quality |
+| Ultrasonic (UT) | Internal flaws, thickness, bond integrity | Needs the right probe, couplant, and reference standard |
+| Radiography (RT) | The inside of a part, as an image | Radiation safety and access on both sides govern its use |
+| Borescope | Closed spaces, remotely, by eye | It is visual inspection: it sees surfaces, not through them |
+
+Every NDT result stands on the same six legs: method, procedure, standard, coverage, criteria, result — and the setup is proven on a reference standard *before and after* the examination. A report missing any leg is a story about a part, not evidence about it.
+
+**Traps.**
+
+- Performing a "GVI" from the ground when the task's touching distance required a stand.
+- Reaching for penetrant to answer a subsurface question, or magnetic particle on a non-ferromagnetic part.
+- Accepting an NDT "no indications" from a setup never proven on a standard.
+- Letting a DET dissolve into a general look around the bay.
+
+**On the ramp:** Read the task's grammar before you touch the aircraft — level, subject, theme, technique. The card has already told you how the inspection must be done; your craft is refusing to do a different, easier one.
+
+**Key terms:** *GVI* — visual examination at touching distance under normally available lighting. *DET* — intensive close visual examination of a specific item against criteria. *SDI* — intensive examination using special techniques or equipment. *Indication* — a technique's response, to be evaluated against criteria before it means anything.
+
+---
+
 ## Module 2 Glossary (entry layer)
 
 - **General Visual Inspection (GVI)** — Visual examination for obvious damage, failure or irregularity at touching distance under normally available lighting.

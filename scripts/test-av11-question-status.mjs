@@ -175,7 +175,14 @@ walk("data");
 // 153 questões (12 lições novas: NDT I/II, medição, sentidos,
 // corrosão I/II, registos I/II, eventos anormais, reparações,
 // heavy check, capstone de registos) rumo às ≥8 h medidas.
-check(draft === 18974, `draft count is 18,974 (got ${draft})`);
+// Camada de revisão do INSP One (16/dez/2026, branch
+// insp-revisao-referencia-2026-12-16, decisão do dono «seguindo a
+// referência» + a lição de revisão final que a referência não tem):
+// +27 draft → 19,001. O curso cresce de 153 para 180 questões e de
+// 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
+// Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
+// certificado H101-INSP1-v3.
+check(draft === 19001, `draft count is 19,001 (got ${draft})`);
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

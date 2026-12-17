@@ -186,6 +186,33 @@ The inspector's duty inside this step is accuracy, not advocacy: provide the fac
 
 ---
 
+## Lesson 5.8 — Key Points: Raising the Snag
+
+**The module in one line.** A finding only protects the aircraft if the record carries it: what it is, where it is, how much of it there is, against which data — written so a stranger with a torch, months later, can act on it without guessing.
+
+**The points that decide.**
+
+- **The reading test.** Before you submit any entry, read it aloud as if you were the night shift arriving with no other information. Every question your own reading raises is a question the entry failed to answer. What, where, and how much — quantified wherever the condition allows: size, length, depth, quantity, play, leakage behaviour, as measured, never as adjectives.
+- **Photographs are measurements.** Record the as-found condition before anything is cleaned or moved. Put a scale reference in the frame, shoot square-on, and take one more photograph than you think you need, from one step further back — months later, the wider frame is usually the one that proves where the defect actually was.
+- **Effectivity before quotation.** Check that the data belongs to *this* aircraft and configuration before you quote a limit to anyone — the thirty seconds confirming effectivity is the cheapest accuracy you will ever buy. Watch supersession: yesterday's revision and yesterday's part number are both capable of being wrong today.
+- **Disposition is a vocabulary, not a mood.** Return to service, repair, replace, inspect further, defer under an approved process, or ground — always per the approved data. And record negative findings where they matter: a statement of what was inspected and found without defect bounds the scope of your report and protects the next inspector from re-opening settled ground.
+- **A deferral is a living record.** Entry in the technical record, placard where required, the operating crew informed, and the item tracked so its repair interval is managed rather than discovered after expiry. During later inspections, treat every open deferral as live information — and report any change in the defect as a new fact against the original entry.
+- **Records are inspected like hardware.** Identity, history, compliance, currency. Life-limited parts retire when the limit is reached — hours, cycles, or calendar, whichever the life is expressed in — and back-to-birth traceability is what proves a part is what it claims to be. Airworthiness directives show their status: embodied, not applicable *for a stated reason*, or scheduled within their limits. And totals must add: the arithmetic of a component's life is inspectable, and it is surprising how often nobody has checked it.
+- **When paper and metal disagree, stop.** Work recorded but not done is phantom work; work done but nowhere recorded is orphan work. Never reconcile the two in silence, and never let anyone else do it in front of you: freeze the situation, compare the independent witnesses — stores issue records, task cards, the system — and escalate the discrepancy in writing. Corrections are transparent amendments: the original entry stays legible, and the correction is dated, signed, and explained.
+
+**Traps.**
+
+- "Slight corrosion, left side" — no zone, no measurement, no reference, no decision possible.
+- Quoting a limit from data whose effectivity covers a different configuration.
+- Closing a deferral in the system while its conditions were never actually met.
+- Quietly editing a record so it matches the metal — the aircraft can survive a wrong record; it cannot survive a culture that edits them.
+
+**On the ramp:** Write for the reader who is not you, on the night you are not there. If the entry would send that reader to the right place, with the right data and the right decision, it is a snag. Otherwise it is a rumour with your name on it.
+
+**Key terms:** *Snag* — the recorded report of a defect or discrepancy. *Effectivity* — the applicability of data or parts to a specific aircraft or configuration. *Negative finding* — a recorded statement of what was inspected and found without defect. *Transparent amendment* — a correction that leaves the original entry legible and is itself dated, signed, and explained.
+
+---
+
 ## Module 5 Glossary (entry layer)
 
 - **Snag** — the written record of a defect, written to be worked from and audited later.

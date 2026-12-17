@@ -1419,5 +1419,201 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Effectivity is checked before the data is used, not after: a correct limit from data covering a different configuration is a wrong limit for this aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Thirty seconds of checking is cheaper than any error it prevents; urgency does not invert the order.",
+    "B": "Supersession is part of the same check, not a reason to skip effectivity.",
+    "C": "Another operator's use of the data says nothing about this aircraft's configuration."
+   }
+  },
+  "id": "INSP1-M05-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "After quoting it, provided the aircraft is waiting and time is short"
+   },
+   {
+    "id": "B",
+    "text": "Only when the document's revision status is also in doubt"
+   },
+   {
+    "id": "C",
+    "text": "Not at all, if the same data is used across the whole fleet"
+   },
+   {
+    "id": "D",
+    "text": "Before the data is quoted or applied to this aircraft at all"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "When must the effectivity of approved data be checked?",
+  "tags": [
+   "effectivity",
+   "references",
+   "key points"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.8",
+  "tcTopicTitle": "Key Points: Raising the Snag",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.8",
+    "title": "Key Points: Raising the Snag"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Work recorded but not performed is phantom work. Nobody reconciles paper to metal in silence: the situation is frozen, the independent witnesses are compared, and the discrepancy is escalated in writing.",
+   "whyOthersAreWrong": {
+    "A": "Quietly correcting the entry is exactly the silent reconciliation the rule forbids.",
+    "C": "Performing the work now and keeping the old entry falsifies when — and whether — it was done.",
+    "D": "A verbal mention leaves the false record standing and the discrepancy untracked."
+   }
+  },
+  "id": "INSP1-M05-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "Correct the entry quietly in the system so that the record matches the aircraft as found"
+   },
+   {
+    "id": "B",
+    "text": "Freeze it, compare the independent witnesses, and escalate the discrepancy in writing"
+   },
+   {
+    "id": "C",
+    "text": "Do the work now and leave the original entry to stand as written"
+   },
+   {
+    "id": "D",
+    "text": "Mention it to the shift supervisor and let the record stay as it is"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "A record states that work was performed, but the physical evidence shows it was not done. What is the correct response?",
+  "tags": [
+   "records",
+   "phantom work",
+   "escalation",
+   "key points"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.8",
+  "tcTopicTitle": "Key Points: Raising the Snag",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.8",
+    "title": "Key Points: Raising the Snag"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A deferral lives in the record: entered in the technical record, placarded where required, brought to the operating crew's attention, and tracked so the repair interval is managed rather than discovered after expiry.",
+   "whyOthersAreWrong": {
+    "B": "A private note is invisible to the crew and to everyone tracking the interval.",
+    "C": "An entry without placard and crew notification leaves the operators unaware of the defect.",
+    "D": "The interval is managed from entry, not reconstructed at the deadline."
+   }
+  },
+  "id": "INSP1-M05-024",
+  "options": [
+   {
+    "id": "A",
+    "text": "Entered in the record, placarded where required, crew informed, and tracked to its interval"
+   },
+   {
+    "id": "B",
+    "text": "Noted in the inspector's personal log book until the rectification has been planned and scheduled"
+   },
+   {
+    "id": "C",
+    "text": "Entered in the technical record, with no need to inform the operating crew"
+   },
+   {
+    "id": "D",
+    "text": "Tracked informally by the shift that raised it until the interval expires"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Maintenance records",
+    "doc": "14 CFR Part 43",
+    "locator": "Sections 43.9 and 43.11, maintenance and inspection record entries",
+    "note": "",
+    "topic": "5.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "What makes a deferral properly visible in the system?",
+  "tags": [
+   "deferral",
+   "records",
+   "key points"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "Aircraft Inspection One - Raising the Snag",
+  "tcTopicCode": "5.8",
+  "tcTopicTitle": "Key Points: Raising the Snag",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "Aircraft Inspection One - Raising the Snag"
+   },
+   {
+    "code": "5.8",
+    "title": "Key Points: Raising the Snag"
+   }
+  ],
+  "version": 1
  }
 ]

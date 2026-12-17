@@ -105,6 +105,95 @@ And you write it all, that night, while it is exact: the leak's source, rate, an
 
 ---
 
+## Lesson 7.6 — Key Points: Receiving the Aircraft
+
+**The module in one line.** Receiving an aircraft is the whole craft in a single visit — debrief, paper state, and walk-around worked as one inspection — and the cases in this module show where that craft is won and lost: on unmeasured dents, unread provisos, unrehearsed nights, and adjectives accepted as evidence.
+
+**The points that decide.**
+
+- **The arrival is one inspection, not three errands.** Crew debrief, records state, and the physical walk-around inform each other: the debrief aims the walk, the walk tests the paper, the paper frames both. Narrate your own sequence as you go, and let "I do not know yet" be a working sentence — if you reach the release without saying it once, check whether you looked hard enough.
+- **The dent that gets waved through.** In the cases, the dent could not be decided by the eye for three separate reasons: its *location*, its *cracked paint*, and its *unmeasured depth*. Location, characterisation, measurement — a finding needs all three before allowable-damage criteria can even be consulted. An intermittent defect that is absent on the ground has not cleared itself, and a repeat defect is a cause announcing that it was never found.
+- **Combined defects are disarmed by reading.** In the combined-defect case, the decision changed not when the second fault appeared, but when someone read the provisos all the way to the end. A deferral presumes an assumed aircraft state; a second defect can quietly destroy that assumption while each defect, alone, looks deferrable.
+- **Pressure is survived by rehearsal, not by character.** The night the pressure came was decided by what had been prepared before it: the early-communication sentence, the one-sentence disposition, and the MCC contact already known. Know also the vocabulary of that night: an active leak — fluid escaping at an observable rate — is not a stain and not an allowable weep, and a grounding disposition starts a recovery plan; it does not end the organisation's evening, it organises it.
+- **Accept nothing on adjectives.** The Paper Aeroplane is the course's closing argument: an aircraft, a component, or a story is accepted on serial numbers, measurements, images, and certified history — everything else is weather. A component whose two years with a previous operator exist only as an unsigned spreadsheet has a gap in its life, not a detail to be smoothed over. And a recorded exceedance with no conditional inspection behind it is answered one way: the inspection is done now, and the gap is escalated in writing. Fourteen months of apparently normal flying since the event proves nothing the inspection was designed to determine.
+
+**Traps.**
+
+- Treating the last item in a debrief as the least important — crews normalise small anomalies across a long day, and the throwaway line is often the finding.
+- Deciding each of two defects separately and never testing them together against the provisos.
+- Waiting for a convenient audience before making a grounding call.
+- Writing, or accepting, "minor", "serviceable", and "OK" where a measurement was owed.
+
+**On the ramp:** Debrief, paper, walk-around; characterise, measure, decide; and when the story and the metal disagree, believe the metal — then do the paperwork that makes them agree honestly.
+
+**Key terms:** *Receiving inspection* — the arrival inspection combining debrief, records state, and walk-around. *Assumed aircraft state* — the configuration and serviceability a deferral framework presumes. *Acceptance survey* — the combined records and physical inspection when an aircraft changes operator, owner, or lease. *Certified summary* — a signed, authoritative statement of a component's times and history.
+
+---
+
+## Lesson 7.7 — Final Review: The Whole Course in One Reading
+
+**What this lesson is.** Everything the course taught, condensed into one reading: the eight modules in eight short sections, the decision rules that close every finding, the small set of anchors worth carrying in your head, and the traps that fail more students — and more inspectors — than any gap in knowledge. Read it once, slowly. Then take the Final Test.
+
+### The course in eight lines
+
+**Module 0 — Why we inspect.** Inspection finds change while it is still cheap to fix. A finding is any condition that differs from the expected and needs a decision; the unexplained is a finding in full. You cannot prove a negative — you demonstrate a method. Independence protects critical work (the RII exists because the performer is blind to their own work), the programme is the system your check belongs to, and your signature certifies only what you know was done, to data you can name, inside your authorisation — a licence alone signs nothing.
+
+**Module 1 — The line.** The checks form a ladder — transit, daily, weekly/service, phase and heavy — of growing depth and interval, and each rung must be honest about what it cannot reach. Start from the record: crew reports aim the task. Record real values, because the daily check's real product is the trend: a system can sit within limits on every single day and still be failing by slope. Outstations change logistics, never standards; heavy checks are won by task-card discipline and the close-out inspection, the task that stands between an opened aircraft and a signed one.
+
+**Module 2 — The MSG-3 grammar.** GVI is touching distance and normal light, looking for the obvious. DET is one named item, close, against written criteria — and it fails by drifting back into a sweep. SDI brings special techniques, and it does not start until procedure, technique, equipment, qualified person, and calibration are all confirmed. Operational asks *does it work*; functional asks *how well, against limits*, and the as-found result is recorded before anything is adjusted. Penetrant sees only what is open to the surface; magnetic particle works only on ferromagnetic material; eddy current reads conductive material; ultrasound hears inside the part and across bond lines; radiography images the inside; the borescope carries the eye where the head cannot go. An indication is none of these things' verdict — it is a signal awaiting criteria.
+
+**Module 3 — How to look.** Light in two passes: general to learn, raking to interrogate. Dirt is read before it is removed, because trails point to sources and cleaning is evidence destruction done with a rag; then cleaning happens, in controlled sequence, with only the methods the data allows. Areas are worked distance, close, touch, in that order. Findings are finished with measurements — in the grammar of the data, from sound metal, with the gauge that was carried and not the one back at the bench — because adjectives are opinions, and opinions do not get signed. Smell is a first-breath instrument, sound and touch are evidence, and all of them are written down like anything the eye reports.
+
+**Module 4 — Where to look.** The far side of the wheel, the back of the gear, the intake read as found, the middle hinge pointed at and cleared, the belly under a low grazing beam, the probe at arm's length. Pillowing means corrosion product is swelling a joint; a blocked drain is a corrosion finding on a two-year fuse; a static port is a flight instrument that must stay flush and clean. Corrosion is never graded through paint: open, clean to sound metal, measure the depth, remove the attack, restore the protection, and report it so completely — form, extent, depth, level, treatment, source — that the programme can learn from it.
+
+**Module 5 — Raising the snag.** The record is the finding's second life. What, where, how much — quantified, as-found, with photographs that carry a scale and one wider frame. Effectivity is checked before a limit is quoted, because the right number from the wrong configuration is a wrong number. Deferrals are living records: entered, placarded, briefed, and tracked against their interval. Records themselves are inspected — identity, history, compliance, currency, arithmetic — and when paper and metal disagree, nobody reconciles them in silence: freeze, compare the witnesses, escalate in writing, and amend transparently.
+
+**Module 6 — The decision.** What did I find; what does the data say; what follows. Airworthy means conforming to approved design *and* in a condition for safe operation. A borderline measurement is recorded with its limit's source, its method, and its value, and is settled by technique and repetition. A deferral passes three gates in order — covered, provisos all met, category known — and its clock runs from discovery. Escalation is aimed: NDT for questions inside the material, a second inspector whose conclusion is formed before yours is heard, MCC for decisions bigger than the task. After an abnormal event, the conditional inspection's graduated scope is worked to the end. Repairs and alterations are asked two questions together: does the metal match the data, and does the record match the metal?
+
+**Module 7 — Receiving the aircraft.** Debrief, paper, and walk-around as one act. The dent is decided by location, characterisation, and measurement, or it is not decided. Combined defects are tested together against the provisos, because a deferral presumes an aircraft state that a second defect can quietly cancel. Pressure is met with rehearsed sentences and early communication. And acceptance — of an aircraft, a component, a story — is granted to serial numbers, measurements, images, and certified history. Everything else is weather.
+
+### The decision rules
+
+Every finding in this course ends in one of three dispositions. Hold them as rules, not options:
+
+**Release it** — when the condition conforms to the approved data or sits within the limits the data states, measured by the method the data assumes, and the record says exactly that. Release is a positive finding about conformity, not the absence of a reason to ground.
+
+**Defer it** — only through the approved framework, and only when all three gates pass in order: the framework *covers* the defect; *every proviso* is satisfied, read to the end, with the aircraft in the state the framework assumes; and the *repair interval category* is known, running from the moment of discovery, with the item entered, placarded where required, briefed to the crew, and tracked. A deferral is a managed promise with a date on it — expiry grounds the deferral, and an untracked deferral is not a deferral at all.
+
+**Ground it** — when the condition is beyond limits, or not covered by any approved path, or *unknown* in a place where the data requires it to be known: the unmeasured dent, the uninspected exceedance, the record that cannot be reconciled with the metal. Grounding is not the failure of the system; it is the system working at the exact moment it was built for. It starts a recovery plan — spares, labour, rebooking — and it is made with one factual sentence, early, to the people who need to hear it.
+
+Between the three stands the habit that protects all of them: when you cannot yet say which rule applies, the finding is not finished. Measure it, read the data, escalate it — but do not let the schedule finish it for you.
+
+### The anchors to retain
+
+The course is deliberately light on memorised numbers, because real limits live in approved data and are never reproduced from memory. What it asks you to retain is a short set of anchors — the fixed points the judgement hangs on:
+
+- **Touching distance** — the GVI standard: close enough to reach the surface examined, under normally available lighting.
+- **Whichever comes first** — intervals and lives are expressed in hours, cycles, and calendar time, and the limit that arrives first is the one that governs.
+- **From sound metal** — depths and remaining dimensions are measured from undamaged material; a measurement taken from a corroded surface measures the corrosion, not the part.
+- **Three, in order** — the decision's questions (find, data, follows), the deferral's gates (covered, provisos, category), the snag's content (what, where, how much), the borderline record (source, method, value). When in doubt, count to three and check which one is missing.
+- **Before and after** — an NDT setup is proven on its reference standard before the examination and after it; a result without both proofs is an opinion with a serial number.
+- **The first breath** — smell is evidence at the door of the compartment and fades within minutes; the inspector who pauses there knows something the one who hurries in never will.
+
+### Typical traps — the confusions that fail students
+
+- **Proving a negative.** Claiming the inspection showed "nothing wrong" anywhere, instead of showing the method that looked.
+- **The helpful rag.** Cleaning an area before its dirt has been read — the trail to the source wiped away with the symptom.
+- **The wrong technique, confidently applied.** Penetrant sent hunting below the surface; magnetic particle on a part that is not ferromagnetic; an indication promoted to a crack, or dismissed to nothing, without criteria.
+- **Grading through paint.** Judging corrosion by its blister, and closing it unmeasured — the finding will return, in metal that had less to give.
+- **Adjectives in the record.** "Slight", "minor", "serviceable" written where a measurement was owed; the night shift inherits a rumour.
+- **The borrowed limit.** A correct number quoted from data whose effectivity covers a different aircraft or configuration.
+- **Deferral before provisos.** The defect pronounced deferrable, the conditions read afterwards — or the second defect never tested against the state the first deferral assumed.
+- **The briefed witness.** A second inspector told your conclusion first, whose agreement is then recorded as independence.
+- **Signing on trust.** Certifying work not seen because reopening costs time — the signature spending a name it took a career to build.
+- **Accepting on adjectives.** An aircraft or component taken on "well maintained" and a clean spreadsheet, where serial numbers, measurements, and certified history were the only currency that ever counted.
+
+**On the ramp:** You now hold the whole course in one shape: look with method, judge against data, write it so it survives you, and decide with the three questions. The Final Test is forty questions drawn from every module. It is not testing whether you have met these ideas before — it is testing whether they have become the way you work.
+
+**Key terms:** *Disposition* — the recorded decision on a finding: release, defer under an approved process, or ground, always per the approved data. *Conditional inspection* — the additional inspection, defined in approved data, performed after an abnormal event. *As-found condition* — the state of a defect or area when first observed, before cleaning, adjustment, or repair.
+
+---
+
 ## Module 7 Glossary (entry layer)
 
 - **Receiving inspection** — the arrival inspection combining crew debrief, records state, and walk-around.

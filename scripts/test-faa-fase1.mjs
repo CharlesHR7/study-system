@@ -119,8 +119,8 @@ check('sanitize rejects bad moduleId', R.sanitizeModuleSnapshot({ moduleId: 'xx'
 check('sanitize rejects non-object', R.sanitizeModuleSnapshot(42) === null);
 
 console.log('compliance registry');
-const expectedHours = { hf1: 4.9, dgr1: 5.5, cs1: 5.6, insp1: 8.1 };
-const expectedVersion = { hf1: 1, dgr1: 1, cs1: 1, insp1: 2 };
+const expectedHours = { hf1: 4.9, dgr1: 5.5, cs1: 5.6, insp1: 9.4 };
+const expectedVersion = { hf1: 1, dgr1: 1, cs1: 1, insp1: 3 };
 for (const [slug, hours] of Object.entries(expectedHours)) {
   const entry = C.courseCompliance(slug);
   check(`${slug} declared hours = ${hours} (parecer, not inflated)`, entry?.declaredHours === hours);

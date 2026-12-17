@@ -1433,5 +1433,202 @@
    }
   ],
   "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "The gates are asked in order — covered by the framework, all provisos met, repair interval category known — and the process stops at the first gate that fails: what remains is a repair, not a debate.",
+   "whyOthersAreWrong": {
+    "A": "The interval is the third gate; it cannot rescue a defect the framework does not cover.",
+    "B": "Provisos come before the category, and they must all be met, not mostly met.",
+    "D": "Coverage is the first gate: an uncovered defect is not deferrable at any interval."
+   }
+  },
+  "id": "INSP1-M06-022",
+  "options": [
+   {
+    "id": "A",
+    "text": "Establish the repair interval first, then check whether the framework covers the defect"
+   },
+   {
+    "id": "B",
+    "text": "Check the provisos first, then coverage, then the interval if time permits"
+   },
+   {
+    "id": "C",
+    "text": "Ask in order — covered, provisos met, category — and stop at the first gate that fails"
+   },
+   {
+    "id": "D",
+    "text": "Ask which gate is easiest to satisfy and build the deferral around that one"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "How are the three gates of a proposed deferral correctly applied?",
+  "tags": [
+   "deferral",
+   "mel",
+   "decision",
+   "key points"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.8",
+  "tcTopicTitle": "Key Points: The Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.8",
+    "title": "Key Points: The Decision"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "Independence means a conclusion formed on its own evidence: a second inspector briefed with your conclusion first is half-blind, and their agreement afterwards is an echo, not a check.",
+   "whyOthersAreWrong": {
+    "B": "Leading the witness manufactures agreement; it does not test the finding.",
+    "C": "Signing together after a joint walk makes the inspection shared, not independent.",
+    "D": "Seniority does not restore independence once the conclusion has been planted."
+   }
+  },
+  "id": "INSP1-M06-023",
+  "options": [
+   {
+    "id": "A",
+    "text": "Let them inspect and form their own conclusion before hearing yours, then compare"
+   },
+   {
+    "id": "B",
+    "text": "Brief them fully with your conclusion first, so they know exactly what to look for in the area"
+   },
+   {
+    "id": "C",
+    "text": "Walk the area together and agree a single conclusion between you"
+   },
+   {
+    "id": "D",
+    "text": "Use the most senior inspector available, briefed with your findings"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "How should a second, independent inspector be used on a significant finding?",
+  "tags": [
+   "independent inspection",
+   "escalation",
+   "key points"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.8",
+  "tcTopicTitle": "Key Points: The Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.8",
+    "title": "Key Points: The Decision"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-INSP1",
+  "explanation": {
+   "correct": "A borderline decision is defensible only when the record carries all three: the limit and its source, the method used, and the value actually found. Missing any one, the decision is not finished.",
+   "whyOthersAreWrong": {
+    "A": "The value alone, without its limit and method, cannot be judged or defended.",
+    "B": "The limit alone says nothing about what this part actually measured.",
+    "C": "A photograph supports the record; it does not supply the missing method or limit."
+   }
+  },
+  "id": "INSP1-M06-024",
+  "options": [
+   {
+    "id": "A",
+    "text": "The measured value, written down as precisely as the instrument allows"
+   },
+   {
+    "id": "B",
+    "text": "The limit from the data, quoted in full with its document reference"
+   },
+   {
+    "id": "C",
+    "text": "A photograph of the area, attached so others can judge it later"
+   },
+   {
+    "id": "D",
+    "text": "All three together: the limit's source, the method used, and the value found"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Inspection",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 10, Inspection Concepts & Techniques",
+    "note": "",
+    "topic": "6.8"
+   }
+  ],
+  "status": "draft",
+  "stem": "A measurement lands close to its limit. What must the record contain for the decision to be complete?",
+  "tags": [
+   "limits",
+   "borderline",
+   "records",
+   "key points"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "Aircraft Inspection One - The Decision",
+  "tcTopicCode": "6.8",
+  "tcTopicTitle": "Key Points: The Decision",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "Aircraft Inspection One - The Decision"
+   },
+   {
+    "code": "6.8",
+    "title": "Key Points: The Decision"
+   }
+  ],
+  "version": 1
  }
 ]
