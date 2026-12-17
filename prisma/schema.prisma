@@ -11,18 +11,25 @@ model User {
   id            String         @id @default(cuid())
   email         String         @unique
   username      String?
-  // HOTFIX 16/dez/2026 (incidente pós-deploy da Fase 1 FAA): as
-  // colunas fullName/country/licenceType/licenceNumber/employer
-  // NÃO estão declaradas neste modelo de propósito. Elas são
-  // criadas por ~/workspace/hangar101/faa-fase1-prod.sql e todo o
-  // acesso em código é RAW SQL fail-soft (lib/userNameServer.ts).
-  // Declará-las aqui ANTES de o SQL correr em produção fez o
-  // cliente Prisma gerado incluí-las em TODOS os SELECT por omissão
-  // de User (ex.: getHubUser) → P2022 "column does not exist" →
-  // /app (Student Home) e demais páginas autenticadas caíam com
-  // "Application error". QUANDO o dono correr o faa-fase1-prod.sql
-  // no Neon, restaurar os 5 campos neste modelo (estão no commit
-  // 4ba9d99/d85638e) no deploy seguinte.
+  // Nome legal completo (Fase 1 do enquadramento FAA, 16/dez/2026):
+  // o aluno escreve-o nas definições da conta e é o nome que o
+  // certificado de conclusão imprime. Coluna criada por
+  // ~/workspace/hangar101/faa-fase1-prod.sql; o acesso em código é
+  // RAW SQL fail-soft (lib/userNameServer.ts) — sem a coluna, o
+  // certificado cai pro username com aviso ao aluno.
+  fullName      String?
+  // Detalhes do perfil que alimentam o certificado (extensão da
+  // Fase 1, decisão do proprietário 16/dez/2026 21:13 CST — "os
+  // dois": nome completo no cadastro E perfil completo na conta).
+  // Todos opcionais; país/licença/empregador são declarados pelo
+  // próprio aluno, sem verificação da casa, e só aparecem no perfil
+  // e no certificado dele — nunca publicamente. Colunas criadas pelo
+  // mesmo faa-fase1-prod.sql; acesso RAW SQL fail-soft
+  // (lib/userNameServer.ts), como o fullName.
+  country       String?
+  licenceType   String?
+  licenceNumber String?
+  employer      String?
   passwordHash  String
   createdAt     DateTime       @default(now())
 
