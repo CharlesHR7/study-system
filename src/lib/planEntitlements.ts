@@ -93,6 +93,24 @@ export function effectiveEntitlement(
   return { plan, logbook, expired };
 }
 
+/**
+ * O utilizador já tem as funções do logbook activas em ALGUMA linha?
+ * (09-SEX-01, 18/dez/2026 — decisão do proprietário: é lacuna, guarda
+ * no servidor.) A régua é a mesma de effectiveEntitlement, linha a
+ * linha: assinatura avulsa vigente (relógio próprio), logbook incluído
+ * num passe vigente, ou concessão sem relógio contam como activo;
+ * tudo vencido = inactivo, e comprar de novo é renovação legítima.
+ * Usado pela guarda anti-duplicado de /api/checkout: segunda compra
+ * do logbook avulso com acesso já activo seria segunda subscrição
+ * pelo mesmo acesso — cobrança dupla.
+ */
+export function hasActiveLogbook(
+  rows: EntitlementClock[],
+  now: Date = new Date(),
+): boolean {
+  return rows.some((row) => effectiveEntitlement(row, now).logbook);
+}
+
 // Central mapping (no complicated counters in DB)
 export function experienceForPlan(plan: PlanTier): Omit<LicenseExperience, 'plan'> {
   if (plan === 'premium') {

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUserId } from '@/lib/serverAuth';
 import { getStripe, LICENCE_PRICE_ENV, LICENCE_MONTHLY_PRICE_ENV, SUBSCRIPTION_LICENCES } from '@/lib/stripe';
 import { getProduct } from '@/lib/families';
-import { resolveUpgrade } from '@/lib/upgradeServer';
+import { resolveLogbookAlreadyActive, resolveUpgrade } from '@/lib/upgradeServer';
 import { recordFunnelEvent } from '@/lib/funnel.server';
 
 // Cria a sessão de checkout do Stripe pro passe de uma licença (ou o pacote).
@@ -91,11 +91,29 @@ export async function POST(req: NextRequest) {
   //    a concessão no webhook SOMA a duração ao fim actual de cada
   //    licença coberta, e a revisão de compra mostrou o aviso com as
   //    datas (via /api/checkout/renewal-quote) antes do pagamento.
-  //    O logbook avulso fica fora (não tem as duas formas).
+  //  - logbook avulso: fora das guardas F17 (não tem as duas formas),
+  //    mas com guarda própria anti-duplicado (09-SEX-01, 18/dez/2026,
+  //    decisão do proprietário): quem já tem as funções do logbook
+  //    activas — assinatura anual vigente ou incluídas num passe —
+  //    não compra outra vez (LOGBOOK_ALREADY_ACTIVE, segunda
+  //    subscrição pelo mesmo acesso = cobrança dupla). Acesso
+  //    vencido passa: é renovação legítima.
   let upgradeCoupon: string | undefined;
   let upgradeFrom: string | undefined;
   let upgradeDiscountCents = 0;
-  if (licence !== 'logbook') {
+  if (licence === 'logbook') {
+    if (await resolveLogbookAlreadyActive(userId)) {
+      return NextResponse.json(
+        {
+          ok: false,
+          code: 'LOGBOOK_ALREADY_ACTIVE',
+          error:
+            'You already have the logbook active on your account — there is no need to buy it again.',
+        },
+        { status: 409 },
+      );
+    }
+  } else {
     const resolution = await resolveUpgrade(
       stripe,
       userId,

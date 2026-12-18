@@ -17,6 +17,7 @@
 // webhook volta a tentar resolver no momento da activação.
 
 import { prisma } from '@/lib/prisma';
+import { hasActiveLogbook } from '@/lib/planEntitlements';
 import {
   activeCoverage,
   computeExtendedExpiryMs,
@@ -315,6 +316,28 @@ export async function resolveRenewal(
     items.push({ licence, currentEndMs: row.expiresAtMs, newEndMs });
   }
   return { isRenewal: items.length > 0, months, items };
+}
+
+/**
+ * Guarda anti-duplicado do logbook avulso (09-SEX-01, 18/dez/2026 —
+ * decisão do proprietário: lacuna, guarda no servidor). O logbook
+ * ficava fora das guardas F17 (não tem as duas formas mensal/único),
+ * mas isso deixava a segunda compra aberta: quem já tinha a
+ * assinatura anual activa — ou o logbook incluído num passe vigente
+ * — podia comprar outra vez e ficar com uma segunda subscrição pelo
+ * mesmo acesso. Aqui busca-se a verdade (TODAS as linhas de
+ * entitlement do utilizador, porque o logbook pode viver em
+ * qualquer uma) e aplica-se a régua pura hasActiveLogbook. Acesso
+ * vencido não conta: comprar depois de expirar é renovação legítima.
+ */
+export async function resolveLogbookAlreadyActive(
+  userId: string,
+): Promise<boolean> {
+  const rows = await prisma.licenseEntitlement.findMany({
+    where: { userId },
+    select: { plan: true, logbook: true, expiresAt: true, logbookExpiresAt: true },
+  });
+  return hasActiveLogbook(rows);
 }
 
 export { activeCoverage, grantTargetsFor };
