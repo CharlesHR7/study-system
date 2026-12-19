@@ -44,6 +44,13 @@ export interface InvestigationCase {
    * ['fts1'], Swissair 111 → ['ewis1'], Roselawn → ['wops1'].
    */
   courseSlugs: string[];
+  /**
+   * Lente MRM (Maintenance Resource Management) — Charles, 19/dez/2026:
+   * só onde as conclusões oficiais suportam (comunicação, trabalho em
+   * equipa, assertividade, passagem de turno/tarefa, normalização do
+   * desvio). Sem inventar: caso sem lente MRM genuína não tem campo.
+   */
+  mrmLens?: string;
   sections: CaseSection[];
   /** Fonte oficial do caso (relatório da investigação). */
   source: string;
@@ -61,6 +68,8 @@ export const CASES: InvestigationCase[] = [
     lessonSummary:
       'Pressurized structure ages by cycles, not hours — an inspection programme keyed to the wrong clock misses multiple-site fatigue damage until the lap joint lets go.',
     courseSlugs: ['insp1', 'hf1'],
+    mrmLens:
+      'MRM is about how the maintenance system sees the whole aeroplane. Here the heavy check was cut into segments worked across many nights, supervision of the maintenance force was a named contributing factor, and no layer — airline or regulator — challenged a programme keyed to hours on a high-cycle fleet. When work is packaged so nobody ever sees the whole aircraft, teamwork and handover stop being soft skills: they are the inspection.',
     imageUrl: '/editorial/aloha-243-fuselage-ntsb.jpg',
     imageCaption:
       'N73711 on the ground at Kahului after landing, 28 April 1988 — the separated upper fuselage section above the lap joint the investigation examined. Photo: National Transportation Safety Board. Public domain (U.S. federal government work), via Wikimedia Commons.',
@@ -71,11 +80,11 @@ export const CASES: InvestigationCase[] = [
       },
       {
         heading: 'What the investigation found',
-        body: 'The NTSB found that the fuselage most probably failed at the lap joint along stringer S-10L. That joint, as built on early 737s, relied on a cold-bonded adhesive to carry pressurization loads across the skin overlap, with rivets as the secondary path. Production difficulties with the cold bond had produced joints of low and variable durability: disbonding, corrosion in the joint, and premature fatigue cracking around rivet holes. Numerous small fatigue cracks — multiple-site damage — linked up along the rivet line until the remaining structure could no longer carry the load, negating the fail-safe behaviour the design intended. The investigation also found that the operator\u2019s structural inspection programme was built around flight hours and a heavily segmented heavy-check cycle, so cycles accumulated faster than the inspections that were meant to catch this damage, and that an existing inspection directive did not cover all the lap joints the manufacturer\u2019s alert bulletin had proposed.',
+        body: 'The NTSB found that the fuselage most probably failed at the lap joint along stringer S-10L. That joint, as built on early 737s, relied on a cold-bonded adhesive to carry pressurization loads across the skin overlap, with rivets as the secondary path. Production difficulties with the cold bond had produced joints of low and variable durability: disbonding, corrosion in the joint, and premature fatigue cracking around rivet holes. Numerous small fatigue cracks — multiple-site damage — linked up along the rivet line until the remaining structure could no longer carry the load, negating the fail-safe behaviour the design intended. The investigation also found that the operator’s structural inspection programme was built around flight hours and a heavily segmented heavy-check cycle, so cycles accumulated faster than the inspections that were meant to catch this damage, and that an existing inspection directive did not cover all the lap joints the manufacturer’s alert bulletin had proposed.',
       },
       {
         heading: 'The cause (official)',
-        body: 'In the NTSB\u2019s determination (NTSB/AAR-89/03), the probable cause was the failure of the airline\u2019s maintenance programme to detect significant disbonding and fatigue damage, which led to the failure of the lap joint at S-10L and the separation of the fuselage upper lobe. Contributing factors named by the Board included supervision of the maintenance force, regulatory evaluation of the maintenance programme, the incomplete inspection directive, and the absence of complete terminating action after the early cold-bond production difficulties were known.',
+        body: 'In the NTSB’s determination (NTSB/AAR-89/03), the probable cause was the failure of the airline’s maintenance programme to detect significant disbonding and fatigue damage, which led to the failure of the lap joint at S-10L and the separation of the fuselage upper lobe. Contributing factors named by the Board included supervision of the maintenance force, regulatory evaluation of the maintenance programme, the incomplete inspection directive, and the absence of complete terminating action after the early cold-bond production difficulties were known.',
       },
       {
         heading: 'The maintenance lesson',
@@ -98,7 +107,7 @@ export const CASES: InvestigationCase[] = [
       {
         label: 'Boeing 737 in History of Aviation',
         href: '/app/history',
-        why: 'The aircraft\u2019s story, from the 1967 short-haul workhorse to the best-selling airliner in history.',
+        why: 'The aircraft’s story, from the 1967 short-haul workhorse to the best-selling airliner in history.',
       },
     ],
   },
@@ -245,6 +254,8 @@ export const CASES: InvestigationCase[] = [
     lessonSummary:
       'A sacrificial acme nut only protects the system if lubrication reaches it and wear checks — technique, limit and interval together — detect deterioration before the thread lets go.',
     courseSlugs: ['insp1', 'hf1'],
+    mrmLens:
+      'The wear mechanism was known; what failed was the feedback loop around it. Lubrication and check intervals were extended step by step with approval, and an end-play reading at the replacement limit was remeasured below it and the aircraft returned to service. MRM asks who speaks up when data says stop, and whether an organisation treats a limit reading as a finding to act on or a number to argue with. Approved extensions still need evidence that detection will happen before failure.',
     imageUrl: '/editorial/alaska-261-jackscrew-ntsb.jpg',
     imageCaption:
       'Recovered horizontal-stabilizer trim jackscrew from Flight 261; the spiral material wrapped around the screw is the remnant of the acme nut’s internal threads. Photo: NTSB, public domain, via Wikimedia Commons.',
@@ -291,6 +302,8 @@ export const CASES: InvestigationCase[] = [
     lessonSummary:
       'Expired does not mean inert: unexpended oxygen generators misidentified as empty company material, without safety caps, in a hold with no fire detection or suppression.',
     courseSlugs: ['dgr1', 'hf1'],
+    mrmLens:
+      'This is MRM across an organisational boundary. The work was done by a contract maintenance organisation; the airline failed to oversee it, employees did not know the no-carry policy or receive the training, and the shipment travelled under a label — “Oxy Cannisters ‘Empty’” — that told the next person the opposite of the truth. Communication, contractor teamwork and shared understanding of the hazard were the missing barriers, long before the fire.',
     imageUrl: '/editorial/valujet-592-dc9.jpg',
     imageCaption:
       'DC-9-32 N904VJ, the aircraft operated as ValuJet Flight 592, photographed before the accident. Photo: RedRipper24, CC BY-SA 2.0, via Wikimedia Commons.',
@@ -337,6 +350,8 @@ export const CASES: InvestigationCase[] = [
     lessonSummary:
       'A pressurisation test left the mode selector in MAN; missed in successive checks and the horn misread, hypoxia incapacitated the crew — restoration and verification are safety barriers.',
     courseSlugs: ['hf1'],
+    mrmLens:
+      'The chain began with a handover: a pressurisation test left the selector in MAN, the restoration to AUTO was omitted after unscheduled maintenance, and three successive crew checks did not catch it. The investigation named inadequate crew resource management and organisational safety culture among the latent causes. MRM lesson: a test configuration is not finished until restoration is explicit, recorded and independently verified by the next pair of eyes — maintenance to flight crew is one team, one handover.',
     imageUrl: '/editorial/helios-522-737.jpg',
     imageCaption:
       'Helios Airways Boeing 737-300 5B-DBY, photographed on 11 August 2005, three days before the accident; the photograph does not depict the accident. Photo: Míla Daniel, CC BY-SA 4.0, via Wikimedia Commons.',
@@ -383,6 +398,8 @@ export const CASES: InvestigationCase[] = [
     lessonSummary:
       'A windscreen fitted mainly with bolts one size too small, identified by comparison instead of approved data, certified by one person with no duplicate inspection or pressure test.',
     courseSlugs: ['insp1', 'hf1'],
+    mrmLens:
+      'A stores supervisor warned that the correct bolt was the 8D — and the warning was not pressed. One man selected the parts by comparison, fitted them at night in poor light and access, and certified his own work with no independent inspection. MRM is exactly this: assertiveness to challenge and be challenged, a second pair of eyes on safety-critical work, and managing workload and fatigue so that experience never replaces approved data.',
     imageUrl: '/editorial/ba-5390-bolts-aaib.jpg',
     imageCaption:
       'AAIB comparison of windscreen bolts, left to right: correct size, new; small size, new; correct size, old. Contains public sector information licensed under the Open Government Licence v3.0, via Wikimedia Commons.',
@@ -419,6 +436,60 @@ export const CASES: InvestigationCase[] = [
       },
     ],
   },
+  {
+    slug: 'voepass-2283',
+    title: 'Voepass Flight 2283 — dispatched into severe icing with the de-icing inoperative',
+    aircraft: 'ATR 72-500',
+    year: 2024,
+    agency: 'CENIPA (Brazil)',
+    theme: 'Winter operations · airframe de-icing · technical log and MEL discipline',
+    lessonSummary:
+      'A de-icing fault that is never written in the technical log never reaches maintenance, the MEL or dispatch — the aeroplane then flies into forecast severe icing with no protection and no restrictions.',
+    courseSlugs: ['wops1', 'hf1'],
+    mrmLens:
+      'CENIPA named normalisation of deviations and trivialised alerts among the contributing factors. A de-icing fault seen on preceding flights was never written in the technical log, so maintenance, the MEL and dispatch never received the message — the logbook is the communication channel between crew, maintenance and the next flight. When resets and performance alerts become routine, each layer stops defending the next. Recording the defect, every time, is MRM in its most practical form.',
+    imageUrl: '/editorial/atr-72-finnair-oulu.jpg',
+    imageCaption:
+      'A Finnair ATR 72 (OH-ATM) after landing at Oulu Airport, Finland, 17 April 2021 — the same type as Flight 2283, not the accident aircraft. Photo: Estormiz, CC0 public domain dedication, via Wikimedia Commons.',
+    sections: [
+      {
+        heading: 'What happened',
+        body: 'On 9 August 2024, Voepass Flight 2283, ATR 72-500 PS-VPB, was flying from Cascavel to São Paulo/Guarulhos with 58 passengers and four crew. The aircraft cruised at FL170 through conditions conducive to severe icing. Ice accumulated on its surfaces, aerodynamic drag rose and airspeed decayed through a sequence of performance alerts. The aircraft stalled, entered a flat spin and struck the ground in a residential area of Vinhedo, São Paulo. All 62 people on board were killed.',
+      },
+      {
+        heading: 'What the investigation found',
+        body: 'CENIPA found the aircraft had been dispatched with the Airframe De-Icing system — the pneumatic boots on the wing and tail leading edges — inoperative, and without the restrictions the Minimum Equipment List imposed being recorded: the MEL allowed dispatch with that system inoperative only if the aircraft was not operated into known or forecast icing conditions. The fault, associated with the right-wing boots, had appeared on preceding flights but had no record in the technical logbook, so no MEL dispatch, aircraft substitution, route replanning or corrective maintenance was triggered. The forecast conditions at the planned level were conducive to severe icing and, in the investigation’s assessment, below the minima for conducting the flight; they were not adequately evaluated before dispatch. In the climb, passing about FL130, the electronic ice detector indicated accretion and the de-icing fault appeared again; the prescribed abnormal procedure was not performed, the system was switched on and off several times, and the flight continued at FL170 in icing. The Aircraft Performance Monitoring system issued eight CRUISE SPEED LOW advisories, then DEGRADED PERFORMANCE and, 13 seconds before the stall warning, INCREASE SPEED. CENIPA identified no crew action indicating recognition or processing of those alerts, and no request for immediate descent or declaration of emergency. At the stall warning, pitch inputs were nose-up, contrary to the QRH and upset-recovery training; force opposing the stick pusher activated the pitch uncoupling mechanism, and control was lost.',
+      },
+      {
+        heading: 'The cause (official)',
+        body: 'CENIPA (Final Report A-116/CENIPA/2024, published 23 July 2026) named no single cause. It listed 19 factors: 15 classified as contributors and four as undetermined. The contributors spanned adverse meteorological conditions; aircraft maintenance — the absence of formal technical-log recording of the de-icing malfunction on the preceding flights; flight planning and decision-making; crew attention, attitude, perception, judgement, coordination and control handling; work-group and organisational culture, including normalisation of deviations and trivialised performance alerts; organisational processes and managerial oversight; and the regulator’s risk-management process, which had not converted known nonconformities into effective mitigation. The report is a preventive document: it does not determine civil or criminal liability.',
+      },
+      {
+        heading: 'The maintenance lesson',
+        body: 'The technical log is a safety barrier, not paperwork. An intermittent de-icing fault that is reset in flight and never written down cannot be troubleshot, cannot attract MEL restrictions, and cannot stop a dispatch into the very conditions the system exists for. For the mechanic and the crew alike: record every malfunction formally, however familiar it feels; treat repeated resets and repeated performance alerts as evidence of a chronic defect, not as routine; and respect MEL conditions as operating limits — dispatch with ice protection inoperative is only as safe as the forecast discipline that keeps the aircraft out of icing. CENIPA’s recommendations included stronger APM alerting and procedures from the manufacturer and EASA, and verification by ANAC that operators’ checklists carry the cruise speed-bug adjustment. The deeper lesson is cultural: when deviations are normalised, each layer — logbook, MEL, dispatch, alerts — stops defending the next.',
+      },
+    ],
+    source:
+      'CENIPA Final Report A-116/CENIPA/2024, Voepass Flight 2283, ATR 72-212A (500), PS-VPB, Vinhedo, São Paulo, 9 August 2024 (published 23 July 2026).',
+    links: [
+      {
+        label: 'Winter Operations One (Training)',
+        href: '/app/training/wops1',
+        why: 'Severe icing recognition and exit, ice-protection limits, and why dispatch conditions matter as much as the boots themselves.',
+      },
+      {
+        label: 'Human Factors One (Training)',
+        href: '/app/training/hf1',
+        why: 'Normalisation of deviance, trivialised alerts, technical-log discipline and organisational culture.',
+      },
+      {
+        label: 'ATR 72 in History of Aviation',
+        href: '/app/history',
+        why: 'The regional turboprop’s story, including the icing lessons this type has taught twice.',
+      },
+    ],
+  },
+
 ];
 
 export function getCase(slug: string): InvestigationCase | undefined {

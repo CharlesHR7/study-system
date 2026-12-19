@@ -22,7 +22,7 @@ check('explorer renderiza secções e ligações', explorer.includes('c.sections
 check('colapsado: foto/título/agência/lição', explorer.includes('c.lessonSummary') && explorer.includes('c.agency') && explorer.includes('aria-expanded'));
 check('deep link abre caso expandido', explorer.includes('case-(.+)') && explorer.includes('hashchange') && explorer.includes('scrollIntoView'));
 check('filtro por agência com contagens', explorer.includes('All agencies') && lib.includes('export function caseAgencies'));
-check('agência em todos os 8 casos', (lib.match(/agency: '/g) || []).length === 8);
+check('agência em todos os 9 casos', (lib.match(/agency: '/g) || []).length === 9);
 check('agências: NTSB x5 + TSB/AAIB/AAIASB', (lib.match(/agency: 'NTSB'/g) || []).length === 5 && lib.includes("agency: 'TSB Canada'") && lib.includes("agency: 'AAIB (UK)'") && lib.includes("agency: 'AAIASB (Greece)'"));
 
 check('rota registada', read('src/lib/routes.ts').includes("cases: '/app/cases'"));
@@ -51,9 +51,16 @@ for (const [slug, course] of [['twa-800','fts1'],['swissair-111','ewis1'],['amer
   check(`caso ${slug} presente`, lib.includes(`slug: '${slug}'`));
   check(`caso ${slug} mapeado a ${course}`, lib.includes(`'${course}'`));
 }
-check('8 casos no total', (lib.match(/slug: '/g) || []).length === 8);
-check('todos com imagem editorial', (lib.match(/imageUrl: '\/editorial\//g) || []).length === 8);
+check('9 casos no total', (lib.match(/slug: '/g) || []).length === 9);
+check('todos com imagem editorial', (lib.match(/imageUrl: '\/editorial\//g) || []).length === 9);
 check('fontes oficiais do lote', ['AAR-00/03','A98H0003','AAR-96/01','AAR-02/01','AAR-97/06','11/2006','1/1992'].every((r) => lib.includes(r)));
+
+// Voepass 2283 — CENIPA (19/dez/2026, aprovado pelo Charles)
+check('caso voepass-2283 presente', lib.includes("slug: 'voepass-2283'"));
+check('agência CENIPA (chip de filtro)', lib.includes("agency: 'CENIPA (Brazil)'"));
+check('voepass mapeado wops1+hf1', lib.includes("courseSlugs: ['wops1', 'hf1']"));
+check('fonte oficial CENIPA A-116', lib.includes('A-116/CENIPA/2024'));
+check('sem processo criminal/financeiro no caso', !/indict|criminal case|bankrupt|judicial recovery/i.test(lib.split("slug: 'voepass-2283'")[1] || ''));
 
 console.log(failures === 0 ? 'ALL PASS' : `${failures} FAILURES`);
 process.exit(failures ? 1 : 0);
