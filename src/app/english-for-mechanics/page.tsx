@@ -184,6 +184,14 @@ export default function EnglishForMechanicsPage() {
             com áudio, frases prontas e missão de verdade. O propósito é um só: <b>fazer você falar de verdade</b>,
             não decorar regra. Abaixo, <b>duas lições completas, grátis e sem conta</b>. Faça a primeira agora.
           </p>
+          <p className="mt-4 max-w-2xl text-slate-200">
+            Inspirado no famoso método Assimil — validado por gerações de alunos no mundo inteiro —,
+            adaptado à vida do mecânico: diálogo curto todos os dias, ouvir antes de ler, repetir em
+            voz alta até sair natural. Você <b>fala desde a primeira lição</b>, não depois de meses de teoria.
+          </p>
+          <p className="mt-2 text-xs text-slate-400">
+            Curso original do Hangar 101, sem afiliação com a Assimil.
+          </p>
           <div className="mt-5 flex flex-wrap gap-2 text-sm">
             {['15 min por dia', 'Ouvir antes de ler', 'Chunks, não gramática', 'Missão real no hangar'].map((s) => (
               <span key={s} className="rounded-full border border-white/25 px-3 py-1">{s}</span>
