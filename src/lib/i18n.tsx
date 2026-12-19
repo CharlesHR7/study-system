@@ -250,7 +250,7 @@ const dict = {
     supBody: 'Hangar 101 is built and maintained by a working AME. If the free content helped you, a voluntary contribution keeps new question banks and courses coming.',
     supButton: 'Support',
     supFooter: 'Support the project',
-    hmTagline: 'One house for aircraft mechanics',
+    hmTagline: 'A house for aircraft mechanics',
     sqBadge: 'Free sample · No sign-up',
     sqTitle: 'Try the AME exam — right now',
     sqIntro:
