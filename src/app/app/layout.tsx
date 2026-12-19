@@ -450,9 +450,9 @@ export default function AppLayout({
           <div className="flex items-center gap-1.5 min-w-0">
             <Link href={brand.href} className="flex items-center gap-2 min-w-0">
             <div className="h-9 w-9 shrink-0 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
-              {/* ✅ Your logo in public/home/logo.svg */}
+              {/* ✅ Your logo in public/logo.png */}
               <img
-                src="/home/logo.svg"
+                src="/logo.png"
                 alt={brand.alt}
                 className="h-6 w-6 object-contain"
               />

@@ -221,7 +221,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-3">
         <Link href={ROUTES.landing} className="flex items-center gap-3 shrink-0">
           <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">
-            <Image src="/home/logo.svg" alt="HANGAR 101" width={26} height={26} priority />
+            <Image src="/logo.png" alt="HANGAR 101" width={26} height={26} priority />
           </div>
 
           <div className="leading-tight">
@@ -415,7 +415,7 @@ export function SiteFooter() {
           <div className="space-y-3">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-2xl border border-white/14 bg-white/10">
-                <Image src="/home/logo.svg" alt="HANGAR 101" width={26} height={26} />
+                <Image src="/logo.png" alt="HANGAR 101" width={26} height={26} />
               </div>
               <div className="text-sm font-semibold text-white">HANGAR 101</div>
             </div>

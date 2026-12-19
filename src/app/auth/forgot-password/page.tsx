@@ -18,7 +18,7 @@ export default function ForgotPasswordPage() {
     <div className="min-h-screen flex flex-col items-center justify-center p-4">
       <div className="mb-5 flex flex-col items-center gap-2 text-center">
         <div className="h-12 w-12 rounded-2xl bg-[#0b1e3a] flex items-center justify-center overflow-hidden">
-          <Image src="/home/logo.svg" alt="AME ONE" width={30} height={30} priority />
+          <Image src="/logo.png" alt="HANGAR 101" width={30} height={30} priority />
         </div>
         <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
           AME ONE
