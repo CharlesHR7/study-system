@@ -19,4 +19,6 @@ check('audios 1-12', [1,2,3,4,5,6,7,8,9,10,11,12].every(n=>fs.existsSync(`public
 check('imagens 1-12', ['first-day','lesson2-buddy','lesson3-coffee','lesson4-where','tools-names','lesson6-toolcrib','lesson7-repeat','lesson8-shifts','walkaround','lesson10-ppe','lesson11-supervisor','lesson12-hand'].every(f=>fs.existsSync(`public/english/${f}.webp`)));
 check('curso gated app', fs.existsSync('src/app/app/english/page.tsx') && fs.existsSync('src/app/app/english/interview/page.tsx'));
 check('recap fim modulo', read('src/app/app/english/page.tsx').includes('o que você já sabe dizer'));
+check('graveyard shift entrevista+turnos', course.includes('In Brazil, I worked the graveyard shift.') && course.includes('I worked the graveyard shift.'));
+check('difficult fault entrevista', course.includes('Tell me about a difficult fault you solved recently.'));
 process.exit(failures?1:0);
