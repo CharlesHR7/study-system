@@ -196,7 +196,9 @@ function FamilyStrip({ family }: { family: Family }) {
   );
 }
 
-export default function HomePage() {
+export type LandingHeadline = { title: string; href: string; category: string; date: string };
+
+export default function HomePage({ headlines = [] }: { headlines?: LandingHeadline[] }) {
   const { t, lang } = useLang();
   // Fase 1 da reorganização (decisões do proprietário, 16/dez/2026):
   // a landing passa a ser o mapa aprovado — herói intacto (H1 e
@@ -794,6 +796,51 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ============ A REVISTA — portal editorial público ========
+            Charles, 19/dez/2026: a landing vende licenças primeiro,
+            mas o portal de notícias tem de ter porta visível — últimas
+            manchetes reais + History e Cases públicos, sem conta. */}
+        <section id="magazine" className="scroll-mt-24 space-y-6">
+          <SectionTitle eyebrow={t('mgEyebrow')} title={t('mgTitle')} sub={t('mgSub')} />
+          {headlines.length > 0 && (
+            <div className="grid gap-3 md:grid-cols-3">
+              {headlines.map((h) => (
+                <Link
+                  key={h.href}
+                  href={h.href}
+                  data-funnel-shelf="magazine"
+                  data-funnel-target="headline"
+                  className="group space-y-2 rounded-2xl border border-[#d7dee8] bg-white p-5 transition hover:border-[#f59e0b]"
+                >
+                  <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#d97706]">
+                    {h.category} · {h.date}
+                  </div>
+                  <div className="font-bold leading-snug text-[#0d213f] group-hover:text-[#b45309]">
+                    {h.title}
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
+          <div className="flex flex-wrap gap-3">
+            <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
+              <Link href={ROUTES.publicNews} data-funnel-shelf="magazine" data-funnel-target="news" className="flex items-center gap-2">
+                {t('mgAllNews')} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicHistory} data-funnel-shelf="magazine" data-funnel-target="history">
+                {t('mgHistory')}
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicCases} data-funnel-shelf="magazine" data-funnel-target="cases">
+                {t('mgCases')}
+              </Link>
+            </Button>
+          </div>
+        </section>
+
         {/* ============ A CASA — Community & Resources ==============
             Faixa navy com o título editorial aprovado ("The House" —
             decisão 3: o menu chama-se Community & Resources, a
@@ -829,8 +876,9 @@ export default function HomePage() {
             </div>
             {(
               [
-                ['History of Aviation', 'hmDoorHistSub', ROUTES.history, 'history'],
-                ['Aviation News', 'hmDoorNewsSub', ROUTES.news, 'news'],
+                ['History of Aviation', 'hmDoorHistSub', ROUTES.publicHistory, 'history'],
+                ['Aviation News', 'hmDoorNewsSub', ROUTES.publicNews, 'news'],
+                ['Investigation Cases', 'hmDoorCasesSub', ROUTES.publicCases, 'cases'],
                 ['Reference Library', 'hmDoorLibSub', ROUTES.library, 'library'],
               ] as [string, DictKey, string, string][]
             ).map(([name, subKey, href, target]) => (

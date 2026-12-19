@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next';
 
-import { getPublishedNews } from '@/lib/editorial';
+import { getHistoryTimeline, getPublishedNews } from '@/lib/editorial';
+import { CASES } from '@/lib/cases';
+import { historyPath } from '@/lib/history-public';
 import { newsPath } from '@/lib/news-public';
 
 const BASE = 'https://hangar101.app';
@@ -20,6 +22,8 @@ const PUBLIC_PATHS = [
   '/become-ap',
   '/become-mma',
   '/aviation-news',
+  '/aviation-history',
+  '/investigation-cases',
   '/editorial-policy',
   '/terms',
   '/privacy',
@@ -41,5 +45,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: 'monthly',
     priority: 0.6,
   }));
-  return [...pages, ...articles];
+  // Entradas públicas da History (19/dez/2026) — quem procura uma
+  // aeronave no Google pode cair aqui.
+  const history = await getHistoryTimeline();
+  const entries: MetadataRoute.Sitemap = history.map((e) => ({
+    url: `${BASE}${historyPath(e)}`,
+    lastModified: e.createdAt,
+    changeFrequency: 'monthly',
+    priority: 0.6,
+  }));
+  // Casos públicos (19/dez/2026) — em código, sem data de publicação.
+  const cases: MetadataRoute.Sitemap = CASES.map((c) => ({
+    url: `${BASE}/investigation-cases/${c.slug}`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.6,
+  }));
+  return [...pages, ...articles, ...entries, ...cases];
 }

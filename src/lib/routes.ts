@@ -301,6 +301,11 @@ export const ROUTES = {
   news: '/app/news',
   history: '/app/history',
   cases: '/app/cases',
+  // Portal editorial público (19/dez/2026): as mesmas secções sem
+  // login, indexáveis — a revista aberta ao Google.
+  publicNews: '/aviation-news',
+  publicHistory: '/aviation-history',
+  publicCases: '/investigation-cases',
 
   // Biblioteca de Referências (nível do guarda-chuva): documentos
   // públicos hospedados pra download, sempre a edição atual.

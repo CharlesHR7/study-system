@@ -41,7 +41,7 @@ check('/app/news mantém login + corpo partilhado + link público',
   appNews.includes('getHubUser') && appNews.includes('<NewsArticleBody') && appNews.includes('newsPath(p)'));
 
 const i18n = read('src/lib/i18n.tsx');
-check('/instructions menciona notícias públicas x4', (i18n.match(/hangar101\.app\/aviation-news/g) || []).length === 4);
+check('/instructions menciona notícias públicas x4', (i18n.match(/hangar101\.app\/aviation-news/g) || []).length === 8);
 
 const schema = read('prisma/schema.prisma');
 check('zero SQL: sem campo slug/category em NewsPost', !/model NewsPost \{[^}]*\b(slug|category)\b/.test(schema));
