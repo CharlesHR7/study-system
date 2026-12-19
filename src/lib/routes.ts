@@ -303,6 +303,7 @@ export const ROUTES = {
   cases: '/app/cases',
   // Portal editorial público (19/dez/2026): as mesmas secções sem
   // login, indexáveis — a revista aberta ao Google.
+  aviationHome: '/aviation',
   publicNews: '/aviation-news',
   publicHistory: '/aviation-history',
   publicCases: '/investigation-cases',

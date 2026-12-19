@@ -148,6 +148,7 @@ function useShelves(): Shelf[] {
       labelKey: 'shHouse',
       href: '/#house',
       items: [
+        { label: 'Aviation Magazine', href: ROUTES.aviationHome, target: 'magazine' },
         { label: 'Hub One', href: ROUTES.hubOne, target: 'hub' },
         { label: 'History of Aviation', href: ROUTES.publicHistory, target: 'history' },
         { label: 'Aviation News', href: ROUTES.publicNews, target: 'news' },

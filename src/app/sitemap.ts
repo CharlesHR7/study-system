@@ -21,6 +21,7 @@ const PUBLIC_PATHS = [
   '/handbook',
   '/become-ap',
   '/become-mma',
+  '/aviation',
   '/aviation-news',
   '/aviation-history',
   '/investigation-cases',
@@ -34,8 +35,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages: MetadataRoute.Sitemap = PUBLIC_PATHS.map((path) => ({
     url: `${BASE}${path}`,
     lastModified: now,
-    changeFrequency: path === '/' || path === '/aviation-news' ? 'weekly' : 'monthly',
-    priority: path === '/' ? 1 : 0.7,
+    changeFrequency: path === '/' || path === '/aviation' || path === '/aviation-news' ? 'weekly' : 'monthly',
+    priority: path === '/' ? 1 : path === '/aviation' ? 0.8 : 0.7,
   }));
   // Artigos públicos da Aviation News (fase 1 editorial, 19/dez/2026).
   const posts = await getPublishedNews();
