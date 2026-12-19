@@ -45,8 +45,8 @@ export const HISTORY_LINES = [
   { slug: 'japan-combat', nation: 'japan', planned: 'First entries in preparation: Mitsubishi A6M Zero · Nakajima Ki-43 Hayabusa · Mitsubishi G4M Betty', label: 'Japan — Combat' },
   { slug: 'france-combat', nation: 'france', planned: 'First entries in preparation: Nieuport 11 · SPAD S.XIII', label: 'France — Combat' },
   { slug: 'italy-combat', nation: 'italy', planned: 'First entries in preparation: Macchi C.202 Folgore · Macchi C.205 Veltro · Savoia-Marchetti SM.79 Sparviero', label: 'Italy — Combat' },
-  { slug: 'transport', nation: 'civil', planned: 'First entries in preparation: Ford Trimotor · Junkers Ju 52 · Douglas DC-3', label: 'Transport — Civil' },
-  { slug: 'military-transport', nation: 'civil', planned: 'First entries in preparation: Douglas C-47 Skytrain · Lockheed C-130 Hercules · Lockheed C-5 Galaxy', label: 'Transport — Military' },
+  { slug: 'transport', nation: 'civil', planned: 'Next in preparation: Ford Trimotor · Junkers Ju 52 · Lockheed Constellation · Boeing 727', label: 'Transport — Civil' },
+  { slug: 'military-transport', nation: 'civil', planned: 'Next in preparation: Douglas C-47 Skytrain · Lockheed C-5 Galaxy · Boeing C-17 Globemaster III', label: 'Transport — Military' },
   { slug: 'embraer-transport', nation: 'brazil', planned: 'First entries in preparation: EMB-110 Bandeirante · EMB-120 Brasília · ERJ-145', label: 'Embraer — Transport' },
   { slug: 'embraer-combat', nation: 'brazil', planned: 'First entries in preparation: A-29 Super Tucano · A-1 AMX', label: 'Embraer — Combat' },
 ] as const;
@@ -200,7 +200,7 @@ export const HISTORY_ROLES = [
   { id: 'attack', label: 'Attack / Ground attack', plannedNote: null },
   { id: 'strike-bomber', label: 'Strike / Bomber', plannedNote: null },
   { id: 'reconnaissance', label: 'Reconnaissance', plannedNote: null },
-  { id: 'transport', label: 'Transport', plannedNote: 'Ford Trimotor · Junkers Ju 52 · Douglas DC-3 in preparation' },
+  { id: 'transport', label: 'Transport', plannedNote: 'DC-3 · 707 · 737 · 747 · DC-10 · A320 · ATR 72 · C-130 in preparation' },
   { id: 'trainer', label: 'Trainer', plannedNote: 'Training aircraft join as their entries are written' },
   { id: 'helicopter', label: 'Helicopter', plannedNote: 'Rotary-wing entries join as their stories are written' },
 ] as const;
@@ -216,6 +216,9 @@ export const HISTORY_ROLE_LABEL: Record<string, string> = Object.fromEntries(
  *  enquadra três trabalhos — caça de penetração, nuclear, RF-101 de
  *  reconhecimento, o mais longevo). Ordem: designações longas primeiro. */
 const HISTORY_ROLE_PATTERNS: { role: HistoryRoleId; designations: string[] }[] = [
+  // Transporte civil/militar (lote 19/dez/2026): designações longas
+  // primeiro (DC-10 antes de DC-3 não colide, mas a ordem protege).
+  { role: 'transport', designations: ['DC-10', 'ATR 72', 'C-130', 'DC-3', 'A320', '707', '737', '747'] },
   { role: 'strike-bomber', designations: ['F-111'] },
   { role: 'reconnaissance', designations: ['F-101'] },
   { role: 'interceptor', designations: ['P-38', 'F-102', 'F-104', 'F-106'] },

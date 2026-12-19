@@ -32,7 +32,7 @@ const patterns = [];
 for (const m of lib.matchAll(/role: '([a-z-]+)',\s*\n?\s*designations: \[([^\]]*)\]/g)) {
   patterns.push({ role: m[1], designations: [...m[2].matchAll(/'([^']+)'/g)].map((x) => x[1]) });
 }
-check('padrões extraídos da fonte (7 papéis com entradas)', patterns.length === 7);
+check('padrões extraídos da fonte (8 papéis com entradas)', patterns.length === 8);
 const esc = (d) => d.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function roleForEntry(title) {
   for (const { role, designations } of patterns)
@@ -72,7 +72,15 @@ check('contagens: fighter 15', counts.fighter === 15);
 check('contagens: interceptor 4', counts.interceptor === 4);
 check('contagens: fighter-bomber 3, attack 2', counts['fighter-bomber'] === 3 && counts.attack === 2);
 check('contagens: multirole/strike/recon 1 cada', counts.multirole === 1 && counts['strike-bomber'] === 1 && counts.reconnaissance === 1);
-check('contagens: transport/trainer/helicopter 0 (Planned)', !counts.transport && !counts.trainer && !counts.helicopter);
+check('contagens: transport/trainer/helicopter 0 nas 32 (Planned até publicar)', !counts.transport && !counts.trainer && !counts.helicopter);
+// Lote transporte 19/dez/2026: as 8 designações classificam Transport.
+for (const t of [
+  'Douglas DC-3, 1935 — X', 'Boeing 707, 1954 — X', 'Boeing 737, 1967 — X',
+  'Boeing 747, 1969 — X', 'McDonnell Douglas DC-10, 1970 — X',
+  'Airbus A320, 1987 — X', 'ATR 72, 1988 — X', 'Lockheed C-130 Hercules, 1954 — X',
+]) check(`transporte: ${t.split(',')[0]} → transport`, roleForEntry(t) === 'transport');
+// Colecção Airlines derivada da linha civil no portal.
+check('portal: Airlines deriva de line=transport', portal.includes("e.line !== 'transport'") && portal.includes("e.line === 'transport'"));
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

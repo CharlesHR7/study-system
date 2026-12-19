@@ -88,6 +88,11 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       // Colecção derivada do campo manufacturer (19/dez/2026): quem
       // fabricou os aviões da linha do tempo, sem categoria própria.
       if (!e.manufacturer) return false;
+    } else if (category === 'airline') {
+      // Colecção Airlines derivada (19/dez/2026, lote transporte):
+      // os aviões de linha aérea da linha civil (line=transport)
+      // mais eventuais entradas de companhia (category=airline).
+      if (e.category !== 'airline' && e.line !== 'transport') return false;
     } else if (category !== 'all' && e.category !== category) return false;
     const q = query.trim().toLowerCase();
     if (!q) return true;
@@ -194,8 +199,8 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       {
         id: 'airline',
         label: 'Airlines',
-        hint: 'The carriers that shaped air transport',
-        count: entries.filter((e) => e.category === 'airline').length,
+        hint: 'The airliners that shaped air transport',
+        count: entries.filter((e) => e.category === 'airline' || e.line === 'transport').length,
         countLabel: '',
       },
       {
