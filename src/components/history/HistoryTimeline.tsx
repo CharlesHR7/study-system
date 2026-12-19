@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import Link from 'next/link';
 import { ChevronDown, Search, X } from 'lucide-react';
 
 import {
@@ -61,7 +62,14 @@ const RECENT_COUNT = 3;
  * ano/categoria/título + 1.º parágrafo; expandido, foto e texto.
  * Superfície editorial: inglês fixo (regra da casa).
  */
-export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem[] }) {
+export default function HistoryTimeline({
+  entries,
+  entryHref,
+}: {
+  entries: HistoryEntryItem[];
+  /** Página pública da entrada (portal público, 19/dez/2026). */
+  entryHref?: (e: HistoryEntryItem) => string;
+}) {
   const recent = useMemo(() => {
     return [...entries]
       .sort((a, b) => (a.createdAt < b.createdAt ? 1 : a.createdAt > b.createdAt ? -1 : 0))
@@ -313,6 +321,14 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
               </details>
             )}
           </div>
+        )}
+        {entryHref && (
+          <Link
+            href={entryHref(e)}
+            className="mt-3 inline-block text-sm font-bold text-[#d97706]"
+          >
+            Open entry page →
+          </Link>
         )}
       </div>
     );

@@ -149,8 +149,9 @@ function useShelves(): Shelf[] {
       href: '/#house',
       items: [
         { label: 'Hub One', href: ROUTES.hubOne, target: 'hub' },
-        { label: 'History of Aviation', href: ROUTES.history, target: 'history' },
-        { label: 'Aviation News', href: ROUTES.news, target: 'news' },
+        { label: 'History of Aviation', href: ROUTES.publicHistory, target: 'history' },
+        { label: 'Aviation News', href: ROUTES.publicNews, target: 'news' },
+        { label: 'Investigation Cases', href: ROUTES.publicCases, target: 'cases' },
         { label: 'Reference Library', href: ROUTES.library, target: 'library' },
         { label: 'Part-66 Handbook', href: ROUTES.handbook, target: 'handbook' },
         { label: t('shRankT'), href: ROUTES.ranking, target: 'ranking' },

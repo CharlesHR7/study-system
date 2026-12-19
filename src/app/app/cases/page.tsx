@@ -39,6 +39,9 @@ export default async function CasesPage() {
               Known investigations, read with a mechanic&rsquo;s eyes — what happened, what the
               investigation found, and the maintenance lesson that changed the industry.
             </p>
+            <p className="mt-1 text-sm">
+              <Link href="/investigation-cases" className="font-semibold text-[#d97706]">Open the public Cases →</Link>
+            </p>
           </div>
         </div>
       </div>

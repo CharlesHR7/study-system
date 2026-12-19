@@ -17,9 +17,12 @@ import type { InvestigationCase } from '@/lib/cases';
 export function CasesExplorer({
   cases,
   agencies,
+  caseHref,
 }: {
   cases: InvestigationCase[];
   agencies: { agency: string; count: number }[];
+  /** Página pública do caso (portal público, 19/dez/2026). */
+  caseHref?: (c: InvestigationCase) => string;
 }) {
   const [agency, setAgency] = useState<string | null>(null);
   const [mrmOnly, setMrmOnly] = useState(false);
@@ -190,6 +193,13 @@ export function CasesExplorer({
                     ))}
                   </ul>
                 </div>
+              </div>
+            ) : null}
+            {caseHref ? (
+              <div className="px-5 pb-5 sm:px-6">
+                <Link href={caseHref(c)} className="text-sm font-bold text-[#b45309]">
+                  Open case page →
+                </Link>
               </div>
             ) : null}
           </article>
