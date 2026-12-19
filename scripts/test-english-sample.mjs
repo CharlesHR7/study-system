@@ -10,4 +10,6 @@ check('chunks+missao+gabarito', page.includes('Os 5 chunks') && page.includes('M
 check('cta source', page.includes('/auth/register?source=english_sample'));
 check('allowlist', read('src/app/api/auth/register/route.ts').includes("'english_sample'"));
 check('sitemap', read('src/app/sitemap.ts').includes("'/english-for-mechanics'"));
+check('linha honesta antes do cta', page.includes('Built on evidence. Driven by practice.') && page.indexOf('Built on evidence') < page.indexOf('Criar conta grátis'));
+check('sem nome Assimil', !/assimil/i.test(page));
 process.exit(failures?1:0);

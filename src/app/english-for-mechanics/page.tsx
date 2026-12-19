@@ -321,6 +321,18 @@ export default function EnglishForMechanicsPage() {
 
         {LESSONS.map((l) => <LessonBlock key={l.n} l={l} />)}
 
+        <section className="rounded-[30px] border border-orange-200 bg-orange-50 px-5 py-7 md:px-10 md:py-9">
+          <p className="text-xs font-bold tracking-[0.18em] text-orange-600 uppercase">A parte honesta</p>
+          <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-[#0c1f3f]">Built on evidence. Driven by practice.</h2>
+          <p className="mt-3 text-slate-700 max-w-3xl">
+            O método usa técnicas com suporte em pesquisa — diálogos progressivos, ouvir, repetir,
+            falar em voz alta desde a primeira lição. As lições dão a estrutura e as ferramentas.
+            Mas nenhum professor e nenhum método fazem a sua parte por você: o progresso vem de
+            aparecer todo dia, praticar e usar o que aprendeu. Sem atalhos, sem magia — se você
+            não praticar, não vai melhorar. Nenhum curso muda isso.
+          </p>
+        </section>
+
         <section className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? O curso completo continua daqui.</h2>
           <p className="mt-3 text-slate-200 max-w-xl mx-auto">
