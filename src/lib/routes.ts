@@ -311,6 +311,7 @@ export const ROUTES = {
   // Biblioteca de Referências (nível do guarda-chuva): documentos
   // públicos hospedados pra download, sempre a edição atual.
   library: '/app/library',
+  english: '/app/english',
 
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',

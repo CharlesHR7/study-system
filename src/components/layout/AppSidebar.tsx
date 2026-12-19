@@ -197,7 +197,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
       titleKey: 'shEnglish',
       tag: 'SHELF 07',
       items: [
-        { label: 'English for Mechanics', href: '/english-for-mechanics' },
+        { label: 'English for Mechanics', href: ROUTES.english },
       ],
     },
   ];

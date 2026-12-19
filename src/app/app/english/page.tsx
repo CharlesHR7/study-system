@@ -1,0 +1,44 @@
+import Link from 'next/link';
+import { ENGLISH_LESSONS, ENGLISH_LEVELS, ENGLISH_MAP, ENGLISH_RECAPS } from '@/lib/english-course';
+export const metadata = { title: 'English for Mechanics — curso completo | Hangar 101' };
+export default function EnglishCoursePage() {
+  const done = new Set(ENGLISH_LESSONS.map((l) => l.n));
+  return (
+    <div className="page-shell space-y-6">
+      <header className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10">
+        <p className="text-xs font-bold tracking-[0.2em] text-orange-400 uppercase">Shelf 07 · English for Mechanics</p>
+        <h1 className="mt-3 text-3xl md:text-4xl font-extrabold">Inglês da vida real, dentro da aviação.</h1>
+        <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios e missão real. Você fala desde a primeira lição. <b>Nível 0 grátis para contas registadas</b> — as lições 1–12 já estão no ar, as seguintes entram em doses.</p>
+        <p className="mt-2 text-sm text-slate-300">Módulo de entrevista dentro do curso: tell me about yourself até questions for them.</p>
+      </header>
+      {ENGLISH_LEVELS.map((lv) => (
+        <section key={lv.level} className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 md:px-8 shadow-sm">
+          <h2 className="text-xl font-extrabold text-[#0c1f3f]">Nível {lv.level} · {lv.name} <span className="text-orange-600 text-sm">{lv.cefr} · Lições {lv.from}–{lv.to}</span></h2>
+          <p className="mt-1 text-slate-600">{lv.goal}</p>
+          <div className="mt-4 grid sm:grid-cols-2 gap-2">
+            {ENGLISH_MAP.filter((m) => m.level === lv.level).map((m) => done.has(m.n) ? (
+              <Link key={m.n} href={`/app/english/${m.n}`} className="rounded-xl border border-orange-200 bg-orange-50 px-4 py-3 hover:bg-orange-100">
+                <b className="text-[#0c1f3f]">{m.n}. {ENGLISH_LESSONS.find((l) => l.n === m.n)?.title}</b>
+                <span className="block text-sm text-slate-600">No ar · áudio + exercícios + missão</span>
+              </Link>
+            ) : (
+              <div key={m.n} className="rounded-xl border border-dashed border-slate-300 px-4 py-3 text-slate-500">
+                <b>{m.n}. {m.title}</b><span className="block text-sm">{m.focus} · em produção</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))}
+      <section className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-7 md:px-8">
+        <h2 className="text-2xl font-extrabold">Fim do módulo — o que você já sabe dizer</h2>
+        <p className="mt-1 text-slate-300">Depois das 12 lições, sem aula chata de gramática: só frase pronta que sai da boca no hangar. Diga todas em voz alta.</p>
+        <div className="mt-4 grid sm:grid-cols-2 gap-2">{ENGLISH_RECAPS['0'].map((c) => <p key={c} className="rounded-xl bg-white/10 px-4 py-2.5 font-semibold">{c}</p>)}</div>
+      </section>
+      <section className="rounded-[30px] bg-orange-50 border border-orange-200 px-5 py-6 md:px-8">
+        <h2 className="text-xl font-extrabold text-[#0c1f3f]">Módulo de entrevista</h2>
+        <p className="mt-1 text-slate-700">5 lições para praticar entrevista sem frase de livro: Tell me about yourself · Your experience · Why do you want this job? · A difficult situation · Questions for them.</p>
+        <Link href="/app/english/interview" className="mt-3 inline-block rounded-full bg-orange-500 px-5 py-2 font-bold text-white">Abrir módulo de entrevista</Link>
+      </section>
+    </div>
+  );
+}

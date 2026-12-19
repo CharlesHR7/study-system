@@ -187,7 +187,7 @@ check(
 const KNOWN_ROUTE_KEYS = new Set([
   'appHome', 'notifications', 'ranking', 'plans', 'logbook', 'account',
   'instructions', 'help', 'feedback', 'becomeAme', 'becomeAp', 'becomeMma',
-  'hubOne', 'forum', 'history', 'news', 'cases', 'library', 'training', 'fam', 'myHangar',
+  'hubOne', 'english', 'forum', 'history', 'news', 'cases', 'library', 'training', 'fam', 'myHangar',
   'compassSheets', 'famCourse', 'landing',
 ]);
 const usedKeys = [...sidebar.matchAll(/ROUTES\.(\w+)/g)].map((m) => m[1]);

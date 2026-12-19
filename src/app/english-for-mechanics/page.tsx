@@ -336,8 +336,9 @@ export default function EnglishForMechanicsPage() {
         <section className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? O curso completo continua daqui.</h2>
           <p className="mt-3 text-slate-200 max-w-xl mx-auto">
-            Crie sua conta grátis e continue: o curso completo vive dentro do Hangar 101,
-            junto do banco de questões da sua licença. Inglês e licença, na mesma casa.
+            Crie sua conta grátis e continue: são 100 lições em 5 níveis dentro do Hangar 101 —
+            Nível 0 grátis para registados, lições 1–12 já no ar, mais o módulo de entrevista.
+            Inglês e licença, na mesma casa.
           </p>
           <Link href="/auth/register?source=english_sample"
             className="mt-5 inline-block rounded-full bg-orange-500 hover:bg-orange-600 px-7 py-3 font-bold text-white">
