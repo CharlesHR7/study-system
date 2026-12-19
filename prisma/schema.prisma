@@ -967,6 +967,7 @@ model NewsPost {
   id           String    @id @default(cuid())
   title        String
   body         String
+  deepDive     String?   // estudo a fundo opcional (Deep dive recolhível no post)
   imageUrl     String?   // foto histórica/ilustração servida de /editorial/... (opcional)
   imageCaption String?   // legenda da imagem, com crédito (opcional)
   published    Boolean   @default(false)

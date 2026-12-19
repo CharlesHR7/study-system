@@ -11,6 +11,7 @@ type Post = {
   id: string;
   title: string;
   body: string;
+  deepDive: string | null;
   imageUrl: string | null;
   imageCaption: string | null;
   published: boolean;
@@ -28,6 +29,7 @@ function NewsAdmin() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
+  const [deepDive, setDeepDive] = useState('');
   const [imageUrl, setImageUrl] = useState('');
   const [imageCaption, setImageCaption] = useState('');
   const [published, setPublished] = useState(true);
@@ -51,6 +53,7 @@ function NewsAdmin() {
     setEditingId(null);
     setTitle('');
     setBody('');
+    setDeepDive('');
     setImageUrl('');
     setImageCaption('');
     setPublished(true);
@@ -60,7 +63,7 @@ function NewsAdmin() {
     e.preventDefault();
     setBusy(true); setMsg('');
     try {
-      const payload = { title, body, imageUrl, imageCaption, published };
+      const payload = { title, body, deepDive, imageUrl, imageCaption, published };
       const r = editingId
         ? await fetch('/api/admin/news', { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: editingId, ...payload }) })
         : await fetch('/api/admin/news', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
@@ -145,6 +148,13 @@ function NewsAdmin() {
           maxLength={20000}
           required
         />
+        <textarea
+          value={deepDive}
+          onChange={(e) => setDeepDive(e.target.value)}
+          placeholder="Deep dive (optional, in English) — study section shown collapsed under the story. Blank lines separate paragraphs; lines starting with ## become headings."
+          className="h-44 w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-[#0d213f] placeholder:text-[#94a3b8]"
+          maxLength={40000}
+        />
         <input
           value={imageUrl}
           onChange={(e) => setImageUrl(e.target.value)}
@@ -205,7 +215,7 @@ function NewsAdmin() {
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => { setEditingId(p.id); setTitle(p.title); setBody(p.body); setImageUrl(p.imageUrl ?? ''); setImageCaption(p.imageCaption ?? ''); setPublished(p.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                  onClick={() => { setEditingId(p.id); setTitle(p.title); setBody(p.body); setDeepDive(p.deepDive ?? ''); setImageUrl(p.imageUrl ?? ''); setImageCaption(p.imageCaption ?? ''); setPublished(p.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
                   className="rounded-lg border border-[#d7dee8] px-3 py-1.5 text-xs font-semibold text-[#0d213f]"
                 >
                   Edit
