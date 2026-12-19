@@ -70,6 +70,7 @@ const LESSONS: Lesson[] = [
     n: 'Lição 5', title: 'Tools: The Names — Ferramentas: os nomes',
     outcome: 'Hoje você sai capaz de nomear as ferramentas mais comuns e pedir uma emprestada — sem apontar e sem travar.',
     img: '/english/tools-names.webp', imgAlt: 'Ferramentas de mecânico etiquetadas em inglês sobre a bancada',
+    audio: '/english/lesson5-dialogue.mp3',
     dialogue: [
       { who: 'Mike', en: 'OK, Rafael. Open your toolbox. What do you have?', pt: 'OK, Rafael. Abra sua caixa de ferramentas. O que você tem?' },
       { who: 'Rafael', en: 'Wrenches, sockets, screwdrivers…', pt: 'Chaves de boca, soquetes, chaves de fenda…' },

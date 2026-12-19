@@ -190,6 +190,16 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         { label: 'Reference Library', href: ROUTES.library },
       ],
     },
+    {
+      // 19/dez/2026 (Charles): prateleira própria do curso de inglês,
+      // a ligar às 2 lições de amostra públicas.
+      id: 'english',
+      titleKey: 'shEnglish',
+      tag: 'SHELF 07',
+      items: [
+        { label: 'English for Mechanics', href: '/english-for-mechanics' },
+      ],
+    },
   ];
 
   // Etapa 2 do redesign (16/dez/2026): a zona My Hangar passa a ser a
