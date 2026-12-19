@@ -116,7 +116,7 @@ export async function POST(req: Request) {
 
   // Funil revista→estudo (19/dez/2026): origem do cadastro, allowlist,
   // fail-soft — sem a tabela FunnelEvent o cadastro nasce igual.
-  const SIGNUP_SOURCES = ['aviation_news', 'history', 'investigation_cases', 'aviation_home'];
+  const SIGNUP_SOURCES = ['aviation_news', 'history', 'investigation_cases', 'aviation_home', 'english_sample'];
   const signupSource = typeof source === 'string' && SIGNUP_SOURCES.includes(source) ? source : null;
   await recordFunnelEvent({ name: 'signup_complete', userId: user.id, meta: signupSource ? { source: signupSource } : null });
 

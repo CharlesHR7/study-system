@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+let failures=0; const check=(l,c)=>{console.log(`${c?'  ok ':'FAIL '} ${l}`); if(!c)failures++;};
+const read=p=>fs.readFileSync(p,'utf8');
+const page=read('src/app/english-for-mechanics/page.tsx');
+check('2 licoes', page.includes('First Day at the Hangar') && page.includes('Tools: The Names'));
+check('audio licao1', page.includes('/english/lesson1-dialogue.mp3') && fs.existsSync('public/english/lesson1-dialogue.mp3'));
+check('imagens', fs.existsSync('public/english/first-day.webp') && fs.existsSync('public/english/tools-names.webp'));
+check('chunks+missao+gabarito', page.includes('Os 5 chunks') && page.includes('Missão no hangar') && page.includes('Gabarito'));
+check('cta source', page.includes('/auth/register?source=english_sample'));
+check('allowlist', read('src/app/api/auth/register/route.ts').includes("'english_sample'"));
+check('sitemap', read('src/app/sitemap.ts').includes("'/english-for-mechanics'"));
+process.exit(failures?1:0);
