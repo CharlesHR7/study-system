@@ -1,19 +1,17 @@
-import type { NewsLike } from '@/lib/news-public';
+import { newsImage, type NewsLike } from '@/lib/news-public';
 
 /** Corpo do artigo + Deep dive colapsável — partilhado público/app. */
 export function NewsArticleBody({ post }: { post: NewsLike }) {
   return (
     <>
-      {post.imageUrl && (
+      {newsImage(post) && (
         <figure className="mt-3">
           <img
-            src={post.imageUrl}
-            alt={post.imageCaption ?? post.title}
+            src={newsImage(post)!.url}
+            alt={newsImage(post)!.caption}
             className="w-full rounded-2xl border border-[#d7dee8] object-cover"
           />
-          {post.imageCaption && (
-            <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">{post.imageCaption}</figcaption>
-          )}
+          <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">{newsImage(post)!.caption}</figcaption>
         </figure>
       )}
       <div className="mt-2 space-y-3 text-[15px] leading-relaxed text-[#334155]">

@@ -77,3 +77,31 @@ export function relatedNews<T extends NewsLike>(posts: T[], current: T, limit = 
   const rest = others.filter((p) => newsCategory(p) !== cat);
   return [...same, ...rest].slice(0, limit);
 }
+
+/**
+ * Imagem da notícia (Charles, 19/dez/2026): imageUrl do post manda;
+ * sem ela, mapa por tipo/sistema no título com fotos CC/PD verificadas
+ * em /editorial/news-*.jpg (crédito na legenda). ZERO SQL.
+ */
+const NEWS_IMAGES: { pattern: RegExp; url: string; caption: string }[] = [
+  { pattern: /\bA350\b/i, url: '/editorial/news-a350-900.jpg', caption: 'An Airbus A350-900. Photo: Julian Herzog, CC BY 4.0, via Wikimedia Commons.' },
+  { pattern: /\bA220\b/i, url: '/editorial/news-a220.jpg', caption: 'An Airbus A220-300. Photo: Romain Coupy, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /Citation Mustang|Model 510/i, url: '/editorial/news-citation-mustang.jpg', caption: 'A Cessna Citation Mustang. Photo: N7912, CC BY 3.0, via Wikimedia Commons.' },
+  { pattern: /\b757\b/i, url: '/editorial/news-boeing-757.jpg', caption: 'A Boeing 757-200. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /GP72|Engine Alliance/i, url: '/editorial/news-gp7200.jpg', caption: 'An Engine Alliance GP7200, the A380 engine at the centre of the directive. Photo: Dr Brains, CC0, via Wikimedia Commons.' },
+  { pattern: /CFM56/i, url: '/editorial/news-cfm56.jpg', caption: 'A CFM56 high-bypass turbofan. Photo: Manasseh Diverson, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /\bA320neo\b/i, url: '/editorial/news-a320neo.jpg', caption: 'An Airbus A320neo. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /\bA320\b/i, url: '/editorial/airbus-a320-swiss-zurich.jpg', caption: 'A Swiss Airbus A320 climbs out of Zurich Airport. Photo: Metodi Simeonov, CC0, via Wikimedia Commons.' },
+  { pattern: /\bA330\b|\bA340\b/i, url: '/editorial/news-a330.jpg', caption: 'An Airbus A330-900. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /\b787\b/i, url: '/editorial/news-boeing-787.jpg', caption: 'A Boeing 787-9 Dreamliner. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /Embraer|E195|E2\b/i, url: '/editorial/news-embraer-e2.jpg', caption: 'An Embraer E195-E2 at Le Bourget. Photo: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /\bH160\b/i, url: '/editorial/news-h160.jpg', caption: 'An Airbus H160 helicopter. Photo: Domenjod, CC BY-SA 4.0, via Wikimedia Commons.' },
+  { pattern: /Elixir/i, url: '/editorial/news-light-sport.jpg', caption: 'A light sport aircraft of the class covered by the directive. Photo: Cavebear42, CC BY-SA 3.0, via Wikimedia Commons.' },
+  { pattern: /\b737\b/i, url: '/editorial/boeing-737-800-arkefly.jpg', caption: 'A Boeing 737-800. Photo: Danny-14-soetje, public domain, via Wikimedia Commons.' },
+];
+
+export function newsImage(post: Pick<NewsLike, 'title' | 'imageUrl' | 'imageCaption'>): { url: string; caption: string } | null {
+  if (post.imageUrl) return { url: post.imageUrl, caption: post.imageCaption ?? post.title };
+  for (const img of NEWS_IMAGES) if (img.pattern.test(post.title)) return { url: img.url, caption: img.caption };
+  return null;
+}

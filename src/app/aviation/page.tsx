@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ArrowRight, Clock3, Newspaper, Rss } from 'lucide-react';
 
 import { getHistoryTimeline, getPublishedNews, formatEditorialDate } from '@/lib/editorial';
-import { newsCategory, newsExcerpt, newsPath } from '@/lib/news-public';
+import { newsCategory, newsExcerpt, newsImage, newsPath } from '@/lib/news-public';
 import { historyExcerpt, historyPath } from '@/lib/history-public';
 import { CASES } from '@/lib/cases';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -147,9 +147,9 @@ export default async function AviationHomePage() {
                     key={p.id}
                     className="flex flex-col overflow-hidden rounded-3xl border border-[#d7dee8] bg-white shadow-sm"
                   >
-                    {p.imageUrl ? (
+                    {newsImage(p) ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={p.imageUrl} alt={p.imageCaption ?? ''} className="h-36 w-full object-cover" loading="lazy" />
+                      <img src={newsImage(p)!.url} alt={newsImage(p)!.caption} className="h-36 w-full object-cover" loading="lazy" />
                     ) : (
                       <div className="flex h-36 items-center justify-center bg-[#0b1e3a]">
                         <Newspaper className="h-8 w-8 text-[#f59e0b]" />
@@ -184,9 +184,9 @@ export default async function AviationHomePage() {
                   <Link href="/aviation-news" className="text-sm font-bold text-[#d97706]">More →</Link>
                 </div>
                 <Link href={newsPath(featuredNews)} className="group mt-4 block">
-                  {featuredNews.imageUrl && (
+                  {newsImage(featuredNews) && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={featuredNews.imageUrl} alt={featuredNews.imageCaption ?? ''} className="h-44 w-full rounded-2xl object-cover" loading="lazy" />
+                    <img src={newsImage(featuredNews)!.url} alt={newsImage(featuredNews)!.caption} className="h-44 w-full rounded-2xl object-cover" loading="lazy" />
                   )}
                   <div className="mt-3 font-display text-base font-bold leading-snug text-[#0d213f] group-hover:text-[#b45309]">
                     {featuredNews.title}

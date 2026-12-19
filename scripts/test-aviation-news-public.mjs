@@ -48,3 +48,10 @@ check('zero SQL: sem campo slug/category em NewsPost', !/model NewsPost \{[^}]*\
 
 console.log(failures ? `\n${failures} FAIL` : '\nALL PASS');
 process.exit(failures ? 1 : 0);
+
+// Imagens nos cartões (Charles, 19/dez/2026)
+check('newsImage: mapa por tipo + imageUrl manda', lib.includes('export function newsImage') && lib.includes('news-a350-900.jpg'));
+for (const f of ['news-a350-900','news-a220','news-citation-mustang','news-boeing-757','news-gp7200','news-a330','news-boeing-787','news-embraer-e2','news-h160','news-cfm56','news-a320neo','news-light-sport'])
+  check(`imagem editorial ${f}`, fs.existsSync(`public/editorial/${f}.jpg`));
+check('índice mostra imagem do cartão', index.includes('newsImage(p)'));
+check('artigo mostra imagem+legenda', read('src/components/news/NewsArticleBody.tsx').includes('newsImage(post)'));

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Newspaper, Rss } from 'lucide-react';
 
 import { getPublishedNews, formatEditorialDate } from '@/lib/editorial';
-import { newsCategory, newsExcerpt, newsPath } from '@/lib/news-public';
+import { newsCategory, newsExcerpt, newsImage, newsPath } from '@/lib/news-public';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 export const dynamic = 'force-dynamic';
@@ -64,7 +64,12 @@ export default async function PublicAviationNewsPage() {
         ) : (
           <div className="space-y-4">
             {posts.map((p) => (
-              <article key={p.id} className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
+              <article key={p.id} className="overflow-hidden rounded-[26px] border border-[#d7dee8] bg-white shadow-sm">
+                {newsImage(p) && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={newsImage(p)!.url} alt={newsImage(p)!.caption} className="h-44 w-full object-cover" loading="lazy" />
+                )}
+                <div className="p-6">
                 <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
                   {newsCategory(p)} · {formatEditorialDate(p.publishedAt ?? p.createdAt)}
                 </div>
@@ -75,6 +80,7 @@ export default async function PublicAviationNewsPage() {
                 <Link href={newsPath(p)} className="mt-3 inline-block text-sm font-bold text-[#d97706]">
                   Read the story{p.deepDive ? ' + Deep dive' : ''} →
                 </Link>
+                </div>
               </article>
             ))}
           </div>
