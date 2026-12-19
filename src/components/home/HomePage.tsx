@@ -823,9 +823,14 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
             </div>
           )}
           <div className="flex flex-wrap gap-3">
-            <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
-              <Link href={ROUTES.publicNews} data-funnel-shelf="magazine" data-funnel-target="news" className="flex items-center gap-2">
-                {t('mgAllNews')} <ArrowRight className="h-4 w-4" />
+            <Button asChild className="rounded-full bg-[#f59e0b] text-[#0b1e3a] hover:bg-[#fbbf24]">
+              <Link href={ROUTES.aviationHome} data-funnel-shelf="magazine" data-funnel-target="magazine-home" className="flex items-center gap-2">
+                {t('mgOpen')} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicNews} data-funnel-shelf="magazine" data-funnel-target="news">
+                {t('mgAllNews')}
               </Link>
             </Button>
             <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
