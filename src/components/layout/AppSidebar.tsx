@@ -293,8 +293,16 @@ export default function AppSidebar({ collapsed = false }: { collapsed?: boolean 
 
   return (
     <>
-      {/* Móvel: botão + painel recolhível acima do conteúdo */}
-      <div className="mb-4 lg:hidden">
+      {/* Móvel: botão Menu FIXO sob o cabeçalho (sticky) + painel em
+          OVERLAY com rolagem interna. Antes o painel vivia no fluxo:
+          abrir o menu empurrava destaques e conteúdo vários ecrãs
+          para baixo e o botão perdia-se na rolagem — "os destaques
+          tavam perturbando a vista dos menus" (dono, 19/dez/2026,
+          no telemóvel). Agora o botão fica sempre visível/tocável
+          sob o cabeçalho, o painel abre POR CIMA do conteúdo sem
+          deslocar nada, e a lista longa rola dentro do próprio
+          painel. Desktop intacto. */}
+      <div className="sticky top-[4.25rem] z-20 mb-4 lg:hidden">
         <button
           type="button"
           onClick={() => setMobileOpen((v) => !v)}
@@ -308,7 +316,7 @@ export default function AppSidebar({ collapsed = false }: { collapsed?: boolean 
           />
         </button>
         {mobileOpen && (
-          <div className="mt-2 rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm">
+          <div className="absolute inset-x-0 top-full z-20 mt-2 max-h-[calc(100dvh-10rem)] overflow-y-auto overscroll-contain rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-xl">
             <SidebarNav onNavigate={() => setMobileOpen(false)} />
           </div>
         )}

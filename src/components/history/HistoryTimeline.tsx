@@ -314,7 +314,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
   }
 
   const chipCls = (active: boolean) =>
-    `rounded-full px-3 py-1 text-xs font-bold ${
+    `shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-xs font-bold ${
       active
         ? 'bg-[#0b1e3a] text-white'
         : 'border border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
@@ -344,29 +344,33 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
         )}
       </div>
 
-      {/* Directórios — Manufacturers / Airlines / Milestones */}
+      {/* Directórios — Manufacturers / Airlines / Milestones.
+          No telemóvel os três cartões ficam LADO A LADO e compactos
+          (sem a frase de ajuda): empilhados a largura inteira
+          ocupavam ~270px e empurravam filtros e destaques para
+          baixo do ecrã (dono, 19/dez/2026). Desktop como sempre. */}
       <div>
         <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">Collections</div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+        <div className="grid grid-cols-3 gap-2">
           {directories.map((d) => (
             <button
               key={d.id}
               type="button"
               onClick={() => setCategory(category === d.id ? 'all' : d.id)}
               aria-pressed={category === d.id}
-              className={`rounded-2xl border p-3 text-left shadow-sm ${
+              className={`rounded-2xl border p-2.5 text-left shadow-sm sm:p-3 ${
                 category === d.id
                   ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
                   : 'border-[#d7dee8] bg-white hover:bg-[#f7f8fa]'
               }`}
             >
-              <span className="block font-display text-base font-extrabold">
+              <span className="block font-display text-sm font-extrabold sm:text-base">
                 {d.label}
-                <span className={`ml-2 text-xs font-bold ${category === d.id ? 'text-[#f59e0b]' : 'text-[#64748b]'}`}>
+                <span className={`block text-xs font-bold sm:ml-2 sm:inline ${category === d.id ? 'text-[#f59e0b]' : 'text-[#64748b]'}`}>
                   {d.countLabel}
                 </span>
               </span>
-              <span className={`mt-0.5 block text-xs ${category === d.id ? 'text-[#cbd5e1]' : 'text-[#64748b]'}`}>
+              <span className={`mt-0.5 hidden text-xs sm:block ${category === d.id ? 'text-[#cbd5e1]' : 'text-[#64748b]'}`}>
                 {d.hint}
                 {d.count === 0 ? ' — planned, first stories in preparation.' : ''}
               </span>
@@ -376,7 +380,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       </div>
 
       {/* Eras — filtro derivado do ano */}
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(era === 'all')} onClick={() => setEra('all')}>
           All eras
         </button>
@@ -394,7 +398,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       </div>
 
       {/* Função — filtro por papel da aeronave (19/dez/2026) */}
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <span className="text-xs font-bold uppercase tracking-wide text-[#64748b]">Role</span>
         <button type="button" className={chipCls(role === 'all')} onClick={() => setRole('all')}>
           All roles
@@ -416,7 +420,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       </div>
 
       {/* Vista + expandir/recolher */}
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
           By development line
         </button>
@@ -426,7 +430,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
         <button type="button" className={chipCls(view === 'timeline')} onClick={() => setView('timeline')}>
           Full timeline
         </button>
-        <span className="ml-auto flex gap-2">
+        <span className="flex shrink-0 gap-2 sm:ml-auto">
           <button
             type="button"
             onClick={() => expandAll(filtering ? filteredAll : entries)}
@@ -471,7 +475,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
           </p>
           {category === 'manufacturers' ? (
             <>
-              <nav aria-label="Manufacturers" className="flex flex-wrap gap-2">
+              <nav aria-label="Manufacturers" className="flex gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
                 {manufacturerGroups.map((g) => (
                   <a
                     key={g.name}
@@ -529,7 +533,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
 
           {view === 'nations' ? (
             <>
-              <nav aria-label="Nations" className="flex flex-wrap gap-2">
+              <nav aria-label="Nations" className="flex gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
                 {nationGroups.map((n) => (
                   <a key={n.id} href={`#history-nation-${n.id}`} className={chipCls(false)}>
                     {n.label} · {n.items.length > 0 ? n.items.length : 'Planned'}
@@ -576,7 +580,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
           ) : view === 'lines' ? (
             <>
               {groups.length > 1 && (
-                <nav aria-label="Development lines" className="flex flex-wrap gap-2">
+                <nav aria-label="Development lines" className="flex gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
                   {groups.map((g) => (
                     <a key={g.key} href={`#history-line-${g.key}`} className={chipCls(false)}>
                       {g.label} · {g.items.length > 0 ? g.items.length : 'Planned'}

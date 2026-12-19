@@ -168,6 +168,14 @@
     height: 100%;
   }
 
+  /* Âncoras (nações/fabricantes/linhas do History, secções da conta…)
+     param ABAIXO do cabeçalho sticky (~65px), nunca escondidas atrás
+     dele — no telemóvel o título da secção desaparecia sob a barra
+     (feedback do dono, 19/dez/2026). */
+  html {
+    scroll-padding-top: 5.75rem;
+  }
+
   body {
     @apply bg-background text-foreground;
   }

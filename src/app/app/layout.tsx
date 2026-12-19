@@ -505,7 +505,11 @@ export default function AppLayout({
               Em /app/admin não há botão (casca própria; a AppSidebar
               também se omite sozinha). No móvel o invólucro é um
               bloco normal e só o painel da AppSidebar aparece. */}
-          <div className="lg:sticky lg:top-24 lg:shrink-0">
+          {/* contents no móvel: o botão Menu sticky da AppSidebar
+              precisa de um ancestral com a altura da página inteira
+              para acompanhar a rolagem; em desktop a zona volta a
+              ser o bloco sticky de sempre. */}
+          <div className="contents lg:block lg:sticky lg:top-24 lg:shrink-0">
             {!isAdminArea && (
               <div className="mb-3 hidden lg:block">
                 <SidebarToggle collapsed={sidebarCollapsed} onToggle={toggleSidebar} />
