@@ -411,6 +411,42 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
           {t('shPositioning')}
         </p>
 
+        {/* Manchete mais recente logo sob o herói (Charles,
+            19/dez/2026: quem chega tem de encontrar o News sem
+            escavar) — faixa compacta com a última manchete real;
+            a secção completa da revista continua mais abaixo e o
+            herói de vendas não muda. */}
+        {headlines.length > 0 && (
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl bg-[#0b1e3a] px-5 py-4 text-white">
+            <span className="flex shrink-0 items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#fbbf24]">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#f59e0b] opacity-70" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#f59e0b]" />
+              </span>
+              Aviation News
+            </span>
+            <Link
+              href={headlines[0].href}
+              data-funnel-shelf="magazine"
+              data-funnel-target="headline-top"
+              className="min-w-0 flex-1 font-semibold leading-snug hover:text-[#fde68a]"
+            >
+              {headlines[0].title}
+              <span className="ml-2 whitespace-nowrap text-xs font-medium text-white/55">
+                {headlines[0].category} · {headlines[0].date}
+              </span>
+            </Link>
+            <Link
+              href={ROUTES.publicNews}
+              data-funnel-shelf="magazine"
+              data-funnel-target="news-top"
+              className="flex shrink-0 items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]"
+            >
+              {t('mgAllNews')} <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        )}
+
         {/* ============ PRATELEIRA 1 — Licence Exams ============ */}
         <section id="exams" className="scroll-mt-24 space-y-6">
           <SectionTitle

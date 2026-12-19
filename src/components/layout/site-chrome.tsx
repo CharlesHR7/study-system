@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, ChevronDown, Mail, Menu, User, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, Mail, Menu, Newspaper, User, X } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, LanguageSwitcher, type DictKey } from '@/lib/i18n';
@@ -310,6 +310,57 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
+        </div>
+      </div>
+
+      {/* Faixa da revista (Charles, 19/dez/2026: «ficou muito
+          dificil pra quem chega encontrar o news») — a Aviation
+          News vivia enterrada no menu House (desktop) e dentro do
+          hamburger (telemóvel). Agora tem faixa própria, sempre
+          visível sob o cabeçalho em todas as páginas públicas,
+          sem tocar nos CTAs de venda. */}
+      <div className="border-t border-white/10 bg-[#08172e]">
+        <div className="mx-auto flex max-w-6xl items-center gap-3 overflow-x-auto whitespace-nowrap px-4 py-2 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <span className="relative flex h-2 w-2 shrink-0">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#f59e0b] opacity-70" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#f59e0b]" />
+          </span>
+          <Link
+            href={ROUTES.publicNews}
+            data-funnel-shelf="house"
+            data-funnel-target="news-strip"
+            className="flex shrink-0 items-center gap-1.5 font-bold text-[#fbbf24] hover:text-[#fde68a]"
+          >
+            <Newspaper className="h-4 w-4" />
+            Aviation News
+          </Link>
+          <span className="hidden shrink-0 text-white/50 sm:inline">{t('mgLatest')}</span>
+          <span className="shrink-0 text-white/25">·</span>
+          <Link
+            href={ROUTES.publicHistory}
+            data-funnel-shelf="house"
+            data-funnel-target="history-strip"
+            className="shrink-0 font-medium text-white/75 hover:text-white"
+          >
+            {t('mgHistory')}
+          </Link>
+          <span className="shrink-0 text-white/25">·</span>
+          <Link
+            href={ROUTES.publicCases}
+            data-funnel-shelf="house"
+            data-funnel-target="cases-strip"
+            className="shrink-0 font-medium text-white/75 hover:text-white"
+          >
+            {t('mgCases')}
+          </Link>
+          <Link
+            href={ROUTES.aviationHome}
+            data-funnel-shelf="house"
+            data-funnel-target="magazine-strip"
+            className="ml-auto hidden shrink-0 items-center gap-1 text-white/60 hover:text-white md:flex"
+          >
+            {t('mgReadFree')} <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
         </div>
       </div>
 
