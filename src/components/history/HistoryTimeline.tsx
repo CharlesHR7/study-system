@@ -10,9 +10,13 @@ import {
   HISTORY_LINES,
   HISTORY_NATIONS,
   HISTORY_PROLOGUE_LABEL,
+  HISTORY_ROLE_LABEL,
+  HISTORY_ROLES,
   deriveManufacturers,
   eraForYear,
   nationForLine,
+  roleCounts,
+  roleForEntry,
 } from '@/lib/history';
 
 export type HistoryEntryItem = {
@@ -68,16 +72,18 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
   const [query, setQuery] = useState('');
   const [era, setEra] = useState<string>('all');
   const [category, setCategory] = useState<string>('all');
+  const [role, setRole] = useState<string>('all');
   const [view, setView] = useState<'lines' | 'nations' | 'timeline'>('lines');
   const [open, setOpen] = useState<Record<string, boolean>>(() =>
     recent.length > 0 ? { [recent[0].id]: true } : {},
   );
   const toggle = (id: string) => setOpen((prev) => ({ ...prev, [id]: !prev[id] }));
 
-  const filtering = query.trim().length > 0 || era !== 'all' || category !== 'all';
+  const filtering = query.trim().length > 0 || era !== 'all' || category !== 'all' || role !== 'all';
 
   const matches = (e: HistoryEntryItem): boolean => {
     if (era !== 'all' && eraForYear(e.year) !== era) return false;
+    if (role !== 'all' && roleForEntry(e.title) !== role) return false;
     if (category === 'manufacturers') {
       // Colecção derivada do campo manufacturer (19/dez/2026): quem
       // fabricou os aviões da linha do tempo, sem categoria própria.
@@ -93,6 +99,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       String(e.year),
       e.line ? (HISTORY_LINE_LABEL[e.line] ?? e.line) : '',
       HISTORY_CATEGORY_LABEL[e.category] ?? '',
+      HISTORY_ROLE_LABEL[roleForEntry(e.title) ?? ''] ?? '',
     ]
       .join('\n')
       .toLowerCase();
@@ -102,7 +109,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
   const filteredAll = useMemo(
     () => entries.filter(matches),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [entries, query, era, category],
+    [entries, query, era, category, role],
   );
 
   const expandAll = (list: HistoryEntryItem[]) =>
@@ -230,6 +237,11 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
             {e.manufacturer && (
               <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
                 {e.manufacturer}
+              </span>
+            )}
+            {roleForEntry(e.title) && (
+              <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
+                {HISTORY_ROLE_LABEL[roleForEntry(e.title)!]}
               </span>
             )}
             {e.fromManual && (
@@ -381,6 +393,28 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
         ))}
       </div>
 
+      {/* Função — filtro por papel da aeronave (19/dez/2026) */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="text-xs font-bold uppercase tracking-wide text-[#64748b]">Role</span>
+        <button type="button" className={chipCls(role === 'all')} onClick={() => setRole('all')}>
+          All roles
+        </button>
+        {HISTORY_ROLES.map((r) => {
+          const n = roleCounts(entries)[r.id] ?? 0;
+          return (
+            <button
+              key={r.id}
+              type="button"
+              className={chipCls(role === r.id)}
+              onClick={() => setRole(role === r.id ? 'all' : r.id)}
+              title={n === 0 && r.plannedNote ? r.plannedNote : undefined}
+            >
+              {r.label} · {n > 0 ? n : 'Planned'}
+            </button>
+          );
+        })}
+      </div>
+
       {/* Vista + expandir/recolher */}
       <div className="flex flex-wrap items-center gap-2">
         <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
@@ -429,6 +463,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
                 setQuery('');
                 setEra('all');
                 setCategory('all');
+                setRole('all');
               }}
             >
               Clear filters
@@ -475,7 +510,9 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
             <div className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-center text-sm text-[#64748b] shadow-sm">
               {category === 'airline'
                 ? 'The Airlines collection is planned — its first stories are in preparation.'
-                : 'Nothing in the timeline matches that search yet.'}
+                : role !== 'all' && (roleCounts(entries)[role] ?? 0) === 0
+                  ? `The ${HISTORY_ROLE_LABEL[role] ?? role} role is planned — its first entries are in preparation.`
+                  : 'Nothing in the timeline matches that search yet.'}
             </div>
           )}
         </div>

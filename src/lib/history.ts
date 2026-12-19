@@ -177,3 +177,81 @@ export function deriveManufacturers<T extends { manufacturer: string | null; yea
     .map(([name, items]) => ({ name, items: [...items].sort((a, b) => a.year - b.year) }))
     .sort((a, b) => b.items.length - a.items.length || a.name.localeCompare(b.name));
 }
+
+/**
+ * Função (role) da aeronave — filtro aprovado pelo dono 19/dez/2026:
+ * nação responde "de onde", fabricante "quem fez", função "pra quê".
+ * UMA função principal por aeronave, a que define a sua história.
+ * Sem coluna nova nem SQL: a classificação vive neste mapa em código,
+ * por designação no título (estável mesmo se o subtítulo mudar).
+ * ENTRADA NOVA: acrescentar a designação ao papel certo em
+ * HISTORY_ROLE_PATTERNS abaixo (uma linha) — sem isso a entrada
+ * simplesmente não aparece quando um filtro de função está activo.
+ * Papéis ainda sem entradas (Transport/Trainer/Helicopter) aparecem
+ * como Planned, como as nações vazias. Entradas do prólogo/marcos
+ * (Lilienthal, Wright, 14-bis, Demoiselle, Blériot) não têm função
+ * de combate — roleForEntry devolve null, honestamente.
+ */
+export const HISTORY_ROLES = [
+  { id: 'fighter', label: 'Fighter', plannedNote: null },
+  { id: 'interceptor', label: 'Interceptor', plannedNote: null },
+  { id: 'fighter-bomber', label: 'Fighter-bomber', plannedNote: null },
+  { id: 'multirole', label: 'Multirole', plannedNote: null },
+  { id: 'attack', label: 'Attack / Ground attack', plannedNote: null },
+  { id: 'strike-bomber', label: 'Strike / Bomber', plannedNote: null },
+  { id: 'reconnaissance', label: 'Reconnaissance', plannedNote: null },
+  { id: 'transport', label: 'Transport', plannedNote: 'Ford Trimotor · Junkers Ju 52 · Douglas DC-3 in preparation' },
+  { id: 'trainer', label: 'Trainer', plannedNote: 'Training aircraft join as their entries are written' },
+  { id: 'helicopter', label: 'Helicopter', plannedNote: 'Rotary-wing entries join as their stories are written' },
+] as const;
+
+export type HistoryRoleId = (typeof HISTORY_ROLES)[number]['id'];
+
+export const HISTORY_ROLE_LABEL: Record<string, string> = Object.fromEntries(
+  HISTORY_ROLES.map((r) => [r.id, r.label]),
+);
+
+/** Designação no título → função principal (classificação 19/dez/2026,
+ *  auditável pelo dono; F-101 = Reconnaissance: o texto da entrada
+ *  enquadra três trabalhos — caça de penetração, nuclear, RF-101 de
+ *  reconhecimento, o mais longevo). Ordem: designações longas primeiro. */
+const HISTORY_ROLE_PATTERNS: { role: HistoryRoleId; designations: string[] }[] = [
+  { role: 'strike-bomber', designations: ['F-111'] },
+  { role: 'reconnaissance', designations: ['F-101'] },
+  { role: 'interceptor', designations: ['P-38', 'F-102', 'F-104', 'F-106'] },
+  { role: 'fighter-bomber', designations: ['F-84', 'F-100', 'F-105'] },
+  { role: 'attack', designations: ['A-7', 'A-10'] },
+  { role: 'multirole', designations: ['F-4'] },
+  {
+    role: 'fighter',
+    designations: [
+      'P-26', 'P-36', 'P-40', 'P-47', 'P-51', 'P-80',
+      'F4U', 'F6F', 'F8F', 'F9F', 'F-86', 'F-5',
+      'E.III', 'Dr.I', 'D.VII',
+    ],
+  },
+];
+
+/** Função principal de uma entrada, pela designação no título; sem
+ *  classificação (prólogo/marcos) → null. */
+export function roleForEntry(title: string): HistoryRoleId | null {
+  for (const { role, designations } of HISTORY_ROLE_PATTERNS) {
+    for (const d of designations) {
+      const re = new RegExp(`(^|[^A-Za-z0-9])${d.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^0-9]|$)`);
+      if (re.test(title)) return role;
+    }
+  }
+  return null;
+}
+
+/** Contagem honesta por função sobre as entradas dadas. */
+export function roleCounts<T extends { title: string }>(
+  entries: readonly T[],
+): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const e of entries) {
+    const r = roleForEntry(e.title);
+    if (r) counts[r] = (counts[r] ?? 0) + 1;
+  }
+  return counts;
+}
