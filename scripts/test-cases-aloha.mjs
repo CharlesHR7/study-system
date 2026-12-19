@@ -38,5 +38,17 @@ const i18n = read('src/lib/i18n.tsx');
 check('chaves trCasesRef x4 idiomas', (i18n.match(/trCasesRefTitle:/g) || []).length === 4);
 check('insEd2 menciona referência no Training x4', (i18n.match(/reference cards|cartões de referência|tarjetas de referencia|cartes de référence/g) || []).length === 4);
 
+
+// Lote 2 — cobertura dos Trainings (19/dez/2026)
+for (const [slug, course] of [['twa-800','fts1'],['swissair-111','ewis1'],['american-eagle-4184','wops1'],['alaska-261','insp1'],['valujet-592','dgr1'],['helios-522','hf1'],['ba-5390','insp1']]) {
+  check(`caso ${slug} presente`, lib.includes(`slug: '${slug}'`));
+  check(`caso ${slug} mapeado a ${course}`, lib.includes(`'${course}'`));
+}
+check('8 casos no total', (lib.match(/slug: '/g) || []).length === 8);
+check('todos com imagem editorial', (lib.match(/imageUrl: '\/editorial\//g) || []).length === 8);
+check('fontes oficiais do lote', ['AAR-00/03','A98H0003','AAR-96/01','AAR-02/01','AAR-97/06','11/2006','1/1992'].every((r) => lib.includes(r)));
+
 console.log(failures === 0 ? 'ALL PASS' : `${failures} FAILURES`);
 process.exit(failures ? 1 : 0);
+
+// Lote 2 — cobertura dos Trainings (19/dez/2026)
