@@ -32,6 +32,13 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
         <p className="mt-1 text-xs text-[#64748b]">{t('trCasesRefSub')}</p>
       </div>
 
+      {courseSlug === 'hf1' ? (
+        <div className="rounded-[24px] border border-[#f59e0b]/40 bg-[#fffbeb] p-4">
+          <div className="text-sm font-bold text-[#92400e]">{t('trMrmTitle')}</div>
+          <p className="mt-1 text-xs leading-relaxed text-[#334155]">{t('trMrmBody')}</p>
+        </div>
+      ) : null}
+
       <div className="grid gap-3 sm:grid-cols-2">
         {cases.map((c) => (
           <Link
@@ -53,6 +60,11 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
                 {c.aircraft} · {c.year}
               </div>
               <div className="text-sm font-bold leading-snug text-[#0d213f]">{c.title}</div>
+              {c.mrmLens ? (
+                <span className="inline-block rounded-full bg-[#b45309] px-2 py-0.5 text-[10px] font-bold text-white">
+                  MRM
+                </span>
+              ) : null}
               <p className="text-xs leading-relaxed text-[#334155]">{c.lessonSummary}</p>
               <span className="inline-flex items-center gap-1 pt-1 text-xs font-semibold text-[#1d4ed8] group-hover:underline">
                 {t('trCasesRefCta')}

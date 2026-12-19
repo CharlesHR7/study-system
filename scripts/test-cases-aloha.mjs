@@ -62,6 +62,19 @@ check('voepass mapeado wops1+hf1', lib.includes("courseSlugs: ['wops1', 'hf1']")
 check('fonte oficial CENIPA A-116', lib.includes('A-116/CENIPA/2024'));
 check('sem processo criminal/financeiro no caso', !/indict|criminal case|bankrupt|judicial recovery/i.test(lib.split("slug: 'voepass-2283'")[1] || ''));
 
+// MRM lens (19/dez/2026, escolha do Charles)
+check('mrmLens em 6 casos', (lib.match(/mrmLens:/g) || []).length === 6);
+for (const slug of ['aloha-243','alaska-261','valujet-592','helios-522','ba-5390','voepass-2283']) {
+  const seg = lib.split(`slug: '${slug}'`)[1]?.split("slug: '")[0] || '';
+  check(`mrmLens em ${slug}`, seg.includes('mrmLens:'));
+}
+const explorerMrm = read('src/components/cases/CasesExplorer.tsx');
+check('filtro MRM + selo + secção', explorerMrm.includes('MRM lens ·') && explorerMrm.includes('c.mrmLens') && explorerMrm.includes('MRM lens — Maintenance Resource Management'));
+check('enquadramento MRM só no hf1', rel.includes("courseSlug === 'hf1'") && rel.includes('trMrmBody'));
+check('chaves trMrm x4 idiomas', (i18n.match(/trMrmTitle:/g) || []).length === 4);
+check('insEd2 menciona MRM lens x4', (i18n.match(/MRM lens/g) || []).length >= 4);
+
+
 console.log(failures === 0 ? 'ALL PASS' : `${failures} FAILURES`);
 process.exit(failures ? 1 : 0);
 

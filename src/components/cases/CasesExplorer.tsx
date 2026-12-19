@@ -22,6 +22,7 @@ export function CasesExplorer({
   agencies: { agency: string; count: number }[];
 }) {
   const [agency, setAgency] = useState<string | null>(null);
+  const [mrmOnly, setMrmOnly] = useState(false);
   const [open, setOpen] = useState<Set<string>>(new Set());
 
   const openFromHash = useCallback(() => {
@@ -30,6 +31,7 @@ export function CasesExplorer({
     const slug = m[1];
     if (!cases.some((c) => c.slug === slug)) return;
     setAgency(null);
+    setMrmOnly(false);
     setOpen((prev) => new Set(prev).add(slug));
     requestAnimationFrame(() => {
       document.getElementById(`case-${slug}`)?.scrollIntoView({ block: 'start' });
@@ -42,9 +44,13 @@ export function CasesExplorer({
     return () => window.removeEventListener('hashchange', openFromHash);
   }, [openFromHash]);
 
+  const mrmCount = cases.filter((c) => c.mrmLens).length;
   const visible = useMemo(
-    () => (agency ? cases.filter((c) => c.agency === agency) : cases),
-    [cases, agency],
+    () =>
+      cases.filter(
+        (c) => (!agency || c.agency === agency) && (!mrmOnly || c.mrmLens),
+      ),
+    [cases, agency, mrmOnly],
   );
 
   const toggle = (slug: string) =>
@@ -84,6 +90,9 @@ export function CasesExplorer({
             setAgency(agency === a.agency ? null : a.agency),
           ),
         )}
+        {mrmCount > 0
+          ? chip(`MRM lens · ${mrmCount}`, mrmOnly, () => setMrmOnly(!mrmOnly))
+          : null}
       </div>
 
       {visible.map((c) => {
@@ -118,6 +127,11 @@ export function CasesExplorer({
                   <span className="rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[11px] font-bold text-white">
                     {c.agency}
                   </span>
+                  {c.mrmLens ? (
+                    <span className="rounded-full bg-[#b45309] px-2 py-0.5 text-[11px] font-bold text-white">
+                      MRM
+                    </span>
+                  ) : null}
                 </div>
                 <h2 className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
                   {c.title}
@@ -150,6 +164,14 @@ export function CasesExplorer({
                     <p className="mt-1 text-[15px] leading-relaxed text-[#334155]">{s.body}</p>
                   </section>
                 ))}
+                {c.mrmLens ? (
+                  <section className="mt-5 rounded-2xl border border-[#f59e0b]/40 bg-[#fffbeb] p-4">
+                    <h3 className="text-sm font-bold uppercase tracking-wide text-[#92400e]">
+                      MRM lens — Maintenance Resource Management
+                    </h3>
+                    <p className="mt-1 text-[15px] leading-relaxed text-[#334155]">{c.mrmLens}</p>
+                  </section>
+                ) : null}
                 <p className="mt-5 border-t border-[#e2e8f0] pt-3 text-xs text-[#64748b]">
                   Source: {c.source} Facts in Hangar 101&rsquo;s own words.
                 </p>
@@ -176,7 +198,7 @@ export function CasesExplorer({
 
       {visible.length === 0 ? (
         <p className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-sm text-[#64748b]">
-          No cases from this agency yet.
+          No cases match this filter yet.
         </p>
       ) : null}
     </div>
