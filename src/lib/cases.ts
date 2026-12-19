@@ -30,6 +30,8 @@ export interface InvestigationCase {
   title: string;
   aircraft: string;
   year: number;
+  /** Agência investigadora oficial (filtro por agência na página). */
+  agency: string;
   /** Uma linha: o sistema/tema de manutenção do caso. */
   theme: string;
   imageUrl?: string;
@@ -54,6 +56,7 @@ export const CASES: InvestigationCase[] = [
     title: 'Aloha Airlines Flight 243 — the lap joint that inspection missed',
     aircraft: 'Boeing 737-200',
     year: 1988,
+    agency: 'NTSB',
     theme: 'Structures · pressurization fatigue · inspection programme design',
     lessonSummary:
       'Pressurized structure ages by cycles, not hours — an inspection programme keyed to the wrong clock misses multiple-site fatigue damage until the lap joint lets go.',
@@ -104,6 +107,7 @@ export const CASES: InvestigationCase[] = [
     title: 'TWA Flight 800 — the empty tank that was not inert',
     aircraft: 'Boeing 747-131',
     year: 1996,
+    agency: 'NTSB',
     theme: 'Fuel tank safety · flammable vapour · ignition prevention',
     lessonSummary:
       'Fuel-tank safety needs two layers: keep ignition energy out of the tank, and reduce the flammability of the vapour itself — an “empty” centre tank is not inert.',
@@ -149,6 +153,7 @@ export const CASES: InvestigationCase[] = [
     title: 'Swissair Flight 111 — fire above the ceiling',
     aircraft: 'McDonnell Douglas MD-11',
     year: 1998,
+    agency: 'TSB Canada',
     theme: 'EWIS · hidden-area fire · insulation flammability',
     lessonSummary:
       'A likely wire-arcing event in a hidden ceiling space ignited flammable insulation covering — wiring, nearby materials, separation and the ability to remove power are one system.',
@@ -189,6 +194,7 @@ export const CASES: InvestigationCase[] = [
     title: 'American Eagle Flight 4184 — ice behind the boots',
     aircraft: 'ATR 72-212',
     year: 1994,
+    agency: 'NTSB',
     theme: 'Winter operations · supercooled large droplets · loss of control',
     lessonSummary:
       'The deice boots were working, but freezing drizzle formed a ridge of ice behind them, ahead of the ailerons — ice protection only protects the surface it covers.',
@@ -234,6 +240,7 @@ export const CASES: InvestigationCase[] = [
     title: 'Alaska Airlines Flight 261 — the worn jackscrew nut',
     aircraft: 'McDonnell Douglas MD-83',
     year: 2000,
+    agency: 'NTSB',
     theme: 'Lubrication · wear measurement · extended intervals',
     lessonSummary:
       'A sacrificial acme nut only protects the system if lubrication reaches it and wear checks — technique, limit and interval together — detect deterioration before the thread lets go.',
@@ -279,6 +286,7 @@ export const CASES: InvestigationCase[] = [
     title: 'ValuJet Flight 592 — the oxygen generators shipped as “empty”',
     aircraft: 'Douglas DC-9-32',
     year: 1996,
+    agency: 'NTSB',
     theme: 'Dangerous goods in company material · contractor oversight · cargo fire',
     lessonSummary:
       'Expired does not mean inert: unexpended oxygen generators misidentified as empty company material, without safety caps, in a hold with no fire detection or suppression.',
@@ -324,6 +332,7 @@ export const CASES: InvestigationCase[] = [
     title: 'Helios Airways Flight 522 — the selector left in manual',
     aircraft: 'Boeing 737-31S',
     year: 2005,
+    agency: 'AAIASB (Greece)',
     theme: 'Pressurization · hypoxia · restoration after maintenance',
     lessonSummary:
       'A pressurisation test left the mode selector in MAN; missed in successive checks and the horn misread, hypoxia incapacitated the crew — restoration and verification are safety barriers.',
@@ -369,6 +378,7 @@ export const CASES: InvestigationCase[] = [
     title: 'British Airways Flight 5390 — the windscreen bolts',
     aircraft: 'BAC One-Eleven 528FL',
     year: 1990,
+    agency: 'AAIB (UK)',
     theme: 'Fastener identification · self-certification · independent inspection',
     lessonSummary:
       'A windscreen fitted mainly with bolts one size too small, identified by comparison instead of approved data, certified by one person with no duplicate inspection or pressure test.',
@@ -418,4 +428,13 @@ export function getCase(slug: string): InvestigationCase | undefined {
 /** Casos de referência de um curso Training (por slug do curso). */
 export function casesForCourse(courseSlug: string): InvestigationCase[] {
   return CASES.filter((c) => c.courseSlugs.includes(courseSlug));
+}
+
+/** Agências presentes, com contagem honesta (chips de filtro). */
+export function caseAgencies(): { agency: string; count: number }[] {
+  const counts = new Map<string, number>();
+  for (const c of CASES) counts.set(c.agency, (counts.get(c.agency) ?? 0) + 1);
+  return [...counts.entries()]
+    .map(([agency, count]) => ({ agency, count }))
+    .sort((a, b) => b.count - a.count || a.agency.localeCompare(b.agency));
 }

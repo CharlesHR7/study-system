@@ -16,7 +16,14 @@ check('liga History', lib.includes("href: '/app/history'"));
 
 const page = read('src/app/app/cases/page.tsx');
 check('página exige login', page.includes('getHubUser') && page.includes('ROUTES.login'));
-check('página renderiza secções e ligações', page.includes('c.sections.map') && page.includes('c.links.map'));
+const explorer = read('src/components/cases/CasesExplorer.tsx');
+check('página usa explorer colapsável', page.includes('<CasesExplorer'));
+check('explorer renderiza secções e ligações', explorer.includes('c.sections.map') && explorer.includes('c.links.map'));
+check('colapsado: foto/título/agência/lição', explorer.includes('c.lessonSummary') && explorer.includes('c.agency') && explorer.includes('aria-expanded'));
+check('deep link abre caso expandido', explorer.includes('case-(.+)') && explorer.includes('hashchange') && explorer.includes('scrollIntoView'));
+check('filtro por agência com contagens', explorer.includes('All agencies') && lib.includes('export function caseAgencies'));
+check('agência em todos os 8 casos', (lib.match(/agency: '/g) || []).length === 8);
+check('agências: NTSB x5 + TSB/AAIB/AAIASB', (lib.match(/agency: 'NTSB'/g) || []).length === 5 && lib.includes("agency: 'TSB Canada'") && lib.includes("agency: 'AAIB (UK)'") && lib.includes("agency: 'AAIASB (Greece)'"));
 
 check('rota registada', read('src/lib/routes.ts').includes("cases: '/app/cases'"));
 check('sidebar tem Investigation Cases', read('src/components/layout/AppSidebar.tsx').includes("label: 'Investigation Cases'"));
