@@ -79,11 +79,11 @@ const LESSONS: Lesson[] = [
       { who: 'Mike', en: 'Safety-wire pliers. For safety wire. Very important.', pt: 'Alicate de freno. Para arame de freno. Muito importante.' },
       { who: 'Rafael', en: 'Safety wire. In Brazil we say “freno”.', pt: 'Arame de freno. No Brasil a gente diz “freno”.' },
       { who: 'Mike', en: 'Here it is safety wire. Do you have a flashlight?', pt: 'Aqui é safety wire. Você tem uma lanterna?' },
-      { who: 'Rafael', en: 'Yes. And a hammer, and a ladder is over there.', pt: 'Sim. E um martelo, e uma escada está ali.' },
+      { who: 'Rafael', en: 'Yes, and a hammer. The ladder is over there.', pt: 'Sim. E um martelo, e uma escada está ali.' },
       { who: 'Mike', en: 'Can I borrow your ratchet for a minute?', pt: 'Posso pegar sua catraca emprestada por um minuto?' },
       { who: 'Rafael', en: 'Sure. Here you go.', pt: 'Claro. Aqui está.' },
       { who: 'Mike', en: 'Thanks. A good box is a mechanic’s best friend.', pt: 'Obrigado. Uma boa caixa é a melhor amiga do mecânico.' },
-      { who: 'Rafael', en: 'My box is old, but she works hard.', pt: 'Minha caixa é velha, mas trabalha duro.' },
+      { who: 'Rafael', en: 'My toolbox is old, but it still works well.', pt: 'Minha caixa de ferramentas é velha, mas ainda funciona bem.' },
     ],
     notes: [
       'Os nomes de cor: wrench (chave de boca) · socket (soquete) · ratchet (catraca) · screwdriver (chave de fenda) · pliers (alicate) · hammer (martelo) · flashlight (lanterna) · ladder (escada).',
@@ -185,12 +185,14 @@ export default function EnglishForMechanicsPage() {
             não decorar regra. Abaixo, <b>duas lições completas, grátis e sem conta</b>. Faça a primeira agora.
           </p>
           <p className="mt-4 max-w-2xl text-slate-200">
-            Inspirado no famoso método Assimil — validado por gerações de alunos no mundo inteiro —,
-            adaptado à vida do mecânico: diálogo curto todos os dias, ouvir antes de ler, repetir em
-            voz alta até sair natural. Você <b>fala desde a primeira lição</b>, não depois de meses de teoria.
+            Inspirado no método clássico de diálogos diários — validado por gerações de alunos no
+            mundo inteiro —, adaptado à vida do mecânico: diálogo curto todos os dias, ouvir antes
+            de ler, repetir em voz alta até sair natural. Você <b>fala desde a primeira lição</b>,
+            não depois de meses de teoria.
           </p>
-          <p className="mt-2 text-xs text-slate-400">
-            Curso original do Hangar 101, sem afiliação com a Assimil.
+          <p className="mt-2 text-sm text-slate-300">
+            As amostras abaixo são a <b>Lição 1</b> (primeiro dia) e a <b>Lição 5</b> (ferramentas)
+            do curso — você começa do zero e já espreita onde vai chegar em poucos dias.
           </p>
           <div className="mt-5 flex flex-wrap gap-2 text-sm">
             {['15 min por dia', 'Ouvir antes de ler', 'Chunks, não gramática', 'Missão real no hangar'].map((s) => (
@@ -202,7 +204,7 @@ export default function EnglishForMechanicsPage() {
         {LESSONS.map((l) => <LessonBlock key={l.n} l={l} />)}
 
         <section className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10 text-center">
-          <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? A lição 3 já está esperando.</h2>
+          <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? O curso completo continua daqui.</h2>
           <p className="mt-3 text-slate-200 max-w-xl mx-auto">
             Crie sua conta grátis e continue: o curso completo vive dentro do Hangar 101,
             junto do banco de questões da sua licença. Inglês e licença, na mesma casa.
