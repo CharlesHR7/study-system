@@ -10,6 +10,7 @@ import {
   HISTORY_LINES,
   HISTORY_NATIONS,
   HISTORY_PROLOGUE_LABEL,
+  deriveManufacturers,
   eraForYear,
   nationForLine,
 } from '@/lib/history';
@@ -77,7 +78,11 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
 
   const matches = (e: HistoryEntryItem): boolean => {
     if (era !== 'all' && eraForYear(e.year) !== era) return false;
-    if (category !== 'all' && e.category !== category) return false;
+    if (category === 'manufacturers') {
+      // Colecção derivada do campo manufacturer (19/dez/2026): quem
+      // fabricou os aviões da linha do tempo, sem categoria própria.
+      if (!e.manufacturer) return false;
+    } else if (category !== 'all' && e.category !== category) return false;
     const q = query.trim().toLowerCase();
     if (!q) return true;
     const haystack = [
@@ -161,14 +166,44 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
     });
   }, [entries]);
 
-  /** Directórios-colecção (Manufacturers / Airlines / Milestones). */
+  /**
+   * Directórios-colecção (Manufacturers / Airlines / Milestones).
+   * Manufacturers DERIVA do campo `manufacturer` das entradas
+   * (deriveManufacturers) — contar pela categoria lia "0 entries"
+   * com a linha do tempo cheia de aviões (defeito 19/dez/2026).
+   * Airlines/Milestones continuam por categoria; colecção vazia
+   * lê-se "Planned", nunca "0 entries".
+   */
+  const manufacturerGroups = useMemo(() => deriveManufacturers(filteredAll), [filteredAll]);
   const directories = useMemo(
-    () =>
-      [
-        { id: 'manufacturer', label: 'Manufacturers', hint: 'The companies that built aviation' },
-        { id: 'airline', label: 'Airlines', hint: 'The carriers that shaped air transport' },
-        { id: 'event', label: 'Milestones', hint: 'The moments that changed aviation' },
-      ].map((d) => ({ ...d, count: entries.filter((e) => e.category === d.id).length })),
+    () => [
+      {
+        id: 'manufacturers',
+        label: 'Manufacturers',
+        hint: 'The companies that built the aircraft in this timeline',
+        count: deriveManufacturers(entries).length,
+        countLabel: `${deriveManufacturers(entries).length} ${deriveManufacturers(entries).length === 1 ? 'manufacturer' : 'manufacturers'}`,
+      },
+      {
+        id: 'airline',
+        label: 'Airlines',
+        hint: 'The carriers that shaped air transport',
+        count: entries.filter((e) => e.category === 'airline').length,
+        countLabel: '',
+      },
+      {
+        id: 'event',
+        label: 'Milestones',
+        hint: 'The moments that changed aviation',
+        count: entries.filter((e) => e.category === 'event').length,
+        countLabel: '',
+      },
+    ].map((d) => ({
+      ...d,
+      countLabel:
+        d.countLabel ||
+        (d.count === 0 ? 'Planned' : `${d.count} ${d.count === 1 ? 'entry' : 'entries'}`),
+    })),
     [entries],
   );
 
@@ -316,7 +351,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
               <span className="block font-display text-base font-extrabold">
                 {d.label}
                 <span className={`ml-2 text-xs font-bold ${category === d.id ? 'text-[#f59e0b]' : 'text-[#64748b]'}`}>
-                  {d.count} {d.count === 1 ? 'entry' : 'entries'}
+                  {d.countLabel}
                 </span>
               </span>
               <span className={`mt-0.5 block text-xs ${category === d.id ? 'text-[#cbd5e1]' : 'text-[#64748b]'}`}>
@@ -378,7 +413,9 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
       {filtering ? (
         <div className="space-y-4">
           <p className="text-sm text-[#64748b]">
-            {filteredAll.length} {filteredAll.length === 1 ? 'entry' : 'entries'} found
+            {category === 'manufacturers'
+              ? `${manufacturerGroups.length} ${manufacturerGroups.length === 1 ? 'manufacturer' : 'manufacturers'} · ${filteredAll.length} ${filteredAll.length === 1 ? 'aircraft' : 'aircraft'}`
+              : `${filteredAll.length} ${filteredAll.length === 1 ? 'entry' : 'entries'} found`}
             {query.trim() && (
               <>
                 {' '}for “{query.trim()}”
@@ -397,9 +434,43 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
               Clear filters
             </button>
           </p>
-          {filteredAll.map((e) => (
-            <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>
-          ))}
+          {category === 'manufacturers' ? (
+            <>
+              <nav aria-label="Manufacturers" className="flex flex-wrap gap-2">
+                {manufacturerGroups.map((g) => (
+                  <a
+                    key={g.name}
+                    href={`#history-manufacturer-${g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                    className={chipCls(false)}
+                  >
+                    {g.name} · {g.items.length}
+                  </a>
+                ))}
+              </nav>
+              {manufacturerGroups.map((g) => (
+                <section
+                  key={g.name}
+                  id={`history-manufacturer-${g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                  aria-label={g.name}
+                  className="space-y-4 scroll-mt-6"
+                >
+                  <h2 className="font-display text-lg font-extrabold text-[#0d213f]">
+                    {g.name}
+                    <span className="ml-2 text-sm font-semibold text-[#64748b]">
+                      {g.items.length} {g.items.length === 1 ? 'aircraft' : 'aircraft'} in the timeline
+                    </span>
+                  </h2>
+                  {g.items.map((e) => (
+                    <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>
+                  ))}
+                </section>
+              ))}
+            </>
+          ) : (
+            filteredAll.map((e) => (
+              <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>
+            ))
+          )}
           {filteredAll.length === 0 && (
             <div className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-center text-sm text-[#64748b] shadow-sm">
               {category === 'airline'

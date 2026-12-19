@@ -144,3 +144,36 @@ export function cleanManufacturer(v: unknown): string | null {
   const s = String(v ?? '').trim().slice(0, 120);
   return s ? s : null;
 }
+
+/**
+ * Colecção Manufacturers DERIVADA das entradas publicadas (correcção
+ * 19/dez/2026, defeito apanhado pelo dono: o cartão lia "0 entries"
+ * porque contava/filtrava pela categoria `manufacturer`, que nenhuma
+ * entrada usa — o fabricante vive no campo `manufacturer` das
+ * entradas de aeronave). Quem fabricou os aviões da linha do tempo
+ * É a colecção: agrupa as entradas pelo fabricante registado, sem
+ * entradas novas, sem biografias inventadas. Ordena por nº de
+ * entradas (desc), depois alfabético; entradas dentro do fabricante
+ * por ano ascendente.
+ */
+/** Variantes do mesmo fabricante nos dados → nome canónico da colecção. */
+const MANUFACTURER_ALIASES: Record<string, string> = {
+  'McDonnell Aircraft': 'McDonnell',
+  'McDonnell Douglas': 'McDonnell',
+  'Ling-Temco-Vought (LTV)': 'LTV',
+};
+
+export function deriveManufacturers<T extends { manufacturer: string | null; year: number }>(
+  entries: readonly T[],
+): { name: string; items: T[] }[] {
+  const byName = new Map<string, T[]>();
+  for (const e of entries) {
+    const raw = cleanManufacturer(e.manufacturer);
+    const name = raw ? (MANUFACTURER_ALIASES[raw] ?? raw) : null;
+    if (!name) continue;
+    byName.set(name, [...(byName.get(name) ?? []), e]);
+  }
+  return [...byName.entries()]
+    .map(([name, items]) => ({ name, items: [...items].sort((a, b) => a.year - b.year) }))
+    .sort((a, b) => b.items.length - a.items.length || a.name.localeCompare(b.name));
+}
