@@ -36,8 +36,8 @@ check('admin: campo Deep dive no formulário', admin.includes('Deep dive (option
 check('admin: payload leva deepDive', admin.includes('const payload = { title, body, deepDive, imageUrl, imageCaption, published };'));
 check('admin: editar preenche deepDive', admin.includes("setDeepDive(p.deepDive ?? '')"));
 
-const page = read('src/app/app/news/page.tsx');
-check('news: secção só quando há deepDive', page.includes('{p.deepDive && ('));
+const page = read('src/components/news/NewsArticleBody.tsx'); // corpo partilhado público/app (19/dez/2026)
+check('news: secção só quando há deepDive', page.includes('{post.deepDive && ('));
 check('news: recolhível <details>', page.includes('<details') && page.includes('Deep dive — study this story'));
 check('news: ## vira subtítulo', page.includes("para.startsWith('## ')"));
 

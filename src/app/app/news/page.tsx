@@ -6,6 +6,8 @@ import { getHubUser } from '@/lib/hub/server';
 import { formatEditorialDate, getPublishedNews } from '@/lib/editorial';
 import { ROUTES } from '@/lib/routes';
 import { Button } from '@/components/ui/button';
+import { NewsArticleBody } from '@/components/news/NewsArticleBody';
+import { newsPath } from '@/lib/news-public';
 
 export const dynamic = 'force-dynamic';
 
@@ -57,43 +59,8 @@ export default async function AviationNewsPage() {
                 {formatEditorialDate(p.publishedAt ?? p.createdAt)}
               </div>
               <h2 className="mt-1 font-display text-xl font-bold text-[#0d213f]">{p.title}</h2>
-              {p.imageUrl && (
-                <figure className="mt-3">
-                  <img
-                    src={p.imageUrl}
-                    alt={p.imageCaption ?? p.title}
-                    className="w-full rounded-2xl border border-[#d7dee8] object-cover"
-                  />
-                  {p.imageCaption && (
-                    <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">{p.imageCaption}</figcaption>
-                  )}
-                </figure>
-              )}
-              <div className="mt-2 space-y-3 text-[15px] leading-relaxed text-[#334155]">
-                {p.body.split(/\n\s*\n/).map((para, i) => (
-                  <p key={i}>{para}</p>
-                ))}
-              </div>
-              {p.deepDive && (
-                <details className="group mt-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                  <summary className="cursor-pointer list-none text-sm font-bold text-[#0d213f]">
-                    Deep dive — study this story
-                    <span className="ml-2 text-xs font-semibold text-[#d97706] group-open:hidden">Open</span>
-                    <span className="ml-2 hidden text-xs font-semibold text-[#d97706] group-open:inline">Close</span>
-                  </summary>
-                  <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#334155]">
-                    {p.deepDive.split(/\n\s*\n/).map((para, i) =>
-                      para.startsWith('## ') ? (
-                        <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0d213f]">
-                          {para.slice(3)}
-                        </h3>
-                      ) : (
-                        <p key={i}>{para}</p>
-                      ),
-                    )}
-                  </div>
-                </details>
-              )}
+              <NewsArticleBody post={p} />
+              <Link href={newsPath(p)} className="mt-3 inline-block text-sm font-bold text-[#d97706]">Open the public article →</Link>
             </article>
           ))}
         </div>
