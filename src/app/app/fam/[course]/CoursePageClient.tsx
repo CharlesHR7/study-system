@@ -18,6 +18,7 @@ import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
 import FinalTestCard from '@/components/fam/FinalTestCard';
+import RelatedCases from '@/components/cases/RelatedCases';
 import { LevelPin } from '@/components/hub/LevelPin';
 
 import { Badge } from '@/components/ui/badge';
@@ -220,6 +221,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           );
         })}
       </div>
+
+      {/* Investigation Cases ligados a este curso, como referência
+          (Charles, 19/dez/2026) — no fim da página, sem interromper
+          as lições; devolve null nos cursos sem casos mapeados. */}
+      <RelatedCases courseSlug={course.slug} />
     </div>
   );
 }

@@ -356,8 +356,8 @@ export default function AppLayout({
   //                    desde 12/dez/2026 — casca própria desde a Etapa 0
   //                    do redesign, 16/dez/2026: antes estas páginas
   //                    caíam no ramo residual e mostravam AME ONE)
-  //   /app (a ante-sala), /app/admin, /app/account, /app/news e
-  //   /app/history (vida editorial) → HANGAR 101 (a casa e os serviços
+  //   /app (a ante-sala), /app/admin, /app/account, /app/news,
+  //   /app/history e /app/cases (vida editorial) → HANGAR 101 (a casa e os serviços
   //   da família inteira)
   //   /app/training/* → HANGAR 101 também (6/dez/2026): os cursos de
   //   treinamento têm casca própria por dentro (Training), mas não são
@@ -380,6 +380,7 @@ export default function AppLayout({
           pathname?.startsWith('/app/notifications') ||
           pathname?.startsWith('/app/news') ||
           pathname?.startsWith('/app/history') ||
+          pathname?.startsWith('/app/cases') ||
           pathname?.startsWith('/app/ranking') ||
           pathname?.startsWith('/app/library') ||
           pathname?.startsWith('/app/training')

@@ -34,6 +34,14 @@ export interface InvestigationCase {
   theme: string;
   imageUrl?: string;
   imageCaption?: string;
+  /** Resumo de uma frase da lição de manutenção (cartão de referência no Training). */
+  lessonSummary: string;
+  /**
+   * Slugs dos cursos Training onde este caso aparece como referência
+   * (Charles, 19/dez/2026). Caso novo = só dados: ex. TWA 800 →
+   * ['fts1'], Swissair 111 → ['newis1'], Roselawn → ['wops1'].
+   */
+  courseSlugs: string[];
   sections: CaseSection[];
   /** Fonte oficial do caso (relatório da investigação). */
   source: string;
@@ -47,6 +55,9 @@ export const CASES: InvestigationCase[] = [
     aircraft: 'Boeing 737-200',
     year: 1988,
     theme: 'Structures · pressurization fatigue · inspection programme design',
+    lessonSummary:
+      'Pressurized structure ages by cycles, not hours — an inspection programme keyed to the wrong clock misses multiple-site fatigue damage until the lap joint lets go.',
+    courseSlugs: ['insp1', 'hf1'],
     imageUrl: '/editorial/aloha-243-fuselage-ntsb.jpg',
     imageCaption:
       'N73711 on the ground at Kahului after landing, 28 April 1988 — the separated upper fuselage section above the lap joint the investigation examined. Photo: National Transportation Safety Board. Public domain (U.S. federal government work), via Wikimedia Commons.',
@@ -84,7 +95,7 @@ export const CASES: InvestigationCase[] = [
       {
         label: 'Boeing 737 in History of Aviation',
         href: '/app/history',
-        why: 'The aircraft\u2019s story; the 737 entry is in the transport batch in production.',
+        why: 'The aircraft\u2019s story, from the 1967 short-haul workhorse to the best-selling airliner in history.',
       },
     ],
   },
@@ -92,4 +103,9 @@ export const CASES: InvestigationCase[] = [
 
 export function getCase(slug: string): InvestigationCase | undefined {
   return CASES.find((c) => c.slug === slug);
+}
+
+/** Casos de referência de um curso Training (por slug do curso). */
+export function casesForCourse(courseSlug: string): InvestigationCase[] {
+  return CASES.filter((c) => c.courseSlugs.includes(courseSlug));
 }
