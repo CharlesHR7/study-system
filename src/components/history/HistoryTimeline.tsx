@@ -8,8 +8,10 @@ import {
   HISTORY_ERAS,
   HISTORY_LINE_LABEL,
   HISTORY_LINES,
+  HISTORY_NATIONS,
   HISTORY_PROLOGUE_LABEL,
   eraForYear,
+  nationForLine,
 } from '@/lib/history';
 
 export type HistoryEntryItem = {
@@ -18,6 +20,7 @@ export type HistoryEntryItem = {
   category: string;
   title: string;
   body: string;
+  fromManual: string | null;
   imageUrl: string | null;
   imageCaption: string | null;
   line: string | null;
@@ -64,7 +67,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
   const [query, setQuery] = useState('');
   const [era, setEra] = useState<string>('all');
   const [category, setCategory] = useState<string>('all');
-  const [view, setView] = useState<'lines' | 'timeline'>('lines');
+  const [view, setView] = useState<'lines' | 'nations' | 'timeline'>('lines');
   const [open, setOpen] = useState<Record<string, boolean>>(() =>
     recent.length > 0 ? { [recent[0].id]: true } : {},
   );
@@ -80,6 +83,7 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
     const haystack = [
       e.title,
       e.body,
+      e.fromManual ?? '',
       e.manufacturer ?? '',
       String(e.year),
       e.line ? (HISTORY_LINE_LABEL[e.line] ?? e.line) : '',
@@ -136,6 +140,27 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
     return ordered;
   }, [entries]);
 
+  /**
+   * Vista por nação (protótipo 19/dez/2026, árvore estilo War Thunder):
+   * agrupamento de apresentação sobre as linhas — a nação deriva da
+   * linha (nationForLine), zero dados novos. Dentro de cada nação, as
+   * eras descem da mais recente para a mais antiga e as entradas por
+   * ano descendente, como quem desce a árvore. Nações/linhas vazias
+   * aparecem como Planned (estrutura completa, directiva 15/dez).
+   */
+  const nationGroups = useMemo(() => {
+    return HISTORY_NATIONS.map((n) => {
+      const lines = HISTORY_LINES.filter((l) => l.nation === n.id);
+      const items = entries
+        .filter((e) => nationForLine(e.line) === n.id)
+        .sort((a, b) => b.year - a.year);
+      const eras = [...HISTORY_ERAS].reverse()
+        .map((er) => ({ era: er, items: items.filter((e) => eraForYear(e.year) === er.id) }))
+        .filter((g) => g.items.length > 0);
+      return { ...n, lines, items, eras };
+    });
+  }, [entries]);
+
   /** Directórios-colecção (Manufacturers / Airlines / Milestones). */
   const directories = useMemo(
     () =>
@@ -170,6 +195,11 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
             {e.manufacturer && (
               <span className="rounded-full bg-[#eef1f5] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
                 {e.manufacturer}
+              </span>
+            )}
+            {e.fromManual && (
+              <span className="rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#f59e0b]">
+                From the manual
               </span>
             )}
             {isRecent && (
@@ -210,6 +240,26 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
                 <p key={i}>{para}</p>
               ))}
             </div>
+            {e.fromManual && (
+              <details className="group mt-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
+                <summary className="cursor-pointer list-none text-sm font-bold text-[#0d213f]">
+                  From the manual — inside the aircraft
+                  <span className="ml-2 text-xs font-semibold text-[#d97706] group-open:hidden">Open</span>
+                  <span className="ml-2 hidden text-xs font-semibold text-[#d97706] group-open:inline">Close</span>
+                </summary>
+                <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#334155]">
+                  {paragraphs(e.fromManual).map((para, i) =>
+                    para.startsWith('## ') ? (
+                      <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0d213f]">
+                        {para.slice(3)}
+                      </h3>
+                    ) : (
+                      <p key={i}>{para}</p>
+                    ),
+                  )}
+                </div>
+              </details>
+            )}
           </div>
         )}
       </div>
@@ -301,6 +351,9 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
         <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
           By development line
         </button>
+        <button type="button" className={chipCls(view === 'nations')} onClick={() => setView('nations')}>
+          By nation
+        </button>
         <button type="button" className={chipCls(view === 'timeline')} onClick={() => setView('timeline')}>
           Full timeline
         </button>
@@ -366,7 +419,53 @@ export default function HistoryTimeline({ entries }: { entries: HistoryEntryItem
             </section>
           )}
 
-          {view === 'lines' ? (
+          {view === 'nations' ? (
+            <>
+              <nav aria-label="Nations" className="flex flex-wrap gap-2">
+                {nationGroups.map((n) => (
+                  <a key={n.id} href={`#history-nation-${n.id}`} className={chipCls(false)}>
+                    {n.label} · {n.items.length > 0 ? n.items.length : 'Planned'}
+                  </a>
+                ))}
+              </nav>
+              {nationGroups.map((n) => (
+                <section key={n.id} id={`history-nation-${n.id}`} aria-label={n.label} className="space-y-4 scroll-mt-6">
+                  <h2 className="font-display text-xl font-extrabold text-[#0d213f]">
+                    {n.label}
+                    <span className="ml-2 text-sm font-semibold text-[#64748b]">
+                      {n.items.length > 0
+                        ? `${n.items.length} ${n.items.length === 1 ? 'entry' : 'entries'}`
+                        : 'Planned'}
+                    </span>
+                  </h2>
+                  {n.items.length > 0 ? (
+                    n.eras.map((g) => (
+                      <div key={g.era.id} className="space-y-4">
+                        <h3 className="text-xs font-bold uppercase tracking-wide text-[#64748b]">
+                          {g.era.label} · {g.era.hint}
+                        </h3>
+                        {g.items.map((e) => (
+                          <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>
+                        ))}
+                      </div>
+                    ))
+                  ) : (
+                    <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-sm">
+                      <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
+                        Coming soon
+                      </span>
+                      <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                        This nation is part of the map and opens as its entries are written and verified.
+                        {n.lines.map((l) => l.planned).filter(Boolean).length > 0 ? (
+                          <> {n.lines.map((l) => l.planned).join(' ')}</>
+                        ) : null}
+                      </p>
+                    </div>
+                  )}
+                </section>
+              ))}
+            </>
+          ) : view === 'lines' ? (
             <>
               {groups.length > 1 && (
                 <nav aria-label="Development lines" className="flex flex-wrap gap-2">

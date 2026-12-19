@@ -18,6 +18,7 @@ type Entry = {
   category: string;
   title: string;
   body: string;
+  fromManual: string | null;
   imageUrl: string | null;
   imageCaption: string | null;
   line: string | null;
@@ -42,6 +43,7 @@ function HistoryAdmin() {
   const [manufacturer, setManufacturer] = useState('');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
+  const [fromManual, setFromManual] = useState('');
   const [imageUrl, setImageUrl] = useState('');
   const [imageCaption, setImageCaption] = useState('');
   const [published, setPublished] = useState(true);
@@ -69,6 +71,7 @@ function HistoryAdmin() {
     setManufacturer('');
     setTitle('');
     setBody('');
+    setFromManual('');
     setImageUrl('');
     setImageCaption('');
     setPublished(true);
@@ -78,7 +81,7 @@ function HistoryAdmin() {
     e.preventDefault();
     setBusy(true); setMsg('');
     try {
-      const payload = { year: Number(year), category, line: line || null, manufacturer, title, body, imageUrl, imageCaption, published };
+      const payload = { year: Number(year), category, line: line || null, manufacturer, title, body, fromManual, imageUrl, imageCaption, published };
       const r = editingId
         ? await fetch('/api/admin/history', { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: editingId, ...payload }) })
         : await fetch('/api/admin/history', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
@@ -207,6 +210,13 @@ function HistoryAdmin() {
           maxLength={20000}
           required
         />
+        <textarea
+          value={fromManual}
+          onChange={(e) => setFromManual(e.target.value)}
+          placeholder="From the manual (optional, in English) — study section from a public-domain historical manual. Lines starting with ## become subtitles; blank lines separate paragraphs. Only PD/officially cleared material; attribute the manual in the text."
+          className="h-40 w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-[#0d213f] placeholder:text-[#94a3b8]"
+          maxLength={40000}
+        />
         <input
           value={imageUrl}
           onChange={(e) => setImageUrl(e.target.value)}
@@ -278,7 +288,7 @@ function HistoryAdmin() {
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => { setEditingId(en.id); setYear(String(en.year)); setCategory(en.category); setLine(en.line ?? ''); setManufacturer(en.manufacturer ?? ''); setTitle(en.title); setBody(en.body); setImageUrl(en.imageUrl ?? ''); setImageCaption(en.imageCaption ?? ''); setPublished(en.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                  onClick={() => { setEditingId(en.id); setYear(String(en.year)); setCategory(en.category); setLine(en.line ?? ''); setManufacturer(en.manufacturer ?? ''); setTitle(en.title); setBody(en.body); setFromManual(en.fromManual ?? ''); setImageUrl(en.imageUrl ?? ''); setImageCaption(en.imageCaption ?? ''); setPublished(en.published); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
                   className="rounded-lg border border-[#d7dee8] px-3 py-1.5 text-xs font-semibold text-[#0d213f]"
                 >
                   Edit
