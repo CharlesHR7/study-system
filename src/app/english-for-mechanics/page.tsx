@@ -288,6 +288,37 @@ export default function EnglishForMechanicsPage() {
           </div>
         </header>
 
+        <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 md:px-10 md:py-9 shadow-sm">
+          <p className="text-xs font-bold tracking-[0.18em] text-orange-600 uppercase">Por que este método funciona</p>
+          <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-[#0c1f3f]">Você não trava por falta de vocabulário. Trava porque nunca falou a frase em voz alta.</h2>
+          <p className="mt-3 text-slate-700 max-w-3xl">
+            É o problema de quase todo mecânico brasileiro lá fora: lê o manual, entende a prova —
+            mas na hora de pedir uma ferramenta, reportar um defeito ou falar com o supervisor, a frase
+            não sai. Inglês genérico não resolve isso, porque ninguém no hangar fala como livro.
+            Aqui você aprende <b>o inglês como o nativo fala</b> — <i>grab, buddy, good eye, here you go</i> —
+            dentro das situações reais do seu trabalho.
+          </p>
+          <div className="mt-6 grid md:grid-cols-2 gap-4">
+            {[
+              ['Frases inteiras, não palavras soltas', 'O cérebro guarda blocos prontos — chunks. Você não monta “Can I borrow your ratchet?” palavra por palavra na hora do aperto: ela sai inteira, porque já saiu da sua boca dezenas de vezes.'],
+              ['Ouvir e repetir, não decorar regra', 'Cada lição é um diálogo curto com áudio. Você ouve, repete por cima copiando o ritmo (shadowing) e só depois olha a tradução. É assim que criança aprende — e é assim que adulto aprende a falar, não a conjugar.'],
+              ['Uma situação real por dia', 'Primeiro dia, ferramentas, walkaround, supervisor, passover, entrevista. Quinze minutos por dia numa cena que você vai viver de verdade vale mais que duas horas de gramática no domingo.'],
+              ['Missão no hangar de verdade', 'Toda lição termina com uma missão: usar uma frase no trabalho real. A frase que você usou com gente de verdade nunca mais sai da cabeça — ela vira sua.'],
+            ].map(([t, d]) => (
+              <div key={t} className="rounded-2xl bg-slate-50 px-5 py-4">
+                <h3 className="font-bold text-[#0c1f3f]">{t}</h3>
+                <p className="mt-1.5 text-slate-700">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-slate-700 max-w-3xl">
+            Sem promessa mágica: ninguém fica fluente em 30 dias. O que este método entrega é
+            <b> comunicação funcional no ambiente de manutenção</b> — você falando desde a primeira
+            lição, destravando cena por cena, até o inglês deixar de ser o muro entre você e o
+            trabalho lá fora. Experimente as três lições abaixo e sinta a diferença na própria boca.
+          </p>
+        </section>
+
         {LESSONS.map((l) => <LessonBlock key={l.n} l={l} />)}
 
         <section className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10 text-center">
