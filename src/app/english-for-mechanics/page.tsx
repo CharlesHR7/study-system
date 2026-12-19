@@ -2,22 +2,22 @@ import React from 'react';
 import Link from 'next/link';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-// English for Mechanics — 2 lições de amostra públicas (sem conta),
+// English for Mechanics — 3 lições de amostra públicas (sem conta),
 // autorizadas pelo Charles em 19/dez/2026 para mostrar a cliente.
 // Método: diálogo da vida real do hangar → notas → 5 chunks →
 // shadowing → exercícios → missão. Texto 100% da casa.
 
 export const metadata = {
-  title: 'English for Mechanics — 2 lições grátis | Hangar 101',
+  title: 'English for Mechanics — 3 lições grátis | Hangar 101',
   description:
-    'Aprenda inglês dentro da aviação: diálogos do hangar, áudio, frases prontas e missão real. Duas lições completas grátis, sem conta — do primeiro dia às ferramentas.',
+    'Aprenda inglês dentro da aviação: diálogos do hangar, áudio, frases prontas e missão real. Três lições completas grátis, sem conta — do primeiro dia ao walkaround.',
   alternates: { canonical: '/english-for-mechanics' },
 };
 
 type Line = { who: string; en: string; pt: string };
 type Lesson = {
   n: string; title: string; outcome: string; img: string; imgAlt: string;
-  audio?: string; dialogue: Line[]; notes: string[];
+  audio?: string; diagram?: boolean; dialogue: Line[]; notes: string[];
   chunks: [string, string][]; exercises: string[]; answers: string; mission: string;
 };
 
@@ -108,7 +108,93 @@ const LESSONS: Lesson[] = [
     answers: 'Nomeie: wrench · ratchet · pliers · flashlight · wire · ladder. Traduza: Do you have a hammer? · Can I borrow your wrench? · This is a socket. Reordene: Can I borrow your ratchet? · Do you have a flashlight? Responda: Wrenches, sockets, screwdrivers, a flashlight and a hammer. · Rafael’s ratchet.',
     mission: 'Nomeie em inglês, em voz alta, 5 ferramentas da sua caixa real. Amanhã, mais 5.',
   },
+  {
+    n: 'Lição 9', title: 'Walkaround: Small Aircraft — Volta ao avião pequeno',
+    outcome: 'Hoje você sai capaz de fazer a volta a um avião pequeno nomeando as partes — e reportar o que encontrou.',
+    img: '/english/walkaround.webp', imgAlt: 'Avião pequeno na rampa com mecânicos fazendo walkaround',
+    audio: '/english/lesson9-dialogue.mp3', diagram: true,
+    dialogue: [
+      { who: 'Mike', en: 'OK, Rafael. Walkaround with me. Start at the nose.', pt: 'OK, Rafael. Volta ao avião comigo. Comece pelo nariz.' },
+      { who: 'Rafael', en: 'At the nose. Propeller and spinner look good.', pt: 'No nariz. Hélice e cone parecem bons.' },
+      { who: 'Mike', en: 'Check the cowling. Any oil leak?', pt: 'Confira a capotagem. Algum vazamento de óleo?' },
+      { who: 'Rafael', en: 'No leak. The cowling is clean and dry.', pt: 'Sem vazamento. A capotagem está limpa e seca.' },
+      { who: 'Mike', en: 'Good. Now the windshield, then the wing.', pt: 'Bom. Agora o para-brisa, depois a asa.' },
+      { who: 'Rafael', en: 'Windshield is clear. Leading edge… wait. I see a small dent here.', pt: 'Para-brisa limpo. Bordo de ataque… espera. Vejo uma pequena mossa aqui.' },
+      { who: 'Mike', en: 'Good eye. Point to it. Take a photo, please.', pt: 'Bom olho. Aponte para ela. Tire uma foto, por favor.' },
+      { who: 'Rafael', en: 'Photo taken. Is it a problem?', pt: 'Foto tirada. É um problema?' },
+      { who: 'Mike', en: 'Probably old, but we report everything.', pt: 'Provavelmente antiga, mas a gente reporta tudo.' },
+      { who: 'Rafael', en: 'Report everything. Got it. Aileron and flap next?', pt: 'Reportar tudo. Entendi. Aileron e flap a seguir?' },
+      { who: 'Mike', en: 'Yes. Move them slowly. Then the landing gear and the tire.', pt: 'Sim. Mova devagar. Depois o trem de pouso e o pneu.' },
+      { who: 'Rafael', en: 'Aileron moves free. Tire looks good. Chocks are in.', pt: 'Aileron move livre. Pneu parece bom. Calços colocados.' },
+      { who: 'Mike', en: 'Tail next. Rudder, elevator — and watch your head.', pt: 'Cauda a seguir. Leme, profundor — e cuidado com a cabeça.' },
+      { who: 'Rafael', en: 'Rudder free, elevator free. Pitot tube is clear, antenna is OK.', pt: 'Leme livre, profundor livre. Tubo pitot livre, antena OK.' },
+      { who: 'Mike', en: 'Good walkaround, Rafael. Slow and careful.', pt: 'Boa volta, Rafael. Devagar e com cuidado.' },
+      { who: 'Rafael', en: 'Slow and careful. Like a good mechanic.', pt: 'Devagar e com cuidado. Como um bom mecânico.' },
+    ],
+    notes: [
+      'As partes, na ordem da volta: nose (nariz) · propeller (hélice) · spinner (cone) · cowling (capotagem) · windshield (para-brisa) · wing (asa) · leading edge (bordo de ataque) · aileron · flap · landing gear (trem de pouso) · tire (pneu) · tail (cauda) · rudder (leme) · elevator (profundor) · pitot tube · antenna.',
+      '“I see a small dent here” — descrever o que encontrou: I see + coisa + here. Troque: a leak (vazamento), a crack (trinca), ice (gelo).',
+      '“Look good / looks good” — parecem bons / parece bom. E “clean and dry” para sem vazamento.',
+      '“Good eye” — bom olho, elogio de hangar para quem encontra defeito. Guarde para usar.',
+      '“We report everything” — reportamos tudo. Não decidir sozinho se é problema: apontar, fotografar, reportar.',
+    ],
+    chunks: [
+      ['Start at the nose.', 'Comece pelo nariz.'],
+      ['I see a small dent here.', 'Vejo uma pequena mossa aqui.'],
+      ['Any oil leak?', 'Algum vazamento de óleo?'],
+      ['Watch your head.', 'Cuidado com a cabeça.'],
+      ['We report everything.', 'A gente reporta tudo.'],
+    ],
+    exercises: [
+      'Nomeie: nariz = ? · hélice = ? · asa = ? · bordo de ataque = leading ? · trem de pouso = landing ? · cauda = ? · leme = ?',
+      'Traduza em voz alta: Vejo um vazamento aqui. · O pneu parece bom. · Cuidado com a cabeça. · Tire uma foto, por favor.',
+      'Reordene: nose / the / at / Start → ? · dent / a / see / I / small / here → ? · everything / report / We → ?',
+      'Responda em inglês: Where do they start? · What does Rafael find on the wing? · What does Mike ask him to do?',
+    ],
+    answers: 'Nomeie: nose · propeller · wing · edge · gear · tail · rudder. Traduza: I see a leak here. · The tire looks good. · Watch your head. · Take a photo, please. Reordene: Start at the nose. · I see a small dent here. · We report everything. Responda: At the nose. · A small dent. · Take a photo (and report it).',
+    mission: 'Descreva em inglês uma coisa que você vê no trabalho: “I see…” — qualquer coisa, em voz alta. Depois nomeie 5 partes do avião mais perto de você.',
+  },
 ];
+
+function WalkaroundDiagram() {
+  const stops: [number, number, string][] = [
+    [400, 42, '1 nose'], [478, 92, '2 cowling'], [478, 150, '3 windshield'],
+    [560, 205, '4 wing · leading edge'], [560, 268, '5 aileron · flap'],
+    [478, 300, '6 gear · tire'], [452, 408, '7 tail · rudder · elevator'],
+  ];
+  return (
+    <figure className="mt-4 rounded-2xl bg-[#0c1f3f] px-4 py-4">
+      <svg viewBox="0 0 800 470" className="w-full h-auto" role="img" aria-label="Mapa do walkaround visto de cima, com X no bordo de ataque onde está a mossa">
+        {/* fuselage top view */}
+        <ellipse cx="400" cy="235" rx="34" ry="205" fill="#dbe7f5" />
+        <circle cx="400" cy="38" r="16" fill="#f97316" />
+        <rect x="392" y="10" width="16" height="34" rx="7" fill="#94a3b8" />
+        {/* wings */}
+        <path d="M400 185 L120 235 L120 262 L400 245 Z" fill="#bcd2ea" />
+        <path d="M400 185 L680 235 L680 262 L400 245 Z" fill="#bcd2ea" />
+        {/* tail */}
+        <path d="M400 400 L300 445 L300 458 L400 438 Z" fill="#bcd2ea" />
+        <path d="M400 400 L500 445 L500 458 L400 438 Z" fill="#bcd2ea" />
+        <rect x="394" y="398" width="12" height="58" rx="5" fill="#94a3b8" />
+        {/* route */}
+        <path d="M400 42 C500 60 520 130 545 195 C565 250 520 300 478 330 C450 355 448 390 452 408" fill="none" stroke="#f97316" strokeWidth="4" strokeDasharray="10 8" strokeLinecap="round" />
+        {stops.map(([x, y, label]) => (
+          <g key={label}>
+            <circle cx={x} cy={y} r="9" fill="#f97316" stroke="#fff" strokeWidth="2.5" />
+            <text x={x + 16} y={y + 5} fill="#fff" fontSize="17" fontWeight="700">{label}</text>
+          </g>
+        ))}
+        {/* fault X on right leading edge */}
+        <g stroke="#ef4444" strokeWidth="7" strokeLinecap="round">
+          <line x1="520" y1="196" x2="546" y2="222" /><line x1="546" y1="196" x2="520" y2="222" />
+        </g>
+        <text x="560" y="190" fill="#fca5a5" fontSize="18" fontWeight="800">✕ dent found here</text>
+        <text x="400" y="468" fill="#cbd5e1" fontSize="15" textAnchor="middle">walkaround route · top view</text>
+      </svg>
+      <figcaption className="mt-2 text-sm text-slate-300">O mapa da volta, visto de cima: siga os números do nariz à cauda. O <b className="text-red-300">✕ vermelho</b> é onde o Rafael encontrou a mossa — <i>“I see a small dent here.”</i></figcaption>
+    </figure>
+  );
+}
 
 function LessonBlock({ l }: { l: Lesson }) {
   return (
@@ -119,6 +205,7 @@ function LessonBlock({ l }: { l: Lesson }) {
         <p className="text-xs font-bold tracking-[0.18em] text-orange-600 uppercase">{l.n} · amostra grátis · 15 minutos</p>
         <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-[#0c1f3f]">{l.title}</h2>
         <p className="mt-2 text-slate-600">{l.outcome}</p>
+        {l.diagram ? <WalkaroundDiagram /> : null}
 
         <h3 className="mt-7 font-bold text-[#0c1f3f]">1 · O diálogo — ouça primeiro, depois leia junto</h3>
         {l.audio ? (
@@ -182,7 +269,7 @@ export default function EnglishForMechanicsPage() {
           <p className="mt-4 max-w-2xl text-slate-200">
             Diálogos da vida real do mecânico — primeiro dia, ferramentas, supervisor, rampa, passover —
             com áudio, frases prontas e missão de verdade. O propósito é um só: <b>fazer você falar de verdade</b>,
-            não decorar regra. Abaixo, <b>duas lições completas, grátis e sem conta</b>. Faça a primeira agora.
+            não decorar regra. Abaixo, <b>três lições completas, grátis e sem conta</b>. Faça a primeira agora.
           </p>
           <p className="mt-4 max-w-2xl text-slate-200">
             Inspirado no método clássico de diálogos diários — validado por gerações de alunos no
@@ -191,7 +278,7 @@ export default function EnglishForMechanicsPage() {
             não depois de meses de teoria.
           </p>
           <p className="mt-2 text-sm text-slate-300">
-            As amostras abaixo são a <b>Lição 1</b> (primeiro dia) e a <b>Lição 5</b> (ferramentas)
+            As amostras abaixo são a <b>Lição 1</b> (primeiro dia), a <b>Lição 5</b> (ferramentas) e a <b>Lição 9</b> (walkaround num avião pequeno)
             do curso — você começa do zero e já espreita onde vai chegar em poucos dias.
           </p>
           <div className="mt-5 flex flex-wrap gap-2 text-sm">
