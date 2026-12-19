@@ -448,9 +448,9 @@ export const CASES: InvestigationCase[] = [
     courseSlugs: ['wops1', 'hf1'],
     mrmLens:
       'CENIPA named normalisation of deviations and trivialised alerts among the contributing factors. A de-icing fault seen on preceding flights was never written in the technical log, so maintenance, the MEL and dispatch never received the message — the logbook is the communication channel between crew, maintenance and the next flight. When resets and performance alerts become routine, each layer stops defending the next. Recording the defect, every time, is MRM in its most practical form.',
-    imageUrl: '/editorial/atr-72-finnair-oulu.jpg',
+    imageUrl: '/editorial/voepass-atr72-500-passaredo.jpg',
     imageCaption:
-      'A Finnair ATR 72 (OH-ATM) after landing at Oulu Airport, Finland, 17 April 2021 — the same type as Flight 2283, not the accident aircraft. Photo: Estormiz, CC0 public domain dedication, via Wikimedia Commons.',
+      'A Passaredo ATR 72-500 in service — the same variant and operator as Flight 2283, not the accident aircraft. Photo: Alexandro Dias, CC BY-SA 4.0, via Wikimedia Commons.',
     sections: [
       {
         heading: 'What happened',
