@@ -169,7 +169,7 @@ const BEFORE = [
   '/app/easa', '/app/training', '/app/hub-one/queue', '/app/logbook',
   '/app/compass',
   // editorial do Lobby
-  '/app/news', '/app/history', '/app/library',
+  '/app/news', '/app/history', '/app/cases', '/app/library',
   // recursos (rodapé do Lobby)
   '/instructions', '/become-ame', '/become-ap', '/become-mma',
   '/help', '/feedback', '/about', '/terms', '/privacy',
@@ -187,7 +187,7 @@ check(
 const KNOWN_ROUTE_KEYS = new Set([
   'appHome', 'notifications', 'ranking', 'plans', 'logbook', 'account',
   'instructions', 'help', 'feedback', 'becomeAme', 'becomeAp', 'becomeMma',
-  'hubOne', 'forum', 'history', 'news', 'library', 'training', 'fam', 'myHangar',
+  'hubOne', 'forum', 'history', 'news', 'cases', 'library', 'training', 'fam', 'myHangar',
   'compassSheets', 'famCourse', 'landing',
 ]);
 const usedKeys = [...sidebar.matchAll(/ROUTES\.(\w+)/g)].map((m) => m[1]);

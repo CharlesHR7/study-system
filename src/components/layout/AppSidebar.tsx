@@ -177,6 +177,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         { label: t('sbForum'), href: ROUTES.forum },
         { label: 'History of Aviation', href: ROUTES.history },
         { label: 'Aviation News', href: ROUTES.news },
+        { label: 'Cases', href: ROUTES.cases },
         { label: 'Reference Library', href: ROUTES.library },
       ],
     },

@@ -300,6 +300,7 @@ export const ROUTES = {
   // Vida editorial do Hangar 101 (nível do guarda-chuva, conteúdo em inglês)
   news: '/app/news',
   history: '/app/history',
+  cases: '/app/cases',
 
   // Biblioteca de Referências (nível do guarda-chuva): documentos
   // públicos hospedados pra download, sempre a edição atual.
