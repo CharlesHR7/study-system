@@ -20,6 +20,7 @@ export type NewsPostView = {
   id: string;
   title: string;
   body: string;
+  deepDive: string | null;
   imageUrl: string | null;
   imageCaption: string | null;
   publishedAt: Date | null;
@@ -46,7 +47,7 @@ export async function getLatestNews(limit = 3): Promise<NewsPostView[]> {
       where: { published: true },
       orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
       take: limit,
-      select: { id: true, title: true, body: true, imageUrl: true, imageCaption: true, publishedAt: true, createdAt: true },
+      select: { id: true, title: true, body: true, deepDive: true, imageUrl: true, imageCaption: true, publishedAt: true, createdAt: true },
     });
   } catch {
     return []; // tabela ainda não existe (SQL pendente)
