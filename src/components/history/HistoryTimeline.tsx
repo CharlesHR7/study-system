@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
+import { historyPath } from '@/lib/history-public';
 import { ChevronDown, Search, X } from 'lucide-react';
 
 import {
@@ -64,11 +65,11 @@ const RECENT_COUNT = 3;
  */
 export default function HistoryTimeline({
   entries,
-  entryHref,
+  publicEntryLinks = false,
 }: {
   entries: HistoryEntryItem[];
-  /** Página pública da entrada (portal público, 19/dez/2026). */
-  entryHref?: (e: HistoryEntryItem) => string;
+  /** Liga cada entrada à sua página pública (portal, 19/dez/2026). */
+  publicEntryLinks?: boolean;
 }) {
   const recent = useMemo(() => {
     return [...entries]
@@ -322,9 +323,9 @@ export default function HistoryTimeline({
             )}
           </div>
         )}
-        {entryHref && (
+        {publicEntryLinks && (
           <Link
-            href={entryHref(e)}
+            href={historyPath(e)}
             className="mt-3 inline-block text-sm font-bold text-[#d97706]"
           >
             Open entry page →

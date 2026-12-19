@@ -56,7 +56,7 @@ export default function PublicCasesPage() {
         <CasesExplorer
           cases={CASES}
           agencies={caseAgencies()}
-          caseHref={(c) => `/investigation-cases/${c.slug}`}
+          publicCaseLinks
         />
 
         <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">

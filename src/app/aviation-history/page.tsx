@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { Landmark } from 'lucide-react';
 
 import { getHistoryTimeline } from '@/lib/editorial';
-import { historyPath } from '@/lib/history-public';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import HistoryTimeline from '@/components/history/HistoryTimeline';
 
@@ -62,7 +61,7 @@ export default async function PublicHistoryPage() {
         ) : (
           <HistoryTimeline
             entries={entries.map((e) => ({ ...e, createdAt: e.createdAt.toISOString() }))}
-            entryHref={(e) => historyPath(e)}
+            publicEntryLinks
           />
         )}
 
