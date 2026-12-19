@@ -32,6 +32,8 @@ export interface InvestigationCase {
   year: number;
   /** Uma linha: o sistema/tema de manutenção do caso. */
   theme: string;
+  imageUrl?: string;
+  imageCaption?: string;
   sections: CaseSection[];
   /** Fonte oficial do caso (relatório da investigação). */
   source: string;
@@ -45,6 +47,9 @@ export const CASES: InvestigationCase[] = [
     aircraft: 'Boeing 737-200',
     year: 1988,
     theme: 'Structures · pressurization fatigue · inspection programme design',
+    imageUrl: '/editorial/aloha-243-fuselage-ntsb.jpg',
+    imageCaption:
+      'N73711 on the ground at Kahului after landing, 28 April 1988 — the separated upper fuselage section above the lap joint the investigation examined. Photo: National Transportation Safety Board. Public domain (U.S. federal government work), via Wikimedia Commons.',
     sections: [
       {
         heading: 'What happened',

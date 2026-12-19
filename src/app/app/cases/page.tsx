@@ -56,6 +56,23 @@ export default async function CasesPage() {
           </h2>
           <p className="mt-1 text-sm font-medium text-[#64748b]">{c.theme}</p>
 
+          {c.imageUrl ? (
+            <figure className="mt-4">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={c.imageUrl}
+                alt={c.imageCaption ?? c.title}
+                className="w-full rounded-2xl border border-[#d7dee8] object-cover"
+                loading="lazy"
+              />
+              {c.imageCaption ? (
+                <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">
+                  {c.imageCaption}
+                </figcaption>
+              ) : null}
+            </figure>
+          ) : null}
+
           {c.sections.map((s) => (
             <section key={s.heading} className="mt-5">
               <h3 className="text-sm font-bold uppercase tracking-wide text-[#0d213f]">
