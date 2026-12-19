@@ -46,7 +46,7 @@ import { notifyOwnerOfPurchase } from '@/lib/purchaseNotify';
 const grantTargets = grantTargetsFor;
 
 function isBundleLicence(licence: string | null | undefined): boolean {
-  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle';
+  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle' || licence === 'english-bundle';
 }
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).

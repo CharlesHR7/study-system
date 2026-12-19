@@ -63,6 +63,9 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'easa-b2': 'STRIPE_PRICE_EASA_B2',
   'easa-b3': 'STRIPE_PRICE_EASA_B3',
   'easa-bundle': 'STRIPE_PRICE_EASA_BUNDLE',
+  // English for Mechanics (aprovado Charles 19/dez/2026): sozinho
+  // C$39,90 uma vez / 12 meses. Sem env, degrada bem.
+  english: 'STRIPE_PRICE_ENGLISH',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
@@ -99,6 +102,8 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   'easa-b2': 'STRIPE_PRICE_EASA_B2_MONTHLY',
   'easa-b3': 'STRIPE_PRICE_EASA_B3_MONTHLY',
   'easa-bundle': 'STRIPE_PRICE_EASA_BUNDLE_MONTHLY',
+  // Bundle licença M + inglês C$14,90/mês (11,20+3,70).
+  'english-bundle': 'STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:

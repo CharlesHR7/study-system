@@ -1,7 +1,10 @@
 import Link from 'next/link';
 import { ENGLISH_LESSONS, ENGLISH_LEVELS, ENGLISH_MAP, ENGLISH_RECAPS } from '@/lib/english-course';
+import { hasEnglishAccess } from '@/lib/englishAccess';
+import EnglishBuy from '@/components/english/EnglishBuy';
 export const metadata = { title: 'English for Mechanics — curso completo | Hangar 101' };
-export default function EnglishCoursePage() {
+export default async function EnglishCoursePage() {
+  const englishAccess = await hasEnglishAccess();
   const done = new Set(ENGLISH_LESSONS.map((l) => l.n));
   return (
     <div className="page-shell space-y-6">
@@ -10,6 +13,8 @@ export default function EnglishCoursePage() {
         <h1 className="mt-3 text-3xl md:text-4xl font-extrabold">Inglês da vida real, dentro da aviação.</h1>
         <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios e missão real. Você fala desde a primeira lição. <b>Nível 0 grátis para contas registadas</b> — as lições 1–12 já estão no ar, as seguintes entram em doses.</p>
         <p className="mt-2 text-sm text-slate-300">Módulo de entrevista dentro do curso: tell me about yourself até questions for them.</p>
+        <p className="mt-2 text-sm text-slate-200">{englishAccess ? 'Níveis 1–4 desbloqueados na tua conta.' : 'Níveis 1–4 (lições 21–100): bundle Licença M + Inglês C$14,90/mês ou só inglês C$39,90/12 meses.'}</p>
+        {englishAccess ? null : <EnglishBuy />}
       </header>
       {ENGLISH_LEVELS.map((lv) => (
         <section key={lv.level} className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 md:px-8 shadow-sm">
@@ -23,7 +28,7 @@ export default function EnglishCoursePage() {
               </Link>
             ) : (
               <div key={m.n} className="rounded-xl border border-dashed border-slate-300 px-4 py-3 text-slate-500">
-                <b>{m.n}. {m.title}</b><span className="block text-sm">{m.focus} · em produção</span>
+                <b>{m.n}. {m.title}</b><span className="block text-sm">{m.focus} · em produção{lv.level>0 && !englishAccess ? ' · níveis 1–4 no bundle/standalone' : ''}</span>
               </div>
             ))}
           </div>

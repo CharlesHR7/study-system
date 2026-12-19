@@ -55,7 +55,9 @@ export type CheckoutProduct =
   | 'easa-b1'
   | 'easa-b2'
   | 'easa-b3'
-  | 'easa-bundle';
+  | 'easa-bundle'
+  | 'english'
+  | 'english-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -96,8 +98,11 @@ function registryOneTime(
 }
 
 // Preço fundador do passe único (logbook = assinatura anual avulsa).
-export const ONE_TIME_PRICE: Record<CheckoutProduct, string> =
-  registryOneTime((o) => o.founding);
+export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
+  ...registryOneTime((o) => o.founding),
+  english: 'C$39.90',
+  'english-bundle': 'C$14.90',
+};
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
 // tem preço único — sem par fundador/regular.
@@ -118,6 +123,7 @@ export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
     const monthly = getProduct(id)?.product.monthly;
     if (monthly) out[id] = monthly.founding;
   }
+  out['english-bundle'] = 'C$14.90';
   return out;
 })();
 

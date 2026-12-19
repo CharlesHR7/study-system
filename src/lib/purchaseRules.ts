@@ -68,6 +68,8 @@ export function grantTargetsFor(product: string): string[] {
   if (product === 'faa-bundle') return [...FAA_LICENCES];
   if (product === 'anac-bundle') return [...ANAC_LICENCES];
   if (product === 'easa-bundle') return [...EASA_LICENCES];
+  if (product === 'english-bundle') return ['m', 'english'];
+  if (product === 'english') return ['english'];
   if (product === 'anac-cel' || product === 'anac-gmp' || product === 'anac-avi') {
     return [product, 'anac-basico'];
   }

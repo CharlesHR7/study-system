@@ -21,4 +21,9 @@ check('curso gated app', fs.existsSync('src/app/app/english/page.tsx') && fs.exi
 check('recap fim modulo', read('src/app/app/english/page.tsx').includes('o que você já sabe dizer'));
 check('graveyard shift entrevista+turnos', course.includes('In Brazil, I worked the graveyard shift.') && course.includes('I worked the graveyard shift.'));
 check('difficult fault entrevista', course.includes('Tell me about a difficult fault you solved recently.'));
+
+check('precos aprovados', read('src/lib/checkoutClient.ts').includes("english: 'C$39.90'") && read('src/lib/checkoutClient.ts').includes("out['english-bundle'] = 'C$14.90'"));
+check('stripe envs', read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH') && read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY'));
+check('grant targets', read('src/lib/purchaseRules.ts').includes("['m', 'english']"));
+check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_FREE_MAX_LESSON = 20') && read('src/app/app/english/[n]/page.tsx').includes('lessonNeedsEnglish'));
 process.exit(failures?1:0);
