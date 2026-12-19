@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 
 import { CASES, getCase } from '@/lib/cases';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
+import { EditorialCta } from '@/components/editorial/EditorialCta';
 
 export const dynamic = 'force-dynamic';
 
@@ -135,20 +136,7 @@ export default async function PublicCasePage({ params }: { params: Promise<{ slu
           </section>
         )}
 
-        <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">
-          <div className="font-display text-lg font-bold">Learn the lessons behind the cases</div>
-          <p className="mt-1 text-sm text-white/80">
-            Training courses and commented question banks — start free, no card.
-          </p>
-          <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
-            <Link href="/auth/register?source=investigation_cases" className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]">
-              Create a free account
-            </Link>
-            <Link href="/sample-quiz" className="rounded-full border border-white/40 px-4 py-2">
-              Try a sample quiz
-            </Link>
-          </div>
-        </div>
+        <EditorialCta section="investigation_cases" nextPath={c.courseSlugs[0] ? `/app/training/${c.courseSlugs[0]}` : '/app/training'} />
       </main>
       <SiteFooter />
     </div>

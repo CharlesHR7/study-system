@@ -9,9 +9,10 @@ import {
   throttleLockMinutes,
 } from '@/lib/loginThrottle';
 import { setUserFullName } from '@/lib/userNameServer';
+import { recordFunnelEvent } from '@/lib/funnel.server';
 
 export async function POST(req: Request) {
-  const { email, username, password, fullName } = await req.json().catch(() => ({}));
+  const { email, username, password, fullName, source } = await req.json().catch(() => ({}));
 
   if (!email || !password) {
     return NextResponse.json(
@@ -112,6 +113,12 @@ export async function POST(req: Request) {
   // produção, a conta nasce igual e o aviso suave da conta pede o
   // nome depois; nunca se bloqueia um cadastro por causa disto.
   await setUserFullName(user.id, cleanFullName);
+
+  // Funil revista→estudo (19/dez/2026): origem do cadastro, allowlist,
+  // fail-soft — sem a tabela FunnelEvent o cadastro nasce igual.
+  const SIGNUP_SOURCES = ['aviation_news', 'history', 'investigation_cases', 'aviation_home'];
+  const signupSource = typeof source === 'string' && SIGNUP_SOURCES.includes(source) ? source : null;
+  await recordFunnelEvent({ name: 'signup_complete', userId: user.id, meta: signupSource ? { source: signupSource } : null });
 
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30); // 30d
   // Sessão única por conta (anti-sharing, 30/nov/2026): o registro

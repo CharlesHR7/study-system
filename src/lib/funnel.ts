@@ -42,6 +42,7 @@ export const CLIENT_FUNNEL_EVENTS = [
   'shelf_click',
   'sample_quiz_start',
   'sample_quiz_complete',
+  'editorial_cta_click',
 ] as const;
 export type ClientFunnelEventName = (typeof CLIENT_FUNNEL_EVENTS)[number];
 
@@ -51,6 +52,7 @@ export const SERVER_FUNNEL_EVENTS = [
   'readiness_complete',
   'handbook_lead',
   'checkout_start',
+  'signup_complete',
 ] as const;
 
 export type FunnelEventName = ClientFunnelEventName | (typeof SERVER_FUNNEL_EVENTS)[number];

@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+let failures=0; const check=(l,c)=>{console.log(`${c?'  ok ':'FAIL '} ${l}`); if(!c)failures++;};
+const read=p=>fs.readFileSync(p,'utf8');
+const cta=read('src/components/editorial/EditorialCta.tsx');
+for(const s of ['aviation_news','history','investigation_cases']) check(`copy ${s}`, cta.includes(s));
+for(const l of ['en:','pt:','es:','fr:']) check(`lang ${l}`, (cta.match(new RegExp(l,'g'))||[]).length>=3);
+check('source+next no href', cta.includes('/auth/register?source=${section}&next='));
+check('track click', cta.includes("trackFunnelEvent('editorial_cta_click'"));
+check('news usa CTA', read('src/app/aviation-news/[slug]/page.tsx').includes('<EditorialCta section="aviation_news"'));
+check('history usa CTA', read('src/app/aviation-history/[slug]/page.tsx').includes('<EditorialCta section="history"'));
+const cases=read('src/app/investigation-cases/[slug]/page.tsx');
+check('cases CTA deep-link curso', cases.includes('section="investigation_cases"') && cases.includes('/app/training/${c.courseSlugs[0]}'));
+const funnel=read('src/lib/funnel.ts');
+check('eventos allowlist', funnel.includes("'editorial_cta_click'") && funnel.includes("'signup_complete'"));
+check('register envia source', read('src/app/auth/register/page.tsx').includes("searchParams?.get('source')"));
+const api=read('src/app/api/auth/register/route.ts');
+check('signup source allowlist+fail-soft', api.includes('SIGNUP_SOURCES') && api.includes("recordFunnelEvent({ name: 'signup_complete'"));
+process.exit(failures?1:0);

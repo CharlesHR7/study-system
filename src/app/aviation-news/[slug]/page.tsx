@@ -13,6 +13,7 @@ import {
   relatedNews,
 } from '@/lib/news-public';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
+import { EditorialCta } from '@/components/editorial/EditorialCta';
 import { NewsArticleBody } from '@/components/news/NewsArticleBody';
 
 export const dynamic = 'force-dynamic';
@@ -121,20 +122,7 @@ export default async function PublicNewsArticlePage({ params }: { params: Promis
           </section>
         )}
 
-        <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">
-          <div className="font-display text-lg font-bold">Test your knowledge</div>
-          <p className="mt-1 text-sm text-white/80">
-            Commented questions, training courses and investigation cases — start free, no card.
-          </p>
-          <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
-            <Link href="/auth/register?source=aviation_news" className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]">
-              Create a free account
-            </Link>
-            <Link href="/sample-quiz" className="rounded-full border border-white/40 px-4 py-2">
-              Try a sample quiz
-            </Link>
-          </div>
-        </div>
+        <EditorialCta section="aviation_news" />
       </main>
       <SiteFooter />
     </div>

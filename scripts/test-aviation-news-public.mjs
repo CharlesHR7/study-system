@@ -22,7 +22,7 @@ check('artigo público sem login', !article.includes('getHubUser'));
 check('NewsArticle structured data', article.includes("'@type': 'NewsArticle'"));
 check('Open Graph article', article.includes("type: 'article'"));
 check('autor/data visíveis', article.includes('By the Hangar 101 team') && article.includes('formatEditorialDate'));
-check('fontes + relacionados + CTA', article.includes('Sources:') && article.includes('Related stories') && article.includes('source=aviation_news'));
+check('fontes + relacionados + CTA', article.includes('Sources:') && article.includes('Related stories') && article.includes('<EditorialCta section="aviation_news"'));
 check('404 slug desconhecido', article.includes('notFound()'));
 
 const rss = read('src/app/aviation-news/rss.xml/route.ts');

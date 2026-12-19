@@ -70,6 +70,7 @@ function RegisterPageForm() {
         username: username.trim() || undefined,
         password,
         fullName: cleanFullName,
+        source: searchParams?.get('source') ?? undefined,
       }),
     });
 

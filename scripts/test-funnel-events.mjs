@@ -87,8 +87,8 @@ check(
 );
 check('corpo não-objecto rejeitado', parseClientEvent('shelf_click') === null);
 check(
-  'CLIENT_FUNNEL_EVENTS = 3 eventos de cliente',
-  CLIENT_FUNNEL_EVENTS.length === 3,
+  'CLIENT_FUNNEL_EVENTS = 4 eventos de cliente',
+  CLIENT_FUNNEL_EVENTS.length === 4,
 );
 
 /* ---------- (3) gravação fail-soft ---------- */
