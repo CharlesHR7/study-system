@@ -1018,6 +1018,7 @@ model HistoryEntry {
   manufacturer String?  // fabricante da entrada (facto da entrada, nunca herdado da linha)
   title        String
   body         String
+  fromManual   String?  // "From the manual": secção de estudo opcional a partir de manual histórico DP (recolhível, ## subtítulos)
   imageUrl     String?  // foto histórica servida de /editorial/... (opcional)
   imageCaption String?  // legenda da imagem, com crédito (opcional)
   published    Boolean  @default(false)

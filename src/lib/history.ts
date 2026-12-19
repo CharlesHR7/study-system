@@ -38,18 +38,48 @@ export const HISTORY_CATEGORY_LABEL: Record<string, string> = {
  *  o portal mostra TODAS as linhas do mapa, mesmo as ainda vazias —
  *  essas aparecem como planeadas, com `planned` a dizer o que vem. */
 export const HISTORY_LINES = [
-  { slug: 'usa-combat', planned: 'Next in preparation: F-106 Delta Dart · F-4 Phantom II · F-5 Freedom Fighter', label: 'United States — Combat' },
-  { slug: 'germany-combat', planned: 'Next in preparation: Bf 109 · Ju 87 Stuka · Bf 110', label: 'Germany — Combat' },
-  { slug: 'uk-combat', planned: 'First entries in preparation: Sopwith Camel · S.E.5a · Sopwith Triplane', label: 'United Kingdom — Combat' },
-  { slug: 'ussr-combat', planned: 'First entries in preparation: Polikarpov I-16 · Yakovlev Yak-1 · Ilyushin Il-2', label: 'USSR / Russia — Combat' },
-  { slug: 'japan-combat', planned: 'First entries in preparation: Mitsubishi A6M Zero · Nakajima Ki-43 Hayabusa · Mitsubishi G4M Betty', label: 'Japan — Combat' },
-  { slug: 'france-combat', planned: 'First entries in preparation: Nieuport 11 · SPAD S.XIII', label: 'France — Combat' },
-  { slug: 'italy-combat', planned: 'First entries in preparation: Macchi C.202 Folgore · Macchi C.205 Veltro · Savoia-Marchetti SM.79 Sparviero', label: 'Italy — Combat' },
-  { slug: 'transport', planned: 'First entries in preparation: Ford Trimotor · Junkers Ju 52 · Douglas DC-3', label: 'Transport — Civil' },
-  { slug: 'military-transport', planned: 'First entries in preparation: Douglas C-47 Skytrain · Lockheed C-130 Hercules · Lockheed C-5 Galaxy', label: 'Transport — Military' },
-  { slug: 'embraer-transport', planned: 'First entries in preparation: EMB-110 Bandeirante · EMB-120 Brasília · ERJ-145', label: 'Embraer — Transport' },
-  { slug: 'embraer-combat', planned: 'First entries in preparation: A-29 Super Tucano · A-1 AMX', label: 'Embraer — Combat' },
+  { slug: 'usa-combat', nation: 'usa', planned: 'Next in preparation: F-106 Delta Dart · F-4 Phantom II · F-5 Freedom Fighter', label: 'United States — Combat' },
+  { slug: 'germany-combat', nation: 'germany', planned: 'Next in preparation: Bf 109 · Ju 87 Stuka · Bf 110', label: 'Germany — Combat' },
+  { slug: 'uk-combat', nation: 'britain', planned: 'First entries in preparation: Sopwith Camel · S.E.5a · Sopwith Triplane', label: 'United Kingdom — Combat' },
+  { slug: 'ussr-combat', nation: 'ussr', planned: 'First entries in preparation: Polikarpov I-16 · Yakovlev Yak-1 · Ilyushin Il-2', label: 'USSR / Russia — Combat' },
+  { slug: 'japan-combat', nation: 'japan', planned: 'First entries in preparation: Mitsubishi A6M Zero · Nakajima Ki-43 Hayabusa · Mitsubishi G4M Betty', label: 'Japan — Combat' },
+  { slug: 'france-combat', nation: 'france', planned: 'First entries in preparation: Nieuport 11 · SPAD S.XIII', label: 'France — Combat' },
+  { slug: 'italy-combat', nation: 'italy', planned: 'First entries in preparation: Macchi C.202 Folgore · Macchi C.205 Veltro · Savoia-Marchetti SM.79 Sparviero', label: 'Italy — Combat' },
+  { slug: 'transport', nation: 'civil', planned: 'First entries in preparation: Ford Trimotor · Junkers Ju 52 · Douglas DC-3', label: 'Transport — Civil' },
+  { slug: 'military-transport', nation: 'civil', planned: 'First entries in preparation: Douglas C-47 Skytrain · Lockheed C-130 Hercules · Lockheed C-5 Galaxy', label: 'Transport — Military' },
+  { slug: 'embraer-transport', nation: 'brazil', planned: 'First entries in preparation: EMB-110 Bandeirante · EMB-120 Brasília · ERJ-145', label: 'Embraer — Transport' },
+  { slug: 'embraer-combat', nation: 'brazil', planned: 'First entries in preparation: A-29 Super Tucano · A-1 AMX', label: 'Embraer — Combat' },
 ] as const;
+
+/** Nações (árvore estilo War Thunder — protótipo 19/dez/2026): agrupamento
+ *  de APRESENTAÇÃO sobre as linhas existentes. A nação deriva da linha
+ *  (mapa em código, zero coluna nova, zero migração); linhas futuras de
+ *  uma nação existente (ex.: sweden-combat, israel-combat, china-combat)
+ *  entram só com uma entrada nova em HISTORY_LINES + nação aqui.
+ *  Eras dentro da nação derivam do ano (HISTORY_ERAS), como já hoje. */
+export const HISTORY_NATIONS = [
+  { id: 'usa', label: 'United States' },
+  { id: 'germany', label: 'Germany' },
+  { id: 'ussr', label: 'USSR / Russia' },
+  { id: 'britain', label: 'United Kingdom' },
+  { id: 'japan', label: 'Japan' },
+  { id: 'italy', label: 'Italy' },
+  { id: 'france', label: 'France' },
+  { id: 'brazil', label: 'Brazil' },
+  { id: 'civil', label: 'Civil & Transport' },
+] as const;
+
+export type HistoryNationId = (typeof HISTORY_NATIONS)[number]['id'];
+
+export const HISTORY_NATION_LABEL: Record<string, string> = Object.fromEntries(
+  HISTORY_NATIONS.map((n) => [n.id, n.label]),
+);
+
+/** Nação de uma linha de desenvolvimento; linha desconhecida/sem linha → null. */
+export function nationForLine(line: string | null | undefined): string | null {
+  if (!line) return null;
+  return HISTORY_LINES.find((l) => l.slug === line)?.nation ?? null;
+}
 
 export type HistoryLineSlug = (typeof HISTORY_LINES)[number]['slug'];
 
