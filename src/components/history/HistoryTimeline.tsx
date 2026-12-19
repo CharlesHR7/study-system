@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { historyPath } from '@/lib/history-public';
-import { ChevronDown, Search, X } from 'lucide-react';
+import { ChevronDown, Search, SlidersHorizontal, X } from 'lucide-react';
 
 import {
   HISTORY_CATEGORY_LABEL,
@@ -83,6 +83,10 @@ export default function HistoryTimeline({
   const [category, setCategory] = useState<string>('all');
   const [role, setRole] = useState<string>('all');
   const [view, setView] = useState<'lines' | 'nations' | 'timeline'>('lines');
+  // Filtros escondidos atrás de botão (dono, 19/dez/2026: página
+  // pública "muito suja" no telemóvel) — recolhido por defeito em
+  // qualquer ecrã; pesquisa sempre visível, entradas logo abaixo.
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [open, setOpen] = useState<Record<string, boolean>>(() =>
     recent.length > 0 ? { [recent[0].id]: true } : {},
   );
@@ -342,8 +346,15 @@ export default function HistoryTimeline({
         : 'border border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
     }`;
 
+  const activeFilterLabels = [
+    category !== 'all' ? (directories.find((d) => d.id === category)?.label ?? category) : null,
+    era !== 'all' ? (HISTORY_ERAS.find((er) => er.id === era)?.label ?? era) : null,
+    role !== 'all' ? (HISTORY_ROLE_LABEL[role] ?? role) : null,
+    view !== 'lines' ? (view === 'nations' ? 'By nation' : 'Full timeline') : null,
+  ].filter(Boolean) as string[];
+
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       {/* Pesquisa global */}
       <div className="relative">
         <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#94a3b8]" />
@@ -366,6 +377,37 @@ export default function HistoryTimeline({
         )}
       </div>
 
+      {/* Botão de filtros: colecções, eras, função e vista vivem
+          dentro do painel recolhido; o botão mostra quantos filtros
+          estão activos e quais. */}
+      <div className="flex items-center gap-2">
+        <button
+          type="button"
+          onClick={() => setFiltersOpen((v) => !v)}
+          aria-expanded={filtersOpen}
+          aria-controls="history-filters-panel"
+          className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold shadow-sm ${
+            activeFilterLabels.length > 0
+              ? 'bg-[#0b1e3a] text-white'
+              : 'border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+          }`}
+        >
+          <SlidersHorizontal className="h-4 w-4" />
+          Filters
+          {activeFilterLabels.length > 0 && (
+            <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-xs font-extrabold text-[#0b1e3a]">
+              {activeFilterLabels.length}
+            </span>
+          )}
+          <ChevronDown className={`h-4 w-4 transition-transform ${filtersOpen ? 'rotate-180' : ''}`} />
+        </button>
+        {activeFilterLabels.length > 0 && (
+          <span className="truncate text-sm text-[#64748b]">{activeFilterLabels.join(' · ')}</span>
+        )}
+      </div>
+
+      {filtersOpen && (
+        <div id="history-filters-panel" className="space-y-4 rounded-[26px] border border-[#d7dee8] bg-[#f7f8fa] p-4 shadow-sm">
       {/* Directórios — Manufacturers / Airlines / Milestones.
           No telemóvel os três cartões ficam LADO A LADO e compactos
           (sem a frase de ajuda): empilhados a largura inteira
@@ -402,6 +444,7 @@ export default function HistoryTimeline({
       </div>
 
       {/* Eras — filtro derivado do ano */}
+      <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">Era</div>
       <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(era === 'all')} onClick={() => setEra('all')}>
           All eras
@@ -442,6 +485,7 @@ export default function HistoryTimeline({
       </div>
 
       {/* Vista + expandir/recolher */}
+      <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">View</div>
       <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
           By development line
@@ -469,6 +513,9 @@ export default function HistoryTimeline({
           </button>
         </span>
       </div>
+
+        </div>
+      )}
 
       {filtering ? (
         <div className="space-y-4">
