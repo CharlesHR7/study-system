@@ -2262,6 +2262,7 @@ const dict = {
     shCareer: 'Career & Professional Tools',
     shHouse: 'Community & Resources',
     shHouseTitle: 'The House',
+    shMagazine: 'Aviation Magazine',
     shMenu: 'Menu',
     shPositioning:
       'One house for your whole professional life in aircraft maintenance — pass the licence exam, learn the aircraft, keep your training current, and build the career.',
@@ -4688,6 +4689,7 @@ const dict = {
     shCareer: 'Carreira e Ferramentas Profissionais',
     shHouse: 'Comunidade e Recursos',
     shHouseTitle: 'A Casa',
+    shMagazine: 'Revista de Aviação',
     shMenu: 'Menu',
     shPositioning:
       'Uma casa para toda a sua vida profissional na manutenção de aeronaves — passe no exame da licença, aprenda a aeronave, mantenha o treinamento em dia e construa a carreira.',
@@ -7114,6 +7116,7 @@ const dict = {
     shCareer: 'Carrera y Herramientas Profesionales',
     shHouse: 'Comunidad y Recursos',
     shHouseTitle: 'La Casa',
+    shMagazine: 'Revista de Aviación',
     shMenu: 'Menú',
     shPositioning:
       'Una casa para toda tu vida profesional en el mantenimiento de aeronaves: aprueba el examen de licencia, aprende la aeronave, mantén tu formación al día y construye tu carrera.',
@@ -9533,6 +9536,7 @@ const dict = {
     shCareer: 'Carrière et outils professionnels',
     shHouse: 'Communauté et ressources',
     shHouseTitle: 'La Maison',
+    shMagazine: "Magazine d'aviation",
     shMenu: 'Menu',
     shPositioning:
       "Une maison pour toute votre vie professionnelle en maintenance aéronautique — réussissez l'examen de licence, apprenez l'aéronef, gardez votre formation à jour et construisez votre carrière.",
