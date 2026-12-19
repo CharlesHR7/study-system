@@ -43,21 +43,21 @@ const i18n = read('src/lib/i18n.tsx');
 const routesSrc = read('src/lib/routes.ts');
 
 /* (1) ordem das prateleiras + My Hangar na sidebar */
-const groupOrder = ["id: 'exams'", "id: 'fam'", "id: 'training'", "id: 'career'", "id: 'house'"].map(
+const groupOrder = ["id: 'exams'", "id: 'fam'", "id: 'training'", "id: 'career'", "id: 'magazine'", "id: 'house'"].map(
   (s) => sidebar.indexOf(s),
 );
 check(
-  'sidebar: 5 prateleiras presentes e na ordem aprovada',
+  'sidebar: 6 prateleiras presentes e na ordem aprovada (divisão 19/dez/2026)',
   groupOrder.every((i) => i >= 0) && groupOrder.every((v, i, a) => i === 0 || v > a[i - 1]),
   JSON.stringify(groupOrder),
 );
 check(
   'sidebar: My Hangar depois das prateleiras',
-  sidebar.indexOf('sbMyHangar') > groupOrder[4],
+  sidebar.indexOf('sbMyHangar') > groupOrder[5],
 );
 check(
-  "sidebar: prateleira 5 com o título editorial 'The House' (shHouseTitle)",
-  sidebar.includes("titleKey: 'shHouseTitle'"),
+  "sidebar: prateleira 5 Aviation Magazine + prateleira 6 The House (19/dez/2026)",
+  sidebar.includes("titleKey: 'shMagazine'") && sidebar.includes("titleKey: 'shHouseTitle'"),
 );
 check(
   'sidebar: títulos das prateleiras reutilizam as chaves sh* da Fase 1',

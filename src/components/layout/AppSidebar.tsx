@@ -168,16 +168,25 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
       ],
     },
     {
+      // 19/dez/2026 (Charles): a antiga prateleira 05 divide-se em
+      // duas — a revista editorial e a casa/comunidade.
+      id: 'magazine',
+      titleKey: 'shMagazine',
+      tag: 'SHELF 05',
+      items: [
+        { label: 'History of Aviation', href: ROUTES.history },
+        { label: 'Aviation News', href: ROUTES.news },
+        { label: 'Investigation Cases', href: ROUTES.cases },
+      ],
+    },
+    {
       id: 'house',
       titleKey: 'shHouseTitle',
-      tag: 'SHELF 05',
+      tag: 'SHELF 06',
       items: [
         { label: 'Hub One', href: ROUTES.hubOne },
         { label: t('rkTitle'), href: ROUTES.ranking },
         { label: t('sbForum'), href: ROUTES.forum },
-        { label: 'History of Aviation', href: ROUTES.history },
-        { label: 'Aviation News', href: ROUTES.news },
-        { label: 'Investigation Cases', href: ROUTES.cases },
         { label: 'Reference Library', href: ROUTES.library },
       ],
     },
@@ -189,7 +198,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   // /api/me/spaces; o servidor limita a 6 e a lista completa vive na
   // rota). Os duplicados pessoais antigos (Medals & progress, My
   // plans, Account) saíram: a casa deles é a página da conta / painel
-  // do avatar. O Ranking vive na Shelf 05 (Community & Resources).
+  // do avatar. O Ranking vive na Shelf 06 (The House).
   const [mySpaces, setMySpaces] = React.useState<SideItem[]>([]);
   React.useEffect(() => {
     let alive = true;
