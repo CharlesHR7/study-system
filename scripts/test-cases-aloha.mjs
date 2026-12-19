@@ -19,7 +19,7 @@ check('página exige login', page.includes('getHubUser') && page.includes('ROUTE
 check('página renderiza secções e ligações', page.includes('c.sections.map') && page.includes('c.links.map'));
 
 check('rota registada', read('src/lib/routes.ts').includes("cases: '/app/cases'"));
-check('sidebar tem Cases', read('src/components/layout/AppSidebar.tsx').includes("label: 'Cases'"));
+check('sidebar tem Investigation Cases', read('src/components/layout/AppSidebar.tsx').includes("label: 'Investigation Cases'"));
 
 const schema = read('prisma/schema.prisma');
 check('sem modelo novo no schema (zero SQL)', !schema.includes('model CaseEntry'));

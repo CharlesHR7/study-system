@@ -33,7 +33,7 @@ export default async function CasesPage() {
             <FileSearch className="h-5 w-5 text-[#f59e0b]" />
           </span>
           <div>
-            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">Cases</h1>
+            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">Investigation Cases</h1>
             <p className="text-sm text-[#64748b]">
               Known investigations, read with a mechanic&rsquo;s eyes — what happened, what the
               investigation found, and the maintenance lesson that changed the industry.
