@@ -115,7 +115,38 @@ export function normSpeechParts(tokens: string[]): SpeechPart[] {
       prev.token = String(Number(prev.token + part.token)); prev.to = part.to;
     } else merged.push({ ...part });
   }
-  return merged;
+  return mergeSpelledAcronyms(merged);
+}
+
+// Siglas soletradas (Charles, 19/dez/2026: "FOD = f o d"): diz-se
+// letra a letra, e a transcricao devolve "f o d" ou "eff oh dee"
+// quando o chunk diz "FOD" — a sigla caia em "to polish" mesmo dita
+// certa. Junta sequencias de letras/nomes de letras num token so
+// (f o d = eff oh dee = fod; em ee el = mel; pee pee ee = ppe;
+// ay oh gee = aog), sem tocar em frases normais: "I see you" e
+// "where are you" nao viram sigla (see/you/are sao ambiguos e nao
+// arrancam sequencia; e preciso pelo menos duas letras claras).
+const LETTER_NAMES: Record<string, string> = { ay: 'a', bee: 'b', cee: 'c', dee: 'd', ee: 'e', eff: 'f', gee: 'g', aitch: 'h', eye: 'i', jay: 'j', kay: 'k', el: 'l', em: 'm', en: 'n', oh: 'o', pee: 'p', cue: 'q', ar: 'r', ess: 's', tee: 't', you: 'u', vee: 'v', ex: 'x', why: 'y', zee: 'z', zed: 'z' };
+const CLEAR_LETTER_NAMES = new Set(['ay', 'cee', 'dee', 'ee', 'eff', 'gee', 'aitch', 'pee', 'ess', 'tee', 'vee', 'zee', 'zed', 'em', 'en', 'el']);
+const letterOf = (t: string) => (/^[a-z]$/.test(t) ? t : t === '0' ? 'o' : LETTER_NAMES[t]);
+function mergeSpelledAcronyms(parts: SpeechPart[]): SpeechPart[] {
+  const out: SpeechPart[] = [];
+  for (let i = 0; i < parts.length;) {
+    // Sequencia candidata: letras soltas, nomes de letras, ou o "0"
+    // em que o parser de numeros transformou o "oh".
+    let j = i;
+    while (j < parts.length && letterOf(parts[j].token) && (j === i || parts[j - 1].to + 1 === parts[j].from)) j++;
+    const run = parts.slice(i, j);
+    const pureLetters = run.every((p) => /^[a-z]$/.test(p.token));
+    const clear = run.filter((p) => /^[a-z]$/.test(p.token) || CLEAR_LETTER_NAMES.has(p.token)).length;
+    const starter = parts[i].token;
+    const starterOk = CLEAR_LETTER_NAMES.has(starter) || (/^[a-z]$/.test(starter) && (pureLetters || (starter !== 'i' && starter !== 'a')));
+    if (run.length >= 2 && clear >= 2 && starterOk) {
+      out.push({ token: run.map((p) => letterOf(p.token)).join(''), from: run[0].from, to: run[run.length - 1].to });
+      i = j;
+    } else { out.push(parts[i]); i++; }
+  }
+  return out;
 }
 export const speechTokens = (s: string) =>
   norm(s.replace(/(\d)\.(\d)/g, '$1point$2').replace(/%/g, ' percent ')).split(' ').filter(Boolean);
