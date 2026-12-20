@@ -338,6 +338,84 @@ function WhyOthersIncorrect({ question }: { question: Question }) {
   );
 }
 
+
+// Wrong-answer review — Practice results AND post-exam (Test) results.
+// Alexander (Dec 19, 2026): "não mostra as que eu errei. Vou usar só
+// os testes para estudar" — students study from the test, so after
+// finishing (never during: Test mode stays TC-like while answering,
+// no feedback mid-exam) the results screen lists every missed
+// question with your answer, the correct answer and the explanation,
+// same as Practice. Owner decision Dec 19, 2026.
+function MissedQuestionsReview({
+  questions,
+  userAnswers,
+}: {
+  questions: Question[];
+  userAnswers: UserAnswer[];
+}) {
+  const { t } = useLang();
+  const incorrectDetails = userAnswers
+    .map((ans, idx) => ({ ans, idx }))
+    .filter(({ ans }) => !ans.isCorrect)
+    .map(({ ans, idx }) => {
+      const q = questions.find((qq) => qq.id === ans.questionId);
+      return q ? { idx, question: q, answer: ans } : null;
+    })
+    .filter(Boolean) as { idx: number; question: Question; answer: UserAnswer }[];
+
+  return (
+    <div className="border-t border-[#d7dee8] pt-4 space-y-3">
+      <h3 className="text-sm font-semibold text-[#0d213f]">
+        {t('rsMissedTitle')}
+      </h3>
+      {incorrectDetails.length === 0 ? (
+        <p className="text-xs text-[#64748b]">{t('rsMissedNone')}</p>
+      ) : (
+        <div className="space-y-3 max-h-96 overflow-auto pr-1">
+          {incorrectDetails.map(({ idx, question, answer }) => (
+            <div
+              key={`${question.id}-${idx}`}
+              className="border border-[#d7dee8] rounded-2xl p-3 bg-[#f7f8fa] text-xs"
+            >
+              <p className="font-semibold mb-1 text-[#0d213f]">
+                Q{idx + 1}. {question.stem}
+              </p>
+              <div className="mb-2">
+                <QuestionFigureBlock figure={question.figure} compact />
+              </div>
+              <p className="mb-1 text-[#334155]">
+                {t('rsYourAnswer')}{' '}
+                <span className="font-semibold text-red-700">
+                  {answer.selectedAnswer}.{' '}
+                  {question.options[answer.selectedAnswer]}
+                </span>
+              </p>
+              <p className="mb-1 text-[#334155]">
+                {t('stCorrectAnswer')}{' '}
+                <span className="font-semibold text-emerald-700">
+                  {question.correctAnswer}.{' '}
+                  {question.options[question.correctAnswer]}
+                </span>
+              </p>
+              {question.explanation?.correct && (
+                <p className="mb-1 text-[#334155]">
+                  {question.explanation.correct}
+                </p>
+              )}
+              {question.explanation?.whyOthersAreWrong && (
+                <div className="mb-1">
+                  <WhyOthersIncorrect question={question} />
+                </div>
+              )}
+              <VerifyInBlock references={question.references} compact />
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 // --------------------------------------------------------
 // Bloco de ensino da ficha do Compass — SÓ no modo flashcard
 // (dono, 2/dez/2026: a carta mostrava a explicação de uma linha e o
@@ -2329,24 +2407,6 @@ function AdvancedEngine({
     const { total, correct, incorrect, answered, unanswered, percentage } =
       calculateScore();
 
-    const incorrectDetails = userAnswers
-      .filter((a) => !a.isCorrect)
-      .map((ans, idx) => {
-        const q = questions.find((qq) => qq.id === ans.questionId);
-        return q
-          ? {
-              idx,
-              question: q,
-              answer: ans,
-            }
-          : null;
-      })
-      .filter(Boolean) as {
-      idx: number;
-      question: Question;
-      answer: UserAnswer;
-    }[];
-
     return (
       <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-4xl mx-auto space-y-6">
@@ -2416,62 +2476,7 @@ function AdvancedEngine({
                 </div>
               </div>
 
-              <div className="border-t border-[#d7dee8] pt-4 space-y-3">
-                <h3 className="text-sm font-semibold text-[#0d213f]">
-                  {t('rsMissedTitle')}
-                </h3>
-                {incorrectDetails.length === 0 ? (
-                  <p className="text-xs text-[#64748b]">
-                    {t('rsMissedNone')}
-                  </p>
-                ) : (
-                  <div className="space-y-3 max-h-72 overflow-auto pr-1">
-                    {incorrectDetails.map(({ idx, question, answer }) => {
-                      return (
-                        <div
-                          key={`${question.id}-${idx}`}
-                          className="border border-[#d7dee8] rounded-2xl p-3 bg-[#f7f8fa] text-xs"
-                        >
-                          <p className="font-semibold mb-1 text-[#0d213f]">
-                            Q{idx + 1}. {question.stem}
-                          </p>
-                          <div className="mb-2">
-                            <QuestionFigureBlock
-                              figure={question.figure}
-                              compact
-                            />
-                          </div>
-                          <p className="mb-1 text-[#334155]">
-                            {t('rsYourAnswer')}{' '}
-                            <span className="font-semibold text-[#0d213f]">
-                              {answer.selectedAnswer}.{' '}
-                              {question.options[answer.selectedAnswer]}
-                            </span>
-                          </p>
-                          <p className="mb-1 text-[#334155]">
-                            {t('stCorrectAnswer')}{' '}
-                            <span className="font-semibold text-[#0d213f]">
-                              {question.correctAnswer}.{' '}
-                              {question.options[question.correctAnswer]}
-                            </span>
-                          </p>
-                          {question.explanation?.correct && (
-                            <p className="mb-1 text-[#334155]">
-                              {question.explanation.correct}
-                            </p>
-                          )}
-                          {question.explanation?.whyOthersAreWrong && (
-                            <div className="mb-1">
-                              <WhyOthersIncorrect question={question} />
-                            </div>
-                          )}
-                          <VerifyInBlock references={question.references} compact />
-                        </div>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
+              <MissedQuestionsReview questions={questions} userAnswers={userAnswers} />
             </CardContent>
 
             <CardFooter className="flex flex-col md:flex-row md:justify-between gap-3">
@@ -2704,6 +2709,7 @@ function AdvancedEngine({
                   </div>
                 </div>
               )}
+              <MissedQuestionsReview questions={questions} userAnswers={userAnswers} />
             </CardContent>
 
             <CardFooter className="flex flex-col md:flex-row md:justify-between gap-3">
