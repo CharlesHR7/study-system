@@ -10,9 +10,9 @@ import MethodNotes from '@/components/english/MethodNotes';
 // shadowing → exercícios → missão. Texto 100% da casa.
 
 export const metadata = {
-  title: 'English for Mechanics — 3 lições grátis | Hangar 101',
+  title: 'English for Mechanics — inglês para falantes de português · 3 lições grátis | Hangar 101',
   description:
-    'Aprenda inglês dentro da aviação: diálogos do hangar, áudio, frases prontas e missão real. Três lições completas grátis, sem conta — do primeiro dia ao walkaround.',
+    'Curso de inglês feito para falantes de português, dentro da aviação: diálogos do hangar, áudio, frases prontas e missão real. Três lições completas grátis, sem conta — do primeiro dia ao walkaround.',
   alternates: { canonical: '/english-for-mechanics' },
 };
 
@@ -267,12 +267,12 @@ export default function EnglishForMechanicsPage() {
       <SiteHeader />
       <div className="page-shell flex-1 w-full space-y-6">
         <header className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10 md:py-12">
-          <p className="text-xs font-bold tracking-[0.2em] text-orange-400 uppercase">Hangar 101 · English for Mechanics</p>
+          <p className="text-xs font-bold tracking-[0.2em] text-orange-400 uppercase">Hangar 101 · English for Mechanics · para falantes de português</p>
           <h1 className="mt-3 text-3xl md:text-5xl font-extrabold leading-tight">
             Você não precisa de inglês genérico.<br />Precisa falar <span className="text-orange-400">no hangar</span>.
           </h1>
           <p className="mt-4 max-w-2xl text-slate-200">
-            Diálogos da vida real do mecânico — primeiro dia, ferramentas, supervisor, rampa, passover —
+            Curso de inglês feito para falantes de português. Diálogos da vida real do mecânico — primeiro dia, ferramentas, supervisor, rampa, passover —
             com áudio, frases prontas e missão de verdade. O propósito é um só: <b>fazer você falar de verdade</b>,
             não decorar regra. Abaixo, <b>três lições completas, grátis e sem conta</b>. Faça a primeira agora.
           </p>
