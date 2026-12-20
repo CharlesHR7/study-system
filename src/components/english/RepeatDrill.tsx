@@ -48,6 +48,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
   const [closed, setClosed] = useState(false);
   const [finished, setFinished] = useState(false);
   const [savedChunks, setSavedChunks] = useState<number | null>(null);
+  const [attempt, setAttempt] = useState(0);
   const recordedRef = useRef(false);
   const recRef = useRef<any>(null); const startRef = useRef(0);
   // Refs espelho: o onend do reconhecimento precisa do valor ATUAL
@@ -126,7 +127,17 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) return;
     try { speechSynthesis.cancel(); } catch {}
-    setHeard(''); setDone(false); setConf(0); setError(''); setRec(true); recordedRef.current = false; startRef.current = Date.now();
+    // Repeticao (Charles, 19/dez/2026: "quando eu clico em gravar ele
+    // puxa pra tela anterior o que acaba avacalhando; ja na repeticao
+    // ele pode so seguir de onde esta"): regravar a partir do feedback
+    // fica NO feedback — done continua true, o resultado anterior fica
+    // visivel e o microfone so fica vermelho no lugar. Antes o
+    // setDone(false) desmontava o feedback e voltava aos cartoes de
+    // ouvir/gravar (tela anterior), com salto de scroll.
+    const retry = done;
+    const prevHeard = heard; const prevConf = conf;
+    if (!retry) { setHeard(''); setDone(false); setConf(0); }
+    setError(''); setRec(true); recordedRef.current = false; startRef.current = Date.now();
     heardRef.current = ''; errorRef.current = '';
     const r = new SR(); r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1;
     r.onresult = (e: any) => {
@@ -154,6 +165,15 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
       // de gravar com o aviso visível.
       if (heardRef.current.trim()) {
         setDone(true);
+        setAttempt((a) => a + 1);
+      } else if (retry) {
+        // Sem fala na repeticao: o feedback anterior volta como estava
+        // (nada se perde) e o aviso aparece no proprio feedback.
+        heardRef.current = prevHeard; setHeard(prevHeard); setConf(prevConf);
+        if (!errorRef.current) {
+          const msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
+          errorRef.current = msg; setError(msg);
+        }
       } else {
         setDone(false);
         if (!errorRef.current) {
@@ -166,7 +186,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     recRef.current = r;
   }
   function stopRec() { try { recRef.current?.stop(); } catch {} }
-  useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done]); // eslint-disable-line
+  useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done, attempt]); // eslint-disable-line
   // Tracking (19/dez/2026): cada tentativa com fala real fica guardada —
   // melhor nota do chunk, dia de prática, médias — e alimenta a fila SRS
   // (1x/dia por chunk: acertou ≥80% sobe de caixa, travou volta amanhã).
@@ -177,7 +197,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     const { progress, srsToday } = recordAttempt(lesson, idx, pct, pronunciation, fluency);
     if (srsToday && chunks[idx]) recordMission(lesson, [chunks[idx]], [pct >= CHUNK_DONE_PCT]);
     setSavedChunks(chunksDone(progress.lessons[String(lesson)], chunks.length));
-  }, [done]); // eslint-disable-line
+  }, [done, attempt]); // eslint-disable-line
   function go(nextIdx: number) {
     setIdx(nextIdx); setHeard(''); setDone(false); setTyped(''); setConf(0); setError(''); setPlayed(0); setSavedChunks(null); recordedRef.current = false;
     heardRef.current = ''; errorRef.current = '';
@@ -217,7 +237,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
   }
 
   return (
-    <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-4 sm:px-6 sm:py-5">
+    <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-4 [overflow-anchor:none] sm:px-6 sm:py-5">
       {/* Barra de progresso + combo, como no modelo */}
       <div className="flex items-center gap-2">
         <button onClick={() => setClosed(true)} aria-label="Close drills" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-lg font-bold text-slate-700 shadow-sm">✕</button>
@@ -329,21 +349,22 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
               avançar ou gravar às cegas. */}
           <div className="mt-4 rounded-[2rem] bg-white px-4 py-5 text-center shadow-sm">
             <p className="font-semibold text-slate-700">Ouça outra vez para ajustar a fala:</p>
-            <button onClick={() => speak(target)} aria-label="Replay the sentence" className="mx-auto mt-3 flex h-20 w-20 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+            <button onClick={() => speak(target)} disabled={rec} aria-label="Replay the sentence" className="mx-auto mt-3 flex h-20 w-20 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95 disabled:opacity-40">
               <SpeakerIcon />
             </button>
             <div className="mt-3 flex justify-center gap-2">
-              <button onClick={() => speak(target)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Replay</button>
-              <button onClick={() => speak(target, 0.72)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Slow</button>
+              <button onClick={() => speak(target)} disabled={rec} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700 disabled:opacity-40">Replay</button>
+              <button onClick={() => speak(target, 0.72)} disabled={rec} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700 disabled:opacity-40">Slow</button>
             </div>
             <p className="mt-2 text-sm text-slate-500">{playing ? 'Playing…' : `Played ${played} time${played === 1 ? '' : 's'}.`}</p>
           </div>
-          <p className="mt-4 text-sm text-slate-600">Tap the microphone to try again.</p>
+          <p className="mt-4 text-sm text-slate-600">{rec ? 'Listening… say the sentence again, then tap to stop.' : 'Tap the microphone to try again — you stay right here.'}</p>
+          {error && <p className="mt-2 rounded-xl bg-red-100 px-4 py-2 font-semibold text-red-900">⚠️ {error}</p>}
           <div className="mt-2 flex items-center gap-3">
-            <button onClick={record} aria-label="Start recording" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+            <button onClick={rec ? stopRec : record} aria-label={rec ? 'Stop recording' : 'Start recording'} className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}>
               <MicIcon className="h-8 w-8" />
             </button>
-            <button onClick={next} className="flex-1 rounded-full bg-slate-900 px-5 py-4 font-bold text-white">Next sentence</button>
+            <button onClick={next} disabled={rec} className="flex-1 rounded-full bg-slate-900 px-5 py-4 font-bold text-white disabled:opacity-40">Next sentence</button>
           </div>
         </div>
       )}

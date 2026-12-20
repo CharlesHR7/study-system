@@ -48,4 +48,5 @@ check('drill sem sucesso antes de gravar (done so com fala transcrita, erro visi
 check('drill voz natural (pontua vozes, evita robotica, pre-carrega, prosodia)', rd.includes('pickNaturalVoice') && rd.includes('google us english') && rd.includes('microsoft aria') && rd.includes('espeak') && rd.includes('voiceschanged') && !rd.includes("getVoices().find((x) => x.lang.startsWith('en'))"));
 check('drill replay no feedback (ouvir outra vez antes de regravar)', rd.includes('Ouça outra vez para ajustar a fala') && rd.includes('aria-label="Replay the sentence"') && (rd.match(/>Replay<\/button>/g)||[]).length>=2 && (rd.match(/>Slow<\/button>/g)||[]).length>=2 && rd.indexOf('Ouça outra vez') < rd.indexOf('Next sentence'));
 
+check('drill regravar no lugar (sem voltar a tela anterior nem salto)', rd.includes('const retry = done;') && rd.includes('if (!retry) { setHeard(\'\'); setDone(false);') && rd.includes('you stay right here') && rd.includes('setAttempt((a) => a + 1)') && rd.includes('[done, attempt]') && rd.includes('overflow-anchor:none') && (rd.match(/rec \? stopRec : record/g)||[]).length>=2);
 process.exit(failures?1:0);
