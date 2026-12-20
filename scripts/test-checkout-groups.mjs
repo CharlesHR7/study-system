@@ -154,6 +154,9 @@ for (const cp of ['english', 'math', 'metrology', 'english-bundle', 'licence-mat
 }
 check('alias bundle-english-math → math-bundle', client.normalizeCheckoutProduct('bundle-english-math') === 'math-bundle');
 check('alias bundle-math → licence-math-bundle', client.normalizeCheckoutProduct('bundle-math') === 'licence-math-bundle');
+for (const alias of ['licence-math', 'license-math-bundle', 'licence-m-math-bundle', 'm-math-bundle', ' Licence-Math-Bundle ']) {
+  check(`alias ${alias} → licence-math-bundle`, client.normalizeCheckoutProduct(alias) === 'licence-math-bundle');
+}
 check('bundles de cursos são só mensais', client.isMonthlyOnly('english-bundle') && client.isMonthlyOnly('licence-math-bundle') && client.isMonthlyOnly('math-bundle') && !client.isMonthlyOnly('english') && !client.isMonthlyOnly('math') && !client.isMonthlyOnly('metrology'));
 check('metrology avulso C$39.90 sem mensal', client.ONE_TIME_PRICE.metrology === 'C$39.90' && !client.hasMonthly('metrology'));
 
@@ -177,6 +180,17 @@ check('blocos colapsáveis com aria-expanded', page.includes('aria-expanded={ope
 check(
   'bloco inicial = bloco do produto da URL',
   page.includes('blockForProduct(initialProduct)'),
+);
+check(
+  'pré-seleção sincroniza quando searchParams chegam depois do 1º render',
+  page.includes('appliedQueryRef') &&
+    page.includes('setProduct(initialProduct)') &&
+    page.includes('setPlan(initialPlan)'),
+);
+check(
+  'middleware preserva next interno seguro para sessão válida',
+  read('src/middleware.ts').includes("searchParams.get('next')") &&
+    read('src/middleware.ts').includes('destination.search'),
 );
 check('FAM usa o tier de produto (não passe de licença)', page.includes('getProductTier'));
 check('FAM com nota de 6 meses', page.includes("t('coAccess6')"));

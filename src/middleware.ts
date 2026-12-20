@@ -120,8 +120,18 @@ export async function middleware(req: NextRequest) {
   // 🔁 If logged in, avoid auth pages (but allow landing "/")
   if (isAuth && hasValidSession) {
     const url = req.nextUrl.clone();
-    url.pathname = ROUTES.appHome;
-    url.search = '';
+    // Preservar um destino interno seguro (ex.: revisão de compra com
+    // ?product=licence-math-bundle&plan=monthly). Limpar a query aqui
+    // fazia o checkout perder a pré-seleção e cair no default Licence M.
+    const next = req.nextUrl.searchParams.get('next');
+    if (next && next.startsWith('/') && !next.startsWith('//')) {
+      const destination = new URL(next, req.nextUrl.origin);
+      url.pathname = destination.pathname;
+      url.search = destination.search;
+    } else {
+      url.pathname = ROUTES.appHome;
+      url.search = '';
+    }
     return NextResponse.redirect(url);
   }
 

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Check, ChevronDown } from 'lucide-react';
@@ -260,6 +260,21 @@ function CheckoutReview() {
   const toggleBlock = (family: string) =>
     setOpenBlocks((prev) => ({ ...prev, [family]: !prev[family] }));
   const [plan, setPlan] = useState<CheckoutPlan>(initialPlan);
+  // A URL é a fonte da pré-seleção. Em navegação cliente/hidratação os
+  // searchParams podem chegar depois do primeiro render; sem esta
+  // sincronização o estado inicial ficava preso no default Licence M
+  // mesmo com ?product=licence-math-bundle&plan=monthly. Aplicar uma
+  // vez por query distinta, para não atropelar uma troca manual depois.
+  const appliedQueryRef = useRef<string | null>(null);
+  const queryKey = params?.toString() ?? '';
+  useEffect(() => {
+    if (appliedQueryRef.current === queryKey) return;
+    appliedQueryRef.current = queryKey;
+    setProduct(initialProduct);
+    setPlan(initialPlan);
+    const fam = blockForProduct(initialProduct)?.family ?? 'ame';
+    setOpenBlocks({ [fam]: true });
+  }, [initialPlan, initialProduct, queryKey]);
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [student, setStudent] = useState<StudentState | null>(null);

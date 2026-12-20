@@ -164,11 +164,25 @@ export function isMonthlyOnly(product: string): boolean {
 
 /** Aliases legíveis aceites na URL da revisão (nunca cair no default M). */
 export function normalizeCheckoutProduct(raw: string): string {
-  if (raw === 'bundle-english-math') return 'math-bundle';
-  if (raw === 'bundle-english') return 'english-bundle';
-  if (raw === 'bundle-math' || raw === 'bundle-licence-math' || raw === 'math-only-bundle')
+  const value = raw.trim().toLowerCase();
+  if (value === 'bundle-english-math' || value === 'licence-english-math-bundle')
+    return 'math-bundle';
+  if (value === 'bundle-english' || value === 'licence-english-bundle')
+    return 'english-bundle';
+  if (
+    value === 'bundle-math' ||
+    value === 'bundle-licence-math' ||
+    value === 'math-only-bundle' ||
+    value === 'licence-math' ||
+    value === 'license-math' ||
+    value === 'license-math-bundle' ||
+    value === 'licence-m-math' ||
+    value === 'licence-m-math-bundle' ||
+    value === 'm-math' ||
+    value === 'm-math-bundle'
+  )
     return 'licence-math-bundle';
-  return raw;
+  return value;
 }
 
 /**
