@@ -58,6 +58,7 @@ function BigCard({
   cta,
   highlight,
   emblem,
+  note,
 }: {
   title: string;
   what: string;
@@ -68,6 +69,7 @@ function BigCard({
   cta: string;
   highlight?: boolean;
   emblem?: string;
+  note?: string;
 }) {
   return (
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
@@ -80,6 +82,9 @@ function BigCard({
         </div>
         <p className="text-sm text-[#334155]">{what}</p>
         <p className="text-sm text-[#64748b]">{who}</p>
+        {note ? (
+          <p className="text-xs font-medium leading-relaxed text-[#92400e]">{note}</p>
+        ) : null}
         <div className="mt-auto space-y-2 pt-2">
           <div className="font-mono text-2xl font-bold text-[#0d213f]">{price}</div>
           <div className="flex gap-2 text-sm font-medium text-emerald-700">
@@ -233,6 +238,7 @@ export default function CatalogPage() {
                   free={t('ctFreeLicence')}
                   href={`${ROUTES.pricing}#${f.id}`}
                   cta={fill(t('pvSeePlans'), { family: f.name })}
+                  note={f.id === 'easa' ? t('hmEasaNote') : undefined}
                 />
               );
             })}
