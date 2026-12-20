@@ -99,7 +99,10 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
-  const isPrivate = pathname.startsWith('/app') || pathname.startsWith('/admin');
+  // Segment match, not prefix: '/apple-icon.png' must stay public.
+  const isPrivate =
+    pathname === '/app' || pathname.startsWith('/app/') ||
+    pathname === '/admin' || pathname.startsWith('/admin/');
   const isAuth = pathname.startsWith('/auth');
 
   // 🔒 Protect private areas
