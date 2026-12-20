@@ -14,13 +14,15 @@ check('linha honesta antes do cta', page.includes('Built on evidence. Driven by 
 check('sem nome Assimil', !/assimil/i.test(page));
 
 const course=read('src/lib/english-course.ts');
-check('30 licoes + entrevista + mapa100', (course.match(/"n":/g)||[]).length>=120 && course.includes('ENGLISH_INTERVIEW') && course.includes('ENGLISH_RECAPS'));
-check('audios 1-30', [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30].every(n=>fs.existsSync(`public/english/lesson${n}-dialogue.mp3`)));
+check('100 licoes + entrevista + mapa100', (course.match(/"n":/g)||[]).length>=200 && course.includes('ENGLISH_INTERVIEW') && course.includes('ENGLISH_RECAPS'));
+check('audios 1-100', Array.from({length:100},(_,i)=>i+1).every(n=>fs.existsSync(`public/english/lesson${n}-dialogue.mp3`)));
 check('sem indicacao de palco no dialogo EN (audio nao le parenteses)', ![...course.matchAll(/"en":\s*"((?:[^"\\]|\\.)*)"/g)].some(m=>/[()[\]]/.test(m[1])));
 check('imagens 1-30', ['first-day','lesson2-buddy','lesson3-coffee','lesson4-where','tools-names','lesson6-toolcrib','lesson7-repeat','lesson8-shifts','walkaround','lesson10-ppe','lesson11-supervisor','lesson12-hand','lesson13-weather','lesson14-lunch','lesson15-phone','lesson16-badge','lesson17-locker','lesson18-endshift','lesson19-bus','lesson20-fullday','lesson21-briefing','lesson22-jobcard','lesson23-panel','lesson24-torque','lesson25-crack','lesson26-inspector','lesson27-parts','lesson28-fueling','lesson29-towing','lesson30-deicing'].every(f=>fs.existsSync(`public/english/${f}.webp`)));
+check('imagens 31-100', Array.from({length:70},(_,i)=>i+31).every(n=>fs.readdirSync('public/english').some(f=>f.startsWith(`lesson${n}-`)&&f.endsWith('.webp'))));
+check('hero english', read('src/components/home/HomePage.tsx').includes('hmEnglishT') && read('src/lib/i18n.tsx').includes('100 lições, completo'));
 check('curso gated app', fs.existsSync('src/app/app/english/page.tsx') && fs.existsSync('src/app/app/english/interview/page.tsx'));
 check('recap fim modulo', read('src/app/app/english/page.tsx').includes('o que você já sabe dizer') && course.includes('"1":'));
-check('licoes 21-30 nivel1', [21,22,23,24,25,26,27,28,29,30].every(n=>course.includes(`"n": ${n}`)) && read('src/app/app/english/[n]/page.tsx').includes('lesson.level'));
+check('licoes 21-100', Array.from({length:80},(_,i)=>i+21).every(n=>course.includes(`"n": ${n}`)) && read('src/app/app/english/[n]/page.tsx').includes('lesson.level'));
 check('graveyard shift entrevista+turnos', course.includes('In Brazil, I worked the graveyard shift.') && course.includes('I worked the graveyard shift.'));
 check('difficult fault entrevista', course.includes('Tell me about a difficult fault you solved recently.'));
 check('elenco fixo Rafael/Mike/Sarah', [...course.matchAll(/"who":\s*"([^"]+)"/g)].every(m=>['Rafael','Mike','Sarah'].includes(m[1])));

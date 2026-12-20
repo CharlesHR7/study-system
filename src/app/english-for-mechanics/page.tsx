@@ -314,7 +314,7 @@ export default function EnglishForMechanicsPage() {
             ))}
           </div>
           <p className="mt-6 text-slate-700 max-w-3xl">
-            Sem promessa mágica: ninguém fica fluente em 30 dias. O que este método entrega é
+            A meta do curso é levar você do A1 ao B2 — e abrir caminho para o C1. Sem garantia: nível não se compra, constrói-se praticando. Ninguém fica fluente em 30 dias. O que este método entrega é
             <b> comunicação funcional no ambiente de manutenção</b> — você falando desde a primeira
             lição, destravando cena por cena, até o inglês deixar de ser o muro entre você e o
             trabalho lá fora. Experimente as três lições abaixo e sinta a diferença na própria boca.
@@ -339,7 +339,7 @@ export default function EnglishForMechanicsPage() {
           <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? O curso completo continua daqui.</h2>
           <p className="mt-3 text-slate-200 max-w-xl mx-auto">
             Crie sua conta grátis e continue: são 100 lições em 5 níveis dentro do Hangar 101 —
-            Nível 0 grátis para registados (lições 1–20), Nível 1 já até à lição 30 no bundle/standalone, mais o módulo de entrevista.
+            Nível 0 grátis para registados (lições 1–20), curso completo de 100 lições no bundle/standalone, mais o módulo de entrevista.
             Inglês e licença, na mesma casa.
           </p>
           <Link href="/auth/register?source=english_sample"
