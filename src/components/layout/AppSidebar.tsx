@@ -210,6 +210,16 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         { label: 'Math for Mechanics', href: ROUTES.math },
       ],
     },
+    {
+      // 20/dez/2026 (Charles): prateleira própria do Metrology for
+      // Mechanics, espelho da Shelf 08 do Math.
+      id: 'metrology',
+      titleKey: 'shMetrology',
+      tag: 'SHELF 09',
+      items: [
+        { label: 'Metrology for Mechanics', href: ROUTES.metrology },
+      ],
+    },
   ];
 
   // Etapa 2 do redesign (16/dez/2026): a zona My Hangar passa a ser a

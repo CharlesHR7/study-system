@@ -20,6 +20,7 @@ const PUBLIC_PATHS = [
   '/sample-quiz',
   '/english-for-mechanics',
   '/math-for-mechanics',
+  '/metrology-for-mechanics',
   '/handbook',
   '/become-ap',
   '/become-mma',

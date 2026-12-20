@@ -305,6 +305,7 @@ export default function MyAccountPage() {
     if (productKey === 'math-bundle') return t('pvBundleAllT');
     if (productKey === 'english') return t('shEnglish');
     if (productKey === 'math') return t('shMath');
+    if (productKey === 'metrology') return t('shMetrology');
     if (productKey === 'logbook') return t('acnLogbookAccess');
     return licenceTitle(productKey);
   };

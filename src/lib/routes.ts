@@ -314,6 +314,8 @@ export const ROUTES = {
   english: '/app/english',
   // Math for Mechanics (20/dez/2026): Shelf 08, espelho do inglês.
   math: '/app/math',
+  // Metrology for Mechanics (20/dez/2026): Shelf 09, espelho do Math.
+  metrology: '/app/metrology',
 
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',

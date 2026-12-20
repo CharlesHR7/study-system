@@ -109,6 +109,8 @@ function productName(t: TFn, p: string): string {
       return t('shEnglish');
     case 'math':
       return t('shMath');
+    case 'metrology':
+      return t('shMetrology');
     case 'english-bundle':
       return t('pvBundleEnglishT');
     case 'licence-math-bundle':
@@ -307,7 +309,7 @@ function CheckoutReview() {
   }, [monthlyBlocked, monthlyDuplicate, plan]);
 
   const owned = isOwned(student, product) && !hasMonthlyCoverage;
-  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook' && product !== 'english' && product !== 'math';
+  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook' && product !== 'english' && product !== 'math' && product !== 'metrology';
   const selectedBlocked = plan === 'monthly' && (monthlyBlocked || monthlyDuplicate);
 
   // A conta do upgrade vem do servidor (valores reais da subscrição);

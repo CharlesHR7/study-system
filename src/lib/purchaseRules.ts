@@ -81,6 +81,14 @@ export function grantTargetsFor(product: string): string[] {
   // e quer inglês compra o passe único 'english' como add-on).
   if (product === 'licence-math-bundle') return ['m', 'math'];
   if (product === 'math') return ['math'];
+  // Metrology for Mechanics (20/dez/2026): avulso C$39,90/12 meses,
+  // concede só 'metrology'. É ADD-ON legítimo sobre qualquer bundle
+  // mensal (english/licence-math/math-bundle): não toca m/english/
+  // math, logo cov.monthlyTargets vem vazio e a guarda de overlap
+  // nem entra — zero combinatória anti-dupla nova. Recompra com
+  // passe activo RENOVA (soma 12 meses ao fim actual). Não há
+  // mensal avulso: pedido 'monthly' cai no "not available" da rota.
+  if (product === 'metrology') return ['metrology'];
   if (product === 'anac-cel' || product === 'anac-gmp' || product === 'anac-avi') {
     return [product, 'anac-basico'];
   }

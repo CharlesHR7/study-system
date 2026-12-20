@@ -1,0 +1,423 @@
+'use client';
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import {
+  loadMetrologyStore, saveMetrologyStore, metrologyPeekState,
+  metrologyStreak, metrologyToday, metrologyMarkToday, metrologyLogTelemetry,
+  METROLOGY_CHECKPOINTS, type MetrologyStore,
+} from '@/lib/metrology/progress';
+import {
+  SHEETS, generateSheet, makeSeed, checkAnswer,
+  type MetrologyExercise, type MetrologySheet,
+} from '@/lib/metrology/sheets.mjs';
+import {
+  buildDailyPackage, placementFromCheckpoints, summarizeTelemetry,
+  errorKindCounts,
+} from '@/lib/metrology/method.mjs';
+import MetrologyExerciseCard from './MetrologyExerciseCard';
+import MetrologyBuy from './MetrologyBuy';
+import MetrologyReview from './MetrologyReview';
+
+// Mapa das 42 folhas em 6 níveis, com progresso local — porte da
+// home do revisável: pacote diário fechado (~20 min), diagnóstico
+// de partida (12 itens, um passo abaixo do limite), telemetria
+// local exportável/apagável e a escada. Folha trancada mostra a
+// compra em vez de abrir; pacote e revisão só usam folhas
+// desbloqueadas.
+export interface MetrologySheetMeta {
+  id: string;
+  title: string;
+  level: string;
+  en: string;
+  change: string;
+  locked: boolean;
+}
+
+interface DiagItem {
+  sheet: MetrologySheet;
+  seed: string;
+  ex: MetrologyExercise;
+}
+
+export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] }) {
+  const [store, setStore] = useState<MetrologyStore | null>(null);
+  const [buyFor, setBuyFor] = useState<string | null>(null);
+  const [refresh, setRefresh] = useState(0);
+  const [diag, setDiag] = useState<DiagItem[] | null>(null);
+  const [diagAnswers, setDiagAnswers] = useState<string[]>([]);
+  const [diagResult, setDiagResult] = useState<string | null>(null);
+  const [reviewIds, setReviewIds] = useState<string[] | null>(null);
+
+  useEffect(() => {
+    setStore(loadMetrologyStore());
+  }, [refresh]);
+
+  const levels = useMemo(() => [...new Set(sheets.map((s) => s.level))], [sheets]);
+  const unlockedIds = useMemo(
+    () => sheets.filter((s) => !s.locked).map((s) => s.id),
+    [sheets],
+  );
+
+  if (!store) return <p className="text-slate-500">A carregar o teu progresso…</p>;
+
+  const st = (id: string) => metrologyPeekState(store, id);
+  const mastered = sheets.filter((s) => st(s.id).mastered).length;
+  const due = sheets.filter((s) => {
+    const x = st(s.id);
+    return !s.locked && x.mastered && x.due && x.due <= metrologyToday();
+  }).length;
+
+  // Pacote do dia: construído das folhas desbloqueadas e guardado
+  // por data (recalcular só enquanto nada foi feito hoje).
+  const today = metrologyToday();
+  let pkg = store.daily[today];
+  if (!pkg || !pkg.items.some((i) => i.done)) {
+    const unlockedSheets = SHEETS.filter((sh) => unlockedIds.includes(sh.id));
+    const states: Record<string, ReturnType<typeof st>> = {};
+    for (const sh of unlockedSheets) states[sh.id] = st(sh.id);
+    const built = buildDailyPackage(unlockedSheets, states, today, store.placementStartId);
+    pkg = { date: built.date, totalMinutes: built.totalMinutes, items: built.items };
+    if (JSON.stringify(store.daily[today]) !== JSON.stringify(pkg)) {
+      const store2 = loadMetrologyStore();
+      store2.daily[today] = pkg;
+      saveMetrologyStore(store2);
+    }
+  }
+  const pkgDone = pkg.items.every((i) => i.done);
+
+  const tele = summarizeTelemetry(store.telemetry);
+  const flagged = tele.filter((t) => t.flag);
+
+  function startDiagnostic() {
+    const items: DiagItem[] = [];
+    for (const id of METROLOGY_CHECKPOINTS) {
+      const sheet = SHEETS.find((s) => s.id === id)!;
+      const seed = makeSeed(id);
+      const exs = generateSheet(sheet, seed);
+      items.push({ sheet, seed, ex: exs[3] }, { sheet, seed, ex: exs[4] });
+    }
+    setDiag(items);
+    setDiagAnswers(Array(items.length).fill(''));
+    setDiagResult(null);
+  }
+  function finishDiagnostic() {
+    if (!diag) return;
+    const firstResults = diag.map((d, i) => checkAnswer(d.ex, diagAnswers[i] || ''));
+    const checkpoints = METROLOGY_CHECKPOINTS.map((id, k) => ({
+      sheetId: id,
+      passed: firstResults[k * 2].ok && firstResults[k * 2 + 1].ok,
+    }));
+    const place = placementFromCheckpoints(checkpoints);
+    const store2 = loadMetrologyStore();
+    store2.diagnostic = {
+      date: metrologyToday(), passed: place.passed,
+      startId: place.startId, reason: place.reason, checkpoints,
+    };
+    store2.placementStartId = place.startId;
+    metrologyMarkToday(store2);
+    metrologyLogTelemetry(store2, {
+      type: 'diagnostic', sheetId: null,
+      firstTotal: firstResults.filter((r) => r.ok).length,
+      errorKinds: errorKindCounts(firstResults),
+      hintLevelsUsed: 0,
+    });
+    saveMetrologyStore(store2);
+    const start = sheets.find((s) => s.id === place.startId);
+    setDiagResult(
+      `Diagnóstico: ${place.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — ${checkpoints.map((c) => `Folha ${c.sheetId}: ${c.passed ? '✓' : 'limite aqui'}`).join(' · ')}. ${place.reason} Partida: Folha ${place.startId} · ${start?.title ?? ''}${start?.locked ? ' (faz parte do curso completo — o Nível 0 continua grátis registado)' : ''}.`,
+    );
+    setDiag(null);
+    setRefresh((r) => r + 1);
+  }
+
+  function exportTelemetry() {
+    const blob = new Blob([JSON.stringify(store!.telemetry, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'metrology-telemetria-local.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+  function clearTelemetry() {
+    if (!window.confirm('Apagar a telemetria local deste aparelho?')) return;
+    const store2 = loadMetrologyStore();
+    store2.telemetry = [];
+    saveMetrologyStore(store2);
+    setRefresh((r) => r + 1);
+  }
+
+  return (
+    <div className="space-y-6">
+      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
+        <div className="flex flex-wrap gap-3.5">
+          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
+            <b className="block text-2xl text-[#0c1f3f]">{mastered}/{sheets.length}</b>
+            <span className="text-sm text-slate-500">folhas dominadas</span>
+          </div>
+          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
+            <b className="block text-2xl text-[#0c1f3f]">{metrologyStreak(store)} 🔥</b>
+            <span className="text-sm text-slate-500">dias seguidos</span>
+          </div>
+          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
+            <b className="block text-2xl text-[#0c1f3f]">{due}</b>
+            <span className="text-sm text-slate-500">revisões hoje</span>
+          </div>
+        </div>
+        <div className="mt-4 h-3 overflow-hidden rounded-full border border-[#d7dee8] bg-slate-50">
+          <div
+            className="h-full rounded-full bg-gradient-to-r from-orange-500 to-amber-400 transition-all"
+            style={{ width: `${(mastered / sheets.length) * 100}%` }}
+          />
+        </div>
+
+        <div className="mt-4 rounded-2xl border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0c1f3f]">
+            📦 Pacote de hoje · ~{pkg.totalMinutes} min {pkgDone ? '— feito ✓ vitória do dia' : ''}
+          </p>
+          <ul className="mt-1 space-y-1.5 text-sm text-slate-700">
+            {pkg.items.map((it, i) => (
+              <li key={i} className="flex flex-wrap items-center gap-2">
+                <span className={it.done ? 'text-green-700 line-through' : ''}>
+                  {it.done ? '✓' : '○'} {it.label} <small className="text-slate-500">· ~{it.minutes} min</small>
+                </span>
+                {!it.done && it.kind === 'review' ? (
+                  <button onClick={() => setReviewIds(it.sheetIds ?? [])} className="rounded-full border-2 border-[#d7dee8] bg-white px-3 py-0.5 text-sm font-extrabold text-slate-600">Começar</button>
+                ) : null}
+                {!it.done && it.kind === 'short' && it.sheetId ? (
+                  <Link href={`/app/metrology/${it.sheetId}?mode=short`} className="rounded-full border-2 border-[#d7dee8] bg-white px-3 py-0.5 text-sm font-extrabold text-slate-600">Começar</Link>
+                ) : null}
+                {!it.done && (it.kind === 'new' || it.kind === 'confirm') && it.sheetId ? (
+                  <Link href={`/app/metrology/${it.sheetId}`} className="rounded-full bg-[#0c1f3f] px-3 py-0.5 text-sm font-extrabold text-white">Começar</Link>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-1 text-sm text-slate-500">
+            Terminar o pacote é a vitória do dia. O resto espera amanhã, sem cobrança.
+          </p>
+          {reviewIds ? (
+            <div className="mt-3">
+              <MetrologyReview
+                unlockedIds={unlockedIds}
+                sheetIds={reviewIds}
+                autoStart
+                onDone={() => { setReviewIds(null); setRefresh((r) => r + 1); }}
+              />
+            </div>
+          ) : (
+            <div className="mt-2">
+              <MetrologyReview
+                key={refresh}
+                unlockedIds={unlockedIds}
+                onDone={() => setRefresh((r) => r + 1)}
+              />
+            </div>
+          )}
+        </div>
+
+        <div className="mt-3 rounded-2xl border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0c1f3f]">Diagnóstico de partida</p>
+          <p className="mt-1 text-sm text-slate-600">
+            {store.diagnostic
+              ? `Último diagnóstico (${store.diagnostic.date}): ${store.diagnostic.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — partida recomendada na Folha ${store.diagnostic.startId}. ${store.diagnostic.reason}`
+              : '12 itens curtos (2 por nível), sozinho e sem dicas, para achar o seu limite e começar um passo abaixo dele — acertando desde o primeiro dia.'}
+          </p>
+          {!diag ? (
+            <button onClick={startDiagnostic} className="mt-2 rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">
+              {store.diagnostic ? 'Refazer diagnóstico' : 'Fazer diagnóstico (~6 min)'}
+            </button>
+          ) : null}
+          {diagResult ? <p className="mt-2 rounded-xl bg-green-50 px-3 py-2 text-sm font-semibold text-green-800">{diagResult}</p> : null}
+          {diag ? (
+            <div className="mt-3 space-y-3">
+              <p className="text-sm font-semibold text-slate-600">
+                Diagnóstico: 12 itens solo, sem dicas. Errou não é nota — só marca onde começar,
+                um passo abaixo do limite.
+              </p>
+              {diag.map((d, i) => (
+                <div key={`${d.sheet.id}-${i}`}>
+                  <p className="text-sm font-extrabold text-orange-700">
+                    Item {i + 1}/12 · padrão da Folha {d.sheet.id}
+                  </p>
+                  <MetrologyExerciseCard
+                    sheet={d.sheet} ex={d.ex} i={i} mode="diagnostic" seed={d.seed}
+                    value={diagAnswers[i] || ''}
+                    onChange={(v) => setDiagAnswers((a) => { const c = [...a]; c[i] = v; return c; })}
+                  />
+                </div>
+              ))}
+              <button onClick={finishDiagnostic} className="rounded-full bg-[#0c1f3f] px-6 py-3 font-extrabold text-white">
+                Ver onde começo
+              </button>
+            </div>
+          ) : null}
+        </div>
+      </section>
+
+      <details
+        open={mastered === 0 && !sheets.some((s) => st(s.id).attempts)}
+        className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8"
+      >
+        <summary className="cursor-pointer text-xl font-extrabold text-[#0c1f3f]">
+          Como funciona <small className="text-sm font-semibold text-slate-500">How it works</small>
+        </summary>
+        <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-slate-700">
+          <li><b>Uma mudança por folha</b> em relação à anterior — passo tão pequeno que dispensa aula.</li>
+          <li>
+            <b>Brief da ferramenta</b> antes dos exercícios: diagrama numerado, partes PT/EN,
+            como ler passo a passo e cuidados.
+          </li>
+          <li>
+            <b>Exemplo resolvido anotado</b> (o porquê de cada passo) e <b>ex. 1 quase idêntico</b>:
+            tente inferir antes de abrir a resolução.
+          </li>
+          <li>
+            <b>Ex. 2</b> falta o último passo; <b>ex. 3</b> faltam os dois últimos — a ajuda sai
+            de trás para frente. <b>Ex. 4–10 sozinho</b>, no rascunho.
+          </li>
+          <li>
+            Travou? Escada de dicas: pergunta → apontar o passo → exemplo paralelo → solução
+            (solução não conta como sozinho).
+          </li>
+          <li>
+            <b>Correção até 100%:</b> conferir só assinala o erro e o tipo; você corrige só a
+            parte errada. A solução só abre após a 2ª falha no item. A <b>1ª tentativa fica
+            registada à parte</b> — é ela que conta para o domínio.
+          </li>
+          <li>
+            <b>Domínio = 6/7 sozinho em 2 dias diferentes</b>, números novos. Depois, revisão
+            espaçada 1→3→7→14→30 dias. Pacote do dia fechado, ~20 min.
+          </li>
+        </ol>
+      </details>
+
+      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
+        <p className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">
+          Telemetria local · só neste aparelho
+        </p>
+        <h2 className="mt-1 text-xl font-extrabold text-[#0c1f3f]">Onde o material trava</h2>
+        {tele.length ? (
+          <>
+            <ul className="mt-2 space-y-1 text-sm text-slate-700">
+              {tele.slice(0, 6).map((t) => {
+                const sh = sheets.find((x) => x.id === t.sheetId);
+                return (
+                  <li key={t.sheetId}>
+                    Folha {t.sheetId} · {sh?.title ?? ''} — {t.attempts} tentativa(s), erro 1ª
+                    tentativa {Math.round(t.errorRate * 100)}%, solo médio {String(t.avgSolo).replace('.', ',')}/7
+                    {t.flag ? <> · <b>{t.flag}</b></> : null}
+                  </li>
+                );
+              })}
+            </ul>
+            {flagged.length ? (
+              <p className="mt-1 text-sm text-slate-500">
+                Folha com erro alto repetido é passo grande demais: parte-se a folha ou
+                acrescenta-se conjunto curto — corrige-se o material, não o aluno.
+              </p>
+            ) : null}
+          </>
+        ) : (
+          <p className="mt-1 text-sm text-slate-500">
+            Ainda sem dados. Cada folha regista tempo, erros por tipo e dicas usadas — aqui,
+            nunca num servidor.
+          </p>
+        )}
+        <div className="mt-3 flex flex-wrap gap-2.5">
+          <button onClick={exportTelemetry} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">
+            Exportar telemetria (JSON)
+          </button>
+          <button onClick={clearTelemetry} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">
+            Apagar telemetria
+          </button>
+        </div>
+      </section>
+
+      {levels.map((lv) => {
+        const inLevel = sheets.filter((s) => s.level === lv);
+        const doneInLevel = inLevel.filter((s) => st(s.id).mastered).length;
+        return (
+          <section key={lv}>
+            <h2 className="text-xl font-extrabold text-[#0c1f3f]">
+              {lv}{' '}
+              <small className="text-sm font-semibold text-slate-500">
+                {doneInLevel}/{inLevel.length}
+                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registado'}
+              </small>
+            </h2>
+            <div className="mt-3 grid gap-2.5">
+              {inLevel.map((sh) => {
+                const idx = sheets.indexOf(sh);
+                const s = st(sh.id);
+                const inner = (
+                  <>
+                    <span
+                      className={`grid h-10 w-10 flex-none place-items-center rounded-full font-black ${
+                        s.mastered
+                          ? 'bg-green-600 text-white'
+                          : sh.locked
+                            ? 'bg-slate-100 text-slate-400'
+                            : 'bg-sky-50 text-[#0c1f3f]'
+                      }`}
+                    >
+                      {s.mastered ? '✓' : sh.locked ? '🔒' : idx + 1}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <b className="block text-[#0c1f3f]">
+                        Folha {sh.id} · {sh.title}
+                      </b>
+                      <small className="text-slate-500">
+                        {sh.change}
+                        {s.mastered
+                          ? ` · ✓ dominada${s.due ? ` · revisão ${s.due <= metrologyToday() ? 'hoje' : s.due}` : ''}`
+                          : s.qualifyingDays.length === 1
+                            ? ' · confirmação 1/2 dias — falta um dia diferente'
+                            : s.attempts
+                              ? ` · melhor solo ${s.bestSolo}/7`
+                              : ''}
+                        {sh.locked ? ' · toque para desbloquear' : ''}
+                      </small>
+                    </span>
+                    <span className="text-2xl text-slate-400">›</span>
+                  </>
+                );
+                return (
+                  <div key={sh.id}>
+                    {sh.locked ? (
+                      <button
+                        onClick={() => setBuyFor(buyFor === sh.id ? null : sh.id)}
+                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 text-left hover:border-slate-300"
+                      >
+                        {inner}
+                      </button>
+                    ) : (
+                      <Link
+                        href={`/app/metrology/${sh.id}`}
+                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 hover:border-slate-300"
+                      >
+                        {inner}
+                      </Link>
+                    )}
+                    {sh.locked && buyFor === sh.id ? (
+                      <div className="mt-2 rounded-2xl border border-orange-200 bg-orange-50 px-5 py-4">
+                        <p className="font-bold text-[#0c1f3f]">
+                          A Folha {sh.id} faz parte dos níveis 1–5 do Metrology for Mechanics.
+                        </p>
+                        <p className="mt-1 text-sm text-slate-600">
+                          Curso completo (42 folhas): C$39,90 por 12 meses, avulso — add-on sobre
+                          qualquer bundle (os bundles mensais não incluem Metrology). O Nível 0
+                          continua grátis para registados.
+                        </p>
+                        <MetrologyBuy />
+                      </div>
+                    ) : null}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+}

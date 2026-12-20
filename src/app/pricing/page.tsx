@@ -328,13 +328,14 @@ function LogbookLine() {
 }
 
 /**
- * English & Math for Mechanics (20/dez/2026, Charles): as Shelves 07
- * e 08 ganham cartões no /pricing — faltava até o cartão do inglês.
- * Cinco cartões consistentes: inglês avulso, Math avulso, bundle
- * Licença M + Inglês (C$14,90/mês, SEM Math — dito no cartão),
- * bundle Licença M + Math (C$14,90/mês, SEM Inglês — dito no
- * cartão) e o bundle completo Licença M + Inglês + Math
- * (C$16,90/mês, destacado).
+ * English, Math & Metrology for Mechanics (20/dez/2026, Charles):
+ * as Shelves 07, 08 e 09 ganham cartões no /pricing. Seis cartões
+ * consistentes: inglês avulso, Math avulso, Metrology avulso
+ * (C$39,90/12 meses, add-on — os bundles NÃO o incluem, dito nos
+ * cartões de bundle), bundle Licença M + Inglês (C$14,90/mês, SEM
+ * Math), bundle Licença M + Math (C$14,90/mês, SEM Inglês) e o
+ * bundle completo Licença M + Inglês + Math (C$16,90/mês,
+ * destacado).
  * Preços dos mapas do checkoutClient (fonte da vitrine); Buy carrega
  * produto+forma exactos pra revisão de compra, e os avulsos ligam
  * também às amostras grátis públicas. Renderiza no Overview e no
@@ -357,7 +358,7 @@ function EnglishMathSection() {
   return (
     <div className="space-y-4">
       <ShelfCaption
-        shelf={`${t('shEnglish')} · ${t('shMath')}`}
+        shelf={`${t('shEnglish')} · ${t('shMath')} · ${t('shMetrology')}`}
         caption={t('pvEngMathD')}
       />
       <div className="grid gap-6 md:grid-cols-2 items-start">
@@ -386,10 +387,22 @@ function EnglishMathSection() {
           }
         />
         <Plan
+          title={t('shMetrology')}
+          price={ONE_TIME_PRICE.metrology}
+          subtitle={t('pvAloneSub')}
+          features={[t('pvMetrologyF1'), t('pvMetrologyFree'), t('pvMetrologyNoBundle')]}
+          footer={
+            <div className="space-y-2">
+              {buy('metrology', 'one-time', ONE_TIME_PRICE.metrology)}
+              {sample('/metrology-for-mechanics', t('hmMetrologyCta'))}
+            </div>
+          }
+        />
+        <Plan
           title={t('pvBundleEnglishT')}
           price={`${MONTHLY_PRICE['english-bundle']}${t('stPerMonth')}`}
           subtitle={t('acnPlanMonthly')}
-          features={[t('pvBundleEnglishF1'), t('pvBundleNoMath')]}
+          features={[t('pvBundleEnglishF1'), t('pvBundleNoMath'), t('pvBundleNoMetrology')]}
           footer={buy(
             'english-bundle',
             'monthly',
@@ -400,7 +413,7 @@ function EnglishMathSection() {
           title={t('pvBundleMathT')}
           price={`${MONTHLY_PRICE['licence-math-bundle']}${t('stPerMonth')}`}
           subtitle={t('acnPlanMonthly')}
-          features={[t('pvBundleMathF1'), t('pvBundleNoEnglish')]}
+          features={[t('pvBundleMathF1'), t('pvBundleNoEnglish'), t('pvBundleNoMetrology')]}
           footer={buy(
             'licence-math-bundle',
             'monthly',
@@ -412,7 +425,7 @@ function EnglishMathSection() {
           price={`${MONTHLY_PRICE['math-bundle']}${t('stPerMonth')}`}
           subtitle={t('acnPlanMonthly')}
           highlight
-          features={[t('pvBundleAllF1'), t('pvBundleAllF2')]}
+          features={[t('pvBundleAllF1'), t('pvBundleAllF2'), t('pvBundleNoMetrology')]}
           footer={buy(
             'math-bundle',
             'monthly',

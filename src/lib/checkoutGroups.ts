@@ -98,7 +98,7 @@ export function purchasableFamProducts(): string[] {
   ).map((c) => c.product);
 }
 
-const COURSE_PRODUCTS = ['english', 'math', 'english-bundle', 'licence-math-bundle', 'math-bundle'];
+const COURSE_PRODUCTS = ['english', 'math', 'metrology', 'english-bundle', 'licence-math-bundle', 'math-bundle'];
 
 export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
   ...FAMILIES.map((family) => {
@@ -123,7 +123,7 @@ export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
     descKey: 'coBlockCoursesDesc',
     products: COURSE_PRODUCTS,
     groups: [
-      { labelKey: 'coGroupCourses', products: ['english', 'math'] },
+      { labelKey: 'coGroupCourses', products: ['english', 'math', 'metrology'] },
       { labelKey: 'coGroupBundle', products: ['english-bundle', 'licence-math-bundle', 'math-bundle'] },
     ],
   },

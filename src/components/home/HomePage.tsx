@@ -303,6 +303,18 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
                 </Link>
               </div>
 
+              {/* Metrology for Mechanics no hero (dono, 20/dez/2026):
+                  espelho do cartão do Math — identificação, preço e
+                  acesso logo no primeiro ecrã, porta gratuita
+                  primeiro. */}
+              <div className="max-w-2xl rounded-2xl border border-[#f59e0b]/50 bg-[#f59e0b]/10 p-4">
+                <div className="text-sm font-bold text-[#fde68a]">{t('hmMetrologyT')}</div>
+                <p className="mt-1 text-sm leading-relaxed text-white/75">{t('hmMetrologyP')}</p>
+                <Link href="/metrology-for-mechanics" className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]">
+                  {t('hmMetrologyCta')} <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+
               <div className="flex flex-wrap items-center gap-3">
                 <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
                   <Link href={ROUTES.register} className="flex items-center gap-2">

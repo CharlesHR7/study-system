@@ -19,6 +19,7 @@ import {
   DoorOpen,
   Plane,
   Calculator,
+  Ruler,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -50,7 +51,7 @@ function Bullet({ children }: { children: React.ReactNode }) {
 export const metadata: Metadata = {
   title: 'How to Use Hangar 101',
   description:
-    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization, Continuing Training, English for Mechanics and Math for Mechanics — the complete guide to the house.',
+    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization, Continuing Training, English for Mechanics, Math for Mechanics and Metrology for Mechanics — the complete guide to the house.',
   alternates: { canonical: '/instructions' },
 };
 
@@ -322,6 +323,43 @@ export default async function InstructionsPage() {
               </Bullet>
               <Bullet>
                 <T k="insMath5" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* METROLOGY FOR MECHANICS — secção própria do lançamento
+            (20/dez/2026, Charles): brief da ferramenta, método
+            Hangar refinado, domínio 6/7 sozinho em 2 dias, revisão,
+            imprimir, preço/acesso (avulso C$39,90/12 meses, add-on
+            sobre qualquer bundle; bundles mensais não incluem
+            Metrology). Texto nas 4 línguas (insMetrology*). */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Ruler className="h-5 w-5" />
+              <T k="insMetrologyT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insMetrologyD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insMetrology1" />
+              </Bullet>
+              <Bullet>
+                <T k="insMetrology2" />
+              </Bullet>
+              <Bullet>
+                <T k="insMetrology3" />
+              </Bullet>
+              <Bullet>
+                <T k="insMetrology4" />
+              </Bullet>
+              <Bullet>
+                <T k="insMetrology5" />
               </Bullet>
             </ul>
           </CardContent>

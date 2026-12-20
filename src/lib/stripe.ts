@@ -70,6 +70,10 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   // autorizado 20/dez/2026): sozinho C$39,90 uma vez / 12 meses,
   // mesmo padrão do English. Sem env, degrada bem.
   math: 'STRIPE_PRICE_MATH',
+  // Metrology for Mechanics (aprovado Charles 20/dez/2026): avulso
+  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle — sem
+  // mensal nem bundle nesta fase. Sem env, degrada bem.
+  metrology: 'STRIPE_PRICE_METROLOGY',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).

@@ -757,7 +757,12 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
       // fim desse bundle rebaixa M/English mensais e nunca encurta
       // nem rebaixa a linha 'math' one-time; idem no ramo
       // subscription.updated acima (só linhas monthly recebem o novo
-      // fim de período).
+      // fim de período). Metrology (20/dez/2026): o passe único
+      // 'metrology' comprado como add-on sobre qualquer bundle está
+      // fora dos targets de todos os bundles — o fim/renovação de um
+      // bundle mensal nunca encurta nem rebaixa a linha 'metrology'
+      // one-time (e o filtro planType 'monthly' protege-a mesmo se
+      // um dia entrar num bundle).
       const targets = grantTargets(licence);
       await prisma.licenseEntitlement.updateMany({
         where: { userId, licenseId: { in: targets }, planType: 'monthly' },

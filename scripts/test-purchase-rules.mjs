@@ -518,7 +518,7 @@ check('checkoutClient: math C$39.90, math-bundle C$16.90 one-time + monthly',
     fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("'math-bundle': 'C$16.90'") &&
     fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("out['math-bundle'] = 'C$16.90'"));
 check('serverAuth override list includes math',
-  fs.readFileSync('src/lib/serverAuth.ts', 'utf8').includes("'english', 'math', 'faa-general'"));
+  fs.readFileSync('src/lib/serverAuth.ts', 'utf8').includes("'english', 'math', 'metrology', 'faa-general'"));
 check('upgradeServer loads english+math rows for the overlap guard',
   fs.readFileSync('src/lib/upgradeServer.ts', 'utf8').includes("[...targets, 'english', 'math']"));
 check('checkout route surfaces MATH_BUNDLE_ACTIVE',
@@ -605,6 +605,56 @@ check('checkout route surfaces LICENCE_MATH_BUNDLE_ACTIVE',
   fs.readFileSync('src/app/api/checkout/route.ts', 'utf8').includes('LICENCE_MATH_BUNDLE_ACTIVE'));
 check('webhook treats licence-math-bundle as a bundle licence',
   fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8').includes("licence === 'licence-math-bundle'"));
+
+/* ---- Metrology for Mechanics (20 Dec 2026) ----
+   Standalone one-time C$39.90/12mo granting only 'metrology';
+   add-on over ANY monthly bundle (english / licence-math /
+   math-bundle): never blocked, never cancels a bundle, and a
+   bundle subscription ending/renewing never touches the
+   'metrology' one-time row (outside every bundle's targets +
+   webhook planType 'monthly' filter). No monthly standalone. */
+console.log('metrology guard:');
+check('metrology → [metrology]', JSON.stringify(lib.grantTargetsFor('metrology')) === JSON.stringify(['metrology']));
+check('bundles unchanged, none grants metrology',
+  ['english-bundle', 'licence-math-bundle', 'math-bundle'].every(
+    (p) => !lib.grantTargetsFor(p).includes('metrology')));
+check('passDurationMonths: metrology 12', lib.passDurationMonths('metrology') === 12);
+for (const [name, rows] of [
+  ['english-bundle', engBundleMonthly],
+  ['licence-math-bundle', licMathMonthly],
+  ['math-bundle', mathBundleMonthly],
+  ['M monthly alone', monthlyM],
+]) {
+  check(`${name} monthly → metrology one-time ALLOWED (add-on)`,
+    lib.evaluatePurchase({ rows, product: 'metrology', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+}
+check('metrology one-time → metrology one-time renews (extends)',
+  lib.evaluatePurchase({ rows: [row('metrology', 'one-time', T0 + 300 * DAY)], product: 'metrology', plan: 'one-time', nowMs: T0 }).kind === 'renew');
+check('math-bundle monthly + metrology one-time → metrology one-time RENEWs (bundle untouched)',
+  lib.evaluatePurchase({ rows: [...mathBundleMonthly, row('metrology', 'one-time', T0 + 300 * DAY)], product: 'metrology', plan: 'one-time', nowMs: T0 }).kind === 'renew');
+check('metrology renewal grant extends from its own end (+12 months, never shortened)',
+  lib.computeExtendedExpiryMs({ plan: 'premium', planType: 'one-time', expiresAtMs: endM }, T0, lib.passDurationMonths('metrology')) === lib.addMonthsMs(endM, 12));
+check('expired metrology → metrology one-time allowed again',
+  lib.evaluatePurchase({ rows: [row('metrology', 'one-time', T0 - DAY)], product: 'metrology', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+/* cancellation selection: metrology add-on never cancels any bundle */
+check('no bundle sub is cancelled by the metrology add-on purchase',
+  ['english-bundle', 'licence-math-bundle', 'math-bundle'].every(
+    (p) => lib.selectMonthlyCancellations([sub('sub_x', p)], 'metrology').length === 0));
+/* wiring pins */
+check('stripe env STRIPE_PRICE_METROLOGY (no monthly env)',
+  fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("metrology: 'STRIPE_PRICE_METROLOGY'") &&
+    !fs.readFileSync('src/lib/stripe.ts', 'utf8').includes('STRIPE_PRICE_METROLOGY_MONTHLY'));
+check('checkoutClient: metrology C$39.90, no monthly price',
+  fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("metrology: 'C$39.90'") &&
+    !fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("out['metrology']"));
+check('serverAuth override list includes metrology',
+  fs.readFileSync('src/lib/serverAuth.ts', 'utf8').includes("'english', 'math', 'metrology', 'faa-general'"));
+{
+  const webhookSrc = fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8');
+  check('webhook: metrology one-time outside bundle targets, monthly-only downgrade (never shortened)',
+    webhookSrc.includes("linha 'metrology'") &&
+      (webhookSrc.match(/planType: 'monthly'/g) ?? []).length >= 2);
+}
 
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);

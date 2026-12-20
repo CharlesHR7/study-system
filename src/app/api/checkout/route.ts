@@ -96,7 +96,9 @@ export async function POST(req: NextRequest) {
   //    math-bundle M+English+Math) → recusado (ENGLISH_BUNDLE_ACTIVE
   //    / LICENCE_MATH_BUNDLE_ACTIVE / MATH_BUNDLE_ACTIVE); 'math'
   //    único sobre o english-bundle e 'english' único sobre o
-  //    licence-math-bundle são add-ons e passam;
+  //    licence-math-bundle são add-ons e passam; 'metrology' único
+  //    (C$39,90/12m) é add-on sobre QUALQUER bundle — não toca
+  //    m/english/math, passa sempre (recompra renova somando tempo);
   //  - logbook avulso: fora das guardas F17 (não tem as duas formas),
   //    mas com guarda própria anti-duplicado (09-SEX-01, 18/dez/2026,
   //    decisão do proprietário): quem já tem as funções do logbook

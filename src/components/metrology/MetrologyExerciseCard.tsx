@@ -1,0 +1,140 @@
+'use client';
+import { useMemo } from 'react';
+import {
+  generateParallelExample,
+  fmt,
+  type MetrologyCheckResult,
+  type MetrologyExercise,
+  type MetrologySheet,
+} from '@/lib/metrology/sheets.mjs';
+import { annotateSteps, fadingFor, hintLadder } from '@/lib/metrology/method.mjs';
+
+// Cartão de exercício — método Hangar refinado (20/dez/2026), porte
+// do app revisável: exemplo resolvido anotado abre a folha (fora do
+// cartão); ex.1 quase idêntico (resolução anotada só depois de
+// tentar inferir); ex.2 falta o último passo, ex.3 faltam os dois
+// últimos (backward fading); ex.4–10 solo. Escada de dicas em
+// qualquer exercício travado: pergunta → apontar o passo → exemplo
+// paralelo resolvido → solução (dica máxima não conta como
+// sozinho). Na correção, o certo fica trancado e só o errado se
+// mexe, até 100%.
+function StepText({ s }: { s: string }) {
+  return (
+    <>
+      {s.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/).map((frase, j) => (
+        <span key={j} className="block">{frase}</span>
+      ))}
+    </>
+  );
+}
+
+export default function MetrologyExerciseCard({
+  sheet, ex, i, mode, seed, value, onChange, result,
+  hintLevel = 0, onHint, locked = false,
+}: {
+  sheet: MetrologySheet;
+  ex: MetrologyExercise;
+  i: number;
+  mode: 'sheet' | 'review' | 'short' | 'diagnostic';
+  seed: string;
+  value: string;
+  onChange: (v: string) => void;
+  result?: MetrologyCheckResult | null;
+  hintLevel?: number;
+  onHint?: (level: number) => void;
+  locked?: boolean;
+}) {
+  const guided = mode === 'sheet' && i < 3;
+  const kind = mode === 'review' ? 'Revisão — solo'
+    : mode === 'short' ? 'Conjunto curto · sozinho'
+    : mode === 'diagnostic' ? `Diagnóstico · ${sheet.level}`
+    : i === 0 ? 'Quase igual ao exemplo — Almost like the example'
+    : i === 1 ? 'Falta o último passo — Last step is yours'
+    : i === 2 ? 'Faltam os dois últimos passos — Last two steps are yours'
+    : 'Sozinho — Solo';
+  const fade = mode === 'sheet' ? fadingFor(ex, i) : null;
+  const parallel = useMemo(
+    () => (mode === 'diagnostic' ? null : generateParallelExample(sheet, seed, i, ex.prompt)),
+    [sheet, seed, i, ex.prompt, mode],
+  );
+  const ladder = useMemo(
+    () => hintLadder(sheet, ex, parallel, fmt),
+    [sheet, ex, parallel],
+  );
+  const showLadder = !!onHint && mode !== 'diagnostic';
+  return (
+    <article className={`rounded-[18px] border bg-white px-5 py-5 ${result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'}`}>
+      <header className="mb-2 flex items-center gap-2.5">
+        <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-[#0c1f3f] font-black text-white">{i + 1}</span>
+        <span className="text-xs font-extrabold uppercase tracking-[0.1em] text-orange-700">{kind}</span>
+        {locked ? <span className="text-xs font-bold text-green-700">✓ certo — trancado</span> : null}
+      </header>
+      <p className="mb-3 text-[17px] font-semibold text-slate-800">{ex.prompt}</p>
+      {ex.svg ? (
+        <div className="mb-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: ex.svg }} />
+      ) : null}
+      {mode === 'sheet' && i === 0 ? (
+        <details className="metrology-no-print mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
+          <summary className="cursor-pointer font-extrabold text-[#0c1f3f]">
+            Resolução anotada — abra só depois de tentar inferir
+          </summary>
+          <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
+            {annotateSteps(ex, sheet).map((a, k) => (
+              <li key={k}>
+                <StepText s={a.text} />
+                <small className="block text-slate-500">{a.why}</small>
+              </li>
+            ))}
+          </ol>
+        </details>
+      ) : null}
+      {mode === 'sheet' && (i === 1 || i === 2) && fade ? (
+        <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
+          <p className="font-extrabold text-[#0c1f3f]">{fade.label}:</p>
+          <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
+            {fade.shown.map((s, k) => (<li key={k}><StepText s={s} /></li>))}
+            {Array.from({ length: fade.missing }).map((_, k) => (
+              <li key={`m${k}`} className="font-extrabold text-orange-700">
+                … este passo é seu: faça no rascunho.
+              </li>
+            ))}
+          </ol>
+        </div>
+      ) : null}
+      {showLadder ? (
+        <div className="metrology-no-print mb-3 space-y-2">
+          {ladder.slice(0, hintLevel).map((rung) => (
+            <div key={rung.level} className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-slate-700">
+              <p className="font-extrabold text-[#0c1f3f]">💡 Dica {rung.level}/4 · {rung.title}</p>
+              <p className="mt-0.5">{rung.body}</p>
+            </div>
+          ))}
+          {hintLevel < ladder.length ? (
+            <button type="button" onClick={() => onHint?.(hintLevel + 1)} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-orange-700">
+              {hintLevel === 0 ? 'Travei — ajuda aos poucos'
+                : hintLevel === 1 ? 'Ainda travado — aponta o passo'
+                : hintLevel === 2 ? 'Mostra um exemplo paralelo'
+                : 'Mostra a solução (não conta solo)'}
+            </button>
+          ) : (
+            <p className="text-sm font-semibold text-slate-500">dica máxima usada — este item não conta como sozinho</p>
+          )}
+        </div>
+      ) : null}
+      <label className="flex flex-wrap items-center gap-2.5">
+        <span className="text-sm font-extrabold uppercase tracking-wide text-slate-500">Solução · Solution</span>
+        <input inputMode="decimal" autoComplete="off" value={value} disabled={locked}
+          onChange={(e) => onChange(e.target.value)}
+          placeholder="só a solução · solution only"
+          aria-label={`Solução do exercício ${i + 1}`}
+          className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0c1f3f] focus:border-[#0c1f3f] focus:outline-none disabled:bg-green-50 disabled:text-green-800" />
+        <b className="text-[#0c1f3f]">{ex.unit}</b>
+      </label>
+      {result ? (
+        <p className={`metrology-no-print mt-3 rounded-xl px-4 py-3 font-semibold ${result.ok ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
+          {result.ok ? '✓ ' : '✗ '}{result.msg}
+        </p>
+      ) : null}
+    </article>
+  );
+}

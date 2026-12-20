@@ -68,7 +68,12 @@ export type CheckoutProduct =
   // Licence M + Math (20/dez/2026): espelho do english-bundle —
   // C$14,90/mês, M + Math, SEM English. O math-bundle completo
   // (M + English + Math, C$16,90/mês) fica como está.
-  | 'licence-math-bundle';
+  | 'licence-math-bundle'
+  // Metrology for Mechanics (aprovado Charles 20/dez/2026): avulso
+  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle. Sem
+  // mensal — fora do MONTHLY_PRICE, hasMonthly() falso esconde a
+  // opção e o servidor rejeita 'monthly'.
+  | 'metrology';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -116,6 +121,7 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   math: 'C$39.90',
   'math-bundle': 'C$16.90',
   'licence-math-bundle': 'C$14.90',
+  metrology: 'C$39.90',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook

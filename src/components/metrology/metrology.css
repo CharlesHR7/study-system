@@ -1,0 +1,40 @@
+/* Metrology for Mechanics — impressão A4 da folha (porte do styles.css
+   vanilla). Só é importado nas páginas/componentes metrology; o escopo é
+   .metrology-print-area: na impressão só a folha aparece, com linhas para
+   escrever a solução à mão. */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .metrology-print-area,
+  .metrology-print-area * {
+    visibility: visible;
+  }
+  .metrology-print-area {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    font-size: 13px;
+  }
+  .metrology-print-area .metrology-no-print {
+    display: none !important;
+  }
+  .metrology-print-area article,
+  .metrology-print-area section {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  .metrology-print-area input {
+    border: 0 !important;
+    border-bottom: 2px solid #000 !important;
+    border-radius: 0 !important;
+    width: 180px;
+  }
+  .metrology-print-area input::placeholder {
+    color: transparent;
+  }
+}
