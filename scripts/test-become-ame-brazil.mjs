@@ -141,6 +141,12 @@ check('rating Balloons: fabricante, 120h, sem exame técnico, BREGS 25', ['fabri
 check('passo 2: exames de todos os ratings', ['SPM', 'SPE', 'SPS', 'Balloons'].every((w) => (pt.bbStep2 ?? '').includes(w)));
 check('passo 3: experiência Balloons 120 horas', (pt.bbStep3 ?? '').includes('120 horas para Balloons'));
 check('página oferece o PDF embalado', page.includes('/guides/Guia-AME-Canada-Hangar101.pdf') && exists('public/guides/Guia-AME-Canada-Hangar101.pdf'));
+/* o PDF contém a atualização Rev. 3 (cinco habilitações dentro do
+   ficheiro, não só na página — pedido do dono 19/dez/2026); o Subject
+   dos metadados nomeia os cinco ratings e é legível em claro */
+const guiaPdf = fs.readFileSync('public/guides/Guia-AME-Canada-Hangar101.pdf', 'latin1');
+check('PDF: metadados nomeiam os cinco ratings (Balloons)', guiaPdf.includes('S e Balloons'));
+check('PDF: 12 páginas (capa + atualização Rev. 3 + checklist + contracapa)', guiaPdf.includes('/Count 12') && guiaPdf.length > 2_000_000);
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);
