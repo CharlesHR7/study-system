@@ -337,7 +337,7 @@ export default function EnglishForMechanicsPage() {
           <h2 className="text-2xl md:text-3xl font-extrabold">Gostou? O curso completo continua daqui.</h2>
           <p className="mt-3 text-slate-200 max-w-xl mx-auto">
             Crie sua conta grátis e continue: são 100 lições em 5 níveis dentro do Hangar 101 —
-            Nível 0 grátis para registados, lições 1–12 já no ar, mais o módulo de entrevista.
+            Nível 0 grátis para registados, Nível 0 completo, lições 1–20, já no ar, mais o módulo de entrevista.
             Inglês e licença, na mesma casa.
           </p>
           <Link href="/auth/register?source=english_sample"

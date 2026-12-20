@@ -14,10 +14,10 @@ check('linha honesta antes do cta', page.includes('Built on evidence. Driven by 
 check('sem nome Assimil', !/assimil/i.test(page));
 
 const course=read('src/lib/english-course.ts');
-check('12 licoes + entrevista + mapa100', (course.match(/"n":/g)||[]).length>=112 && course.includes('ENGLISH_INTERVIEW') && course.includes('ENGLISH_RECAPS'));
-check('audios 1-12', [1,2,3,4,5,6,7,8,9,10,11,12].every(n=>fs.existsSync(`public/english/lesson${n}-dialogue.mp3`)));
+check('20 licoes + entrevista + mapa100', (course.match(/"n":/g)||[]).length>=120 && course.includes('ENGLISH_INTERVIEW') && course.includes('ENGLISH_RECAPS'));
+check('audios 1-20', [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20].every(n=>fs.existsSync(`public/english/lesson${n}-dialogue.mp3`)));
 check('sem indicacao de palco no dialogo EN (audio nao le parenteses)', ![...course.matchAll(/"en":\s*"((?:[^"\\]|\\.)*)"/g)].some(m=>/[()[\]]/.test(m[1])));
-check('imagens 1-12', ['first-day','lesson2-buddy','lesson3-coffee','lesson4-where','tools-names','lesson6-toolcrib','lesson7-repeat','lesson8-shifts','walkaround','lesson10-ppe','lesson11-supervisor','lesson12-hand'].every(f=>fs.existsSync(`public/english/${f}.webp`)));
+check('imagens 1-20', ['first-day','lesson2-buddy','lesson3-coffee','lesson4-where','tools-names','lesson6-toolcrib','lesson7-repeat','lesson8-shifts','walkaround','lesson10-ppe','lesson11-supervisor','lesson12-hand','lesson13-weather','lesson14-lunch','lesson15-phone','lesson16-badge','lesson17-locker','lesson18-endshift','lesson19-bus','lesson20-fullday'].every(f=>fs.existsSync(`public/english/${f}.webp`)));
 check('curso gated app', fs.existsSync('src/app/app/english/page.tsx') && fs.existsSync('src/app/app/english/interview/page.tsx'));
 check('recap fim modulo', read('src/app/app/english/page.tsx').includes('o que você já sabe dizer'));
 check('graveyard shift entrevista+turnos', course.includes('In Brazil, I worked the graveyard shift.') && course.includes('I worked the graveyard shift.'));
