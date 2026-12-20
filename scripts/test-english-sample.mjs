@@ -46,5 +46,6 @@ check('drill layout modelo: ouvir+gravar cartoes, mic grande centro, skip largo'
 check('sem segundo microfone em baixo (drill e o unico passo falado)', !vm.includes('Missão de voz') && (rd.match(/Tap the microphone/g)||[]).length>=1 && rd.includes('recordAttempt') && rd.includes('Progresso guardado') && rd.includes('Lição concluída'));
 check('drill sem sucesso antes de gravar (done so com fala transcrita, erro visivel)', rd.includes('if (heardRef.current.trim())') && rd.includes('Não ouvi fala. Toque no microfone') && !rd.includes('setDone(true); };') && rd.includes('Keep going —') && rd.includes('pct >= 0.8'));
 check('drill voz natural (pontua vozes, evita robotica, pre-carrega, prosodia)', rd.includes('pickNaturalVoice') && rd.includes('google us english') && rd.includes('microsoft aria') && rd.includes('espeak') && rd.includes('voiceschanged') && !rd.includes("getVoices().find((x) => x.lang.startsWith('en'))"));
+check('drill replay no feedback (ouvir outra vez antes de regravar)', rd.includes('Ouça outra vez para ajustar a fala') && rd.includes('aria-label="Replay the sentence"') && (rd.match(/>Replay<\/button>/g)||[]).length>=2 && (rd.match(/>Slow<\/button>/g)||[]).length>=2 && rd.indexOf('Ouça outra vez') < rd.indexOf('Next sentence'));
 
 process.exit(failures?1:0);

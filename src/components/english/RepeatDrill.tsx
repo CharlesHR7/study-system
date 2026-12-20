@@ -322,6 +322,22 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
             </div>
           )}
           {savedChunks !== null && <p className="mt-3 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">✓ Progresso guardado — lição {lesson > 100 ? `entrevista ${lesson - 100}` : lesson}: {savedChunks}/{chunks.length} chunks feitos. Vê o total em “Meu progresso”, na página do curso.</p>}
+          {/* Replay no feedback (Charles, 19/dez/2026: "não consigo
+              voltar para escutar o áudio outra vez para ajustar minha
+              fala") — ouvir a frase outra vez, normal ou devagar,
+              ANTES de gravar de novo. Sem isto o aluno tinha de
+              avançar ou gravar às cegas. */}
+          <div className="mt-4 rounded-[2rem] bg-white px-4 py-5 text-center shadow-sm">
+            <p className="font-semibold text-slate-700">Ouça outra vez para ajustar a fala:</p>
+            <button onClick={() => speak(target)} aria-label="Replay the sentence" className="mx-auto mt-3 flex h-20 w-20 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+              <SpeakerIcon />
+            </button>
+            <div className="mt-3 flex justify-center gap-2">
+              <button onClick={() => speak(target)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Replay</button>
+              <button onClick={() => speak(target, 0.72)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Slow</button>
+            </div>
+            <p className="mt-2 text-sm text-slate-500">{playing ? 'Playing…' : `Played ${played} time${played === 1 ? '' : 's'}.`}</p>
+          </div>
           <p className="mt-4 text-sm text-slate-600">Tap the microphone to try again.</p>
           <div className="mt-2 flex items-center gap-3">
             <button onClick={record} aria-label="Start recording" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
