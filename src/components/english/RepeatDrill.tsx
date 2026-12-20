@@ -152,10 +152,13 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     // Paciencia com quem fala calmamente (Charles, 19/dez/2026 22:42):
     // continuous + reinicio automatico se o navegador encerrar sozinho
     // numa pausa, juntando o que ja foi transcrito. A sessao termina
-    // quando ele toca para parar, apos 8s de silencio depois da fala
-    // (15s para comecar), ou no teto de 60s.
-    const SILENCE_AFTER_SPEECH_MS = 8000;
-    const SILENCE_BEFORE_SPEECH_MS = 15000;
+    // quando ele toca para parar, apos 3,5s de silencio depois da fala
+    // (8s para comecar), ou no teto de 60s. Ajuste 19/dez/2026 22:48
+    // (Charles: "agora ta paciente demais"): 8s/15s fazia esperar demais
+    // pelo feedback; 3,5s ainda tolera pausa calma entre chunks, porque
+    // cada palavra nova reinicia o relogio do silencio.
+    const SILENCE_AFTER_SPEECH_MS = 3500;
+    const SILENCE_BEFORE_SPEECH_MS = 8000;
     const MAX_RECORD_MS = 60000;
     wantStopRef.current = false;
     let base = ''; // transcricao consolidada das instancias anteriores
@@ -178,7 +181,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
       clearTimers();
       setRec(false);
       // Fluencia mede a janela de fala, nao a espera: quem fala
-      // calmamente nao pode ser punido pelos 8s de silencio final.
+      // calmamente nao pode ser punido pelo silencio final.
       setDur(firstSpeechAt ? Math.max(0.8, (lastSpeechAt - firstSpeechAt) / 1000 + 1) : 0);
       // Correção 19/dez/2026 (Charles: "aperto no botão verde e já dá
       // sucesso antes de eu gravar"): feedback/sucesso SO depois de
