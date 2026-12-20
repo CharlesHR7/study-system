@@ -181,16 +181,15 @@ function gen49(r, i) {
   const V = pick(r, [12, 24, 28, 48, 60, 120]);
   const I = V / Rt, kind = i % 4;
   const lista = rs.map((v, k) => `R${k + 1} = ${v} Ω`).join(', ');
-  const desenho = `(Desenho: fonte de ${V} V à esquerda; ${lista}, todos em série no mesmo caminho.)`;
   const svg = seriesSvg(rs, `${V} V`);
-  if (kind === 0) return EX({ prompt: `Resistores em série: ${lista}. Qual é a resistência total do caminho? ${desenho}`,
+  if (kind === 0) return EX({ prompt: `Resistores em série: ${lista}. Qual é a resistência total do caminho?`,
     answer: Rt, unit: 'Ω', altUnits: OHM, svg,
     steps: [idea, `Olhe o desenho: um caminho só, sem bifurcação. Cada resistor é um aperto a mais na mesma mangueira.`,
       `Some todos: Rt = ${rs.join(' + ')} = ${Rt} Ω.`,
       `Em série a total é sempre maior que qualquer resistor sozinho — apertos somam.`],
     hint: 'Em série, some todas as resistências.',
     traps: [{ value: rs.reduce((a, b) => a * b, 1) / Rt, msg: 'Isso seria a conta de paralelo. Em série, no mesmo caminho, é só somar.' }] });
-  if (kind === 1) return EX({ prompt: `O circuito em série do desenho (${lista}) está ligado a ${V} V. Que corrente passa pelo caminho? ${desenho}`,
+  if (kind === 1) return EX({ prompt: `O circuito em série do desenho (${lista}) está ligado a ${V} V. Que corrente passa pelo caminho?`,
     answer: I, unit: 'A', altUnits: MA, svg,
     steps: [idea, `Primeiro junte os apertos num só: Rt = ${rs.join(' + ')} = ${Rt} Ω.`,
       `Agora é um resistor só de ${Rt} Ω com ${V} V de empurrão. Lei de Ohm: I = V ÷ Rt = ${V} ÷ ${Rt} = ${fmt(I, 3)} A.`,
@@ -198,7 +197,7 @@ function gen49(r, i) {
     hint: 'Some as resistências e divida a tensão pela total.',
     traps: [{ value: V / rs[0], msg: 'Você usou só o R1. A corrente atravessa todos os resistores: some-os primeiro.' }] });
   if (kind === 2) { const k = ri(r, 0, n - 1); const Vk = I * rs[k];
-    return EX({ prompt: `No circuito em série do desenho (${lista}), ligado a ${V} V, quanta tensão cai só no R${k + 1} (${rs[k]} Ω)? ${desenho}`,
+    return EX({ prompt: `No circuito em série do desenho (${lista}), ligado a ${V} V, quanta tensão cai só no R${k + 1} (${rs[k]} Ω)?`,
       answer: Vk, unit: 'V', svg,
       steps: [idea, `A tensão se reparte entre os resistores, na proporção do tamanho de cada um.`,
         `Corrente do caminho: Rt = ${Rt} Ω, I = ${V} ÷ ${Rt} = ${fmt(I, 3)} A (a mesma em todos).`,
@@ -206,7 +205,7 @@ function gen49(r, i) {
       hint: 'Ache a corrente do caminho e multiplique pelo resistor pedido.',
       traps: [{ value: V / n, msg: 'Você repartiu a tensão em partes iguais. Só seria igual se os resistores fossem iguais — o maior fica com a maior parte.' }] }); }
   const I2 = pick(r, [0.5, 1, 2, 2.5, 4, 5]);
-  return EX({ prompt: `Passam ${fmt(I2, 1)} A pelo circuito em série do desenho (${lista}). Que tensão a fonte precisa fornecer? (Desenho: fonte à esquerda; ${lista}, todos em série no mesmo caminho.)`,
+  return EX({ prompt: `Passam ${fmt(I2, 1)} A pelo circuito em série do desenho (${lista}). Que tensão a fonte precisa fornecer?`,
     answer: I2 * Rt, unit: 'V', svg: seriesSvg(rs, 'fonte ?'),
     steps: [idea, `Some os apertos: Rt = ${rs.join(' + ')} = ${Rt} Ω.`,
       `Para empurrar ${fmt(I2, 1)} A por ${Rt} Ω: V = I × Rt = ${fmt(I2, 1)} × ${Rt} = ${fmt(I2 * Rt)} V.`,
@@ -221,16 +220,15 @@ function gen50A(r, i) {
   const idea = `Em paralelo a mangueira se divide em dois caminhos lado a lado, entre os mesmos dois pontos. Abrir um segundo caminho só pode facilitar a passagem da água — por isso a resistência total fica MENOR que o menor dos dois resistores. A conta é "produto sobre soma": Rt = (R1 × R2) ÷ (R1 + R2). A tensão é a mesma nos dois ramais; a corrente é que se divide, mais pelo caminho mais fácil.`;
   const [r1, r2] = pick(r, PAIRS); const Rt = r1 * r2 / (r1 + r2);
   const V = pick(r, [12, 24, 28, 48]); const kind = i % 4;
-  const desenho = `(Desenho: fonte de ${V} V; R1 = ${r1} Ω e R2 = ${r2} Ω em paralelo, cada um no seu ramal entre os mesmos dois nós.)`;
   const svg = parallelSvg([r1, r2], `${V} V`);
-  if (kind === 0) return EX({ prompt: `Dois resistores em paralelo: R1 = ${r1} Ω e R2 = ${r2} Ω. Qual é a resistência total? ${desenho}`,
+  if (kind === 0) return EX({ prompt: `Dois resistores em paralelo: R1 = ${r1} Ω e R2 = ${r2} Ω. Qual é a resistência total?`,
     answer: Rt, unit: 'Ω', altUnits: OHM, svg,
     steps: [idea, `Produto dos dois: ${r1} × ${r2} = ${r1 * r2}. Soma dos dois: ${r1} + ${r2} = ${r1 + r2}.`,
       `Produto sobre soma: Rt = ${r1 * r2} ÷ ${r1 + r2} = ${fmt(Rt, 2)} Ω.`,
       `Teste de sanidade: ${fmt(Rt, 2)} Ω é menor que ${Math.min(r1, r2)} Ω, o menor deles. Em paralelo tem que ser assim — se der maior, a conta está errada.`],
     hint: 'Produto sobre soma: (R1 × R2) ÷ (R1 + R2).',
     traps: [{ value: r1 + r2, msg: 'Você somou direto, como em série. Em paralelo abrir caminho facilita: a total é menor que o menor resistor. Use produto sobre soma.' }] });
-  if (kind === 1) return EX({ prompt: `R1 = ${r1} Ω e R2 = ${r2} Ω em paralelo, ligados a ${V} V (desenho). Que corrente total sai da fonte? ${desenho}`,
+  if (kind === 1) return EX({ prompt: `R1 = ${r1} Ω e R2 = ${r2} Ω em paralelo, ligados a ${V} V (desenho). Que corrente total sai da fonte?`,
     answer: V / Rt, unit: 'A', altUnits: MA, svg,
     steps: [idea, `Primeiro a resistência total do bloco: Rt = (${r1} × ${r2}) ÷ (${r1} + ${r2}) = ${fmt(Rt, 2)} Ω.`,
       `Corrente total: I = V ÷ Rt = ${V} ÷ ${fmt(Rt, 2)} = ${fmt(V / Rt, 2)} A.`,
@@ -238,7 +236,7 @@ function gen50A(r, i) {
     hint: 'Ache Rt (produto sobre soma) e divida a tensão por ela.',
     traps: [{ value: V / (r1 + r2), msg: 'Você somou os resistores como série. Em paralelo a total é produto sobre soma — e a corrente sai maior.' }] });
   if (kind === 2) { const k = ri(r, 0, 1); const rk = [r1, r2][k];
-    return EX({ prompt: `No desenho, R1 = ${r1} Ω e R2 = ${r2} Ω em paralelo em ${V} V. Que corrente passa só pelo R${k + 1} (${rk} Ω)? ${desenho}`,
+    return EX({ prompt: `No desenho, R1 = ${r1} Ω e R2 = ${r2} Ω em paralelo em ${V} V. Que corrente passa só pelo R${k + 1} (${rk} Ω)?`,
       answer: V / rk, unit: 'A', altUnits: MA, svg,
       steps: [idea, `Em paralelo, cada ramal recebe a tensão inteira da fonte: ${V} V no R${k + 1} também.`,
         `Corrente do ramal: I = V ÷ R${k + 1} = ${V} ÷ ${rk} = ${fmt(V / rk, 2)} A.`,
@@ -246,7 +244,7 @@ function gen50A(r, i) {
       hint: 'Cada ramal recebe a tensão toda. Divida V pelo resistor do ramal.',
       traps: [{ value: V / Rt, msg: 'Isso é a corrente total da fonte. A do ramal é só V dividido pelo resistor dele.' }] }); }
   const req = pick(r, [2, 3, 4, 5, 6, 8, 10, 12, 15, 20]);
-  return EX({ prompt: `Dois resistores iguais em paralelo dão resistência total de ${req} Ω. Quanto vale cada resistor? (Desenho: dois ramais iguais entre os mesmos dois nós.)`,
+  return EX({ prompt: `Dois resistores iguais em paralelo dão resistência total de ${req} Ω. Quanto vale cada resistor?`,
     answer: 2 * req, unit: 'Ω', altUnits: OHM, svg: parallelSvg([2 * req, 2 * req], 'fonte'),
     steps: [idea, `Dois caminhos iguais lado a lado: a água tem o dobro de passagem, então o aperto cai pela metade.`,
       `Se a total é ${req} Ω e ela é metade de cada resistor, cada um vale 2 × ${req} = ${2 * req} Ω.`,
@@ -262,10 +260,9 @@ function gen50B(r, i) {
   const rs = pick(r, SETS); const inv = rs.reduce((a, v) => a + 1 / v, 0); const Rt = 1 / inv;
   const V = pick(r, [12, 24, 28, 60]); const kind = i % 3;
   const lista = rs.map((v, k) => `R${k + 1} = ${v} Ω`).join(', ');
-  const desenho = `(Desenho: fonte de ${V} V; ${lista}, cada um no seu ramal entre os mesmos dois nós.)`;
   const svg = parallelSvg(rs, `${V} V`);
   const invTxt = rs.map(v => `1/${v}`).join(' + ');
-  if (kind === 0) return EX({ prompt: `Resistores em paralelo: ${lista}. Qual é a resistência total? ${desenho}`,
+  if (kind === 0) return EX({ prompt: `Resistores em paralelo: ${lista}. Qual é a resistência total?`,
     answer: Rt, unit: 'Ω', altUnits: OHM, svg,
     steps: [idea, `Some as facilidades (os inversos): 1/Rt = ${invTxt} = ${fmt(inv, 4)}.`,
       `Agora inverta para voltar a ohms: Rt = 1 ÷ ${fmt(inv, 4)} = ${fmt(Rt, 2)} Ω.`,
@@ -273,7 +270,7 @@ function gen50B(r, i) {
     hint: 'Some 1/R de cada ramal e inverta o resultado no fim.',
     traps: [{ value: inv, msg: 'Isso é 1/Rt, a soma das facilidades. Falta inverter no fim para voltar a ohms.' },
             { value: rs.reduce((a, b) => a + b, 0), msg: 'Você somou direto, como série. Em paralelo a total é menor que o menor resistor.' }] });
-  if (kind === 1) return EX({ prompt: `O bloco em paralelo do desenho (${lista}) está em ${V} V. Que corrente total sai da fonte? ${desenho}`,
+  if (kind === 1) return EX({ prompt: `O bloco em paralelo do desenho (${lista}) está em ${V} V. Que corrente total sai da fonte?`,
     answer: V / Rt, unit: 'A', altUnits: MA, svg,
     steps: [idea, `Facilidade total: 1/Rt = ${invTxt} = ${fmt(inv, 4)}, logo Rt = ${fmt(Rt, 2)} Ω.`,
       `Corrente total: I = ${V} ÷ ${fmt(Rt, 2)} = ${fmt(V / Rt, 2)} A.`,
@@ -281,7 +278,7 @@ function gen50B(r, i) {
     hint: 'Ache Rt pelos inversos e divida a tensão por ela.',
     traps: [{ value: V / rs.reduce((a, b) => a + b, 0), msg: 'Você somou os resistores como série. Em paralelo, some os inversos.' }] });
   const k = ri(r, 0, rs.length - 1);
-  return EX({ prompt: `No desenho (${lista} em paralelo, ${V} V), que corrente passa pelo ramal do R${k + 1} (${rs[k]} Ω)? ${desenho}`,
+  return EX({ prompt: `No desenho (${lista} em paralelo, ${V} V), que corrente passa pelo ramal do R${k + 1} (${rs[k]} Ω)?`,
     answer: V / rs[k], unit: 'A', altUnits: MA, svg,
     steps: [idea, `Cada ramal está ligado direto entre os dois nós: recebe os ${V} V inteiros, não uma parte.`,
       `Corrente do ramal: I = ${V} ÷ ${rs[k]} = ${fmt(V / rs[k], 2)} A.`,
@@ -299,24 +296,23 @@ function gen51(r, i) {
     const [r2, r3] = pick(r, PAIRS); const req = r2 * r3 / (r2 + r3);
     const r1 = pick(r, [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20]); const Rt = r1 + req; const I = V / Rt;
     const svg = mixedSvgA(r1, r2, r3, `${V} V`);
-    const desenho = `(Desenho: R1 = ${r1} Ω em série com o bloco de R2 = ${r2} Ω em paralelo com R3 = ${r3} Ω; fonte de ${V} V.)`;
     const redesenho = `Redesenho 1: o bloco R2//R3 vira um resistor só, Req = (${r2} × ${r3}) ÷ (${r2} + ${r3}) = ${fmt(req, 2)} Ω. O circuito novo é R1 = ${r1} Ω em série com Req = ${fmt(req, 2)} Ω — dois resistores num caminho só.`;
     const kind = Math.floor(i / 2) % 3;
-    if (kind === 0) return EX({ prompt: `Circuito misto do desenho: qual é a resistência total vista pela fonte? ${desenho}`,
+    if (kind === 0) return EX({ prompt: `Circuito misto: R1 = ${r1} Ω em série com o bloco R2 = ${r2} Ω // R3 = ${r3} Ω, fonte de ${V} V. Qual é a resistência total vista pela fonte?`,
       answer: Rt, unit: 'Ω', altUnits: OHM, svg,
       steps: [idea, redesenho,
         `Redesenho 2 (final): em série, some: Rt = ${r1} + ${fmt(req, 2)} = ${fmt(Rt, 2)} Ω.`,
         `Sanidade: Rt é maior que R1 sozinho (série soma) e o bloco paralelo vale menos que ${Math.min(r2, r3)} Ω. Tudo coerente.`],
       hint: 'Reduza o bloco paralelo primeiro, redesenhe, depois some com o resistor em série.',
       traps: [{ value: r1 + r2 + r3, msg: 'Você somou tudo como série. R2 e R3 estão em paralelo: reduza esse bloco antes (produto sobre soma).' }] });
-    if (kind === 1) return EX({ prompt: `No circuito misto do desenho, ligado a ${V} V, que corrente sai da fonte (a que passa pelo R1)? ${desenho}`,
+    if (kind === 1) return EX({ prompt: `Circuito misto (R1 = ${r1} Ω em série com R2 = ${r2} Ω // R3 = ${r3} Ω), ligado a ${V} V: que corrente sai da fonte (a que passa pelo R1)?`,
       answer: I, unit: 'A', altUnits: MA, svg,
       steps: [idea, redesenho,
         `Resistência total: Rt = ${r1} + ${fmt(req, 2)} = ${fmt(Rt, 2)} Ω. Corrente da fonte: I = ${V} ÷ ${fmt(Rt, 2)} = ${fmt(I, 3)} A.`,
         `Essa corrente passa inteira pelo R1 e só depois se divide entre R2 e R3.`],
       hint: 'Reduza o bloco, some com R1 e divida a tensão pela total.',
       traps: [{ value: V / (r1 + r2 + r3), msg: 'Você tratou tudo como série. R2//R3 reduz antes de somar com R1.' }] });
-    return EX({ prompt: `No circuito misto do desenho, ligado a ${V} V, quanta tensão cai no bloco paralelo (R2//R3)? ${desenho}`,
+    return EX({ prompt: `Circuito misto (R1 = ${r1} Ω em série com R2 = ${r2} Ω // R3 = ${r3} Ω), ligado a ${V} V: quanta tensão cai no bloco paralelo (R2//R3)?`,
       answer: I * req, unit: 'V', svg,
       steps: [idea, redesenho,
         `Corrente total: Rt = ${fmt(Rt, 2)} Ω, I = ${V} ÷ ${fmt(Rt, 2)} = ${fmt(I, 3)} A.`,
@@ -331,24 +327,23 @@ function gen51(r, i) {
   const Rt = ramoA * ramoB / (ramoA + ramoB); const I = V / Rt;
   const svg = mixedSvgB(a, b, c, d, `${V} V`);
   const descB = d != null ? `R3 = ${c} Ω em série com R4 = ${d} Ω` : `R3 = ${c} Ω sozinho`;
-  const desenho = `(Desenho: um ramo com R1 = ${a} Ω em série com R2 = ${b} Ω, em paralelo com outro ramo: ${descB}; fonte de ${V} V.)`;
   const redesenho = `Redesenho 1: cada ramo vira um resistor só. Ramo de cima: ${a} + ${b} = ${ramoA} Ω. Outro ramo: ${d != null ? `${c} + ${d} = ${ramoB}` : ramoB} Ω. O circuito novo é ${ramoA} Ω em paralelo com ${ramoB} Ω.`;
   const kind = Math.floor(i / 2) % 3;
-  if (kind === 0) return EX({ prompt: `Circuito misto do desenho: qual é a resistência total vista pela fonte? ${desenho}`,
+  if (kind === 0) return EX({ prompt: `Circuito misto: um ramo R1 = ${a} Ω + R2 = ${b} Ω em paralelo com outro ramo (${descB}), fonte de ${V} V. Qual é a resistência total vista pela fonte?`,
     answer: Rt, unit: 'Ω', altUnits: OHM, svg,
     steps: [idea, redesenho,
       `Redesenho 2 (final): paralelo de dois, produto sobre soma: Rt = (${ramoA} × ${ramoB}) ÷ (${ramoA} + ${ramoB}) = ${fmt(Rt, 2)} Ω.`,
       `Sanidade: Rt é menor que ${Math.min(ramoA, ramoB)} Ω, o ramo mais fácil. Em paralelo, sempre.`],
     hint: 'Some cada ramo (série), redesenhe, e feche com produto sobre soma.',
     traps: [{ value: ramoA + ramoB, msg: 'Você somou os ramos como série. Os ramos estão em paralelo: produto sobre soma.' }] });
-  if (kind === 1) return EX({ prompt: `No circuito misto do desenho, ligado a ${V} V, que corrente total sai da fonte? ${desenho}`,
+  if (kind === 1) return EX({ prompt: `Circuito misto (ramo R1 = ${a} Ω + R2 = ${b} Ω em paralelo com ${descB}), ligado a ${V} V: que corrente total sai da fonte?`,
     answer: I, unit: 'A', altUnits: MA, svg,
     steps: [idea, redesenho,
       `Rt = (${ramoA} × ${ramoB}) ÷ (${ramoA} + ${ramoB}) = ${fmt(Rt, 2)} Ω. Corrente total: I = ${V} ÷ ${fmt(Rt, 2)} = ${fmt(I, 3)} A.`,
       `Conferência (Kirchhoff): ramo de cima ${V} ÷ ${ramoA} = ${fmt(V / ramoA, 2)} A, outro ramo ${V} ÷ ${ramoB} = ${fmt(V / ramoB, 2)} A; somando, ${fmt(I, 2)} A.`],
     hint: 'Reduza os ramos, feche o paralelo e divida a tensão pela total.',
     traps: [{ value: V / (ramoA + ramoB), msg: 'Ramos em paralelo não se somam direto: produto sobre soma.' }] });
-  return EX({ prompt: `No circuito misto do desenho, ligado a ${V} V, que corrente passa pelo ramo de R1 + R2? ${desenho}`,
+  return EX({ prompt: `Circuito misto (ramo R1 = ${a} Ω + R2 = ${b} Ω em paralelo com ${descB}), ligado a ${V} V: que corrente passa pelo ramo de R1 + R2?`,
     answer: V / ramoA, unit: 'A', altUnits: MA, svg,
     steps: [idea, redesenho,
       `O ramo R1+R2 está ligado direto na fonte: recebe os ${V} V inteiros sobre ${ramoA} Ω.`,
@@ -365,22 +360,21 @@ function genE1(r, i) {
   while (I * Rf > Vs * 0.25) Rf = pick(r, [0.02, 0.05, 0.08, 0.1]); // queda realista: 1–25% da fonte
   const drop = I * Rf, kind = i % 4;
   const svg = seriesSvg([Rf], `${Vs} V`);
-  const desenho = `(Desenho: fonte de ${Vs} V, o fio como um resistor pequeno de ${fmt(Rf, 2)} Ω em série, e a carga no fim do caminho.)`;
-  if (kind === 0) return EX({ prompt: `Um cabo com resistência total de ${fmt(Rf, 2)} Ω alimenta uma carga que puxa ${I} A, numa fonte de ${Vs} V. Quanta tensão se perde no fio (a queda)? ${desenho}`,
+  if (kind === 0) return EX({ prompt: `Um cabo com resistência total de ${fmt(Rf, 2)} Ω alimenta uma carga que puxa ${I} A, numa fonte de ${Vs} V. Quanta tensão se perde no fio (a queda)?`,
     answer: drop, unit: 'V', svg,
     steps: [idea, `O fio é um resistor de ${fmt(Rf, 2)} Ω com ${I} A passando. Lei de Ohm nele:`,
       `Vqueda = I × Rfio = ${I} × ${fmt(Rf, 2)} = ${fmt(drop, 2)} V perdidos no caminho.`,
       `Esses ${fmt(drop, 2)} V viram calor no fio, não trabalho na carga.`],
     hint: 'Queda = corrente × resistência do fio.',
     traps: [{ value: I / Rf, msg: 'Você dividiu. A queda é I vezes R do fio — multiplique.' }] });
-  if (kind === 1) return EX({ prompt: `Fonte de ${Vs} V, fio de ${fmt(Rf, 2)} Ω, carga puxando ${I} A. Quanta tensão chega de verdade à carga? ${desenho}`,
+  if (kind === 1) return EX({ prompt: `Fonte de ${Vs} V, fio de ${fmt(Rf, 2)} Ω, carga puxando ${I} A. Quanta tensão chega de verdade à carga?`,
     answer: Vs - drop, unit: 'V', svg,
     steps: [idea, `Primeiro a perda no caminho: Vqueda = ${I} × ${fmt(Rf, 2)} = ${fmt(drop, 2)} V.`,
       `O que sobra: Vcarga = ${Vs} − ${fmt(drop, 2)} = ${fmt(Vs - drop, 2)} V.`,
       `É por isso que carga longe da bateria pede fio mais grosso: menos aperto, menos perda.`],
     hint: 'Ache a queda no fio e subtraia da tensão da fonte.',
     traps: [{ value: drop, msg: 'Isso é só a queda no fio. A carga recebe a fonte menos a queda.' }] });
-  if (kind === 2) return EX({ prompt: `Fonte de ${Vs} V, fio de ${fmt(Rf, 2)} Ω, carga puxando ${I} A. A queda no fio é quantos por cento da tensão da fonte? ${desenho}`,
+  if (kind === 2) return EX({ prompt: `Fonte de ${Vs} V, fio de ${fmt(Rf, 2)} Ω, carga puxando ${I} A. A queda no fio é quantos por cento da tensão da fonte?`,
     answer: drop / Vs * 100, unit: '%', svg,
     steps: [idea, `Queda no fio: ${I} × ${fmt(Rf, 2)} = ${fmt(drop, 2)} V.`,
       `Em por cento da fonte: ${fmt(drop, 2)} ÷ ${Vs} × 100 = ${fmt(drop / Vs * 100, 1)}%.`,
@@ -388,7 +382,7 @@ function genE1(r, i) {
     hint: 'Ache a queda em volts e divida pela tensão da fonte, vezes 100.',
     traps: [{ value: drop, msg: 'Isso é a queda em volts. Para por cento, divida pela tensão da fonte e multiplique por 100.' }] });
   const maxDrop = pick(r, [0.5, 1, 1.4, 2, 2.8]);
-  return EX({ prompt: `Você aceita perder no máximo ${fmt(maxDrop, 1)} V no fio de uma carga que puxa ${I} A (fonte de ${Vs} V). Qual é a maior resistência de fio permitida? ${desenho}`,
+  return EX({ prompt: `Você aceita perder no máximo ${fmt(maxDrop, 1)} V no fio de uma carga que puxa ${I} A (fonte de ${Vs} V). Qual é a maior resistência de fio permitida?`,
     answer: maxDrop / I, unit: 'Ω', altUnits: OHM, svg,
     steps: [idea, `A queda é Vqueda = I × Rfio. Você já sabe a queda máxima (${fmt(maxDrop, 1)} V) e a corrente (${I} A); falta o aperto máximo do fio.`,
       `Isole o Rfio: Rfio = Vqueda ÷ I = ${fmt(maxDrop, 1)} ÷ ${I} = ${fmt(maxDrop / I, 3)} Ω.`,

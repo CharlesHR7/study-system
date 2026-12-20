@@ -19,7 +19,7 @@ export default async function MathCoursePage() {
         <p className="mt-3 max-w-2xl text-slate-200">
           84 folhas em 6 níveis, no método Kumon: <b>3 exercícios guiados com a mãozinha a sumir,
           7 sozinho</b>, números novos a cada tentativa. Faça no seu rascunho e digite só a
-          solução. Domínio: <b>9/10</b> — e a folha volta na revisão espaçada. Só a matemática da
+          solução. Domínio: <b>6 dos 7 sozinho</b> (os guiados não mascaram) — e a folha volta na revisão espaçada. Só a matemática da
           prova e do hangar: frações de calço, torque, lei de Ohm, peso e balanceamento.
         </p>
         <p className="mt-2 text-sm text-slate-200">

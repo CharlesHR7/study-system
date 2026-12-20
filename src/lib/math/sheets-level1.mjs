@@ -907,7 +907,7 @@ function g22(r, i) {
   const altM = { cm: 0.01 };
   switch (i) {
     case 0: { const F = ri(r, 20, 200, 10), d = pick(r, [0.2, 0.25, 0.4, 0.5]); const T = F * d;
-      return E(`Torque: T = F × d. O aperto pede T = ${f(T)} N·m com uma chave de d = ${f(d)} m. Que força F, em newtons, a mão tem de fazer?`, F, 'N',
+      return E(`Torque: T = F × d. O aperto pede T = ${f(T)} N·m com uma chave de d = ${f(d)} m. Que força F perpendicular ao cabo, em newtons, a mão tem de fazer?`, F, 'N',
         ['A fórmula é uma gangorra de três lugares: T de um lado, F e d do outro. Queremos a letra F sozinha, para depois pôr os números.',
          'Como F está multiplicado por d, desfazemos dividindo os dois lados por d: F = T ÷ d. A letra ficou sozinha — isto é isolar a variável.',
          `Agora os números: F = ${f(T)} ÷ ${f(d)} = ${f(F)} N.`,
@@ -916,7 +916,7 @@ function g22(r, i) {
         [[T * d, 'Multiplicou T por d. Para isolar o F, divide-se: F = T ÷ d. Chave mais comprida pede menos força, não mais.']],
         0.01, 0.5); }
     case 1: { const d = pick(r, [0.15, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6]), F = ri(r, 20, 150, 10); const T = F * d;
-      return E(`Torque: T = F × d. Com força de F = ${F} N, que comprimento de chave d, em metros, dá T = ${f(T)} N·m?`, d, 'm',
+      return E(`Torque: T = F × d. Com força perpendicular de F = ${F} N, que comprimento de chave d, em metros, dá T = ${f(T)} N·m?`, d, 'm',
         ['Mesma gangorra, outra letra para isolar: agora é o d que fica sozinho.',
          'd está multiplicado por F, então dividimos os dois lados por F: d = T ÷ F.',
          `Números: d = ${f(T)} ÷ ${F} = ${f(d)} m (ou seja, ${f(d * 100)} cm).`,

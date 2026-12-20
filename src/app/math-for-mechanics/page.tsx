@@ -44,8 +44,8 @@ export default function MathForMechanicsPage() {
           <p className="mt-3 max-w-3xl text-slate-700">
             É o método Kumon aplicado à matemática do mecânico: nada de aula longa de teoria.
             Primeiro a ideia, explicada como quem ensina uma criança — depois a conta, devagar.
-            Você domina um padrão de cada vez, com números novos a cada tentativa, até fazer 9/10
-            sem ajuda. A folha dominada volta na revisão espaçada (1→3→7→14→30 dias), para não
+            Você domina um padrão de cada vez, com números novos a cada tentativa, até fazer 6 dos 7 sozinho,
+            sem ajuda (os guiados não mascaram). A folha dominada volta na revisão espaçada (1→3→7→14→30 dias), para não
             esquecer. Imprima a folha, faça no papel, confira aqui.
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2">

@@ -33,7 +33,7 @@ export interface MathSheet {
 }
 export interface MathCheckResult {
   ok: boolean;
-  kind: 'ok' | 'blank' | 'unit' | 'trap' | 'wrong';
+  kind: 'ok' | 'blank' | 'unit' | 'sign' | 'conversion' | 'operation' | 'trap' | 'wrong';
   msg: string;
 }
 export const SHEETS: MathSheet[];
@@ -43,4 +43,6 @@ export function generateSheet(sheet: MathSheet, seed: string): MathExercise[];
 export function generateReview(sheet: MathSheet, seed: string): MathExercise;
 export function parseAnswer(raw: unknown): { value: number; unit: string } | null;
 export function checkAnswer(ex: MathExercise, raw: unknown): MathCheckResult;
+export const SOLO_PASS: number;
+export function sheetScore(results: MathCheckResult[]): { guided: number; solo: number; total: number; mastered: boolean };
 export function fmt(n: number, d?: number): string;

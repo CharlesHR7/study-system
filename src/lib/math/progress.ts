@@ -1,5 +1,5 @@
 // Progresso local do Math for Mechanics (localStorage), porte fiel do
-// app vanilla: domínio 9/10 com semente nova, revisão espaçada
+// app vanilla: domínio 6/7 sozinho com semente nova, revisão espaçada
 // 1→3→7→14→30 dias, dias seguidos (streak). Mesma chave do piloto
 // revisável para não perder progresso de quem já testou.
 export const MATH_STORE_KEY = 'math-for-mechanics-completo-v1';
@@ -9,6 +9,8 @@ export const MATH_SAMPLE_IDS = ['3', '11A', '37'];
 export interface MathSheetState {
   attempts: number;
   best: number;
+  bestSolo?: number;
+  lastSolo?: number;
   mastered: boolean;
   interval: number;
   due: string | null;

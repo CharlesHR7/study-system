@@ -45,6 +45,19 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
     return !s.locked && x?.mastered && x.due && x.due <= mathToday();
   }).length;
   const next = sheets.find((s) => !s.locked && !st(s.id)?.mastered);
+  // Dificuldades: tentadas, ainda não dominadas, mais tentativas primeiro.
+  const struggling = sheets
+    .filter((s) => !s.locked && st(s.id)?.attempts && !st(s.id)?.mastered)
+    .sort((a, b) => (st(b.id)?.attempts ?? 0) - (st(a.id)?.attempts ?? 0))
+    .slice(0, 3);
+  const nextStep =
+    due > 0
+      ? `Primeiro a revisão de hoje (${due} folha${due > 1 ? 's' : ''} devida${due > 1 ? 's' : ''}) — é ela que faz o padrão ficar. Depois, a próxima folha nova.`
+      : mastered === 0
+        ? 'Comece pela Folha 1. Cada folha dominada (6 dos 7 sozinho) aproxima você da matemática aplicada à manutenção.'
+        : next
+          ? `Próximo passo: Folha ${next.id} · ${next.title}. Um padrão de cada vez, um pouco todo dia.`
+          : 'Todas as folhas ao seu alcance estão dominadas. Mantenha com as revisões.';
 
   return (
     <div className="space-y-6">
@@ -71,6 +84,27 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
             style={{ width: `${(mastered / sheets.length) * 100}%` }}
           />
         </div>
+        <p className="mt-4 rounded-2xl bg-sky-50 px-4 py-3 font-semibold text-[#0c1f3f]">
+          {nextStep}
+        </p>
+        {struggling.length ? (
+          <div className="mt-3">
+            <p className="text-sm font-extrabold uppercase tracking-wide text-orange-700">
+              Para reforçar
+            </p>
+            <div className="mt-1.5 flex flex-wrap gap-2">
+              {struggling.map((s) => (
+                <Link
+                  key={s.id}
+                  href={`/app/math/${s.id}`}
+                  className="rounded-full border-2 border-amber-300 bg-amber-50 px-4 py-1.5 text-sm font-bold text-[#0c1f3f]"
+                >
+                  Folha {s.id} · {s.title} — melhor sozinho {st(s.id)?.bestSolo ?? '—'}/7
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : null}
         <div className="mt-4 flex flex-wrap gap-2.5">
           {next ? (
             <Link
@@ -88,11 +122,16 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
         </div>
       </section>
 
-      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
-        <h2 className="text-xl font-extrabold text-[#0c1f3f]">Como funciona</h2>
+      <details
+        open={mastered === 0 && !sheets.some((s) => st(s.id)?.attempts)}
+        className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8"
+      >
+        <summary className="cursor-pointer text-xl font-extrabold text-[#0c1f3f]">
+          Como funciona <small className="text-sm font-semibold text-slate-500">How it works</small>
+        </summary>
         <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-slate-700">
           <li>
-            <b>Ex. 1</b> resolvido passo a passo, como quem ensina uma criança — leia o porquê de
+            <b>Ex. 1</b> resolvido passo a passo, sem pressa e sem jargão — leia o porquê de
             cada passo.
           </li>
           <li>
@@ -103,15 +142,15 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
             vale).
           </li>
           <li>
-            <b>9/10</b> com números novos = folha dominada, e ela volta na revisão espaçada
-            (1→3→7→14→30 dias).
+            <b>Domínio = 6 dos 7 sozinho</b> com números novos — os guiados são aprendizagem e
+            não mascaram. A folha dominada volta na revisão espaçada (1→3→7→14→30 dias).
           </li>
           <li>
             Cada tentativa tem <b>semente</b> (ex. F37-8K2Q): mesma semente = mesmos exercícios,
             para conferir a folha impressa.
           </li>
         </ol>
-      </section>
+      </details>
 
       {levels.map((lv) => {
         const inLevel = sheets.filter((s) => s.level === lv);
@@ -148,7 +187,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                       </b>
                       <small className="text-slate-500">
                         {sh.level} · {sh.en}
-                        {s?.attempts ? ` · melhor ${s.best}/10` : ''}
+                        {s?.attempts ? ` · melhor sozinho ${s.bestSolo ?? '—'}/7` : ''}
                         {s?.due && s.mastered
                           ? ` · revisão ${s.due <= mathToday() ? 'hoje' : s.due}`
                           : ''}

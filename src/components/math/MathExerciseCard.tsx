@@ -25,12 +25,12 @@ export default function MathExerciseCard({
     mode === 'review'
       ? 'Revisão'
       : i === 0
-        ? 'Guiado · passo a passo'
+        ? 'Guiado · passo a passo — Guided'
         : i === 1
-          ? 'Guiado · parcial'
+          ? 'Guiado · parcial — Guided'
           : i === 2
-            ? 'Guiado · só dica'
-            : 'Sozinho';
+            ? 'Guiado · só dica — Hint only'
+            : 'Sozinho — Solo';
   return (
     <article
       className={`rounded-[18px] border bg-white px-5 py-5 ${
@@ -53,9 +53,17 @@ export default function MathExerciseCard({
       {mode === 'sheet' && i === 0 ? (
         <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
           <p className="font-extrabold text-[#0c1f3f]">Passo a passo — lê e depois digita a solução:</p>
-          <ol className="mt-1 list-decimal space-y-1 pl-5 text-slate-700">
+          <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
             {ex.steps.map((s, k) => (
-              <li key={k}>{s}</li>
+              <li key={k}>
+                {s
+                  .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/)
+                  .map((frase, j) => (
+                    <span key={j} className="block">
+                      {frase}
+                    </span>
+                  ))}
+              </li>
             ))}
           </ol>
         </div>
@@ -63,9 +71,17 @@ export default function MathExerciseCard({
       {mode === 'sheet' && i === 1 ? (
         <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
           <p className="font-extrabold text-[#0c1f3f]">Começo guiado — complete você:</p>
-          <ol className="mt-1 list-decimal space-y-1 pl-5 text-slate-700">
+          <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
             {ex.steps.slice(0, 2).map((s, k) => (
-              <li key={k}>{s}</li>
+              <li key={k}>
+                {s
+                  .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/)
+                  .map((frase, j) => (
+                    <span key={j} className="block">
+                      {frase}
+                    </span>
+                  ))}
+              </li>
             ))}
             <li className="font-extrabold text-orange-700">
               … agora você: faça a conta no rascunho e digite a solução.
@@ -79,13 +95,13 @@ export default function MathExerciseCard({
         </p>
       ) : null}
       <label className="flex flex-wrap items-center gap-2.5">
-        <span className="text-sm font-extrabold uppercase tracking-wide text-slate-500">Solução</span>
+        <span className="text-sm font-extrabold uppercase tracking-wide text-slate-500">Solução · Solution</span>
         <input
           inputMode="decimal"
           autoComplete="off"
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          placeholder="só a solução"
+          placeholder="só a solução · solution only"
           aria-label={`Solução do exercício ${i + 1}`}
           className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0c1f3f] focus:border-[#0c1f3f] focus:outline-none"
         />

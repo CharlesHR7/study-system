@@ -61,11 +61,35 @@ export function checkAnswer(ex, raw){
   const tol=Math.max(Math.abs(ex.answer)*(ex.tol??0.01), ex.absTol??0);
   const close=Math.abs(value-ex.answer)<=tol;
   if(close && unitOk) return {ok:true,kind:'ok',msg:'Certo.'};
-  if(close && !unitOk) return {ok:false,kind:'unit',msg:`Número certo, unidade errada — a resposta é em ${ex.unit}.`};
+  if(close && !unitOk) return {ok:false,kind:'unit',msg:`Número certo, unidade errada — a resposta é em ${ex.unit}. Confira a unidade pedida no enunciado.`};
+  const ans=`A resposta certa é ${fmt(ex.answer)} ${ex.unit}.`;
+  // armadilhas clássicas do padrão (operação errada conhecida)
   for(const t of ex.traps||[]){
     const tt=Math.max(Math.abs(t.value)*0.02, ex.absTol??0, 1e-9);
     if(Math.abs(value-t.value)<=tt && Math.abs(t.value-ex.answer)>tol)
-      return {ok:false,kind:'trap',msg:t.msg};
+      return {ok:false,kind:'trap',msg:`${t.msg} ${ans}`};
   }
-  return {ok:false,kind:'wrong',msg:`Ainda não. A resposta certa é ${fmt(ex.answer)} ${ex.unit}. Releia o passo a passo do exercício 1 com calma e tente outra folha, com números novos.`};
+  // sinal trocado: mesmo tamanho, sinal oposto
+  if(ex.answer!==0 && Math.abs(value+ex.answer)<=tol)
+    return {ok:false,kind:'sign',msg:`Sinal trocado: o tamanho está certo, o sinal não. ${ans} Confira se o resultado devia ser positivo ou negativo.`};
+  // conversão / casa decimal: razão limpa de 10/100/1000 ou fator de unidade equivalente
+  if(ex.answer!==0 && value!==0){
+    const ratio=value/ex.answer;
+    const factors=[10,100,1000,0.1,0.01,0.001,...Object.values(ex.altUnits||{}),...Object.values(ex.altUnits||{}).map(v=>1/v)];
+    const f=factors.find(f=>f!==1 && Math.abs(ratio-f)<=Math.abs(f)*0.02);
+    if(f!==undefined)
+      return {ok:false,kind:'conversion',msg:`Parece erro de conversão ou de casa decimal: a sua resposta está ${f>1?fmt(f)+'× maior':fmt(1/f)+'× menor'} que a certa. ${ans} Confira as unidades antes de substituir na fórmula.`};
+  }
+  return {ok:false,kind:'wrong',msg:`Ainda não. ${ans}${ex.hint?' Dica do padrão: '+ex.hint:''} Refaça no rascunho e tente outra folha, com números novos.`};
+}
+
+/* Domínio baseado no solo (ajuste 20/dez/2026, parecer externo):
+   ex.1–3 guiados são aprendizagem e não mascaram nada — a folha só
+   é dominada com pelo menos 6 dos 7 exercícios sozinho (ex.4–10)
+   certos. O total continua a ser mostrado (guiados x/3 · sozinho y/7). */
+export const SOLO_PASS=6;
+export function sheetScore(results){
+  const guided=results.slice(0,3).filter(r=>r.ok).length;
+  const solo=results.slice(3,10).filter(r=>r.ok).length;
+  return {guided,solo,total:guided+solo,mastered:solo>=SOLO_PASS};
 }

@@ -165,9 +165,9 @@ function gen37(r, i) {
   const T = F * d, ask = i % 3;
   const cm = r() < 0.4, dTxt = cm ? `${fmt(d * 100)} cm` : `${fmt(d, 2)} m`;
   const ctx = pick(r, ['na ponta da chave', 'na ponta da chave de torque', 'no cabo da catraca']);
-  const idea = `Torque é a força de girar o parafuso. Pensa numa porta: empurrar perto da dobradiça é difícil; empurrar na maçaneta, longe da dobradiça, é fácil. Com a chave é igual: quanto mais longe do parafuso você empurra, mais torque a mesma força faz. Por isso a fórmula multiplica força (F) pela distância (d): T = F × d.`;
+  const idea = `Torque é a força de girar o parafuso, empurrando perpendicular ao cabo da chave (de lado, não ao longo dela). Pensa numa porta: empurrar perto da dobradiça é difícil; empurrar na maçaneta, longe da dobradiça, é fácil. Com a chave é igual: quanto mais longe do parafuso você empurra, mais torque a mesma força faz. Por isso a fórmula multiplica força (F) pela distância (d): T = F × d.`;
   const conv = cm ? [`A chave mede ${fmt(d * 100)} cm, mas a fórmula quer a distância em metros. Como 100 cm fazem 1 m, divida por 100: ${fmt(d * 100)} cm = ${fmt(d, 2)} m.`] : [];
-  if (ask === 0) return { prompt: `Você empurra com ${F} N de força ${ctx} de ${dTxt}. Que torque chega no parafuso, em N·m?`,
+  if (ask === 0) return { prompt: `Você empurra com ${F} N de força, perpendicular ao cabo, ${ctx} de ${dTxt}. Que torque chega no parafuso, em N·m?`,
     answer: T, unit: 'N·m', tol: 0.01, altUnits: { 'nm': 1 },
     steps: [idea, ...conv,
       `Agora multiplique a força pela distância: ${F} × ${fmt(d, 2)} = ${fmt(T, 2)} N·m.`,
@@ -175,7 +175,7 @@ function gen37(r, i) {
     hint: 'Torque é força vezes distância, com a distância em metros. Multiplique.',
     traps: [{ value: F / d, msg: 'Você dividiu. Empurrar mais longe faz mais torque, não menos — multiplique força pela distância.' },
             ...(cm ? [{ value: F * d * 100, msg: 'Você usou os centímetros direto. A fórmula quer metros: divida os cm por 100 primeiro.' }] : [])] };
-  if (ask === 1) return { prompt: `O manual pede ${fmt(T, 2)} N·m de torque e a sua chave tem ${dTxt}. Que força você precisa fazer na ponta, em N?`,
+  if (ask === 1) return { prompt: `O manual pede ${fmt(T, 2)} N·m de torque e a sua chave tem ${dTxt}. Que força perpendicular ao cabo você precisa fazer na ponta, em N?`,
     answer: F, unit: 'N', tol: 0.01, altUnits: { 'kn': 1000 },
     steps: [idea, ...conv,
       `Você já sabe o torque que precisa (${fmt(T, 2)} N·m) e o tamanho da chave (${fmt(d, 2)} m). Falta a força.`,
@@ -184,7 +184,7 @@ function gen37(r, i) {
     hint: 'Divida o torque pelo tamanho da chave, em metros.',
     traps: [{ value: T * d, msg: 'Você multiplicou. Para achar a força, divida o torque pela distância da chave.' },
             ...(cm ? [{ value: T / (d * 100), msg: 'Você dividiu pelos centímetros. A fórmula quer metros: divida os cm por 100 primeiro.' }] : [])] };
-  return { prompt: `Você empurra com ${F} N de força. Que comprimento de chave precisa para fazer ${fmt(T, 2)} N·m de torque? (responda em m)`,
+  return { prompt: `Você empurra com ${F} N de força, perpendicular ao cabo. Que comprimento de chave precisa para fazer ${fmt(T, 2)} N·m de torque? (responda em m)`,
     answer: d, unit: 'm', tol: 0.01, altUnits: { 'cm': 0.01 },
     steps: [idea,
       `Você já sabe o torque que precisa (${fmt(T, 2)} N·m) e a força da sua mão (${F} N). Falta o tamanho da chave.`,
@@ -795,8 +795,8 @@ export const LEVEL3 = [
   { id: '37', n: 37, level: LV, title: 'Torque: T = F × d', en: 'Torque',
     objective: 'Calcular o torque no parafuso, a força na mão e o tamanho da chave.',
     scenario: 'O manual pede 25 N·m e a chave tem 25 cm. Quanta força a sua mão faz? Isso é torque.',
-    idea: 'Torque é a força de girar. Como a porta: empurrar na maçaneta, longe da dobradiça, é fácil; empurrar perto da dobradiça é difícil. Quanto mais longe do parafuso você empurra, mais torque a mesma força faz.',
-    formula: 'T = F × d  (d em metros)', method: 'Multiplique força pela distância. Para achar a força, divida o torque pela distância. Para achar a distância, divida o torque pela força.', gen: gen37 },
+    idea: 'Torque é a força de girar, empurrando perpendicular ao cabo da chave. Como a porta: empurrar na maçaneta, longe da dobradiça, é fácil; empurrar perto da dobradiça é difícil. Quanto mais longe do parafuso você empurra, mais torque a mesma força faz.',
+    formula: 'T = F × d  (d em metros)', method: 'Empurre perpendicular ao cabo. Multiplique força pela distância. Para achar a força, divida o torque pela distância. Para achar a distância, divida o torque pela força.', gen: gen37 },
   { id: '38', n: 38, level: LV, title: 'Pressão e força hidráulica', en: 'Pressure and hydraulic force',
     objective: 'Calcular pressão, força no pistão e área necessária — incluindo achar a área do pistão pelo diâmetro.',
     scenario: 'Sistema hidráulico a 3.000 psi empurrando um pistão: a força que sai é a pressão somada em cada pedacinho da área.',
