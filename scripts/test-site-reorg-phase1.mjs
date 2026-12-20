@@ -83,7 +83,11 @@ check(
   'secção Training lê FAM_COURSES (category training)',
   home.includes("c.category === 'training'") && home.includes("t('shTrainingH')"),
 );
-check('vaga 2 do Training nomeada como desenho (shWave2T)', home.includes("t('shWave2T')"));
+/* §8 do levantamento completo (20/dez/2026, ordem do Charles):
+   a lista de cursos FUTUROS do Training SAIU da home — a vitrine
+   mostra o que existe; a vaga 2 vive na área Training. Substitui
+   a regra da Fase 1 que a nomeava na landing. */
+check('lista de cursos futuros do Training fora da home (§8)', !home.includes("t('shWave2T')") && !home.includes('Airside Safety'));
 
 /* /pricing: painéis declaram a prateleira; Training chama-se
    Continuing Training */

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import HomePage from '@/components/home/HomePage';
 import { formatEditorialDate, getLatestNews } from '@/lib/editorial';
 import { newsCategory, newsPath } from '@/lib/news-public';
+import { STUDY_SHEETS } from '@/lib/studySheets/data';
 
 // A landing é um componente de cliente (vive do LanguageProvider);
 // este wrapper de servidor existe para a página poder declarar a
@@ -30,5 +31,13 @@ export default async function Page() {
     category: newsCategory(p),
     date: formatEditorialDate(p.publishedAt ?? p.createdAt),
   }));
-  return <HomePage headlines={headlines} />;
+  // Study Sheets nos números do herói (§8 do levantamento completo,
+  // 20/dez/2026): contagens computadas AQUI no servidor a partir do
+  // registo de folhas — o componente de cliente recebe só os dois
+  // números, sem arrastar o sheets.json (1,5 MB) pro bundle.
+  const sheetStats = {
+    sheets: STUDY_SHEETS.length,
+    fixation: STUDY_SHEETS.reduce((s, sh) => s + sh.fixation.length, 0),
+  };
+  return <HomePage headlines={headlines} sheetStats={sheetStats} />;
 }

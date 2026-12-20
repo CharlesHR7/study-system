@@ -186,6 +186,14 @@ function FamilyStrip({ family }: { family: Family }) {
         <span className="block font-mono text-base font-bold text-[#0d213f]">
           {fill(t('pvPassesFrom'), { price: familyFromPrice(family, lang) })}
         </span>
+        {/* Aviso honesto EASA (§8 do levantamento, 20/dez/2026):
+            os módulos abrem progressivamente — dito AQUI, antes
+            da compra, igual à página da track dentro da app. */}
+        {family.id === 'easa' ? (
+          <span className="mt-1 block max-w-md text-xs font-medium leading-relaxed text-[#92400e]">
+            {t('hmEasaNote')}
+          </span>
+        ) : null}
       </div>
       <Button asChild className="shrink-0 rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
         <Link href={`${ROUTES.pricing}#${family.id}`} className="flex items-center gap-2">
@@ -198,7 +206,14 @@ function FamilyStrip({ family }: { family: Family }) {
 
 export type LandingHeadline = { title: string; href: string; category: string; date: string };
 
-export default function HomePage({ headlines = [] }: { headlines?: LandingHeadline[] }) {
+export default function HomePage({
+  headlines = [],
+  sheetStats,
+}: {
+  headlines?: LandingHeadline[];
+  /** Contagens das Study Sheets computadas no servidor (app/page.tsx). */
+  sheetStats?: { sheets: number; fixation: number };
+}) {
   const { t, lang } = useLang();
   // Fase 1 da reorganização (decisões do proprietário, 16/dez/2026):
   // a landing passa a ser o mapa aprovado — herói intacto (H1 e
@@ -391,12 +406,28 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
               nos menus do cabeçalho. A faixa de contagens passa a
               ser A faixa honesta da plataforma: exame · FAM ·
               Training · TOTAL ÚNICO, tudo computado dos registos. */}
-          <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 md:grid-cols-4">
+          <div
+            className={`mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 ${
+              sheetStats ? 'md:grid-cols-5' : 'md:grid-cols-4'
+            }`}
+          >
             {[
               [fmtNum(examQuestions), t('hmStatQuestions')],
               [fmtNum(famQuestions), t('hmStatFam')],
               [fmtNum(trainingQuestions), t('shStatTraining')],
               [fmtNum(totalUniqueQuestions), t('shStatTotal')],
+              // Study Sheets na faixa de números do herói (§8 do
+              // levantamento, 20/dez/2026): o produto novo deixa de
+              // ser invisível na primeira tela — folhas + fixações,
+              // computadas no servidor a partir do registo.
+              ...(sheetStats
+                ? [
+                    [
+                      fmtNum(sheetStats.sheets),
+                      fill(t('hmStatSheets'), { fix: fmtNum(sheetStats.fixation) }),
+                    ],
+                  ]
+                : []),
             ].map(([num, label]) => (
               <div key={label} className="text-center md:text-left">
                 <div className="font-mono text-xl font-bold text-[#fbbf24] md:text-2xl">{num}</div>
@@ -418,6 +449,29 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
         <p className="mx-auto max-w-3xl text-center text-lg font-semibold leading-relaxed text-[#0d213f] md:text-xl">
           {t('shPositioning')}
         </p>
+
+        {/* ============ PROVA SOCIAL — só factos verificados ======
+            §8 do levantamento completo (20/dez/2026): o site tinha
+            prova social pública ZERO. Esta faixa usa APENAS factos
+            e números verificados no levantamento de 20/dez/2026
+            (3 clientes pagantes reais · 53 contas registadas ·
+            4 sistemas de licença) — nenhum depoimento, nenhuma
+            frase atribuída a cliente: não há texto autorizado por
+            eles. Atualizar os números quando mudarem. */}
+        <section aria-label="Social proof" className="rounded-[26px] border border-[#d7dee8] bg-white px-6 py-5 shadow-sm">
+          <div className="grid gap-4 text-center sm:grid-cols-3">
+            {[
+              ['3', t('hmProof1')],
+              ['53', t('hmProof2')],
+              ['4', t('hmProof3')],
+            ].map(([num, label]) => (
+              <div key={label}>
+                <div className="font-mono text-2xl font-bold text-[#0d213f]">{num}</div>
+                <div className="text-sm text-[#64748b]">{label}</div>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* ============ 4 ZONAS — as portas da casa ==============
             Reorganização 20/dez/2026 (estudo organização
@@ -463,6 +517,46 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
                 {t('znCatalogCta')} <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
+          </div>
+        </section>
+
+        {/* ============ COMEÇA GRÁTIS — a porta única =============
+            §8 do levantamento (20/dez/2026): o grátis da casa
+            estava disperso por produto e por página. Esta secção
+            junta TODAS as portas gratuitas num sítio só: amostras
+            sem conta, nível gratuito das licenças, Training
+            grátis registado, folhas grátis e o handbook. */}
+        <section id="free" className="scroll-mt-24 space-y-6">
+          <SectionTitle eyebrow={t('hmBadgeFree')} title={t('frTitle')} sub={t('frSub')} />
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {(
+              [
+                ['sqTitle', 'sqIntro', ROUTES.sampleQuiz, 'sqHeroCta', 'sample-quiz'],
+                ['hmGuarFreeT', 'hmGuarFreeP', ROUTES.register, 'hmStart', 'free-tier'],
+                ['shTraining', 'shTrainingP', '/app/training', 'shTrainingFree', 'training'],
+                ['ssHeroTitle', 'ctSheetsFree', '/study-sheets', 'ssHeroFree', 'sheets'],
+                ['frSkillsT', 'frSkillsP', '#skills', 'znSkills', 'skills-samples'],
+                ['pbBandTitle', 'pbBandBody', ROUTES.handbook, 'shHandbookCta', 'handbook'],
+              ] as [DictKey, DictKey, string, DictKey, string][]
+            ).map(([titleKey, bodyKey, href, ctaKey, target]) => (
+              <div
+                key={target}
+                className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+              >
+                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                  {t(titleKey)}
+                </div>
+                <p className="flex-1 text-sm leading-relaxed text-[#64748b]">{t(bodyKey)}</p>
+                <Link
+                  href={href}
+                  data-funnel-shelf="free"
+                  data-funnel-target={target}
+                  className="inline-flex items-center gap-2 font-semibold text-[#b45309] hover:text-[#92400e]"
+                >
+                  {t(ctaKey)} <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            ))}
           </div>
         </section>
 
@@ -801,21 +895,10 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
               </Link>
             ))}
           </div>
-          <p className="text-sm text-[#64748b]">
-            <span className="font-bold text-[#0d213f]">{t('shWave2T')}:</span>{' '}
-            {t('shWave2P')}{' '}
-            {[
-              'Airside Safety',
-              'ETOPS',
-              'EASA MX Regulations',
-              'ESD',
-              'ECTM',
-              'Fatigue Management',
-              'Firefighting & Smoke Removal',
-              'First Aid',
-              'RVSM/LVO',
-            ].join(' · ')}
-          </p>
+          {/* A lista de cursos FUTUROS do Training saiu da home
+              (§8 do levantamento, 20/dez/2026): a home mostra o
+              que existe; o desenho da vaga 2 vive na área
+              Training, não na vitrine. */}
         </section>
 
         {/* ============ PRATELEIRA 4 — Career & Professional Tools == */}

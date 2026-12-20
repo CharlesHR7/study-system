@@ -264,8 +264,8 @@ export default function CatalogPage() {
               who={t('ctFamWho')}
               price={
                 famFrom
-                  ? `${famCourses.length} ${t('ctCoursesWord')} · ${fill(t('pvPassesFrom'), { price: famFrom })}`
-                  : `${famCourses.length} ${t('ctCoursesWord')}`
+                  ? `${famCourses.length} ${t('ctCoursesWord')} · ${fill(t('pvPassesFrom'), { price: famFrom })} · ${t('ctFamValidity')}`
+                  : `${famCourses.length} ${t('ctCoursesWord')} · ${t('ctFamValidity')}`
               }
               free={t('ctFamFree')}
               href={`${ROUTES.pricing}#fam`}
@@ -286,7 +286,7 @@ export default function CatalogPage() {
         {/* ── Objetivo: habilidades do hangar ─────────────────── */}
         <section className="space-y-4">
           <SectionTitle title={t('ctGoalSkillsT')} caption={t('ctGoalSkillsD')} />
-          <div className="grid items-stretch gap-6 md:grid-cols-3">
+          <div className="grid items-stretch gap-6 md:grid-cols-2 lg:grid-cols-4">
             <BigCard
               title={t('shEnglish')}
               what={t('pvEnglishF1')}
@@ -314,6 +314,21 @@ export default function CatalogPage() {
               href="/metrology-for-mechanics"
               cta={t('hmMetrologyCta')}
             />
+            {/* Study Sheets com cartão PRÓPRIO também nas
+                Habilidades (§8 do levantamento, 20/dez/2026):
+                viviam só dentro do objetivo Licenças — quem
+                procura habilidade não as encontrava. Mesmo
+                cartão/preço da zona Licenças, sem duplicar
+                produto nem checkout. */}
+            <BigCard
+              title="Study Sheets"
+              what={t('ctSheetsWhat')}
+              who={t('ctSheetsWho')}
+              price={ONE_TIME_PRICE['sheets-ame']}
+              free={t('ctSheetsFree')}
+              href="/study-sheets"
+              cta={t('ctSeePlans')}
+            />
           </div>
         </section>
 
@@ -338,6 +353,76 @@ export default function CatalogPage() {
               free={t('ctGuidesWhat')}
               href={ROUTES.becomeAme}
               cta={t('ctCtaGuides')}
+            />
+            {/* Consultoria na zona Carreira do catálogo (§8 do
+                levantamento, 20/dez/2026): aparecia na home e
+                faltava aqui. Sem página própria hoje — o CTA
+                aponta pro contacto da casa, como na home. */}
+            <BigCard
+              title={t('shConsultT')}
+              what={t('shConsultP')}
+              who={t('ctConsultWho')}
+              price={t('ctConsultPrice')}
+              free={t('ctConsultFree')}
+              href={ROUTES.feedback}
+              cta={t('shConsultCta')}
+            />
+          </div>
+        </section>
+
+        {/* ── Zona: A Casa ────────────────────────────────────── */}
+        {/* §8 do levantamento (20/dez/2026): o catálogo dizia
+            "everything in one place" mas a zona A Casa não
+            existia — Hub One, Biblioteca, Ranking, Revista e
+            Handbook tinham ficado de fora. Zona completa aqui,
+            com os mesmos destinos da home e do menu House. */}
+        <section className="space-y-4">
+          <SectionTitle title={t('ctHouseT')} caption={t('ctHouseD')} />
+          <div className="grid items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <BigCard
+              title="Hub One"
+              what={t('hmHubTeaser')}
+              who={t('ctHouseHubWho')}
+              price={t('ctFreeTag')}
+              free={t('ctFreeAccount')}
+              href={ROUTES.hubOne}
+              cta={t('hmHubJoin')}
+            />
+            <BigCard
+              title="Reference Library"
+              what={t('hmDoorLibSub')}
+              who={t('ctHouseLibWho')}
+              price={t('ctFreeTag')}
+              free={t('ctFreeAccount')}
+              href={ROUTES.library}
+              cta={t('ctSeePlans')}
+            />
+            <BigCard
+              title={t('shRankT')}
+              what={t('shRankP')}
+              who={t('ctHouseRankWho')}
+              price={t('ctFreeTag')}
+              free={t('ctFreeAccount')}
+              href={ROUTES.ranking}
+              cta={t('ctSeePlans')}
+            />
+            <BigCard
+              title="Aviation Magazine"
+              what={t('mgSub')}
+              who={t('ctHouseMagWho')}
+              price={t('ctFreeTag')}
+              free={t('ctFreeRead')}
+              href={ROUTES.aviationHome}
+              cta={t('mgOpen')}
+            />
+            <BigCard
+              title={t('pbBandTitle')}
+              what={t('pbBandBody')}
+              who={t('ctHouseHandWho')}
+              price={t('ctFreeTag')}
+              free={t('ctHandbookFree')}
+              href={ROUTES.handbook}
+              cta={t('shHandbookCta')}
             />
           </div>
         </section>

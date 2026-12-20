@@ -235,6 +235,18 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
         {/* Prateleiras — desktop: o nome da prateleira é um link para
             a sua secção da landing; o painel abre em hover/focus. */}
         <nav className="hidden lg:flex items-center gap-1 text-sm text-white/80">
+          {/* Catálogo no menu do topo (§8 do levantamento,
+              20/dez/2026): só se chegava ao /catalog pela home e
+              pelo pricing — agora é destino de primeira classe
+              no chrome, ao lado das prateleiras. */}
+          <Link
+            href={ROUTES.catalog}
+            data-funnel-shelf="house"
+            data-funnel-target="catalog-menu"
+            className="flex items-center gap-1 rounded-full px-3 py-2 font-semibold text-[#fbbf24] hover:bg-white/10 hover:text-[#fde68a]"
+          >
+            {t('nvCatalog')}
+          </Link>
           {shelves.map((shelf) => (
             <div key={shelf.id} className="group relative">
               <Link
@@ -367,6 +379,15 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       {/* Prateleiras — mobile: painel com as 5 prateleiras agrupadas. */}
       {mobileOpen && (
         <nav className="border-t border-white/10 px-4 py-4 lg:hidden">
+          <Link
+            href={ROUTES.catalog}
+            data-funnel-shelf="house"
+            data-funnel-target="catalog-menu"
+            onClick={() => setMobileOpen(false)}
+            className="mb-4 block text-sm font-semibold text-[#fbbf24] hover:text-[#fde68a]"
+          >
+            {t('nvCatalog')}
+          </Link>
           <div className="grid gap-5 sm:grid-cols-2">
             {shelves.map((shelf) => (
               <div key={shelf.id}>
@@ -450,6 +471,9 @@ export function SiteFooter() {
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-sm text-[#cbd5e1] md:flex-row md:items-center">
           <div>© {new Date().getFullYear()} HANGAR 101</div>
           <div className="flex flex-wrap items-center gap-4">
+            <Link className="hover:text-white" href={ROUTES.catalog}>
+              {t('nvCatalog')}
+            </Link>
             <Link className="hover:text-white" href={ROUTES.instructions}>
               {t('hmInstructions')}
             </Link>
