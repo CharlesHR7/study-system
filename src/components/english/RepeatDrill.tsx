@@ -2,19 +2,30 @@
 import { useEffect, useRef, useState } from 'react';
 import { norm } from '@/lib/english-srs';
 
-// Drill "Say what you hear" (modelo CELPIP AI Coach, pedido do Charles
-// 19/dez/2026): ouve a frase (chunk da lição), repete no microfone e
-// recebe feedback palavra a palavra — verde = saiu, laranja = polir —
-// com Words said / Pronunciation / Fluency e lista "Words to polish"
-// com botão de ouvir cada palavra. Transcrição no navegador (Web Speech).
-function speak(text: string, rate = 0.92) {
-  try {
-    const u = new SpeechSynthesisUtterance(text.replace(/\.\.\./g, ''));
-    u.lang = 'en-US'; u.rate = rate;
-    const v = speechSynthesis.getVoices().find((x) => x.lang.startsWith('en'));
-    if (v) u.voice = v;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
-  } catch {}
+// Drill "Say what you hear" — layout igual ao modelo que o Charles
+// mostrou (CELPIP AI Coach, 19/dez/2026): fundo azul claro, barra de
+// progresso, cartão branco de ouvir (alto-falante verde grande +
+// Replay/Slow), cartão branco de gravar (microfone verde GRANDE no
+// centro — é ali que se aperta) e Skip largo em baixo. Feedback
+// palavra a palavra: verde = saiu, laranja ondulado = polir, com
+// Words said / Pronunciation / Fluency e "Words to polish".
+// Transcrição no navegador (Web Speech API), sem custo nem chave.
+
+function SpeakerIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-11 w-11" fill="currentColor" aria-hidden="true">
+      <path d="M3 9v6h4l5 5V4L7 9H3z" />
+      <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" />
+    </svg>
+  );
+}
+function MicIcon({ className = 'h-11 w-11' }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 1 0-7 0v5A3.5 3.5 0 0 0 12 15z" />
+      <path d="M5 11a7 7 0 0 0 14 0h-2a5 5 0 0 1-10 0H5zm6 7.9V22h2v-3.1a7 7 0 0 1-2 0z" />
+    </svg>
+  );
 }
 
 export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) {
@@ -27,14 +38,31 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   const [dur, setDur] = useState(0);
   const [typed, setTyped] = useState('');
   const [supported, setSupported] = useState(true);
+  const [playing, setPlaying] = useState(false);
+  const [played, setPlayed] = useState(0);
+  const [error, setError] = useState('');
+  const [closed, setClosed] = useState(false);
   const recRef = useRef<any>(null); const startRef = useRef(0);
   const target = chunks[idx]?.[0] || '';
   useEffect(() => { const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition; setSupported(!!SR); }, []);
-  useEffect(() => () => { try { recRef.current?.abort(); } catch {} }, []);
+  useEffect(() => () => { try { recRef.current?.abort(); } catch {} try { speechSynthesis.cancel(); } catch {} }, []);
+
+  function speak(text: string, rate = 0.92) {
+    try {
+      const u = new SpeechSynthesisUtterance(text.replace(/\.\.\./g, ''));
+      u.lang = 'en-US'; u.rate = rate;
+      const v = speechSynthesis.getVoices().find((x) => x.lang.startsWith('en'));
+      if (v) u.voice = v;
+      u.onstart = () => setPlaying(true);
+      u.onend = () => setPlaying(false);
+      u.onerror = () => setPlaying(false);
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+      setPlayed((p) => p + 1);
+    } catch { setPlaying(false); }
+  }
 
   const tWords = target.replace(/\.\.\./g, '').split(/\s+/).filter(Boolean);
   const saidWords = norm(heard).split(' ').filter(Boolean);
-  // Casa em ordem: palavra-alvo verde se aparece na sequência dita.
   let pos = 0; const matched = tWords.map((w) => {
     const n = norm(w); const at = saidWords.indexOf(n, pos);
     if (at >= 0) { pos = at + 1; return true; } return false;
@@ -49,43 +77,111 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   function record() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) return;
-    setHeard(''); setDone(false); setConf(0); setRec(true); startRef.current = Date.now();
+    try { speechSynthesis.cancel(); } catch {}
+    setHeard(''); setDone(false); setConf(0); setError(''); setRec(true); startRef.current = Date.now();
     const r = new SR(); r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1;
     r.onresult = (e: any) => {
       let t = ''; let c = 0;
       for (let i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript + ' '; c = e.results[i][0].confidence || c; }
       setHeard(t.trim()); if (c) setConf(c);
     };
-    r.onerror = () => {};
+    r.onerror = (e: any) => {
+      const code = e?.error || '';
+      if (code === 'not-allowed' || code === 'audio-capture') setError('Microfone bloqueado. Permita o microfone para hangar101.app no cadeado da barra de endereço e tente de novo.');
+      else if (code === 'no-speech') setError('Não ouvi fala. Toque no microfone e diga a frase em voz alta.');
+      else if (code && code !== 'aborted') setError('A transcrição falhou desta vez. Toque no microfone e tente de novo.');
+    };
     r.onend = () => { setRec(false); setDur((Date.now() - startRef.current) / 1000); setDone(true); };
     try { r.start(); } catch { setRec(false); }
     recRef.current = r;
   }
   function stopRec() { try { recRef.current?.stop(); } catch {} }
   useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done]); // eslint-disable-line
-  function next() { setIdx((i) => (i + 1) % chunks.length); setHeard(''); setDone(false); setTyped(''); setConf(0); }
+  function go(nextIdx: number) {
+    setIdx(nextIdx); setHeard(''); setDone(false); setTyped(''); setConf(0); setError(''); setPlayed(0);
+    // Como no modelo: a frase seguinte toca sozinha (o clique é o gesto).
+    speak(chunks[nextIdx]?.[0] || '');
+  }
+  const next = () => go((idx + 1) % chunks.length);
+
+  if (closed) {
+    return (
+      <button onClick={() => setClosed(false)} className="mt-3 w-full rounded-2xl bg-sky-200 px-5 py-3 font-bold text-[#0c1f3f]">
+        🎧 Abrir drill — Say what you hear
+      </button>
+    );
+  }
 
   return (
-    <div className="mt-3 rounded-2xl border border-sky-200 bg-sky-50 px-4 py-4">
-      <div className="flex items-center justify-between text-sm font-bold text-slate-600">
-        <span>SAY WHAT YOU HEAR · CHUNKS</span><span>{idx + 1} / {chunks.length} · Combo {combo}</span>
+    <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-4 sm:px-6 sm:py-5">
+      {/* Barra de progresso + combo, como no modelo */}
+      <div className="flex items-center gap-2">
+        <button onClick={() => setClosed(true)} aria-label="Close drills" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-lg font-bold text-slate-700 shadow-sm">✕</button>
+        <div className="relative h-9 flex-1 overflow-hidden rounded-full bg-white shadow-sm">
+          <div className="h-full rounded-full bg-green-500 transition-all" style={{ width: `${((idx + (done ? 1 : 0)) / chunks.length) * 100}%` }} />
+          <span className="absolute inset-y-0 right-3 flex items-center text-sm font-bold text-slate-700">{idx + 1} / {chunks.length}</span>
+        </div>
+        <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-sm font-bold text-slate-700 shadow-sm">Combo {combo}</span>
       </div>
-      <p className="mt-1 font-extrabold text-[#0c1f3f]">{done ? (polish.length ? `Great job! ${polish.length} word${polish.length > 1 ? 's' : ''} to polish.` : 'Perfect — every word landed. 🏆') : 'Listen, then say the sentence.'}</p>
+
+      <p className="mt-4 text-xs font-bold tracking-widest text-slate-600">SAY WHAT YOU HEAR · CHUNKS</p>
+      <p className="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+        {done ? (polish.length ? `Great job! ${polish.length} word${polish.length > 1 ? 's' : ''} to polish.` : 'Perfect — every word landed. 🏆') : 'Listen, then say the sentence.'}
+      </p>
 
       {!done && (
-        <div className="mt-3 rounded-2xl bg-white px-4 py-4 text-center">
-          <button onClick={() => speak(target)} aria-label="Play the sentence" className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-green-500 text-3xl text-white">🔊</button>
-          <div className="mt-2 flex justify-center gap-2">
-            <button onClick={() => speak(target)} className="rounded-full border px-4 py-1 font-semibold">Replay</button>
-            <button onClick={() => speak(target, 0.62)} className="rounded-full border px-4 py-1 font-semibold">Slow</button>
+        <>
+          {/* Cartão de ouvir */}
+          <div className="mt-4 rounded-[2rem] bg-white px-4 py-7 text-center shadow-sm">
+            <button onClick={() => speak(target)} aria-label="Play the sentence again" className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+              <SpeakerIcon />
+            </button>
+            <div className="mt-4 flex justify-center gap-2">
+              <button onClick={() => speak(target)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Replay</button>
+              <button onClick={() => speak(target, 0.62)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Slow</button>
+            </div>
+            <p className="mt-3 text-sm text-slate-500">
+              {playing ? 'Playing…' : played ? `Played ${played} time${played > 1 ? 's' : ''}.` : 'Tap the speaker to listen.'}
+            </p>
+            {chunks[idx]?.[1] && <p className="mt-1 text-sm text-slate-400">{chunks[idx][1]}</p>}
           </div>
-          <p className="mt-2 text-sm text-slate-500">{chunks[idx]?.[1]}</p>
-        </div>
+
+          {/* Cartão de gravar — microfone grande no centro, é aqui que se aperta */}
+          <div className="mt-4 rounded-[2rem] bg-white px-4 py-7 text-center shadow-sm">
+            {supported ? (
+              <>
+                <button
+                  onClick={rec ? stopRec : record}
+                  aria-label={rec ? 'Stop recording' : 'Start recording'}
+                  className={`mx-auto flex h-24 w-24 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}
+                >
+                  <MicIcon />
+                </button>
+                <p className="mt-4 font-semibold text-slate-700">
+                  {rec ? 'Listening… say the sentence, then tap to stop.' : 'Tap the microphone and say the sentence.'}
+                </p>
+                <p className="mt-1 text-sm text-slate-500">Find a quiet place. Background noise lowers the score.</p>
+                {rec && heard && <p className="mt-2 text-slate-800">“{heard}”</p>}
+              </>
+            ) : (
+              <>
+                <p className="font-semibold text-slate-700">Este navegador não transcreve (use o Chrome). Escreva o que você disse:</p>
+                <div className="mt-3 flex gap-2">
+                  <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Escreva a frase que você ouviu…" className="flex-1 rounded-xl border px-4 py-2" />
+                  <button onClick={() => { setHeard(typed); setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
+                </div>
+              </>
+            )}
+            {error && <p className="mt-3 rounded-xl bg-red-100 px-4 py-2 font-semibold text-red-900">⚠️ {error}</p>}
+          </div>
+
+          <button onClick={next} className="mt-4 w-full rounded-2xl bg-white px-5 py-3 font-semibold text-slate-700 shadow-sm">Skip</button>
+        </>
       )}
 
       {done && (
-        <div className="mt-3">
-          <div className="rounded-2xl bg-white px-4 py-4">
+        <div className="mt-4">
+          <div className="rounded-[2rem] bg-white px-5 py-5 shadow-sm">
             <p className="flex flex-wrap gap-1.5">
               {tWords.map((w, i) => (
                 <span key={i} className={`rounded-lg px-2 py-1 font-semibold ${matched[i] ? 'bg-green-400 text-green-950' : 'bg-orange-200 text-orange-950 underline decoration-wavy decoration-orange-500'}`}>{w}</span>
@@ -94,40 +190,34 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
             <p className="mt-3 text-sm text-slate-600"><b>What we heard</b><br />“{heard || '—'}”</p>
           </div>
           <div className="mt-3 grid grid-cols-3 gap-2 text-center">
-            <div className="rounded-2xl bg-white px-2 py-3"><p className="text-xl font-extrabold">{hits}/{tWords.length}</p><p className="text-xs text-slate-500">Words said</p></div>
-            <div className="rounded-2xl bg-white px-2 py-3"><p className="text-xl font-extrabold">{pronunciation}</p><p className="text-xs text-slate-500">Pronunciation</p></div>
-            <div className="rounded-2xl bg-white px-2 py-3"><p className="text-xl font-extrabold">{fluency}</p><p className="text-xs text-slate-500">Fluency</p></div>
+            <div className="rounded-2xl bg-white px-2 py-3 shadow-sm"><p className="text-xl font-extrabold">{hits}/{tWords.length}</p><p className="text-xs text-slate-500">Words said</p></div>
+            <div className="rounded-2xl bg-white px-2 py-3 shadow-sm"><p className="text-xl font-extrabold">{pronunciation}</p><p className="text-xs text-slate-500">Pronunciation</p></div>
+            <div className="rounded-2xl bg-white px-2 py-3 shadow-sm"><p className="text-xl font-extrabold">{fluency}</p><p className="text-xs text-slate-500">Fluency</p></div>
           </div>
           {polish.length > 0 && (
             <div className="mt-3">
-              <p className="font-bold text-[#0c1f3f]">Words to polish</p>
+              <p className="font-bold text-slate-900">Words to polish</p>
               <ul className="mt-1 space-y-1.5">
                 {polish.map((w, i) => (
-                  <li key={i} className="flex items-center justify-between rounded-xl bg-white px-4 py-2 font-semibold">
-                    {w}<button onClick={() => speak(w, 0.75)} aria-label={`Hear ${w}`} className="rounded-full border px-3 py-1">🔊</button>
+                  <li key={i} className="flex items-center justify-between rounded-xl bg-white px-4 py-2 font-semibold shadow-sm">
+                    {w}
+                    <button onClick={() => speak(w, 0.75)} aria-label={`Hear ${w}`} className="flex h-9 w-11 items-center justify-center rounded-xl bg-sky-100 text-slate-700">
+                      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z" /><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
+                    </button>
                   </li>
                 ))}
               </ul>
             </div>
           )}
+          <p className="mt-4 text-sm text-slate-600">Tap the microphone to try again.</p>
+          <div className="mt-2 flex items-center gap-3">
+            <button onClick={record} aria-label="Start recording" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+              <MicIcon className="h-8 w-8" />
+            </button>
+            <button onClick={next} className="flex-1 rounded-full bg-slate-900 px-5 py-4 font-bold text-white">Next sentence</button>
+          </div>
         </div>
       )}
-
-      {supported ? (
-        <div className="mt-3 flex items-center gap-3">
-          <button onClick={rec ? stopRec : record} aria-label="Start recording" className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-full text-2xl text-white ${rec ? 'bg-red-600' : 'bg-green-500'}`}>🎙️</button>
-          {done
-            ? <button onClick={next} className="flex-1 rounded-full bg-slate-900 px-5 py-3 font-bold text-white">Next sentence</button>
-            : <p className="text-sm text-slate-600">{rec ? `Ouvindo… ${heard || 'fale agora.'}` : 'Tap the microphone and say the sentence. Find a quiet place — background noise lowers the score.'}</p>}
-        </div>
-      ) : (
-        <div className="mt-3 flex gap-2">
-          <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Sem transcrição neste navegador: escreva o que você disse" className="flex-1 rounded-xl border px-4 py-2" />
-          <button onClick={() => { setHeard(typed); setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
-          {done && <button onClick={next} className="rounded-full border px-4 py-2 font-bold">Next</button>}
-        </div>
-      )}
-      {!done && <button onClick={next} className="mt-3 w-full rounded-full bg-white px-5 py-2 font-semibold text-slate-600">Skip</button>}
     </div>
   );
 }

@@ -120,18 +120,32 @@ export default function VoiceMission({ lesson, mission, chunks }: { lesson: numb
 
   return (
     <div className="mt-3 rounded-2xl border border-orange-200 bg-orange-50 px-4 py-4">
-      <p className="font-bold text-[#0c1f3f]">🎙️ Missão de voz — fale, não leia</p>
-      <p className="mt-1 text-slate-700">Responda à missão em voz alta, 30 a 60 segundos, usando os 5 chunks da lição. A casa transcreve e mostra quais chunks saíram da sua boca — os que faltarem voltam na revisão de amanhã.</p>
+      <p className="font-bold text-[#0c1f3f]">🎙️ Fale em voz alta — 1. ouça e repita · 2. missão de voz</p>
       <RepeatDrill chunks={chunks} />
-      {!supported && <p className="mt-1 text-sm text-slate-600">Seu navegador não transcreve (use o Chrome). Grave mesmo assim, ouça-se e escreva abaixo o que você disse.</p>}
-      {error && <p className="mt-2 rounded-xl bg-red-100 px-4 py-3 font-semibold text-red-900">⚠️ {error}</p>}
-      <div className="mt-3 flex items-center gap-3">
-        {state !== 'rec'
-          ? <button onClick={start} className="rounded-full bg-orange-500 px-5 py-2 font-bold text-white">{state === 'done' ? 'Gravar de novo' : '● Gravar'}</button>
-          : <button onClick={stop} className="rounded-full bg-red-600 px-5 py-2 font-bold text-white">■ Parar · {secs}s</button>}
-        {audioUrl && <audio controls src={audioUrl} className="h-10" />}
+      {/* Missão de voz: cartão próprio, microfone grande no centro —
+          um só botão óbvio, sem confundir com o drill acima. */}
+      <div className="mt-4 rounded-[2rem] bg-white px-4 py-7 text-center shadow-sm">
+        <p className="font-extrabold text-[#0c1f3f]">Missão de voz — fale, não leia</p>
+        {mission && <p className="mx-auto mt-1 max-w-xl text-slate-700">{mission}</p>}
+        <p className="mt-1 text-sm text-slate-500">Responda em voz alta, 30 a 60 segundos, usando os 5 chunks. Os que faltarem voltam na revisão de amanhã.</p>
+        {!supported && <p className="mt-1 text-sm text-slate-600">Seu navegador não transcreve (use o Chrome). Grave mesmo assim, ouça-se e escreva abaixo o que você disse.</p>}
+        {error && <p className="mt-3 rounded-xl bg-red-100 px-4 py-3 text-left font-semibold text-red-900">⚠️ {error}</p>}
+        <button
+          onClick={state === 'rec' ? stop : start}
+          aria-label={state === 'rec' ? 'Parar gravação' : 'Gravar missão de voz'}
+          className={`mx-auto mt-4 flex h-24 w-24 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${state === 'rec' ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}
+        >
+          <svg viewBox="0 0 24 24" className="h-11 w-11" fill="currentColor" aria-hidden="true">
+            <path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 1 0-7 0v5A3.5 3.5 0 0 0 12 15z" />
+            <path d="M5 11a7 7 0 0 0 14 0h-2a5 5 0 0 1-10 0H5zm6 7.9V22h2v-3.1a7 7 0 0 1-2 0z" />
+          </svg>
+        </button>
+        <p className="mt-4 font-semibold text-slate-700">
+          {state === 'rec' ? `Ouvindo… fale em inglês. Toque para parar · ${secs}s` : state === 'done' ? 'Toque no microfone para gravar de novo.' : 'Toque no microfone e responda à missão.'}
+        </p>
+        {audioUrl && <audio controls src={audioUrl} className="mx-auto mt-3 h-10" />}
+        {(state === 'rec' || transcript) && <p className="mt-3 rounded-xl bg-slate-50 px-4 py-3 text-left text-slate-800">{transcript || 'Ouvindo… fale em inglês.'}</p>}
       </div>
-      {(state === 'rec' || transcript) && <p className="mt-3 rounded-xl bg-white px-4 py-3 text-slate-800">{transcript || 'Ouvindo… fale em inglês.'}</p>}
       {state === 'done' && (
         <div className="mt-3">
           {!transcript.trim() && !error && (
