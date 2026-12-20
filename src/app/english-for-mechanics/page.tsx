@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
+import VoiceMission from '@/components/english/VoiceMission';
 
 // English for Mechanics — 3 lições de amostra públicas (sem conta),
 // autorizadas pelo Charles em 19/dez/2026 para mostrar a cliente.
@@ -251,6 +252,7 @@ function LessonBlock({ l }: { l: Lesson }) {
 
         <h3 className="mt-7 font-bold text-[#0c1f3f]">6 · Missão no hangar</h3>
         <p className="mt-2 rounded-xl bg-[#0c1f3f] text-white px-4 py-3">{l.mission}</p>
+        <VoiceMission lesson={parseInt(l.n.replace(/\D/g,''))||0} mission={l.mission} chunks={l.chunks} />
       </div>
     </section>
   );

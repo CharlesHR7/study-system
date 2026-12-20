@@ -1,4 +1,5 @@
 import type { EnglishLesson } from '@/lib/english-course';
+import VoiceMission from './VoiceMission';
 export default function LessonBlock({ l, badge }: { l: EnglishLesson; badge: string }) {
   return (
     <section className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm overflow-hidden">
@@ -38,6 +39,7 @@ export default function LessonBlock({ l, badge }: { l: EnglishLesson; badge: str
         </details>
         <h3 className="mt-7 font-bold text-[#0c1f3f]">6 · Missão no hangar</h3>
         <p className="mt-2 rounded-xl bg-[#0c1f3f] text-white px-4 py-3">{l.mission}</p>
+        <VoiceMission lesson={l.n} mission={l.mission} chunks={l.chunks} />
       </div>
     </section>
   );

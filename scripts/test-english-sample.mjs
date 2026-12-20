@@ -29,4 +29,8 @@ check('precos aprovados', read('src/lib/checkoutClient.ts').includes("english: '
 check('stripe envs', read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH') && read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY'));
 check('grant targets', read('src/lib/purchaseRules.ts').includes("['m', 'english']"));
 check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_FREE_MAX_LESSON = 20') && read('src/app/app/english/[n]/page.tsx').includes('lessonNeedsEnglish'));
+check('missao de voz em todas as licoes (bloco partilhado)', read('src/components/english/LessonBlock.tsx').includes('VoiceMission') && read('src/app/english-for-mechanics/page.tsx').includes('VoiceMission') && fs.existsSync('src/components/english/VoiceMission.tsx'));
+check('srs intervalos+fila', read('src/lib/english-srs.ts').includes('[1, 3, 7, 14, 30]') && read('src/app/app/english/page.tsx').includes('ReviewQueue'));
+check('instructions voz+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4);
+
 process.exit(failures?1:0);
