@@ -14,7 +14,7 @@ import MathHero from '@/components/math/MathHero';
 export const metadata = {
   title: 'Math for Mechanics — 3 folhas grátis | Hangar 101',
   description:
-    'A matemática que as provas de mecânico cobram, no método Kumon: 84 folhas, 3 exercícios guiados e 7 sozinho, números novos a cada tentativa. Três folhas completas grátis, sem conta.',
+    'A matemática que as provas de mecânico cobram, pelo método Hangar — folhas em passos pequenos, mãozinha a sumir, aprender sozinho: 84 folhas, 3 exercícios guiados e 7 sozinho, números novos a cada tentativa. Três folhas completas grátis, sem conta.',
   alternates: { canonical: '/math-for-mechanics' },
 };
 
@@ -42,7 +42,7 @@ export default function MathForMechanicsPage() {
             Um padrão por folha. Repetir até sair sozinho.
           </h2>
           <p className="mt-3 max-w-3xl text-slate-700">
-            É o método Kumon aplicado à matemática do mecânico: nada de aula longa de teoria.
+            É o método Hangar, inspirado em folhas de passos pequenos, aplicado à matemática do mecânico — para aprender sozinho, no seu ritmo: nada de aula longa de teoria.
             Primeiro a ideia, explicada como quem ensina uma criança — depois a conta, devagar.
             Você domina um padrão de cada vez, com números novos a cada tentativa, até fazer 6 dos 7 sozinho,
             sem ajuda (os guiados não mascaram). A folha dominada volta na revisão espaçada (1→3→7→14→30 dias), para não
@@ -112,7 +112,7 @@ export default function MathForMechanicsPage() {
           </h2>
           <p className="mt-3 max-w-3xl text-slate-700">
             Repetição espaçada, um padrão de cada vez, ajuda que desaparece aos poucos — técnicas
-            com suporte em pesquisa, as mesmas que fazem o método Kumon funcionar há décadas. As
+            com suporte em pesquisa, as mesmas que fazem o aprendizado por passos pequenos funcionar há décadas. As
             folhas dão a estrutura. Mas nenhum método faz a sua parte por você: o progresso vem de
             aparecer, fazer a folha no rascunho e repetir com números novos. Sem atalhos.
           </p>

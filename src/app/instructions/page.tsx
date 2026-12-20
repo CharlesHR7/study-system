@@ -290,7 +290,7 @@ export default async function InstructionsPage() {
         </Card>
 
         {/* MATH FOR MECHANICS — secção própria do lançamento
-            (20/dez/2026, Charles): método Kumon, domínio 6/7 sozinho,
+            (20/dez/2026, Charles): método Hangar (passos pequenos, mãozinha a sumir, aprender sozinho), domínio 6/7 sozinho,
             revisão, imprimir, preços/acesso (Math avulso, bundle
             Licença M + Math C$14,90/mês sem Inglês, bundle completo
             C$16,90/mês) e o aviso de que o bundle Licença M +
