@@ -66,6 +66,10 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   // English for Mechanics (aprovado Charles 19/dez/2026): sozinho
   // C$39,90 uma vez / 12 meses. Sem env, degrada bem.
   english: 'STRIPE_PRICE_ENGLISH',
+  // Math for Mechanics (aprovado Charles 19/dez/2026, deploy
+  // autorizado 20/dez/2026): sozinho C$39,90 uma vez / 12 meses,
+  // mesmo padrão do English. Sem env, degrada bem.
+  math: 'STRIPE_PRICE_MATH',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
@@ -104,6 +108,11 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   'easa-bundle': 'STRIPE_PRICE_EASA_BUNDLE_MONTHLY',
   // Bundle licença M + inglês C$14,90/mês (11,20+3,70).
   'english-bundle': 'STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY',
+  // Bundle licença M + inglês + matemática C$16,90/mês (14,90+2,00).
+  // O english-bundle C$14,90 fica como está (grandfathered, SEM
+  // matemática) — quem o tem e quer matemática compra o passe único
+  // 'math' como add-on, ou cancela e assina este.
+  'math-bundle': 'STRIPE_PRICE_MATH_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:

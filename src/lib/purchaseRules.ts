@@ -70,6 +70,13 @@ export function grantTargetsFor(product: string): string[] {
   if (product === 'easa-bundle') return [...EASA_LICENCES];
   if (product === 'english-bundle') return ['m', 'english'];
   if (product === 'english') return ['english'];
+  // Math for Mechanics (20/dez/2026): o bundle M + English + Math
+  // (C$16,90/mês) concede os três; o english-bundle C$14,90 NÃO
+  // ganha matemática (grandfathered). 'math' sozinho é o passe
+  // único de 12 meses (C$39,90) — add-on legítimo sobre o
+  // english-bundle mensal, porque não toca M nem English.
+  if (product === 'math-bundle') return ['m', 'english', 'math'];
+  if (product === 'math') return ['math'];
   if (product === 'anac-cel' || product === 'anac-gmp' || product === 'anac-avi') {
     return [product, 'anac-basico'];
   }
@@ -120,6 +127,7 @@ export type PurchaseDecision =
   | { kind: 'block-monthly'; coveredBy: string[] }
   | { kind: 'block-monthly-duplicate'; coveredBy: string[] }
   | { kind: 'block-english-bundle-overlap'; coveredBy: string[] }
+  | { kind: 'block-math-bundle-overlap'; coveredBy: string[] }
   | { kind: 'renew'; oneTimeTargets: string[] }
   | { kind: 'upgrade'; monthlyTargets: string[]; oneTimeTargets: string[] };
 
@@ -163,26 +171,51 @@ export function evaluatePurchase(args: {
     return { kind: 'allow' };
   }
   if (cov.monthlyTargets.length > 0) {
-    // English-bundle overlap (19/dez/2026, auditoria anti-duplicado):
-    // 'english' mensal só existe via english-bundle (M + English,
-    // C$14,90/mês) — não há mensal avulso de inglês. Um passe único
-    // que cobre M ou English mas NÃO os dois (m, english, bundle AME)
-    // não substitui esse mensal por inteiro: a selecção de
-    // cancelamento (subconjunto) deixava-o vivo e o aluno pagava o
-    // bundle inteiro outra vez pelo acesso já comprado. Bloqueia com
-    // explicação — o caminho é cancelar o bundle primeiro. Compras
-    // que não tocam M/English (e, s, FAA…) seguem normais.
-    const englishMonthly = args.rows.some(
-      (r) =>
-        r.licenseId === 'english' &&
-        r.plan === 'premium' &&
-        r.planType === 'monthly' &&
-        (r.expiresAtMs === null || r.expiresAtMs > args.nowMs),
-    );
-    const touchesBundle = targets.includes('m') || targets.includes('english');
-    const replacesBundle = targets.includes('m') && targets.includes('english');
-    if (englishMonthly && touchesBundle && !replacesBundle) {
-      return { kind: 'block-english-bundle-overlap', coveredBy: cov.monthlyTargets };
+    // Bundle overlap (19/dez/2026, auditoria anti-duplicado;
+    // generalizado 20/dez/2026 para o Math): 'english' mensal só
+    // existe via english-bundle (M + English, C$14,90/mês) ou via
+    // math-bundle (M + English + Math, C$16,90/mês), e 'math'
+    // mensal só existe via math-bundle — não há mensal avulso de
+    // inglês nem de matemática. Por isso a linha mensal de 'math'
+    // identifica o math-bundle, e a de 'english' sem 'math'
+    // identifica o english-bundle. Um passe único que toca o bundle
+    // mensal mas NÃO o substitui por inteiro (m, english, math,
+    // bundle AME sobre qualquer um deles) não o cancela: a selecção
+    // de cancelamento (subconjunto) deixava-o vivo e o aluno pagava
+    // o bundle inteiro outra vez pelo acesso já comprado. Bloqueia
+    // com explicação — o caminho é cancelar o bundle primeiro.
+    // Compras que não tocam o bundle seguem normais: em particular
+    // 'math' único sobre o english-bundle mensal é ADD-ON legítimo
+    // (não toca M/English, nem sequer entra aqui: cov.monthlyTargets
+    // vem vazio) e e/s/FAA… idem sobre qualquer bundle.
+    const hasMonthlyRow = (licenseId: string) =>
+      args.rows.some(
+        (r) =>
+          r.licenseId === licenseId &&
+          r.plan === 'premium' &&
+          r.planType === 'monthly' &&
+          (r.expiresAtMs === null || r.expiresAtMs > args.nowMs),
+      );
+    const mathMonthly = hasMonthlyRow('math');
+    const englishMonthly = hasMonthlyRow('english');
+    // O bundle mensal vivo e os alvos que ele cobre: math-bundle
+    // manda quando há 'math' mensal (o english mensal é dele).
+    const bundleTargets = mathMonthly
+      ? ['m', 'english', 'math']
+      : englishMonthly
+        ? ['m', 'english']
+        : null;
+    if (bundleTargets) {
+      const touchesBundle = bundleTargets.some((t) => targets.includes(t));
+      const replacesBundle = bundleTargets.every((t) => targets.includes(t));
+      if (touchesBundle && !replacesBundle) {
+        return {
+          kind: mathMonthly
+            ? 'block-math-bundle-overlap'
+            : 'block-english-bundle-overlap',
+          coveredBy: cov.monthlyTargets,
+        };
+      }
     }
     return {
       kind: 'upgrade',

@@ -46,7 +46,7 @@ import { notifyOwnerOfPurchase } from '@/lib/purchaseNotify';
 const grantTargets = grantTargetsFor;
 
 function isBundleLicence(licence: string | null | undefined): boolean {
-  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle' || licence === 'english-bundle';
+  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle' || licence === 'english-bundle' || licence === 'math-bundle';
 }
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
@@ -739,7 +739,8 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     ) {
       // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
       // pra basic (bundle → as 5; faa-bundle → as 3 provas; anac-bundle
-      // → os 4 módulos; easa-bundle → as 4 trilhas). Só o `plan`
+      // → os 4 módulos; easa-bundle → as 4 trilhas; english-bundle →
+      // M+English; math-bundle → M+English+Math). Só o `plan`
       // muda: o logbook NÃO é tocado aqui (o conteúdo do logbook é
       // permanente e o acesso avulso dele tem o ramo próprio abaixo).
       // F17 (3/dez/2026): o rebaixamento só toca linhas que AINDA são
@@ -749,6 +750,12 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
       // passe único fica intocado. (Resolve a limitação conhecida
       // registada antes: o schema não distingue a origem do premium,
       // mas o planType da linha viva distingue a forma que a sustenta.)
+      // Math (20/dez/2026): o mesmo filtro protege o passe único de
+      // matemática comprado como add-on sobre o english-bundle — o
+      // fim desse bundle rebaixa M/English mensais e nunca encurta
+      // nem rebaixa a linha 'math' one-time; idem no ramo
+      // subscription.updated acima (só linhas monthly recebem o novo
+      // fim de período).
       const targets = grantTargets(licence);
       await prisma.licenseEntitlement.updateMany({
         where: { userId, licenseId: { in: targets }, planType: 'monthly' },

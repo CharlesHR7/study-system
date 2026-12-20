@@ -57,7 +57,14 @@ export type CheckoutProduct =
   | 'easa-b3'
   | 'easa-bundle'
   | 'english'
-  | 'english-bundle';
+  | 'english-bundle'
+  // Math for Mechanics (aprovado Charles 19/dez/2026): sozinho
+  // C$39,90 uma vez / 12 meses; bundle M + inglês + matemática
+  // C$16,90/mês (o english-bundle C$14,90 fica grandfathered, sem
+  // matemática). Fora do CHECKOUT_PRODUCTS/registo, como o inglês:
+  // os preços entram à mão nos mapas abaixo.
+  | 'math'
+  | 'math-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -102,6 +109,8 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   ...registryOneTime((o) => o.founding),
   english: 'C$39.90',
   'english-bundle': 'C$14.90',
+  math: 'C$39.90',
+  'math-bundle': 'C$16.90',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
@@ -124,6 +133,7 @@ export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
     if (monthly) out[id] = monthly.founding;
   }
   out['english-bundle'] = 'C$14.90';
+  out['math-bundle'] = 'C$16.90';
   return out;
 })();
 

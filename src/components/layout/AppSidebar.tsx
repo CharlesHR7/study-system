@@ -200,6 +200,16 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         { label: 'English for Mechanics', href: ROUTES.english },
       ],
     },
+    {
+      // 20/dez/2026 (Charles): prateleira própria do Math for
+      // Mechanics, espelho da Shelf 07 do inglês.
+      id: 'math',
+      titleKey: 'shMath',
+      tag: 'SHELF 08',
+      items: [
+        { label: 'Math for Mechanics', href: ROUTES.math },
+      ],
+    },
   ];
 
   // Etapa 2 do redesign (16/dez/2026): a zona My Hangar passa a ser a

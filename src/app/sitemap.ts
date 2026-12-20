@@ -19,6 +19,7 @@ const PUBLIC_PATHS = [
   '/become-easa',
   '/sample-quiz',
   '/english-for-mechanics',
+  '/math-for-mechanics',
   '/handbook',
   '/become-ap',
   '/become-mma',

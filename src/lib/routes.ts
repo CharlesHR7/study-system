@@ -312,6 +312,8 @@ export const ROUTES = {
   // públicos hospedados pra download, sempre a edição atual.
   library: '/app/library',
   english: '/app/english',
+  // Math for Mechanics (20/dez/2026): Shelf 08, espelho do inglês.
+  math: '/app/math',
 
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',

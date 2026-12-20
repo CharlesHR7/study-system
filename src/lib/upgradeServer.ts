@@ -140,9 +140,11 @@ export async function resolveUpgrade(
 ): Promise<UpgradeResolution> {
   const nowMs = Date.now();
   const targets = grantTargetsFor(product);
-  // 'english' entra sempre: a guarda english-bundle-overlap precisa
-  // de ver a linha mensal de inglês mesmo comprando só M/bundle.
-  const rows = await loadEntitlementSnapshots(userId, [...targets, 'english']);
+  // 'english' e 'math' entram sempre: a guarda de overlap dos
+  // bundles precisa de ver as linhas mensais de inglês/matemática
+  // mesmo comprando só M/bundle (é a linha mensal de 'math' que
+  // distingue o math-bundle do english-bundle).
+  const rows = await loadEntitlementSnapshots(userId, [...targets, 'english', 'math']);
   const decision = evaluatePurchase({ rows, product, plan, nowMs });
   const empty: UpgradeResolution = {
     decision,

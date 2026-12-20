@@ -1,0 +1,40 @@
+/* Math for Mechanics — impressão A4 da folha (porte do styles.css
+   vanilla). Só é importado nas páginas/componentes math; o escopo é
+   .math-print-area: na impressão só a folha aparece, com linhas para
+   escrever a solução à mão. */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .math-print-area,
+  .math-print-area * {
+    visibility: visible;
+  }
+  .math-print-area {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    font-size: 13px;
+  }
+  .math-print-area .math-no-print {
+    display: none !important;
+  }
+  .math-print-area article,
+  .math-print-area section {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  .math-print-area input {
+    border: 0 !important;
+    border-bottom: 2px solid #000 !important;
+    border-radius: 0 !important;
+    width: 180px;
+  }
+  .math-print-area input::placeholder {
+    color: transparent;
+  }
+}

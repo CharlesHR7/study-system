@@ -18,6 +18,7 @@ import {
   Newspaper,
   DoorOpen,
   Plane,
+  Calculator,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -49,7 +50,7 @@ function Bullet({ children }: { children: React.ReactNode }) {
 export const metadata: Metadata = {
   title: 'How to Use Hangar 101',
   description:
-    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization and Continuing Training — the complete guide to the house.',
+    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization, Continuing Training, English for Mechanics and Math for Mechanics — the complete guide to the house.',
   alternates: { canonical: '/instructions' },
 };
 
@@ -285,6 +286,42 @@ export default async function InstructionsPage() {
                 <T k="insEasaCertP" />
               </p>
             </div>
+          </CardContent>
+        </Card>
+
+        {/* MATH FOR MECHANICS — secção própria do lançamento
+            (20/dez/2026, Charles): método Kumon, domínio 9/10,
+            revisão, imprimir, preços/acesso e o aviso de que o
+            bundle Licença M + Inglês (C$14,90/mês) não inclui o
+            Math. Texto nas 4 línguas (insMath*). */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Calculator className="h-5 w-5" />
+              <T k="insMathT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insMathD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insMath1" />
+              </Bullet>
+              <Bullet>
+                <T k="insMath2" />
+              </Bullet>
+              <Bullet>
+                <T k="insMath3" />
+              </Bullet>
+              <Bullet>
+                <T k="insMath4" />
+              </Bullet>
+              <Bullet>
+                <T k="insMath5" />
+              </Bullet>
+            </ul>
           </CardContent>
         </Card>
 

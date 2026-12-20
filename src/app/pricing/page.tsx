@@ -101,15 +101,17 @@ function Plan({
   subtitle,
   features,
   footer,
+  highlight,
 }: {
   title: string;
   price: string;
   subtitle: string;
   features: string[];
   footer?: React.ReactNode;
+  highlight?: boolean;
 }) {
   return (
-    <GlassCard>
+    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
       <div className="p-7 space-y-3">
         <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
@@ -321,6 +323,90 @@ function LogbookLine() {
         {fill(t('pvLogbookLine'), { price: ONE_TIME_PRICE.logbook })}
       </p>
       <LogbookBuy />
+    </div>
+  );
+}
+
+/**
+ * English & Math for Mechanics (20/dez/2026, Charles): as Shelves 07
+ * e 08 ganham cartões no /pricing — faltava até o cartão do inglês.
+ * Quatro cartões consistentes: inglês avulso, Math avulso, bundle
+ * Licença M + Inglês (C$14,90/mês, SEM Math — dito no cartão) e o
+ * bundle completo Licença M + Inglês + Math (C$16,90/mês, destacado).
+ * Preços dos mapas do checkoutClient (fonte da vitrine); Buy carrega
+ * produto+forma exactos pra revisão de compra, e os avulsos ligam
+ * também às amostras grátis públicas. Renderiza no Overview e no
+ * painel AME (um painel visível por vez — nunca duplicado no ecrã).
+ */
+function EnglishMathSection() {
+  const { t } = useLang();
+  const buy = (product: CheckoutProduct, plan: CheckoutPlan, price: string) => (
+    <Button asChild className="btn-amber w-full">
+      <Link href={checkoutReviewHref(product, plan)}>
+        {t('prBuy')} — {price}
+      </Link>
+    </Button>
+  );
+  const sample = (href: string, label: string) => (
+    <Button asChild variant="outline" className="btn-outline-light w-full">
+      <Link href={href}>{label}</Link>
+    </Button>
+  );
+  return (
+    <div className="space-y-4">
+      <ShelfCaption
+        shelf={`${t('shEnglish')} · ${t('shMath')}`}
+        caption={t('pvEngMathD')}
+      />
+      <div className="grid gap-6 md:grid-cols-2 items-start">
+        <Plan
+          title={t('shEnglish')}
+          price={ONE_TIME_PRICE.english}
+          subtitle={t('pvAloneSub')}
+          features={[t('pvEnglishF1'), t('pvEnglishFree')]}
+          footer={
+            <div className="space-y-2">
+              {buy('english', 'one-time', ONE_TIME_PRICE.english)}
+              {sample('/english-for-mechanics', t('hmEnglishCta'))}
+            </div>
+          }
+        />
+        <Plan
+          title={t('shMath')}
+          price={ONE_TIME_PRICE.math}
+          subtitle={t('pvAloneSub')}
+          features={[t('pvMathF1'), t('pvMathFree')]}
+          footer={
+            <div className="space-y-2">
+              {buy('math', 'one-time', ONE_TIME_PRICE.math)}
+              {sample('/math-for-mechanics', t('hmMathCta'))}
+            </div>
+          }
+        />
+        <Plan
+          title={t('pvBundleEnglishT')}
+          price={`${MONTHLY_PRICE['english-bundle']}${t('stPerMonth')}`}
+          subtitle={t('acnPlanMonthly')}
+          features={[t('pvBundleEnglishF1'), t('pvBundleNoMath')]}
+          footer={buy(
+            'english-bundle',
+            'monthly',
+            `${MONTHLY_PRICE['english-bundle']}${t('stPerMonth')}`,
+          )}
+        />
+        <Plan
+          title={t('pvBundleAllT')}
+          price={`${MONTHLY_PRICE['math-bundle']}${t('stPerMonth')}`}
+          subtitle={t('acnPlanMonthly')}
+          highlight
+          features={[t('pvBundleAllF1'), t('pvBundleAllF2')]}
+          footer={buy(
+            'math-bundle',
+            'monthly',
+            `${MONTHLY_PRICE['math-bundle']}${t('stPerMonth')}`,
+          )}
+        />
+      </div>
     </div>
   );
 }
@@ -552,6 +638,7 @@ function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
           </Button>
         </div>
       </div>
+      <EnglishMathSection />
     </div>
   );
 }
@@ -630,6 +717,8 @@ function AmePanel() {
         />
         <FreeCard />
       </div>
+
+      <EnglishMathSection />
 
       <LogbookLine />
     </div>
