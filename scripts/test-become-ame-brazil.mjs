@@ -133,5 +133,14 @@ check(
 );
 check('linha neutra de autorização de trabalho presente', (pt.bbWorkLine ?? '').includes('autorização de trabalho'));
 
+/* (6) os cinco ratings + PDF embalado para download (19/dez/2026) */
+check('ratings: título nomeia M1 M2 E S Balloons', ['M1', 'M2', 'E', 'S', 'Balloons'].every((w) => (pt.bbRatingsT ?? '').includes(w)));
+check('rating E: 1.000h eletrônica, SPE/AV, 48/12/6', ['1.000 horas', 'SPE', 'AV', '48 meses'].every((w) => (pt.bbRatingE ?? '').includes(w)));
+check('rating S: 550h, SPS/ST, 36/24/6', ['550 horas', 'SPS', 'ST', '36 meses', '24 na especialidade'].every((w) => (pt.bbRatingS ?? '').includes(w)));
+check('rating Balloons: fabricante, 120h, sem exame técnico, BREGS 25', ['fabricante', '120 horas', 'Não há exame técnico', 'BREGS', '25 questões'].every((w) => (pt.bbRatingB ?? '').includes(w)));
+check('passo 2: exames de todos os ratings', ['SPM', 'SPE', 'SPS', 'Balloons'].every((w) => (pt.bbStep2 ?? '').includes(w)));
+check('passo 3: experiência Balloons 120 horas', (pt.bbStep3 ?? '').includes('120 horas para Balloons'));
+check('página oferece o PDF embalado', page.includes('/guides/Guia-AME-Canada-Hangar101.pdf') && exists('public/guides/Guia-AME-Canada-Hangar101.pdf'));
+
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

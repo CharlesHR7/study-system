@@ -80,6 +80,14 @@ export default function BecomeAmeBrazilPage() {
                 <Badge>{t('baBadgeFree')}</Badge>
                 <Badge>{t('baBadgeInfo')}</Badge>
               </div>
+              <div className="pt-3">
+                <Button asChild className="btn-amber">
+                  <a href="/guides/Guia-AME-Canada-Hangar101.pdf" download className="flex items-center gap-2">
+                    <FileText className="h-4 w-4" />
+                    {t('bbCtaPdf')}
+                  </a>
+                </Button>
+              </div>
             </div>
           </div>
         </div>
@@ -118,6 +126,29 @@ export default function BecomeAmeBrazilPage() {
             </CardContent>
           </Card>
         </div>
+
+        {/* The five ratings — M1, M2, E, S and Balloons */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <BookOpen className="h-5 w-5" />
+              {t('bbRatingsT')}
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">{t('bbRatingsD')}</CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-3">
+            <ul className="text-sm text-[#334155] space-y-2">
+              <li>{t('bbRatingM1')}</li>
+              <li>{t('bbRatingM2')}</li>
+              <li>{t('bbRatingE')}</li>
+              <li>{t('bbRatingS')}</li>
+              <li>{t('bbRatingB')}</li>
+            </ul>
+            <div className="callout-amber">
+              <p className="text-sm text-[#0d213f]">{t('bbRatingsNote')}</p>
+            </div>
+          </CardContent>
+        </Card>
 
         {/* The pathway, step by step */}
         <Card className="card-std">
@@ -271,6 +302,12 @@ export default function BecomeAmeBrazilPage() {
                   <Mail className="h-4 w-4" />
                   {t('bbCtaHandbook')}
                 </Link>
+              </Button>
+              <Button asChild variant="outline" className="btn-outline-light">
+                <a href="/guides/Guia-AME-Canada-Hangar101.pdf" download className="flex items-center gap-2">
+                  <FileText className="h-4 w-4" />
+                  {t('bbCtaPdf')}
+                </a>
               </Button>
               <Button asChild variant="outline" className="btn-outline-light">
                 <Link href={ROUTES.becomeAme} className="flex items-center gap-2">
