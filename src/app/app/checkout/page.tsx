@@ -12,6 +12,8 @@ import {
   ONE_TIME_PRICE,
   REGULAR_PRICE,
   hasMonthly,
+  isMonthlyOnly,
+  normalizeCheckoutProduct,
   startCheckout,
   type CheckoutPlan,
   type CheckoutProduct,
@@ -103,6 +105,14 @@ function productName(t: TFn, p: string): string {
       return t('apEasaB3Name');
     case 'easa-bundle':
       return t('apEasaBundleName');
+    case 'english':
+      return t('shEnglish');
+    case 'math':
+      return t('shMath');
+    case 'english-bundle':
+      return t('pvBundleEnglishT');
+    case 'math-bundle':
+      return t('pvBundleAllT');
     default:
       // Cursos FAM: o título vem do registro de cursos (metadata),
       // como no catálogo e no /pricing — não há chave i18n por curso.
@@ -124,6 +134,7 @@ function productRowSubtitle(t: TFn, p: string): string {
   if (isFamProduct(p)) return `${t('coOneTime6')} ${oneTimePriceOf(p)}`;
   const cp = p as CheckoutProduct;
   if (cp === 'logbook') return `${ONE_TIME_PRICE[cp]} · ${t('coLogbookNote')}`;
+  if (isMonthlyOnly(cp)) return `${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
   if (hasMonthly(cp)) {
     return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[cp]} · ${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
   }
@@ -153,6 +164,10 @@ function isOwned(student: StudentState | null, p: string): boolean {
     return ALL_ANAC_KEYS.every(
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
     );
+  }
+  if (p === 'english-bundle' || p === 'math-bundle') {
+    const keys = p === 'math-bundle' ? ['m', 'english', 'math'] : ['m', 'english'];
+    return keys.every((k) => getLicenseExperience(student, k)?.plan === 'premium');
   }
   if (p === 'easa-bundle') {
     return ALL_EASA_KEYS.every(
@@ -215,13 +230,14 @@ function CheckoutReview() {
   const { t, lang } = useLang();
   const params = useSearchParams();
 
-  const rawProduct = params?.get('product') ?? '';
+  const rawProduct = normalizeCheckoutProduct(params?.get('product') ?? '');
   const initialProduct: string = isCheckoutSelectable(rawProduct)
     ? rawProduct
     : 'm';
   const initialPlan: CheckoutPlan =
-    params?.get('plan') === 'monthly' &&
-    hasMonthly(initialProduct as CheckoutProduct)
+    isMonthlyOnly(initialProduct) ||
+    (params?.get('plan') === 'monthly' &&
+      hasMonthly(initialProduct as CheckoutProduct))
       ? 'monthly'
       : 'one-time';
 
@@ -247,7 +263,8 @@ function CheckoutReview() {
 
   // Produto sem mensal (logbook, FAM) nunca fica com 'monthly' selecionado.
   useEffect(() => {
-    if (!hasMonthly(product as CheckoutProduct)) setPlan('one-time');
+    if (isMonthlyOnly(product)) setPlan('monthly');
+    else if (!hasMonthly(product as CheckoutProduct)) setPlan('one-time');
   }, [product]);
 
   useEffect(() => {
@@ -283,7 +300,7 @@ function CheckoutReview() {
   }, [monthlyBlocked, monthlyDuplicate, plan]);
 
   const owned = isOwned(student, product) && !hasMonthlyCoverage;
-  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook';
+  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook' && product !== 'english' && product !== 'math';
   const selectedBlocked = plan === 'monthly' && (monthlyBlocked || monthlyDuplicate);
 
   // A conta do upgrade vem do servidor (valores reais da subscrição);
@@ -507,12 +524,14 @@ function CheckoutReview() {
                 {t('plChoosePlan')}
               </div>
               <div className="space-y-2" role="radiogroup" aria-label={t('plChoosePlan')}>
-                <PlanOption
-                  active={plan === 'one-time'}
-                  onSelect={() => setPlan('one-time')}
-                  title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product as CheckoutProduct]}`}
-                  subtitle={t('plOneTimeLabel')}
-                />
+                {!isMonthlyOnly(product) ? (
+                  <PlanOption
+                    active={plan === 'one-time'}
+                    onSelect={() => setPlan('one-time')}
+                    title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product as CheckoutProduct]}`}
+                    subtitle={t('plOneTimeLabel')}
+                  />
+                ) : null}
                 <div className={monthlyBlocked || monthlyDuplicate ? 'pointer-events-none opacity-50' : undefined}>
                   <PlanOption
                     active={plan === 'monthly'}

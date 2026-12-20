@@ -39,7 +39,7 @@ export interface CheckoutGroup {
 }
 
 export interface CheckoutBlock {
-  family: FamilyId;
+  family: FamilyId | 'courses';
   /** Chave i18n do cabeçalho do bloco. */
   headerKey: DictKey;
   /** Chave i18n da descrição de uma linha sob o cabeçalho. */
@@ -98,7 +98,10 @@ export function purchasableFamProducts(): string[] {
   ).map((c) => c.product);
 }
 
-export const CHECKOUT_BLOCKS: CheckoutBlock[] = FAMILIES.map((family) => {
+const COURSE_PRODUCTS = ['english', 'math', 'english-bundle', 'math-bundle'];
+
+export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
+  ...FAMILIES.map((family) => {
   const products =
     family.id === 'fam'
       ? purchasableFamProducts()
@@ -113,7 +116,18 @@ export const CHECKOUT_BLOCKS: CheckoutBlock[] = FAMILIES.map((family) => {
         ? [{ products }]
         : groupsFor(family.products),
   };
-});
+  }),
+  {
+    family: 'courses',
+    headerKey: 'coBlockCourses',
+    descKey: 'coBlockCoursesDesc',
+    products: COURSE_PRODUCTS,
+    groups: [
+      { labelKey: 'coGroupCourses', products: ['english', 'math'] },
+      { labelKey: 'coGroupBundle', products: ['english-bundle', 'math-bundle'] },
+    ],
+  },
+];
 
 /** Todos os ids selecionáveis na revisão, na ordem dos blocos. */
 export const CHECKOUT_SELECTABLE: string[] = CHECKOUT_BLOCKS.flatMap(

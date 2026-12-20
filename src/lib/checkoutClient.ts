@@ -141,6 +141,18 @@ export function hasMonthly(product: CheckoutProduct): boolean {
   return !!MONTHLY_PRICE[product];
 }
 
+/** Bundles com cursos são só mensais — não existe passe único deles. */
+export function isMonthlyOnly(product: string): boolean {
+  return product === 'english-bundle' || product === 'math-bundle';
+}
+
+/** Aliases legíveis aceites na URL da revisão (nunca cair no default M). */
+export function normalizeCheckoutProduct(raw: string): string {
+  if (raw === 'bundle-english-math') return 'math-bundle';
+  if (raw === 'bundle-english') return 'english-bundle';
+  return raw;
+}
+
 /**
  * Destino do botão Buy: a revisão de compra dentro do app, já com o
  * produto e a forma escolhidos NA PÁGINA. Sem sessão, o middleware

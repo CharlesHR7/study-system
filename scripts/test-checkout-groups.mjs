@@ -83,9 +83,9 @@ const { CHECKOUT_BLOCKS, CHECKOUT_SELECTABLE, blockForProduct, isCheckoutSelecta
 
 // 1. Ordem e composição dos blocos
 check(
-  'ordem dos blocos: ame, faa, anac, easa, fam',
+  'ordem dos blocos: ame, faa, anac, easa, fam, courses',
   JSON.stringify(CHECKOUT_BLOCKS.map((b) => b.family)) ===
-    JSON.stringify(['ame', 'faa', 'anac', 'easa', 'fam']),
+    JSON.stringify(['ame', 'faa', 'anac', 'easa', 'fam', 'courses']),
   CHECKOUT_BLOCKS.map((b) => b.family).join(','),
 );
 const byFamily = Object.fromEntries(CHECKOUT_BLOCKS.map((b) => [b.family, b.products]));
@@ -131,8 +131,8 @@ check(
   new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
 );
 check(
-  'total selecionável = 21 licenças + 8 FAM = 29',
-  CHECKOUT_SELECTABLE.length === 29,
+  'total selecionável = 21 licenças + 8 FAM + 4 cursos/bundles = 33',
+  CHECKOUT_SELECTABLE.length === 33,
   String(CHECKOUT_SELECTABLE.length),
 );
 for (const p of client.CHECKOUT_PRODUCTS) {
@@ -149,17 +149,22 @@ check("?product=fam-atr72 → bloco fam", blockForProduct('fam-atr72')?.family =
 check("?product=m → bloco ame", blockForProduct('m')?.family === 'ame');
 check("?product=balloons → bloco ame", blockForProduct('balloons')?.family === 'ame');
 check('produto desconhecido → sem bloco', blockForProduct('nope') === undefined);
+for (const cp of ['english', 'math', 'english-bundle', 'math-bundle']) {
+  check(`?product=${cp} → bloco courses (nunca default M)`, blockForProduct(cp)?.family === 'courses' && isCheckoutSelectable(cp));
+}
+check('alias bundle-english-math → math-bundle', client.normalizeCheckoutProduct('bundle-english-math') === 'math-bundle');
+check('bundles de cursos são só mensais', client.isMonthlyOnly('english-bundle') && client.isMonthlyOnly('math-bundle') && !client.isMonthlyOnly('english') && !client.isMonthlyOnly('math'));
 
 // 5. i18n ×4 + página usa os blocos
 const i18n = read('src/lib/i18n.tsx');
-for (const key of ['coBlockAme', 'coBlockFaa', 'coBlockAnac', 'coBlockEasa', 'coBlockFam', 'coAccess6', 'coOneTime6']) {
+for (const key of ['coBlockAme', 'coBlockFaa', 'coBlockAnac', 'coBlockEasa', 'coBlockFam', 'coBlockCourses', 'coBlockCoursesDesc', 'coGroupCourses', 'coAccess6', 'coOneTime6']) {
   const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) || []).length;
   check(`i18n ${key} nas 4 línguas`, n === 4, `found ${n}`);
 }
 for (const b of CHECKOUT_BLOCKS) {
   check(
     `cabeçalho do bloco ${b.family} é uma chave coBlock*`,
-    /^coBlock(Ame|Faa|Anac|Easa|Fam)$/.test(b.headerKey),
+    /^coBlock(Ame|Faa|Anac|Easa|Fam|Courses)$/.test(b.headerKey),
     b.headerKey,
   );
 }
