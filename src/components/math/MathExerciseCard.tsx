@@ -1,120 +1,106 @@
 'use client';
-import type { MathCheckResult, MathExercise } from '@/lib/math/sheets.mjs';
+import { fadingSteps, hintLadder, type MathCheckResult, type MathExercise } from '@/lib/math/sheets.mjs';
 
-// Cartão de exercício — porte do exCard vanilla: ex. 1 passo a passo,
-// ex. 2 parcial (2 passos + lacuna), ex. 3 só dica, ex. 4–10 sozinho.
-// A mãozinha some; no rascunho faz-se a conta, aqui digita-se só a
-// solução.
+// Cartão de exercício — método Hangar refinado (20/dez/2026):
+// ex.1 exemplo resolvido ANOTADO (o porquê de cada passo); ex.2 quase
+// idêntico ao exemplo, falta só o ÚLTIMO passo; ex.3 faltam os DOIS
+// últimos passos (backward fading — a ajuda some de trás p/ frente);
+// ex.4–10 solo. Escada de ajuda em qualquer exercício travado:
+// pergunta → apontar o exemplo → exemplo paralelo → solução (acerto
+// com a solução vista não conta solo). Na correção, o certo fica
+// trancado e só o errado se mexe, até 100%.
+function StepText({ s }: { s: string }) {
+  return (
+    <>
+      {s.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/).map((frase, j) => (
+        <span key={j} className="block">{frase}</span>
+      ))}
+    </>
+  );
+}
+
 export default function MathExerciseCard({
-  ex,
-  i,
-  mode,
-  value,
-  onChange,
-  result,
+  ex, i, mode, value, onChange, result,
+  exampleEx = null, hintLevel = 0, onHint, locked = false,
 }: {
-  ex: MathExercise;
-  i: number;
-  mode: 'sheet' | 'review';
-  value: string;
-  onChange: (v: string) => void;
+  ex: MathExercise; i: number; mode: 'sheet' | 'review';
+  value: string; onChange: (v: string) => void;
   result?: MathCheckResult | null;
+  exampleEx?: MathExercise | null;
+  hintLevel?: number; onHint?: (level: number) => void; locked?: boolean;
 }) {
   const guided = mode === 'sheet' && i < 3;
-  const kind =
-    mode === 'review'
-      ? 'Revisão'
-      : i === 0
-        ? 'Guiado · passo a passo — Guided'
-        : i === 1
-          ? 'Guiado · parcial — Guided'
-          : i === 2
-            ? 'Guiado · só dica — Hint only'
-            : 'Sozinho — Solo';
+  const kind = mode === 'review' ? 'Revisão — solo'
+    : i === 0 ? 'Exemplo resolvido e anotado — Worked example'
+    : i === 1 ? 'Quase igual ao exemplo · falta o último passo — Last step is yours'
+    : i === 2 ? 'Faltam os dois últimos passos — Last two steps are yours'
+    : 'Sozinho — Solo';
+  const fade = mode === 'sheet' ? fadingSteps(ex, i) : { shown: [], missing: 0 };
+  const ladder = hintLadder(ex, exampleEx);
+  const showLadder = !!onHint && !(mode === 'sheet' && i === 0);
   return (
-    <article
-      className={`rounded-[18px] border bg-white px-5 py-5 ${
-        result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'
-      }`}
-    >
+    <article className={`rounded-[18px] border bg-white px-5 py-5 ${result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'}`}>
       <header className="mb-2 flex items-center gap-2.5">
-        <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-[#0c1f3f] font-black text-white">
-          {i + 1}
-        </span>
+        <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-[#0c1f3f] font-black text-white">{i + 1}</span>
         <span className="text-xs font-extrabold uppercase tracking-[0.1em] text-orange-700">{kind}</span>
+        {locked ? <span className="text-xs font-bold text-green-700">✓ certo — trancado</span> : null}
       </header>
       <p className="mb-3 text-[17px] font-semibold text-slate-800">{ex.prompt}</p>
       {ex.svg ? (
-        <div
-          className="mb-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full"
-          dangerouslySetInnerHTML={{ __html: ex.svg }}
-        />
+        <div className="mb-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: ex.svg }} />
       ) : null}
-      {mode === 'sheet' && i === 0 ? (
+      {mode === 'sheet' && i < 3 ? (
         <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">Passo a passo — lê e depois digita a solução:</p>
+          <p className="font-extrabold text-[#0c1f3f]">
+            {i === 0 ? 'Exemplo anotado — lê o porquê de cada passo, depois digita a solução:'
+              : i === 1 ? 'Quase idêntico ao exemplo — todos os passos menos o último:'
+              : 'Os primeiros passos estão cá — os dois últimos são seus:'}
+          </p>
           <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
-            {ex.steps.map((s, k) => (
-              <li key={k}>
-                {s
-                  .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/)
-                  .map((frase, j) => (
-                    <span key={j} className="block">
-                      {frase}
-                    </span>
-                  ))}
+            {fade.shown.map((s, k) => (<li key={k}><StepText s={s} /></li>))}
+            {fade.missing > 0 ? (
+              <li className="font-extrabold text-orange-700">
+                … {fade.missing === 1 ? 'o último passo é seu' : 'os dois últimos passos são seus'}: faça no rascunho e digite a solução.
               </li>
-            ))}
+            ) : null}
           </ol>
         </div>
       ) : null}
-      {mode === 'sheet' && i === 1 ? (
-        <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">Começo guiado — complete você:</p>
-          <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
-            {ex.steps.slice(0, 2).map((s, k) => (
-              <li key={k}>
-                {s
-                  .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/)
-                  .map((frase, j) => (
-                    <span key={j} className="block">
-                      {frase}
-                    </span>
-                  ))}
-              </li>
-            ))}
-            <li className="font-extrabold text-orange-700">
-              … agora você: faça a conta no rascunho e digite a solução.
-            </li>
-          </ol>
+      {showLadder ? (
+        <div className="math-no-print mb-3 space-y-2">
+          {ladder.slice(0, hintLevel).map((rung) => (
+            <div key={rung.kind} className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-slate-700">
+              <p className="font-extrabold text-[#0c1f3f]">💡 {rung.title}</p>
+              <p className="mt-0.5">{rung.body}</p>
+              {rung.steps?.length ? (
+                <ol className="mt-1 list-decimal space-y-1.5 pl-5">
+                  {rung.steps.map((s, k) => (<li key={k}><StepText s={s} /></li>))}
+                </ol>
+              ) : null}
+            </div>
+          ))}
+          {hintLevel < ladder.length ? (
+            <button type="button" onClick={() => onHint?.(hintLevel + 1)} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-orange-700">
+              {hintLevel === 0 ? 'Travei — ajuda aos poucos'
+                : hintLevel === 1 ? 'Ainda travado — aponta o exemplo'
+                : hintLevel === 2 ? 'Mostra um exemplo paralelo'
+                : 'Mostra a solução (não conta solo)'}
+            </button>
+          ) : null}
         </div>
-      ) : null}
-      {mode === 'sheet' && i === 2 ? (
-        <p className="mb-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-slate-700">
-          💡 Dica: {ex.hint}
-        </p>
       ) : null}
       <label className="flex flex-wrap items-center gap-2.5">
         <span className="text-sm font-extrabold uppercase tracking-wide text-slate-500">Solução · Solution</span>
-        <input
-          inputMode="decimal"
-          autoComplete="off"
-          value={value}
+        <input inputMode="decimal" autoComplete="off" value={value} disabled={locked}
           onChange={(e) => onChange(e.target.value)}
           placeholder="só a solução · solution only"
           aria-label={`Solução do exercício ${i + 1}`}
-          className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0c1f3f] focus:border-[#0c1f3f] focus:outline-none"
-        />
+          className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0c1f3f] focus:border-[#0c1f3f] focus:outline-none disabled:bg-green-50 disabled:text-green-800" />
         <b className="text-[#0c1f3f]">{ex.unit}</b>
       </label>
       {result ? (
-        <p
-          className={`math-no-print mt-3 rounded-xl px-4 py-3 font-semibold ${
-            result.ok ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
-          }`}
-        >
-          {result.ok ? '✓ ' : '✗ '}
-          {result.msg}
+        <p className={`math-no-print mt-3 rounded-xl px-4 py-3 font-semibold ${result.ok ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
+          {result.ok ? '✓ ' : '✗ '}{result.msg}
         </p>
       ) : null}
     </article>

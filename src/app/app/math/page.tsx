@@ -17,9 +17,9 @@ export default async function MathCoursePage() {
           A matemática que as provas cobram, folha a folha.
         </h1>
         <p className="mt-3 max-w-2xl text-slate-200">
-          84 folhas em 6 níveis, pelo método Hangar — folhas em passos pequenos, mãozinha a sumir, aprender sozinho: <b>3 exercícios guiados com a mãozinha a sumir,
-          7 sozinho</b>, números novos a cada tentativa. Faça no seu rascunho e digite só a
-          solução. Domínio: <b>6 dos 7 sozinho</b> (os guiados não mascaram) — e a folha volta na revisão espaçada. Só a matemática da
+          84 folhas em 6 níveis, pelo método Hangar — folhas em passos pequenos, mãozinha a sumir, aprender sozinho: <b>exemplo anotado, depois falta o último passo, depois os dois últimos,
+          7 sozinho</b> — uma mudança só por folha, números novos a cada tentativa. Faça no rascunho, digite só a
+          solução, corrija só os erros até 100%. Domínio: <b>6/7 sozinho na 1ª tentativa em 2 dias diferentes</b> — pacote do dia ≈20 min (1 folha nova + revisões), diagnóstico rápido para começar um passo abaixo do seu limite. Só a matemática da
           prova e do hangar: frações de calço, torque, lei de Ohm, peso e balanceamento.
         </p>
         <p className="mt-2 text-sm text-slate-200">

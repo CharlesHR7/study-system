@@ -14,7 +14,7 @@ import MathHero from '@/components/math/MathHero';
 export const metadata = {
   title: 'Math for Mechanics — 3 folhas grátis | Hangar 101',
   description:
-    'A matemática que as provas de mecânico cobram, pelo método Hangar — folhas em passos pequenos, mãozinha a sumir, aprender sozinho: 84 folhas, 3 exercícios guiados e 7 sozinho, números novos a cada tentativa. Três folhas completas grátis, sem conta.',
+    'A matemática que as provas de mecânico cobram, pelo método Hangar — uma mudança por folha, exemplo anotado e ajuda a sumir de trás para a frente, correção até 100%, domínio 6/7 sozinho em 2 dias: 84 folhas, pacote do dia de ~20 min. Três folhas completas grátis, sem conta.',
   alternates: { canonical: '/math-for-mechanics' },
 };
 
@@ -44,15 +44,17 @@ export default function MathForMechanicsPage() {
           <p className="mt-3 max-w-3xl text-slate-700">
             É o método Hangar, inspirado em folhas de passos pequenos, aplicado à matemática do mecânico — para aprender sozinho, no seu ritmo: nada de aula longa de teoria.
             Primeiro a ideia, explicada como quem ensina uma criança — depois a conta, devagar.
-            Você domina um padrão de cada vez, com números novos a cada tentativa, até fazer 6 dos 7 sozinho,
-            sem ajuda (os guiados não mascaram). A folha dominada volta na revisão espaçada (1→3→7→14→30 dias), para não
-            esquecer. Imprima a folha, faça no papel, confira aqui.
+            Cada folha muda uma coisa só em relação à anterior. Você domina um padrão de cada vez, com
+            números novos, até fazer 6 dos 7 sozinho na 1ª tentativa em 2 dias diferentes (os guiados
+            não mascaram). A folha dominada volta na revisão espaçada (1→3→7→14→30 dias). Pacote do
+            dia fechado, ~20 minutos: 1 folha nova + revisões — terminar é a vitória do dia. No curso,
+            um diagnóstico rápido coloca você um passo abaixo do seu limite, para partir fácil.
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {[
               [
                 'A mãozinha que some',
-                'Ex. 1 resolvido passo a passo, ex. 2 parcial, ex. 3 só com dica. Do 4 ao 10, sozinho. Você nunca fica olhando para uma folha em branco sem saber por onde começar — e nunca fica dependente da ajuda.',
+                'Ex. 1 é o exemplo resolvido e anotado; o ex. 2 é quase idêntico e falta só o último passo; no ex. 3 faltam os dois últimos. Do 4 ao 10, sozinho. A ajuda some de trás para a frente — você nunca fica dependente dela.',
               ],
               [
                 'Números novos, sempre',
@@ -64,7 +66,7 @@ export default function MathForMechanicsPage() {
               ],
               [
                 'Rascunho seu, solução aqui',
-                'A conta faz-se no papel, como na prova. Aqui digita-se só a solução — vírgula decimal e fração valem. Errou? O feedback diz onde, inclusive a armadilha clássica de cada padrão.',
+                'A conta faz-se no papel, como na prova. Aqui digita-se só a solução. Verificar só assinala os erros: você corrige só os errados até 100%, e a solução só aparece após a 2ª falha. Travou? Escada de ajuda — pergunta, exemplo, exemplo paralelo, solução. A 1ª tentativa fica registada à parte.',
               ],
             ].map(([t, d]) => (
               <div key={t} className="rounded-2xl bg-slate-50 px-5 py-4">
@@ -77,7 +79,7 @@ export default function MathForMechanicsPage() {
             A escada: <b>Nível 0 · Sobrevivência</b> (13 folhas, grátis registado) →{' '}
             <b>Nível 1 · Medidas e fórmulas</b> → <b>Nível 2 · Geometria do hangar</b> →{' '}
             <b>Nível 3 · Física aplicada</b> → <b>Nível 4 · Elétrica e digital</b> →{' '}
-            <b>Nível 5 · Prova e hangar</b>. Sem garantia e sem magia: quem faz uma folha por dia
+            <b>Nível 5 · Prova e hangar</b>. Sem garantia e sem magia: quem fecha o pacote de ~20 min por dia
             domina a escada em três meses; quem não faz, não domina. Experimente as três amostras
             abaixo e sinta o método na própria mão.
           </p>

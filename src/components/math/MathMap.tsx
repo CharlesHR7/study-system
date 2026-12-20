@@ -2,11 +2,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
-  loadMathStore,
-  mathStreak,
-  mathToday,
+  loadMathStore, saveMathStore,
+  mathStreak, mathToday, mathMasteryDays,
   type MathStore,
 } from '@/lib/math/progress';
+import { SHEETS, generateSheet, makeSeed, checkAnswer } from '@/lib/math/sheets.mjs';
+import MathExerciseCard from './MathExerciseCard';
 import MathBuy from './MathBuy';
 import MathReview from './MathReview';
 
@@ -25,6 +26,9 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
   const [store, setStore] = useState<MathStore | null>(null);
   const [buyFor, setBuyFor] = useState<string | null>(null);
   const [refresh, setRefresh] = useState(0);
+  const [diag, setDiag] = useState<{ sheetId: string; title: string; prompt: string; answer: number; unit: string; steps: string[]; hint: string }[] | null>(null);
+  const [diagAnswers, setDiagAnswers] = useState<string[]>([]);
+  const [diagResult, setDiagResult] = useState<string | null>(null);
 
   useEffect(() => {
     setStore(loadMathStore());
@@ -44,20 +48,66 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
     const x = st(s.id);
     return !s.locked && x?.mastered && x.due && x.due <= mathToday();
   }).length;
-  const next = sheets.find((s) => !s.locked && !st(s.id)?.mastered);
+  const confirmDue = sheets.filter((s) => !s.locked && !st(s.id)?.mastered && mathMasteryDays(st(s.id)).length === 1 && st(s.id)?.due && st(s.id)!.due! <= mathToday());
+  const placementSheet = store.placement ? sheets.find((s) => s.id === store.placement!.sheetId && !s.locked) : undefined;
+  const next = sheets.find((s) => !s.locked && !st(s.id)?.mastered && mathMasteryDays(st(s.id)).length === 0)
+    || (placementSheet && !st(placementSheet.id)?.attempts ? placementSheet : undefined)
+    || sheets.find((s) => !s.locked && !st(s.id)?.mastered);
   // Dificuldades: tentadas, ainda não dominadas, mais tentativas primeiro.
   const struggling = sheets
-    .filter((s) => !s.locked && st(s.id)?.attempts && !st(s.id)?.mastered)
+    .filter((s) => !s.locked && st(s.id)?.attempts && !st(s.id)?.mastered && mathMasteryDays(st(s.id)).length === 0)
     .sort((a, b) => (st(b.id)?.attempts ?? 0) - (st(a.id)?.attempts ?? 0))
     .slice(0, 3);
+  const anyAttempt = sheets.some((s) => st(s.id)?.attempts);
+  const effectiveNext = !anyAttempt && placementSheet ? placementSheet : next;
+  const dailyReviews = sheets.filter((s) => { const x = st(s.id); return !s.locked && x?.mastered && x.due && x.due <= mathToday(); }).slice(0, 6);
+  const dailyDone = store.daily?.date === mathToday() && store.daily.doneNew && (dailyReviews.length === 0 || store.daily.doneReviews);
   const nextStep =
-    due > 0
-      ? `Primeiro a revisão de hoje (${due} folha${due > 1 ? 's' : ''} devida${due > 1 ? 's' : ''}) — é ela que faz o padrão ficar. Depois, a próxima folha nova.`
-      : mastered === 0
-        ? 'Comece pela Folha 1. Cada folha dominada (6 dos 7 sozinho) aproxima você da matemática aplicada à manutenção.'
-        : next
-          ? `Próximo passo: Folha ${next.id} · ${next.title}. Um padrão de cada vez, um pouco todo dia.`
-          : 'Todas as folhas ao seu alcance estão dominadas. Mantenha com as revisões.';
+    confirmDue.length > 0
+      ? `Confirmação de domínio hoje: Folha ${confirmDue[0].id} · ${confirmDue[0].title} — outro 6/7 sozinho na 1ª tentativa (números novos) e está dominada. Depois, o pacote do dia.`
+      : due > 0
+        ? `Primeiro a revisão de hoje (${due} folha${due > 1 ? 's' : ''} devida${due > 1 ? 's' : ''}) — é ela que faz o padrão ficar. Depois, a próxima folha nova.`
+        : mastered === 0 && !placementSheet
+          ? 'Comece pelo diagnóstico rápido (6 exercícios) ou pela Folha 1. Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes.'
+          : effectiveNext
+            ? `Próximo passo: Folha ${effectiveNext.id} · ${effectiveNext.title}. Um padrão de cada vez, um pouco todo dia.`
+            : 'Todas as folhas ao seu alcance estão dominadas. Mantenha com as revisões.';
+  function startDiagnostic() {
+    const unlocked = sheets.filter((s) => !s.locked);
+    const picks: typeof unlocked = [];
+    const step = Math.max(1, Math.floor(unlocked.length / 6));
+    for (let k = 0; k < unlocked.length && picks.length < 6; k += step) picks.push(unlocked[k]);
+    const items = picks.map((meta) => {
+      const sheet = SHEETS.find((x) => x.id === meta.id)!;
+      const ex = generateSheet(sheet, makeSeed(sheet.id))[3];
+      return { sheetId: meta.id, title: meta.title, prompt: ex.prompt, answer: ex.answer, unit: ex.unit, steps: ex.steps, hint: ex.hint };
+    });
+    setDiag(items); setDiagAnswers(Array(items.length).fill('')); setDiagResult(null);
+  }
+  function finishDiagnostic() {
+    if (!diag) return;
+    const probes = diag.map((d, i) => ({ sheetId: d.sheetId, ok: checkAnswer(d as never, diagAnswers[i] || '').ok }));
+    const firstFail = probes.findIndex((p) => !p.ok);
+    const unlocked = sheets.filter((s) => !s.locked);
+    // partida um passo abaixo do limite: folha anterior à 1ª falha
+    let startId = unlocked[0].id;
+    if (firstFail === -1) startId = diag[diag.length - 1].sheetId;
+    else if (firstFail > 0) {
+      const failIdx = unlocked.findIndex((s) => s.id === diag[firstFail].sheetId);
+      startId = unlocked[Math.max(0, failIdx - 1)].id;
+    }
+    const store2 = loadMathStore();
+    store2.placement = { sheetId: startId, date: mathToday(), probes };
+    saveMathStore(store2);
+    const startSheet = sheets.find((s) => s.id === startId);
+    setDiagResult(`Diagnóstico: ${probes.filter((p) => p.ok).length}/${probes.length} certos. Você começa um passo abaixo do seu limite — Folha ${startId} · ${startSheet?.title} — para partir fácil e subir sem travar. Folhas anteriores ficam abertas se quiser confirmar.`);
+    setDiag(null); setRefresh((r) => r + 1);
+  }
+  function planDaily() {
+    const store2 = loadMathStore();
+    store2.daily = { date: mathToday(), newSheetId: effectiveNext?.id ?? null, reviewIds: dailyReviews.map((s) => s.id), doneNew: false, doneReviews: dailyReviews.length === 0 };
+    saveMathStore(store2); setRefresh((r) => r + 1);
+  }
 
   return (
     <div className="space-y-6">
@@ -87,6 +137,34 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
         <p className="mt-4 rounded-2xl bg-sky-50 px-4 py-3 font-semibold text-[#0c1f3f]">
           {nextStep}
         </p>
+        <div className="mt-3 rounded-2xl border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0c1f3f]">📦 Pacote de hoje · ~20 min {dailyDone ? '— feito ✓ vitória do dia' : ''}</p>
+          <p className="mt-1 text-sm text-slate-600">
+            1 folha nova (≈12 min){confirmDue.length ? ` + confirmação da Folha ${confirmDue[0].id}` : ''} + {dailyReviews.length} revisão(ões) curta(s) (≈1–2 min cada). Fechar o pacote é a vitória do dia — mais que isso é bónus, não obrigação.
+          </p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {confirmDue[0] ? (<Link href={`/app/math/${confirmDue[0].id}`} className="rounded-full bg-amber-500 px-4 py-1.5 text-sm font-extrabold text-white">Confirmar: Folha {confirmDue[0].id}</Link>) : null}
+            {effectiveNext ? (<Link href={`/app/math/${effectiveNext.id}`} onClick={planDaily} className="rounded-full bg-[#0c1f3f] px-4 py-1.5 text-sm font-extrabold text-white">Nova: Folha {effectiveNext.id} · {effectiveNext.title}</Link>) : null}
+            {!anyAttempt && !store.placement ? (
+              <button onClick={startDiagnostic} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">Diagnóstico rápido (6 exercícios)</button>
+            ) : null}
+            {store.placement ? <span className="rounded-full bg-sky-50 px-4 py-1.5 text-sm font-bold text-[#0c1f3f]">Partida pelo diagnóstico: Folha {store.placement.sheetId}</span> : null}
+          </div>
+          {diagResult ? <p className="mt-2 rounded-xl bg-green-50 px-3 py-2 text-sm font-semibold text-green-800">{diagResult}</p> : null}
+          {diag ? (
+            <div className="mt-3 space-y-3">
+              <p className="text-sm font-semibold text-slate-600">Diagnóstico: 6 exercícios solo, sem ajuda, do fácil ao difícil. Errou não é nota — só marca onde começar, um passo abaixo do limite.</p>
+              {diag.map((d, i) => (
+                <div key={d.sheetId}>
+                  <p className="text-sm font-extrabold text-orange-700">Sonda {i + 1}/6 · padrão da Folha {d.sheetId}</p>
+                  <MathExerciseCard ex={d as never} i={i} mode="review" value={diagAnswers[i] || ''}
+                    onChange={(v) => setDiagAnswers((a) => { const c = [...a]; c[i] = v; return c; })} />
+                </div>
+              ))}
+              <button onClick={finishDiagnostic} className="rounded-full bg-[#0c1f3f] px-6 py-3 font-extrabold text-white">Ver onde começo</button>
+            </div>
+          ) : null}
+        </div>
         {struggling.length ? (
           <div className="mt-3">
             <p className="text-sm font-extrabold uppercase tracking-wide text-orange-700">
@@ -106,12 +184,9 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
           </div>
         ) : null}
         <div className="mt-4 flex flex-wrap gap-2.5">
-          {next ? (
-            <Link
-              href={`/app/math/${next.id}`}
-              className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white"
-            >
-              Continuar: Folha {next.id} · {next.title}
+          {effectiveNext ? (
+            <Link href={`/app/math/${effectiveNext.id}`} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white">
+              Continuar: Folha {effectiveNext.id} · {effectiveNext.title}
             </Link>
           ) : null}
           <MathReview
@@ -130,20 +205,24 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
           Como funciona <small className="text-sm font-semibold text-slate-500">How it works</small>
         </summary>
         <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-slate-700">
+          <li>Uma <b>mudança só por folha</b> em relação à anterior — passo pequeno, sem saltos.</li>
           <li>
-            <b>Ex. 1</b> resolvido passo a passo, sem pressa e sem jargão — leia o porquê de
-            cada passo.
+            <b>Ex. 1</b> exemplo resolvido e anotado (o porquê de cada passo); <b>ex. 2</b> quase
+            igual, falta o último passo; <b>ex. 3</b> faltam os dois últimos — a ajuda some de
+            trás para a frente.
           </li>
           <li>
-            <b>Ex. 2</b> parcial, <b>ex. 3</b> só com dica — a mãozinha some.
+            <b>Ex. 4–10</b> sozinho, no rascunho. Travou? Escada de ajuda: pergunta → apontar o
+            exemplo → exemplo paralelo → solução (acerto com solução vista não conta solo).
           </li>
           <li>
-            <b>Ex. 4–10</b> sozinho, no rascunho. Aqui só a solução (vírgula decimal vale, fração
-            vale).
+            Verificar só <b>assinala os erros</b>: corrija só os errados até 100% (solução só após
+            a 2ª falha). A <b>1ª tentativa</b> fica registada à parte.
           </li>
           <li>
-            <b>Domínio = 6 dos 7 sozinho</b> com números novos — os guiados são aprendizagem e
-            não mascaram. A folha dominada volta na revisão espaçada (1→3→7→14→30 dias).
+            <b>Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes</b>, números novos. Depois
+            volta na revisão espaçada (1→3→7→14→30 dias). Pacote do dia ≈20 min: 1 folha nova +
+            revisões.
           </li>
           <li>
             Cada tentativa tem <b>semente</b> (ex. F37-8K2Q): mesma semente = mesmos exercícios,
@@ -188,9 +267,11 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                       <small className="text-slate-500">
                         {sh.level} · {sh.en}
                         {s?.attempts ? ` · melhor sozinho ${s.bestSolo ?? '—'}/7` : ''}
-                        {s?.due && s.mastered
-                          ? ` · revisão ${s.due <= mathToday() ? 'hoje' : s.due}`
-                          : ''}
+                        {s && !s.mastered && mathMasteryDays(s).length === 1
+                          ? ` · ✅ 1.º dia de domínio — confirmar ${s.due && s.due <= mathToday() ? 'hoje' : s.due ?? ''}`
+                          : s?.due && s.mastered
+                            ? ` · revisão ${s.due <= mathToday() ? 'hoje' : s.due}`
+                            : ''}
                         {sh.locked ? ' · toque para desbloquear' : ''}
                       </small>
                     </span>

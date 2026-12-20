@@ -6,19 +6,39 @@ export const MATH_STORE_KEY = 'math-for-mechanics-completo-v1';
 export const MATH_INTERVALS = [1, 3, 7, 14, 30];
 export const MATH_SAMPLE_IDS = ['3', '11A', '37'];
 
+export interface MathTelemetry {
+  date: string;
+  seed: string;
+  seconds: number;
+  firstGuided: number;
+  firstSolo: number;
+  errorsByKind: Record<string, number>;
+  hintsUsed: number;
+  hintMax: number;
+  corrections: number;
+  correctedTo100: boolean;
+}
 export interface MathSheetState {
   attempts: number;
   best: number;
   bestSolo?: number;
   lastSolo?: number;
+  /** 1ª tentativa registada à parte da correção até 100% */
+  firstAttemptSolo?: number;
+  firstAttemptDate?: string;
+  /** dias distintos com 6/7 solo na 1ª tentativa; domínio = 2 dias */
+  masteryDays?: string[];
   mastered: boolean;
   interval: number;
   due: string | null;
   seeds: string[];
+  telemetry?: MathTelemetry[];
 }
 export interface MathStore {
   sheets: Record<string, MathSheetState>;
   days: string[];
+  placement?: { sheetId: string; date: string; probes: { sheetId: string; ok: boolean }[] };
+  daily?: { date: string; newSheetId: string | null; reviewIds: string[]; doneNew?: boolean; doneReviews?: boolean };
 }
 
 export const mathToday = () => new Date().toISOString().slice(0, 10);
@@ -31,7 +51,7 @@ export function mathAddDays(d: string, n: number): string {
 export function loadMathStore(): MathStore {
   try {
     const raw = JSON.parse(localStorage.getItem(MATH_STORE_KEY) || '{}');
-    return { sheets: raw.sheets || {}, days: raw.days || [] };
+    return { sheets: raw.sheets || {}, days: raw.days || [], placement: raw.placement, daily: raw.daily };
   } catch {
     return { sheets: {}, days: [] };
   }
@@ -62,4 +82,18 @@ export function mathStreak(store: MathStore): number {
 }
 export function mathMarkToday(store: MathStore): void {
   if (!store.days.includes(mathToday())) store.days.push(mathToday());
+}
+
+/** Telemetria local por folha (neste aparelho): erros/tempo/dicas/1ª tentativa. */
+export function mathRecordTelemetry(s: MathSheetState, t: MathTelemetry): void {
+  s.telemetry = [...(s.telemetry || []), t].slice(-20);
+}
+export function mathMasteryDays(s?: MathSheetState): string[] {
+  if (!s) return [];
+  if (s.masteryDays?.length) return [...new Set(s.masteryDays)];
+  // quem já tinha dominado na regra antiga (1 dia) fica dominado
+  return s.mastered ? ['legacy', 'legacy-2'] : [];
+}
+export function mathNeedsConfirmation(s?: MathSheetState): boolean {
+  return !!s && !s.mastered && mathMasteryDays(s).length === 1;
 }

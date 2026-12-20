@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import {
   SHEETS,
   generateReview,
+  generateSheet,
   makeSeed,
   checkAnswer,
   type MathCheckResult,
@@ -27,6 +28,7 @@ interface ReviewItem {
   sheet: MathSheet;
   seed: string;
   ex: MathExercise;
+  exampleEx: MathExercise;
 }
 
 export default function MathReview({
@@ -40,6 +42,9 @@ export default function MathReview({
   const [items, setItems] = useState<ReviewItem[] | null>(null);
   const [answers, setAnswers] = useState<string[]>([]);
   const [results, setResults] = useState<MathCheckResult[] | null>(null);
+  const [phase, setPhase] = useState<'first' | 'correction' | 'revealed' | 'done'>('first');
+  const [hintLevels, setHintLevels] = useState<number[]>([]);
+  const [firstScore, setFirstScore] = useState<number | null>(null);
 
   useEffect(() => {
     const store = loadMathStore();
@@ -65,37 +70,54 @@ export default function MathReview({
     if (!pool.length) return;
     const next = pool.slice(0, 6).map((sh) => {
       const seed = makeSeed(sh.id);
-      return { sheet: sh, seed, ex: generateReview(sh, seed) };
+      return { sheet: sh, seed, ex: generateReview(sh, seed), exampleEx: generateSheet(sh, seed)[0] };
     });
     setItems(next);
     setAnswers(Array(next.length).fill(''));
-    setResults(null);
+    setResults(null); setPhase('first'); setFirstScore(null);
+    setHintLevels(Array(next.length).fill(0));
   }
 
   function check() {
     if (!items) return;
-    if (results) {
-      setItems(null);
-      setResults(null);
-      onDone?.();
+    if (phase === 'done') {
+      setItems(null); setResults(null); onDone?.(); return;
+    }
+    if (phase === 'first') {
+      // 1ª tentativa manda no intervalo; verificar só assinala
+      const res = items.map((it, i) => checkAnswer(it.ex, answers[i] || ''));
+      const store = loadMathStore();
+      items.forEach((it, i) => {
+        const s = mathSheetState(store, it.sheet.id);
+        const soloOk = res[i].ok && (hintLevels[i] ?? 0) < 4;
+        if (soloOk) {
+          s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
+          s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
+        } else {
+          s.interval = 1;
+          s.due = mathAddDays(mathToday(), 1);
+        }
+      });
+      mathMarkToday(store);
+      if (store.daily?.date === mathToday()) store.daily.doneReviews = true;
+      saveMathStore(store);
+      setResults(res);
+      setFirstScore(res.filter((r) => r.ok).length);
+      setPhase(res.every((r) => r.ok) ? 'done' : 'correction');
+      setDueCount(0);
       return;
     }
-    const res = items.map((it, i) => checkAnswer(it.ex, answers[i] || ''));
-    const store = loadMathStore();
-    items.forEach((it, i) => {
-      const s = mathSheetState(store, it.sheet.id);
-      if (res[i].ok) {
-        s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
-        s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
-      } else {
-        s.interval = 1;
-        s.due = mathAddDays(mathToday(), 1);
-      }
-    });
-    mathMarkToday(store);
-    saveMathStore(store);
+    const res = items.map((it, i) =>
+      results && results[i].ok ? results[i] : checkAnswer(it.ex, answers[i] || '', { reveal: phase === 'revealed' }));
+    if (res.every((r) => r.ok)) {
+      setResults(res); setPhase('done'); return;
+    }
+    if (phase === 'correction') {
+      // 2ª falha: solução visível só nos que restam
+      setResults(items.map((it, i) => (res[i].ok ? res[i] : checkAnswer(it.ex, answers[i] || '', { reveal: true }))));
+      setPhase('revealed'); return;
+    }
     setResults(res);
-    setDueCount(0);
   }
 
   if (!items) {
@@ -117,7 +139,7 @@ export default function MathReview({
         <p className="text-sm font-extrabold text-orange-700">Revisão espaçada · 1→3→7→14→30 dias</p>
         <h2 className="mt-1 text-2xl font-extrabold text-[#0c1f3f]">Revisão de hoje</h2>
         <p className="mt-1 text-slate-700">
-          Um exercício novo de cada padrão devido. Acertou, o intervalo cresce; errou, volta amanhã.
+          Um exercício novo de cada padrão devido A 1ª tentativa manda: acertou sozinho, o intervalo cresce; errou, volta amanhã. Depois corrija só os assinalados até 100% — a solução só aparece após a 2ª falha.
         </p>
       </header>
       {items.map((it, i) => (
@@ -138,6 +160,10 @@ export default function MathReview({
               })
             }
             result={results ? results[i] : null}
+            exampleEx={it.exampleEx}
+            hintLevel={hintLevels[i] ?? 0}
+            onHint={(lvl) => setHintLevels((h) => { const c = [...h]; c[i] = lvl; return c; })}
+            locked={phase !== 'first' && !!results?.[i]?.ok}
           />
         </div>
       ))}
@@ -146,18 +172,18 @@ export default function MathReview({
           onClick={check}
           className="flex-1 rounded-full bg-[#0c1f3f] px-6 py-4 text-lg font-extrabold text-white"
         >
-          {results ? 'Voltar ao mapa' : 'Conferir revisão'}
+          {phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
         </button>
       </div>
       {results ? (
         <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-5 shadow-sm">
           <h3 className="text-xl font-extrabold text-[#0c1f3f]">
-            Revisão: {score}/{items.length}
+            Revisão (1ª tentativa): {firstScore ?? score}/{items.length}{phase === 'done' ? ' · corrigida até 100%' : ''}
           </h3>
           <p className="mt-1 text-slate-700">
-            {score === items.length
-              ? 'Tudo certo — intervalos crescem.'
-              : 'Os que você errou voltam amanhã, sem drama.'}
+            {phase === 'done'
+              ? 'Tudo certo e corrigido até 100% — intervalos conforme a 1ª tentativa.'
+              : 'Corrija só os assinalados ✗ (os ✓ estão trancados). Os que errou na 1ª tentativa voltam amanhã, sem drama.'}
           </p>
         </section>
       ) : null}
