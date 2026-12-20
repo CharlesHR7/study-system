@@ -4,7 +4,7 @@ import { randomUUID } from 'crypto';
 
 import { prisma } from '@/lib/prisma';
 import { createAppNotification } from '@/lib/notifications';
-import { isRankingHidden } from '@/lib/meritServer';
+import { isRankingHidden, rankingDisplayName } from '@/lib/meritServer';
 import {
   compareStandings,
   courseMedalCourse,
@@ -61,6 +61,8 @@ type SessionRow = {
 type StandingRowDb = {
   userId: string;
   username: string | null;
+  fullName: string | null;
+  showRealName: boolean;
   email: string;
   bestPct: number;
   bestTier: string | null;
@@ -70,22 +72,45 @@ type StandingRowDb = {
   lastSubmittedAt: Date | null;
 };
 
-function displayName(u: { username: string | null; email: string }): string {
+function displayName(u: StandingRowDb): string {
+  return rankingDisplayName(u);
+}
+
+function publicUsername(u: { username: string | null; email: string }): string {
   return u.username?.trim() || u.email.split('@')[0];
 }
 
 async function loadStandingRow(userId: string, course: string): Promise<StandingRowDb | null> {
   try {
-    const rows = await prisma.$queryRaw<StandingRowDb[]>`
-      SELECT s."userId" AS "userId", u."username" AS "username", u."email" AS "email",
-             s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
-             s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
-             s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
-      FROM "CourseFinalStanding" s
-      JOIN "User" u ON u."id" = s."userId"
-      WHERE s."userId" = ${userId} AND s."course" = ${course}
-    `;
-    return rows[0] ?? null;
+    try {
+      const rows = await prisma.$queryRaw<StandingRowDb[]>`
+        SELECT s."userId" AS "userId", u."username" AS "username",
+               u."fullName" AS "fullName",
+               COALESCE(v."showRealName", false) AS "showRealName",
+               u."email" AS "email",
+               s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
+               s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
+               s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
+        FROM "CourseFinalStanding" s
+        JOIN "User" u ON u."id" = s."userId"
+        LEFT JOIN "MeritVisibility" v ON v."userId" = s."userId"
+        WHERE s."userId" = ${userId} AND s."course" = ${course}
+      `;
+      return rows[0] ?? null;
+    } catch {
+      const rows = await prisma.$queryRaw<
+        Omit<StandingRowDb, 'fullName' | 'showRealName'>[]
+      >`
+        SELECT s."userId" AS "userId", u."username" AS "username", u."email" AS "email",
+               s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
+               s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
+               s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
+        FROM "CourseFinalStanding" s
+        JOIN "User" u ON u."id" = s."userId"
+        WHERE s."userId" = ${userId} AND s."course" = ${course}
+      `;
+      return rows[0] ? { ...rows[0], fullName: null, showRealName: false } : null;
+    }
   } catch {
     return null;
   }
@@ -296,21 +321,44 @@ async function allStandings(
   includeHidden: boolean,
 ): Promise<StandingWithUser[]> {
   try {
-    const rows = await prisma.$queryRaw<StandingRowDb[]>`
-      SELECT s."userId" AS "userId", u."username" AS "username", u."email" AS "email",
-             s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
-             s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
-             s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
-      FROM "CourseFinalStanding" s
-      JOIN "User" u ON u."id" = s."userId"
-      LEFT JOIN "MeritVisibility" v ON v."userId" = s."userId"
-      WHERE s."course" = ${course} AND s."bestTier" IS NOT NULL
-        AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
-    `;
+    let rows: StandingRowDb[];
+    try {
+      rows = await prisma.$queryRaw<StandingRowDb[]>`
+        SELECT s."userId" AS "userId", u."username" AS "username",
+               u."fullName" AS "fullName",
+               COALESCE(v."showRealName", false) AS "showRealName",
+               u."email" AS "email",
+               s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
+               s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
+               s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
+        FROM "CourseFinalStanding" s
+        JOIN "User" u ON u."id" = s."userId"
+        LEFT JOIN "MeritVisibility" v ON v."userId" = s."userId"
+        WHERE s."course" = ${course} AND s."bestTier" IS NOT NULL
+          AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
+      `;
+    } catch {
+      const legacy = await prisma.$queryRaw<
+        Omit<StandingRowDb, 'fullName' | 'showRealName'>[]
+      >`
+        SELECT s."userId" AS "userId", u."username" AS "username", u."email" AS "email",
+               s."bestPct" AS "bestPct", s."bestTier" AS "bestTier",
+               s."attemptsToBest" AS "attemptsToBest", s."totalAttempts" AS "totalAttempts",
+               s."bestAt" AS "bestAt", s."lastSubmittedAt" AS "lastSubmittedAt"
+        FROM "CourseFinalStanding" s
+        JOIN "User" u ON u."id" = s."userId"
+        LEFT JOIN "MeritVisibility" v ON v."userId" = s."userId"
+        WHERE s."course" = ${course} AND s."bestTier" IS NOT NULL
+          AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
+      `;
+      rows = legacy.map((r) => ({ ...r, fullName: null, showRealName: false }));
+    }
     return rows
       .map((r) => ({
         userId: r.userId,
-        username: displayName(r),
+        username: publicUsername(r),
+        displayName: displayName(r),
+        showRealName: !!r.showRealName && !!r.fullName?.trim(),
         bestPct: r.bestPct,
         bestTier: r.bestTier as CourseTier,
         attemptsToBest: r.attemptsToBest,
@@ -337,6 +385,8 @@ export async function getCourseBoard(course: string, meUserId?: string): Promise
   const pub = await allStandings(course, false);
   const withMe = (r: StandingWithUser): CourseStanding => ({
     username: r.username,
+    displayName: r.displayName,
+    showRealName: r.showRealName,
     bestPct: r.bestPct,
     bestTier: r.bestTier,
     attemptsToBest: r.attemptsToBest,
@@ -356,7 +406,9 @@ export async function getCourseBoard(course: string, meUserId?: string): Promise
     if (mine && mine.bestTier) {
       const hidden = await isRankingHidden(meUserId);
       me = {
-        username: displayName(mine),
+        username: publicUsername(mine),
+        displayName: displayName(mine),
+        showRealName: !!mine.showRealName && !!mine.fullName?.trim(),
         bestPct: mine.bestPct,
         bestTier: mine.bestTier as CourseTier,
         attemptsToBest: mine.attemptsToBest,

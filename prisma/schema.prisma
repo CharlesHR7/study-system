@@ -327,12 +327,18 @@ model MeritEvent {
   @@index([world, userId])
 }
 
-// Opt-out do ranking: hidden = true tira o usuário dos quadros
-// públicos (o mérito continua valendo na caixa de medalhas dele).
+// Preferências dos quadros públicos: hidden = true tira o usuário
+// dos rankings (o mérito continua valendo na caixa de medalhas dele);
+// showRealName = true é o CONSENTIMENTO explícito para mostrar o
+// nome completo (User.fullName) em vez de só o username. Nasce
+// desligado: sem opt-in, nenhum nome real aparece. Coluna criada por
+// ~/workspace/hangar101/ranking-display-name-prod.sql; acesso RAW
+// SQL fail-soft (lib/meritServer.ts).
 model MeritVisibility {
-  userId    String   @id
-  hidden    Boolean  @default(false)
-  updatedAt DateTime @updatedAt
+  userId       String   @id
+  hidden       Boolean  @default(false)
+  showRealName Boolean  @default(false)
+  updatedAt    DateTime @updatedAt
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }

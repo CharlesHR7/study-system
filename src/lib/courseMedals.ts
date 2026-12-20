@@ -275,6 +275,9 @@ export function courseMedalCourse(slug: string | null | undefined): CourseMedalC
 /** Linha do Mural / standing de um aluno num curso. */
 export type CourseStanding = {
   username: string;
+  /** Nome exibido: completo só com opt-in; senão o username. */
+  displayName: string;
+  showRealName: boolean;
   /** Melhor percentual (só entra no Mural quem aprovou). */
   bestPct: number;
   /** Melhor escalão já alcançado (governa a posição). */

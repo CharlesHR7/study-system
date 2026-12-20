@@ -23,6 +23,7 @@ export default function MeritCard() {
   const { t } = useLang();
   const [medals, setMedals] = useState<MeritMedal[]>([]);
   const [hidden, setHidden] = useState(false);
+  const [showRealName, setShowRealName] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
@@ -34,6 +35,7 @@ export default function MeritCard() {
         if (!alive || !j?.ok) return;
         setMedals(j.medals ?? []);
         setHidden(!!j.hidden);
+        setShowRealName(!!j.showRealName);
       } catch {
         // fail-soft: cartão mostra o estado vazio
       } finally {
@@ -61,7 +63,12 @@ export default function MeritCard() {
         )}
 
         <div className="border-t border-[#e6ebf1] pt-4">
-          <RankingVisibilityToggle hidden={hidden} onChange={setHidden} />
+          <RankingVisibilityToggle
+            hidden={hidden}
+            onChange={setHidden}
+            showRealName={showRealName}
+            onShowRealNameChange={setShowRealName}
+          />
         </div>
 
         <Button

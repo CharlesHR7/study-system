@@ -170,7 +170,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
                   <li key={i} className="flex items-center gap-2 text-[13px]">
                     <span className="w-5 text-right font-bold text-[#64748b]">{i + 1}</span>
                     <span className="min-w-0 flex-1 truncate font-medium text-[#0d213f]">
-                      {r.username}
+                      {r.displayName || r.username}
                       {r.isMe ? ' ★' : ''}
                     </span>
                     <span>{t(COURSE_TIER_NAME_KEYS[r.bestTier])}</span>
@@ -187,7 +187,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
                 {data.board.recent.map((r, i) => (
                   <li key={i} className="flex items-center gap-2 text-[13px]">
                     <span className="min-w-0 flex-1 truncate font-medium text-[#0d213f]">
-                      {r.username}
+                      {r.displayName || r.username}
                       {r.isMe ? ' ★' : ''}
                     </span>
                     <span>{t(COURSE_TIER_NAME_KEYS[r.bestTier])}</span>

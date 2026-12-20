@@ -18,7 +18,8 @@
 //   3) 'exam_result' — resultado real de prova compartilhado
 //                      voluntariamente e aceito.
 // Volume bruto de estudo NUNCA conta (nada de grinding). Exibição por
-// nome de usuário, com opt-out.
+// nome de usuário, com opt-out; o nome completo só aparece com o
+// opt-in explícito do próprio usuário (showRealName, 19/dez/2026).
 //
 // Mundos de hoje: as 5 licenças do AME One. FAA/ANAC/EASA entram
 // depois como novas linhas deste registro (chave = o licenseId que o
@@ -90,6 +91,9 @@ export function isMeritKind(v: unknown): v is MeritKind {
 /** Linha do quadro público (Top 10) de um mundo. */
 export type MeritBoardRow = {
   username: string;
+  /** Nome exibido: completo só com opt-in; senão o username. */
+  displayName: string;
+  showRealName: boolean;
   events: number;
   byKind: Record<MeritKind, number>;
   isMe: boolean;
@@ -108,4 +112,5 @@ export type MeritStanding = {
   events: number;
   position: number | null; // 1-based, só se estiver no Top 10 público
   hidden: boolean;
+  showRealName: boolean;
 };

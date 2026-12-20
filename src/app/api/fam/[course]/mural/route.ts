@@ -9,7 +9,7 @@ export const runtime = 'nodejs';
 
 // GET /api/fam/<slug>/mural — o Mural completo do curso (K-17):
 // Top 20 de todos os tempos + 10 mais recentes + o standing do
-// próprio aluno. Usernames apenas; quem fez opt-out dos rankings
+// próprio aluno. Username por defeito, nome completo só com opt-in; quem fez opt-out dos rankings
 // (MeritVisibility) não aparece — as medalhas dele continuam na
 // vitrine privada. Fail-soft: sem as tabelas, quadro vazio.
 export async function GET(

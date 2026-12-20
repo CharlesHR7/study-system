@@ -103,7 +103,7 @@ export default function MuralClient({ slug }: { slug: string }) {
                     <Crown className="h-3.5 w-3.5" /> {t('cmMuralChampion')}
                   </p>
                   <p className="text-lg font-bold text-[#0d213f]">
-                    {champion.username}
+                    {champion.displayName || champion.username}
                     {champion.isMe ? ' ★' : ''}
                   </p>
                   <p className="text-sm text-[#334155]">
@@ -123,7 +123,7 @@ export default function MuralClient({ slug }: { slug: string }) {
               <ol className="divide-y divide-[#eef1f5]">
                 {board.top.map((r, i) => (
                   <li
-                    key={`${r.username}-${i}`}
+                    key={`${r.displayName || r.username}-${i}`}
                     className={`flex items-center gap-3 py-2.5 text-sm ${
                       r.isMe ? 'font-semibold text-[#0d213f]' : 'text-[#334155]'
                     }`}
@@ -132,7 +132,7 @@ export default function MuralClient({ slug }: { slug: string }) {
                       {i + 1}
                     </span>
                     <span className="min-w-0 flex-1 truncate">
-                      {r.username}
+                      {r.displayName || r.username}
                       {r.isMe ? ' ★' : ''}
                     </span>
                     <CourseTierChip
@@ -163,10 +163,10 @@ export default function MuralClient({ slug }: { slug: string }) {
               <ul className="flex flex-wrap gap-2">
                 {board.recent.map((r, i) => (
                   <li
-                    key={`${r.username}-${i}`}
+                    key={`${r.displayName || r.username}-${i}`}
                     className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1.5 text-xs text-[#334155]"
                   >
-                    <span className="font-semibold text-[#0d213f]">{r.username}</span>
+                    <span className="font-semibold text-[#0d213f]">{r.displayName || r.username}</span>
                     <span>
                       {t(COURSE_TIER_NAME_KEYS[r.bestTier])} · {r.bestPct}%
                     </span>

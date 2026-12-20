@@ -23,7 +23,8 @@ import { Button } from '@/components/ui/button';
 // Ranking por licença (Charles, 29/nov/2026; no ar 30/nov/2026):
 // Top 10 de MÉRITO por mundo — só os eventos que concedem a badge
 // (exame >90%, questão aceita no banco, resultado real aceito), cada
-// exame contando uma vez. Nomes de usuário, com opt-out. A porta é o
+// exame contando uma vez. Username por defeito, nome completo só com
+// opt-in do próprio, e opt-out total. A porta é o
 // troféu da barra superior do app.
 export default function RankingPage() {
   const { t } = useLang();
@@ -32,6 +33,7 @@ export default function RankingPage() {
   const [me, setMe] = useState<MeritStanding | null>(null);
   const [medals, setMedals] = useState<MeritMedal[]>([]);
   const [hidden, setHidden] = useState(false);
+  const [showRealName, setShowRealName] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
 
@@ -46,7 +48,10 @@ export default function RankingPage() {
       if (!res.ok || !j?.ok) throw new Error('load');
       setBoard(j.board ?? []);
       setMe(j.me ?? null);
-      if (j.me) setHidden(!!j.me.hidden);
+      if (j.me) {
+        setHidden(!!j.me.hidden);
+        setShowRealName(!!j.me.showRealName);
+      }
     } catch {
       setError(true);
       setBoard([]);
@@ -69,6 +74,7 @@ export default function RankingPage() {
         if (!alive || !j?.ok) return;
         setMedals(j.medals ?? []);
         setHidden(!!j.hidden);
+        setShowRealName(!!j.showRealName);
       } catch {
         // fail-soft
       }
@@ -180,7 +186,12 @@ export default function RankingPage() {
                   })()}
                   <span className="min-w-0">
                     <span className="block truncate text-sm font-semibold text-[#0d213f]">
-                      {row.username}
+                      {row.displayName || row.username}
+                      {row.showRealName && row.displayName !== row.username && (
+                        <span className="ml-2 text-xs font-medium text-[#64748b]">
+                          @{row.username}
+                        </span>
+                      )}
                       {row.isMe && (
                         <span className="ml-2 rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
                           {t('rkYou')}
@@ -225,7 +236,18 @@ export default function RankingPage() {
               )}
             </p>
             <div className="border-t border-[#e6ebf1] pt-4">
-              <RankingVisibilityToggle hidden={hidden} onChange={setHidden} />
+              <RankingVisibilityToggle
+                hidden={hidden}
+                onChange={(next) => {
+                  setHidden(next);
+                  loadBoard(world);
+                }}
+                showRealName={showRealName}
+                onShowRealNameChange={(next) => {
+                  setShowRealName(next);
+                  loadBoard(world);
+                }}
+              />
             </div>
           </CardContent>
         </Card>

@@ -43,6 +43,8 @@ import {
 type StandingRow = {
   userId: string;
   username: string | null;
+  fullName: string | null;
+  showRealName: boolean;
   email: string;
   events: number;
   byKind: Record<MeritKind, number>;
@@ -53,8 +55,24 @@ function emptyByKind(): Record<MeritKind, number> {
   return { exam: 0, question: 0, exam_result: 0 };
 }
 
-function displayName(u: { username: string | null; email: string }): string {
+/**
+ * Nome público nos quadros. Privacidade (19/dez/2026): o nome
+ * completo (User.fullName, recolhido para certificados) NUNCA é
+ * exibido por defeito — só com o opt-in explícito showRealName do
+ * próprio usuário. Sem opt-in (ou sem nome completo), username.
+ */
+export function rankingDisplayName(u: {
+  username: string | null;
+  fullName?: string | null;
+  showRealName?: boolean | null;
+  email: string;
+}): string {
+  if (u.showRealName && u.fullName?.trim()) return u.fullName.trim();
   return u.username?.trim() || u.email.split('@')[0];
+}
+
+function displayName(u: StandingRow): string {
+  return rankingDisplayName(u);
 }
 
 /**
@@ -101,6 +119,8 @@ export async function deleteMeritEvent(id: string): Promise<boolean> {
 type AggRow = {
   userId: string;
   username: string | null;
+  fullName: string | null;
+  showRealName: boolean;
   email: string;
   kind: string;
   events: number;
@@ -114,16 +134,36 @@ type AggRow = {
  */
 async function standings(world: string, includeHidden: boolean): Promise<StandingRow[]> {
   try {
-    const rows = await prisma.$queryRaw<AggRow[]>`
-      SELECT e."userId" AS "userId", u."username" AS "username", u."email" AS "email",
-             e."kind" AS "kind", COUNT(*)::int AS "events", MIN(e."createdAt") AS "firstAt"
-      FROM "MeritEvent" e
-      JOIN "User" u ON u."id" = e."userId"
-      LEFT JOIN "MeritVisibility" v ON v."userId" = e."userId"
-      WHERE e."world" = ${world}
-        AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
-      GROUP BY e."userId", u."username", u."email", e."kind"
-    `;
+    let rows: AggRow[];
+    try {
+      rows = await prisma.$queryRaw<AggRow[]>`
+        SELECT e."userId" AS "userId", u."username" AS "username",
+               u."fullName" AS "fullName",
+               COALESCE(v."showRealName", false) AS "showRealName",
+               u."email" AS "email",
+               e."kind" AS "kind", COUNT(*)::int AS "events", MIN(e."createdAt") AS "firstAt"
+        FROM "MeritEvent" e
+        JOIN "User" u ON u."id" = e."userId"
+        LEFT JOIN "MeritVisibility" v ON v."userId" = e."userId"
+        WHERE e."world" = ${world}
+          AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
+        GROUP BY e."userId", u."username", u."fullName", v."showRealName", u."email", e."kind"
+      `;
+    } catch {
+      // Coluna showRealName/fullName ainda não existe em produção:
+      // cai para a leitura antiga (só username) sem esvaziar o quadro.
+      const legacy = await prisma.$queryRaw<Omit<AggRow, 'fullName' | 'showRealName'>[]>`
+        SELECT e."userId" AS "userId", u."username" AS "username", u."email" AS "email",
+               e."kind" AS "kind", COUNT(*)::int AS "events", MIN(e."createdAt") AS "firstAt"
+        FROM "MeritEvent" e
+        JOIN "User" u ON u."id" = e."userId"
+        LEFT JOIN "MeritVisibility" v ON v."userId" = e."userId"
+        WHERE e."world" = ${world}
+          AND (${includeHidden} OR COALESCE(v."hidden", false) = false)
+        GROUP BY e."userId", u."username", u."email", e."kind"
+      `;
+      rows = legacy.map((r) => ({ ...r, fullName: null, showRealName: false }));
+    }
     const byUser = new Map<string, StandingRow>();
     for (const r of rows) {
       let s = byUser.get(r.userId);
@@ -131,6 +171,8 @@ async function standings(world: string, includeHidden: boolean): Promise<Standin
         s = {
           userId: r.userId,
           username: r.username,
+          fullName: r.fullName,
+          showRealName: !!r.showRealName,
           email: r.email,
           events: 0,
           byKind: emptyByKind(),
@@ -159,7 +201,9 @@ async function standings(world: string, includeHidden: boolean): Promise<Standin
 export async function getMeritBoard(world: string, meUserId?: string): Promise<MeritBoardRow[]> {
   const all = await standings(world, false);
   return all.slice(0, 10).map((s) => ({
-    username: displayName(s),
+    username: s.username?.trim() || s.email.split('@')[0],
+    displayName: displayName(s),
+    showRealName: s.showRealName && !!s.fullName?.trim(),
     events: s.events,
     byKind: s.byKind,
     isMe: !!meUserId && s.userId === meUserId,
@@ -173,7 +217,7 @@ export async function getMeritBoard(world: string, meUserId?: string): Promise<M
  * na caixa de medalhas dele).
  */
 export async function getMeritStanding(userId: string, world: string): Promise<MeritStanding> {
-  const hidden = await isRankingHidden(userId);
+  const { hidden, showRealName } = await getRankingPreferences(userId);
   const mine = await standings(world, true).then((all) => all.find((s) => s.userId === userId));
   const events = mine?.events ?? 0;
   let position: number | null = null;
@@ -182,7 +226,7 @@ export async function getMeritStanding(userId: string, world: string): Promise<M
     const idx = pub.findIndex((s) => s.userId === userId);
     if (idx >= 0 && idx < 10) position = idx + 1;
   }
-  return { world, events, position, hidden };
+  return { world, events, position, hidden, showRealName };
 }
 
 /** Caixa de medalhas: mundos onde o usuário tem ≥1 evento de mérito. */
@@ -198,15 +242,28 @@ export async function getUserMedals(userId: string): Promise<MeritMedal[]> {
   return medals;
 }
 
-export async function isRankingHidden(userId: string): Promise<boolean> {
+export type RankingPreferences = { hidden: boolean; showRealName: boolean };
+
+export async function getRankingPreferences(userId: string): Promise<RankingPreferences> {
   try {
-    const rows = await prisma.$queryRaw<{ hidden: boolean }[]>`
-      SELECT "hidden" FROM "MeritVisibility" WHERE "userId" = ${userId}
+    const rows = await prisma.$queryRaw<RankingPreferences[]>`
+      SELECT "hidden", "showRealName" FROM "MeritVisibility" WHERE "userId" = ${userId}
     `;
-    return rows[0]?.hidden ?? false;
+    return { hidden: !!rows[0]?.hidden, showRealName: !!rows[0]?.showRealName };
   } catch {
-    return false;
+    try {
+      const rows = await prisma.$queryRaw<{ hidden: boolean }[]>`
+        SELECT "hidden" FROM "MeritVisibility" WHERE "userId" = ${userId}
+      `;
+      return { hidden: !!rows[0]?.hidden, showRealName: false };
+    } catch {
+      return { hidden: false, showRealName: false };
+    }
   }
+}
+
+export async function isRankingHidden(userId: string): Promise<boolean> {
+  return (await getRankingPreferences(userId)).hidden;
 }
 
 export async function setRankingHidden(userId: string, hidden: boolean): Promise<boolean> {
@@ -219,6 +276,28 @@ export async function setRankingHidden(userId: string, hidden: boolean): Promise
     return true;
   } catch {
     return false; // tabela ainda não existe — o toggle passa a valer com o SQL
+  }
+}
+
+/**
+ * Consentimento para mostrar o nome completo nos quadros. Só grava
+ * com a coluna showRealName em produção; sem ela devolve false e a
+ * UI reverte o interruptor (nunca finge consentimento gravado).
+ */
+export async function setRankingShowRealName(
+  userId: string,
+  showRealName: boolean,
+): Promise<boolean> {
+  try {
+    await prisma.$executeRaw`
+      INSERT INTO "MeritVisibility" ("userId", "hidden", "showRealName", "updatedAt")
+      VALUES (${userId}, false, ${showRealName}, ${new Date()})
+      ON CONFLICT ("userId") DO UPDATE
+        SET "showRealName" = ${showRealName}, "updatedAt" = ${new Date()}
+    `;
+    return true;
+  } catch {
+    return false;
   }
 }
 

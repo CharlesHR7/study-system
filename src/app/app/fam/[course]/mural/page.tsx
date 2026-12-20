@@ -5,7 +5,7 @@ import { courseMedalCourse } from '@/lib/courseMedals';
 import MuralClient from '@/components/fam/MuralClient';
 
 // Mural do curso (K-17): ranking interno de conquistas de estudo —
-// Top 20 + mais recentes, usernames apenas, opt-out respeitado.
+// Top 20 + mais recentes, username por defeito (nome completo só com opt-in), opt-out respeitado.
 export default async function FamMuralPage({
   params,
 }: {

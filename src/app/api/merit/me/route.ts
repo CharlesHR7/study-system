@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
-import { getUserMedals, isRankingHidden } from '@/lib/meritServer';
+import { getRankingPreferences, getUserMedals } from '@/lib/meritServer';
 
 export const runtime = 'nodejs';
 
@@ -11,9 +11,14 @@ export async function GET() {
   const user = await getHubUser();
   if (!user) return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
 
-  const [medals, hidden] = await Promise.all([
+  const [medals, prefs] = await Promise.all([
     getUserMedals(user.id),
-    isRankingHidden(user.id),
+    getRankingPreferences(user.id),
   ]);
-  return NextResponse.json({ ok: true, medals, hidden });
+  return NextResponse.json({
+    ok: true,
+    medals,
+    hidden: prefs.hidden,
+    showRealName: prefs.showRealName,
+  });
 }
