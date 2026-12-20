@@ -43,16 +43,57 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   const [error, setError] = useState('');
   const [closed, setClosed] = useState(false);
   const recRef = useRef<any>(null); const startRef = useRef(0);
+  // Refs espelho: o onend do reconhecimento precisa do valor ATUAL
+  // (o state capturado no closure pode estar velho).
+  const heardRef = useRef(''); const errorRef = useRef('');
   const target = chunks[idx]?.[0] || '';
   useEffect(() => { const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition; setSupported(!!SR); }, []);
   useEffect(() => () => { try { recRef.current?.abort(); } catch {} try { speechSynthesis.cancel(); } catch {} }, []);
-
-  function speak(text: string, rate = 0.92) {
+  // Pré-carrega a lista de vozes: no Chrome ela chega assíncrona, e sem
+  // isto o primeiro toque caía na voz padrão (a robótica).
+  useEffect(() => {
     try {
-      const u = new SpeechSynthesisUtterance(text.replace(/\.\.\./g, ''));
-      u.lang = 'en-US'; u.rate = rate;
-      const v = speechSynthesis.getVoices().find((x) => x.lang.startsWith('en'));
-      if (v) u.voice = v;
+      speechSynthesis.getVoices();
+      const warm = () => speechSynthesis.getVoices();
+      speechSynthesis.addEventListener?.('voiceschanged', warm);
+      return () => speechSynthesis.removeEventListener?.('voiceschanged', warm);
+    } catch { return undefined; }
+  }, []);
+
+  // Voz natural (Charles, 19/dez/2026: "vozes muito robóticas"): antes
+  // pegávamos a PRIMEIRA voz em inglês da lista — em geral a mais
+  // robótica do sistema (David/eSpeak). Agora pontuamos as vozes:
+  // neural/natural e as vozes boas conhecidas primeiro, en-US na
+  // frente, e as robóticas conhecidas por último.
+  function pickNaturalVoice() {
+    const voices = speechSynthesis.getVoices().filter((x) => x.lang.toLowerCase().startsWith('en'));
+    if (!voices.length) return undefined;
+    const good = ['natural', 'neural', 'google us english', 'microsoft aria', 'microsoft jenny', 'microsoft guy', 'microsoft christopher', 'microsoft eric', 'samantha', 'alex', 'daniel', 'karen', 'moira', 'tessa', 'zira'];
+    const robotic = ['espeak', 'microsoft david', 'david', 'fred', 'albert', 'zarvox', 'compact'];
+    const score = (v: SpeechSynthesisVoice) => {
+      const name = v.name.toLowerCase();
+      let s = 0;
+      good.forEach((g, i) => { if (name.includes(g)) s += 100 - i; });
+      robotic.forEach((r) => { if (name.includes(r)) s -= 80; });
+      if (v.lang.toLowerCase() === 'en-us') s += 20;
+      else if (v.lang.toLowerCase().startsWith('en-ca')) s += 12;
+      if (!v.localService) s += 10; // vozes online tendem a ser neurais
+      if (v.default) s += 2;
+      return s;
+    };
+    return [...voices].sort((a, b) => score(b) - score(a))[0];
+  }
+
+  function speak(text: string, rate = 0.95) {
+    try {
+      // Prosódia: "..." vira pausa de verdade e a frase ganha ponto
+      // final — sem isto a voz lê tudo corrido, feito robô.
+      let clean = text.replace(/\.\.\./g, ', ').replace(/\s+/g, ' ').trim();
+      if (clean && !/[.!?]$/.test(clean)) clean += '.';
+      const u = new SpeechSynthesisUtterance(clean);
+      u.lang = 'en-US'; u.rate = rate; u.pitch = 1; u.volume = 1;
+      const v = pickNaturalVoice();
+      if (v) { u.voice = v; u.lang = v.lang; }
       u.onstart = () => setPlaying(true);
       u.onend = () => setPlaying(false);
       u.onerror = () => setPlaying(false);
@@ -79,19 +120,41 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
     if (!SR) return;
     try { speechSynthesis.cancel(); } catch {}
     setHeard(''); setDone(false); setConf(0); setError(''); setRec(true); startRef.current = Date.now();
+    heardRef.current = ''; errorRef.current = '';
     const r = new SR(); r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1;
     r.onresult = (e: any) => {
       let t = ''; let c = 0;
       for (let i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript + ' '; c = e.results[i][0].confidence || c; }
-      setHeard(t.trim()); if (c) setConf(c);
+      heardRef.current = t.trim(); setHeard(heardRef.current); if (c) setConf(c);
     };
     r.onerror = (e: any) => {
       const code = e?.error || '';
-      if (code === 'not-allowed' || code === 'audio-capture') setError('Microfone bloqueado. Permita o microfone para hangar101.app no cadeado da barra de endereço e tente de novo.');
-      else if (code === 'no-speech') setError('Não ouvi fala. Toque no microfone e diga a frase em voz alta.');
-      else if (code && code !== 'aborted') setError('A transcrição falhou desta vez. Toque no microfone e tente de novo.');
+      let msg = '';
+      if (code === 'not-allowed' || code === 'audio-capture' || code === 'service-not-allowed') msg = 'Microfone bloqueado. Permita o microfone para hangar101.app no cadeado da barra de endereço e tente de novo.';
+      else if (code === 'no-speech') msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
+      else if (code === 'network') msg = 'A transcrição precisa de internet e a conexão falhou. Verifique a rede e tente de novo.';
+      else if (code && code !== 'aborted') msg = 'A transcrição falhou desta vez. Toque no microfone e tente de novo.';
+      if (msg) { errorRef.current = msg; setError(msg); }
     };
-    r.onend = () => { setRec(false); setDur((Date.now() - startRef.current) / 1000); setDone(true); };
+    r.onend = () => {
+      setRec(false); setDur((Date.now() - startRef.current) / 1000);
+      // Correção 19/dez/2026 (Charles: "aperto no botão verde e já dá
+      // sucesso antes de eu gravar"): o reconhecimento pode encerrar
+      // sozinho logo ao abrir (sem fala, microfone bloqueado, rede) —
+      // e o onend marcava done=true na mesma, mostrando "Great job!"
+      // com 0 palavras ouvidas e escondendo o erro. Feedback/sucesso
+      // SÓ depois de fala real transcrita; sem fala, volta ao cartão
+      // de gravar com o aviso visível.
+      if (heardRef.current.trim()) {
+        setDone(true);
+      } else {
+        setDone(false);
+        if (!errorRef.current) {
+          const msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
+          errorRef.current = msg; setError(msg);
+        }
+      }
+    };
     try { r.start(); } catch { setRec(false); }
     recRef.current = r;
   }
@@ -99,6 +162,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done]); // eslint-disable-line
   function go(nextIdx: number) {
     setIdx(nextIdx); setHeard(''); setDone(false); setTyped(''); setConf(0); setError(''); setPlayed(0);
+    heardRef.current = ''; errorRef.current = '';
     // Como no modelo: a frase seguinte toca sozinha (o clique é o gesto).
     speak(chunks[nextIdx]?.[0] || '');
   }
@@ -126,7 +190,15 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
 
       <p className="mt-4 text-xs font-bold tracking-widest text-slate-600">SAY WHAT YOU HEAR · CHUNKS</p>
       <p className="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">
-        {done ? (polish.length ? `Great job! ${polish.length} word${polish.length > 1 ? 's' : ''} to polish.` : 'Perfect — every word landed. 🏆') : 'Listen, then say the sentence.'}
+        {done
+          ? (!polish.length
+              ? 'Perfect — every word landed. 🏆'
+              : pct >= 0.8
+                ? `Great job! ${polish.length} word${polish.length > 1 ? 's' : ''} to polish.`
+                : pct >= 0.5
+                  ? `Good — ${polish.length} word${polish.length > 1 ? 's' : ''} to polish.`
+                  : `Keep going — ${polish.length} word${polish.length > 1 ? 's' : ''} to polish. Try again.`)
+          : 'Listen, then say the sentence.'}
       </p>
 
       {!done && (
@@ -138,7 +210,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
             </button>
             <div className="mt-4 flex justify-center gap-2">
               <button onClick={() => speak(target)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Replay</button>
-              <button onClick={() => speak(target, 0.62)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Slow</button>
+              <button onClick={() => speak(target, 0.72)} className="rounded-full border-2 border-slate-200 px-5 py-1.5 font-semibold text-slate-700">Slow</button>
             </div>
             <p className="mt-3 text-sm text-slate-500">
               {playing ? 'Playing…' : played ? `Played ${played} time${played > 1 ? 's' : ''}.` : 'Tap the speaker to listen.'}
@@ -168,7 +240,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
                 <p className="font-semibold text-slate-700">Este navegador não transcreve (use o Chrome). Escreva o que você disse:</p>
                 <div className="mt-3 flex gap-2">
                   <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Escreva a frase que você ouviu…" className="flex-1 rounded-xl border px-4 py-2" />
-                  <button onClick={() => { setHeard(typed); setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
+                  <button onClick={() => { if (!typed.trim()) { setError('Escreva a frase que você disse antes de conferir.'); return; } heardRef.current = typed.trim(); setHeard(typed.trim()); setError(''); setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
                 </div>
               </>
             )}
@@ -201,7 +273,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
                 {polish.map((w, i) => (
                   <li key={i} className="flex items-center justify-between rounded-xl bg-white px-4 py-2 font-semibold shadow-sm">
                     {w}
-                    <button onClick={() => speak(w, 0.75)} aria-label={`Hear ${w}`} className="flex h-9 w-11 items-center justify-center rounded-xl bg-sky-100 text-slate-700">
+                    <button onClick={() => speak(w, 0.8)} aria-label={`Hear ${w}`} className="flex h-9 w-11 items-center justify-center rounded-xl bg-sky-100 text-slate-700">
                       <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z" /><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
                     </button>
                   </li>
