@@ -34,5 +34,13 @@ check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_
 check('missao de voz em todas as licoes (bloco partilhado)', read('src/components/english/LessonBlock.tsx').includes('VoiceMission') && read('src/app/english-for-mechanics/page.tsx').includes('VoiceMission') && fs.existsSync('src/components/english/VoiceMission.tsx'));
 check('srs intervalos+fila', read('src/lib/english-srs.ts').includes('[1, 3, 7, 14, 30]') && read('src/app/app/english/page.tsx').includes('ReviewQueue'));
 check('instructions voz+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4);
+const vm=read('src/components/english/VoiceMission.tsx');
+check('feedback voz sempre ao parar (sem transcrição = 0/5 + aviso, nunca nada)', vm.includes("state === 'done' && (") && vm.includes('Não consegui transcrever') && !vm.includes("state === 'done' && transcript.trim() && ("));
+check('erros de microfone mostrados, não engolidos', vm.includes('SR_ERRORS') && vm.includes('not-allowed') && !vm.includes('r.onerror = () => {}'));
+check('sem disputa de microfone (MediaRecorder só sem transcrição)', vm.indexOf('if (SR) {') < vm.indexOf('new MediaRecorder') && vm.includes('startRecognition();'));
+check('reconhecimento reinicia após pausa e caixa manual sempre ao parar', vm.includes('r.onend') && vm.includes('O que você disse (pode corrigir ou escrever aqui)'));
+
+const rd=read('src/components/english/RepeatDrill.tsx');
+check('drill say-what-you-hear palavra a palavra', vm.includes('RepeatDrill') && rd.includes('SAY WHAT YOU HEAR') && rd.includes('Words to polish') && rd.includes('Words said') && rd.includes('Pronunciation') && rd.includes('Fluency') && rd.includes('Next sentence') && rd.includes('decoration-wavy'));
 
 process.exit(failures?1:0);
