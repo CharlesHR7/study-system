@@ -1,16 +1,25 @@
 import { prisma } from '@/lib/prisma';
-import { getSessionUserId } from '@/lib/serverAuth';
+import { getSessionUser } from '@/lib/serverAuth';
 import { effectiveEntitlement } from '@/lib/planEntitlements';
+import { isSiteAdmin } from '@/lib/siteAdmin';
+import { getReviewerGrantScope } from '@/lib/grants';
 
 // English for Mechanics: Nível 0 (lições 1–20) + entrevista grátis
 // para registados; níveis 1–4 (21–100) exigem entitlement 'english'
 // premium vigente (standalone C$39,90/12m ou bundle C$14,90/mês).
+// DONO/ADMIN (19/dez/2026, bug: Charles travado na lição 100): o
+// override que destrava todo o resto do site (serverAuth.getUserAccess
+// hasOverride = admin ou validador pleno) vale aqui também — o dono
+// nunca compra o próprio produto para o rever/testar.
 export const ENGLISH_FREE_MAX_LESSON = 20;
 export async function hasEnglishAccess(): Promise<boolean> {
-  const userId = await getSessionUserId();
-  if (!userId) return false;
+  const user = await getSessionUser();
+  if (!user) return false;
+  if (await isSiteAdmin(user.email)) return true;
+  const grantScope = await getReviewerGrantScope(user.email);
+  if (grantScope.kind === 'blanket') return true;
   const row = await prisma.licenseEntitlement.findUnique({
-    where: { userId_licenseId: { userId, licenseId: 'english' } },
+    where: { userId_licenseId: { userId: user.id, licenseId: 'english' } },
     select: { plan: true, logbook: true, expiresAt: true, logbookExpiresAt: true },
   });
   if (!row) return false;

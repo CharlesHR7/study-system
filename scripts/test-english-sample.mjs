@@ -31,6 +31,7 @@ check('precos aprovados', read('src/lib/checkoutClient.ts').includes("english: '
 check('stripe envs', read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH') && read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY'));
 check('grant targets', read('src/lib/purchaseRules.ts').includes("['m', 'english']"));
 check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_FREE_MAX_LESSON = 20') && read('src/app/app/english/[n]/page.tsx').includes('lessonNeedsEnglish'));
+check('dono/admin destrava english (sem comprar o proprio produto)', read('src/lib/englishAccess.ts').includes('isSiteAdmin(user.email)') && read('src/lib/englishAccess.ts').includes("grantScope.kind === 'blanket'") && read('src/lib/serverAuth.ts').includes("'regs', 'english', 'faa-general'"));
 check('drill em todas as licoes (bloco partilhado), sem mic extra em baixo', read('src/components/english/LessonBlock.tsx').includes('RepeatDrill') && page.includes('RepeatDrill') && !fs.existsSync('src/components/english/VoiceMission.tsx'));
 check('srs intervalos+fila', read('src/lib/english-srs.ts').includes('[1, 3, 7, 14, 30]') && read('src/app/app/english/page.tsx').includes('ReviewQueue'));
 check('instructions drill+progresso+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4 && !/missão de voz|voice mission|misión de voz|mission vocale/.test(read('src/lib/i18n.tsx')));
