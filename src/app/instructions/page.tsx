@@ -365,6 +365,38 @@ export default async function InstructionsPage() {
           </CardContent>
         </Card>
 
+        {/* STUDY SHEETS — secção própria do lançamento (20/dez/2026,
+            Charles: "produzir tudo, um único deploy"): as 79 folhas
+            Compass promovidas — caso real, nota que ensina na ordem da
+            apostila, pegadinhas classificadas, fixação e SRS; incluídas
+            no passe de cada licença + pack avulso C$39,90/12 meses;
+            3 folhas grátis sem conta por licença em /study-sheets.
+            Texto nas 4 línguas (insStudySheets*). */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <BookOpen className="h-5 w-5" />
+              <T k="insStudySheetsT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insStudySheetsD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insStudySheets1" />
+              </Bullet>
+              <Bullet>
+                <T k="insStudySheets2" />
+              </Bullet>
+              <Bullet>
+                <T k="insStudySheets3" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
         {/* COMPASS */}
         <Card className="card-std">
           <CardHeader>

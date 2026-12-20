@@ -236,6 +236,20 @@ export default function CatalogPage() {
                 />
               );
             })}
+            {/* Study Sheets (20/dez/2026): zona Licenças — o passo 1
+                do método, incluído em todo o passe e avulso por
+                licença. Cartão de apresentação apenas: preços dos
+                mesmos mapas (ONE_TIME_PRICE) e CTA pra página do
+                produto, como os restantes cartões. */}
+            <BigCard
+              title="Study Sheets"
+              what={t('ctSheetsWhat')}
+              who={t('ctSheetsWho')}
+              price={ONE_TIME_PRICE['sheets-ame']}
+              free={t('ctSheetsFree')}
+              href="/study-sheets"
+              cta={t('ctSeePlans')}
+            />
           </div>
         </section>
 

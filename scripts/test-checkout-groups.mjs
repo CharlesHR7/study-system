@@ -131,10 +131,19 @@ check(
   new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
 );
 check(
-  'total selecionável = 21 licenças + 8 FAM + 6 cursos/bundles = 35',
-  CHECKOUT_SELECTABLE.length === 35,
+  'total selecionável = 21 licenças + 8 FAM + 6 cursos/bundles + 4 packs Study Sheets = 39',
+  CHECKOUT_SELECTABLE.length === 39,
   String(CHECKOUT_SELECTABLE.length),
 );
+for (const p of ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa']) {
+  check(
+    `pack Study Sheets ${p} no bloco de cursos, subgrupo próprio`,
+    blockForProduct(p)?.family === 'courses' &&
+      blockForProduct(p)?.groups.some(
+        (g) => g.labelKey === 'coGroupStudySheets' && g.products.includes(p),
+      ),
+  );
+}
 for (const p of client.CHECKOUT_PRODUCTS) {
   check(`licença ${p} selecionável`, isCheckoutSelectable(p));
   check(

@@ -306,6 +306,10 @@ export default function MyAccountPage() {
     if (productKey === 'english') return t('shEnglish');
     if (productKey === 'math') return t('shMath');
     if (productKey === 'metrology') return t('shMetrology');
+    if (productKey === 'sheets-ame') return t('shSheetsAme');
+    if (productKey === 'sheets-faa') return t('shSheetsFaa');
+    if (productKey === 'sheets-anac') return t('shSheetsAnac');
+    if (productKey === 'sheets-easa') return t('shSheetsEasa');
     if (productKey === 'logbook') return t('acnLogbookAccess');
     return licenceTitle(productKey);
   };

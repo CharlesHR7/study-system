@@ -1,14 +1,95 @@
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Lock } from 'lucide-react';
 
 import { loadCompassSheet } from '@/lib/compassSheets.server';
+import { compassSheetMeta } from '@/lib/compassSheetsIndex';
+import {
+  STUDY_SHEETS,
+  getStudySheet,
+  sheetLicences,
+  SHEET_PACK_PRODUCT,
+} from '@/lib/studySheets/data';
+import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
+import { checkoutReviewHref } from '@/lib/checkoutClient';
+import type { CheckoutProduct } from '@/lib/checkoutClient';
+import StudySheetView from '@/components/study-sheets/StudySheetView';
 import CompassSheetClient from './CompassSheetClient';
 
+// Folha individual (20/dez/2026): se a folha Compass foi promovida a
+// Study Sheet v2, serve o leitor novo (caso → nota → painel →
+// pegadinhas → fixação → SRS) com a porta do entitlement; o leitor
+// legado fica como reserva para qualquer folha fora do lote.
 export default async function CompassSheetPage({
   params,
 }: {
   params: Promise<{ sheet: string }>;
 }) {
   const { sheet } = await params;
+  const meta = compassSheetMeta(sheet);
+  const study = meta ? getStudySheet(meta.id) : undefined;
+
+  if (study) {
+    const allowed = await hasStudySheetAccess(study.id);
+    if (!allowed) {
+      const licence = sheetLicences(study.id)[0];
+      const pack = SHEET_PACK_PRODUCT[licence] as CheckoutProduct;
+      return (
+        <div className="mx-auto max-w-3xl space-y-5">
+          <section className="rounded-[24px] border border-[#d7dee8] bg-white p-6 text-center md:p-10">
+            <Lock className="mx-auto h-8 w-8 text-[#d97706]" />
+            <h1 className="mt-3 font-display text-2xl font-extrabold text-[#0d213f]">
+              {study.id} — {study.title}
+            </h1>
+            <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
+              Esta Study Sheet está incluída no passe da licença e no pack Study Sheets
+              desta licença (C$39,90 / 12 meses). As folhas de amostra são grátis — e o
+              passo 1 do método é: a folha ensina → o banco treina → o simulado prova.
+            </p>
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              <Link
+                href={checkoutReviewHref(pack, 'one-time')}
+                className="rounded-full bg-[#0d213f] px-5 py-2.5 font-semibold text-white"
+              >
+                Pack Study Sheets — C$39,90
+              </Link>
+              <Link
+                href="/study-sheets"
+                className="rounded-full border border-slate-300 px-5 py-2.5 font-semibold text-[#0d213f]"
+              >
+                Ver as folhas grátis
+              </Link>
+            </div>
+          </section>
+        </div>
+      );
+    }
+    const idx = STUDY_SHEETS.findIndex((s) => s.id === study.id);
+    const nextSheet = STUDY_SHEETS[idx + 1];
+    const nextMeta = nextSheet ? compassSheetMeta(nextSheet.id) : undefined;
+    return (
+      <div className="mx-auto max-w-3xl space-y-5">
+        <div>
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-600">
+            Study Sheets · {study.world}
+          </div>
+          <h1 className="mt-1 font-display text-3xl font-extrabold tracking-tight text-[#0d213f]">
+            {study.id} — {study.title}
+          </h1>
+          <p className="mt-1.5 text-[15px] text-slate-600">{study.hook}</p>
+        </div>
+        <StudySheetView
+          sheet={study}
+          nextHref={
+            nextSheet && nextMeta
+              ? `/app/compass/sheets/${nextMeta.slug}`
+              : undefined
+          }
+        />
+      </div>
+    );
+  }
+
   const loaded = await loadCompassSheet(sheet);
   if (!loaded) notFound();
   return (

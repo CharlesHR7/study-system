@@ -98,7 +98,7 @@ export function purchasableFamProducts(): string[] {
   ).map((c) => c.product);
 }
 
-const COURSE_PRODUCTS = ['english', 'math', 'metrology', 'english-bundle', 'licence-math-bundle', 'math-bundle'];
+const COURSE_PRODUCTS = ['english', 'math', 'metrology', 'english-bundle', 'licence-math-bundle', 'math-bundle', 'sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa'];
 
 export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
   ...FAMILIES.map((family) => {
@@ -125,6 +125,9 @@ export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
     groups: [
       { labelKey: 'coGroupCourses', products: ['english', 'math', 'metrology'] },
       { labelKey: 'coGroupBundle', products: ['english-bundle', 'licence-math-bundle', 'math-bundle'] },
+      // Study Sheets (20/dez/2026): pack avulso por licença — subgrupo
+      // próprio, porque não é curso de habilidade nem bundle mensal.
+      { labelKey: 'coGroupStudySheets', products: ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa'] },
     ],
   },
 ];

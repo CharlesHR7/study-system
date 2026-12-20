@@ -81,6 +81,23 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
         </CardContent>
       </Card>
 
+      {/* Study Sheets desta licença (20/dez/2026): o passo 1 do
+          método dentro de cada mundo — a casa das folhas filtra por
+          licença; incluídas no passe desta licença ou no pack avulso. */}
+      <Link href={ROUTES.compassSheets} className="block">
+        <Card className="rounded-[30px] border-[#0d213f] bg-[#0d213f] transition-all hover:shadow-md cursor-pointer">
+          <CardContent className="flex items-center gap-3 py-4">
+            <BookOpen className="h-5 w-5 shrink-0 text-amber-400" />
+            <span className="min-w-0 flex-1">
+              <span className="block text-sm font-bold text-white">
+                Study Sheets — {t('cpSheetsTitle')}
+              </span>
+              <span className="block text-xs text-slate-300">{t('cpSheetsCardText')}</span>
+            </span>
+          </CardContent>
+        </Card>
+      </Link>
+
       {/* 2) O MATERIAL — lista de assuntos deste mundo */}
       <div>
         <h2 className="mb-3 text-sm font-semibold tracking-tight text-[#0d213f]">

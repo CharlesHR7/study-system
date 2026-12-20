@@ -399,6 +399,18 @@ function EnglishMathSection() {
           }
         />
         <Plan
+          title="Study Sheets"
+          price={ONE_TIME_PRICE['sheets-ame']}
+          subtitle={t('pvAloneSub')}
+          features={[t('pvSheetsF1'), t('ctSheetsFree')]}
+          footer={
+            <div className="space-y-2">
+              {buy('sheets-ame', 'one-time', ONE_TIME_PRICE['sheets-ame'])}
+              {sample('/study-sheets', t('ssHeroFree'))}
+            </div>
+          }
+        />
+        <Plan
           title={t('pvBundleEnglishT')}
           price={`${MONTHLY_PRICE['english-bundle']}${t('stPerMonth')}`}
           subtitle={t('acnPlanMonthly')}

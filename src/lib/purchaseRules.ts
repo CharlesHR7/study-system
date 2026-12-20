@@ -89,6 +89,12 @@ export function grantTargetsFor(product: string): string[] {
   // passe activo RENOVA (soma 12 meses ao fim actual). Não há
   // mensal avulso: pedido 'monthly' cai no "not available" da rota.
   if (product === 'metrology') return ['metrology'];
+  // Study Sheets (20/dez/2026): pack avulso por licença, C$39,90/12
+  // meses, concede só a si próprio ('sheets-ame' etc.). Add-on
+  // legítimo sobre qualquer bundle mensal — não toca m/english/math/
+  // metrology, logo sem combinatória anti-dupla nova. Recompra com
+  // pack activo RENOVA (soma 12 meses ao fim actual), como o Metrology.
+  if (product.startsWith('sheets-')) return [product];
   if (product === 'anac-cel' || product === 'anac-gmp' || product === 'anac-avi') {
     return [product, 'anac-basico'];
   }

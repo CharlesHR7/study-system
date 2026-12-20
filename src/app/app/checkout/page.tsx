@@ -111,6 +111,14 @@ function productName(t: TFn, p: string): string {
       return t('shMath');
     case 'metrology':
       return t('shMetrology');
+    case 'sheets-ame':
+      return t('shSheetsAme');
+    case 'sheets-faa':
+      return t('shSheetsFaa');
+    case 'sheets-anac':
+      return t('shSheetsAnac');
+    case 'sheets-easa':
+      return t('shSheetsEasa');
     case 'english-bundle':
       return t('pvBundleEnglishT');
     case 'licence-math-bundle':

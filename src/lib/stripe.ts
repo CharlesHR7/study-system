@@ -74,6 +74,14 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle — sem
   // mensal nem bundle nesta fase. Sem env, degrada bem.
   metrology: 'STRIPE_PRICE_METROLOGY',
+  // Study Sheets (aprovado Charles 20/dez/2026): pack avulso por
+  // licença C$39,90 uma vez / 12 meses — as folhas da licença (tronco
+  // comum incluído). Quem tem o passe da licença já as tem incluídas;
+  // o pack é pra quem quer só as folhas. Sem mensal. Sem env, degrada.
+  'sheets-ame': 'STRIPE_PRICE_SHEETS_AME',
+  'sheets-faa': 'STRIPE_PRICE_SHEETS_FAA',
+  'sheets-anac': 'STRIPE_PRICE_SHEETS_ANAC',
+  'sheets-easa': 'STRIPE_PRICE_SHEETS_EASA',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
