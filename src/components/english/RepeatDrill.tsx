@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { norm, recordMission } from '@/lib/english-srs';
+import { normSpeech, normSpeechParts, recordMission, speechTokens } from '@/lib/english-srs';
 import { CHUNK_DONE_PCT, chunksDone, loadProgress, recordAttempt } from '@/lib/english-progress';
 
 // Drill "Say what you hear" — layout igual ao modelo que o Charles
@@ -120,11 +120,22 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
   }
 
   const tWords = target.replace(/\.\.\./g, '').split(/\s+/).filter(Boolean);
-  const saidWords = norm(heard).split(' ').filter(Boolean);
-  let pos = 0; const matched = tWords.map((w) => {
-    const n = norm(w); const at = saidWords.indexOf(n, pos);
-    if (at >= 0) { pos = at + 1; return true; } return false;
-  });
+  // Numeros: "two" dito certo pode vir transcrito "2" (e vice-versa)
+  // — comparar na forma canonica (normSpeech: twenty-one = 21, first
+  // = 1st, seven thirty = 7:30...), pintando TODAS as palavras do
+  // numero composto quando ele sai. Charles, 19/dez/2026.
+  const saidWords = normSpeech(heard).split(' ').filter(Boolean);
+  const baseTokens: string[] = []; const tokenWord: number[] = [];
+  tWords.forEach((w, wi) => speechTokens(w).forEach((t) => { baseTokens.push(t); tokenWord.push(wi); }));
+  const matched = tWords.map(() => false);
+  let pos = 0;
+  for (const part of normSpeechParts(baseTokens)) {
+    const at = saidWords.indexOf(part.token, pos);
+    if (at >= 0) {
+      pos = at + 1;
+      for (let k = part.from; k <= part.to; k++) matched[tokenWord[k]] = true;
+    }
+  }
   const hits = matched.filter(Boolean).length;
   const pct = tWords.length ? hits / tWords.length : 0;
   const pronunciation = Math.round(100 * pct * (conf ? 0.75 + 0.25 * conf : 1));
