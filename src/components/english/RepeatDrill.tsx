@@ -54,9 +54,18 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
   // Refs espelho: o onend do reconhecimento precisa do valor ATUAL
   // (o state capturado no closure pode estar velho).
   const heardRef = useRef(''); const errorRef = useRef('');
+  // Sessao de gravacao paciente (Charles, 19/dez/2026 22:42: "estou
+  // falando calmamente e ela encerra antes que eu possa terminar"):
+  // sem continuous, o navegador encerra na primeira pausa/final. Agora
+  // a sessao so termina quando ELE toca para parar, apos silencio
+  // longo, ou no teto de seguranca — e se o navegador encerrar
+  // sozinho no meio, reiniciamos e juntamos a transcricao.
+  const wantStopRef = useRef(true);
+  const timersRef = useRef<any[]>([]);
+  const activeRecRef = useRef(false); const finishRef = useRef<(() => void) | null>(null);
   const target = chunks[idx]?.[0] || '';
   useEffect(() => { const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition; setSupported(!!SR); }, []);
-  useEffect(() => () => { try { recRef.current?.abort(); } catch {} try { speechSynthesis.cancel(); } catch {} }, []);
+  useEffect(() => () => { wantStopRef.current = true; timersRef.current.forEach((t) => clearTimeout(t)); try { recRef.current?.abort(); } catch {} try { speechSynthesis.cancel(); } catch {} }, []);
   // Pré-carrega a lista de vozes: no Chrome ela chega assíncrona, e sem
   // isto o primeiro toque caía na voz padrão (a robótica).
   useEffect(() => {
@@ -139,53 +148,116 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     if (!retry) { setHeard(''); setDone(false); setConf(0); }
     setError(''); setRec(true); recordedRef.current = false; startRef.current = Date.now();
     heardRef.current = ''; errorRef.current = '';
-    const r = new SR(); r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1;
-    r.onresult = (e: any) => {
-      let t = ''; let c = 0;
-      for (let i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript + ' '; c = e.results[i][0].confidence || c; }
-      heardRef.current = t.trim(); setHeard(heardRef.current); if (c) setConf(c);
+
+    // Paciencia com quem fala calmamente (Charles, 19/dez/2026 22:42):
+    // continuous + reinicio automatico se o navegador encerrar sozinho
+    // numa pausa, juntando o que ja foi transcrito. A sessao termina
+    // quando ele toca para parar, apos 8s de silencio depois da fala
+    // (15s para comecar), ou no teto de 60s.
+    const SILENCE_AFTER_SPEECH_MS = 8000;
+    const SILENCE_BEFORE_SPEECH_MS = 15000;
+    const MAX_RECORD_MS = 60000;
+    wantStopRef.current = false;
+    let base = ''; // transcricao consolidada das instancias anteriores
+    let firstSpeechAt = 0; let lastSpeechAt = 0;
+    let fatal = false; let fastFails = 0; let finished = false;
+
+    const later = (fn: () => void, ms: number) => { const t = setTimeout(fn, ms); timersRef.current.push(t); return t; };
+    const clearTimers = () => { timersRef.current.forEach((t) => clearTimeout(t)); timersRef.current = []; };
+    const stopSession = () => { wantStopRef.current = true; if (activeRecRef.current) { try { recRef.current?.stop(); } catch {} } else finishRef.current?.(); };
+    let silenceTimer: any = null;
+    const armSilence = () => {
+      if (silenceTimer) clearTimeout(silenceTimer);
+      silenceTimer = later(stopSession, firstSpeechAt ? SILENCE_AFTER_SPEECH_MS : SILENCE_BEFORE_SPEECH_MS);
     };
-    r.onerror = (e: any) => {
-      const code = e?.error || '';
-      let msg = '';
-      if (code === 'not-allowed' || code === 'audio-capture' || code === 'service-not-allowed') msg = 'Microfone bloqueado. Permita o microfone para hangar101.app no cadeado da barra de endereço e tente de novo.';
-      else if (code === 'no-speech') msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
-      else if (code === 'network') msg = 'A transcrição precisa de internet e a conexão falhou. Verifique a rede e tente de novo.';
-      else if (code && code !== 'aborted') msg = 'A transcrição falhou desta vez. Toque no microfone e tente de novo.';
-      if (msg) { errorRef.current = msg; setError(msg); }
-    };
-    r.onend = () => {
-      setRec(false); setDur((Date.now() - startRef.current) / 1000);
+    later(stopSession, MAX_RECORD_MS);
+    armSilence();
+
+    const finish = () => {
+      if (finished) return; finished = true; activeRecRef.current = false;
+      clearTimers();
+      setRec(false);
+      // Fluencia mede a janela de fala, nao a espera: quem fala
+      // calmamente nao pode ser punido pelos 8s de silencio final.
+      setDur(firstSpeechAt ? Math.max(0.8, (lastSpeechAt - firstSpeechAt) / 1000 + 1) : 0);
       // Correção 19/dez/2026 (Charles: "aperto no botão verde e já dá
-      // sucesso antes de eu gravar"): o reconhecimento pode encerrar
-      // sozinho logo ao abrir (sem fala, microfone bloqueado, rede) —
-      // e o onend marcava done=true na mesma, mostrando "Great job!"
-      // com 0 palavras ouvidas e escondendo o erro. Feedback/sucesso
-      // SÓ depois de fala real transcrita; sem fala, volta ao cartão
-      // de gravar com o aviso visível.
+      // sucesso antes de eu gravar"): feedback/sucesso SO depois de
+      // fala real transcrita; sem fala, volta ao cartão de gravar com
+      // o aviso visível — nunca sucesso vazio.
       if (heardRef.current.trim()) {
+        setError(''); errorRef.current = '';
         setDone(true);
         setAttempt((a) => a + 1);
       } else if (retry) {
         // Sem fala na repeticao: o feedback anterior volta como estava
         // (nada se perde) e o aviso aparece no proprio feedback.
         heardRef.current = prevHeard; setHeard(prevHeard); setConf(prevConf);
-        if (!errorRef.current) {
-          const msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
-          errorRef.current = msg; setError(msg);
-        }
+        const msg = errorRef.current || 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
+        errorRef.current = msg; setError(msg);
       } else {
         setDone(false);
-        if (!errorRef.current) {
-          const msg = 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
-          errorRef.current = msg; setError(msg);
-        }
+        const msg = errorRef.current || 'Não ouvi fala. Toque no microfone e diga a frase em voz alta.';
+        errorRef.current = msg; setError(msg);
       }
     };
-    try { r.start(); } catch { setRec(false); }
-    recRef.current = r;
+
+    finishRef.current = finish;
+    const startInstance = () => {
+      if (wantStopRef.current || finished) return;
+      const instanceStart = Date.now();
+      let spokeThisInstance = false;
+      const r = new SR(); r.lang = 'en-US'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
+      r.onresult = (e: any) => {
+        let t = ''; let c = 0;
+        for (let i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript + ' '; c = e.results[i][0].confidence || c; }
+        const full = `${base} ${t}`.replace(/\s+/g, ' ').trim();
+        if (!full || full === heardRef.current) return; // repeticao do mesmo final nao reinicia o silencio
+        spokeThisInstance = true;
+        const now = Date.now();
+        if (!firstSpeechAt) firstSpeechAt = now;
+        lastSpeechAt = now;
+        heardRef.current = full; setHeard(full); if (c) setConf(c);
+        armSilence();
+      };
+      r.onerror = (e: any) => {
+        const code = e?.error || '';
+        if (code === 'not-allowed' || code === 'audio-capture' || code === 'service-not-allowed') {
+          fatal = true;
+          const msg = 'Microfone bloqueado. Permita o microfone para hangar101.app no cadeado da barra de endereço e tente de novo.';
+          errorRef.current = msg; setError(msg);
+        } else if (code === 'network') {
+          // Pode ser transitorio: guardamos o aviso, mas o reinicio no
+          // onend tenta de novo; so aparece se a sessao acabar sem fala.
+          errorRef.current = 'A transcrição precisa de internet e a conexão falhou. Verifique a rede e tente de novo.';
+        }
+        // 'no-speech'/'aborted': normais numa pausa — nao sao erro para
+        // o aluno enquanto a sessao continua viva.
+      };
+      r.onend = () => {
+        activeRecRef.current = false;
+        const elapsed = Date.now() - startRef.current;
+        const silenceFor = Date.now() - (lastSpeechAt || startRef.current);
+        const silenceLimit = firstSpeechAt ? SILENCE_AFTER_SPEECH_MS : SILENCE_BEFORE_SPEECH_MS;
+        if (!wantStopRef.current && !fatal && elapsed < MAX_RECORD_MS && silenceFor < silenceLimit) {
+          // O navegador encerrou sozinho no meio da frase: consolida o
+          // que ja ouviu e reabre o microfone sem o aluno perceber.
+          // Protecao contra loop: instancias que morrem instantaneas
+          // sem fala contam como falha rapida; 3 seguidas encerram.
+          if (Date.now() - instanceStart < 700 && !spokeThisInstance) fastFails += 1; else fastFails = 0;
+          if (fastFails < 3) {
+            base = heardRef.current;
+            later(startInstance, 250);
+            return;
+          }
+        }
+        finish();
+      };
+      recRef.current = r; activeRecRef.current = true;
+      try { r.start(); } catch { activeRecRef.current = false; later(startInstance, 400); }
+    };
+    startInstance();
   }
-  function stopRec() { try { recRef.current?.stop(); } catch {} }
+  function stopRec() { wantStopRef.current = true; timersRef.current.forEach((t) => clearTimeout(t)); timersRef.current = []; if (activeRecRef.current) { try { recRef.current?.stop(); } catch {} } else finishRef.current?.(); }
   useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done, attempt]); // eslint-disable-line
   // Tracking (19/dez/2026): cada tentativa com fala real fica guardada —
   // melhor nota do chunk, dia de prática, médias — e alimenta a fila SRS
@@ -290,7 +362,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
                   <MicIcon />
                 </button>
                 <p className="mt-4 font-semibold text-slate-700">
-                  {rec ? 'Listening… say the sentence, then tap to stop.' : 'Tap the microphone and say the sentence.'}
+                  {rec ? 'Listening… take your time, speak calmly. Tap to stop when you finish.' : 'Tap the microphone and say the sentence.'}
                 </p>
                 <p className="mt-1 text-sm text-slate-500">Find a quiet place. Background noise lowers the score.</p>
                 {rec && heard && <p className="mt-2 text-slate-800">“{heard}”</p>}
@@ -307,7 +379,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
             {error && <p className="mt-3 rounded-xl bg-red-100 px-4 py-2 font-semibold text-red-900">⚠️ {error}</p>}
           </div>
 
-          <button onClick={next} className="mt-4 w-full rounded-2xl bg-white px-5 py-3 font-semibold text-slate-700 shadow-sm">Skip</button>
+          <button onClick={next} disabled={rec} className="mt-4 w-full rounded-2xl bg-white px-5 py-3 font-semibold text-slate-700 shadow-sm disabled:opacity-40">Skip</button>
         </>
       )}
 
@@ -358,7 +430,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
             </div>
             <p className="mt-2 text-sm text-slate-500">{playing ? 'Playing…' : `Played ${played} time${played === 1 ? '' : 's'}.`}</p>
           </div>
-          <p className="mt-4 text-sm text-slate-600">{rec ? 'Listening… say the sentence again, then tap to stop.' : 'Tap the microphone to try again — you stay right here.'}</p>
+          <p className="mt-4 text-sm text-slate-600">{rec ? 'Listening… take your time. Tap to stop when you finish.' : 'Tap the microphone to try again — you stay right here.'}</p>
           {error && <p className="mt-2 rounded-xl bg-red-100 px-4 py-2 font-semibold text-red-900">⚠️ {error}</p>}
           <div className="mt-2 flex items-center gap-3">
             <button onClick={rec ? stopRec : record} aria-label={rec ? 'Stop recording' : 'Start recording'} className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}>
