@@ -281,39 +281,13 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
                 {t('hmHero')}
               </p>
 
-              {/* English for Mechanics no hero (dono, 19/dez/2026):
-                  produto novo completo, porta gratuita primeiro. */}
-              <div className="max-w-2xl rounded-2xl border border-[#f59e0b]/50 bg-[#f59e0b]/10 p-4">
-                <div className="text-sm font-bold text-[#fde68a]">{t('hmEnglishT')}</div>
-                <p className="mt-1 text-sm leading-relaxed text-white/75">{t('hmEnglishP')}</p>
-                <Link href="/english-for-mechanics" className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]">
-                  {t('hmEnglishCta')} <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-
-              {/* Math for Mechanics no hero (dono, 20/dez/2026):
-                  espelho do cartão do inglês — identificação, preço
-                  e acesso logo no primeiro ecrã, porta gratuita
-                  primeiro. */}
-              <div className="max-w-2xl rounded-2xl border border-[#f59e0b]/50 bg-[#f59e0b]/10 p-4">
-                <div className="text-sm font-bold text-[#fde68a]">{t('hmMathT')}</div>
-                <p className="mt-1 text-sm leading-relaxed text-white/75">{t('hmMathP')}</p>
-                <Link href="/math-for-mechanics" className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]">
-                  {t('hmMathCta')} <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-
-              {/* Metrology for Mechanics no hero (dono, 20/dez/2026):
-                  espelho do cartão do Math — identificação, preço e
-                  acesso logo no primeiro ecrã, porta gratuita
-                  primeiro. */}
-              <div className="max-w-2xl rounded-2xl border border-[#f59e0b]/50 bg-[#f59e0b]/10 p-4">
-                <div className="text-sm font-bold text-[#fde68a]">{t('hmMetrologyT')}</div>
-                <p className="mt-1 text-sm leading-relaxed text-white/75">{t('hmMetrologyP')}</p>
-                <Link href="/metrology-for-mechanics" className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]">
-                  {t('hmMetrologyCta')} <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
+              {/* Reorganização 20/dez/2026 (estudo organização
+                  site/produto): os cartões de lançamento de English/
+                  Math/Metrology SAEM do herói — lançamento não é
+                  bloco no topo da home. Os três cursos vivem na
+                  zona Habilidades (secção #skills), como portas da
+                  sua zona. O herói fica com a promessa única, os
+                  números honestos e a demo jogável sem conta. */}
 
               <div className="flex flex-wrap items-center gap-3">
                 <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
@@ -445,41 +419,52 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
           {t('shPositioning')}
         </p>
 
-        {/* Manchete mais recente logo sob o herói (Charles,
-            19/dez/2026: quem chega tem de encontrar o News sem
-            escavar) — faixa compacta com a última manchete real;
-            a secção completa da revista continua mais abaixo e o
-            herói de vendas não muda. */}
-        {headlines.length > 0 && (
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl bg-[#0b1e3a] px-5 py-4 text-white">
-            <span className="flex shrink-0 items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#fbbf24]">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#f59e0b] opacity-70" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#f59e0b]" />
-              </span>
-              Aviation News
-            </span>
-            <Link
-              href={headlines[0].href}
-              data-funnel-shelf="magazine"
-              data-funnel-target="headline-top"
-              className="min-w-0 flex-1 font-semibold leading-snug hover:text-[#fde68a]"
-            >
-              {headlines[0].title}
-              <span className="ml-2 whitespace-nowrap text-xs font-medium text-white/55">
-                {headlines[0].category} · {headlines[0].date}
-              </span>
-            </Link>
-            <Link
-              href={ROUTES.publicNews}
-              data-funnel-shelf="magazine"
-              data-funnel-target="news-top"
-              className="flex shrink-0 items-center gap-1 text-sm font-bold text-[#fbbf24] hover:text-[#fde68a]"
-            >
-              {t('mgAllNews')} <ArrowRight className="h-4 w-4" />
-            </Link>
+        {/* ============ 4 ZONAS — as portas da casa ==============
+            Reorganização 20/dez/2026 (estudo organização
+            site/produto): a home vira DISTRIBUIDOR — promessa
+            única no herói, números honestos, demo jogável sem
+            conta e estas 4 portas IGUAIS por objetivo. A faixa
+            de manchete que vivia aqui sai: a revista desce para
+            a zona A Casa (secção #magazine depois de #house) —
+            existe e encontra-se, mas não compete com a loja na
+            primeira tela. Lançamentos entram dentro da sua
+            zona, nunca como blocos no topo. */}
+        <section id="zones" className="scroll-mt-24 space-y-6">
+          <SectionTitle eyebrow={t('znEyebrow')} title={t('ctH1')} sub={t('ctHero')} />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {(
+              [
+                ['znLicences', 'znLicencesSub', '#exams', 'licences'],
+                ['znAircraft', 'znAircraftSub', '#fam', 'aircraft'],
+                ['znSkills', 'znSkillsSub', '#skills', 'skills'],
+                ['znHouse', 'znHouseSub', '#house', 'house'],
+              ] as [DictKey, DictKey, string, string][]
+            ).map(([titleKey, subKey, href, target]) => (
+              <Link
+                key={target}
+                href={href}
+                data-funnel-shelf="zones"
+                data-funnel-target={target}
+                className="group flex flex-col gap-2 rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm transition hover:border-[#f59e0b]"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <span className="font-display text-xl font-extrabold tracking-tight text-[#0d213f] group-hover:text-[#b45309]">
+                    {t(titleKey)}
+                  </span>
+                  <ArrowRight className="h-5 w-5 shrink-0 text-[#d97706]" />
+                </div>
+                <p className="text-sm leading-relaxed text-[#64748b]">{t(subKey)}</p>
+              </Link>
+            ))}
           </div>
-        )}
+          <div className="flex flex-wrap items-center gap-3">
+            <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
+              <Link href={ROUTES.catalog} className="flex items-center gap-2">
+                {t('znCatalogCta')} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+          </div>
+        </section>
 
         {/* ============ PRATELEIRA 1 — Licence Exams ============ */}
         <section id="exams" className="scroll-mt-24 space-y-6">
@@ -534,6 +519,30 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
                 {t('rcStart')} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
+          </div>
+
+          {/* Study Sheets — passo 1 do método dentro da zona
+              Licenças: as notas antes do banco, ligadas aos
+              casos reais. Página pública com folhas grátis sem
+              conta; incluídas em cada passe de licença. */}
+          <div className="flex flex-wrap items-center gap-4 rounded-[26px] bg-[#0b1e3a] p-6 text-white">
+            <div className="min-w-0 flex-1 space-y-1">
+              <div className="font-display text-lg font-extrabold tracking-tight">
+                {t('ssHeroTitle')}
+              </div>
+              <p className="text-sm leading-relaxed text-white/70">{t('ssHeroSub')}</p>
+              <p className="text-xs font-medium text-[#fbbf24]">{t('ctSheetsFree')}</p>
+            </div>
+            <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+              <Link
+                href="/study-sheets"
+                data-funnel-shelf="exams"
+                data-funnel-target="study-sheets"
+                className="flex items-center gap-2"
+              >
+                {t('ssHeroFree')} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
           </div>
 
           {/* How it works — dentro da Prateleira 1 (é o método de
@@ -713,6 +722,44 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
           </div>
         </section>
 
+        {/* ============ ZONA — Habilidades (Skills) ================
+            Reorganização 20/dez/2026: English/Math/Metrology
+            deixam o topo da home (eram cartões de lançamento no
+            herói) e ganham a sua zona própria, ao mesmo nível das
+            outras portas. Textos dos cartões são os mesmos que
+            viviam no herói (hmEnglishP/hmMathP/hmMetrologyP) —
+            identificação, preço e porta grátis incluídos. */}
+        <section id="skills" className="scroll-mt-24 space-y-6">
+          <SectionTitle eyebrow={t('znSkills')} title={t('znSkillsH')} sub={t('znSkillsP')} />
+          <div className="grid gap-4 md:grid-cols-3">
+            {(
+              [
+                ['shEnglish', 'hmEnglishP', 'hmEnglishCta', '/english-for-mechanics', 'english'],
+                ['shMath', 'hmMathP', 'hmMathCta', '/math-for-mechanics', 'math'],
+                ['shMetrology', 'hmMetrologyP', 'hmMetrologyCta', '/metrology-for-mechanics', 'metrology'],
+              ] as [DictKey, DictKey, DictKey, string, string][]
+            ).map(([titleKey, bodyKey, ctaKey, href, target]) => (
+              <div
+                key={target}
+                className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+              >
+                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                  {t(titleKey)}
+                </div>
+                <p className="flex-1 text-sm leading-relaxed text-[#64748b]">{t(bodyKey)}</p>
+                <Link
+                  href={href}
+                  data-funnel-shelf="skills"
+                  data-funnel-target={target}
+                  className="inline-flex items-center gap-2 font-semibold text-[#b45309] hover:text-[#92400e]"
+                >
+                  {t(ctaKey)} <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* ============ PRATELEIRA 3 — Continuing Training ==========
             Secção NOVA da Fase 1: o Training não tinha secção própria
             na landing. Os cursos vivem em /app/training (com registo);
@@ -866,56 +913,6 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
           </div>
         </section>
 
-        {/* ============ A REVISTA — portal editorial público ========
-            Charles, 19/dez/2026: a landing vende licenças primeiro,
-            mas o portal de notícias tem de ter porta visível — últimas
-            manchetes reais + History e Cases públicos, sem conta. */}
-        <section id="magazine" className="scroll-mt-24 space-y-6">
-          <SectionTitle eyebrow={t('mgEyebrow')} title={t('mgTitle')} sub={t('mgSub')} />
-          {headlines.length > 0 && (
-            <div className="grid gap-3 md:grid-cols-3">
-              {headlines.map((h) => (
-                <Link
-                  key={h.href}
-                  href={h.href}
-                  data-funnel-shelf="magazine"
-                  data-funnel-target="headline"
-                  className="group space-y-2 rounded-2xl border border-[#d7dee8] bg-white p-5 transition hover:border-[#f59e0b]"
-                >
-                  <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#d97706]">
-                    {h.category} · {h.date}
-                  </div>
-                  <div className="font-bold leading-snug text-[#0d213f] group-hover:text-[#b45309]">
-                    {h.title}
-                  </div>
-                </Link>
-              ))}
-            </div>
-          )}
-          <div className="flex flex-wrap gap-3">
-            <Button asChild className="rounded-full bg-[#f59e0b] text-[#0b1e3a] hover:bg-[#fbbf24]">
-              <Link href={ROUTES.aviationHome} data-funnel-shelf="magazine" data-funnel-target="magazine-home" className="flex items-center gap-2">
-                {t('mgOpen')} <ArrowRight className="h-4 w-4" />
-              </Link>
-            </Button>
-            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
-              <Link href={ROUTES.publicNews} data-funnel-shelf="magazine" data-funnel-target="news">
-                {t('mgAllNews')}
-              </Link>
-            </Button>
-            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
-              <Link href={ROUTES.publicHistory} data-funnel-shelf="magazine" data-funnel-target="history">
-                {t('mgHistory')}
-              </Link>
-            </Button>
-            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
-              <Link href={ROUTES.publicCases} data-funnel-shelf="magazine" data-funnel-target="cases">
-                {t('mgCases')}
-              </Link>
-            </Button>
-          </div>
-        </section>
-
         {/* ============ A CASA — Community & Resources ==============
             Faixa navy com o título editorial aprovado ("The House" —
             decisão 3: o menu chama-se Community & Resources, a
@@ -989,6 +986,61 @@ export default function HomePage({ headlines = [] }: { headlines?: LandingHeadli
               <div className="font-extrabold group-hover:text-[#fbbf24]">{t('shRankT')}</div>
               <p className="text-sm leading-relaxed text-white/70">{t('shRankP')}</p>
             </Link>
+          </div>
+        </section>
+
+        {/* A REVISTA mora na zona A Casa (reorganização
+            20/dez/2026): a secção completa desce para depois da
+            faixa da Casa — continua pública e a 1 clique, mas
+            já não compete com a loja na primeira tela. */}
+
+        {/* ============ A REVISTA — portal editorial público ========
+            Charles, 19/dez/2026: a landing vende licenças primeiro,
+            mas o portal de notícias tem de ter porta visível — últimas
+            manchetes reais + History e Cases públicos, sem conta. */}
+        <section id="magazine" className="scroll-mt-24 space-y-6">
+          <SectionTitle eyebrow={t('mgEyebrow')} title={t('mgTitle')} sub={t('mgSub')} />
+          {headlines.length > 0 && (
+            <div className="grid gap-3 md:grid-cols-3">
+              {headlines.map((h) => (
+                <Link
+                  key={h.href}
+                  href={h.href}
+                  data-funnel-shelf="magazine"
+                  data-funnel-target="headline"
+                  className="group space-y-2 rounded-2xl border border-[#d7dee8] bg-white p-5 transition hover:border-[#f59e0b]"
+                >
+                  <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#d97706]">
+                    {h.category} · {h.date}
+                  </div>
+                  <div className="font-bold leading-snug text-[#0d213f] group-hover:text-[#b45309]">
+                    {h.title}
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
+          <div className="flex flex-wrap gap-3">
+            <Button asChild className="rounded-full bg-[#f59e0b] text-[#0b1e3a] hover:bg-[#fbbf24]">
+              <Link href={ROUTES.aviationHome} data-funnel-shelf="magazine" data-funnel-target="magazine-home" className="flex items-center gap-2">
+                {t('mgOpen')} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicNews} data-funnel-shelf="magazine" data-funnel-target="news">
+                {t('mgAllNews')}
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicHistory} data-funnel-shelf="magazine" data-funnel-target="history">
+                {t('mgHistory')}
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white">
+              <Link href={ROUTES.publicCases} data-funnel-shelf="magazine" data-funnel-target="cases">
+                {t('mgCases')}
+              </Link>
+            </Button>
           </div>
         </section>
 

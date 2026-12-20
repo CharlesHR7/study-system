@@ -18,11 +18,15 @@ check('rodapé continua com news (prateleira house)',
   chrome.includes("{ label: 'Aviation News', href: ROUTES.publicNews, target: 'news' }"));
 
 const home = read('src/components/home/HomePage.tsx');
-check('manchete mais recente sob o herói, antes de Exams',
-  home.includes('data-funnel-target="headline-top"') &&
-  home.indexOf('headline-top') < home.indexOf('id="exams"'));
-check('link All Aviation News no topo da landing',
-  home.includes('data-funnel-target="news-top"'));
+// Reorganização 20/dez/2026 (estudo organização site/produto,
+// aprovado pelo Charles): a revista DESCE para a zona A Casa —
+// a faixa de manchete sob o herói sai e a secção da revista
+// passa para depois da faixa da Casa. O News continua a 1
+// clique (faixa do cabeçalho, rodapé e secção completa).
+check('sem faixa de manchete no topo da landing',
+  !home.includes('data-funnel-target="headline-top"') && !home.includes('data-funnel-target="news-top"'));
+check('secção revista depois da Casa (zona A Casa)',
+  home.indexOf('id="house"') < home.indexOf('id="magazine"'));
 check('herói de vendas intacto', home.includes("t('hmH1a')") && home.includes('ROUTES.register'));
 check('secção revista completa mantida', home.includes('id="magazine"') && home.includes('headlines.map'));
 
