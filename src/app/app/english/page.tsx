@@ -5,6 +5,7 @@ import EnglishBuy from '@/components/english/EnglishBuy';
 import ReviewQueue from '@/components/english/ReviewQueue';
 import EnglishProgress from '@/components/english/EnglishProgress';
 import EnglishLessonMap from '@/components/english/EnglishLessonMap';
+import MethodNotes from '@/components/english/MethodNotes';
 export const metadata = { title: 'English for Mechanics — curso completo | Hangar 101' };
 export default async function EnglishCoursePage() {
   const englishAccess = await hasEnglishAccess();
@@ -19,6 +20,7 @@ export default async function EnglishCoursePage() {
         <p className="mt-2 text-sm text-slate-200">{englishAccess ? 'Níveis 1–4 desbloqueados na tua conta.' : 'Níveis 1–4 (lições 21–100): bundle Licença M + Inglês C$14,90/mês ou só inglês C$39,90/12 meses.'}</p>
         {englishAccess ? null : <EnglishBuy />}
       </header>
+      <MethodNotes />
       <EnglishProgress
         lessons={[...ENGLISH_LESSONS, ...ENGLISH_INTERVIEW].map((l) => ({ n: l.n, level: l.level, chunks: l.chunks.length }))}
         levels={ENGLISH_LEVELS}

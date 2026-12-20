@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import RepeatDrill from '@/components/english/RepeatDrill';
+import MethodNotes from '@/components/english/MethodNotes';
 
 // English for Mechanics — 3 lições de amostra públicas (sem conta),
 // autorizadas pelo Charles em 19/dez/2026 para mostrar a cliente.
@@ -322,6 +323,8 @@ export default function EnglishForMechanicsPage() {
             trabalho lá fora. Experimente as três lições abaixo e sinta a diferença na própria boca.
           </p>
         </section>
+
+        <MethodNotes />
 
         {LESSONS.map((l) => <LessonBlock key={l.n} l={l} />)}
 
