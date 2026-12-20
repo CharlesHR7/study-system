@@ -31,7 +31,7 @@ export default async function MathSheetPage({
           continua grátis para registados — comece por lá, ou desbloqueie as 84 folhas:
         </p>
         <p className="text-sm text-slate-600">
-          Bundle Licença M + English + Math C$16,90/mês, ou só a matemática C$39,90 por 12 meses.
+          Bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês, ou só a matemática C$39,90 por 12 meses.
         </p>
         <MathBuy />
       </div>

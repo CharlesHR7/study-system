@@ -531,6 +531,81 @@ check('checkout route surfaces MATH_BUNDLE_ACTIVE',
     (webhookSrc.match(/planType: 'monthly'/g) ?? []).length >= 2);
 }
 
+
+/* ---- Licence M + Math bundle (20 Dec 2026) ----
+   licence-math-bundle monthly C$14.90 granting m+math (NO english),
+   mirroring english-bundle; math-bundle M+English+Math C$16.90
+   unchanged. Monthly-row inference: english+math+m = full bundle;
+   m+math without english = licence-math; m+english without math =
+   english bundle. */
+console.log('licence-math guard:');
+check('licence-math-bundle → [m, math] (no english)',
+  JSON.stringify(lib.grantTargetsFor('licence-math-bundle')) === JSON.stringify(['m', 'math']));
+check('math-bundle unchanged → [m, english, math]',
+  JSON.stringify(lib.grantTargetsFor('math-bundle')) === JSON.stringify(['m', 'english', 'math']));
+const licMathMonthly = [row('m', 'monthly', T0 + 20 * DAY), row('math', 'monthly', T0 + 20 * DAY)];
+/* second monthly blocked across all three bundles */
+check('licence-math monthly → licence-math monthly duplicate blocked',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('licence-math monthly → english-bundle monthly duplicate blocked (m overlap)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'english-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('licence-math monthly → math-bundle monthly duplicate blocked (m/math overlap)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('english-bundle monthly → licence-math monthly duplicate blocked (m overlap)',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('math-bundle monthly → licence-math monthly duplicate blocked',
+  lib.evaluatePurchase({ rows: mathBundleMonthly, product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('M monthly alone → licence-math monthly duplicate blocked',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+/* active one-time pass blocks licence-math monthly only on its targets */
+check('math one-time → licence-math monthly blocked by pass',
+  lib.evaluatePurchase({ rows: [row('math', 'one-time', T0 + 300 * DAY)], product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly');
+check('M one-time → licence-math monthly blocked by pass',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly');
+check('english one-time → licence-math monthly ALLOWED (english pass untouched)',
+  lib.evaluatePurchase({ rows: [row('english', 'one-time', T0 + 300 * DAY)], product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'allow');
+check('expired licence-math → licence-math monthly allowed again',
+  lib.evaluatePurchase({ rows: licMathMonthly.map((r) => row(r.licenseId, 'monthly', T0 - DAY)), product: 'licence-math-bundle', plan: 'monthly', nowMs: T0 }).kind === 'allow');
+/* one-time overlapping the live licence-math monthly: blocked, own kind */
+check('licence-math monthly → math one-time blocked (would double-charge)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'math', plan: 'one-time', nowMs: T0 }).kind === 'block-licence-math-bundle-overlap');
+check('licence-math monthly → M one-time blocked (bundle not replaced)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'block-licence-math-bundle-overlap');
+check('licence-math monthly → AME bundle one-time blocked (M overlap)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'bundle', plan: 'one-time', nowMs: T0 }).kind === 'block-licence-math-bundle-overlap');
+check('licence-math monthly → E one-time still allowed (no overlap)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'e', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('expired licence-math → math one-time allowed again',
+  lib.evaluatePurchase({ rows: licMathMonthly.map((r) => row(r.licenseId, 'monthly', T0 - DAY)), product: 'math', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+/* THE add-on mirror: licence-math holder buying english one-time */
+check('licence-math monthly → english one-time ALLOWED (add-on, no m/math overlap)',
+  lib.evaluatePurchase({ rows: licMathMonthly, product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('licence-math monthly + english one-time → english one-time RENEWs (bundle untouched)',
+  lib.evaluatePurchase({ rows: [...licMathMonthly, row('english', 'one-time', T0 + 300 * DAY)], product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'renew');
+check('licence-math monthly + english one-time → math one-time still blocked as licence-math (not full)',
+  lib.evaluatePurchase({ rows: [...licMathMonthly, row('english', 'one-time', T0 + 300 * DAY)], product: 'math', plan: 'one-time', nowMs: T0 }).kind === 'block-licence-math-bundle-overlap');
+check('english-bundle monthly + math one-time → english one-time still blocked as english-bundle (not full)',
+  lib.evaluatePurchase({ rows: [...engBundleMonthly, row('math', 'one-time', T0 + 300 * DAY)], product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'block-english-bundle-overlap');
+/* cancellation selection */
+check('licence-math sub is NOT cancelled by the english add-on purchase',
+  lib.selectMonthlyCancellations([sub('sub_lm', 'licence-math-bundle')], 'english').length === 0);
+check('licence-math sub is NOT cancelled by math/M/AME-bundle one-time',
+  ['math', 'm', 'bundle'].every(
+    (p) => lib.selectMonthlyCancellations([sub('sub_lm', 'licence-math-bundle')], p).length === 0,
+  ));
+check('licence-math sub IS cancelled by a purchase replacing m+english+math (subset rule)',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_lm', 'licence-math-bundle')], 'math-bundle')) === JSON.stringify(['sub_lm']));
+/* wiring pins */
+check('stripe env STRIPE_PRICE_LICENCE_MATH_BUNDLE_MONTHLY',
+  fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("'licence-math-bundle': 'STRIPE_PRICE_LICENCE_MATH_BUNDLE_MONTHLY'"));
+check('checkoutClient: licence-math-bundle C$14.90 one-time + monthly',
+  fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("'licence-math-bundle': 'C$14.90'") &&
+    fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("out['licence-math-bundle'] = 'C$14.90'"));
+check('checkout route surfaces LICENCE_MATH_BUNDLE_ACTIVE',
+  fs.readFileSync('src/app/api/checkout/route.ts', 'utf8').includes('LICENCE_MATH_BUNDLE_ACTIVE'));
+check('webhook treats licence-math-bundle as a bundle licence',
+  fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8').includes("licence === 'licence-math-bundle'"));
+
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);

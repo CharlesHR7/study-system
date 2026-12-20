@@ -74,6 +74,12 @@ const PRODUCT_NAMES: Record<string, string> = {
   'fam-b727': 'FAM One — Boeing 727 Familiarization',
   'fam-b737': 'FAM One — Boeing 737 Familiarization',
   'fam-b767': 'FAM One — Boeing 767 Familiarization',
+  // English & Math for Mechanics + bundles com a Licença M
+  english: 'English for Mechanics — 12-month pass',
+  math: 'Math for Mechanics — 12-month pass',
+  'english-bundle': 'Bundle Licence M + English — monthly',
+  'licence-math-bundle': 'Bundle Licence M + Math — monthly',
+  'math-bundle': 'Bundle Licence M + English + Math — monthly',
 };
 
 /** Nome legível do produto a partir da chave gravada na compra.

@@ -2,10 +2,11 @@
 import { useState } from 'react';
 import { startCheckout } from '@/lib/checkoutClient';
 
-// Produtos 'math' (standalone C$39,90/12 meses) e 'math-bundle'
+// Produtos 'math' (standalone C$39,90/12 meses), 'licence-math-bundle'
+// (Licença M + Math, C$14,90/mês, SEM English) e 'math-bundle'
 // (Licença M + English + Math, C$16,90/mês), via o mesmo
 // startCheckout do English.
-type MathProduct = 'math' | 'math-bundle';
+type MathProduct = 'math' | 'licence-math-bundle' | 'math-bundle';
 
 export default function MathBuy() {
   const [busy, setBusy] = useState('');
@@ -24,10 +25,17 @@ export default function MathBuy() {
     <div className="mt-4 flex flex-wrap gap-3">
       <button
         disabled={!!busy}
-        onClick={() => buy('math-bundle', 'monthly')}
+        onClick={() => buy('licence-math-bundle', 'monthly')}
         className="rounded-full bg-orange-500 px-5 py-2.5 font-bold text-white disabled:opacity-60"
       >
-        Bundle Licença M + English + Math — C$16,90/mês
+        Bundle Licença M + Math — C$14,90/mês
+      </button>
+      <button
+        disabled={!!busy}
+        onClick={() => buy('math-bundle', 'monthly')}
+        className="rounded-full border border-orange-300 bg-white/10 px-5 py-2.5 font-bold text-inherit disabled:opacity-60"
+      >
+        Bundle completo Licença M + English + Math — C$16,90/mês
       </button>
       <button
         disabled={!!busy}

@@ -181,8 +181,9 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                           A Folha {sh.id} faz parte dos níveis 1–5 do Math for Mechanics.
                         </p>
                         <p className="mt-1 text-sm text-slate-600">
-                          Curso completo (84 folhas): bundle Licença M + English + Math
-                          C$16,90/mês, ou só a matemática C$39,90 por 12 meses. O Nível 0 continua
+                          Curso completo (84 folhas): bundle Licença M + Math C$14,90/mês,
+                          bundle completo Licença M + English + Math C$16,90/mês, ou só a
+                          matemática C$39,90 por 12 meses. O Nível 0 continua
                           grátis para registados.
                         </p>
                         <MathBuy />

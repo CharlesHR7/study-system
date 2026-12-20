@@ -300,6 +300,11 @@ export default function MyAccountPage() {
   // demais (licenças e cursos FAM) passam pelo licenceTitle da página.
   const purchaseTitle = (productKey: string): string => {
     if (productKey === 'bundle') return t('hmPlanBundle');
+    if (productKey === 'english-bundle') return t('pvBundleEnglishT');
+    if (productKey === 'licence-math-bundle') return t('pvBundleMathT');
+    if (productKey === 'math-bundle') return t('pvBundleAllT');
+    if (productKey === 'english') return t('shEnglish');
+    if (productKey === 'math') return t('shMath');
     if (productKey === 'logbook') return t('acnLogbookAccess');
     return licenceTitle(productKey);
   };

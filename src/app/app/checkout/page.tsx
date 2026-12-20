@@ -111,6 +111,8 @@ function productName(t: TFn, p: string): string {
       return t('shMath');
     case 'english-bundle':
       return t('pvBundleEnglishT');
+    case 'licence-math-bundle':
+      return t('pvBundleMathT');
     case 'math-bundle':
       return t('pvBundleAllT');
     default:
@@ -165,8 +167,13 @@ function isOwned(student: StudentState | null, p: string): boolean {
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
     );
   }
-  if (p === 'english-bundle' || p === 'math-bundle') {
-    const keys = p === 'math-bundle' ? ['m', 'english', 'math'] : ['m', 'english'];
+  if (p === 'english-bundle' || p === 'math-bundle' || p === 'licence-math-bundle') {
+    const keys =
+      p === 'math-bundle'
+        ? ['m', 'english', 'math']
+        : p === 'licence-math-bundle'
+          ? ['m', 'math']
+          : ['m', 'english'];
     return keys.every((k) => getLicenseExperience(student, k)?.plan === 'premium');
   }
   if (p === 'easa-bundle') {

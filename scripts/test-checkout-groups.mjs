@@ -131,8 +131,8 @@ check(
   new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
 );
 check(
-  'total selecionável = 21 licenças + 8 FAM + 4 cursos/bundles = 33',
-  CHECKOUT_SELECTABLE.length === 33,
+  'total selecionável = 21 licenças + 8 FAM + 5 cursos/bundles = 34',
+  CHECKOUT_SELECTABLE.length === 34,
   String(CHECKOUT_SELECTABLE.length),
 );
 for (const p of client.CHECKOUT_PRODUCTS) {
@@ -149,11 +149,12 @@ check("?product=fam-atr72 → bloco fam", blockForProduct('fam-atr72')?.family =
 check("?product=m → bloco ame", blockForProduct('m')?.family === 'ame');
 check("?product=balloons → bloco ame", blockForProduct('balloons')?.family === 'ame');
 check('produto desconhecido → sem bloco', blockForProduct('nope') === undefined);
-for (const cp of ['english', 'math', 'english-bundle', 'math-bundle']) {
+for (const cp of ['english', 'math', 'english-bundle', 'licence-math-bundle', 'math-bundle']) {
   check(`?product=${cp} → bloco courses (nunca default M)`, blockForProduct(cp)?.family === 'courses' && isCheckoutSelectable(cp));
 }
 check('alias bundle-english-math → math-bundle', client.normalizeCheckoutProduct('bundle-english-math') === 'math-bundle');
-check('bundles de cursos são só mensais', client.isMonthlyOnly('english-bundle') && client.isMonthlyOnly('math-bundle') && !client.isMonthlyOnly('english') && !client.isMonthlyOnly('math'));
+check('alias bundle-math → licence-math-bundle', client.normalizeCheckoutProduct('bundle-math') === 'licence-math-bundle');
+check('bundles de cursos são só mensais', client.isMonthlyOnly('english-bundle') && client.isMonthlyOnly('licence-math-bundle') && client.isMonthlyOnly('math-bundle') && !client.isMonthlyOnly('english') && !client.isMonthlyOnly('math'));
 
 // 5. i18n ×4 + página usa os blocos
 const i18n = read('src/lib/i18n.tsx');

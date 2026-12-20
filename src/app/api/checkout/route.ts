@@ -92,9 +92,11 @@ export async function POST(req: NextRequest) {
   //    licença coberta, e a revisão de compra mostrou o aviso com as
   //    datas (via /api/checkout/renewal-quote) antes do pagamento.
   //  - único que toca mas não substitui um bundle mensal vivo
-  //    (english-bundle M+English / math-bundle M+English+Math) →
-  //    recusado (ENGLISH_BUNDLE_ACTIVE / MATH_BUNDLE_ACTIVE);
-  //    'math' único sobre o english-bundle é add-on e passa;
+  //    (english-bundle M+English / licence-math-bundle M+Math /
+  //    math-bundle M+English+Math) → recusado (ENGLISH_BUNDLE_ACTIVE
+  //    / LICENCE_MATH_BUNDLE_ACTIVE / MATH_BUNDLE_ACTIVE); 'math'
+  //    único sobre o english-bundle e 'english' único sobre o
+  //    licence-math-bundle são add-ons e passam;
   //  - logbook avulso: fora das guardas F17 (não tem as duas formas),
   //    mas com guarda própria anti-duplicado (09-SEX-01, 18/dez/2026,
   //    decisão do proprietário): quem já tem as funções do logbook
@@ -152,6 +154,17 @@ export async function POST(req: NextRequest) {
           code: 'ENGLISH_BUNDLE_ACTIVE',
           error:
             'Your Licence M + English monthly bundle already includes this — buying it again would charge you twice. Cancel the bundle first if you want to switch to a 12-month pass.',
+        },
+        { status: 409 },
+      );
+    }
+    if (resolution.decision.kind === 'block-licence-math-bundle-overlap') {
+      return NextResponse.json(
+        {
+          ok: false,
+          code: 'LICENCE_MATH_BUNDLE_ACTIVE',
+          error:
+            'Your Licence M + Math monthly bundle already includes this — buying it again would charge you twice. Cancel the bundle first if you want to switch to a 12-month pass.',
         },
         { status: 409 },
       );

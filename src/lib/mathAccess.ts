@@ -7,7 +7,7 @@ import { getReviewerGrantScope } from '@/lib/grants';
 // Math for Mechanics (deploy autorizado pelo Charles, 20/dez/2026,
 // espelho do English): Nível 0 (13 folhas) grátis para registados;
 // níveis 1–5 exigem entitlement 'math' premium vigente (standalone
-// C$39,90/12m ou bundle Licença M + English + Math C$16,90/mês).
+// C$39,90/12m, bundle Licença M + Math C$14,90/mês ou bundle completo Licença M + English + Math C$16,90/mês).
 // DONO/ADMIN + validador pleno (blanket) entram direto — o dono
 // nunca compra o próprio produto para o rever/testar.
 export const MATH_FREE_LEVEL_PREFIX = 'Nível 0';

@@ -64,7 +64,11 @@ export type CheckoutProduct =
   // matemática). Fora do CHECKOUT_PRODUCTS/registo, como o inglês:
   // os preços entram à mão nos mapas abaixo.
   | 'math'
-  | 'math-bundle';
+  | 'math-bundle'
+  // Licence M + Math (20/dez/2026): espelho do english-bundle —
+  // C$14,90/mês, M + Math, SEM English. O math-bundle completo
+  // (M + English + Math, C$16,90/mês) fica como está.
+  | 'licence-math-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -111,6 +115,7 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   'english-bundle': 'C$14.90',
   math: 'C$39.90',
   'math-bundle': 'C$16.90',
+  'licence-math-bundle': 'C$14.90',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
@@ -134,6 +139,7 @@ export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
   }
   out['english-bundle'] = 'C$14.90';
   out['math-bundle'] = 'C$16.90';
+  out['licence-math-bundle'] = 'C$14.90';
   return out;
 })();
 
@@ -143,13 +149,19 @@ export function hasMonthly(product: CheckoutProduct): boolean {
 
 /** Bundles com cursos são só mensais — não existe passe único deles. */
 export function isMonthlyOnly(product: string): boolean {
-  return product === 'english-bundle' || product === 'math-bundle';
+  return (
+    product === 'english-bundle' ||
+    product === 'math-bundle' ||
+    product === 'licence-math-bundle'
+  );
 }
 
 /** Aliases legíveis aceites na URL da revisão (nunca cair no default M). */
 export function normalizeCheckoutProduct(raw: string): string {
   if (raw === 'bundle-english-math') return 'math-bundle';
   if (raw === 'bundle-english') return 'english-bundle';
+  if (raw === 'bundle-math' || raw === 'bundle-licence-math' || raw === 'math-only-bundle')
+    return 'licence-math-bundle';
   return raw;
 }
 

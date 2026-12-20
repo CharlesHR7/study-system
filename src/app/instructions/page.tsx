@@ -291,9 +291,11 @@ export default async function InstructionsPage() {
 
         {/* MATH FOR MECHANICS — secção própria do lançamento
             (20/dez/2026, Charles): método Kumon, domínio 9/10,
-            revisão, imprimir, preços/acesso e o aviso de que o
-            bundle Licença M + Inglês (C$14,90/mês) não inclui o
-            Math. Texto nas 4 línguas (insMath*). */}
+            revisão, imprimir, preços/acesso (Math avulso, bundle
+            Licença M + Math C$14,90/mês sem Inglês, bundle completo
+            C$16,90/mês) e o aviso de que o bundle Licença M +
+            Inglês (C$14,90/mês) não inclui o Math. Texto nas 4
+            línguas (insMath*). */}
         <Card className="card-std">
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">

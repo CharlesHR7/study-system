@@ -25,7 +25,7 @@ export default async function MathCoursePage() {
         <p className="mt-2 text-sm text-slate-200">
           {mathAccess
             ? 'Níveis 1–5 desbloqueados na tua conta — as 84 folhas são tuas.'
-            : 'Nível 0 (13 folhas) grátis para registados. Níveis 1–5: bundle Licença M + English + Math C$16,90/mês ou só a matemática C$39,90/12 meses.'}
+            : 'Nível 0 (13 folhas) grátis para registados. Níveis 1–5: bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês ou só a matemática C$39,90/12 meses.'}
         </p>
         {mathAccess ? null : <MathBuy />}
       </header>

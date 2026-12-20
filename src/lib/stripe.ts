@@ -113,6 +113,10 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   // matemática) — quem o tem e quer matemática compra o passe único
   // 'math' como add-on, ou cancela e assina este.
   'math-bundle': 'STRIPE_PRICE_MATH_BUNDLE_MONTHLY',
+  // Bundle licença M + matemática C$14,90/mês (espelho do
+  // english-bundle, SEM inglês). Sem a env definida, o checkout
+  // responde "monthly not available yet" (degrada bem).
+  'licence-math-bundle': 'STRIPE_PRICE_LICENCE_MATH_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:

@@ -3,12 +3,14 @@ import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { SHEETS } from '@/lib/math/sheets.mjs';
 import { MATH_SAMPLE_IDS } from '@/lib/math/progress';
 import MathSheetPlayer from '@/components/math/MathSheetPlayer';
+import MathHero from '@/components/math/MathHero';
 
 // Math for Mechanics — página pública (deploy autorizado pelo Charles
 // em 20/dez/2026). Primeira tela diz o que é + preço/acesso; 3 folhas
 // de amostra completas e jogáveis sem conta (3, 11A, 37); Nível 0
-// grátis para registados; completo C$39,90/12 meses ou bundle
-// Licença M + English + Math C$16,90/mês.
+// grátis para registados; completo C$39,90/12 meses, bundle
+// Licença M + Math C$14,90/mês ou bundle completo Licença M +
+// English + Math C$16,90/mês. Hero nas 4 línguas (MathHero).
 export const metadata = {
   title: 'Math for Mechanics — 3 folhas grátis | Hangar 101',
   description:
@@ -30,57 +32,7 @@ export default function MathForMechanicsPage() {
     <div className="flex min-h-[100dvh] flex-col">
       <SiteHeader />
       <div className="page-shell w-full flex-1 space-y-6">
-        <header className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-white md:px-10 md:py-12">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-400">
-            Hangar 101 · Math for Mechanics
-          </p>
-          <h1 className="mt-3 text-3xl font-extrabold leading-tight md:text-5xl">
-            Você não precisa de matemática genérica.
-            <br />
-            Precisa da conta <span className="text-orange-400">da prova e do hangar</span>.
-          </h1>
-          <p className="mt-4 max-w-2xl text-slate-200">
-            84 folhas em 6 níveis, no método Kumon: <b>3 exercícios guiados com a mãozinha a
-            sumir, 7 sozinho</b>, números novos a cada tentativa. Faça no seu rascunho e digite só
-            a solução. Domínio: <b>9/10</b>. Frações de calço, média de medições, torque, lei de
-            Ohm, peso e balanceamento — só o que a prova cobra e o hangar usa.
-          </p>
-          <div className="mt-5 grid gap-3 sm:grid-cols-3">
-            <div className="rounded-2xl bg-white/10 px-4 py-3">
-              <b className="block text-lg">3 folhas grátis</b>
-              <span className="text-sm text-slate-300">
-                Sem conta, logo abaixo: Folhas 3, 11A e 37, completas e jogáveis.
-              </span>
-            </div>
-            <div className="rounded-2xl bg-white/10 px-4 py-3">
-              <b className="block text-lg">Nível 0 grátis registado</b>
-              <span className="text-sm text-slate-300">
-                Crie a conta grátis e abra as 13 folhas de sobrevivência.
-              </span>
-            </div>
-            <div className="rounded-2xl bg-white/10 px-4 py-3">
-              <b className="block text-lg">Completo: C$39,90/12 meses</b>
-              <span className="text-sm text-slate-300">
-                Ou bundle Licença M + English + Math por C$16,90/mês.
-              </span>
-            </div>
-          </div>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link
-              href="/auth/register?source=math_sample"
-              className="rounded-full bg-orange-500 px-7 py-3 font-bold text-white hover:bg-orange-600"
-            >
-              Criar conta grátis
-            </Link>
-            <Link
-              href="/app/math"
-              className="rounded-full border border-white/30 px-7 py-3 font-bold text-white"
-            >
-              Ver o curso (84 folhas)
-            </Link>
-          </div>
-          <p className="mt-3 text-sm text-slate-400">Sem cartão para começar.</p>
-        </header>
+        <MathHero />
 
         <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
@@ -170,8 +122,9 @@ export default function MathForMechanicsPage() {
           <h2 className="text-2xl font-extrabold md:text-3xl">Gostou? A escada continua daqui.</h2>
           <p className="mx-auto mt-3 max-w-xl text-slate-200">
             Crie sua conta grátis e abra o Nível 0 inteiro (13 folhas). O curso completo de 84
-            folhas: C$39,90 por 12 meses, ou no bundle Licença M + English + Math por
-            C$16,90/mês. Matemática, inglês e licença, na mesma casa.
+            folhas: C$39,90 por 12 meses, no bundle Licença M + Math por C$14,90/mês, ou no
+            bundle completo Licença M + English + Math por C$16,90/mês. Matemática, inglês e
+            licença, na mesma casa.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <Link

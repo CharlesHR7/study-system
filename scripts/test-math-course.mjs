@@ -17,4 +17,13 @@ ok(src('src/lib/mathAccess.ts').includes('isSiteAdmin'),'dono/admin direto');
 ok(src('src/app/math-for-mechanics/page.tsx').includes('C$39,90'),'página pública preço avulso');
 ok(src('src/app/math-for-mechanics/page.tsx').includes('C$16,90'),'página pública bundle');
 ok(src('src/lib/stripe.ts').includes('STRIPE_PRICE_MATH_BUNDLE_MONTHLY'),'env bundle math');
+ok(src('src/lib/stripe.ts').includes('STRIPE_PRICE_LICENCE_MATH_BUNDLE_MONTHLY'),'env bundle licence+math');
+ok(src('src/components/math/MathBuy.tsx').includes("buy('licence-math-bundle', 'monthly')")&&src('src/components/math/MathBuy.tsx').includes('C$14,90'),'MathBuy licence+math 14,90');
+ok(src('src/components/math/MathBuy.tsx').includes('C$16,90'),'MathBuy completo 16,90');
+ok(src('src/app/pricing/page.tsx').includes("'licence-math-bundle'"),'pricing card licence+math');
+ok(src('src/app/math-for-mechanics/page.tsx').includes('<MathHero />'),'hero Math i18n');
+{const i18n=src('src/lib/i18n.tsx');
+ for(const k of ['pvBundleMathT','pvBundleMathF1','pvBundleNoEnglish','mfHeroFreeT','mfHeroFullD'])
+  ok((i18n.match(new RegExp('^    '+k+':','gm'))||[]).length===4,k+' x4 linguas');
+ ok((i18n.match(/Licen[çc]a M \+ Math|Licence M \+ Math|Licencia M \+ Math/g)||[]).length>=8,'hero/pricing licence+math nas linguas');}
 console.log(fail?`\n${fail} FAIL`:'\nALL PASS'); process.exit(fail?1:0);

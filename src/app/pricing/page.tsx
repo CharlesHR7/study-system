@@ -330,9 +330,11 @@ function LogbookLine() {
 /**
  * English & Math for Mechanics (20/dez/2026, Charles): as Shelves 07
  * e 08 ganham cartões no /pricing — faltava até o cartão do inglês.
- * Quatro cartões consistentes: inglês avulso, Math avulso, bundle
- * Licença M + Inglês (C$14,90/mês, SEM Math — dito no cartão) e o
- * bundle completo Licença M + Inglês + Math (C$16,90/mês, destacado).
+ * Cinco cartões consistentes: inglês avulso, Math avulso, bundle
+ * Licença M + Inglês (C$14,90/mês, SEM Math — dito no cartão),
+ * bundle Licença M + Math (C$14,90/mês, SEM Inglês — dito no
+ * cartão) e o bundle completo Licença M + Inglês + Math
+ * (C$16,90/mês, destacado).
  * Preços dos mapas do checkoutClient (fonte da vitrine); Buy carrega
  * produto+forma exactos pra revisão de compra, e os avulsos ligam
  * também às amostras grátis públicas. Renderiza no Overview e no
@@ -392,6 +394,17 @@ function EnglishMathSection() {
             'english-bundle',
             'monthly',
             `${MONTHLY_PRICE['english-bundle']}${t('stPerMonth')}`,
+          )}
+        />
+        <Plan
+          title={t('pvBundleMathT')}
+          price={`${MONTHLY_PRICE['licence-math-bundle']}${t('stPerMonth')}`}
+          subtitle={t('acnPlanMonthly')}
+          features={[t('pvBundleMathF1'), t('pvBundleNoEnglish')]}
+          footer={buy(
+            'licence-math-bundle',
+            'monthly',
+            `${MONTHLY_PRICE['licence-math-bundle']}${t('stPerMonth')}`,
           )}
         />
         <Plan
