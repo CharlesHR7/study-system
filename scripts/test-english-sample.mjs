@@ -31,19 +31,18 @@ check('precos aprovados', read('src/lib/checkoutClient.ts').includes("english: '
 check('stripe envs', read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH') && read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH_BUNDLE_MONTHLY'));
 check('grant targets', read('src/lib/purchaseRules.ts').includes("['m', 'english']"));
 check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_FREE_MAX_LESSON = 20') && read('src/app/app/english/[n]/page.tsx').includes('lessonNeedsEnglish'));
-check('missao de voz em todas as licoes (bloco partilhado)', read('src/components/english/LessonBlock.tsx').includes('VoiceMission') && read('src/app/english-for-mechanics/page.tsx').includes('VoiceMission') && fs.existsSync('src/components/english/VoiceMission.tsx'));
+check('drill em todas as licoes (bloco partilhado), sem mic extra em baixo', read('src/components/english/LessonBlock.tsx').includes('RepeatDrill') && page.includes('RepeatDrill') && !fs.existsSync('src/components/english/VoiceMission.tsx'));
 check('srs intervalos+fila', read('src/lib/english-srs.ts').includes('[1, 3, 7, 14, 30]') && read('src/app/app/english/page.tsx').includes('ReviewQueue'));
-check('instructions voz+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4);
-const vm=read('src/components/english/VoiceMission.tsx');
-check('feedback voz sempre ao parar (sem transcrição = 0/5 + aviso, nunca nada)', vm.includes("state === 'done' && (") && vm.includes('Não consegui transcrever') && !vm.includes("state === 'done' && transcript.trim() && ("));
-check('erros de microfone mostrados, não engolidos', vm.includes('SR_ERRORS') && vm.includes('not-allowed') && !vm.includes('r.onerror = () => {}'));
-check('sem disputa de microfone (MediaRecorder só sem transcrição)', vm.indexOf('if (SR) {') < vm.indexOf('new MediaRecorder') && vm.includes('startRecognition();'));
-check('reconhecimento reinicia após pausa e caixa manual sempre ao parar', vm.includes('r.onend') && vm.includes('O que você disse (pode corrigir ou escrever aqui)'));
+check('instructions drill+progresso+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4 && !/missão de voz|voice mission|misión de voz|mission vocale/.test(read('src/lib/i18n.tsx')));
+const prog=read('src/lib/english-progress.ts');
+check('tracking progresso: tentativas, lição concluída 80%, streak, seed do SRS antigo', prog.includes('recordAttempt') && prog.includes('CHUNK_DONE_PCT = 0.8') && prog.includes('streakDays') && prog.includes('loadSrs') && prog.includes('hangar-english-progress-v1'));
+check('dashboard Meu progresso + mapa com selos no curso', read('src/app/app/english/page.tsx').includes('EnglishProgress') && read('src/app/app/english/page.tsx').includes('EnglishLessonMap') && read('src/components/english/EnglishProgress.tsx').includes('Meu progresso') && read('src/components/english/EnglishLessonMap.tsx').includes('Concluída'));
+const vm=read('src/components/english/LessonBlock.tsx');
 
 const rd=read('src/components/english/RepeatDrill.tsx');
 check('drill say-what-you-hear palavra a palavra', vm.includes('RepeatDrill') && rd.includes('SAY WHAT YOU HEAR') && rd.includes('Words to polish') && rd.includes('Words said') && rd.includes('Pronunciation') && rd.includes('Fluency') && rd.includes('Next sentence') && rd.includes('decoration-wavy'));
 check('drill layout modelo: ouvir+gravar cartoes, mic grande centro, skip largo', rd.includes('Listen, then say the sentence.') && rd.includes('Tap the microphone and say the sentence.') && rd.includes('Find a quiet place. Background noise lowers the score.') && rd.includes('Play the sentence again') && rd.includes('Replay') && rd.includes('Slow') && rd.includes('>Skip</button>') && (rd.match(/h-24 w-24/g)||[]).length>=2 && rd.includes('Combo {combo}'));
-check('missao cartao proprio mic grande (sem botao pequeno confuso)', vm.includes('Toque no microfone e responda à missão.') && vm.includes('h-24 w-24') && !vm.includes('● Gravar'));
+check('sem segundo microfone em baixo (drill e o unico passo falado)', !vm.includes('Missão de voz') && (rd.match(/Tap the microphone/g)||[]).length>=1 && rd.includes('recordAttempt') && rd.includes('Progresso guardado') && rd.includes('Lição concluída'));
 check('drill sem sucesso antes de gravar (done so com fala transcrita, erro visivel)', rd.includes('if (heardRef.current.trim())') && rd.includes('Não ouvi fala. Toque no microfone') && !rd.includes('setDone(true); };') && rd.includes('Keep going —') && rd.includes('pct >= 0.8'));
 check('drill voz natural (pontua vozes, evita robotica, pre-carrega, prosodia)', rd.includes('pickNaturalVoice') && rd.includes('google us english') && rd.includes('microsoft aria') && rd.includes('espeak') && rd.includes('voiceschanged') && !rd.includes("getVoices().find((x) => x.lang.startsWith('en'))"));
 

@@ -1,7 +1,7 @@
-// English for Mechanics — missão de voz + repetição espaçada (19/dez/2026)
-// Desenho: no fim de cada lição o aluno grava 30–60s respondendo à missão,
-// a transcrição (Web Speech API, no navegador, sem custo/chave) é comparada
-// com os 5 chunks da lição, e cada chunk entra na fila de revisão espaçada:
+// English for Mechanics — drill ouve-e-repete + repetição espaçada (19/dez/2026)
+// Desenho: no fim de cada lição o aluno ouve e repete cada chunk, a
+// transcrição (Web Speech API, no navegador, sem custo/chave) é comparada
+// palavra a palavra, e cada chunk entra na fila de revisão espaçada:
 // acertou sobe de caixa (1→3→7→14→30 dias), travou volta para amanhã.
 // Estado em localStorage (sem tabela nova/SQL); sincronização entre
 // aparelhos fica para quando houver tabela própria aprovada.
@@ -28,7 +28,7 @@ export function loadSrs(): SrsCard[] {
   try { return JSON.parse(localStorage.getItem(SRS_KEY) || '[]'); } catch { return []; }
 }
 export function saveSrs(cards: SrsCard[]) { try { localStorage.setItem(SRS_KEY, JSON.stringify(cards)); } catch {} }
-// Grava o resultado da missão: usados sobem de caixa, faltantes voltam à caixa 0.
+// Grava o resultado do chunk: acertou sobe de caixa, travou volta à caixa 0.
 export function recordMission(lesson: number, chunks: [string, string][], used: boolean[]): SrsCard[] {
   const cards = loadSrs();
   chunks.forEach(([en, pt], i) => {

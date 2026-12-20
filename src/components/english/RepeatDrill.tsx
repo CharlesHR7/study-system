@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { norm } from '@/lib/english-srs';
+import { norm, recordMission } from '@/lib/english-srs';
+import { CHUNK_DONE_PCT, chunksDone, loadProgress, recordAttempt } from '@/lib/english-progress';
 
 // Drill "Say what you hear" — layout igual ao modelo que o Charles
 // mostrou (CELPIP AI Coach, 19/dez/2026): fundo azul claro, barra de
@@ -10,6 +11,9 @@ import { norm } from '@/lib/english-srs';
 // palavra a palavra: verde = saiu, laranja ondulado = polir, com
 // Words said / Pronunciation / Fluency e "Words to polish".
 // Transcrição no navegador (Web Speech API), sem custo nem chave.
+// Cada tentativa alimenta o tracking de progresso + fila SRS
+// (english-progress.ts). Sem microfone extra em baixo: o drill é
+// o único passo falado da lição (Charles, 19/dez/2026).
 
 function SpeakerIcon() {
   return (
@@ -28,7 +32,7 @@ function MicIcon({ className = 'h-11 w-11' }: { className?: string }) {
   );
 }
 
-export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) {
+export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { lesson: number; chunks: [string, string][]; nextHref?: string; nextLabel?: string }) {
   const [idx, setIdx] = useState(0);
   const [combo, setCombo] = useState(0);
   const [rec, setRec] = useState(false);
@@ -42,6 +46,9 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   const [played, setPlayed] = useState(0);
   const [error, setError] = useState('');
   const [closed, setClosed] = useState(false);
+  const [finished, setFinished] = useState(false);
+  const [savedChunks, setSavedChunks] = useState<number | null>(null);
+  const recordedRef = useRef(false);
   const recRef = useRef<any>(null); const startRef = useRef(0);
   // Refs espelho: o onend do reconhecimento precisa do valor ATUAL
   // (o state capturado no closure pode estar velho).
@@ -119,7 +126,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) return;
     try { speechSynthesis.cancel(); } catch {}
-    setHeard(''); setDone(false); setConf(0); setError(''); setRec(true); startRef.current = Date.now();
+    setHeard(''); setDone(false); setConf(0); setError(''); setRec(true); recordedRef.current = false; startRef.current = Date.now();
     heardRef.current = ''; errorRef.current = '';
     const r = new SR(); r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1;
     r.onresult = (e: any) => {
@@ -160,19 +167,52 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
   }
   function stopRec() { try { recRef.current?.stop(); } catch {} }
   useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done]); // eslint-disable-line
+  // Tracking (19/dez/2026): cada tentativa com fala real fica guardada —
+  // melhor nota do chunk, dia de prática, médias — e alimenta a fila SRS
+  // (1x/dia por chunk: acertou ≥80% sobe de caixa, travou volta amanhã).
+  // É isto que o aluno vê depois em "Meu progresso" na página do curso.
+  useEffect(() => {
+    if (!done || recordedRef.current || !heard.trim()) return;
+    recordedRef.current = true;
+    const { progress, srsToday } = recordAttempt(lesson, idx, pct, pronunciation, fluency);
+    if (srsToday && chunks[idx]) recordMission(lesson, [chunks[idx]], [pct >= CHUNK_DONE_PCT]);
+    setSavedChunks(chunksDone(progress.lessons[String(lesson)], chunks.length));
+  }, [done]); // eslint-disable-line
   function go(nextIdx: number) {
-    setIdx(nextIdx); setHeard(''); setDone(false); setTyped(''); setConf(0); setError(''); setPlayed(0);
+    setIdx(nextIdx); setHeard(''); setDone(false); setTyped(''); setConf(0); setError(''); setPlayed(0); setSavedChunks(null); recordedRef.current = false;
     heardRef.current = ''; errorRef.current = '';
     // Como no modelo: a frase seguinte toca sozinha (o clique é o gesto).
     speak(chunks[nextIdx]?.[0] || '');
   }
-  const next = () => go((idx + 1) % chunks.length);
+  const next = () => { if (idx + 1 >= chunks.length) { setFinished(true); try { speechSynthesis.cancel(); } catch {} } else go(idx + 1); };
+  const restart = () => { setFinished(false); setCombo(0); go(0); };
 
   if (closed) {
     return (
       <button onClick={() => setClosed(false)} className="mt-3 w-full rounded-2xl bg-sky-200 px-5 py-3 font-bold text-[#0c1f3f]">
         🎧 Abrir drill — Say what you hear
       </button>
+    );
+  }
+
+  if (finished) {
+    const lp = typeof window !== 'undefined' ? loadProgress().lessons[String(lesson)] : undefined;
+    const doneCount = chunksDone(lp, chunks.length);
+    const complete = doneCount >= chunks.length;
+    return (
+      <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-6 text-center sm:px-6">
+        <p className="text-4xl">{complete ? '🏆' : '💪'}</p>
+        <p className="mt-2 text-2xl font-extrabold text-slate-900">{complete ? 'Lição concluída!' : 'Drill terminado — quase lá.'}</p>
+        <p className="mx-auto mt-1 max-w-md text-slate-700">
+          {doneCount}/{chunks.length} chunks com 80% ou mais{complete ? ' — progresso guardado, lição marcada como feita.' : '. Repete os que faltaram para fechar a lição — progresso guardado.'}
+          {' '}Os chunks voltam na revisão espaçada (1 → 3 → 7 → 14 → 30 dias).
+        </p>
+        <div className="mt-4 flex flex-wrap justify-center gap-2">
+          {nextHref && <a href={nextHref} className="rounded-full bg-slate-900 px-6 py-3 font-bold text-white">{nextLabel || 'Próxima lição →'}</a>}
+          <a href="/app/english" className="rounded-full bg-white px-6 py-3 font-bold text-slate-800 shadow-sm">📈 Ver meu progresso</a>
+          <button onClick={restart} className="rounded-full bg-white px-6 py-3 font-bold text-slate-800 shadow-sm">Refazer drill</button>
+        </div>
+      </div>
     );
   }
 
@@ -240,7 +280,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
                 <p className="font-semibold text-slate-700">Este navegador não transcreve (use o Chrome). Escreva o que você disse:</p>
                 <div className="mt-3 flex gap-2">
                   <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Escreva a frase que você ouviu…" className="flex-1 rounded-xl border px-4 py-2" />
-                  <button onClick={() => { if (!typed.trim()) { setError('Escreva a frase que você disse antes de conferir.'); return; } heardRef.current = typed.trim(); setHeard(typed.trim()); setError(''); setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
+                  <button onClick={() => { if (!typed.trim()) { setError('Escreva a frase que você disse antes de conferir.'); return; } heardRef.current = typed.trim(); setHeard(typed.trim()); setError(''); recordedRef.current = false; setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
                 </div>
               </>
             )}
@@ -281,6 +321,7 @@ export default function RepeatDrill({ chunks }: { chunks: [string, string][] }) 
               </ul>
             </div>
           )}
+          {savedChunks !== null && <p className="mt-3 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">✓ Progresso guardado — lição {lesson > 100 ? `entrevista ${lesson - 100}` : lesson}: {savedChunks}/{chunks.length} chunks feitos. Vê o total em “Meu progresso”, na página do curso.</p>}
           <p className="mt-4 text-sm text-slate-600">Tap the microphone to try again.</p>
           <div className="mt-2 flex items-center gap-3">
             <button onClick={record} aria-label="Start recording" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">

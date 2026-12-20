@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
-import VoiceMission from '@/components/english/VoiceMission';
+import RepeatDrill from '@/components/english/RepeatDrill';
 
 // English for Mechanics — 3 lições de amostra públicas (sem conta),
 // autorizadas pelo Charles em 19/dez/2026 para mostrar a cliente.
@@ -252,7 +252,9 @@ function LessonBlock({ l }: { l: Lesson }) {
 
         <h3 className="mt-7 font-bold text-[#0c1f3f]">6 · Missão no hangar</h3>
         <p className="mt-2 rounded-xl bg-[#0c1f3f] text-white px-4 py-3">{l.mission}</p>
-        <VoiceMission lesson={parseInt(l.n.replace(/\D/g,''))||0} mission={l.mission} chunks={l.chunks} />
+        <h3 className="mt-7 font-bold text-[#0c1f3f]">7 · Fale em voz alta — ouça e repita</h3>
+        <p className="mt-2 text-slate-700">Um chunk de cada vez: ouça, toque no microfone verde e repita. Feedback palavra a palavra, e cada tentativa fica guardada no teu progresso.</p>
+        <RepeatDrill lesson={parseInt(l.n.replace(/\D/g,''))||0} chunks={l.chunks} nextHref="/app/english" nextLabel="Continuar no curso →" />
       </div>
     </section>
   );
