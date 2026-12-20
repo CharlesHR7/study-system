@@ -411,6 +411,36 @@ console.log('checkout coming-family guard (source):');
   );
 }
 
+/* ---- English double-purchase guard (19 Dec 2026) ---- */
+console.log('english guard:');
+const engBundleMonthly = [row('m', 'monthly', T0 + 20 * DAY), row('english', 'monthly', T0 + 20 * DAY)];
+check('english-bundle monthly → english-bundle monthly duplicate blocked',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'english-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('M monthly → english-bundle monthly blocked (M already covered)',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'english-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('english one-time → english-bundle monthly blocked by pass',
+  lib.evaluatePurchase({ rows: [row('english', 'one-time', T0 + 300 * DAY)], product: 'english-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly');
+check('M one-time → english-bundle monthly blocked by pass',
+  lib.evaluatePurchase({ rows: oneTimeM, product: 'english-bundle', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly');
+check('english-bundle monthly → english one-time blocked (would double-charge)',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'block-english-bundle-overlap');
+check('english-bundle monthly → M one-time blocked (bundle not replaced)',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'block-english-bundle-overlap');
+check('english-bundle monthly → AME bundle one-time blocked (M overlap)',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'bundle', plan: 'one-time', nowMs: T0 }).kind === 'block-english-bundle-overlap');
+check('english-bundle monthly → E one-time still allowed (no overlap)',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'e', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('M monthly alone → M one-time still upgrade (not english bundle)',
+  lib.evaluatePurchase({ rows: [...monthlyM, row('english', 'one-time', T0 + 300 * DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'upgrade');
+check('M monthly alone → english one-time allowed (add-on)',
+  lib.evaluatePurchase({ rows: monthlyM, product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('english one-time → english one-time renews (extends)',
+  lib.evaluatePurchase({ rows: [row('english', 'one-time', T0 + 300 * DAY)], product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'renew');
+check('expired english-bundle → M one-time allowed again',
+  lib.evaluatePurchase({ rows: [row('m', 'monthly', T0 - DAY), row('english', 'monthly', T0 - DAY)], product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('checkout route surfaces ENGLISH_BUNDLE_ACTIVE',
+  fs.readFileSync('src/app/api/checkout/route.ts', 'utf8').includes('ENGLISH_BUNDLE_ACTIVE'));
+
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);
   process.exit(1);

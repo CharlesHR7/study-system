@@ -119,6 +119,7 @@ export type PurchaseDecision =
   | { kind: 'allow' }
   | { kind: 'block-monthly'; coveredBy: string[] }
   | { kind: 'block-monthly-duplicate'; coveredBy: string[] }
+  | { kind: 'block-english-bundle-overlap'; coveredBy: string[] }
   | { kind: 'renew'; oneTimeTargets: string[] }
   | { kind: 'upgrade'; monthlyTargets: string[]; oneTimeTargets: string[] };
 
@@ -162,6 +163,27 @@ export function evaluatePurchase(args: {
     return { kind: 'allow' };
   }
   if (cov.monthlyTargets.length > 0) {
+    // English-bundle overlap (19/dez/2026, auditoria anti-duplicado):
+    // 'english' mensal só existe via english-bundle (M + English,
+    // C$14,90/mês) — não há mensal avulso de inglês. Um passe único
+    // que cobre M ou English mas NÃO os dois (m, english, bundle AME)
+    // não substitui esse mensal por inteiro: a selecção de
+    // cancelamento (subconjunto) deixava-o vivo e o aluno pagava o
+    // bundle inteiro outra vez pelo acesso já comprado. Bloqueia com
+    // explicação — o caminho é cancelar o bundle primeiro. Compras
+    // que não tocam M/English (e, s, FAA…) seguem normais.
+    const englishMonthly = args.rows.some(
+      (r) =>
+        r.licenseId === 'english' &&
+        r.plan === 'premium' &&
+        r.planType === 'monthly' &&
+        (r.expiresAtMs === null || r.expiresAtMs > args.nowMs),
+    );
+    const touchesBundle = targets.includes('m') || targets.includes('english');
+    const replacesBundle = targets.includes('m') && targets.includes('english');
+    if (englishMonthly && touchesBundle && !replacesBundle) {
+      return { kind: 'block-english-bundle-overlap', coveredBy: cov.monthlyTargets };
+    }
     return {
       kind: 'upgrade',
       monthlyTargets: cov.monthlyTargets,

@@ -140,7 +140,9 @@ export async function resolveUpgrade(
 ): Promise<UpgradeResolution> {
   const nowMs = Date.now();
   const targets = grantTargetsFor(product);
-  const rows = await loadEntitlementSnapshots(userId, targets);
+  // 'english' entra sempre: a guarda english-bundle-overlap precisa
+  // de ver a linha mensal de inglês mesmo comprando só M/bundle.
+  const rows = await loadEntitlementSnapshots(userId, [...targets, 'english']);
   const decision = evaluatePurchase({ rows, product, plan, nowMs });
   const empty: UpgradeResolution = {
     decision,

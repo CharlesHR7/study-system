@@ -141,6 +141,17 @@ export async function POST(req: NextRequest) {
         { status: 409 },
       );
     }
+    if (resolution.decision.kind === 'block-english-bundle-overlap') {
+      return NextResponse.json(
+        {
+          ok: false,
+          code: 'ENGLISH_BUNDLE_ACTIVE',
+          error:
+            'Your Licence M + English monthly bundle already includes this — buying it again would charge you twice. Cancel the bundle first if you want to switch to a 12-month pass.',
+        },
+        { status: 409 },
+      );
+    }
     if (resolution.decision.kind === 'upgrade' && resolution.subscriptions.length > 0) {
       upgradeFrom = resolution.subscriptions.map((s) => s.id).join(',');
       if (resolution.discountCents > 0) {
