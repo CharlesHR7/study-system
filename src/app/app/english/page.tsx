@@ -11,7 +11,7 @@ export default async function EnglishCoursePage() {
       <header className="rounded-[30px] bg-[#0c1f3f] text-white px-5 py-8 md:px-10">
         <p className="text-xs font-bold tracking-[0.2em] text-orange-400 uppercase">Shelf 07 · English for Mechanics</p>
         <h1 className="mt-3 text-3xl md:text-4xl font-extrabold">Inglês da vida real, dentro da aviação.</h1>
-        <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios e missão real. Você fala desde a primeira lição. <b>Nível 0 grátis para contas registadas</b> — o Nível 0 completo, lições 1–20, já está no ar; os níveis seguintes entram em doses.</p>
+        <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios e missão real. Você fala desde a primeira lição. <b>Nível 0 grátis para contas registadas</b> — o Nível 0 completo (1–20) e o Nível 1 até à lição 30 já estão no ar; o resto entra em doses, subindo de nível aos poucos.</p>
         <p className="mt-2 text-sm text-slate-300">Módulo de entrevista dentro do curso: tell me about yourself até questions for them.</p>
         <p className="mt-2 text-sm text-slate-200">{englishAccess ? 'Níveis 1–4 desbloqueados na tua conta.' : 'Níveis 1–4 (lições 21–100): bundle Licença M + Inglês C$14,90/mês ou só inglês C$39,90/12 meses.'}</p>
         {englishAccess ? null : <EnglishBuy />}
@@ -38,6 +38,9 @@ export default async function EnglishCoursePage() {
         <h2 className="text-2xl font-extrabold">Fim do módulo — o que você já sabe dizer</h2>
         <p className="mt-1 text-slate-300">Depois das 20 lições do Nível 0, sem aula chata de gramática: só frase pronta que sai da boca no hangar. Diga todas em voz alta.</p>
         <div className="mt-4 grid sm:grid-cols-2 gap-2">{ENGLISH_RECAPS['0'].map((c) => <p key={c} className="rounded-xl bg-white/10 px-4 py-2.5 font-semibold">{c}</p>)}</div>
+        <h3 className="mt-6 text-lg font-extrabold">Nível 1 (21–30) — o que você já sabe dizer</h3>
+        <p className="mt-1 text-slate-300">Frases um pouco mais longas, sem gramática chata: briefing, job card, torque, defeito, inspetor, peça, abastecimento, reboque e atraso.</p>
+        <div className="mt-4 grid sm:grid-cols-2 gap-2">{ENGLISH_RECAPS['1'].map((c) => <p key={c} className="rounded-xl bg-white/10 px-4 py-2.5 font-semibold">{c}</p>)}</div>
       </section>
       <section className="rounded-[30px] bg-orange-50 border border-orange-200 px-5 py-6 md:px-8">
         <h2 className="text-xl font-extrabold text-[#0c1f3f]">Módulo de entrevista</h2>

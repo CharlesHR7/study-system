@@ -12,10 +12,10 @@ export default async function LessonPage({ params }: { params: Promise<{ n: stri
   const next = ENGLISH_LESSONS.find((l) => l.n === lesson.n + 1);
   return (
     <div className="page-shell space-y-6">
-      <Link href="/app/english" className="text-sm font-semibold text-orange-600">← English for Mechanics · Nível 0</Link>
-      <LessonBlock l={lesson} badge="Nível 0 · grátis registado" />
+      <Link href="/app/english" className="text-sm font-semibold text-orange-600">← English for Mechanics · Nível {lesson.level}</Link>
+      <LessonBlock l={lesson} badge={lesson.level===0 ? 'Nível 0 · grátis registado' : `Nível ${lesson.level} · bundle/standalone`} />
       {next ? <Link href={`/app/english/${next.n}`} className="inline-block rounded-full bg-[#0c1f3f] px-6 py-3 font-bold text-white">Próxima: Lição {next.n} →</Link>
-        : <p className="text-slate-600">Lição 13 em produção. Repita as 12 — revisão é onde o vocabulário vira seu.</p>}
+        : <p className="text-slate-600">Próxima lição em produção. Repita esta — revisão é onde o vocabulário vira seu.</p>}
     </div>
   );
 }
