@@ -11,6 +11,7 @@ const BASE = 'https://hangar101.app';
 const PUBLIC_PATHS = [
   '/',
   '/pricing',
+  '/catalog',
   '/instructions',
   '/about',
   '/help',

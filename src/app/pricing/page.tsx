@@ -1228,6 +1228,17 @@ export default function PricingPage() {
           {t('foundingEndsNote')}
         </p>
 
+        {/* Catálogo por objetivo (20/dez/2026): quem prefere escolher
+            pela meta em vez de pela família entra por aqui. */}
+        <div className="text-center">
+          <Link
+            href={ROUTES.catalog}
+            className="text-sm font-semibold text-[#b45309] underline underline-offset-4 hover:text-[#92400e]"
+          >
+            {t('ctBadge')} — {t('ctH1')}
+          </Link>
+        </div>
+
         <Switcher active={panel} onSelect={select} />
 
         {panel === 'overview' && <OverviewPanel onOpen={select} />}

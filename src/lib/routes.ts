@@ -127,6 +127,11 @@ export const ROUTES = {
   // -----------------------------
   landing: '/',
   pricing: '/pricing',
+  // Catálogo por objetivo (20/dez/2026): vitrine pública que organiza
+  // a casa por meta do visitante — NÃO vende nada por si: cada cartão
+  // liga pras páginas de produto/pricing existentes, sem tocar em
+  // preços, entitlements nem checkout.
+  catalog: '/catalog',
 
   about: '/about',
   help: '/help',
