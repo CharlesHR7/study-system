@@ -37,7 +37,11 @@ const securityHeaders = [
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   {
     key: 'Permissions-Policy',
-    value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
+    // microphone=(self): o English for Mechanics grava a voz do aluno
+    // (drill + missão). Com microphone=() o navegador bloqueava o
+    // microfone no site inteiro e o reconhecimento morria no toque
+    // (Charles, 19/dez/2026). Só o próprio site, nunca terceiros.
+    value: 'camera=(), microphone=(self), geolocation=(), payment=(), usb=(), interest-cohort=()',
   },
   {
     key: 'Strict-Transport-Security',

@@ -33,7 +33,7 @@ for (const [label, needle] of [
   ['X-Frame-Options DENY', "key: 'X-Frame-Options', value: 'DENY'"],
   ['X-Content-Type-Options nosniff', "value: 'nosniff'"],
   ['Referrer-Policy strict-origin-when-cross-origin', "value: 'strict-origin-when-cross-origin'"],
-  ['Permissions-Policy restrictive (camera/mic/geo off)', 'camera=(), microphone=(), geolocation=()'],
+  ['Permissions-Policy restrictive (camera/geo off, mic so o proprio site p/ English voz)', 'camera=(), microphone=(self), geolocation=()'],
   ['HSTS present', 'Strict-Transport-Security'],
 ]) {
   check(label, cfg.includes(needle));
