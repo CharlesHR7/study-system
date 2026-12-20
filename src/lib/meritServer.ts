@@ -301,6 +301,51 @@ export async function setRankingShowRealName(
   }
 }
 
+/**
+ * Escolha obrigatória do nome nos rankings (Charles, 19/dez/2026:
+ * "coloca pra obrigar todos a fazer esse cadastro no proximo
+ * login"). A linha em MeritVisibility É o registo da escolha: quem
+ * nunca escolheu não tem linha e vê o ecrã rápido (um toque, com "agora não") no próximo
+ * login; quem já mexeu nas preferências (esconder/mostrar nome) já
+ * tem linha e não é forçado outra vez. Sem tabela em produção
+ * devolve null e o modal NÃO aparece — nunca prender ninguém fora
+ * da casa por falta de SQL.
+ */
+export type RankingNameChoice = 'full' | 'username' | 'hidden';
+
+export async function hasMadeRankingNameChoice(
+  userId: string,
+): Promise<boolean | null> {
+  try {
+    const rows = await prisma.$queryRaw<{ userId: string }[]>`
+      SELECT "userId" FROM "MeritVisibility" WHERE "userId" = ${userId}
+    `;
+    return rows.length > 0;
+  } catch {
+    return null; // tabela ainda não existe — sem ecrã, sem lockout
+  }
+}
+
+export async function saveRankingNameChoice(
+  userId: string,
+  choice: RankingNameChoice,
+): Promise<boolean> {
+  const hidden = choice === 'hidden';
+  const showRealName = choice === 'full';
+  try {
+    await prisma.$executeRaw`
+      INSERT INTO "MeritVisibility" ("userId", "hidden", "showRealName", "updatedAt")
+      VALUES (${userId}, ${hidden}, ${showRealName}, ${new Date()})
+      ON CONFLICT ("userId") DO UPDATE
+        SET "hidden" = ${hidden}, "showRealName" = ${showRealName},
+            "updatedAt" = ${new Date()}
+    `;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 const WORLD_LABEL: Record<string, string> = {
   m: 'Licence M',
   e: 'Licence E',

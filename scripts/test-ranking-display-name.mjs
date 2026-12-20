@@ -69,5 +69,30 @@ check('instructions describe the opt-in in 4 languages',
   i18n.includes('Show my full name on the rankings') &&
   i18n.includes('Mostrar meu nome completo nos rankings'));
 
+
+const gate = read('src/components/merit/NameChoiceGate.tsx');
+check('quick name-choice screen: one tap saves, not harsh blocking',
+  gate.includes('onClick={() => pick(opt.value)}') &&
+  gate.includes("t('ncLater')") && gate.includes('SNOOZE_KEY') &&
+  gate.includes('j.required !== true') && gate.includes('j.saved !== true'));
+check('full-name option needs the name; other options save in one tap',
+  gate.includes("choice === 'full' && cleanName.length < 2"));
+const layout = read('src/app/app/layout.tsx');
+check('gate mounted in app shell (next login, every /app page)',
+  layout.includes('<NameChoiceGate />'));
+const choiceApi = read('src/app/api/merit/name-choice/route.ts');
+check('name-choice API: required only when never chosen, fail-soft',
+  choiceApi.includes('required: made === false') &&
+  choiceApi.includes('saveRankingNameChoice'));
+check('server: MeritVisibility row is the choice record, null = no lockout',
+  server.includes('hasMadeRankingNameChoice') && server.includes('return null; // tabela ainda'));
+for (const key of ['ncTitle', 'ncBody', 'ncChoiceFull', 'ncChoiceUsername', 'ncChoiceHidden', 'ncLater']) {
+  check(`i18n ${key} in 4 languages`,
+    (i18n.match(new RegExp(`${key}:`, 'g')) ?? []).length === 4);
+}
+check('instructions describe mandatory one-time choice',
+  i18n.includes('At your next login you choose once') &&
+  i18n.includes('No próximo login você escolhe uma vez'));
+
 console.log(failures === 0 ? '\nAll ranking display-name checks passed.' : `\n${failures} failure(s).`);
 process.exit(failures === 0 ? 0 : 1);

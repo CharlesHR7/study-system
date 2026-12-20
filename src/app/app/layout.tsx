@@ -27,6 +27,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import AppSidebar from '@/components/layout/AppSidebar';
+import NameChoiceGate from '@/components/merit/NameChoiceGate';
 import { LANGS, useLang, type Lang } from '@/lib/i18n';
 
 // Envelope da caixa de correspondência (Charles, 2/dez/2026): a
@@ -440,6 +441,9 @@ export default function AppLayout({
 
   return (
     <div className="min-h-screen relative">
+      {/* Escolha obrigatória do nome nos rankings (19/dez/2026):
+          ecrã rápido de um toque no próximo login de quem nunca escolheu. */}
+      <NameChoiceGate />
       {/* Top App Header */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
         <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
