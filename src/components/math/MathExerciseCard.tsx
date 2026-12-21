@@ -1,5 +1,11 @@
 'use client';
-import { fadingSteps, hintLadder, type MathCheckResult, type MathExercise } from '@/lib/math/sheets.mjs';
+import { useState } from 'react';
+import {
+  fetchMathHint,
+  type MathCheckResult,
+  type MathExerciseView,
+  type MathHintRung,
+} from '@/lib/math/client';
 
 // Cartão de exercício — método Hangar refinado (20/dez/2026):
 // ex.1 exemplo resolvido ANOTADO (o porquê de cada passo); ex.2 quase
@@ -9,6 +15,9 @@ import { fadingSteps, hintLadder, type MathCheckResult, type MathExercise } from
 // pergunta → apontar o exemplo → exemplo paralelo → solução (acerto
 // com a solução vista não conta solo). Na correção, o certo fica
 // trancado e só o errado se mexe, até 100%.
+// Desde 21/dez/2026 os passos do fading vêm na vista servida pela
+// API e cada degrau da escada é pedido a /api/math/hint — o motor e
+// as respostas vivem no servidor (auditoria de acessos, §2.3).
 function StepText({ s }: { s: string }) {
   return (
     <>
@@ -21,23 +30,42 @@ function StepText({ s }: { s: string }) {
 
 export default function MathExerciseCard({
   ex, i, mode, value, onChange, result,
-  exampleEx = null, hintLevel = 0, onHint, locked = false,
+  hintTarget = null, hintLevel = 0, onHint, locked = false,
 }: {
-  ex: MathExercise; i: number; mode: 'sheet' | 'review';
+  ex: MathExerciseView; i: number; mode: 'sheet' | 'review';
   value: string; onChange: (v: string) => void;
   result?: MathCheckResult | null;
-  exampleEx?: MathExercise | null;
+  hintTarget?: { sheetId: string; seed: string; index: number } | null;
   hintLevel?: number; onHint?: (level: number) => void; locked?: boolean;
 }) {
+  const [rungs, setRungs] = useState<MathHintRung[]>([]);
+  const [loadingHint, setLoadingHint] = useState(false);
   const guided = mode === 'sheet' && i < 3;
   const kind = mode === 'review' ? 'Revisão — solo'
     : i === 0 ? 'Exemplo resolvido e anotado — Worked example'
     : i === 1 ? 'Quase igual ao exemplo · falta o último passo — Last step is yours'
     : i === 2 ? 'Faltam os dois últimos passos — Last two steps are yours'
     : 'Sozinho — Solo';
-  const fade = mode === 'sheet' ? fadingSteps(ex, i) : { shown: [], missing: 0 };
-  const ladder = hintLadder(ex, exampleEx);
-  const showLadder = !!onHint && !(mode === 'sheet' && i === 0);
+  const fade = mode === 'sheet' ? ex.fade : null;
+  const showLadder = !!onHint && !!hintTarget && !(mode === 'sheet' && i === 0);
+
+  async function nextHint() {
+    if (!hintTarget || loadingHint) return;
+    const level = rungs.length + 1;
+    setLoadingHint(true);
+    try {
+      const rung = await fetchMathHint(hintTarget.sheetId, hintTarget.seed, hintTarget.index, level);
+      if (rung) {
+        setRungs((r) => [...r, rung]);
+        onHint?.(level);
+      }
+    } catch {
+      // Sem rede/servidor: a escada fica onde está; o aluno segue sem ajuda.
+    } finally {
+      setLoadingHint(false);
+    }
+  }
+
   return (
     <article className={`rounded-[20px] border bg-white px-5 py-5 ${result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'}`}>
       <header className="mb-2 flex items-center gap-2.5">
@@ -49,7 +77,7 @@ export default function MathExerciseCard({
       {ex.svg ? (
         <div className="mb-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: ex.svg }} />
       ) : null}
-      {mode === 'sheet' && i < 3 ? (
+      {mode === 'sheet' && i < 3 && fade ? (
         <div className="mb-3 rounded-xl border border-[#d7dee8] bg-slate-50 px-4 py-3">
           <p className="font-extrabold text-[#0b1e3a]">
             {i === 0 ? 'Exemplo anotado — lê o porquê de cada passo, depois digita a solução:'
@@ -68,7 +96,7 @@ export default function MathExerciseCard({
       ) : null}
       {showLadder ? (
         <div className="math-no-print mb-3 space-y-2">
-          {ladder.slice(0, hintLevel).map((rung) => (
+          {rungs.slice(0, hintLevel).map((rung) => (
             <div key={rung.kind} className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-slate-700">
               <p className="font-extrabold text-[#0b1e3a]">💡 {rung.title}</p>
               <p className="mt-0.5">{rung.body}</p>
@@ -79,9 +107,10 @@ export default function MathExerciseCard({
               ) : null}
             </div>
           ))}
-          {hintLevel < ladder.length ? (
-            <button type="button" onClick={() => onHint?.(hintLevel + 1)} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-[#b45309]">
-              {hintLevel === 0 ? 'Travei — ajuda aos poucos'
+          {hintLevel < 4 ? (
+            <button type="button" onClick={nextHint} disabled={loadingHint} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-[#b45309] disabled:opacity-60">
+              {loadingHint ? 'A trazer a ajuda…'
+                : hintLevel === 0 ? 'Travei — ajuda aos poucos'
                 : hintLevel === 1 ? 'Ainda travado — aponta o exemplo'
                 : hintLevel === 2 ? 'Mostra um exemplo paralelo'
                 : 'Mostra a solução (não conta solo)'}

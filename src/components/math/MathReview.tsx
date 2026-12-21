@@ -1,15 +1,9 @@
 'use client';
 import { useEffect, useState } from 'react';
 import {
-  SHEETS,
-  generateReview,
-  generateSheet,
-  makeSeed,
-  checkAnswer,
-  type MathCheckResult,
-  type MathExercise,
-  type MathSheet,
-} from '@/lib/math/sheets.mjs';
+  makeSeed, fetchMathItems, checkMathItems,
+  type MathCheckResult, type MathItemView,
+} from '@/lib/math/client';
 import {
   MATH_INTERVALS,
   loadMathStore,
@@ -24,18 +18,23 @@ import MathExerciseCard from './MathExerciseCard';
 // Revisão espaçada — porte do vanilla: um exercício novo de cada
 // padrão devido (máx. 6); acertou, o intervalo cresce
 // (1→3→7→14→30); errou, volta amanhã.
+// Desde 21/dez/2026 os exercícios da revisão são gerados e
+// corrigidos NO SERVIDOR (/api/math/*) — o exercício de revisão é o
+// índice 3 da folha gerada pela semente (auditoria de acessos, §2.3).
 interface ReviewItem {
-  sheet: MathSheet;
+  sheetId: string;
+  title: string;
   seed: string;
-  ex: MathExercise;
-  exampleEx: MathExercise;
+  ex: MathItemView;
 }
 
 export default function MathReview({
   unlockedIds,
+  unlockedTitles,
   onDone,
 }: {
   unlockedIds: string[];
+  unlockedTitles: Record<string, string>;
   onDone?: () => void;
 }) {
   const [dueCount, setDueCount] = useState(0);
@@ -45,79 +44,115 @@ export default function MathReview({
   const [phase, setPhase] = useState<'first' | 'correction' | 'revealed' | 'done'>('first');
   const [hintLevels, setHintLevels] = useState<number[]>([]);
   const [firstScore, setFirstScore] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
     const store = loadMathStore();
     const unlocked = new Set(unlockedIds);
     setDueCount(
-      SHEETS.filter((sh) => {
-        const s = store.sheets[sh.id];
-        return unlocked.has(sh.id) && s?.mastered && s.due && s.due <= mathToday();
+      unlockedIds.filter((id) => {
+        const s = store.sheets[id];
+        return unlocked.has(id) && s?.mastered && s.due && s.due <= mathToday();
       }).length,
     );
   }, [unlockedIds]);
 
-  function start() {
+  async function start() {
+    if (busy) return;
     const store = loadMathStore();
     const unlocked = new Set(unlockedIds);
-    const due = SHEETS.filter((sh) => {
-      const s = store.sheets[sh.id];
-      return unlocked.has(sh.id) && s?.mastered && s.due && s.due <= mathToday();
+    const due = unlockedIds.filter((id) => {
+      const s = store.sheets[id];
+      return unlocked.has(id) && s?.mastered && s.due && s.due <= mathToday();
     });
     const pool = due.length
       ? due
-      : SHEETS.filter((sh) => unlocked.has(sh.id) && store.sheets[sh.id]?.mastered);
+      : unlockedIds.filter((id) => store.sheets[id]?.mastered);
     if (!pool.length) return;
-    const next = pool.slice(0, 6).map((sh) => {
-      const seed = makeSeed(sh.id);
-      return { sheet: sh, seed, ex: generateReview(sh, seed), exampleEx: generateSheet(sh, seed)[0] };
-    });
-    setItems(next);
-    setAnswers(Array(next.length).fill(''));
-    setResults(null); setPhase('first'); setFirstScore(null);
-    setHintLevels(Array(next.length).fill(0));
+    setBusy(true);
+    try {
+      const picks = pool.slice(0, 6).map((id) => ({ sheetId: id, seed: makeSeed(id), index: 3 }));
+      const views = await fetchMathItems(picks);
+      const next: ReviewItem[] = [];
+      views.forEach((v, k) => {
+        if (v) next.push({ sheetId: picks[k].sheetId, title: unlockedTitles[picks[k].sheetId] ?? v.title, seed: picks[k].seed, ex: v });
+      });
+      if (!next.length) return;
+      setItems(next);
+      setAnswers(Array(next.length).fill(''));
+      setResults(null); setPhase('first'); setFirstScore(null);
+      setHintLevels(Array(next.length).fill(0));
+    } catch {
+      // Sem servidor: a revisão não arranca; o mapa continua utilizável.
+    } finally {
+      setBusy(false);
+    }
   }
 
-  function check() {
-    if (!items) return;
+  async function check() {
+    if (!items || busy) return;
     if (phase === 'done') {
       setItems(null); setResults(null); onDone?.(); return;
     }
-    if (phase === 'first') {
-      // 1ª tentativa manda no intervalo; verificar só assinala
-      const res = items.map((it, i) => checkAnswer(it.ex, answers[i] || ''));
-      const store = loadMathStore();
-      items.forEach((it, i) => {
-        const s = mathSheetState(store, it.sheet.id);
-        const soloOk = res[i].ok && (hintLevels[i] ?? 0) < 4;
-        if (soloOk) {
-          s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
-          s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
-        } else {
-          s.interval = 1;
-          s.due = mathAddDays(mathToday(), 1);
-        }
+    setBusy(true);
+    try {
+      if (phase === 'first') {
+        // 1ª tentativa manda no intervalo; verificar só assinala
+        const res = await checkMathItems(items.map((it, i) => ({
+          sheetId: it.sheetId, seed: it.seed, index: it.ex.index, answer: answers[i] || '',
+        })));
+        const store = loadMathStore();
+        items.forEach((it, i) => {
+          const s = mathSheetState(store, it.sheetId);
+          const soloOk = res[i].ok && (hintLevels[i] ?? 0) < 4;
+          if (soloOk) {
+            s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
+            s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
+          } else {
+            s.interval = 1;
+            s.due = mathAddDays(mathToday(), 1);
+          }
+        });
+        mathMarkToday(store);
+        if (store.daily?.date === mathToday()) store.daily.doneReviews = true;
+        saveMathStore(store);
+        setResults(res);
+        setFirstScore(res.filter((r) => r.ok).length);
+        setPhase(res.every((r) => r.ok) ? 'done' : 'correction');
+        setDueCount(0);
+        return;
+      }
+      const wrongIdx = items.map((_, i) => i).filter((i) => !(results && results[i].ok));
+      const checked = await checkMathItems(wrongIdx.map((i) => ({
+        sheetId: items[i].sheetId, seed: items[i].seed, index: items[i].ex.index,
+        answer: answers[i] || '', reveal: phase === 'revealed',
+      })));
+      const res = items.map((_, i) => {
+        const k = wrongIdx.indexOf(i);
+        return k >= 0 ? checked[k] : results![i];
       });
-      mathMarkToday(store);
-      if (store.daily?.date === mathToday()) store.daily.doneReviews = true;
-      saveMathStore(store);
+      if (res.every((r) => r.ok)) {
+        setResults(res); setPhase('done'); return;
+      }
+      if (phase === 'correction') {
+        // 2ª falha: solução visível só nos que restam
+        const stillIdx = items.map((_, i) => i).filter((i) => !res[i].ok);
+        const revealedRes = await checkMathItems(stillIdx.map((i) => ({
+          sheetId: items[i].sheetId, seed: items[i].seed, index: items[i].ex.index,
+          answer: answers[i] || '', reveal: true,
+        })));
+        setResults(res.map((r, i) => {
+          const k = stillIdx.indexOf(i);
+          return k >= 0 ? revealedRes[k] : r;
+        }));
+        setPhase('revealed'); return;
+      }
       setResults(res);
-      setFirstScore(res.filter((r) => r.ok).length);
-      setPhase(res.every((r) => r.ok) ? 'done' : 'correction');
-      setDueCount(0);
-      return;
+    } catch {
+      // Falha de rede: resultados ficam como estavam; tentar outra vez.
+    } finally {
+      setBusy(false);
     }
-    const res = items.map((it, i) =>
-      results && results[i].ok ? results[i] : checkAnswer(it.ex, answers[i] || '', { reveal: phase === 'revealed' }));
-    if (res.every((r) => r.ok)) {
-      setResults(res); setPhase('done'); return;
-    }
-    if (phase === 'correction') {
-      // 2ª falha: solução visível só nos que restam
-      setResults(items.map((it, i) => (res[i].ok ? res[i] : checkAnswer(it.ex, answers[i] || '', { reveal: true }))));
-      setPhase('revealed'); return;
-    }
-    setResults(res);
   }
 
   if (!items) {
@@ -125,9 +160,10 @@ export default function MathReview({
     return (
       <button
         onClick={start}
-        className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600"
+        disabled={busy}
+        className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600 disabled:opacity-60"
       >
-        Revisão de hoje ({dueCount})
+        {busy ? 'A preparar a revisão…' : `Revisão de hoje (${dueCount})`}
       </button>
     );
   }
@@ -145,7 +181,7 @@ export default function MathReview({
       {items.map((it, i) => (
         <div key={it.seed} className="space-y-1.5">
           <p className="font-extrabold text-[#b45309]">
-            Folha {it.sheet.id} · {it.sheet.title} · semente {it.seed}
+            Folha {it.sheetId} · {it.title} · semente {it.seed}
           </p>
           <MathExerciseCard
             ex={it.ex}
@@ -160,7 +196,7 @@ export default function MathReview({
               })
             }
             result={results ? results[i] : null}
-            exampleEx={it.exampleEx}
+            hintTarget={{ sheetId: it.sheetId, seed: it.seed, index: it.ex.index }}
             hintLevel={hintLevels[i] ?? 0}
             onHint={(lvl) => setHintLevels((h) => { const c = [...h]; c[i] = lvl; return c; })}
             locked={phase !== 'first' && !!results?.[i]?.ok}
@@ -170,9 +206,10 @@ export default function MathReview({
       <div className="flex">
         <button
           onClick={check}
-          className="flex-1 rounded-full bg-[#0b1e3a] px-6 py-4 text-lg font-extrabold text-white"
+          disabled={busy}
+          className="flex-1 rounded-full bg-[#0b1e3a] px-6 py-4 text-lg font-extrabold text-white disabled:opacity-60"
         >
-          {phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
+          {busy ? 'A verificar…' : phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
         </button>
       </div>
       {results ? (

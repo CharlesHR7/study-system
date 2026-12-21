@@ -1,9 +1,9 @@
 'use client';
 import { useEffect, useState } from 'react';
 import {
-  SHEETS, generateReview, makeSeed, checkAnswer,
-  type MetrologyCheckResult, type MetrologyExercise, type MetrologySheet,
-} from '@/lib/metrology/sheets.mjs';
+  makeSeed, fetchMetrologyItems, checkMetrologyItems,
+  type MetrologyCheckResult, type MetrologyItemView,
+} from '@/lib/metrology/client';
 import { errorKindCounts } from '@/lib/metrology/method.mjs';
 import {
   METROLOGY_INTERVALS, loadMetrologyStore, saveMetrologyStore,
@@ -16,19 +16,25 @@ import MetrologyExerciseCard from './MetrologyExerciseCard';
 // padrão devido (máx. 6); acertou sozinho na 1ª tentativa, o
 // intervalo cresce (1→3→7→14→30); errou, volta amanhã. Correção
 // até 100% depois, solução só após a 2ª falha no item.
+// Desde 21/dez/2026 os exercícios da revisão são gerados e
+// corrigidos NO SERVIDOR (/api/metrology/*) — o exercício de
+// revisão é o índice 3 da folha gerada pela semente (auditoria, §2.3).
 interface ReviewItem {
-  sheet: MetrologySheet;
+  sheetId: string;
+  title: string;
   seed: string;
-  ex: MetrologyExercise;
+  ex: MetrologyItemView;
 }
 
 export default function MetrologyReview({
   unlockedIds,
+  unlockedTitles,
   sheetIds,
   onDone,
   autoStart = false,
 }: {
   unlockedIds: string[];
+  unlockedTitles: Record<string, string>;
   sheetIds?: string[];
   onDone?: () => void;
   autoStart?: boolean;
@@ -41,100 +47,120 @@ export default function MetrologyReview({
   const [hintLevels, setHintLevels] = useState<number[]>([]);
   const [firstScore, setFirstScore] = useState<number | null>(null);
   const [corrFails, setCorrFails] = useState<number[]>([]);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
     const store = loadMetrologyStore();
     const unlocked = new Set(unlockedIds);
     setDueCount(
-      SHEETS.filter((sh) => {
-        const s = metrologyPeekState(store, sh.id);
-        return unlocked.has(sh.id) && s.mastered && s.due && s.due <= metrologyToday();
+      unlockedIds.filter((id) => {
+        const s = metrologyPeekState(store, id);
+        return unlocked.has(id) && s.mastered && s.due && s.due <= metrologyToday();
       }).length,
     );
-    if (autoStart) start();
+    if (autoStart) void start();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unlockedIds.join(',')]);
 
-  function start() {
+  async function start() {
+    if (busy) return;
     const store = loadMetrologyStore();
     const unlocked = new Set(unlockedIds);
     const wanted = sheetIds && sheetIds.length
-      ? SHEETS.filter((sh) => sheetIds.includes(sh.id) && unlocked.has(sh.id))
-      : SHEETS.filter((sh) => {
-          const s = metrologyPeekState(store, sh.id);
-          return unlocked.has(sh.id) && s.mastered && s.due && s.due <= metrologyToday();
+      ? sheetIds.filter((id) => unlocked.has(id))
+      : unlockedIds.filter((id) => {
+          const s = metrologyPeekState(store, id);
+          return unlocked.has(id) && s.mastered && s.due && s.due <= metrologyToday();
         });
     const pool = wanted.length
       ? wanted
-      : SHEETS.filter((sh) => unlocked.has(sh.id) && metrologyPeekState(store, sh.id).mastered);
+      : unlockedIds.filter((id) => metrologyPeekState(store, id).mastered);
     if (!pool.length) return;
-    const next = pool.slice(0, 6).map((sh) => {
-      const seed = makeSeed(sh.id);
-      return { sheet: sh, seed, ex: generateReview(sh, seed) };
-    });
-    setItems(next);
-    setAnswers(Array(next.length).fill(''));
-    setResults(null); setPhase('first'); setFirstScore(null);
-    setHintLevels(Array(next.length).fill(0));
-    setCorrFails(Array(next.length).fill(0));
+    setBusy(true);
+    try {
+      const picks = pool.slice(0, 6).map((id) => ({ sheetId: id, seed: makeSeed(id), index: 3 }));
+      const views = await fetchMetrologyItems(picks);
+      const next: ReviewItem[] = [];
+      views.forEach((v, k) => {
+        if (v) next.push({ sheetId: picks[k].sheetId, title: unlockedTitles[picks[k].sheetId] ?? v.title, seed: picks[k].seed, ex: v });
+      });
+      if (!next.length) return;
+      setItems(next);
+      setAnswers(Array(next.length).fill(''));
+      setResults(null); setPhase('first'); setFirstScore(null);
+      setHintLevels(Array(next.length).fill(0));
+      setCorrFails(Array(next.length).fill(0));
+    } catch {
+      // Sem servidor: a revisão não arranca; o mapa continua utilizável.
+    } finally {
+      setBusy(false);
+    }
   }
 
-  function check() {
-    if (!items) return;
+  async function check() {
+    if (!items || busy) return;
     if (phase === 'done') {
       setItems(null); setResults(null); onDone?.(); return;
     }
-    if (phase === 'first') {
-      const res = items.map((it, i) => checkAnswer(it.ex, answers[i] || ''));
-      const store = loadMetrologyStore();
-      items.forEach((it, i) => {
-        const s = metrologySheetState(store, it.sheet.id);
-        const soloOk = res[i].ok && (hintLevels[i] ?? 0) < 4;
-        if (soloOk) {
-          s.interval = Math.min(s.interval + 1, METROLOGY_INTERVALS.length);
-          s.due = metrologyAddDays(metrologyToday(), METROLOGY_INTERVALS[s.interval - 1]);
-        } else {
-          s.interval = 1;
-          s.due = metrologyAddDays(metrologyToday(), 1);
-        }
-        metrologyLogTelemetry(store, {
-          type: 'review', sheetId: it.sheet.id,
-          firstTotal: res[i].ok ? 1 : 0,
-          errorKinds: errorKindCounts([res[i]]),
-          hintLevelsUsed: hintLevels[i] ?? 0,
+    setBusy(true);
+    try {
+      if (phase === 'first') {
+        const res = await checkMetrologyItems(items.map((it, i) => ({
+          sheetId: it.sheetId, seed: it.seed, index: it.ex.index, answer: answers[i] || '',
+        })));
+        const store = loadMetrologyStore();
+        items.forEach((it, i) => {
+          const s = metrologySheetState(store, it.sheetId);
+          const soloOk = res[i].ok && (hintLevels[i] ?? 0) < 4;
+          if (soloOk) {
+            s.interval = Math.min(s.interval + 1, METROLOGY_INTERVALS.length);
+            s.due = metrologyAddDays(metrologyToday(), METROLOGY_INTERVALS[s.interval - 1]);
+          } else {
+            s.interval = 1;
+            s.due = metrologyAddDays(metrologyToday(), 1);
+          }
+          metrologyLogTelemetry(store, {
+            type: 'review', sheetId: it.sheetId,
+            firstTotal: res[i].ok ? 1 : 0,
+            errorKinds: errorKindCounts([res[i]]),
+            hintLevelsUsed: hintLevels[i] ?? 0,
+          });
         });
-      });
-      metrologyMarkToday(store);
-      const pkg = store.daily[metrologyToday()];
-      if (pkg) {
-        const item = pkg.items.find((it) => !it.done && it.kind === 'review');
-        if (item) item.done = true;
-      }
-      saveMetrologyStore(store);
-      setResults(res);
-      setFirstScore(res.filter((r) => r.ok).length);
-      setPhase(res.every((r) => r.ok) ? 'done' : 'correction');
-      setDueCount(0);
-      return;
-    }
-    const fails = [...corrFails];
-    const res = items.map((it, i) => {
-      if (results && results[i].ok) return results[i];
-      const r = checkAnswer(it.ex, answers[i] || '');
-      if (!r.ok) {
-        fails[i]++;
-        if (fails[i] >= 2) {
-          return {
-            ...r,
-            msg: `${r.msg} Solução: ${it.ex.steps.join(' ')} Resposta: ${it.ex.answer} ${it.ex.unit}.`,
-          };
+        metrologyMarkToday(store);
+        const pkg = store.daily[metrologyToday()];
+        if (pkg) {
+          const item = pkg.items.find((it) => !it.done && it.kind === 'review');
+          if (item) item.done = true;
         }
+        saveMetrologyStore(store);
+        setResults(res);
+        setFirstScore(res.filter((r) => r.ok).length);
+        setPhase(res.every((r) => r.ok) ? 'done' : 'correction');
+        setDueCount(0);
+        return;
       }
-      return r;
-    });
-    setCorrFails(fails);
-    setResults(res);
-    if (res.every((r) => r.ok)) setPhase('done');
+      const fails = [...corrFails];
+      const wrongIdx = items.map((_, i) => i).filter((i) => !(results && results[i].ok));
+      const checked = await checkMetrologyItems(wrongIdx.map((i) => ({
+        sheetId: items[i].sheetId, seed: items[i].seed, index: items[i].ex.index,
+        answer: answers[i] || '',
+        reveal: (fails[i] + 1 >= 2 ? 'review' : undefined) as 'review' | undefined,
+      })));
+      const res = items.map((_, i) => {
+        const k = wrongIdx.indexOf(i);
+        if (k < 0) return results![i];
+        const r = checked[k];
+        if (!r.ok) fails[i]++;
+        return r;
+      });
+      setCorrFails(fails);
+      setResults(res);
+      if (res.every((r) => r.ok)) setPhase('done');
+    } catch {
+      // Falha de rede: resultados ficam como estavam; tentar outra vez.
+    } finally {
+      setBusy(false);
+    }
   }
 
   if (!items) {
@@ -143,9 +169,10 @@ export default function MetrologyReview({
     return (
       <button
         onClick={start}
-        className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600"
+        disabled={busy}
+        className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600 disabled:opacity-60"
       >
-        Revisão de hoje ({dueCount})
+        {busy ? 'A preparar a revisão…' : `Revisão de hoje (${dueCount})`}
       </button>
     );
   }
@@ -165,14 +192,12 @@ export default function MetrologyReview({
       {items.map((it, i) => (
         <div key={it.seed} className="space-y-1.5">
           <p className="font-extrabold text-[#b45309]">
-            Folha {it.sheet.id} · {it.sheet.title} · semente {it.seed}
+            Folha {it.sheetId} · {it.title} · semente {it.seed}
           </p>
           <MetrologyExerciseCard
-            sheet={it.sheet}
             ex={it.ex}
             i={i}
             mode="review"
-            seed={it.seed}
             value={answers[i] || ''}
             onChange={(v) =>
               setAnswers((a) => {
@@ -182,6 +207,7 @@ export default function MetrologyReview({
               })
             }
             result={results ? results[i] : null}
+            hintTarget={{ sheetId: it.sheetId, seed: it.seed, index: it.ex.index }}
             hintLevel={hintLevels[i] ?? 0}
             onHint={(lvl) => setHintLevels((h) => { const c = [...h]; c[i] = lvl; return c; })}
             locked={phase !== 'first' && !!results?.[i]?.ok}
@@ -191,9 +217,10 @@ export default function MetrologyReview({
       <div className="flex">
         <button
           onClick={check}
-          className="flex-1 rounded-full bg-[#0b1e3a] px-6 py-4 text-lg font-extrabold text-white"
+          disabled={busy}
+          className="flex-1 rounded-full bg-[#0b1e3a] px-6 py-4 text-lg font-extrabold text-white disabled:opacity-60"
         >
-          {phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
+          {busy ? 'A verificar…' : phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
         </button>
       </div>
       {results ? (

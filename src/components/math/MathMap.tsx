@@ -6,7 +6,9 @@ import {
   mathStreak, mathToday, mathMasteryDays,
   type MathStore,
 } from '@/lib/math/progress';
-import { SHEETS, generateSheet, makeSeed, checkAnswer } from '@/lib/math/sheets.mjs';
+import {
+  makeSeed, fetchMathItems, checkMathItems, type MathItemView,
+} from '@/lib/math/client';
 import MathExerciseCard from './MathExerciseCard';
 import MathBuy from './MathBuy';
 import MathReview from './MathReview';
@@ -26,9 +28,10 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
   const [store, setStore] = useState<MathStore | null>(null);
   const [buyFor, setBuyFor] = useState<string | null>(null);
   const [refresh, setRefresh] = useState(0);
-  const [diag, setDiag] = useState<{ sheetId: string; title: string; prompt: string; answer: number; unit: string; steps: string[]; hint: string }[] | null>(null);
+  const [diag, setDiag] = useState<(MathItemView & { title: string })[] | null>(null);
   const [diagAnswers, setDiagAnswers] = useState<string[]>([]);
   const [diagResult, setDiagResult] = useState<string | null>(null);
+  const [diagBusy, setDiagBusy] = useState(false);
 
   useEffect(() => {
     setStore(loadMathStore());
@@ -72,21 +75,44 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
           : effectiveNext
             ? `Próximo passo: Folha ${effectiveNext.id} · ${effectiveNext.title}. Um padrão de cada vez, um pouco todo dia.`
             : 'Todas as folhas ao seu alcance estão dominadas. Mantenha com as revisões.';
-  function startDiagnostic() {
+  async function startDiagnostic() {
+    // Diagnóstico servido pelo servidor (21/dez/2026): os exercícios
+    // (índice 3 de cada folha sonda) chegam sem respostas — §2.3.
     const unlocked = sheets.filter((s) => !s.locked);
     const picks: typeof unlocked = [];
     const step = Math.max(1, Math.floor(unlocked.length / 6));
     for (let k = 0; k < unlocked.length && picks.length < 6; k += step) picks.push(unlocked[k]);
-    const items = picks.map((meta) => {
-      const sheet = SHEETS.find((x) => x.id === meta.id)!;
-      const ex = generateSheet(sheet, makeSeed(sheet.id))[3];
-      return { sheetId: meta.id, title: meta.title, prompt: ex.prompt, answer: ex.answer, unit: ex.unit, steps: ex.steps, hint: ex.hint };
-    });
-    setDiag(items); setDiagAnswers(Array(items.length).fill('')); setDiagResult(null);
+    if (!picks.length) { setDiag([]); setDiagAnswers([]); setDiagResult(null); return; }
+    setDiagBusy(true);
+    try {
+      const views = await fetchMathItems(picks.map((meta) => ({
+        sheetId: meta.id, seed: makeSeed(meta.id), index: 3,
+      })));
+      const items = picks
+        .map((meta, k) => (views[k] ? { ...views[k], title: meta.title } : null))
+        .filter((x): x is MathItemView & { title: string } => !!x);
+      setDiag(items); setDiagAnswers(Array(items.length).fill('')); setDiagResult(null);
+    } catch {
+      setDiagResult('Não foi possível preparar o diagnóstico agora. Tente outra vez.');
+    } finally {
+      setDiagBusy(false);
+    }
   }
-  function finishDiagnostic() {
-    if (!diag) return;
-    const probes = diag.map((d, i) => ({ sheetId: d.sheetId, ok: checkAnswer(d as never, diagAnswers[i] || '').ok }));
+  async function finishDiagnostic() {
+    if (!diag || diagBusy) return;
+    setDiagBusy(true);
+    let probes: { sheetId: string; ok: boolean }[];
+    try {
+      const res = await checkMathItems(diag.map((d, i) => ({
+        sheetId: d.sheetId, seed: d.seed, index: d.index, answer: diagAnswers[i] || '',
+      })));
+      probes = diag.map((d, i) => ({ sheetId: d.sheetId, ok: !!res[i]?.ok }));
+    } catch {
+      setDiagResult('Não foi possível corrigir o diagnóstico agora. Tente outra vez.');
+      setDiagBusy(false);
+      return;
+    }
+    setDiagBusy(false);
     const firstFail = probes.findIndex((p) => !p.ok);
     const unlocked = sheets.filter((s) => !s.locked);
     // partida um passo abaixo do limite: folha anterior à 1ª falha
@@ -149,7 +175,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
             {confirmDue[0] ? (<Link href={`/app/math/${confirmDue[0].id}`} className="rounded-full bg-amber-500 px-4 py-1.5 text-sm font-extrabold text-[#0b1e3a] hover:bg-amber-400">Confirmar: Folha {confirmDue[0].id}</Link>) : null}
             {effectiveNext ? (<Link href={`/app/math/${effectiveNext.id}`} onClick={planDaily} className="rounded-full bg-[#0b1e3a] px-4 py-1.5 text-sm font-extrabold text-white">Nova: Folha {effectiveNext.id} · {effectiveNext.title}</Link>) : null}
             {!anyAttempt && !store.placement ? (
-              <button onClick={startDiagnostic} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">Diagnóstico rápido (6 exercícios)</button>
+              <button onClick={startDiagnostic} disabled={diagBusy} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600 disabled:opacity-60">{diagBusy ? 'A preparar…' : 'Diagnóstico rápido (6 exercícios)'}</button>
             ) : null}
             {store.placement ? <span className="rounded-full bg-[#fef3c7] px-4 py-1.5 text-sm font-bold text-[#92400e]">Partida pelo diagnóstico: Folha {store.placement.sheetId}</span> : null}
           </div>
@@ -160,11 +186,11 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
               {diag.map((d, i) => (
                 <div key={d.sheetId}>
                   <p className="text-sm font-extrabold text-[#b45309]">Sonda {i + 1}/6 · padrão da Folha {d.sheetId}</p>
-                  <MathExerciseCard ex={d as never} i={i} mode="review" value={diagAnswers[i] || ''}
+                  <MathExerciseCard ex={d} i={i} mode="review" value={diagAnswers[i] || ''}
                     onChange={(v) => setDiagAnswers((a) => { const c = [...a]; c[i] = v; return c; })} />
                 </div>
               ))}
-              <button onClick={finishDiagnostic} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white">Ver onde começo</button>
+              <button onClick={finishDiagnostic} disabled={diagBusy} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white disabled:opacity-60">{diagBusy ? 'A corrigir…' : 'Ver onde começo'}</button>
             </div>
           ) : null}
         </div>
@@ -195,6 +221,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
           <MathReview
             key={refresh}
             unlockedIds={unlockedIds}
+            unlockedTitles={Object.fromEntries(sheets.map((s) => [s.id, s.title]))}
             onDone={() => setRefresh((r) => r + 1)}
           />
         </div>

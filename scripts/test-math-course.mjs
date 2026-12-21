@@ -36,7 +36,7 @@ ok(src('src/app/math-for-mechanics/page.tsx').includes('<MathHero />'),'hero Mat
  ok(sheetScore(Array(10).fill({ok:true}),[0,0,0,4,4,0,0,0,0,0]).solo===5,'solução vista não conta solo');
  ok(!masteryStatus(['2026-12-20']).mastered&&masteryStatus(['2026-12-20','2026-12-21']).mastered,'domínio 2 dias diferentes');
  const player=src('src/components/math/MathSheetPlayer.tsx');
- ok(player.includes('masteryDays')&&player.includes('mathRecordTelemetry')&&player.includes('sheetSequence'),'player domínio/telemetria/sequência');
+ ok(player.includes('masteryDays')&&player.includes('mathRecordTelemetry')&&player.includes('seq.label'),'player domínio/telemetria/sequência');
  const map=src('src/components/math/MathMap.tsx');
  ok(map.includes('Diagnóstico rápido')&&map.includes('Pacote de hoje'),'mapa diagnóstico + pacote ~20min');
  ok(!/kumon/i.test(src('src/lib/i18n.tsx')+src('src/app/math-for-mechanics/page.tsx')+player+map),'sem marca Kumon nos textos públicos');

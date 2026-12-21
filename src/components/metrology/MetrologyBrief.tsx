@@ -1,13 +1,13 @@
 'use client';
-import type { MetrologySheet } from '@/lib/metrology/sheets.mjs';
-import { briefForSheet } from '@/lib/metrology/briefs.mjs';
+import type { ToolBrief } from '@/lib/metrology/briefs.mjs';
 
 // Brief da ferramenta antes dos exercícios (pedido Charles
 // 20/dez/2026): diagrama numerado, partes nomeadas PT/EN com
-// função, como ler passo a passo e cuidados. 7 briefs mapeados
-// folha a folha em lib/metrology/briefs.mjs.
-export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
-  const b = briefForSheet(sheet);
+// função, como ler passo a passo e cuidados. Desde 21/dez/2026 o
+// brief vem na vista servida por /api/metrology/sheet — os briefs
+// vivem no servidor (auditoria de acessos, §2.3).
+export default function MetrologyBrief({ brief }: { brief: ToolBrief }) {
+  const b = brief;
   return (
     <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">

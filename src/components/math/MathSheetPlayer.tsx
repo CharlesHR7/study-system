@@ -1,10 +1,10 @@
 'use client';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
-  SHEETS, generateSheet, makeSeed, checkAnswer, sheetScore, sheetSequence,
-  type MathCheckResult,
-} from '@/lib/math/sheets.mjs';
+  makeSeed, fetchMathSheet, checkMathItems, sheetScore,
+  type MathCheckResult, type MathSheetPayload,
+} from '@/lib/math/client';
 import {
   MATH_INTERVALS, loadMathStore, saveMathStore, mathSheetState,
   mathAddDays, mathToday, mathMarkToday, mathRecordTelemetry, mathMasteryDays,
@@ -21,6 +21,9 @@ import './math.css';
 // em 2 dias diferentes; telemetria local por folha.
 // mode 'sample': amostra pública sem conta — joga e corrige igual,
 // mas não guarda progresso.
+// Desde 21/dez/2026 a folha é gerada e corrigida NO SERVIDOR
+// (/api/math/*): o curso deixou de viajar nos bundles de cliente
+// (auditoria de acessos, §2.3). A experiência é a mesma.
 type Phase = 'first' | 'correction' | 'revealed' | 'done';
 
 export default function MathSheetPlayer({
@@ -31,8 +34,8 @@ export default function MathSheetPlayer({
   next?: { id: string; title: string } | null;
   backHref?: string; backLabel?: string;
 }) {
-  const sheet = useMemo(() => SHEETS.find((s) => s.id === String(sheetId)), [sheetId]);
-  const seq = useMemo(() => sheetSequence(sheetId), [sheetId]);
+  const [payload, setPayload] = useState<MathSheetPayload | null>(null);
+  const [loadError, setLoadError] = useState(false);
   const [seed, setSeed] = useState<string | null>(null);
   const [answers, setAnswers] = useState<string[]>(Array(10).fill(''));
   const [results, setResults] = useState<MathCheckResult[] | null>(null);
@@ -43,12 +46,14 @@ export default function MathSheetPlayer({
   const [mastered, setMastered] = useState(false);
   const [needsConfirm, setNeedsConfirm] = useState(false);
   const [lastTelemetry, setLastTelemetry] = useState<string | null>(null);
+  const [checking, setChecking] = useState(false);
   const resultRef = useRef<HTMLElement | null>(null);
   const startedAt = useRef<number>(Date.now());
   const corrections = useRef(0);
 
   useEffect(() => {
     setSeed(makeSeed(sheetId));
+    setPayload(null); setLoadError(false);
     setAnswers(Array(10).fill(''));
     setResults(null); setFirstScore(null); setPhase('first');
     setHintLevels(Array(10).fill(0)); setResultMsg(null);
@@ -62,14 +67,26 @@ export default function MathSheetPlayer({
     }
   }, [sheetId, mode]);
 
-  const exs = useMemo(() => (sheet && seed ? generateSheet(sheet, seed) : []), [sheet, seed]);
-  if (!sheet) return <p className="text-slate-600">Folha não encontrada.</p>;
-  if (!seed) return <p className="text-slate-500">Preparando a folha…</p>;
+  useEffect(() => {
+    if (!seed) return;
+    let alive = true;
+    fetchMathSheet(sheetId, seed)
+      .then((p) => { if (alive) setPayload(p); })
+      .catch(() => { if (alive) setLoadError(true); });
+    return () => { alive = false; };
+  }, [sheetId, seed]);
+
+  const sheet = payload?.sheet ?? null;
+  const seq = payload?.sequence ?? null;
+  const exs = payload?.exercises ?? [];
+  if (loadError) return <p className="text-slate-600">Não foi possível carregar a folha. Recarregue a página.</p>;
+  if (!seed || !payload || !sheet) return <p className="text-slate-500">Preparando a folha…</p>;
 
   function newAttempt() {
     if (answers.some((a) => a.trim() !== '') && phase === 'first' &&
       !window.confirm('Gerar números novos apaga as respostas que você já digitou nesta folha. Continuar?')) return;
     setSeed(makeSeed(sheet!.id));
+    setPayload(null);
     setAnswers(Array(10).fill('')); setResults(null); setFirstScore(null);
     setPhase('first'); setHintLevels(Array(10).fill(0)); setResultMsg(null);
     startedAt.current = Date.now(); corrections.current = 0;
@@ -86,97 +103,122 @@ export default function MathSheetPlayer({
     saveMathStore(store);
   }
 
-  function check() {
+  async function check() {
+    if (checking || !seed) return;
     if (phase === 'done') { newAttempt(); return; }
-    if (phase === 'first') {
-      const res = exs.map((ex, i) => checkAnswer(ex, answers[i] || ''));
-      const sc = sheetScore(res, hintLevels);
-      const split = `Guiados ${sc.guided}/3 · Sozinho ${sc.solo}/7 (1ª tentativa)`;
-      const allOk = res.every((r) => r.ok);
-      const seconds = Math.round((Date.now() - startedAt.current) / 1000);
-      const errorsByKind: Record<string, number> = {};
-      res.filter((r) => !r.ok).forEach((r) => { errorsByKind[r.kind] = (errorsByKind[r.kind] || 0) + 1; });
-      setResults(res); setFirstScore(sc);
-      let msg: { title: string; body: string };
-      const correctionNote = allOk ? '' : ' Agora corrija só os exercícios assinalados ✗ — os ✓ estão trancados. A solução só aparece se falhar outra vez.';
-      if (mode === 'sample') {
-        msg = sc.mastered
-          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. A amostra da casa é a demo pública; o curso completo abre com o passe.' + correctionNote }
-          : { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'O domínio pede 6 dos 7 sozinho na 1ª tentativa, em 2 dias diferentes — os guiados não mascaram, e acerto com a solução vista não conta solo.' + correctionNote };
-      } else {
-        const store = loadMathStore();
-        const s = mathSheetState(store, sheet!.id);
-        const freshSeed = !s.seeds.includes(seed!);
-        s.attempts++; s.best = Math.max(s.best, sc.total);
-        s.bestSolo = Math.max(s.bestSolo ?? 0, sc.solo); s.lastSolo = sc.solo;
-        s.firstAttemptSolo = sc.solo; s.firstAttemptDate = mathToday();
-        if (freshSeed) s.seeds.push(seed!);
-        mathMarkToday(store);
-        mathRecordTelemetry(s, {
-          date: mathToday(), seed: seed!, seconds,
-          firstGuided: sc.guided, firstSolo: sc.solo, errorsByKind,
-          hintsUsed: hintLevels.reduce((a, b) => a + b, 0),
-          hintMax: Math.max(...hintLevels), corrections: 0, correctedTo100: allOk,
-        });
-        if (store.daily?.date === mathToday() && store.daily.newSheetId === sheet!.id && allOk) store.daily.doneNew = true;
-        if (sc.mastered && freshSeed) {
-          const days = [...new Set([...(s.masteryDays || []), mathToday()])];
-          s.masteryDays = days;
-          if (days.length >= 2 || s.mastered) {
-            s.mastered = true; setMastered(true); setNeedsConfirm(false);
-            s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
-            s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
-            msg = { title: `🎉 Folha dominada — ${split}`, body: `Domínio confirmado: 6/7 sozinho na 1ª tentativa em 2 dias diferentes, números novos. Volta na revisão em ${MATH_INTERVALS[s.interval - 1]} dia(s) (${s.due}).` + (next ? '' : ' Era a última folha do programa. Escada completa dominada.') + correctionNote };
-          } else {
-            s.due = mathAddDays(mathToday(), 1); setNeedsConfirm(true);
-            msg = { title: `✅ 1º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
-          }
-        } else if (sc.mastered) {
-          msg = { title: `${split} — mas esta semente já foi vista`, body: 'Domínio só conta com números novos. Gere outra tentativa.' + correctionNote };
+    setChecking(true);
+    try {
+      if (phase === 'first') {
+        const res = await checkMathItems(exs.map((ex, i) => ({
+          sheetId: sheet!.id, seed, index: ex.index, answer: answers[i] || '',
+        })));
+        const sc = sheetScore(res, hintLevels);
+        const split = `Guiados ${sc.guided}/3 · Sozinho ${sc.solo}/7 (1ª tentativa)`;
+        const allOk = res.every((r) => r.ok);
+        const seconds = Math.round((Date.now() - startedAt.current) / 1000);
+        const errorsByKind: Record<string, number> = {};
+        res.filter((r) => !r.ok).forEach((r) => { errorsByKind[r.kind] = (errorsByKind[r.kind] || 0) + 1; });
+        setResults(res); setFirstScore(sc);
+        let msg: { title: string; body: string };
+        const correctionNote = allOk ? '' : ' Agora corrija só os exercícios assinalados ✗ — os ✓ estão trancados. A solução só aparece se falhar outra vez.';
+        if (mode === 'sample') {
+          msg = sc.mastered
+            ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. A amostra da casa é a demo pública; o curso completo abre com o passe.' + correctionNote }
+            : { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'O domínio pede 6 dos 7 sozinho na 1ª tentativa, em 2 dias diferentes — os guiados não mascaram, e acerto com a solução vista não conta solo.' + correctionNote };
         } else {
-          s.due = mathAddDays(mathToday(), 1);
-          msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registrada à parte; a correção até 100% é aprendizagem, não apaga o registro.' + correctionNote };
+          const store = loadMathStore();
+          const s = mathSheetState(store, sheet!.id);
+          const freshSeed = !s.seeds.includes(seed!);
+          s.attempts++; s.best = Math.max(s.best, sc.total);
+          s.bestSolo = Math.max(s.bestSolo ?? 0, sc.solo); s.lastSolo = sc.solo;
+          s.firstAttemptSolo = sc.solo; s.firstAttemptDate = mathToday();
+          if (freshSeed) s.seeds.push(seed!);
+          mathMarkToday(store);
+          mathRecordTelemetry(s, {
+            date: mathToday(), seed: seed!, seconds,
+            firstGuided: sc.guided, firstSolo: sc.solo, errorsByKind,
+            hintsUsed: hintLevels.reduce((a, b) => a + b, 0),
+            hintMax: Math.max(...hintLevels), corrections: 0, correctedTo100: allOk,
+          });
+          if (store.daily?.date === mathToday() && store.daily.newSheetId === sheet!.id && allOk) store.daily.doneNew = true;
+          if (sc.mastered && freshSeed) {
+            const days = [...new Set([...(s.masteryDays || []), mathToday()])];
+            s.masteryDays = days;
+            if (days.length >= 2 || s.mastered) {
+              s.mastered = true; setMastered(true); setNeedsConfirm(false);
+              s.interval = Math.min(s.interval + 1, MATH_INTERVALS.length);
+              s.due = mathAddDays(mathToday(), MATH_INTERVALS[s.interval - 1]);
+              msg = { title: `🎉 Folha dominada — ${split}`, body: `Domínio confirmado: 6/7 sozinho na 1ª tentativa em 2 dias diferentes, números novos. Volta na revisão em ${MATH_INTERVALS[s.interval - 1]} dia(s) (${s.due}).` + (next ? '' : ' Era a última folha do programa. Escada completa dominada.') + correctionNote };
+            } else {
+              s.due = mathAddDays(mathToday(), 1); setNeedsConfirm(true);
+              msg = { title: `✅ 1º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
+            }
+          } else if (sc.mastered) {
+            msg = { title: `${split} — mas esta semente já foi vista`, body: 'Domínio só conta com números novos. Gere outra tentativa.' + correctionNote };
+          } else {
+            s.due = mathAddDays(mathToday(), 1);
+            msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registrada à parte; a correção até 100% é aprendizagem, não apaga o registro.' + correctionNote };
+          }
+          saveMathStore(store);
         }
-        saveMathStore(store);
-      }
-      setPhase(allOk ? 'done' : 'correction');
-      setResultMsg(msg);
-    } else {
-      // correção: só os errados se mexem; 2ª falha revela a solução
-      corrections.current++;
-      const reveal = phase === 'revealed' || phase === 'correction';
-      const res = exs.map((ex, i) =>
-        results && results[i].ok ? results[i] : checkAnswer(ex, answers[i] || '', { reveal: phase === 'revealed' }));
-      const stillWrong = res.filter((r) => !r.ok).length;
-      if (stillWrong === 0) {
-        setResults(res); setPhase('done'); markCorrectedTo100();
-        setResultMsg({
-          title: '✓ Folha corrigida até 100%',
-          body: `Todos certos. A 1ª tentativa ficou registrada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
-        });
-      } else if (phase === 'correction') {
-        // 2ª falha nos que restam: agora sim, solução visível neles
-        const revealed = exs.map((ex, i) =>
-          res[i].ok ? res[i] : checkAnswer(ex, answers[i] || '', { reveal: true }));
-        setResults(revealed); setPhase('revealed');
-        setResultMsg({
-          title: `${stillWrong} ainda por corrigir — solução agora visível neles`,
-          body: 'Leia a solução, refaça no rascunho com as suas mãos e digite até ficar 100%. Ver a solução é o último degrau: esse acerto não conta solo, mas fechar a folha certo conta aprendizagem.',
-        });
+        setPhase(allOk ? 'done' : 'correction');
+        setResultMsg(msg);
       } else {
-        setResults(res);
-        setResultMsg({
-          title: `${stillWrong} ainda por corrigir`,
-          body: 'A solução está visível nos assinalados. Refaça no rascunho e digite — folha só fecha a 100%.',
+        // correção: só os errados se mexem; 2ª falha revela a solução
+        corrections.current++;
+        const wrongIdx = exs.map((_, i) => i).filter((i) => !(results && results[i].ok));
+        const checked = await checkMathItems(wrongIdx.map((i) => ({
+          sheetId: sheet!.id, seed, index: exs[i].index, answer: answers[i] || '',
+          reveal: phase === 'revealed',
+        })));
+        const res = exs.map((_, i) => {
+          const k = wrongIdx.indexOf(i);
+          return k >= 0 ? checked[k] : results![i];
         });
+        const stillWrong = res.filter((r) => !r.ok).length;
+        if (stillWrong === 0) {
+          setResults(res); setPhase('done'); markCorrectedTo100();
+          setResultMsg({
+            title: '✓ Folha corrigida até 100%',
+            body: `Todos certos. A 1ª tentativa ficou registrada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
+          });
+        } else if (phase === 'correction') {
+          // 2ª falha nos que restam: agora sim, solução visível neles
+          const stillIdx = exs.map((_, i) => i).filter((i) => !res[i].ok);
+          const revealedRes = await checkMathItems(stillIdx.map((i) => ({
+            sheetId: sheet!.id, seed, index: exs[i].index, answer: answers[i] || '', reveal: true,
+          })));
+          const revealed = res.map((r, i) => {
+            const k = stillIdx.indexOf(i);
+            return k >= 0 ? revealedRes[k] : r;
+          });
+          setResults(revealed); setPhase('revealed');
+          setResultMsg({
+            title: `${stillWrong} ainda por corrigir — solução agora visível neles`,
+            body: 'Leia a solução, refaça no rascunho com as suas mãos e digite até ficar 100%. Ver a solução é o último degrau: esse acerto não conta solo, mas fechar a folha certo conta aprendizagem.',
+          });
+        } else {
+          setResults(res);
+          setResultMsg({
+            title: `${stillWrong} ainda por corrigir`,
+            body: 'A solução está visível nos assinalados. Refaça no rascunho e digite — folha só fecha a 100%.',
+          });
+        }
       }
-      void reveal;
+    } catch {
+      setResultMsg({
+        title: 'Não foi possível verificar agora',
+        body: 'A correção acontece no servidor e o pedido falhou. As suas respostas ficam nesta página — tente verificar outra vez.',
+      });
+    } finally {
+      setChecking(false);
     }
     setTimeout(() => resultRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
   }
 
   const wrongCount = results ? results.filter((r) => !r.ok).length : 0;
-  const buttonLabel = phase === 'first' ? 'Verificar · Check'
+  const buttonLabel = checking ? 'A verificar…'
+    : phase === 'first' ? 'Verificar · Check'
     : phase === 'correction' ? `Corrigi — verificar os ${wrongCount} assinalados`
     : phase === 'revealed' ? 'Verificar correção até 100%'
     : 'Nova tentativa (números novos)';
@@ -240,7 +282,7 @@ export default function MathSheetPlayer({
             value={answers[i]}
             onChange={(v) => setAnswers((a) => { const c = [...a]; c[i] = v; return c; })}
             result={results ? results[i] : null}
-            exampleEx={exs[0] || null}
+            hintTarget={{ sheetId: sheet.id, seed: seed!, index: ex.index }}
             hintLevel={hintLevels[i]}
             onHint={(lvl) => setHintLevels((h) => { const c = [...h]; c[i] = lvl; return c; })}
             locked={phase !== 'first' && !!results?.[i]?.ok}
@@ -258,7 +300,7 @@ export default function MathSheetPlayer({
           <span className="block h-full rounded-full bg-amber-500 transition-all"
             style={{ width: `${(answers.filter((a) => a.trim() !== '').length / 10) * 100}%` }} />
         </span>
-        <button onClick={check} className="rounded-full bg-[#0b1e3a] px-6 py-3 text-base font-extrabold text-white">{buttonLabel}</button>
+        <button onClick={check} disabled={checking} className="rounded-full bg-[#0b1e3a] px-6 py-3 text-base font-extrabold text-white disabled:opacity-60">{buttonLabel}</button>
       </div>
 
       {resultMsg ? (

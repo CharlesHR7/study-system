@@ -7,9 +7,9 @@ import {
   METROLOGY_CHECKPOINTS, type MetrologyStore,
 } from '@/lib/metrology/progress';
 import {
-  SHEETS, generateSheet, makeSeed, checkAnswer,
-  type MetrologyExercise, type MetrologySheet,
-} from '@/lib/metrology/sheets.mjs';
+  makeSeed, fetchMetrologyItems, checkMetrologyItems,
+  type MetrologyItemView,
+} from '@/lib/metrology/client';
 import {
   buildDailyPackage, placementFromCheckpoints, summarizeTelemetry,
   errorKindCounts,
@@ -34,9 +34,11 @@ export interface MetrologySheetMeta {
 }
 
 interface DiagItem {
-  sheet: MetrologySheet;
+  sheetId: string;
+  title: string;
+  level: string;
   seed: string;
-  ex: MetrologyExercise;
+  ex: MetrologyItemView;
 }
 
 export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] }) {
@@ -46,6 +48,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
   const [diag, setDiag] = useState<DiagItem[] | null>(null);
   const [diagAnswers, setDiagAnswers] = useState<string[]>([]);
   const [diagResult, setDiagResult] = useState<string | null>(null);
+  const [diagBusy, setDiagBusy] = useState(false);
   const [reviewIds, setReviewIds] = useState<string[] | null>(null);
 
   useEffect(() => {
@@ -72,10 +75,15 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
   const today = metrologyToday();
   let pkg = store.daily[today];
   if (!pkg || !pkg.items.some((i) => i.done)) {
-    const unlockedSheets = SHEETS.filter((sh) => unlockedIds.includes(sh.id));
+    const unlockedSheets = sheets.filter((sh) => unlockedIds.includes(sh.id));
     const states: Record<string, ReturnType<typeof st>> = {};
     for (const sh of unlockedSheets) states[sh.id] = st(sh.id);
-    const built = buildDailyPackage(unlockedSheets, states, today, store.placementStartId);
+    // buildDailyPackage só lê id/title de cada folha — os metadados
+    // servidos pela página chegam; o motor completo vive no servidor.
+    const built = buildDailyPackage(
+      unlockedSheets.map((sh) => ({ id: sh.id, title: sh.title })) as never,
+      states, today, store.placementStartId,
+    );
     pkg = { date: built.date, totalMinutes: built.totalMinutes, items: built.items };
     if (JSON.stringify(store.daily[today]) !== JSON.stringify(pkg)) {
       const store2 = loadMetrologyStore();
@@ -88,21 +96,46 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
   const tele = summarizeTelemetry(store.telemetry);
   const flagged = tele.filter((t) => t.flag);
 
-  function startDiagnostic() {
-    const items: DiagItem[] = [];
-    for (const id of METROLOGY_CHECKPOINTS) {
-      const sheet = SHEETS.find((s) => s.id === id)!;
-      const seed = makeSeed(id);
-      const exs = generateSheet(sheet, seed);
-      items.push({ sheet, seed, ex: exs[3] }, { sheet, seed, ex: exs[4] });
+  async function startDiagnostic() {
+    // Diagnóstico servido pelo servidor (21/dez/2026): os itens
+    // (índices 3 e 4 de cada folha checkpoint) chegam sem respostas.
+    if (diagBusy) return;
+    setDiagBusy(true);
+    try {
+      const reqs: { sheetId: string; seed: string; index: number }[] = [];
+      for (const id of METROLOGY_CHECKPOINTS) {
+        const seed = makeSeed(id);
+        reqs.push({ sheetId: id, seed, index: 3 }, { sheetId: id, seed, index: 4 });
+      }
+      const views = await fetchMetrologyItems(reqs);
+      const items: DiagItem[] = [];
+      views.forEach((v, k) => {
+        if (v) items.push({ sheetId: reqs[k].sheetId, title: v.title, level: v.level, seed: reqs[k].seed, ex: v });
+      });
+      if (!items.length) throw new Error('empty');
+      setDiag(items);
+      setDiagAnswers(Array(items.length).fill(''));
+      setDiagResult(null);
+    } catch {
+      setDiagResult('Não foi possível preparar o diagnóstico agora. Tente outra vez.');
+    } finally {
+      setDiagBusy(false);
     }
-    setDiag(items);
-    setDiagAnswers(Array(items.length).fill(''));
-    setDiagResult(null);
   }
-  function finishDiagnostic() {
-    if (!diag) return;
-    const firstResults = diag.map((d, i) => checkAnswer(d.ex, diagAnswers[i] || ''));
+  async function finishDiagnostic() {
+    if (!diag || diagBusy) return;
+    setDiagBusy(true);
+    let firstResults: { ok: boolean; kind: string }[];
+    try {
+      firstResults = await checkMetrologyItems(diag.map((d, i) => ({
+        sheetId: d.sheetId, seed: d.seed, index: d.ex.index, answer: diagAnswers[i] || '',
+      })));
+    } catch {
+      setDiagResult('Não foi possível corrigir o diagnóstico agora. Tente outra vez.');
+      setDiagBusy(false);
+      return;
+    }
+    setDiagBusy(false);
     const checkpoints = METROLOGY_CHECKPOINTS.map((id, k) => ({
       sheetId: id,
       passed: firstResults[k * 2].ok && firstResults[k * 2 + 1].ok,
@@ -202,6 +235,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
             <div className="mt-3">
               <MetrologyReview
                 unlockedIds={unlockedIds}
+                unlockedTitles={Object.fromEntries(sheets.map((s) => [s.id, s.title]))}
                 sheetIds={reviewIds}
                 autoStart
                 onDone={() => { setReviewIds(null); setRefresh((r) => r + 1); }}
@@ -212,6 +246,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
               <MetrologyReview
                 key={refresh}
                 unlockedIds={unlockedIds}
+                unlockedTitles={Object.fromEntries(sheets.map((s) => [s.id, s.title]))}
                 onDone={() => setRefresh((r) => r + 1)}
               />
             </div>
@@ -226,8 +261,8 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
               : '12 itens curtos (2 por nível), sozinho e sem dicas, para achar o seu limite e começar um passo abaixo dele — acertando desde o primeiro dia.'}
           </p>
           {!diag ? (
-            <button onClick={startDiagnostic} className="mt-2 rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">
-              {store.diagnostic ? 'Refazer diagnóstico' : 'Fazer diagnóstico (~6 min)'}
+            <button onClick={startDiagnostic} disabled={diagBusy} className="mt-2 rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600 disabled:opacity-60">
+              {diagBusy ? 'A preparar…' : store.diagnostic ? 'Refazer diagnóstico' : 'Fazer diagnóstico (~6 min)'}
             </button>
           ) : null}
           {diagResult ? <p className="mt-2 rounded-xl bg-green-50 px-3 py-2 text-sm font-semibold text-green-800">{diagResult}</p> : null}
@@ -238,19 +273,19 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                 um passo abaixo do limite.
               </p>
               {diag.map((d, i) => (
-                <div key={`${d.sheet.id}-${i}`}>
+                <div key={`${d.sheetId}-${i}`}>
                   <p className="text-sm font-extrabold text-[#b45309]">
-                    Item {i + 1}/12 · padrão da Folha {d.sheet.id}
+                    Item {i + 1}/12 · padrão da Folha {d.sheetId}
                   </p>
                   <MetrologyExerciseCard
-                    sheet={d.sheet} ex={d.ex} i={i} mode="diagnostic" seed={d.seed}
+                    ex={d.ex} i={i} mode="diagnostic" sheetLevel={d.level}
                     value={diagAnswers[i] || ''}
                     onChange={(v) => setDiagAnswers((a) => { const c = [...a]; c[i] = v; return c; })}
                   />
                 </div>
               ))}
-              <button onClick={finishDiagnostic} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white">
-                Ver onde começo
+              <button onClick={finishDiagnostic} disabled={diagBusy} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white disabled:opacity-60">
+                {diagBusy ? 'A corrigir…' : 'Ver onde começo'}
               </button>
             </div>
           ) : null}
