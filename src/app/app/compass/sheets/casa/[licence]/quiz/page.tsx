@@ -49,8 +49,7 @@ export default async function CompassQuizPage({
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
           As questões de fixação deste âmbito vivem nas folhas da licença — incluídas no
-          passe e no pack Study Sheets (C$39,90 / 12 meses). A amostra grátis da casa
-          é o modo demo.
+          passe da licença. A amostra da casa é o curso demo (Human Factors One).
         </p>
         <Link
           href="/study-sheets"

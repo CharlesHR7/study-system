@@ -20,7 +20,7 @@ export default async function PublicPracticePage({
   const { licence } = await params;
   if (!isSheetLicence(licence)) notFound();
   const base = '/study-sheets';
-  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#packs');
+  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#passe');
   const volumes = pathVolumesForLicence(licence, items);
   const cut = examCut(licence);
   return (

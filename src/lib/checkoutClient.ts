@@ -73,13 +73,12 @@ export type CheckoutProduct =
   // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle. Sem
   // mensal — fora do MONTHLY_PRICE, hasMonthly() falso esconde a
   // opção e o servidor rejeita 'monthly'.
-  | 'metrology'
-  // Study Sheets (aprovado Charles 20/dez/2026): pack avulso por
-  // licença C$39,90 uma vez / 12 meses. Sem mensal — mesmo padrão.
-  | 'sheets-ame'
-  | 'sheets-faa'
-  | 'sheets-anac'
-  | 'sheets-easa';
+  | 'metrology';
+  // Study Sheets: os packs avulsos por licença SAÍRAM DE VENDA a
+  // 21/dez/2026 (decisão do dono) — as folhas estão incluídas no
+  // passe da licença e os produtos 'sheets-*' já não são compráveis
+  // por aqui (o servidor também os recusa). Quem comprou mantém o
+  // acesso pelo entitlement, fora deste fluxo.
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -128,10 +127,6 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   'math-bundle': 'C$16.90',
   'licence-math-bundle': 'C$14.90',
   metrology: 'C$39.90',
-  'sheets-ame': 'C$39.90',
-  'sheets-faa': 'C$39.90',
-  'sheets-anac': 'C$39.90',
-  'sheets-easa': 'C$39.90',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook

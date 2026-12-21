@@ -44,9 +44,9 @@ export default function StudySheetsPage() {
         {/* O caminho das casas (20/dez/2026, padrão aprovado): a
             entrada das 4 casas — cada casa abre a sua prateleira de
             volumes; sem passe, cada folha mostra o cadeado e a
-            porta dos packs (sem folhas grátis desde 21/dez/2026). */}
+            porta do passe (sem folhas grátis desde 21/dez/2026). */}
         <HouseEntry
-          items={pathItemsAll('/study-sheets', publicCanOpen, '/study-sheets#packs')}
+          items={pathItemsAll('/study-sheets', publicCanOpen, '/study-sheets#passe')}
           access={[]}
           base="/study-sheets"
         />
@@ -87,7 +87,7 @@ export default function StudySheetsPage() {
 
 
         <section
-          id="packs"
+          id="passe"
           className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9"
         >
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">

@@ -11,7 +11,7 @@ import { studySheetLight } from '@/lib/studySheets/data';
 // jogáveis sem conta; a decisão do dono ("o cara testa só pelo
 // modo demo; e sem folhas grátis também") fechou a amostra das
 // folhas. Folha que existe → a porta de Unlock honesta (título e
-// gancho públicos, o corpo vive no passe da licença ou no pack);
+// gancho públicos, o corpo vive no passe da licença);
 // folha que não existe → 404.
 export default async function PublicStudySheetPage({
   params,

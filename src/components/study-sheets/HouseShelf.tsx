@@ -12,15 +12,13 @@ import { pathLabels, type PathItem } from './path-ui';
 
 // Prateleira da casa (mock §2 do padrão aprovado): um cartão por
 // volume (na FAA, um por handbook oficial), com o progresso local,
-// as questões ligadas e a faixa honesta do que é avulso vs. bundle
-// — os preços vêm do servidor (famílias/checkout), nada é escrito
+// as questões ligadas e a faixa do passe/bundle da família — os
+// preços vêm do servidor (famílias/checkout), nada é escrito
 // à mão aqui.
 
 export type ShelfPricing = {
-  // Pack avulso: deixou de ser vendido a 21/dez/2026 — sem estes
-  // campos, o cartão "avulso" não renderiza (só o passe/bundle).
-  packPrice?: string;
-  packHref?: string;
+  // Só o passe/bundle da família: os packs avulsos de folhas
+  // saíram de venda a 21/dez/2026, sem vestígios.
   bundleName?: string;
   bundlePriceLine?: string;
   bundleHref?: string;
@@ -173,27 +171,10 @@ export default function HouseShelf({
         })}
       </div>
 
-      {/* Passe/bundle — a conta honesta da prateleira (o pack avulso
-          saiu de venda a 21/dez/2026; o cartão dele só renderiza se
-          o servidor voltar a passar preço/href). */}
+      {/* Passe/bundle — a conta honesta da prateleira: as folhas
+          vivem dentro do passe da licença (packs avulsos fora de
+          venda desde 21/dez/2026). */}
       <div className="grid gap-4 md:grid-cols-2">
-        {pricing.packPrice && pricing.packHref ? (
-        <div className="rounded-[20px] border border-[#d7dee8] bg-white p-5">
-          <div className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-slate-500">
-            {L.apart}
-          </div>
-          <p className="mt-2 text-[14px] leading-relaxed text-slate-600">{L.packText}</p>
-          <div className="mt-3 font-mono text-2xl font-bold text-[#0b1e3a]">
-            {pricing.packPrice} <small className="font-sans text-sm font-medium text-slate-500">/ 12 {pt ? 'meses' : 'months'}</small>
-          </div>
-          <Link
-            href={pricing.packHref}
-            className="mt-4 inline-block rounded-full border-[1.5px] border-[#0b1e3a] px-5 py-2.5 text-sm font-bold text-[#0b1e3a]"
-          >
-            {L.apart} — {course.name}
-          </Link>
-        </div>
-        ) : null}
         {pricing.bundleName && pricing.bundlePriceLine ? (
           <div className="rounded-[20px] bg-[#0b1e3a] p-5 text-white">
             <div className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-amber-400">

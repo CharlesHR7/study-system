@@ -13,7 +13,7 @@ import HouseShelf from '@/components/study-sheets/HouseShelf';
 
 // Prateleira pública da casa: um cartão por volume (na FAA, um
 // por handbook), avulso vs. bundle. Sem conta, só a amostra grátis
-// abre — o resto mostra o cadeado honesto e a porta dos packs.
+// abre — o resto mostra o cadeado honesto e a porta do passe.
 export async function generateMetadata({
   params,
 }: {
@@ -35,7 +35,7 @@ export default async function PublicHousePage({
   const { licence } = await params;
   if (!isSheetLicence(licence)) notFound();
   const base = '/study-sheets';
-  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#packs');
+  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#passe');
   return (
     <div className="flex min-h-[100dvh] flex-col">
       <SiteHeader />

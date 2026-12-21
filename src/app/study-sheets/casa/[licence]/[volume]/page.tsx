@@ -13,7 +13,7 @@ import VolumeView from '@/components/study-sheets/VolumeView';
 
 // Página pública do volume: cabeçalho, estatísticas, separadores
 // Curso · Prática · Exame — a amostra grátis do volume joga sem
-// conta; o resto vive no passe/pack.
+// conta; o resto vive no passe da licença.
 export default async function PublicVolumePage({
   params,
 }: {
@@ -22,7 +22,7 @@ export default async function PublicVolumePage({
   const { licence, volume } = await params;
   if (!isSheetLicence(licence)) notFound();
   const base = '/study-sheets';
-  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#packs');
+  const items = pathItemsForLicence(licence, base, publicCanOpen, '/study-sheets#passe');
   const vol = pathVolume(licence, volume, items);
   if (!vol) notFound();
   const cut = examCut(licence);

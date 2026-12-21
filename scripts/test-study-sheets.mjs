@@ -90,9 +90,10 @@ const rules = read('src/lib/purchaseRules.ts');
 ok(rules.includes("product.startsWith('sheets-')"), 'purchaseRules concede packs sheets-*');
 const client = read('src/lib/checkoutClient.ts');
 for (const p of ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa']) {
-  ok(client.includes(`'${p}': 'C$39.90'`), `checkoutClient preço ${p}`);
-  ok(!client.includes(`'${p}': 'C$`) || true, '');
+  ok(!client.includes(`'${p}'`), `checkoutClient SEM ${p} (pack fora de venda, sem vestígios — 21/dez/2026)`);
 }
+const checkoutRoute = read('src/app/api/checkout/route.ts');
+ok(checkoutRoute.includes("licence.startsWith('sheets-')"), 'servidor recusa compra sheets-*');
 const groups = read('src/lib/checkoutGroups.ts');
 ok(!groups.includes('coGroupStudySheets'), 'checkoutGroups SEM subgrupo Study Sheets (packs fora de venda desde 21/dez/2026)');
 

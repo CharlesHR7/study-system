@@ -14,7 +14,7 @@ import SheetQuiz from '@/components/study-sheets/SheetQuiz';
 // Quiz público das folhas: prática/simulado sobre as folhas
 // acessíveis sem conta — desde 21/dez/2026 não há folhas grátis,
 // por isso em público o âmbito vem sempre vazio e a página mostra
-// a porta honesta (o quiz joga dentro da app, com passe/pack).
+// a porta honesta (o quiz joga dentro da app, com o passe).
 export default async function PublicQuizPage({
   params,
   searchParams,
@@ -67,8 +67,8 @@ export default async function PublicQuizPage({
               {course.name}
             </h1>
             <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
-              A prática das folhas vive dentro da app, com o passe da licença ou o pack —
-              a amostra grátis da casa é o modo demo, com questões reais e sem conta.
+              A prática das folhas vive dentro da app, com o passe da licença —
+              a amostra da casa é o curso demo (Human Factors One), aberto e sem conta.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <Link

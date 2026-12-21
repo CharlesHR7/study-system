@@ -7,7 +7,7 @@ import { useLang } from '@/lib/i18n';
 import { STUDY_SHEET_META } from '@/lib/studySheets/data';
 
 // Hero pública das Study Sheets (20/dez/2026): primeira tela diz o
-// que é + números honestos + CTA pros packs (desde 21/dez/2026 não
+// que é + números honestos + CTA pro passe (desde 21/dez/2026 não
 // há folhas grátis — a amostra da casa é o modo demo). 4 línguas
 // (ssHero*), espelho dos heroes de English/Math/Metrology.
 export default function StudySheetsHero() {
@@ -36,7 +36,7 @@ export default function StudySheetsHero() {
       </div>
       <div className="mt-7">
         <Link
-          href="#packs"
+          href="#passe"
           className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-6 py-3 font-bold text-[#0c1f3f] transition hover:bg-amber-400"
         >
           {t('ssHeroFree')} <ArrowRight className="h-4 w-4" />

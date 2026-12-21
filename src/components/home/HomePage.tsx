@@ -671,7 +671,7 @@ export default function HomePage({
           {/* Study Sheets — passo 1 do método dentro da zona
               Licenças: as notas antes do banco, ligadas aos
               casos reais. Página pública com o catálogo e a
-              porta dos packs; incluídas em cada passe de licença. */}
+              porta do passe; incluídas em cada passe de licença. */}
           <div className="flex flex-wrap items-center gap-4 rounded-[26px] bg-[#0b1e3a] p-6 text-white">
             <div className="min-w-0 flex-1 space-y-1">
               <div className="font-display text-lg font-extrabold tracking-tight">

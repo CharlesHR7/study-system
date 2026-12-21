@@ -369,7 +369,8 @@ export default async function InstructionsPage() {
             Charles: "produzir tudo, um único deploy"): as 79 folhas
             Compass promovidas — caso real, nota que ensina na ordem da
             apostila, pegadinhas classificadas, fixação e SRS; incluídas
-            no passe de cada licença + pack avulso C$39,90/12 meses;
+            no passe de cada licença (packs avulsos fora de venda desde
+            21/dez/2026, sem vestígios);
             sem folhas grátis desde 21/dez/2026 (a amostra é a demo).
             Texto nas 4 línguas (insStudySheets*). */}
         <Card className="card-std">
