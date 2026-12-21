@@ -633,39 +633,23 @@ export default function HomePage({
             {t('foundingEndsNote')}
           </p>
 
-          {/* As duas portas gratuitas da prateleira: a amostra
-              pública (sem registo) e o diagnóstico EASA (com
-              registo, sem gastar o teste semanal). */}
-          <div className="grid gap-4 md:grid-cols-2">
-            <div className="space-y-2 rounded-[26px] border border-[#f59e0b]/50 bg-[#fffbeb] p-6">
-              <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-                {t('sqTitle')}
-              </div>
-              <p className="text-sm leading-relaxed text-[#64748b]">{t('sqIntro')}</p>
-              <Link
-                href={ROUTES.sampleQuiz}
-                data-funnel-shelf="exams"
-                data-funnel-target="sample-quiz"
-                className="inline-flex items-center gap-2 pt-1 font-semibold text-[#b45309] hover:text-[#92400e]"
-              >
-                {t('sqHeroCta')} <ArrowRight className="h-4 w-4" />
-              </Link>
+          {/* A porta gratuita da prateleira: a amostra pública
+              (sem registo). O diagnóstico EASA (Readiness Check)
+              foi fechado pelo dono em 21/dez/2026 — grátis na casa
+              é só a demo. */}
+          <div className="space-y-2 rounded-[26px] border border-[#f59e0b]/50 bg-[#fffbeb] p-6">
+            <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+              {t('sqTitle')}
             </div>
-            <div className="space-y-2 rounded-[26px] border border-[#d7dee8] bg-white p-6">
-              <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-                {t('rcTitle')}
-              </div>
-              <p className="text-sm leading-relaxed text-[#64748b]">{t('rcIntro')}</p>
-              <p className="text-xs font-medium text-[#64748b]">{t('rcFreeNote')}</p>
-              <Link
-                href="/app/easa/readiness"
-                data-funnel-shelf="exams"
-                data-funnel-target="readiness"
-                className="inline-flex items-center gap-2 pt-1 font-semibold text-[#0b1e3a] hover:text-[#b45309]"
-              >
-                {t('rcStart')} <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
+            <p className="text-sm leading-relaxed text-[#64748b]">{t('sqIntro')}</p>
+            <Link
+              href={ROUTES.sampleQuiz}
+              data-funnel-shelf="exams"
+              data-funnel-target="sample-quiz"
+              className="inline-flex items-center gap-2 pt-1 font-semibold text-[#b45309] hover:text-[#92400e]"
+            >
+              {t('sqHeroCta')} <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
 
           {/* Study Sheets — passo 1 do método dentro da zona

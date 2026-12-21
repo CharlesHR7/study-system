@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -21,8 +21,9 @@ export const dynamic = 'force-dynamic';
  * quatro trilhas como cartões visuais com enquadramento de posse
  * ("As suas licenças") e estado real por cartão — substitui a antiga
  * grelha de trilhas da portaria. Cabeçalho, cartão de estado da
- * família (live/building), Readiness Check e nota obrigatória
- * mantêm-se.
+ * família (live/building) e nota obrigatória mantêm-se.
+ * (O Readiness Check gratuito foi fechado pelo dono em 21/dez/2026:
+ * grátis na casa é só a demo — o curso Human Factors One.)
  */
 export default async function EasaHomePage() {
   const user = await getHubUser();
@@ -78,26 +79,6 @@ export default async function EasaHomePage() {
 
       {/* As quatro trilhas — catálogo da casa com estados */}
       <HouseCatalog titleKey="hsYourLicences" entries={entries} />
-
-      {/* Exam Readiness Check: diagnóstico cronometrado de 20 questões
-          sobre os módulos abertos, corte real Part-66 de 75%. */}
-      <section>
-        <Link href="/app/easa/readiness" className="card-link-focus block transition hover:-translate-y-0.5">
-          <Card className="rounded-[30px] border-[#f59e0b]/50 bg-amber-50 shadow-sm">
-            <CardHeader>
-              <CardTitle className="flex items-center justify-between text-base text-[#0d213f]">
-                <span>
-                  <T k="rcTitle" />
-                </span>
-                <ArrowRight className="h-4 w-4 text-[#92400e]" />
-              </CardTitle>
-              <CardDescription className="text-sm text-[#334155]">
-                <T k="rcIntro" />
-              </CardDescription>
-            </CardHeader>
-          </Card>
-        </Link>
-      </section>
 
       {/* Nota obrigatória: preparação; quem licencia é a autoridade. */}
       <section>

@@ -140,7 +140,7 @@ check('validade: 5 anos (beApp2)', (en.beApp2 ?? '').includes('5 years'));
 check('próximos passos: prateleira paga declarada (beNext2)', (en.beNext2 ?? '').includes('paid shelf'));
 check('gratuito honesto: a amostra é a demo (beNext2)', ['explores the tracks', 'tries the demo', 'passes open the full study'].every((w) => (en.beNext2 ?? '').includes(w)));
 check('honestidade: a casa não é Part-147 (beNext4)', (en.beNext4 ?? '').includes('not a Part-147 organisation'));
-check('readiness: diagnóstico contra os 75% reais (beNext3)', (en.beNext3 ?? '').includes('75%') && (en.beNext3 ?? '').includes('20 questions in 20 minutes'));
+check('prontidão dentro do passe: exames por módulo contra os 75% reais, sem diagnóstico grátis (beNext3)', (en.beNext3 ?? '').includes('75%') && (en.beNext3 ?? '').includes('timed module exams') && !(en.beNext3 ?? '').includes('Readiness Check'));
 
 /* nenhum conselho de imigração ou emprego nas chaves be */
 const beText = newKeys.map((k) => en[k] ?? '').join('\n');

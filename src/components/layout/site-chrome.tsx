@@ -101,7 +101,6 @@ function useShelves(): Shelf[] {
           target: f.id,
         })),
         { label: 'Sample Quiz', href: ROUTES.sampleQuiz, target: 'sample-quiz' },
-        { label: t('rcTitle'), href: '/app/easa/readiness', target: 'readiness' },
       ],
     },
     {

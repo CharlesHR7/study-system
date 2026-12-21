@@ -133,10 +133,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         label: f.name,
         href: f.homeRoute!,
       })),
-      subs: [
-        { label: t('sbSheets'), href: ROUTES.compassSheets },
-        { label: t('rcTitle'), href: '/app/easa/readiness' },
-      ],
+      subs: [{ label: t('sbSheets'), href: ROUTES.compassSheets }],
     },
     {
       id: 'fam',

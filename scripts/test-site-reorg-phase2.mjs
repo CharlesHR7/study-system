@@ -206,12 +206,12 @@ check(
 const literalHrefs = [...sidebar.matchAll(/'(\/[^']*)'/g)]
   .map((m) => m[1])
   .filter((s) => s.startsWith('/app/') || s.startsWith('/api/'));
-const KNOWN_LITERALS = new Set(['/app/easa/readiness', '/api/notifications', '/api/auth/logout', '/api/me/spaces']);
+const KNOWN_LITERALS = new Set(['/api/notifications', '/api/auth/logout', '/api/me/spaces']);
 const unknownLiterals = literalHrefs.filter(
   (s) => !KNOWN_LITERALS.has(s) && !s.startsWith('/app/admin'),
 );
 check(
-  'sidebar: literais de rota só da lista branca (readiness + APIs + omissão admin)',
+  'sidebar: literais de rota só da lista branca (APIs + omissão admin)',
   unknownLiterals.length === 0,
   unknownLiterals.join(', '),
 );

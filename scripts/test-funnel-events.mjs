@@ -5,7 +5,8 @@
    pela porta do cliente; (3) a gravação é fail-soft (try/catch, sem
    throw) — analytics nunca parte um fluxo; (4) as ligações estão
    todas no sítio: Analytics no layout, rota /api/events, eventos no
-   readiness/handbook/checkout/sample-quiz, tracker no cabeçalho.
+   handbook/checkout/sample-quiz, tracker no cabeçalho. (O readiness
+   check foi fechado pelo dono em 21/dez/2026 — guarda própria abaixo.)
    Run from the repo root:  node scripts/test-funnel-events.mjs
 */
 import fs from 'node:fs';
@@ -115,10 +116,12 @@ check(
   eventsRoute.includes('FUNNEL_COOKIE') && eventsRoute.includes('httpOnly: true'),
 );
 
-const readiness = read('src/app/api/study/readiness/route.ts');
 check(
-  'readiness grava start (GET) e complete (POST) no servidor',
-  readiness.includes("name: 'readiness_start'") && readiness.includes("name: 'readiness_complete'"),
+  'readiness check FECHADO (dono, 21/dez/2026): rota removida e eventos fora da lista do servidor',
+  !fs.existsSync('src/app/api/study/readiness/route.ts') &&
+    !fs.existsSync('src/app/app/easa/readiness/page.tsx') &&
+    !SERVER_FUNNEL_EVENTS.includes('readiness_start') &&
+    !SERVER_FUNNEL_EVENTS.includes('readiness_complete'),
 );
 const handbook = read('src/app/api/handbook/route.ts');
 check('handbook grava handbook_lead no servidor', handbook.includes("name: 'handbook_lead'"));

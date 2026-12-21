@@ -8,8 +8,8 @@
 //     cookies, sem fingerprinting, agregado pela Vercel.
 //  2. Eventos próprios do TOPO ANÓNIMO do funil, gravados na tabela
 //     FunnelEvent (SQL do dono: funnel-events-prod.sql): cliques nas
-//     prateleiras do menu público, início/conclusão do sample quiz e
-//     do readiness check, lead do handbook e início de checkout.
+//     prateleiras do menu público, início/conclusão do sample quiz,
+//     lead do handbook e início de checkout.
 //     Do registo para baixo o funil já vive na BD (User, StudySession,
 //     Purchase) — NÃO se duplica aqui.
 //
@@ -35,8 +35,8 @@ export type FunnelLang = (typeof FUNNEL_LANGS)[number];
 
 /** Eventos que o CLIENTE pode declarar (beacon para /api/events).
  *  São eventos de marketing anónimos; os eventos com sessão
- *  (readiness, handbook, checkout) gravam-se no servidor, nas APIs
- *  próprias, e NÃO são aceites por esta porta — ninguém pode forjar
+ *  (handbook, checkout) gravam-se no servidor, nas APIs próprias,
+ *  e NÃO são aceites por esta porta — ninguém pode forjar
  *  uma conclusão de checkout a partir do browser. */
 export const CLIENT_FUNNEL_EVENTS = [
   'shelf_click',
@@ -46,10 +46,10 @@ export const CLIENT_FUNNEL_EVENTS = [
 ] as const;
 export type ClientFunnelEventName = (typeof CLIENT_FUNNEL_EVENTS)[number];
 
-/** Eventos gravados no servidor (lib/funnel.server.ts). */
+/** Eventos gravados no servidor (lib/funnel.server.ts).
+ *  (Os eventos readiness_* saíram com o fecho do Readiness Check,
+ *  21/dez/2026; as linhas históricas na BD ficam como estão.) */
 export const SERVER_FUNNEL_EVENTS = [
-  'readiness_start',
-  'readiness_complete',
   'handbook_lead',
   'checkout_start',
   'signup_complete',
