@@ -31,7 +31,18 @@ function fill(template: string, vars: Record<string, string | number>): string {
   return s;
 }
 
-export default function MSpaceProgress({ modules }: { modules: ProgressModuleSummary[] }) {
+export default function MSpaceProgress({
+  modules,
+  world = 'm',
+  label = 'AME — Licence M',
+}: {
+  modules: ProgressModuleSummary[];
+  /** Mundo de progresso das matérias (follow-on E/S, 21/dez/2026: o
+   *  mesmo componente serve os três espaços AME; a M mantém os
+   *  valores por omissão). */
+  world?: string;
+  label?: string;
+}) {
   const { t, lang } = useLang();
 
   const fmtDate = (iso: string): string => {
@@ -54,7 +65,7 @@ export default function MSpaceProgress({ modules }: { modules: ProgressModuleSum
       if (passMark === null && mod.passMark !== null) passMark = mod.passMark;
       if (mod.bestExamPct !== null) bestPct = bestPct === null ? mod.bestExamPct : Math.max(bestPct, mod.bestExamPct);
       if (mod.examSeries && mod.examSeries.length >= 1) {
-        const nameKey = progressModule('m', mod.moduleId)?.nameKey;
+        const nameKey = progressModule(world, mod.moduleId)?.nameKey;
         subjects.push({
           name: nameKey ? t(nameKey) : mod.moduleId,
           color: TREND_COLORS[subjects.length % TREND_COLORS.length],
@@ -69,10 +80,10 @@ export default function MSpaceProgress({ modules }: { modules: ProgressModuleSum
     }
     const licences: TrendLicence[] =
       subjects.length > 0 && passMark !== null
-        ? [{ world: 'm', label: 'AME — Licence M', passMark, subjects, lastActivity: Date.parse(latestAt) || 0 }]
+        ? [{ world, label, passMark, subjects, lastActivity: Date.parse(latestAt) || 0 }]
         : [];
     return { licences, best: bestPct, latest: latestPct };
-  }, [modules, t]);
+  }, [modules, t, world, label]);
 
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-2" data-space-progress>
@@ -98,7 +109,7 @@ export default function MSpaceProgress({ modules }: { modules: ProgressModuleSum
         <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">{t('spContentBlockT')}</div>
         <ul className="mt-3 space-y-4">
           {modules.map((mod) => {
-            const nameKey = progressModule('m', mod.moduleId)?.nameKey;
+            const nameKey = progressModule(world, mod.moduleId)?.nameKey;
             return (
               <li key={mod.moduleId} className="space-y-1">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
