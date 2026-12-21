@@ -192,17 +192,21 @@ The course is deliberately light on memorised numbers, because real limits live 
 
 **Key terms:** *Disposition* — the recorded decision on a finding: release, defer under an approved process, or ground, always per the approved data. *Conditional inspection* — the additional inspection, defined in approved data, performed after an abnormal event. *As-found condition* — the state of a defect or area when first observed, before cleaning, adjustment, or repair.
 
+**Licence bridge:** Receiving an aircraft end to end — debrief, paper state, walk-around, decision — is the complete professional act the licence certifies, rehearsed in this capstone at working depth. The Final Test that follows checks this course; the licence systems check the same substance in their own form, because inspection duties and the maintenance release are core AME territory. What carries to both is the habit: find, compare with the data, decide, and write it so it survives you.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **Receiving inspection** — the arrival inspection combining crew debrief, records state, and walk-around.
-- **Find-and-decide** — the discipline of carrying every finding through comparison with approved data to a stated disposition.
-- **Assumed aircraft state** — the configuration and serviceability a deferral presumes when allowing a defect to remain.
-- **Traceability** — documented identity and history proving a part is correct and within its approved life.
-- **Characterisation** — fully describing a finding's type, extent, and measurements for disposition from the record.
-- **Grounding disposition** — a decision that an aircraft may not fly until a stated condition is rectified.
-- **Decision trail** — the recorded sequence of finding, data, escalation, and disposition behind a decision.
-- **Certificate of release to service** — the signed attestation that maintenance and inspection meet the required standard.
-- **Acceptance survey** — The combined records and physical inspection when an aircraft changes operator, owner, or lease.
-- **Trend** — Change in a measured condition across successive inspections, judged from data and images.
+| Term | Meaning |
+|---|---|
+| Receiving inspection | the arrival inspection combining crew debrief, records state, and walk-around. |
+| Find-and-decide | the discipline of carrying every finding through comparison with approved data to a stated disposition. |
+| Assumed aircraft state | the configuration and serviceability a deferral presumes when allowing a defect to remain. |
+| Traceability | documented identity and history proving a part is correct and within its approved life. |
+| Characterisation | fully describing a finding's type, extent, and measurements for disposition from the record. |
+| Grounding disposition | a decision that an aircraft may not fly until a stated condition is rectified. |
+| Decision trail | the recorded sequence of finding, data, escalation, and disposition behind a decision. |
+| Certificate of release to service | the signed attestation that maintenance and inspection meet the required standard. |
+| Acceptance survey | The combined records and physical inspection when an aircraft changes operator, owner, or lease. |
+| Trend | Change in a measured condition across successive inspections, judged from data and images. |

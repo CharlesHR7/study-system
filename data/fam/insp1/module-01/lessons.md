@@ -200,19 +200,23 @@ Never decide yourself that a defect "does not affect ETOPS," or that a required 
 
 **Key terms:** *Transit check* — the between-flights line inspection of defined, limited scope. *Trend* — change in recorded values over time, visible before any single value breaks a limit. *Functional check* — a quantitative check against specified limits. *Close-out inspection* — the final check of an opened area before access is restored.
 
+**Licence bridge:** The line checks in this module are the inspections a licence holder actually performs and certifies day to day, and the maintenance release that follows them is examined territory in the Canadian AME system. EASA Part-66 Module 7 likewise counts inspection among the maintenance practices it treats as core knowledge, not as a ramp habit. Knowing which rung you are on — and what that rung honestly cannot reach — is the judgement those systems are licensing.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Check ladder** — the generic concept of maintenance packages of increasing depth and interval, traditionally labelled A through D.
-- **Daily check** — a line inspection at a defined daily interval under the approved programme, broader in scope than a transit check.
-- **ETOPS** — extended-range twin-engine operations under a specific approved programme with heightened reliability controls.
-- **Foreign object damage (FOD)** — damage caused by debris or an object striking or entering a part of the aircraft.
-- **Maintenance control** — the central function that coordinates technical and deferral decisions under approved procedures, in generic terms.
-- **Outstation** — a station away from a main maintenance base, with more limited local capability.
-- **Transit check** — a line inspection between arrival and next departure to detect obvious damage and confirm readiness within its defined scope.
-- **Walk-around** — a systematic external circuit of the aircraft following an approved route.
-- **Heavy (phase) check** — A hangar visit of major scope in which the aircraft is opened for deep inspection under the approved programme.
-- **Sampling programme** — Inspection of selected areas on selected aircraft to learn the condition of the fleet as a whole.
-- **Maintenance-induced damage** — Damage or defects created by maintenance activity itself.
-- **Close-out inspection** — The final inspection of an area before access is restored, confirming nothing is left open, unsecured, or foreign.
+| Term | Meaning |
+|---|---|
+| Check ladder | the generic concept of maintenance packages of increasing depth and interval, traditionally labelled A through D. |
+| Daily check | a line inspection at a defined daily interval under the approved programme, broader in scope than a transit check. |
+| ETOPS | extended-range twin-engine operations under a specific approved programme with heightened reliability controls. |
+| Foreign object damage (FOD) | damage caused by debris or an object striking or entering a part of the aircraft. |
+| Maintenance control | the central function that coordinates technical and deferral decisions under approved procedures, in generic terms. |
+| Outstation | a station away from a main maintenance base, with more limited local capability. |
+| Transit check | a line inspection between arrival and next departure to detect obvious damage and confirm readiness within its defined scope. |
+| Walk-around | a systematic external circuit of the aircraft following an approved route. |
+| Heavy (phase) check | A hangar visit of major scope in which the aircraft is opened for deep inspection under the approved programme. |
+| Sampling programme | Inspection of selected areas on selected aircraft to learn the condition of the fleet as a whole. |
+| Maintenance-induced damage | Damage or defects created by maintenance activity itself. |
+| Close-out inspection | The final inspection of an area before access is restored, confirming nothing is left open, unsecured, or foreign. |

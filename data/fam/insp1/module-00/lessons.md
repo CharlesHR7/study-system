@@ -179,16 +179,20 @@ If any element is missing, your signature must wait. A signature cannot create a
 
 **Key terms:** *Finding* — a condition differing from the expected that requires a decision. *Required inspection item (RII)* — a designated task requiring independent inspection by someone other than the performer. *Effectivity* — the aircraft or configuration to which data applies. *Authorisation scope* — the defined range of work you may certify for an organisation.
 
+**Licence bridge:** Inspection is licence substance, not shop folklore: examining work against approved data and certifying it by signature are among the duties the AME licence attests, and EASA Part-66 Module 7 — named in Lesson 0.5 — treats maintenance practices and documentation as core professional knowledge for the same reason. This module's four acts — look for change, name what you actually observe, judge it against data, and sign only what you can stand behind — are the professional core the rest of the course practises.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **Authorisation** — formal permission, within a defined scope, to perform or inspect specific work.
-- **Certification** — a signed statement that work was carried out and inspected in accordance with approved data, within the signer's authorisation.
-- **Effectivity** — the aircraft or configuration to which a task or instruction applies.
-- **Finding** — an observed condition, documented during inspection, that differs from the expected condition and requires a decision — whether or not it exceeds a limit.
-- **Independent inspection** — a check by a person who did not do the work being checked.
-- **Inspection interval** — the planned time or usage between repeated inspections.
-- **Maintenance programme (AMP)** — the approved schedule of tasks and intervals that keeps an aircraft airworthy.
-- **Rectification** — the approved action that restores a condition to an acceptable standard.
-- **Required inspection item (RII)** — a designated task that must be independently inspected by an authorised person other than the performer.
+| Term | Meaning |
+|---|---|
+| Authorisation | formal permission, within a defined scope, to perform or inspect specific work. |
+| Certification | a signed statement that work was carried out and inspected in accordance with approved data, within the signer's authorisation. |
+| Effectivity | the aircraft or configuration to which a task or instruction applies. |
+| Finding | an observed condition, documented during inspection, that differs from the expected condition and requires a decision — whether or not it exceeds a limit. |
+| Independent inspection | a check by a person who did not do the work being checked. |
+| Inspection interval | the planned time or usage between repeated inspections. |
+| Maintenance programme (AMP) | the approved schedule of tasks and intervals that keeps an aircraft airworthy. |
+| Rectification | the approved action that restores a condition to an acceptable standard. |
+| Required inspection item (RII) | a designated task that must be independently inspected by an authorised person other than the performer. |

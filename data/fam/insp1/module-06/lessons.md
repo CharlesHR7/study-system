@@ -182,21 +182,25 @@ And if you sign a release, sign it as what it is: your personal, professional at
 
 **Key terms:** *Airworthy* — conforming to approved design and in a condition for safe operation. *Proviso* — a condition that must be satisfied for a deferral to be valid. *Repair interval category* — the time classification setting how long a deferred defect may remain. *Decision trail* — the recorded sequence of finding, data, escalation, and disposition.
 
+**Licence bridge:** The decision this module teaches is the act the licence exists to authorise: the release to service — the FAA's return to service, in EASA terminology the certificate of release to service, as Lesson 6.5's key terms put it — is a personal attestation only an authorised licence holder may make. Deferral logic, limits and escalation are the working grammar of that attestation. When you sign, the system is not trusting your eyes; it is trusting this frame.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Airworthy** — conforming to approved design and in a condition for safe operation.
-- **Disposition** — the recorded decision on a finding: return to service, repair, replace, inspect further, defer under an approved process, or ground — always per the approved data.
-- **Service limit** — the maximum wear or damage at which a part may continue in service.
-- **Allowable damage** — damage approved data permits to remain, as-is or after a stated action, for a stated period.
-- **Deferral** — postponing rectification of a defect under an approved framework, within stated conditions and a time limit.
-- **Repair interval category** — the time classification setting how long a deferred defect may remain before rectification.
-- **Independent inspection** — a check by a second qualified person forming their own conclusion on critical work or a significant finding.
-- **Decision trail** — the recorded sequence of finding, data, escalation, and disposition behind a decision.
-- **Conditional inspection** — The additional inspection defined in approved data after an abnormal event, to determine whether damage occurred.
-- **Graduated scope** — Conditional procedures organised in levels, deepening with the severity of the event.
-- **Repair** — Work that restores a damaged item to an acceptable condition under approved data.
-- **Alteration (modification)** — A deliberate change to an aircraft from its original or previously approved configuration.
-- **Conformity** — The state in which installed work matches its approved design data in every defined respect.
-- **Approved data** — The manuals, drawings, and design documents approved or accepted by the authority as the basis for work and inspection.
+| Term | Meaning |
+|---|---|
+| Airworthy | conforming to approved design and in a condition for safe operation. |
+| Disposition | the recorded decision on a finding: return to service, repair, replace, inspect further, defer under an approved process, or ground — always per the approved data. |
+| Service limit | the maximum wear or damage at which a part may continue in service. |
+| Allowable damage | damage approved data permits to remain, as-is or after a stated action, for a stated period. |
+| Deferral | postponing rectification of a defect under an approved framework, within stated conditions and a time limit. |
+| Repair interval category | the time classification setting how long a deferred defect may remain before rectification. |
+| Independent inspection | a check by a second qualified person forming their own conclusion on critical work or a significant finding. |
+| Decision trail | the recorded sequence of finding, data, escalation, and disposition behind a decision. |
+| Conditional inspection | The additional inspection defined in approved data after an abnormal event, to determine whether damage occurred. |
+| Graduated scope | Conditional procedures organised in levels, deepening with the severity of the event. |
+| Repair | Work that restores a damaged item to an acceptable condition under approved data. |
+| Alteration (modification) | A deliberate change to an aircraft from its original or previously approved configuration. |
+| Conformity | The state in which installed work matches its approved design data in every defined respect. |
+| Approved data | The manuals, drawings, and design documents approved or accepted by the authority as the basis for work and inspection. |

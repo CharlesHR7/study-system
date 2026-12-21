@@ -214,24 +214,28 @@ Every NDT result stands on the same six legs: method, procedure, standard, cover
 
 **Key terms:** *GVI* — visual examination at touching distance under normally available lighting. *DET* — intensive close visual examination of a specific item against criteria. *SDI* — intensive examination using special techniques or equipment. *Indication* — a technique's response, to be evaluated against criteria before it means anything.
 
+**Licence bridge:** The MSG-3 grammar this module teaches is the vocabulary in which inspection tasks are written across modern programmes, and reading it correctly — level, subject, theme, technique — belongs to the maintenance-practices knowledge EASA Part-66 Module 7 examines. The NDT methods themselves belong to qualified specialists, but knowing what each method can and cannot see is the licence holder's literacy: it is what lets you task an SDI, audit its report, and refuse a result the setup never proved.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **General Visual Inspection (GVI)** — Visual examination for obvious damage, failure or irregularity at touching distance under normally available lighting.
-- **Detailed Inspection (DET)** — Intensive close visual examination of a specific item, with access, cleaning and aids as the task specifies, judged against criteria.
-- **Special Detailed Inspection (SDI)** — Intensive examination of a specific item using special techniques or equipment, performed to a written procedure by qualified personnel.
-- **Operational check** — A check that an item fulfils its purpose, without quantitative measurement.
-- **Functional check** — A quantitative check that an item fulfils its purpose within specified limits.
-- **Zone** — A defined area of the aircraft within which inspection tasks are grouped and completed systematically.
-- **CPCP** — Corrosion Prevention and Control Programme; the recurring find, treat, protect and report cycle that controls corrosion.
-- **EWIS** — Electrical Wiring Interconnection System; wiring, connectors, bonding, supports and protection inspected and maintained as a system.
-- **Fuel tank safety** — The programme theme protecting the design features that prevent ignition sources in and around fuel tanks.
-- **Penetrant inspection (PT)** — Surface NDT method using capillary action and developer to reveal defects open to the surface.
-- **Magnetic particle inspection (MT)** — NDT method for ferromagnetic materials; flux leakage at a flaw collects particles into an indication.
-- **Eddy current inspection (ET)** — NDT method reading disturbances in induced currents to find cracks and material-condition change.
-- **Ultrasonic inspection (UT)** — NDT method using echoes of high-frequency sound to find internal flaws, measure thickness, and test bonds.
-- **Radiography (RT)** — NDT imaging of a part's interior with penetrating radiation on film or a sensor.
-- **Borescope** — Rigid or flexible optical instrument for remote visual inspection of closed spaces.
-- **Reference standard** — A specimen with known defects or dimensions used to calibrate and prove an NDT setup.
-- **Indication** — The response produced by an NDT method at a possible discontinuity, interpreted against acceptance criteria.
+| Term | Meaning |
+|---|---|
+| General Visual Inspection (GVI) | Visual examination for obvious damage, failure or irregularity at touching distance under normally available lighting. |
+| Detailed Inspection (DET) | Intensive close visual examination of a specific item, with access, cleaning and aids as the task specifies, judged against criteria. |
+| Special Detailed Inspection (SDI) | Intensive examination of a specific item using special techniques or equipment, performed to a written procedure by qualified personnel. |
+| Operational check | A check that an item fulfils its purpose, without quantitative measurement. |
+| Functional check | A quantitative check that an item fulfils its purpose within specified limits. |
+| Zone | A defined area of the aircraft within which inspection tasks are grouped and completed systematically. |
+| CPCP | Corrosion Prevention and Control Programme; the recurring find, treat, protect and report cycle that controls corrosion. |
+| EWIS | Electrical Wiring Interconnection System; wiring, connectors, bonding, supports and protection inspected and maintained as a system. |
+| Fuel tank safety | The programme theme protecting the design features that prevent ignition sources in and around fuel tanks. |
+| Penetrant inspection (PT) | Surface NDT method using capillary action and developer to reveal defects open to the surface. |
+| Magnetic particle inspection (MT) | NDT method for ferromagnetic materials; flux leakage at a flaw collects particles into an indication. |
+| Eddy current inspection (ET) | NDT method reading disturbances in induced currents to find cracks and material-condition change. |
+| Ultrasonic inspection (UT) | NDT method using echoes of high-frequency sound to find internal flaws, measure thickness, and test bonds. |
+| Radiography (RT) | NDT imaging of a part's interior with penetrating radiation on film or a sensor. |
+| Borescope | Rigid or flexible optical instrument for remote visual inspection of closed spaces. |
+| Reference standard | A specimen with known defects or dimensions used to calibrate and prove an NDT setup. |
+| Indication | The response produced by an NDT method at a possible discontinuity, interpreted against acceptance criteria. |

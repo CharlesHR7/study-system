@@ -194,21 +194,25 @@ Seeing is the primary sense of inspection, but it is not the only one, and it is
 
 **Key terms:** *Raking light* — a low, oblique beam that makes surface defects cast shadows. *As-found condition* — the state of an area before cleaning, adjustment, or repair. *Allowable damage* — damage the data permits to remain, within stated type, size, and location limits. *Foreshortening* — the apparent shortening of a feature in a photograph taken at an angle.
 
+**Licence bridge:** How to look is maintenance practice in its most literal form — the craft EASA Part-66 Module 7 counts as core professional knowledge, and the skill underneath every inspection task a licence holder signs for. The record your looking produces — located, measured, and judged against written criteria — is exactly what the licence systems hold you to afterwards. Method first, adjectives never: that discipline is the same one the examinations reward and the ramp demands.
+
 ---
 
 ## Module 3 Glossary (entry layer)
 
-- **Raking light** — Light aimed at a low, oblique angle so shallow defects cast shadows and become visible.
-- **Inspection mirror** — A small mirror used to view surfaces outside the direct line of sight, requiring care with reversed orientation.
-- **Magnification** — Optical enlargement used to resolve whether a mark is a crack, scratch, stain or harmless feature.
-- **Leak trail** — The staining or deposit path that leads from where fluid appears back toward its source.
-- **As-found condition** — The state of an area before cleaning or repair, recorded in notes or photographs as evidence.
-- **Controlled cleaning** — Cleaning in a planned sequence, by approved methods, that reveals condition instead of hiding or causing damage.
-- **Fretting** — Wear at a contacting joint, often first shown by fine debris at the interface.
-- **Allowable damage** — Damage the applicable data permits in service within stated limits of type, size and location.
-- **Disposition** — The authorised decision applied to a finding: accept, repair as defined, or refer for engineering judgement.
-- **Depth gauge** — Instrument reading the depth of a depression or recess against a straight reference edge.
-- **Comparator** — A graduated scale used to size fine features such as crack width or pit diameter.
-- **Sound metal** — Undamaged, uncorroded material from which true remaining dimensions are measured.
-- **Adaptation** — The fading of smell perception after minutes in an environment, making the first breath the most informative.
-- **Lost motion (backlash)** — Free movement in a control path before the driven surface responds.
+| Term | Meaning |
+|---|---|
+| Raking light | Light aimed at a low, oblique angle so shallow defects cast shadows and become visible. |
+| Inspection mirror | A small mirror used to view surfaces outside the direct line of sight, requiring care with reversed orientation. |
+| Magnification | Optical enlargement used to resolve whether a mark is a crack, scratch, stain or harmless feature. |
+| Leak trail | The staining or deposit path that leads from where fluid appears back toward its source. |
+| As-found condition | The state of an area before cleaning or repair, recorded in notes or photographs as evidence. |
+| Controlled cleaning | Cleaning in a planned sequence, by approved methods, that reveals condition instead of hiding or causing damage. |
+| Fretting | Wear at a contacting joint, often first shown by fine debris at the interface. |
+| Allowable damage | Damage the applicable data permits in service within stated limits of type, size and location. |
+| Disposition | The authorised decision applied to a finding: accept, repair as defined, or refer for engineering judgement. |
+| Depth gauge | Instrument reading the depth of a depression or recess against a straight reference edge. |
+| Comparator | A graduated scale used to size fine features such as crack width or pit diameter. |
+| Sound metal | Undamaged, uncorroded material from which true remaining dimensions are measured. |
+| Adaptation | The fading of smell perception after minutes in an environment, making the first breath the most informative. |
+| Lost motion (backlash) | Free movement in a control path before the driven surface responds. |

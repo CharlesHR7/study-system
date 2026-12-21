@@ -27,6 +27,7 @@ import { BAL1_MEDIA } from './bal1Media';
 import { REG1_MEDIA } from './reg1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
+import { INSP1_MEDIA } from './insp1Media';
 
 function slugify(text: string): string {
   return text
@@ -181,6 +182,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'reg1') return loadDesignedModule('reg1', moduleNum, REG1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);
+  if (courseSlug === 'insp1') return loadDesignedModule('insp1', moduleNum, INSP1_MEDIA);
   return null;
 }
 

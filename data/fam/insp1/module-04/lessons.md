@@ -237,22 +237,26 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Key terms:** *Pillowing* — skin bulging between fasteners, signalling corrosion product in the joint. *Faying surface* — a surface in contact with another, as inside a lap joint. *Blend out* — smooth, gradual removal of corrosion or damage to a fair surface within stated limits. *Free play* — movement at a joint before the system responds, measured against the data's limit.
 
+**Licence bridge:** Where defects hide is knowledge every licensing system expects the practising AME to build: gear, engines, flight controls and structure are examined subjects in their own right, and this module teaches the inspection half of that knowledge — the search pattern proper to each zone. The corrosion discipline in particular, judged from sound metal against the limits in approved data, is the daily form of the structural judgement the licence certifies.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Fretting** — fine wear debris produced when clamped surfaces move slightly against each other, signalling looseness.
-- **Free play** — lost motion at a joint or control surface, assessed against the limit stated in the maintenance data.
-- **FOD** — foreign object damage, or the debris that causes it, controlled by accounting, housekeeping and inspection.
-- **Drain path** — the designed route by which water leaves a structure; blockages lead to hidden corrosion.
-- **Sealant fillet** — the shaped bead sealing a joint or fitting base against water ingress.
-- **Pillowing** — bulging of skin between fasteners caused by corrosion products expanding inside a joint.
-- **Bonding** — the deliberate electrical connection of parts so current has a controlled, continuous path.
-- **Witness mark** — a contact or wear pattern that shows how two parts have been meeting or moving.
-- **Pitting** — Localised corrosion forming deep, narrow cavities beneath small surface openings.
-- **Intergranular corrosion** — Attack along grain boundaries within a metal, weakening it with little surface evidence.
-- **Exfoliation** — Advanced intergranular corrosion forcing metal layers apart, lifting the surface.
-- **Galvanic corrosion** — Accelerated attack of the less noble of two dissimilar metals in contact with an electrolyte present.
-- **Faying surface** — A surface in contact with another, as inside a lap joint.
-- **Blend out** — Smooth, gradual removal of corrosion or damage to a fair surface within stated limits.
-- **Corrosion-inhibiting compound** — Protective material that displaces moisture and slows corrosion on structure and joints.
+| Term | Meaning |
+|---|---|
+| Fretting | fine wear debris produced when clamped surfaces move slightly against each other, signalling looseness. |
+| Free play | lost motion at a joint or control surface, assessed against the limit stated in the maintenance data. |
+| FOD | foreign object damage, or the debris that causes it, controlled by accounting, housekeeping and inspection. |
+| Drain path | the designed route by which water leaves a structure; blockages lead to hidden corrosion. |
+| Sealant fillet | the shaped bead sealing a joint or fitting base against water ingress. |
+| Pillowing | bulging of skin between fasteners caused by corrosion products expanding inside a joint. |
+| Bonding | the deliberate electrical connection of parts so current has a controlled, continuous path. |
+| Witness mark | a contact or wear pattern that shows how two parts have been meeting or moving. |
+| Pitting | Localised corrosion forming deep, narrow cavities beneath small surface openings. |
+| Intergranular corrosion | Attack along grain boundaries within a metal, weakening it with little surface evidence. |
+| Exfoliation | Advanced intergranular corrosion forcing metal layers apart, lifting the surface. |
+| Galvanic corrosion | Accelerated attack of the less noble of two dissimilar metals in contact with an electrolyte present. |
+| Faying surface | A surface in contact with another, as inside a lap joint. |
+| Blend out | Smooth, gradual removal of corrosion or damage to a fair surface within stated limits. |
+| Corrosion-inhibiting compound | Protective material that displaces moisture and slows corrosion on structure and joints. |

@@ -211,22 +211,26 @@ The inspector's duty inside this step is accuracy, not advocacy: provide the fac
 
 **Key terms:** *Snag* — the recorded report of a defect or discrepancy. *Effectivity* — the applicability of data or parts to a specific aircraft or configuration. *Negative finding* — a recorded statement of what was inspected and found without defect. *Transparent amendment* — a correction that leaves the original entry legible and is itself dated, signed, and explained.
 
+**Licence bridge:** The maintenance release is a signed legal act, and the records beneath it are examined territory: documentation and certification sit inside the maintenance-practices knowledge EASA Part-66 Module 7 names, and the Canadian AME's record-keeping duties are part of what the licence attests. A snag written to this module's standard — what, where, how much, against which data — is the evidence that the release you sign was earned.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Snag** — the written record of a defect, written to be worked from and audited later.
-- **Finding** — an observed condition documented during inspection, whether or not it exceeds a limit.
-- **Disposition** — the authorised decision on what happens to a defect and under what conditions.
-- **Effectivity** — the defined applicability of data, tasks or parts to a specific aircraft or configuration.
-- **As-found condition** — the undisturbed state of a defect at first observation, recorded before any action.
-- **Deferral** — postponement of rectification under an approved framework, with conditions and a deadline.
-- **Rectification** — the corrective work, and its record, that returns an item to a serviceable condition.
-- **Negative finding** — a documented statement of areas inspected where no defect was found.
-- **Life-limited part** — A part with a mandatory retirement life that must be removed when the limit is reached.
-- **Back-to-birth traceability** — A complete certified record of a component's life from manufacture through every installation.
-- **Technical log** — The running record carried with the aircraft of flights, defects, and maintenance actions.
-- **Status list** — The controlled summary of due state for inspections, directives, and life-limited items.
-- **Phantom work** — A record entry for work that physical evidence shows was not performed as described.
-- **Orphan work** — Maintenance physically performed but nowhere recorded.
-- **Transparent amendment** — A records correction that leaves the original entry legible and is itself dated, signed, and explained.
+| Term | Meaning |
+|---|---|
+| Snag | the written record of a defect, written to be worked from and audited later. |
+| Finding | an observed condition documented during inspection, whether or not it exceeds a limit. |
+| Disposition | the authorised decision on what happens to a defect and under what conditions. |
+| Effectivity | the defined applicability of data, tasks or parts to a specific aircraft or configuration. |
+| As-found condition | the undisturbed state of a defect at first observation, recorded before any action. |
+| Deferral | postponement of rectification under an approved framework, with conditions and a deadline. |
+| Rectification | the corrective work, and its record, that returns an item to a serviceable condition. |
+| Negative finding | a documented statement of areas inspected where no defect was found. |
+| Life-limited part | A part with a mandatory retirement life that must be removed when the limit is reached. |
+| Back-to-birth traceability | A complete certified record of a component's life from manufacture through every installation. |
+| Technical log | The running record carried with the aircraft of flights, defects, and maintenance actions. |
+| Status list | The controlled summary of due state for inspections, directives, and life-limited items. |
+| Phantom work | A record entry for work that physical evidence shows was not performed as described. |
+| Orphan work | Maintenance physically performed but nowhere recorded. |
+| Transparent amendment | A records correction that leaves the original entry legible and is itself dated, signed, and explained. |
