@@ -237,8 +237,8 @@ export default function HistoryTimeline({
     const paras = paragraphs(e.body);
     return (
       <div
-        className={`rounded-[26px] border p-6 shadow-sm ${
-          isRecent ? 'border-[#f59e0b] bg-[#fffbeb]' : 'border-[#d7dee8] bg-white'
+        className={`rounded-[20px] border p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] ${
+          isRecent ? 'border-amber-500 bg-[#fffbeb]' : 'border-[#d7dee8] bg-white'
         }`}
       >
         <button
@@ -263,12 +263,12 @@ export default function HistoryTimeline({
               </span>
             )}
             {e.fromManual && (
-              <span className="rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#f59e0b]">
+              <span className="rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-amber-400">
                 From the manual
               </span>
             )}
             {isRecent && (
-              <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
+              <span className="rounded-full border border-amber-500 bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#b45309]">
                 New
               </span>
             )}
@@ -276,7 +276,7 @@ export default function HistoryTimeline({
               className={`ml-auto h-5 w-5 shrink-0 text-[#64748b] transition-transform ${isOpen ? 'rotate-180' : ''}`}
             />
           </span>
-          <span className="mt-1 block font-display text-lg font-bold text-[#0d213f]">{e.title}</span>
+          <span className="mt-1 block font-display text-lg font-bold text-[#0b1e3a]">{e.title}</span>
           {!isOpen && paras.length > 0 && (
             <span className="mt-2 line-clamp-2 block text-[15px] leading-relaxed text-[#334155]">
               {paras[0]}
@@ -307,15 +307,15 @@ export default function HistoryTimeline({
             </div>
             {e.fromManual && (
               <details className="group mt-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                <summary className="cursor-pointer list-none text-sm font-bold text-[#0d213f]">
+                <summary className="cursor-pointer list-none text-sm font-bold text-[#0b1e3a]">
                   From the manual — inside the aircraft
-                  <span className="ml-2 text-xs font-semibold text-[#d97706] group-open:hidden">Open</span>
-                  <span className="ml-2 hidden text-xs font-semibold text-[#d97706] group-open:inline">Close</span>
+                  <span className="ml-2 text-xs font-semibold text-[#b45309] group-open:hidden">Open</span>
+                  <span className="ml-2 hidden text-xs font-semibold text-[#b45309] group-open:inline">Close</span>
                 </summary>
                 <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#334155]">
                   {paragraphs(e.fromManual).map((para, i) =>
                     para.startsWith('## ') ? (
-                      <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0d213f]">
+                      <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0b1e3a]">
                         {para.slice(3)}
                       </h3>
                     ) : (
@@ -330,7 +330,7 @@ export default function HistoryTimeline({
         {publicEntryLinks && (
           <Link
             href={historyPath(e)}
-            className="mt-3 inline-block text-sm font-bold text-[#d97706]"
+            className="mt-3 inline-block text-sm font-bold text-[#b45309]"
           >
             Open entry page →
           </Link>
@@ -362,7 +362,7 @@ export default function HistoryTimeline({
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search aircraft, manufacturers, airlines, years…"
-          className="w-full rounded-2xl border border-[#d7dee8] bg-white py-3 pl-10 pr-10 text-[#0d213f] shadow-sm placeholder:text-[#94a3b8]"
+          className="w-full rounded-2xl border border-[#d7dee8] bg-white py-3 pl-10 pr-10 text-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.05)] placeholder:text-[#94a3b8]"
           aria-label="Search the History of Aviation"
         />
         {query && (
@@ -386,16 +386,16 @@ export default function HistoryTimeline({
           onClick={() => setFiltersOpen((v) => !v)}
           aria-expanded={filtersOpen}
           aria-controls="history-filters-panel"
-          className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold shadow-sm ${
+          className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold shadow-[0_8px_28px_rgba(13,33,63,0.05)] ${
             activeFilterLabels.length > 0
               ? 'bg-[#0b1e3a] text-white'
-              : 'border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+              : 'border border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]'
           }`}
         >
           <SlidersHorizontal className="h-4 w-4" />
           Filters
           {activeFilterLabels.length > 0 && (
-            <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-xs font-extrabold text-[#0b1e3a]">
+            <span className="rounded-full bg-amber-500 px-2 py-0.5 text-xs font-extrabold text-[#0b1e3a]">
               {activeFilterLabels.length}
             </span>
           )}
@@ -407,14 +407,14 @@ export default function HistoryTimeline({
       </div>
 
       {filtersOpen && (
-        <div id="history-filters-panel" className="space-y-4 rounded-[26px] border border-[#d7dee8] bg-[#f7f8fa] p-4 shadow-sm">
+        <div id="history-filters-panel" className="space-y-4 rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       {/* Directórios — Manufacturers / Airlines / Milestones.
           No telemóvel os três cartões ficam LADO A LADO e compactos
           (sem a frase de ajuda): empilhados a largura inteira
           ocupavam ~270px e empurravam filtros e destaques para
           baixo do ecrã (dono, 19/dez/2026). Desktop como sempre. */}
       <div>
-        <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">Collections</div>
+        <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Collections</div>
         <div className="grid grid-cols-3 gap-2">
           {directories.map((d) => (
             <button
@@ -422,7 +422,7 @@ export default function HistoryTimeline({
               type="button"
               onClick={() => setCategory(category === d.id ? 'all' : d.id)}
               aria-pressed={category === d.id}
-              className={`rounded-2xl border p-2.5 text-left shadow-sm sm:p-3 ${
+              className={`rounded-2xl border p-2.5 text-left shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:p-3 ${
                 category === d.id
                   ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
                   : 'border-[#d7dee8] bg-white hover:bg-[#f7f8fa]'
@@ -430,7 +430,7 @@ export default function HistoryTimeline({
             >
               <span className="block font-display text-sm font-extrabold sm:text-base">
                 {d.label}
-                <span className={`block text-xs font-bold sm:ml-2 sm:inline ${category === d.id ? 'text-[#f59e0b]' : 'text-[#64748b]'}`}>
+                <span className={`block text-xs font-bold sm:ml-2 sm:inline ${category === d.id ? 'text-amber-400' : 'text-[#64748b]'}`}>
                   {d.countLabel}
                 </span>
               </span>
@@ -444,7 +444,7 @@ export default function HistoryTimeline({
       </div>
 
       {/* Eras — filtro derivado do ano */}
-      <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">Era</div>
+      <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Era</div>
       <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(era === 'all')} onClick={() => setEra('all')}>
           All eras
@@ -464,7 +464,7 @@ export default function HistoryTimeline({
 
       {/* Função — filtro por papel da aeronave (19/dez/2026) */}
       <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
-        <span className="text-xs font-bold uppercase tracking-wide text-[#64748b]">Role</span>
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Role</span>
         <button type="button" className={chipCls(role === 'all')} onClick={() => setRole('all')}>
           All roles
         </button>
@@ -485,7 +485,7 @@ export default function HistoryTimeline({
       </div>
 
       {/* Vista + expandir/recolher */}
-      <div className="mb-2 text-xs font-bold uppercase tracking-wide text-[#64748b]">View</div>
+      <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">View</div>
       <div className="flex items-center gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0">
         <button type="button" className={chipCls(view === 'lines')} onClick={() => setView('lines')}>
           By development line
@@ -562,7 +562,7 @@ export default function HistoryTimeline({
                   aria-label={g.name}
                   className="space-y-4 scroll-mt-6"
                 >
-                  <h2 className="font-display text-lg font-extrabold text-[#0d213f]">
+                  <h2 className="font-display text-lg font-extrabold text-[#0b1e3a]">
                     {g.name}
                     <span className="ml-2 text-sm font-semibold text-[#64748b]">
                       {g.items.length} {g.items.length === 1 ? 'aircraft' : 'aircraft'} in the timeline
@@ -580,7 +580,7 @@ export default function HistoryTimeline({
             ))
           )}
           {filteredAll.length === 0 && (
-            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-center text-sm text-[#64748b] shadow-sm">
+            <div className="rounded-[20px] border border-[#d7dee8] bg-white p-6 text-center text-sm text-[#64748b] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
               {category === 'airline'
                 ? 'The Airlines collection is planned — its first stories are in preparation.'
                 : role !== 'all' && (roleCounts(entries)[role] ?? 0) === 0
@@ -593,7 +593,7 @@ export default function HistoryTimeline({
         <>
           {recent.length > 0 && (
             <section aria-label="Recently added" className="space-y-4">
-              <h2 className="font-display text-lg font-extrabold text-[#0d213f]">Recently Added</h2>
+              <h2 className="font-display text-lg font-extrabold text-[#0b1e3a]">Recently Added</h2>
               {recent.map((e) => (
                 <article key={e.id}>{entryCard(e, true)}</article>
               ))}
@@ -611,7 +611,7 @@ export default function HistoryTimeline({
               </nav>
               {nationGroups.map((n) => (
                 <section key={n.id} id={`history-nation-${n.id}`} aria-label={n.label} className="space-y-4 scroll-mt-6">
-                  <h2 className="font-display text-xl font-extrabold text-[#0d213f]">
+                  <h2 className="font-display text-xl font-extrabold text-[#0b1e3a]">
                     {n.label}
                     <span className="ml-2 text-sm font-semibold text-[#64748b]">
                       {n.items.length > 0
@@ -622,7 +622,7 @@ export default function HistoryTimeline({
                   {n.items.length > 0 ? (
                     n.eras.map((g) => (
                       <div key={g.era.id} className="space-y-4">
-                        <h3 className="text-xs font-bold uppercase tracking-wide text-[#64748b]">
+                        <h3 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                           {g.era.label} · {g.era.hint}
                         </h3>
                         {g.items.map((e) => (
@@ -631,8 +631,8 @@ export default function HistoryTimeline({
                       </div>
                     ))
                   ) : (
-                    <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-sm">
-                      <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
+                    <div className="rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+                      <span className="rounded-full border border-amber-500 bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#b45309]">
                         Coming soon
                       </span>
                       <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
@@ -659,7 +659,7 @@ export default function HistoryTimeline({
               )}
               {groups.map((g) => (
                 <section key={g.key} id={`history-line-${g.key}`} aria-label={g.label} className="space-y-4 scroll-mt-6">
-                  <h2 className="font-display text-lg font-extrabold text-[#0d213f]">
+                  <h2 className="font-display text-lg font-extrabold text-[#0b1e3a]">
                     {g.label}
                     <span className="ml-2 text-sm font-semibold text-[#64748b]">
                       {g.items.length > 0
@@ -670,8 +670,8 @@ export default function HistoryTimeline({
                   {g.items.length > 0 ? (
                     g.items.map((e) => <article key={e.id}>{entryCard(e, recentIds.has(e.id))}</article>)
                   ) : (
-                    <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-sm">
-                      <span className="rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#92400e]">
+                    <div className="rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+                      <span className="rounded-full border border-amber-500 bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#b45309]">
                         Coming soon
                       </span>
                       <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
@@ -688,7 +688,7 @@ export default function HistoryTimeline({
               <div className="relative ml-2 space-y-6 border-l-2 border-[#d7dee8] pl-8">
                 {entries.map((e) => (
                   <article key={e.id} className="relative">
-                    <span className="absolute -left-[41px] top-5 h-4 w-4 rounded-full border-[3px] border-[#f59e0b] bg-white" />
+                    <span className="absolute -left-[41px] top-5 h-4 w-4 rounded-full border-[3px] border-amber-500 bg-white" />
                     {entryCard(e, recentIds.has(e.id))}
                   </article>
                 ))}

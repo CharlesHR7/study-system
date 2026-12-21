@@ -104,7 +104,7 @@ export function CasesExplorer({
           <article
             key={c.slug}
             id={`case-${c.slug}`}
-            className="scroll-mt-24 overflow-hidden rounded-[26px] border border-[#d7dee8] bg-white shadow-sm"
+            className="scroll-mt-24 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
           >
             <button
               type="button"
@@ -124,7 +124,7 @@ export function CasesExplorer({
               ) : null}
               <div className="p-5 sm:p-6">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs font-bold uppercase tracking-wide text-[#b45309]">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                     {c.aircraft} · {c.year}
                   </span>
                   <span className="rounded-full bg-[#0b1e3a] px-2 py-0.5 text-[11px] font-bold text-white">
@@ -136,7 +136,7 @@ export function CasesExplorer({
                     </span>
                   ) : null}
                 </div>
-                <h2 className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                <h2 className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
                   {c.title}
                 </h2>
                 <p className="mt-1 text-sm font-medium text-[#64748b]">{c.theme}</p>
@@ -161,15 +161,15 @@ export function CasesExplorer({
                 ) : null}
                 {c.sections.map((s) => (
                   <section key={s.heading} className="mt-5">
-                    <h3 className="text-sm font-bold uppercase tracking-wide text-[#0d213f]">
+                    <h3 className="text-sm font-bold uppercase tracking-wide text-[#0b1e3a]">
                       {s.heading}
                     </h3>
                     <p className="mt-1 text-[15px] leading-relaxed text-[#334155]">{s.body}</p>
                   </section>
                 ))}
                 {c.mrmLens ? (
-                  <section className="mt-5 rounded-2xl border border-[#f59e0b]/40 bg-[#fffbeb] p-4">
-                    <h3 className="text-sm font-bold uppercase tracking-wide text-[#92400e]">
+                  <section className="mt-5 rounded-[20px] border border-amber-200 bg-amber-50 p-4">
+                    <h3 className="text-sm font-bold uppercase tracking-wide text-[#b45309]">
                       MRM lens — Maintenance Resource Management
                     </h3>
                     <p className="mt-1 text-[15px] leading-relaxed text-[#334155]">{c.mrmLens}</p>
@@ -178,8 +178,8 @@ export function CasesExplorer({
                 <p className="mt-5 border-t border-[#e2e8f0] pt-3 text-xs text-[#64748b]">
                   Source: {c.source} Facts in Hangar 101&rsquo;s own words.
                 </p>
-                <div className="mt-4 rounded-2xl bg-[#f8fafc] p-4">
-                  <div className="text-xs font-bold uppercase tracking-wide text-[#0d213f]">
+                <div className="mt-4 rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                  <div className="text-xs font-bold uppercase tracking-wide text-[#0b1e3a]">
                     Related learning
                   </div>
                   <ul className="mt-2 space-y-2">
@@ -207,7 +207,7 @@ export function CasesExplorer({
       })}
 
       {visible.length === 0 ? (
-        <p className="rounded-[26px] border border-[#d7dee8] bg-white p-6 text-sm text-[#64748b]">
+        <p className="rounded-[20px] border border-[#d7dee8] bg-white p-6 text-sm text-[#64748b]">
           No cases match this filter yet.
         </p>
       ) : null}

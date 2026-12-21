@@ -105,33 +105,33 @@ export default function HelpPage() {
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               {toLobby ? t('libBack') : t('pgBackHome')}
             </Link>
           </Button>
 
-          <div className="section-tag">{t('hpTag')}</div>
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('hpTag')}</div>
         </div>
 
         {/* Header */}
-        <div className="page-header">
+        <div className="rounded-[24px] bg-[#0b1e3a] p-5 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-6">
           <div className="flex items-start gap-3">
-            <div className="page-header-icon">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500 text-[#0b1e3a]">
               <LifeBuoy className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">{t('hpEyebrow')}</div>
-              <h1 className="page-title">
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">{t('hpEyebrow')}</div>
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-white md:text-3xl">
                 {t('hpTitle')}
               </h1>
-              <p className="page-intro">
+              <p className="text-[15px] leading-relaxed text-slate-200">
                 {t('hpIntro')}
               </p>
 
-              <div className="text-sm text-[#334155] pt-2 flex items-center gap-2">
-                <Mail className="h-4 w-4 text-[#64748b]" />
+              <div className="text-sm text-slate-200 pt-2 flex items-center gap-2">
+                <Mail className="h-4 w-4 text-slate-300" />
                 <span>{t('hpFormOnly')}</span>
               </div>
             </div>
@@ -140,9 +140,9 @@ export default function HelpPage() {
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Quick FAQ */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
                 {t('hpFaqT')}
               </CardTitle>
@@ -151,8 +151,8 @@ export default function HelpPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq1T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -160,8 +160,8 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq2T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -169,8 +169,8 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq3T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -185,8 +185,8 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq4T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -194,8 +194,8 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq5T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -203,8 +203,8 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('hpFaq6T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
@@ -215,9 +215,9 @@ export default function HelpPage() {
           </Card>
 
           {/* Contact form */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Bug className="h-5 w-5" />
                 {t('hpFormT')}
               </CardTitle>
@@ -243,7 +243,7 @@ export default function HelpPage() {
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
                     placeholder={t('hpSubjectPh')}
-                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
+                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8]"
                   />
                 </div>
 
@@ -253,7 +253,7 @@ export default function HelpPage() {
                     value={desc}
                     onChange={(e) => setDesc(e.target.value)}
                     placeholder={t('hpDescPh')}
-                    className="w-full min-h-[120px] rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
+                    className="w-full min-h-[120px] rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
                   />
                 </div>
 
@@ -263,7 +263,7 @@ export default function HelpPage() {
                     <select
                       value={module}
                       onChange={(e) => setModule(e.target.value)}
-                      className="w-full rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] p-2 text-sm outline-none"
+                      className="w-full rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-[#0b1e3a] p-2 text-sm outline-none"
                     >
                       {MODULES.map((m) => (
                         <option key={m.value} value={m.value} className="bg-white">
@@ -281,7 +281,7 @@ export default function HelpPage() {
                       value={userEmail}
                       onChange={(e) => setUserEmail(e.target.value)}
                       placeholder="you@..."
-                      className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
+                      className="bg-[#f7f8fa] border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8]"
                     />
                   </div>
                 </div>
@@ -291,7 +291,7 @@ export default function HelpPage() {
                     {t('hpNote')}
                   </div>
 
-                  <Button type="submit" disabled={!canSend || sending} className="btn-amber">
+                  <Button type="submit" disabled={!canSend || sending} className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
                     {sending ? (
                       t('hpSending')
                     ) : (
@@ -304,7 +304,7 @@ export default function HelpPage() {
                 </div>
 
                 {sent && (
-                  <div className="callout-green text-sm text-[#0d213f] flex items-center gap-2">
+                  <div className="callout-green text-sm text-[#0b1e3a] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
                     {t('hpSent')}
                   </div>
@@ -321,16 +321,16 @@ export default function HelpPage() {
         </div>
 
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.becomeAme}>{t('pgHowToBecome')}</Link>
           </Button>
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.becomeAp}>{t('pgHowToBecomeAp')}</Link>
           </Button>
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.becomeMma}>{t('pgHowToBecomeMma')}</Link>
           </Button>
-          <Button asChild className="btn-amber">
+          <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>
         </div>

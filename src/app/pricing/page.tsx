@@ -46,7 +46,41 @@ import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { GlassCard, GlassPanel } from '@/components/ui/glass';
+
+// Superfícies da casa (padrão aprovado 20/dez/2026): substituem o
+// GlassCard/GlassPanel nesta página — mesmo papel, raio e sombra do
+// padrão (cartão 20px, painel 24px, sombra suave da casa).
+function HouseCard({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div
+      className={`relative overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] ${className ?? ''}`}
+    >
+      <div className="relative">{children}</div>
+    </div>
+  );
+}
+
+function HousePanel({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div
+      className={`relative overflow-hidden rounded-[24px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] ${className ?? ''}`}
+    >
+      <div className="relative">{children}</div>
+    </div>
+  );
+}
 
 /**
  * /pricing — Esqueleto da Vitrine, estágio 1 (30/nov/2026, design
@@ -88,7 +122,7 @@ const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
 function Feature({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex gap-2 text-sm text-[#334155]">
-      <Check className="h-4 w-4 text-[#d97706] shrink-0 mt-0.5" />
+      <Check className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
       <span>{children}</span>
     </div>
   );
@@ -111,11 +145,11 @@ function Plan({
   highlight?: boolean;
 }) {
   return (
-    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
+    <HouseCard className={highlight ? 'border-[#0b1e3a] ring-2 ring-[#0b1e3a] shadow-[0_10px_35px_rgba(13,33,63,0.14)]' : ''}>
       <div className="p-7 space-y-3">
-        <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
+        <div className="text-[#0b1e3a] font-semibold text-lg">{title}</div>
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{price}</span>
         </div>
         <div className="text-[#64748b] text-sm">{subtitle}</div>
         <div className="space-y-2.5">
@@ -125,7 +159,7 @@ function Plan({
         </div>
         {footer}
       </div>
-    </GlassCard>
+    </HouseCard>
   );
 }
 
@@ -182,12 +216,12 @@ function BuyPlanCard({
       : null;
 
   return (
-    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
+    <HouseCard className={highlight ? 'border-[#0b1e3a] ring-2 ring-[#0b1e3a] shadow-[0_10px_35px_rgba(13,33,63,0.14)]' : ''}>
       <div className="p-7 space-y-3">
         <div className="flex items-start justify-between gap-3">
-          <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
+          <div className="text-[#0b1e3a] font-semibold text-lg">{title}</div>
           {cut ? (
-            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+            <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
               −{cut}
             </span>
           ) : null}
@@ -206,7 +240,7 @@ function BuyPlanCard({
                   `h-10 flex-1 rounded-xl border ${selectorTextClass} font-bold transition-colors`,
                   product === k
                     ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                    : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
+                    : 'border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]',
                 ].join(' ')}
               >
                 {selectorLabels?.[i] ?? k.toUpperCase()}
@@ -216,7 +250,7 @@ function BuyPlanCard({
         )}
 
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{price}</span>
           {regular ? (
             <s className="text-base font-medium text-[#94a3b8]">{regular}</s>
           ) : null}
@@ -270,13 +304,13 @@ function BuyPlanCard({
           ))}
         </div>
 
-        <Button asChild className="btn-amber w-full">
+        <Button asChild className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           <Link href={checkoutReviewHref(product, effPlan)}>
             {t('prBuy')} — {price}
           </Link>
         </Button>
       </div>
-    </GlassCard>
+    </HouseCard>
   );
 }
 
@@ -290,7 +324,7 @@ function FreeCard() {
       subtitle={t('prSubFree')}
       features={[t('prF16'), t('prF17'), t('prF18')]}
       footer={
-        <Button asChild variant="outline" className="btn-outline-light w-full">
+        <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
           <Link href={ROUTES.register}>{t('prCreate')}</Link>
         </Button>
       }
@@ -307,7 +341,7 @@ function FreeCard() {
 function LogbookBuy() {
   const { t } = useLang();
   return (
-    <Button asChild className="btn-amber shrink-0">
+    <Button asChild className="shrink-0 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
       <Link href={checkoutReviewHref('logbook', 'one-time')}>
         {t('prBuy')} — {ONE_TIME_PRICE.logbook} {t('prPerYear')}
       </Link>
@@ -318,8 +352,8 @@ function LogbookBuy() {
 function LogbookLine() {
   const { t } = useLang();
   return (
-    <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
-      <p className="flex-1 text-sm font-medium text-[#0d213f]">
+    <div className="flex flex-col gap-3 rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:flex-row sm:items-center">
+      <p className="flex-1 text-sm font-medium text-[#0b1e3a]">
         {fill(t('pvLogbookLine'), { price: ONE_TIME_PRICE.logbook })}
       </p>
       <LogbookBuy />
@@ -344,14 +378,14 @@ function LogbookLine() {
 function EnglishMathSection() {
   const { t } = useLang();
   const buy = (product: CheckoutProduct, plan: CheckoutPlan, price: string) => (
-    <Button asChild className="btn-amber w-full">
+    <Button asChild className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
       <Link href={checkoutReviewHref(product, plan)}>
         {t('prBuy')} — {price}
       </Link>
     </Button>
   );
   const sample = (href: string, label: string) => (
-    <Button asChild variant="outline" className="btn-outline-light w-full">
+    <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
       <Link href={href}>{label}</Link>
     </Button>
   );
@@ -473,7 +507,7 @@ function Switcher({
         className={`${pillBase} ${
           active === 'overview'
             ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-            : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+            : 'border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]'
         }`}
       >
         {t('pvOverview')}
@@ -512,7 +546,7 @@ function Switcher({
             className={`${pillBase} ${
               isActive
                 ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+                : 'border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]'
             }`}
           >
             <Image src={f.emblem} alt="" width={20} height={20} className="h-5 w-5" aria-hidden />
@@ -539,7 +573,7 @@ function OverviewFamilyCard({
 
   if (family.status === 'coming') {
     return (
-      <GlassCard className="border-dashed">
+      <HouseCard className="border-dashed">
         <div className="space-y-3 p-6">
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-3">
@@ -550,23 +584,23 @@ function OverviewFamilyCard({
                 height={48}
                 className="h-12 w-12 opacity-75 saturate-[.55]"
               />
-              <div className="text-lg font-semibold text-[#0d213f]">{family.name}</div>
+              <div className="text-lg font-semibold text-[#0b1e3a]">{family.name}</div>
             </div>
             <span className="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]">
               {t('hmComingSoon')}
             </span>
           </div>
           {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
-          <div className="text-sm font-medium text-[#0d213f]">
+          <div className="text-sm font-medium text-[#0b1e3a]">
             {t(family.id === 'anac' ? 'pvAnacMeta' : 'pvEasaMeta')}
           </div>
-          <Button asChild variant="outline" className="btn-outline-light w-full">
+          <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <button type="button" onClick={() => onOpen(family.id)}>
               {fill(t('pvHowWorks'), { family: family.name })}
             </button>
           </Button>
         </div>
-      </GlassCard>
+      </HouseCard>
     );
   }
 
@@ -580,12 +614,12 @@ function OverviewFamilyCard({
       : `${licences.length} ${t('pvLicences')} · ${fmtNum(familyUniqueQuestions(family))} ${t('pvQuestions')}`;
 
   return (
-    <GlassCard>
+    <HouseCard>
       <div className="space-y-3 p-6">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-3">
             <Image src={family.emblem} alt={family.name} width={48} height={48} className="h-12 w-12" />
-            <div className="text-lg font-semibold text-[#0d213f]">{family.name}</div>
+            <div className="text-lg font-semibold text-[#0b1e3a]">{family.name}</div>
           </div>
           <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-800">
             {t('pvLive')}
@@ -594,7 +628,7 @@ function OverviewFamilyCard({
         {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
         <div className="text-sm text-[#334155]">{counts}</div>
         {from ? (
-          <div className="font-mono text-base font-bold text-[#0d213f]">
+          <div className="font-mono text-base font-bold text-[#0b1e3a]">
             {fill(t('pvPassesFrom'), { price: from })}
           </div>
         ) : null}
@@ -609,13 +643,13 @@ function OverviewFamilyCard({
             ) : null}
           </div>
         ) : null}
-        <Button asChild className="btn-amber w-full">
+        <Button asChild className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           <button type="button" onClick={() => onOpen(family.id)}>
             {fill(t('pvSeePlans'), { family: family.name })}
           </button>
         </Button>
       </div>
-    </GlassCard>
+    </HouseCard>
   );
 }
 
@@ -626,7 +660,7 @@ function OverviewFamilyCard({
 function ShelfCaption({ shelf, caption }: { shelf: string; caption: string }) {
   return (
     <div className="space-y-0.5">
-      <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+      <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         {shelf}
       </div>
       <p className="text-sm text-[#64748b]">{caption}</p>
@@ -650,26 +684,26 @@ function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
           Fase 1: cada faixa declara a sua prateleira (o logbook é
           Career; o FAM é a Prateleira 2). */}
       <div className="space-y-3">
-        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {t('shCareer')}
         </div>
-        <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
-          <p className="flex-1 text-sm font-medium text-[#0d213f]">
+        <div className="flex flex-col gap-3 rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:flex-row sm:items-center">
+          <p className="flex-1 text-sm font-medium text-[#0b1e3a]">
             {fill(t('pvLogbookStrip'), { price: ONE_TIME_PRICE.logbook })}
           </p>
           <LogbookBuy />
         </div>
-        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {t('shFam')}
         </div>
-        <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-3 rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:flex-row sm:items-center">
           <div className="flex flex-1 items-center gap-3">
             <Image src={fam.emblem} alt={fam.name} width={32} height={32} className="h-8 w-8 shrink-0" />
-            <p className="text-sm font-medium text-[#0d213f]">
+            <p className="text-sm font-medium text-[#0b1e3a]">
               {famFrom ? fill(t('pvFamStrip'), { price: famFrom }) : fam.name}
             </p>
           </div>
-          <Button asChild variant="outline" className="btn-outline-light shrink-0">
+          <Button asChild variant="outline" className="shrink-0 rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <button type="button" onClick={() => onOpen('fam')}>
               {t('pvSeeCourses')}
             </button>
@@ -686,38 +720,38 @@ function AmePanel() {
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('pvAmeHeading')}
       </h2>
 
       {/* Licence tiles */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-start">
-        <GlassCard className="p-6">
-          <div className="flex items-center gap-2 text-[#0d213f]">
+        <HouseCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0b1e3a]">
             <ShieldCheck className="h-4 w-4" />
             <span className="font-semibold">REGS</span>
-            <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+            <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a]" variant="outline">
               {t('prGlobal')}
             </Badge>
           </div>
           <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
-        </GlassCard>
-        <GlassCard className="p-6">
-          <div className="flex items-center gap-2 text-[#0d213f]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
+        </HouseCard>
+        <HouseCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0b1e3a]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
           <p className="text-sm text-[#64748b] mt-2">{t('prMTile')}</p>
-        </GlassCard>
-        <GlassCard className="p-6">
-          <div className="flex items-center gap-2 text-[#0d213f]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
+        </HouseCard>
+        <HouseCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0b1e3a]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
           <p className="text-sm text-[#64748b] mt-2">{t('prETile')}</p>
-        </GlassCard>
-        <GlassCard className="p-6">
-          <div className="flex items-center gap-2 text-[#0d213f]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
+        </HouseCard>
+        <HouseCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0b1e3a]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
           <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
-        </GlassCard>
-        <GlassCard className="p-6">
-          <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
+        </HouseCard>
+        <HouseCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0b1e3a]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
           <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
-        </GlassCard>
+        </HouseCard>
       </div>
 
       {/* Cartões compráveis: avulsos → bundle por último e destacado →
@@ -768,7 +802,7 @@ function FaaPanel() {
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prFaaHeading')}
       </h2>
       {/* Prova avulsa é COMPRA ÚNICA (sem mensal — o cartão não mostra
@@ -803,7 +837,7 @@ function AnacPanel() {
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prAnacHeading')}
       </h2>
       {/* Módulo avulso é COMPRA ÚNICA (sem mensal — o cartão não mostra
@@ -845,16 +879,16 @@ function EasaAvailability() {
   const { t } = useLang();
   return (
     <div className="space-y-3">
-      <h3 className="text-base font-bold tracking-tight text-[#0d213f]">
+      <h3 className="text-base font-bold tracking-tight text-[#0b1e3a]">
         {t('pvEasaAvailTitle')}
       </h3>
       <div className="grid gap-4 md:grid-cols-2">
         {EASA_TRACKS.map((track) => {
           const avail = trackAvailability(track.licenceId);
           return (
-            <GlassCard key={track.licenceId}>
+            <HouseCard key={track.licenceId}>
               <div className="space-y-3 p-5">
-                <div className="text-sm font-semibold text-[#0d213f]">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {track.name} · {track.subcategories}
                 </div>
                 <p className="text-sm text-[#334155]">
@@ -888,7 +922,7 @@ function EasaAvailability() {
                   })}
                 </ul>
               </div>
-            </GlassCard>
+            </HouseCard>
           );
         })}
       </div>
@@ -908,7 +942,7 @@ function EasaPanel() {
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prEasaHeading')}
       </h2>
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
@@ -943,7 +977,7 @@ function FamPanel() {
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shFam')} caption={t('shBuyFam')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('pvFamHeading')}
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
@@ -953,19 +987,19 @@ function FamPanel() {
           const rp = foundingFree ? null : getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
           return (
-            <GlassCard key={course.slug}>
+            <HouseCard key={course.slug}>
               <div className="space-y-3 p-6">
                 <div className="flex items-start justify-between gap-3">
-                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
                     {course.aircraft}
                   </div>
                   {cut ? (
-                    <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+                    <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
                       −{cut}
                     </span>
                   ) : null}
                 </div>
-                <div className="text-sm font-semibold text-[#0d213f]">{course.title}</div>
+                <div className="text-sm font-semibold text-[#0b1e3a]">{course.title}</div>
                 <div className="text-sm text-[#64748b]">
                   {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
                   {course.questionCount} {t('fmQuestions')}
@@ -982,7 +1016,7 @@ function FamPanel() {
                 ) : (
                   <>
                     <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-mono text-3xl font-bold text-[#0d213f]">
+                      <span className="font-mono text-3xl font-bold text-[#0b1e3a]">
                         {course.foundingPrice}
                       </span>
                       <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
@@ -997,12 +1031,12 @@ function FamPanel() {
                   </>
                 )}
               </div>
-            </GlassCard>
+            </HouseCard>
           );
         })}
       </div>
       <div className="text-center">
-        <Button asChild variant="outline" className="btn-outline-light">
+        <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
           <Link href={ROUTES.fam}>{t('pvSeeAllCourses')}</Link>
         </Button>
       </div>
@@ -1030,7 +1064,7 @@ function TrainingPanel() {
           fundação). A chave antiga pvTrainingHeading fica no
           dicionário por compatibilidade. */}
       <ShelfCaption shelf={t('shTraining')} caption={t('shBuyTraining')} />
-      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+      <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('shTraining')}
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('trNotCertShort')}</p>
@@ -1040,14 +1074,14 @@ function TrainingPanel() {
           const rp = foundingFree ? null : getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
           return (
-            <GlassCard key={course.slug}>
+            <HouseCard key={course.slug}>
               <div className="space-y-3 p-6">
                 <div className="flex items-start justify-between gap-3">
-                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
                     {course.title}
                   </div>
                   {cut ? (
-                    <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+                    <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
                       −{cut}
                     </span>
                   ) : null}
@@ -1068,7 +1102,7 @@ function TrainingPanel() {
                 ) : (
                   <>
                     <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-mono text-3xl font-bold text-[#0d213f]">
+                      <span className="font-mono text-3xl font-bold text-[#0b1e3a]">
                         {course.foundingPrice}
                       </span>
                       <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
@@ -1080,12 +1114,12 @@ function TrainingPanel() {
                   </>
                 )}
               </div>
-            </GlassCard>
+            </HouseCard>
           );
         })}
       </div>
       <div className="text-center">
-        <Button asChild variant="outline" className="btn-outline-light">
+        <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
           <Link href={ROUTES.training}>{t('pvSeeAllTrainingCourses')}</Link>
         </Button>
       </div>
@@ -1100,7 +1134,7 @@ function ComingPanel({ family }: { family: Family }) {
   const { t } = useLang();
   const isAnac = family.id === 'anac';
   return (
-    <GlassPanel className="p-8">
+    <HousePanel className="p-8">
       <div className="space-y-4">
         <div className="flex items-center gap-4">
           <Image
@@ -1111,7 +1145,7 @@ function ComingPanel({ family }: { family: Family }) {
             className="h-16 w-16 opacity-75 saturate-[.55]"
           />
           <div>
-            <h2 className="text-2xl font-extrabold tracking-tight text-[#0d213f]">
+            <h2 className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">
               {family.name}
             </h2>
             <div className="text-sm text-[#64748b]">
@@ -1124,11 +1158,11 @@ function ComingPanel({ family }: { family: Family }) {
         </div>
 
         {isAnac ? (
-          <p className="font-semibold text-[#0d213f]">{t('pvAnacL1')}</p>
+          <p className="font-semibold text-[#0b1e3a]">{t('pvAnacL1')}</p>
         ) : null}
 
         <div className="space-y-2">
-          <div className="text-[#0d213f] font-semibold">
+          <div className="text-[#0b1e3a] font-semibold">
             {t(isAnac ? 'pvAnacHowTitle' : 'pvEasaHowTitle')}
           </div>
           <p className="text-sm text-[#334155] max-w-2xl">
@@ -1137,13 +1171,13 @@ function ComingPanel({ family }: { family: Family }) {
           <p className="text-sm text-[#64748b] max-w-2xl">{t('pvNoPriceNote')}</p>
         </div>
 
-        <Button asChild className="btn-amber">
+        <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           <Link href={ROUTES.register}>
             {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
           </Link>
         </Button>
       </div>
-    </GlassPanel>
+    </HousePanel>
   );
 }
 
@@ -1157,16 +1191,16 @@ function SupportBlock() {
   const { t } = useLang();
   if (!SUPPORT_URL) return null;
   return (
-    <div className="card-std p-6">
+    <div className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-6">
       <div className="flex flex-col sm:flex-row sm:items-center gap-4">
         <div className="flex items-start gap-3 flex-1">
-          <Heart className="h-5 w-5 text-[#d97706] shrink-0 mt-0.5" />
+          <Heart className="h-5 w-5 text-[#b45309] shrink-0 mt-0.5" />
           <div className="space-y-1">
-            <div className="text-[#0d213f] font-semibold">{t('supTitle')}</div>
+            <div className="text-[#0b1e3a] font-semibold">{t('supTitle')}</div>
             <p className="text-sm text-[#334155]">{t('supBody')}</p>
           </div>
         </div>
-        <Button asChild className="btn-amber shrink-0">
+        <Button asChild className="shrink-0 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
             {t('supButton')}
           </a>
@@ -1207,14 +1241,14 @@ export default function PricingPage() {
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
       <div className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 space-y-6">
-        <GlassPanel className="p-8">
+        <HousePanel className="p-8">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="space-y-3">
-              <div className="eyebrow flex items-center gap-2">
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309] flex items-center gap-2">
                 <ShieldCheck className="h-4 w-4" />
                 {t('prBadge')}
               </div>
-              <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-[#0d213f]">
+              <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
                 {t('prH1')}
               </h1>
               <p className="text-[#334155] max-w-2xl">
@@ -1223,17 +1257,17 @@ export default function PricingPage() {
             </div>
 
             <div className="flex gap-2">
-              <Button asChild className="btn-amber">
+              <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
                 <Link href={ROUTES.register}>
                   {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="btn-outline-light">
+              <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
                 <Link href={ROUTES.login}>{t('prSignIn')}</Link>
               </Button>
             </div>
           </div>
-        </GlassPanel>
+        </HousePanel>
 
         {/* Faixa fundador ÚNICA, vale pra página inteira (design 5.2). */}
         <p className="text-center text-sm font-medium text-[#b45309]">
@@ -1266,35 +1300,35 @@ export default function PricingPage() {
         {panel === 'fam' && <FamPanel />}
         {panel === 'fam' && <TrainingPanel />}
 
-        <GlassPanel className="p-6">
+        <HousePanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">
             <div className="space-y-2">
-              <div className="text-[#0d213f] font-semibold">{t('prWhyTitle')}</div>
+              <div className="text-[#0b1e3a] font-semibold">{t('prWhyTitle')}</div>
               <p className="text-sm text-[#334155]">
                 {t('prWhyBody')}
               </p>
             </div>
             <div className="space-y-2">
-              <div className="text-[#0d213f] font-semibold">{t('prRegsTitle')}</div>
+              <div className="text-[#0b1e3a] font-semibold">{t('prRegsTitle')}</div>
               <p className="text-sm text-[#334155]">
                 {t('prRegsBody')}
               </p>
             </div>
           </div>
-        </GlassPanel>
+        </HousePanel>
 
         <SupportBlock />
 
         <div className="flex items-center justify-between text-sm text-[#64748b]">
-          <Button asChild variant="outline" size="sm" className="btn-outline-light">
+          <Button asChild variant="outline" size="sm" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4" />
               {t('prBack')}
             </Link>
           </Button>
           <div className="flex items-center gap-4">
-            <Link className="hover:text-[#0d213f]" href={ROUTES.terms}>{t('prTerms')}</Link>
-            <Link className="hover:text-[#0d213f]" href={ROUTES.privacy}>{t('prPrivacy')}</Link>
+            <Link className="hover:text-[#0b1e3a]" href={ROUTES.terms}>{t('prTerms')}</Link>
+            <Link className="hover:text-[#0b1e3a]" href={ROUTES.privacy}>{t('prPrivacy')}</Link>
           </div>
         </div>
       </div>

@@ -66,19 +66,19 @@ export default async function PublicHistoryEntryPage({ params }: { params: Promi
       <SiteHeader />
       <main className="page-shell mx-auto w-full max-w-3xl flex-1 space-y-6 py-8">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <Link href="/aviation-history" className="inline-flex items-center gap-2 text-sm font-bold text-[#d97706]">
+        <Link href="/aviation-history" className="inline-flex items-center gap-2 text-sm font-bold text-[#b45309]">
           <ArrowLeft className="h-4 w-4" /> History of Aviation
         </Link>
 
-        <article className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
-          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#d97706]">
+        <article className="rounded-[20px] border border-[#d7dee8] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             <span>{entry.year}</span>
             <span>· {HISTORY_CATEGORY_LABEL[entry.category] ?? entry.category}</span>
             {entry.manufacturer && <span>· {entry.manufacturer}</span>}
             {role && <span>· {HISTORY_ROLE_LABEL[role]}</span>}
             {entry.line && HISTORY_LINE_LABEL[entry.line] && <span>· {HISTORY_LINE_LABEL[entry.line]}</span>}
           </div>
-          <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">{entry.title}</h1>
+          <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">{entry.title}</h1>
           <p className="mt-1 text-sm text-[#64748b]">By the Hangar 101 team</p>
 
           {entry.imageUrl && (
@@ -99,15 +99,15 @@ export default async function PublicHistoryEntryPage({ params }: { params: Promi
 
           {entry.fromManual && (
             <details className="group mt-5 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-              <summary className="cursor-pointer list-none text-sm font-bold text-[#0d213f]">
+              <summary className="cursor-pointer list-none text-sm font-bold text-[#0b1e3a]">
                 From the manual — inside the aircraft
-                <span className="ml-2 text-xs font-semibold text-[#d97706] group-open:hidden">Open</span>
-                <span className="ml-2 hidden text-xs font-semibold text-[#d97706] group-open:inline">Close</span>
+                <span className="ml-2 text-xs font-semibold text-[#b45309] group-open:hidden">Open</span>
+                <span className="ml-2 hidden text-xs font-semibold text-[#b45309] group-open:inline">Close</span>
               </summary>
               <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#334155]">
                 {paragraphs(entry.fromManual).map((para, i) =>
                   para.startsWith('## ') ? (
-                    <h2 key={i} className="pt-2 font-display text-base font-bold text-[#0d213f]">{para.slice(3)}</h2>
+                    <h2 key={i} className="pt-2 font-display text-base font-bold text-[#0b1e3a]">{para.slice(3)}</h2>
                   ) : (
                     <p key={i}>{para}</p>
                   ),
@@ -119,14 +119,15 @@ export default async function PublicHistoryEntryPage({ params }: { params: Promi
 
         {related.length > 0 && (
           <section>
-            <h2 className="font-display text-lg font-bold text-[#0d213f]">More from the timeline</h2>
+            <h2 className="font-display text-lg font-bold text-[#0b1e3a]">More from the timeline</h2>
             <div className="mt-3 space-y-3">
               {related.map((e) => (
-                <article key={e.id} className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-                  <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
-                    {e.year}{e.manufacturer ? ` · ${e.manufacturer}` : ''}
+                <article key={e.id} className="rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className="font-mono text-xs font-semibold text-[#b45309]">{e.year}</span>
+                    {e.manufacturer ? <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{e.manufacturer}</span> : null}
                   </div>
-                  <h3 className="mt-1 font-display text-base font-bold text-[#0d213f]">
+                  <h3 className="mt-1 font-display text-base font-bold text-[#0b1e3a]">
                     <Link href={historyPath(e)}>{e.title}</Link>
                   </h3>
                 </article>

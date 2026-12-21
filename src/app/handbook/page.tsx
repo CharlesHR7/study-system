@@ -63,13 +63,13 @@ const GUIDES: readonly GuideSpec[] = [
 
 function GuideCard({ guide }: { guide: GuideSpec }) {
   return (
-    <Card className="flex flex-col rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+    <Card className="flex flex-col rounded-[24px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardContent className="flex flex-1 flex-col gap-4 px-5 py-5">
         <div className="space-y-2">
-          <span className="chip-std">
+          <span className="inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]">
             <T k="pbBadge" />
           </span>
-          <h2 className="text-xl font-bold tracking-tight text-[#0d213f]">
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
             <T k={guide.titleKey} />
           </h2>
           <p className="text-sm leading-relaxed text-[#334155]">
@@ -78,7 +78,7 @@ function GuideCard({ guide }: { guide: GuideSpec }) {
         </div>
 
         <div className="space-y-2">
-          <h3 className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
+          <h3 className="flex items-center gap-2 text-sm font-bold text-[#0b1e3a]">
             <BookOpen className="h-4 w-4 text-[#b45309]" /> <T k="pbInsideTitle" />
           </h3>
           <ul className="space-y-2">
@@ -107,7 +107,7 @@ export default function HandbookPage() {
       <SiteHeader />
       <div className="page-shell flex-1 w-full">
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.landing} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
               <T k="pgBackHome" />
@@ -117,10 +117,10 @@ export default function HandbookPage() {
 
         <div className="space-y-6">
           <div className="space-y-3">
-            <span className="chip-std">
+            <span className="inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]">
               <T k="pbBadge" />
             </span>
-            <h1 className="text-3xl font-bold tracking-tight text-[#0d213f] md:text-4xl">
+            <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
               <T k="hbPageTitle" />
             </h1>
             <p className="max-w-2xl text-base leading-relaxed text-[#334155]">
@@ -138,17 +138,17 @@ export default function HandbookPage() {
               quem chega do carrossel do Instagram (Post 19) aterra
               aqui; o guia completo do processo — com a secção do
               logbook de tarefas — vive em /become-ame-brazil. */}
-          <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="flex flex-col gap-3 px-5 py-5 md:flex-row md:items-center md:justify-between">
               <div className="space-y-1">
-                <h2 className="text-lg font-bold tracking-tight text-[#0d213f]">
+                <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
                   <T k="hbBrazilT" />
                 </h2>
                 <p className="max-w-2xl text-sm leading-relaxed text-[#334155]">
                   <T k="hbBrazilP" />
                 </p>
               </div>
-              <Button asChild className="btn-amber shrink-0">
+              <Button asChild className="shrink-0 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
                 <Link href={ROUTES.becomeAmeBrazil} className="flex items-center gap-2">
                   <T k="hbBrazilLink" />
                   <ArrowRight className="h-4 w-4" />

@@ -28,25 +28,25 @@ export default async function AviationNewsPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
+        <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
           <Link href={ROUTES.appHome}>
             <ArrowLeft className="h-4 w-4" /> Back to the Lobby
           </Link>
         </Button>
         <div className="mt-3 flex items-center gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0b1e3a]">
-            <Newspaper className="h-5 w-5 text-[#f59e0b]" />
+            <Newspaper className="h-5 w-5 text-amber-400" />
           </span>
           <div>
-            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">Aviation News</h1>
+            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">Aviation News</h1>
             <p className="text-sm text-[#64748b]">News from the world of aviation, posted by the Hangar 101 team.</p>
           </div>
         </div>
       </div>
 
       {posts.length === 0 ? (
-        <div className="rounded-[26px] border border-[#d7dee8] bg-white p-8 text-center shadow-sm">
-          <div className="font-semibold text-[#0d213f]">No news yet</div>
+        <div className="rounded-[20px] border border-[#d7dee8] bg-white p-8 text-center shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <div className="font-semibold text-[#0b1e3a]">No news yet</div>
           <p className="mx-auto mt-1 max-w-md text-sm text-[#64748b]">
             This section is ready and waiting — the first stories from the world of aviation are on their way.
           </p>
@@ -54,13 +54,13 @@ export default async function AviationNewsPage() {
       ) : (
         <div className="space-y-4">
           {posts.map((p) => (
-            <article key={p.id} className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
-              <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
+            <article key={p.id} className="rounded-[20px] border border-[#d7dee8] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+              <div className="font-mono text-xs text-slate-500">
                 {formatEditorialDate(p.publishedAt ?? p.createdAt)}
               </div>
-              <h2 className="mt-1 font-display text-xl font-bold text-[#0d213f]">{p.title}</h2>
+              <h2 className="mt-1 font-display text-xl font-bold text-[#0b1e3a]">{p.title}</h2>
               <NewsArticleBody post={p} />
-              <Link href={newsPath(p)} className="mt-3 inline-block text-sm font-bold text-[#d97706]">Open the public article →</Link>
+              <Link href={newsPath(p)} className="mt-3 inline-block text-sm font-bold text-[#b45309]">Open the public article →</Link>
             </article>
           ))}
         </div>

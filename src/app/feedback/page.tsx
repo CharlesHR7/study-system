@@ -90,36 +90,36 @@ export default function PublicFeedbackPage() {
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               {toLobby ? t('libBack') : t('pgBackHome')}
             </Link>
           </Button>
 
-          <div className="section-tag">{t('pfTag')}</div>
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('pfTag')}</div>
         </div>
 
         {/* Header */}
-        <div className="page-header">
+        <div className="rounded-[24px] bg-[#0b1e3a] p-5 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-6">
           <div className="flex items-start gap-3">
-            <div className="page-header-icon">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500 text-[#0b1e3a]">
               <MessageSquare className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">{t('pfEyebrow')}</div>
-              <h1 className="page-title">{t('pfTitle')}</h1>
-              <p className="page-intro">{t('pfIntro')}</p>
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">{t('pfEyebrow')}</div>
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-white md:text-3xl">{t('pfTitle')}</h1>
+              <p className="text-[15px] leading-relaxed text-slate-200">{t('pfIntro')}</p>
             </div>
           </div>
         </div>
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Why feedback matters */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f]">{t('pfWhyT')}</CardTitle>
-              <CardDescription className="text-[#64748b]">
+              <CardTitle className="text-[#0b1e3a]">{t('pfWhyT')}</CardTitle>
+              <CardDescription className="text-slate-300">
                 {t('pfWhyD')}
               </CardDescription>
             </CardHeader>
@@ -130,16 +130,16 @@ export default function PublicFeedbackPage() {
                 <li>• {t('pfWhy3')}</li>
               </ul>
 
-              <div className="inset-panel">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
                 <p className="text-sm text-[#334155]">{t('pfAnon')}</p>
               </div>
             </CardContent>
           </Card>
 
           {/* Feedback form */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f]">{t('pfFormT')}</CardTitle>
+              <CardTitle className="text-[#0b1e3a]">{t('pfFormT')}</CardTitle>
               <CardDescription className="text-[#64748b]">
                 {t('pfFormD')}
               </CardDescription>
@@ -162,7 +162,7 @@ export default function PublicFeedbackPage() {
                   <select
                     value={category}
                     onChange={(e) => setCategory(e.target.value)}
-                    className="w-full rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] p-2 text-sm outline-none"
+                    className="w-full rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-[#0b1e3a] p-2 text-sm outline-none"
                   >
                     {CATEGORIES.map((c) => (
                       <option key={c.value} value={c.value} className="bg-white">
@@ -178,7 +178,7 @@ export default function PublicFeedbackPage() {
                     value={exam}
                     onChange={(e) => setExam(e.target.value)}
                     placeholder={t('pfExamPh')}
-                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
+                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8]"
                   />
                 </div>
 
@@ -188,7 +188,7 @@ export default function PublicFeedbackPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@..."
-                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
+                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8]"
                   />
                 </div>
 
@@ -198,7 +198,7 @@ export default function PublicFeedbackPage() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder={t('pfMsgPh')}
-                    className="w-full min-h-[120px] rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
+                    className="w-full min-h-[120px] rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-[#0b1e3a] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
                   />
                 </div>
 
@@ -206,7 +206,7 @@ export default function PublicFeedbackPage() {
                   <Button
                     type="submit"
                     disabled={!canSend || sending}
-                    className="btn-amber"
+                    className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
                   >
                     {sending ? (
                       t('pfSending')
@@ -220,7 +220,7 @@ export default function PublicFeedbackPage() {
                 </div>
 
                 {sent && (
-                  <div className="callout-green text-sm text-[#0d213f] flex items-center gap-2">
+                  <div className="callout-green text-sm text-[#0b1e3a] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
                     {t('pfSent')}
                   </div>
@@ -235,9 +235,9 @@ export default function PublicFeedbackPage() {
         </div>
 
         {/* Disclaimer */}
-        <Card className="card-std">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+            <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
               <AlertTriangle className="h-5 w-5" />
               {t('pfNoteT')}
             </CardTitle>
@@ -252,10 +252,10 @@ export default function PublicFeedbackPage() {
 
         {/* CTA */}
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.appHub}>{t('pgGoToStudy')}</Link>
           </Button>
-          <Button asChild className="btn-amber">
+          <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>
         </div>

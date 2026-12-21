@@ -8,7 +8,7 @@ import MetrologyHero from '@/components/metrology/MetrologyHero';
 // Metrology for Mechanics — página pública (deploy autorizado pelo
 // Charles em 20/dez/2026). Primeira tela diz o que é + preço/acesso;
 // 3 folhas de amostra completas e jogáveis sem conta (1, 7, 15 —
-// com o brief da ferramenta); Nível 0 grátis para registados;
+// com o brief da ferramenta); Nível 0 grátis para registrados;
 // completo avulso C$39,90/12 meses, add-on sobre qualquer bundle
 // (os bundles mensais não incluem Metrology). Hero nas 4 línguas
 // (MetrologyHero).
@@ -35,11 +35,11 @@ export default function MetrologyForMechanicsPage() {
       <div className="page-shell w-full flex-1 space-y-6">
         <MetrologyHero />
 
-        <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
+        <section className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-7 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-10 md:py-9">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             Por que este método funciona
           </p>
-          <h2 className="mt-2 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">
+          <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a] md:text-3xl">
             Uma ferramenta por vez. Um padrão por folha.
           </h2>
           <p className="mt-3 max-w-3xl text-slate-700">
@@ -70,17 +70,17 @@ export default function MetrologyForMechanicsPage() {
               ],
               [
                 'Rascunho seu, solução aqui',
-                'Verificar só assinala o erro e o tipo — sinal trocado, casa decimal, conversão — sem revelar a resposta. Você corrige só a parte errada até 100%; a solução só abre após a 2ª falha. A 1ª tentativa fica registada à parte.',
+                'Verificar só assinala o erro e o tipo — sinal trocado, casa decimal, conversão — sem revelar a resposta. Você corrige só a parte errada até 100%; a solução só abre após a 2ª falha. A 1ª tentativa fica registrada à parte.',
               ],
             ].map(([t, d]) => (
-              <div key={t} className="rounded-2xl bg-slate-50 px-5 py-4">
-                <h3 className="font-bold text-[#0c1f3f]">{t}</h3>
+              <div key={t} className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-5 py-4">
+                <h3 className="font-bold text-[#0b1e3a]">{t}</h3>
                 <p className="mt-1.5 text-slate-700">{d}</p>
               </div>
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-slate-700">
-            A escada: <b>Nível 0 · Medir bem</b> (6 folhas, grátis registado) →{' '}
+            A escada: <b>Nível 0 · Medir bem</b> (6 folhas, grátis para registrados) →{' '}
             <b>Nível 1 · Paquímetro</b> → <b>Nível 2 · Micrômetro</b> →{' '}
             <b>Nível 3 · Relógio e folgas</b> → <b>Nível 4 · Tolerâncias e ajustes</b> →{' '}
             <b>Nível 5 · No hangar</b> — decisão serve/condena, calibração, repetibilidade, caso
@@ -93,9 +93,9 @@ export default function MetrologyForMechanicsPage() {
         {samples.map((s) => (
           <section
             key={s.id}
-            className="rounded-[30px] border border-[#d7dee8] bg-slate-50 px-5 py-6 shadow-sm md:px-8"
+            className="rounded-[24px] border border-[#d7dee8] bg-slate-50 px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8"
           >
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
               Amostra grátis · sem conta · {s.level}
             </p>
             <p className="mt-2 text-slate-700">{SAMPLE_BLURBS[s.id]}</p>
@@ -110,11 +110,11 @@ export default function MetrologyForMechanicsPage() {
           </section>
         ))}
 
-        <section className="rounded-[30px] border border-orange-200 bg-orange-50 px-5 py-7 md:px-10 md:py-9">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
+        <section className="rounded-[24px] border border-amber-200 bg-amber-50 px-5 py-7 md:px-10 md:py-9">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             A parte honesta
           </p>
-          <h2 className="mt-2 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">
+          <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a] md:text-3xl">
             Built on evidence. Driven by practice.
           </h2>
           <p className="mt-3 max-w-3xl text-slate-700">
@@ -126,8 +126,8 @@ export default function MetrologyForMechanicsPage() {
           </p>
         </section>
 
-        <section className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-center text-white md:px-10">
-          <h2 className="text-2xl font-extrabold md:text-3xl">Gostou? A escada continua daqui.</h2>
+        <section className="rounded-[24px] bg-[#0b1e3a] px-5 py-8 text-center text-white md:px-10">
+          <h2 className="font-display text-2xl font-extrabold tracking-tight md:text-3xl">Gostou? A escada continua daqui.</h2>
           <p className="mx-auto mt-3 max-w-xl text-slate-200">
             Crie sua conta grátis e abra o Nível 0 inteiro (6 folhas). O curso completo de 42
             folhas: C$39,90 por 12 meses, avulso — funciona como add-on sobre qualquer bundle
@@ -136,7 +136,7 @@ export default function MetrologyForMechanicsPage() {
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <Link
               href="/auth/register?source=metrology_sample"
-              className="inline-block rounded-full bg-orange-500 px-7 py-3 font-bold text-white hover:bg-orange-600"
+              className="inline-block rounded-full bg-amber-500 px-7 py-3 font-bold text-[#0b1e3a] hover:bg-amber-400"
             >
               Criar conta grátis
             </Link>

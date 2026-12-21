@@ -149,7 +149,7 @@ export default function SampleQuiz() {
     return (
       <div className="space-y-4 py-6 text-center">
         <p className="text-sm text-[#334155]">{t('sqError')}</p>
-        <Button onClick={() => void load()} className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+        <Button onClick={() => void load()} className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           {t('sqRestart')}
         </Button>
       </div>
@@ -159,13 +159,13 @@ export default function SampleQuiz() {
   if (phase === 'intro') {
     return (
       <div className="space-y-5">
-        <span className="chip-std">{t('sqBadge')}</span>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">{t('sqTitle')}</h1>
+        <span className="inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]">{t('sqBadge')}</span>
+        <h1 className="font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">{t('sqTitle')}</h1>
         <p className="max-w-2xl text-sm leading-relaxed text-[#334155] md:text-base">{t('sqIntro')}</p>
         <Button
           size="lg"
           onClick={() => setPhase('playing')}
-          className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]"
+          className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
         >
           <span className="flex items-center gap-2">
             {t('sqStart')} <ArrowRight className="h-4 w-4" />
@@ -179,21 +179,21 @@ export default function SampleQuiz() {
     const total = questions.length;
     return (
       <div className="space-y-5">
-        <span className="chip-std">{t('sqBadge')}</span>
-        <h2 className="text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">
+        <span className="inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]">{t('sqBadge')}</span>
+        <h2 className="font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">
           {tt('sqScoreTitle', { n: correctCount, total })}
         </h2>
         <p className="max-w-2xl text-sm leading-relaxed text-[#334155] md:text-base">{t('sqScoreBody')}</p>
         <div className="flex flex-wrap items-center gap-3">
-          <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+          <Button asChild size="lg" className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.register} className="flex items-center gap-2">
               {t('sqCtaRegister')} <ArrowRight className="h-4 w-4" />
             </Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="btn-outline-light rounded-full">
+          <Button asChild size="lg" variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.pricing}>{t('sqCtaPricing')}</Link>
           </Button>
-          <Button variant="ghost" onClick={restart} className="rounded-full text-[#0d213f]">
+          <Button variant="ghost" onClick={restart} className="rounded-full text-[#0b1e3a]">
             <span className="flex items-center gap-2">
               <RotateCcw className="h-4 w-4" /> {t('sqRestart')}
             </span>
@@ -214,9 +214,9 @@ export default function SampleQuiz() {
         </span>
       </div>
 
-      <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#e2e8f0]">
+      <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#e7e2d4]">
         <div
-          className="h-full bg-[#f59e0b] transition-all"
+          className="h-full bg-amber-500 transition-all"
           style={{ width: `${((index + (feedback ? 1 : 0)) / questions.length) * 100}%` }}
         />
       </div>
@@ -227,7 +227,7 @@ export default function SampleQuiz() {
             <p className="text-[11px] font-semibold uppercase tracking-wide text-[#64748b]">
               {current.sectionTitle} · {current.topicTitle}
             </p>
-            <h2 className="text-lg font-semibold leading-snug text-[#0d213f] md:text-xl">{current.stem}</h2>
+            <h2 className="text-lg font-semibold leading-snug text-[#0b1e3a] md:text-xl">{current.stem}</h2>
           </div>
 
           <div className="space-y-2">
@@ -240,7 +240,7 @@ export default function SampleQuiz() {
                 else if (isChosen) cls = 'border-red-400 bg-red-50';
                 else cls = 'border-[#d7dee8] bg-white opacity-60';
               } else if (isChosen) {
-                cls = 'border-[#f59e0b] bg-amber-50';
+                cls = 'border-amber-500 bg-amber-50';
               }
               return (
                 <button
@@ -248,7 +248,7 @@ export default function SampleQuiz() {
                   type="button"
                   disabled={!!feedback || checking}
                   onClick={() => void answer(o.id)}
-                  className={`flex w-full items-start gap-3 rounded-2xl border px-4 py-3 text-left text-sm text-[#0d213f] transition ${cls}`}
+                  className={`flex w-full items-start gap-3 rounded-[20px] border px-4 py-3 text-left text-sm text-[#0b1e3a] transition ${cls}`}
                 >
                   <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current text-xs font-bold">
                     {o.id}
@@ -261,12 +261,12 @@ export default function SampleQuiz() {
 
           {feedback && (
             <div
-              className={`space-y-3 rounded-2xl border px-4 py-4 text-sm leading-relaxed ${
+              className={`space-y-3 rounded-[20px] border px-4 py-4 text-sm leading-relaxed ${
                 feedback.correct ? 'border-emerald-200 bg-emerald-50' : 'border-red-200 bg-red-50'
               }`}
               role="status"
             >
-              <p className="flex items-center gap-2 font-semibold text-[#0d213f]">
+              <p className="flex items-center gap-2 font-semibold text-[#0b1e3a]">
                 {feedback.correct ? (
                   <CheckCircle2 className="h-5 w-5 text-emerald-600" />
                 ) : (
@@ -295,7 +295,7 @@ export default function SampleQuiz() {
                   {t('sqReference')}: {feedback.reference}
                 </p>
               )}
-              <Button onClick={next} className="rounded-full bg-[#0d213f] text-white hover:bg-[#16305c]">
+              <Button onClick={next} className="rounded-full bg-[#0b1e3a] font-bold text-white hover:bg-[#0b1e3a]/85">
                 <span className="flex items-center gap-2">
                   {index + 1 >= questions.length ? t('sqSeeResult') : t('sqNext')}{' '}
                   <ArrowRight className="h-4 w-4" />

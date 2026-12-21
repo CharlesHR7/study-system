@@ -56,10 +56,10 @@ export default function HandbookForm({ handbook = 'part66' }: { handbook?: Handb
   if (downloadUrl) {
     return (
       <div className="space-y-3">
-        <p className="flex items-center gap-2 text-sm font-medium text-[#0d213f]">
+        <p className="flex items-center gap-2 text-sm font-medium text-[#0b1e3a]">
           <CheckCircle2 className="h-5 w-5 text-emerald-600" /> {t('pbDone' as DictKey)}
         </p>
-        <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+        <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
           <a href={downloadUrl} download>
             <span className="flex items-center gap-2">
               <Download className="h-4 w-4" /> {t(DOWNLOAD_KEYS[handbook])}
@@ -71,7 +71,7 @@ export default function HandbookForm({ handbook = 'part66' }: { handbook?: Handb
   }
 
   const inputCls =
-    'w-full rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 text-sm text-[#0d213f] outline-none transition focus:border-[#f59e0b]';
+    'w-full rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 text-sm text-[#0b1e3a] outline-none transition focus:border-amber-500';
 
   return (
     <form onSubmit={submit} className="space-y-3">
@@ -114,7 +114,7 @@ export default function HandbookForm({ handbook = 'part66' }: { handbook?: Handb
       <Button
         type="submit"
         disabled={sending}
-        className="w-full rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]"
+        className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
       >
         <span className="flex items-center gap-2">
           <Send className="h-4 w-4" /> {sending ? t('pbSending' as DictKey) : t('pbGet' as DictKey)}

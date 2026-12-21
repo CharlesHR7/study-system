@@ -73,15 +73,16 @@ export default async function PublicNewsArticlePage({ params }: { params: Promis
       <SiteHeader />
       <main className="page-shell mx-auto w-full max-w-3xl flex-1 space-y-6 py-8">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <Link href="/aviation-news" className="inline-flex items-center gap-2 text-sm font-bold text-[#d97706]">
+        <Link href="/aviation-news" className="inline-flex items-center gap-2 text-sm font-bold text-[#b45309]">
           <ArrowLeft className="h-4 w-4" /> Aviation News
         </Link>
 
-        <article className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
-          <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
-            {newsCategory(post)} · {formatEditorialDate(published)}
+        <article className="rounded-[20px] border border-[#d7dee8] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{newsCategory(post)}</span>
+            <span className="font-mono text-xs text-slate-500">{formatEditorialDate(published)}</span>
           </div>
-          <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">{post.title}</h1>
+          <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">{post.title}</h1>
           <p className="mt-1 text-sm text-[#64748b]">By the Hangar 101 team</p>
           <NewsArticleBody post={post} />
           <div className="mt-5 border-t border-[#d7dee8] pt-4 text-sm text-[#64748b]">
@@ -91,14 +92,14 @@ export default async function PublicNewsArticlePage({ params }: { params: Promis
                 {sources.map((s, i) => (
                   <span key={s}>
                     {i > 0 && ' · '}
-                    <a href={s} rel="noopener noreferrer" className="font-semibold text-[#d97706] break-all">{s}</a>
+                    <a href={s} rel="noopener noreferrer" className="font-semibold text-[#b45309] break-all">{s}</a>
                   </span>
                 ))}
               </p>
             )}
             <p className="mt-1">
               Written from official sources under our{' '}
-              <Link href="/editorial-policy" className="font-semibold text-[#d97706]">editorial policy</Link>.
+              <Link href="/editorial-policy" className="font-semibold text-[#b45309]">editorial policy</Link>.
               Registered members read the same stories inside the app.
             </p>
           </div>
@@ -106,14 +107,15 @@ export default async function PublicNewsArticlePage({ params }: { params: Promis
 
         {related.length > 0 && (
           <section>
-            <h2 className="font-display text-lg font-bold text-[#0d213f]">Related stories</h2>
+            <h2 className="font-display text-lg font-bold text-[#0b1e3a]">Related stories</h2>
             <div className="mt-3 space-y-3">
               {related.map((p) => (
-                <article key={p.id} className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-                  <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
-                    {newsCategory(p)} · {formatEditorialDate(p.publishedAt ?? p.createdAt)}
+                <article key={p.id} className="rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{newsCategory(p)}</span>
+                    <span className="font-mono text-xs text-slate-500">{formatEditorialDate(p.publishedAt ?? p.createdAt)}</span>
                   </div>
-                  <h3 className="mt-1 font-display text-base font-bold text-[#0d213f]">
+                  <h3 className="mt-1 font-display text-base font-bold text-[#0b1e3a]">
                     <Link href={newsPath(p)}>{p.title}</Link>
                   </h3>
                 </article>

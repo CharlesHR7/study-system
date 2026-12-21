@@ -68,7 +68,7 @@ export default function HistoryCardSignal({
           <div className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
             {t('chHistoryLatest')}
           </div>
-          <p className="truncate text-sm font-semibold text-[#0d213f]" title={activity.latest.title}>
+          <p className="truncate text-sm font-semibold text-[#0b1e3a]" title={activity.latest.title}>
             {activity.latest.title}
           </p>
         </div>

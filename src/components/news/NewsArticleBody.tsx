@@ -20,16 +20,16 @@ export function NewsArticleBody({ post }: { post: NewsLike }) {
         ))}
       </div>
       {post.deepDive && (
-        <details className="group mt-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-          <summary className="cursor-pointer list-none text-sm font-bold text-[#0d213f]">
+        <details className="group mt-4 rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
+          <summary className="cursor-pointer list-none text-sm font-bold text-[#0b1e3a]">
             Deep dive — study this story
-            <span className="ml-2 text-xs font-semibold text-[#d97706] group-open:hidden">Open</span>
-            <span className="ml-2 hidden text-xs font-semibold text-[#d97706] group-open:inline">Close</span>
+            <span className="ml-2 text-xs font-semibold text-[#b45309] group-open:hidden">Open</span>
+            <span className="ml-2 hidden text-xs font-semibold text-[#b45309] group-open:inline">Close</span>
           </summary>
           <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#334155]">
             {post.deepDive.split(/\n\s*\n/).map((para, i) =>
               para.startsWith('## ') ? (
-                <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0d213f]">
+                <h3 key={i} className="pt-2 font-display text-base font-bold text-[#0b1e3a]">
                   {para.slice(3)}
                 </h3>
               ) : (

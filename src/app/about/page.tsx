@@ -43,32 +43,32 @@ export default async function AboutPage() {
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               <T k={user ? 'libBack' : 'pgBackHome'} />
             </Link>
           </Button>
 
-          <div className="section-tag">
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             <T k="abTag" />
           </div>
         </div>
 
         {/* Header */}
-        <div className="page-header">
+        <div className="rounded-[24px] bg-[#0b1e3a] p-5 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-6">
           <div className="flex items-start gap-3">
-            <div className="page-header-icon">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500 text-[#0b1e3a]">
               <Info className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
                 <T k="abTag" />
               </div>
-              <h1 className="page-title">
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-white md:text-3xl">
                 <T k="abTitle" />
               </h1>
-              <p className="page-intro">
+              <p className="text-[15px] leading-relaxed text-slate-200">
                 <T k="abIntro" />
               </p>
             </div>
@@ -77,13 +77,13 @@ export default async function AboutPage() {
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Mission */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Target className="h-5 w-5" />
                 <T k="abMissionT" />
               </CardTitle>
-              <CardDescription className="text-[#64748b]">
+              <CardDescription className="text-slate-300">
                 <T k="abMissionD" />
               </CardDescription>
             </CardHeader>
@@ -98,9 +98,9 @@ export default async function AboutPage() {
           </Card>
 
           {/* Who it's for */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Users className="h-5 w-5" />
                 <T k="abWhoT" />
               </CardTitle>
@@ -127,9 +127,9 @@ export default async function AboutPage() {
           </Card>
 
           {/* How it works */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <BookOpen className="h-5 w-5" />
                 <T k="abHowT" />
               </CardTitle>
@@ -142,8 +142,8 @@ export default async function AboutPage() {
                 <T k="abHowP1" />
               </p>
 
-              <div className="inset-panel space-y-2">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4 space-y-2">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   <T k="abHowModes" />
                 </div>
                 <p className="text-sm text-[#334155]">
@@ -154,9 +154,9 @@ export default async function AboutPage() {
           </Card>
 
           {/* Credits philosophy */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Coins className="h-5 w-5" />
                 <T k="abCreditsT" />
               </CardTitle>
@@ -184,9 +184,9 @@ export default async function AboutPage() {
         </div>
 
         {/* Disclaimer */}
-        <Card className="card-std">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+            <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
               <AlertTriangle className="h-5 w-5" />
               <T k="abDiscT" />
             </CardTitle>
@@ -195,11 +195,11 @@ export default async function AboutPage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="callout-amber">
-              <p className="text-sm text-[#0d213f]">
+            <div className="rounded-[20px] border border-amber-200 bg-amber-50 p-4">
+              <p className="text-sm text-[#0b1e3a]">
                 <T k="abDiscP1" />
               </p>
-              <p className="text-sm text-[#0d213f] mt-2">
+              <p className="text-sm text-[#0b1e3a] mt-2">
                 <T k="abDiscP2" />
               </p>
             </div>
@@ -208,12 +208,12 @@ export default async function AboutPage() {
 
         {/* CTA */}
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.instructions}>
               <T k="pgAppInstructions" />
             </Link>
           </Button>
-          <Button asChild className="btn-amber">
+          <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.appHub}>
               <T k="pgGoToStudy" />
             </Link>

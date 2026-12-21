@@ -36,10 +36,10 @@ export default async function PublicHistoryPage() {
         <div>
           <div className="flex items-center gap-3">
             <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0b1e3a]">
-              <Landmark className="h-5 w-5 text-[#f59e0b]" />
+              <Landmark className="h-5 w-5 text-amber-400" />
             </span>
             <div>
-              <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">History of Aviation</h1>
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">History of Aviation</h1>
               <p className="text-sm text-[#64748b]">
                 Aircraft, manufacturers, airlines and milestones — browse by nation, manufacturer or role, filter by era, or search the whole story.
               </p>
@@ -47,15 +47,15 @@ export default async function PublicHistoryPage() {
           </div>
           <p className="mt-3 text-sm text-[#64748b]">
             {entries.length} entries, written by the Hangar 101 team.{' '}
-            <Link href="/aviation-news" className="font-semibold text-[#d97706]">Aviation News</Link>
+            <Link href="/aviation-news" className="font-semibold text-[#b45309]">Aviation News</Link>
             {' · '}
-            <Link href="/investigation-cases" className="font-semibold text-[#d97706]">Investigation Cases</Link>
+            <Link href="/investigation-cases" className="font-semibold text-[#b45309]">Investigation Cases</Link>
           </p>
         </div>
 
         {entries.length === 0 ? (
-          <div className="rounded-[26px] border border-[#d7dee8] bg-white p-8 text-center shadow-sm">
-            <div className="font-semibold text-[#0d213f]">The timeline is being built</div>
+          <div className="rounded-[20px] border border-[#d7dee8] bg-white p-8 text-center shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+            <div className="font-semibold text-[#0b1e3a]">The timeline is being built</div>
             <p className="mx-auto mt-1 max-w-md text-sm text-[#64748b]">The first entries are on their way.</p>
           </div>
         ) : (
@@ -65,13 +65,13 @@ export default async function PublicHistoryPage() {
           />
         )}
 
-        <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">
+        <div className="rounded-[24px] bg-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.12)] p-6 text-white">
           <div className="font-display text-lg font-bold">Studying for a maintenance licence?</div>
-          <p className="mt-1 text-sm text-white/80">
+          <p className="mt-1 text-sm text-slate-200">
             Commented question banks for AME, A&amp;P, MMA and Part-66 — start free, no card.
           </p>
           <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
-            <Link href="/auth/register?source=history" className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]">
+            <Link href="/auth/register?source=history" className="rounded-full bg-amber-500 px-4 py-2 text-[#0b1e3a] transition hover:bg-amber-400">
               Create a free account
             </Link>
             <Link href="/handbook" className="rounded-full border border-white/40 px-4 py-2">

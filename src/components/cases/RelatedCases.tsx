@@ -25,7 +25,7 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
   return (
     <section aria-label={t('trCasesRefTitle')} className="space-y-3">
       <div>
-        <h2 className="flex items-center gap-2 text-base font-bold text-[#0d213f]">
+        <h2 className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
           <FileSearch className="h-4 w-4 text-[#b45309]" />
           {t('trCasesRefTitle')}
         </h2>
@@ -33,7 +33,7 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
       </div>
 
       {courseSlug === 'hf1' ? (
-        <div className="rounded-[24px] border border-[#f59e0b]/40 bg-[#fffbeb] p-4">
+        <div className="rounded-[24px] border border-amber-500/40 bg-[#fffbeb] p-4">
           <div className="text-sm font-bold text-[#92400e]">{t('trMrmTitle')}</div>
           <p className="mt-1 text-xs leading-relaxed text-[#334155]">{t('trMrmBody')}</p>
         </div>
@@ -44,7 +44,7 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
           <Link
             key={c.slug}
             href={`${ROUTES.cases}#case-${c.slug}`}
-            className="group overflow-hidden rounded-[24px] border border-[#d7dee8] bg-white shadow-sm transition hover:border-[#b45309]"
+            className="group overflow-hidden rounded-[24px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition hover:border-[#b45309]"
           >
             {c.imageUrl ? (
               // eslint-disable-next-line @next/next/no-img-element
@@ -56,10 +56,10 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
               />
             ) : null}
             <div className="space-y-1.5 p-4">
-              <div className="text-[11px] font-bold uppercase tracking-wide text-[#b45309]">
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                 {c.aircraft} · {c.year}
               </div>
-              <div className="text-sm font-bold leading-snug text-[#0d213f]">{c.title}</div>
+              <div className="text-sm font-bold leading-snug text-[#0b1e3a]">{c.title}</div>
               {c.mrmLens ? (
                 <span className="inline-block rounded-full bg-[#b45309] px-2 py-0.5 text-[10px] font-bold text-white">
                   MRM

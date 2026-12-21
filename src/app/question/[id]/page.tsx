@@ -62,14 +62,14 @@ export default async function QuestionPage({
       <div className="min-h-screen p-6">
         <div className="max-w-3xl mx-auto">
           <div className="mb-4">
-            <Button asChild variant="outline" className="btn-outline-light">
+            <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
               <Link href={ROUTES.appHome}>
                 <ArrowLeft className="h-4 w-4" /> Back to the Lobby
               </Link>
             </Button>
           </div>
-          <h1 className="text-xl font-semibold">Questão não encontrada</h1>
-          <p className="mt-2 text-muted-foreground">
+          <h1 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">Questão não encontrada</h1>
+          <p className="mt-2 text-slate-500">
             ID: <span className="font-mono">{id}</span>
           </p>
         </div>
@@ -78,29 +78,29 @@ export default async function QuestionPage({
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4 py-8">
+    <div className="min-h-screen p-4 py-8">
       <div className="max-w-3xl mx-auto space-y-4">
         <div>
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.appHome}>
               <ArrowLeft className="h-4 w-4" /> Back to the Lobby
             </Link>
           </Button>
         </div>
-        <div className="rounded-2xl border bg-card p-5 shadow-sm space-y-4">
-          <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+        <div className="rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] space-y-4">
+          <div className="flex flex-wrap items-center gap-2 font-mono text-xs text-slate-500">
             <span className="font-mono">{q.qid}</span>
             {q.examCode ? <span>• {q.examCode}</span> : null}
             {q.topicCode ? <span>• {q.topicCode}</span> : null}
           </div>
 
           {q.topicTitle ? (
-            <div className="text-sm text-muted-foreground">{q.topicTitle}</div>
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{q.topicTitle}</div>
           ) : null}
 
-          <h2 className="text-lg font-semibold">{q.question}</h2>
+          <h2 className="font-display text-lg font-bold tracking-tight text-[#0b1e3a]">{q.question}</h2>
 
-          <div className="p-3 rounded-lg bg-primary/5 border border-primary/20 text-sm">
+          <div className="rounded-[20px] border border-emerald-200 bg-emerald-50 p-4 text-sm">
             <p className="font-semibold mb-1">Correct answer</p>
             <p>
               {q.correctAnswer}. {q.options[q.correctAnswer]}
@@ -108,13 +108,13 @@ export default async function QuestionPage({
           </div>
 
           {q.explanation ? (
-            <div className="p-3 rounded-lg bg-muted/60 text-sm">
+            <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4 text-sm">
               <p className="font-semibold mb-1">Explanation</p>
               <p>{q.explanation}</p>
             </div>
           ) : null}
 
-          <div className="grid gap-2 text-xs text-muted-foreground md:grid-cols-2">
+          <div className="grid gap-2 text-xs text-slate-500 md:grid-cols-2">
             {q.reference ? (
               <p>
                 <span className="font-semibold">Reference: </span>

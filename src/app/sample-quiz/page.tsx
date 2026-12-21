@@ -28,7 +28,7 @@ export default function SampleQuizPage() {
       <SiteHeader />
       <div className="page-shell flex-1 w-full">
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.landing} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
               <T k="pgBackHome" />
@@ -36,7 +36,7 @@ export default function SampleQuizPage() {
           </Button>
         </div>
 
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="px-5 py-6 md:px-8 md:py-8">
             <SampleQuiz />
           </CardContent>

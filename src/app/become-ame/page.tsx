@@ -28,9 +28,9 @@ import {
   CardContent,
 } from '@/components/ui/card';
 
-function Badge({ children }: { children: React.ReactNode }) {
+function Badge({ children, dark }: { children: React.ReactNode; dark?: boolean }) {
   return (
-    <span className="chip-std">
+    <span className={dark ? 'inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-white' : 'inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]'}>
       {children}
     </span>
   );
@@ -46,33 +46,33 @@ export default function BecomeAMEPage() {
       <div className="page-shell flex-1 w-full">
         {/* Top bar */}
         <div className="page-topbar">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={backHref} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
               <span>{toLobby ? t('libBack') : t('pgBackHome')}</span>
             </Link>
           </Button>
 
-          <div className="section-tag">{t('baTag')}</div>
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('baTag')}</div>
         </div>
 
         {/* Header */}
-        <div className="page-header">
+        <div className="rounded-[24px] bg-[#0b1e3a] p-5 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-6">
           <div className="flex items-start gap-3">
-            <div className="page-header-icon">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500 text-[#0b1e3a]">
               <GraduationCap className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">{t('baEyebrow')}</div>
-              <h1 className="page-title">
+              <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">{t('baEyebrow')}</div>
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-white md:text-3xl">
                 {t('baTitle')}
               </h1>
-              <p className="page-intro">
+              <p className="text-[15px] leading-relaxed text-slate-200">
                 {t('baIntro')}
               </p>
               <div className="flex flex-wrap gap-2 pt-2">
-                <Badge>{t('baBadgeFree')}</Badge>
-                <Badge>{t('baBadgeInfo')}</Badge>
+                <Badge dark>{t('baBadgeFree')}</Badge>
+                <Badge dark>{t('baBadgeInfo')}</Badge>
               </div>
             </div>
           </div>
@@ -80,13 +80,13 @@ export default function BecomeAMEPage() {
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* What is AME */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <ShieldCheck className="h-5 w-5" />
                 {t('baWhatT')}
               </CardTitle>
-              <CardDescription className="text-[#64748b]">
+              <CardDescription className="text-slate-300">
                 {t('baWhatD')}
               </CardDescription>
             </CardHeader>
@@ -95,8 +95,8 @@ export default function BecomeAMEPage() {
                 {t('baWhatP')}
               </p>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('baCats')}
                 </div>
                 <ul className="mt-2 text-sm text-[#334155] space-y-1">
@@ -118,9 +118,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Disclaimer */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <AlertTriangle className="h-5 w-5" />
                 {t('baDiscT')}
               </CardTitle>
@@ -129,8 +129,8 @@ export default function BecomeAMEPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="callout-amber">
-                <p className="text-sm text-[#0d213f]">
+              <div className="rounded-[20px] border border-amber-200 bg-amber-50 p-4">
+                <p className="text-sm text-[#0b1e3a]">
                   <b>{t('baDiscBold')}</b> {t('baDiscP')}
                 </p>
               </div>
@@ -141,9 +141,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Path for Canadians */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <ListChecks className="h-5 w-5" />
                 {t('baCanT')}
               </CardTitle>
@@ -159,8 +159,8 @@ export default function BecomeAMEPage() {
                 <li>{t('baCan4')}</li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="flex items-center gap-2 text-sm font-semibold text-[#0b1e3a]">
                   <Clock className="h-4 w-4" />
                   {t('baTimeT')}
                 </div>
@@ -172,9 +172,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Path for foreigners */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
                 {t('baForT')}
               </CardTitle>
@@ -190,8 +190,8 @@ export default function BecomeAMEPage() {
                 <li>{t('baFor4')}</li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('baTransT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
@@ -204,9 +204,9 @@ export default function BecomeAMEPage() {
 
         {/* Documents + Form */}
         <div className="grid gap-4 md:grid-cols-2 items-start">
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
                 {t('baDocsT')}
               </CardTitle>
@@ -223,8 +223,8 @@ export default function BecomeAMEPage() {
                 <li>• {t('baDocs5')}</li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   Form 26-0638E
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
@@ -234,9 +234,9 @@ export default function BecomeAMEPage() {
             </CardContent>
           </Card>
 
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Mail className="h-5 w-5" />
                 {t('baMailT')}
               </CardTitle>
@@ -245,7 +245,7 @@ export default function BecomeAMEPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="inset-panel">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
                 <p className="text-sm text-[#334155]">
                   <b>{t('baMailSubjectL')}</b> {t('baMailSubject')}
                 </p>
@@ -269,11 +269,11 @@ export default function BecomeAMEPage() {
                 </p>
               </div>
 
-              <div className="callout-amber">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-amber-200 bg-amber-50 p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('baNotesT')}
                 </div>
-                <p className="mt-2 text-sm text-[#0d213f]">
+                <p className="mt-2 text-sm text-[#0b1e3a]">
                   {t('baNotesA')} <b>{t('baNotesPilot')}</b>
                   {t('baNotesB')} <b>{t('baNotesSchools')}</b>
                   {t('baNotesC')}
@@ -285,18 +285,18 @@ export default function BecomeAMEPage() {
 
         {/* Brazil section */}
         <div className="space-y-1 pt-2">
-          <div className="section-tag">{t('bzTag')}</div>
-          <h2 className="text-xl md:text-2xl font-bold text-[#0d213f]">
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('bzTag')}</div>
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a] md:text-2xl">
             {t('bzTitle')}
           </h2>
-          <p className="page-intro">{t('bzIntro')}</p>
+          <p className="text-[15px] leading-relaxed text-slate-600">{t('bzIntro')}</p>
         </div>
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Block 1 — the hard truth + minimum requirements */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <ShieldCheck className="h-5 w-5" />
                 {t('bzHardT')}
               </CardTitle>
@@ -307,8 +307,8 @@ export default function BecomeAMEPage() {
             <CardContent className="space-y-3">
               <p className="text-sm text-[#334155]">{t('bzHardP')}</p>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('bzReqT')}
                 </div>
                 <ul className="mt-2 text-sm text-[#334155] space-y-1">
@@ -323,9 +323,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 2 — categories and the Brazilian base */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <ListChecks className="h-5 w-5" />
                 {t('bzCatT')}
               </CardTitle>
@@ -349,8 +349,8 @@ export default function BecomeAMEPage() {
                 </li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('bzEqT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">{t('bzEqP')}</p>
@@ -359,9 +359,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 3 — the Brazilian dossier */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
                 {t('bzDossT')}
               </CardTitle>
@@ -381,8 +381,8 @@ export default function BecomeAMEPage() {
                 <li>• {t('bzDoss8')}</li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('bzTransT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">{t('bzTransP')}</p>
@@ -391,9 +391,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 4 — the authorization step */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
                 {t('bzAuthT')}
               </CardTitle>
@@ -416,9 +416,9 @@ export default function BecomeAMEPage() {
 
         <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Block 4b — the application email model */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Mail className="h-5 w-5" />
                 {t('bzMailT')}
               </CardTitle>
@@ -427,7 +427,7 @@ export default function BecomeAMEPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="inset-panel">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
                 <p className="text-sm text-[#334155]">
                   <b>{t('baMailSubjectL')}</b> {t('bzMailSubject')}
                 </p>
@@ -457,9 +457,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 5 — gaps and the school pathway */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <GraduationCap className="h-5 w-5" />
                 {t('bzGapT')}
               </CardTitle>
@@ -474,9 +474,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 6 — after the authorization */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Clock className="h-5 w-5" />
                 {t('bzNextT')}
               </CardTitle>
@@ -492,8 +492,8 @@ export default function BecomeAMEPage() {
                 <li>• {t('bzNext4')}</li>
               </ul>
 
-              <div className="inset-panel">
-                <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0b1e3a]">
                   {t('bzLangT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">{t('bzLangP')}</p>
@@ -502,9 +502,9 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Block 7 — costs in CAD */}
-          <Card className="card-std">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader>
-              <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <CardTitle className="text-[#0b1e3a] flex items-center gap-2">
                 <Wallet className="h-5 w-5" />
                 {t('bzCostT')}
               </CardTitle>
@@ -520,19 +520,19 @@ export default function BecomeAMEPage() {
                 <li>• {t('bzCost4')}</li>
               </ul>
 
-              <div className="callout-amber">
-                <p className="text-sm text-[#0d213f]">{t('bzCostP')}</p>
+              <div className="rounded-[20px] border border-amber-200 bg-amber-50 p-4">
+                <p className="text-sm text-[#0b1e3a]">{t('bzCostP')}</p>
               </div>
             </CardContent>
           </Card>
         </div>
 
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button asChild variant="outline" className="btn-outline-light">
+          <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>
 
-          <Button asChild className="btn-amber">
+          <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.help}>{t('pgSupportHelp')}</Link>
           </Button>
         </div>

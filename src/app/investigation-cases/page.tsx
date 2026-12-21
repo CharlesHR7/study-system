@@ -33,10 +33,10 @@ export default function PublicCasesPage() {
         <div>
           <div className="flex items-center gap-3">
             <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0b1e3a]">
-              <FileSearch className="h-5 w-5 text-[#f59e0b]" />
+              <FileSearch className="h-5 w-5 text-amber-400" />
             </span>
             <div>
-              <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">Investigation Cases</h1>
+              <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">Investigation Cases</h1>
               <p className="text-sm text-[#64748b]">
                 Known investigations, read with a mechanic&rsquo;s eyes — what happened, what the
                 investigation found, and the maintenance lesson that changed the industry.
@@ -45,11 +45,11 @@ export default function PublicCasesPage() {
           </div>
           <p className="mt-3 text-sm text-[#64748b]">
             {CASES.length} cases from official investigation reports.{' '}
-            <Link href="/aviation-news" className="font-semibold text-[#d97706]">Aviation News</Link>
+            <Link href="/aviation-news" className="font-semibold text-[#b45309]">Aviation News</Link>
             {' · '}
-            <Link href="/aviation-history" className="font-semibold text-[#d97706]">History of Aviation</Link>
+            <Link href="/aviation-history" className="font-semibold text-[#b45309]">History of Aviation</Link>
             {' · '}
-            <Link href="/editorial-policy" className="font-semibold text-[#d97706]">Editorial policy</Link>
+            <Link href="/editorial-policy" className="font-semibold text-[#b45309]">Editorial policy</Link>
           </p>
         </div>
 
@@ -59,14 +59,14 @@ export default function PublicCasesPage() {
           publicCaseLinks
         />
 
-        <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">
+        <div className="rounded-[24px] bg-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.12)] p-6 text-white">
           <div className="font-display text-lg font-bold">Learn the lessons behind the cases</div>
-          <p className="mt-1 text-sm text-white/80">
+          <p className="mt-1 text-sm text-slate-200">
             Inspection, Human Factors, Fuel Tank Safety and more — training courses and commented
             question banks, start free, no card.
           </p>
           <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
-            <Link href="/auth/register?source=investigation_cases" className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]">
+            <Link href="/auth/register?source=investigation_cases" className="rounded-full bg-amber-500 px-4 py-2 text-[#0b1e3a] transition hover:bg-amber-400">
               Create a free account
             </Link>
             <Link href="/handbook" className="rounded-full border border-white/40 px-4 py-2">

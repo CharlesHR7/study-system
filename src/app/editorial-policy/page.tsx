@@ -57,15 +57,15 @@ export default function EditorialPolicyPage() {
       <SiteHeader />
       <main className="page-shell mx-auto w-full max-w-3xl flex-1 space-y-6 py-8">
         <div>
-          <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">Editorial Policy</h1>
+          <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">Editorial Policy</h1>
           <p className="mt-1 text-sm text-[#64748b]">
-            How <Link href="/aviation-news" className="font-semibold text-[#d97706]">Aviation News</Link> is reported,
+            How <Link href="/aviation-news" className="font-semibold text-[#b45309]">Aviation News</Link> is reported,
             sourced and corrected.
           </p>
         </div>
         {SECTIONS.map((s) => (
-          <section key={s.heading} className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
-            <h2 className="font-display text-lg font-bold text-[#0d213f]">{s.heading}</h2>
+          <section key={s.heading} className="rounded-[20px] border border-[#d7dee8] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+            <h2 className="font-display text-lg font-bold text-[#0b1e3a]">{s.heading}</h2>
             <div className="mt-2 space-y-3 text-[15px] leading-relaxed text-[#334155]">
               {s.paragraphs.map((p, i) => (
                 <p key={i}>{p}</p>
@@ -73,11 +73,11 @@ export default function EditorialPolicyPage() {
             </div>
           </section>
         ))}
-        <section className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm">
-          <h2 className="font-display text-lg font-bold text-[#0d213f]">Contact</h2>
+        <section className="rounded-[20px] border border-[#d7dee8] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <h2 className="font-display text-lg font-bold text-[#0b1e3a]">Contact</h2>
           <p className="mt-2 text-[15px] leading-relaxed text-[#334155]">
             Corrections, tips and questions about a story go through our{' '}
-            <Link href="/feedback" className="font-semibold text-[#d97706]">feedback page</Link>.
+            <Link href="/feedback" className="font-semibold text-[#b45309]">feedback page</Link>.
             Please include the article title and, for corrections, the primary source that shows the error.
           </p>
         </section>

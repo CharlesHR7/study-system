@@ -23,7 +23,7 @@ const COPY: Record<EditorialSection, Record<string, { title: string; body: strin
   },
   investigation_cases: {
     en: { title: 'Learn from the investigation', body: 'Test your knowledge where this lesson lives — the related training course and commented questions, free to start, no card.', cta: 'Create a free account and study', sample: 'Try a sample quiz' },
-    pt: { title: 'Aprenda com a investigação', body: 'Teste os seus conhecimentos onde esta lição vive — o curso de treino relacionado e questões comentadas, grátis para começar, sem cartão.', cta: 'Criar conta grátis e estudar', sample: 'Experimentar um quiz' },
+    pt: { title: 'Aprenda com a investigação', body: 'Teste seus conhecimentos onde esta lição vive — o curso de treino relacionado e questões comentadas, grátis para começar, sem cartão.', cta: 'Criar conta grátis e estudar', sample: 'Experimentar um quiz' },
     es: { title: 'Aprende de la investigación', body: 'Pon a prueba tus conocimientos donde vive esta lección: el curso de formación relacionado y preguntas comentadas, gratis para empezar, sin tarjeta.', cta: 'Crear cuenta gratis y estudiar', sample: 'Probar un quiz' },
     fr: { title: 'Apprenez de l’enquête', body: 'Testez vos connaissances là où vit cette leçon — la formation liée et des questions commentées, gratuit pour commencer, sans carte.', cta: 'Créer un compte gratuit et étudier', sample: 'Essayer un quiz' },
   },
@@ -34,14 +34,14 @@ export function EditorialCta({ section, nextPath = '/app' }: { section: Editoria
   const copy = COPY[section][lang] ?? COPY[section].en;
   const href = `/auth/register?source=${section}&next=${encodeURIComponent(nextPath)}`;
   return (
-    <div className="rounded-[26px] border border-[#d7dee8] bg-[#0b1e3a] p-6 text-white shadow-sm">
-      <div className="font-display text-lg font-bold">{copy.title}</div>
-      <p className="mt-1 text-sm text-white/80">{copy.body}</p>
+    <div className="rounded-[24px] bg-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.12)] p-6 text-white">
+      <div className="font-display text-lg font-extrabold tracking-tight">{copy.title}</div>
+      <p className="mt-1 text-sm text-slate-200">{copy.body}</p>
       <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
         <Link
           href={href}
           onClick={() => trackFunnelEvent('editorial_cta_click', { target: section, meta: { section, next: nextPath } })}
-          className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]"
+          className="rounded-full bg-amber-500 px-4 py-2 text-[#0b1e3a] transition hover:bg-amber-400"
         >
           {copy.cta}
         </Link>
