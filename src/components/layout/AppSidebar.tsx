@@ -164,7 +164,6 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         { label: t('baTitle'), href: ROUTES.becomeAme },
         { label: t('bpTitle'), href: ROUTES.becomeAp },
         { label: t('bmTitle'), href: ROUTES.becomeMma },
-        { label: t('shConsultT'), href: ROUTES.feedback },
       ],
     },
     {

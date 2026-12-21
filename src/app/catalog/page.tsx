@@ -359,19 +359,9 @@ export default function CatalogPage() {
               href={ROUTES.becomeAme}
               cta={t('ctCtaGuides')}
             />
-            {/* Consultoria na zona Carreira do catálogo (§8 do
-                levantamento, 20/dez/2026): aparecia na home e
-                faltava aqui. Sem página própria hoje — o CTA
-                aponta pro contacto da casa, como na home. */}
-            <BigCard
-              title={t('shConsultT')}
-              what={t('shConsultP')}
-              who={t('ctConsultWho')}
-              price={t('ctConsultPrice')}
-              free={t('ctConsultFree')}
-              href={ROUTES.feedback}
-              cta={t('shConsultCta')}
-            />
+            {/* Consultoria REMOVIDA da oferta (dono, reafirmado
+                21/dez/2026): ele não faz consultorias — não é
+                produto/serviço da casa em nenhuma superfície. */}
           </div>
         </section>
 

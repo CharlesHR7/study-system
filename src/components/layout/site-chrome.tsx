@@ -139,7 +139,6 @@ function useShelves(): Shelf[] {
         { label: t('bpTitle'), href: ROUTES.becomeAp, target: 'guide-ap' },
         { label: t('bmTitle'), href: ROUTES.becomeMma, target: 'guide-mma' },
         { label: t('hmProfLog'), href: ROUTES.pricing, target: 'logbook' },
-        { label: t('shConsultT'), href: ROUTES.feedback, target: 'consultancy' },
       ],
     },
     {

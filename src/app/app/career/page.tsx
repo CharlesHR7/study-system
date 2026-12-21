@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, BookOpen, Compass, Headset, NotebookPen } from 'lucide-react';
+import { ArrowRight, BookOpen, Compass, NotebookPen } from 'lucide-react';
 
 export const metadata = { title: 'Carreira & Ferramentas Profissionais | Hangar 101' };
 
@@ -8,7 +8,9 @@ export const metadata = { title: 'Carreira & Ferramentas Profissionais | Hangar 
 // abrem-se, usam-se e ficam guardadas. Por isso o cartão é de
 // ferramenta (tracejado âmbar), distinto do cartão de curso das
 // outras prateleiras. Preços dos registros da casa (Logbook no
-// registro de famílias; consultoria nas regras comerciais).
+// registro de famílias). Consultoria NÃO é produto/serviço da
+// casa (dono, reafirmado 21/dez/2026): não entra nesta prateleira
+// nem em nenhuma outra superfície comercial do site.
 
 const TOOLS = [
   {
@@ -19,15 +21,6 @@ const TOOLS = [
     meta: ['Incluído em todo o passe', 'Avulso C$48,20 / ano', 'Fica seu para sempre, mesmo cancelando'],
     href: '/app/logbook',
     cta: 'Abrir o Logbook',
-  },
-  {
-    icon: Headset,
-    title: 'Consultoria AME',
-    kind: 'Serviço · 1 hora',
-    body: 'Uma hora, com os olhos nos seus documentos: o processo da sua licença AME, passo a passo, sem rodeios.',
-    meta: ['C$100 / hora · paga antes', 'Sem garantias de resultado', 'Não é aconselhamento de imigração'],
-    href: '/catalog',
-    cta: 'Ver a consultoria',
   },
   {
     icon: Compass,
@@ -56,7 +49,7 @@ export default function CareerToolsPage() {
         </p>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-3">
+      <div className="grid gap-4 lg:grid-cols-2">
         {TOOLS.map((tool) => (
           <div
             key={tool.title}

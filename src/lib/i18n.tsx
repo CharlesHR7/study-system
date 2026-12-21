@@ -311,9 +311,6 @@ const dict = {
     ctFreeTag: 'Free',
     ctCtaGuides: 'Read the free guides',
     ctFamValidity: 'per course · 6 months of access',
-    ctConsultWho: 'For AME candidates who want one-to-one guidance on the licence process before committing.',
-    ctConsultPrice: 'C$100 / hour',
-    ctConsultFree: 'Paid in advance · process guidance only — no guarantees, and not immigration advice',
     ctHouseT: 'The House — community & resources',
     ctHouseD: 'Everything else that lives in the house: community, reference library, ranking, the magazine and the free handbook. Free to read and use.',
     ctHouseHubWho: 'For mechanics who want to study and work alongside others on the same aircraft.',
@@ -2519,12 +2516,8 @@ const dict = {
     shWave2P: 'More continuing training is in production:',
     shCareerH: 'Building the career, not only passing?',
     shCareerP:
-      'The guides for each licence path, the professional logbook that stays yours forever, and one-to-one guidance on the licence process.',
+      'The guides for each licence path and the professional logbook that stays yours forever.',
     shGuidesT: 'Licence path guides',
-    shConsultT: 'Licence-process consultancy',
-    shConsultP:
-      'One-to-one guidance on the AME licence process — C$100/hour, paid in advance. Guidance on the process only: no guarantees, and not immigration advice.',
-    shConsultCta: 'Ask about consultancy',
     shHouseP:
       'The community and the resources around your study: the technical community by aircraft, the history of aviation, house news, the reference library and the ranking.',
     shHandbookCta: 'Get the free handbook',
@@ -3015,9 +3008,6 @@ const dict = {
     ctFreeTag: 'Grátis',
     ctCtaGuides: 'Ler os guias grátis',
     ctFamValidity: 'por curso · 6 meses de acesso',
-    ctConsultWho: 'Para candidatos AME que querem orientação individual sobre o processo da licença antes de se comprometerem.',
-    ctConsultPrice: 'C$100 / hora',
-    ctConsultFree: 'Pago antecipadamente · só orientação sobre o processo — sem garantias e não é consultoria de imigração',
     ctHouseT: 'A Casa — comunidade e recursos',
     ctHouseD: 'Tudo o resto que mora na casa: comunidade, biblioteca de referência, ranking, a revista e o handbook grátis. Grátis para ler e usar.',
     ctHouseHubWho: 'Para mecânicos que querem estudar e trabalhar ao lado de outros na mesma aeronave.',
@@ -5223,12 +5213,8 @@ const dict = {
     shWave2P: 'Mais treinamento continuado em produção:',
     shCareerH: 'Construindo a carreira, não só passando?',
     shCareerP:
-      'Os guias de cada caminho de licença, o logbook profissional que fica seu para sempre e orientação individual sobre o processo da licença.',
+      'Os guias de cada caminho de licença e o logbook profissional que fica seu para sempre.',
     shGuidesT: 'Guias do caminho da licença',
-    shConsultT: 'Consultoria do processo de licença',
-    shConsultP:
-      'Orientação individual sobre o processo da licença AME — C$100/hora, pago antecipadamente. Só orientação sobre o processo: sem garantias e não é consultoria de imigração.',
-    shConsultCta: 'Perguntar sobre a consultoria',
     shHouseP:
       'A comunidade e os recursos em volta do seu estudo: a comunidade técnica por aeronave, a história da aviação, as notícias da casa, a biblioteca de referência e o ranking.',
     shHandbookCta: 'Receber o handbook grátis',
@@ -5719,9 +5705,6 @@ const dict = {
     ctFreeTag: 'Gratis',
     ctCtaGuides: 'Leer las guías gratis',
     ctFamValidity: 'por curso · 6 meses de acceso',
-    ctConsultWho: 'Para candidatos AME que quieren orientación individual sobre el proceso de licencia antes de comprometerse.',
-    ctConsultPrice: 'C$100 / hora',
-    ctConsultFree: 'Pagado por adelantado · solo orientación sobre el proceso — sin garantías y no es asesoría de inmigración',
     ctHouseT: 'La Casa — comunidad y recursos',
     ctHouseD: 'Todo lo demás que vive en la casa: comunidad, biblioteca de referencia, ranking, la revista y el handbook gratis. Gratis para leer y usar.',
     ctHouseHubWho: 'Para mecánicos que quieren estudiar y trabajar junto a otros en la misma aeronave.',
@@ -7927,12 +7910,8 @@ const dict = {
     shWave2P: 'Más formación continua en producción:',
     shCareerH: '¿Construyendo la carrera, no solo aprobando?',
     shCareerP:
-      'Las guías de cada camino de licencia, el logbook profesional que queda tuyo para siempre y orientación individual sobre el proceso de licencia.',
+      'Las guías de cada camino de licencia y el logbook profesional que queda tuyo para siempre.',
     shGuidesT: 'Guías del camino de licencia',
-    shConsultT: 'Consultoría del proceso de licencia',
-    shConsultP:
-      'Orientación individual sobre el proceso de licencia AME: C$100/hora, pagado por adelantado. Solo orientación sobre el proceso: sin garantías y no es asesoría de inmigración.',
-    shConsultCta: 'Preguntar por la consultoría',
     shHouseP:
       'La comunidad y los recursos alrededor de tu estudio: la comunidad técnica por aeronave, la historia de la aviación, las noticias de la casa, la biblioteca de referencia y el ranking.',
     shHandbookCta: 'Recibir el handbook gratis',
@@ -8421,9 +8400,6 @@ const dict = {
     ctFreeTag: 'Gratuit',
     ctCtaGuides: 'Lire les guides gratuits',
     ctFamValidity: 'par cours · 6 mois d’accès',
-    ctConsultWho: 'Pour les candidats AME qui veulent un accompagnement individuel sur le processus de licence avant de s’engager.',
-    ctConsultPrice: '100 $ CA / heure',
-    ctConsultFree: 'Payé à l’avance · accompagnement sur le processus seulement — aucune garantie, et ce n’est pas un conseil en immigration',
     ctHouseT: 'La Maison — communauté et ressources',
     ctHouseD: 'Tout le reste qui vit dans la maison : communauté, bibliothèque de référence, classement, le magazine et le handbook gratuit. Gratuit à lire et à utiliser.',
     ctHouseHubWho: 'Pour les mécaniciens qui veulent étudier et travailler aux côtés d’autres sur le même avion.',
@@ -10624,12 +10600,8 @@ const dict = {
     shWave2P: 'D’autres formations continues sont en production :',
     shCareerH: 'Construire la carrière, pas seulement réussir ?',
     shCareerP:
-      'Les guides de chaque parcours de licence, le logbook professionnel qui reste le vôtre pour toujours, et un accompagnement individuel sur le processus de licence.',
+      'Les guides de chaque parcours de licence et le logbook professionnel qui reste le vôtre pour toujours.',
     shGuidesT: 'Guides du parcours de licence',
-    shConsultT: 'Conseil sur le processus de licence',
-    shConsultP:
-      'Un accompagnement individuel sur le processus de licence AME — 100 $ CA/heure, payé à l’avance. Conseil sur le processus seulement : aucune garantie, et ce n’est pas un conseil en immigration.',
-    shConsultCta: 'Se renseigner sur le conseil',
     shHouseP:
       'La communauté et les ressources autour de votre étude : la communauté technique par aéronef, l’histoire de l’aviation, les nouvelles de la maison, la bibliothèque de référence et le classement.',
     shHandbookCta: 'Recevoir le handbook gratuit',
