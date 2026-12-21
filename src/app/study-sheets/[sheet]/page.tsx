@@ -3,7 +3,13 @@ import { notFound } from 'next/navigation';
 
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { compassSheetMeta } from '@/lib/compassSheetsIndex';
-import { getStudySheet, isFreeSheet } from '@/lib/studySheets/data';
+import {
+  getStudySheet,
+  isFreeSheet,
+  sheetLicences,
+  studySheetMeta,
+} from '@/lib/studySheets/data';
+import { volumeOfSheet } from '@/lib/studySheets/volumes';
 import StudySheetView from '@/components/study-sheets/StudySheetView';
 
 // Folha de amostra pública (20/dez/2026): só as 6 folhas grátis do
@@ -19,6 +25,31 @@ export default async function PublicStudySheetPage({
   const meta = compassSheetMeta(sheet);
   const study = meta ? getStudySheet(meta.id) : undefined;
   if (!study || !isFreeSheet(study.id)) notFound();
+
+  // Contexto do leitor no caminho das casas (versão pública): o
+  // índice mostra o volume inteiro; as folhas fora da amostra
+  // apontam para a porta dos packs, sem prometer abertura.
+  const primary = sheetLicences(study.id)[0];
+  const vol = volumeOfSheet(primary, study.id);
+  const reader = vol
+    ? {
+        programme: vol.programme,
+        volumeTitle: vol.title.pt,
+        backHref: `/study-sheets/casa/${primary}/${vol.id}`,
+        indexSheets: vol.sheetIds.map((id) => {
+          const s = getStudySheet(id)!;
+          const m = studySheetMeta(id);
+          return {
+            id,
+            title: s.title,
+            href: isFreeSheet(id)
+              ? `/study-sheets/${m?.slug ?? id.toLowerCase()}`
+              : '/study-sheets#packs',
+          };
+        }),
+        practiseHref: `/study-sheets/casa/${primary}/pratica`,
+      }
+    : undefined;
 
   return (
     <div className="flex min-h-[100dvh] flex-col">
@@ -40,6 +71,7 @@ export default async function PublicStudySheetPage({
           <StudySheetView
             sheet={study}
             legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
+            reader={reader}
           />
           <section className="rounded-[24px] bg-[#0c1f3f] p-6 text-center text-white">
             <p className="font-display text-lg font-extrabold">

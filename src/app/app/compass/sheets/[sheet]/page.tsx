@@ -8,8 +8,10 @@ import {
   STUDY_SHEETS,
   getStudySheet,
   sheetLicences,
+  studySheetMeta,
   SHEET_PACK_PRODUCT,
 } from '@/lib/studySheets/data';
+import { volumeOfSheet } from '@/lib/studySheets/volumes';
 import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
 import { checkoutReviewHref } from '@/lib/checkoutClient';
 import type { CheckoutProduct } from '@/lib/checkoutClient';
@@ -86,6 +88,33 @@ export default async function CompassSheetPage({
     const idx = STUDY_SHEETS.findIndex((s) => s.id === study.id);
     const nextSheet = STUDY_SHEETS[idx + 1];
     const nextMeta = nextSheet ? compassSheetMeta(nextSheet.id) : undefined;
+    // Contexto do leitor no caminho das casas: a casa primária
+    // desta folha, o volume dela, o índice do volume e a volta.
+    const base = '/app/compass/sheets';
+    const primary = sheetLicences(study.id)[0];
+    const vol = volumeOfSheet(primary, study.id);
+    const inVolume = vol?.sheetIds ?? [];
+    const volPos = inVolume.indexOf(study.id);
+    const nextInVolume =
+      volPos >= 0 && volPos < inVolume.length - 1 ? inVolume[volPos + 1] : undefined;
+    const nextInVolumeMeta = nextInVolume ? studySheetMeta(nextInVolume) : undefined;
+    const reader = vol
+      ? {
+          programme: vol.programme,
+          volumeTitle: vol.title.pt,
+          backHref: `${base}/casa/${primary}/${vol.id}`,
+          indexSheets: inVolume.map((id) => {
+            const s = getStudySheet(id)!;
+            const m = studySheetMeta(id);
+            return {
+              id,
+              title: s.title,
+              href: `${base}/${m?.slug ?? id.toLowerCase()}`,
+            };
+          }),
+          practiseHref: `${base}/casa/${primary}/pratica`,
+        }
+      : undefined;
     return (
       <div className="mx-auto max-w-6xl space-y-5">
         <div>
@@ -100,10 +129,13 @@ export default async function CompassSheetPage({
         <StudySheetView
           sheet={study}
           legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
+          reader={reader}
           nextHref={
-            nextSheet && nextMeta
-              ? `/app/compass/sheets/${nextMeta.slug}`
-              : undefined
+            nextInVolume && nextInVolumeMeta
+              ? `/app/compass/sheets/${nextInVolumeMeta.slug}`
+              : nextSheet && nextMeta
+                ? `/app/compass/sheets/${nextMeta.slug}`
+                : undefined
           }
         />
       </div>
