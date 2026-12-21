@@ -27,7 +27,7 @@ check('sem faixa de manchete no topo da landing',
   !home.includes('data-funnel-target="headline-top"') && !home.includes('data-funnel-target="news-top"'));
 check('secção revista depois da Casa (zona A Casa)',
   home.indexOf('id="house"') < home.indexOf('id="magazine"'));
-check('herói de vendas intacto', home.includes("t('hmH1a')") && home.includes('ROUTES.register'));
+check('herói de vendas = Variante C aprovada (tagline + porta da casa)', home.includes('A house for') && home.includes('/study-sheets/casa/'));
 check('secção revista completa mantida', home.includes('id="magazine"') && home.includes('headlines.map'));
 
 const i18n = read('src/lib/i18n.tsx');
