@@ -208,6 +208,46 @@ export function validateModuleSnapshot(
   };
 }
 
+/**
+ * Decisão de ABERTURA de uma secção na cadeia de lições do
+ * FamLessonFlow (regra da tríade, 2026-12-06) — função pura, sem
+ * efeitos: decidir abrir NUNCA escreve progresso; o progresso nasce
+ * só dos testes rápidos feitos de verdade (recordLessonTest) e da
+ * marca de conclusão que a aprovação dispara (handlePassed do fluxo).
+ *
+ * Régua normal (ownerPreview = false): secções que não são lições
+ * nunca trancam; a primeira lição do módulo abre com a última lição
+ * do módulo anterior aprovada (ou no primeiro módulo); cada lição
+ * seguinte abre com a anterior aprovada (≥70%).
+ *
+ * Preview do DONO (ownerPreview = true) — decisão do proprietário,
+ * 21/dez/2026 17:00–17:01: a conta DELE (isOwnerEmail, verificado no
+ * SERVIDOR na página de aulas — nunca afirmado pelo cliente) abre
+ * qualquer lição para NAVEGAÇÃO/LEITURA, porque a cadeia o impedia
+ * de rever o próprio produto. É só leitura: abrir não marca lição
+ * vista/concluída, não alimenta mastery nem percentagens — e nas
+ * lições abertas SÓ pelo preview o fluxo suprime o auto-passe das
+ * lições sem conjunto de perguntas (suppressEmptyAutoPass), para nem
+ * esse caso escrever progresso sem um teste real. Admins concedidos
+ * (isSiteAdmin) NÃO ganham o preview: é isOwnerEmail ou nada.
+ */
+export function lessonChainUnlocked(args: {
+  isLesson: boolean;
+  /** Índice da lição dentro do módulo (0-based); ignorado se !isLesson. */
+  index: number;
+  /** Última lição do módulo anterior aprovada (ou é o primeiro módulo). */
+  prevModulePassed: boolean;
+  /** Lição anterior deste módulo aprovada (≥70% no teste rápido). */
+  prevLessonPassed: boolean;
+  /** Conta do dono verificada no servidor — abre para leitura apenas. */
+  ownerPreview: boolean;
+}): boolean {
+  if (!args.isLesson) return true;
+  if (args.ownerPreview) return true;
+  if (args.index <= 0) return args.prevModulePassed;
+  return args.prevLessonPassed;
+}
+
 /** Módulo concluído na régua da casa (aulas todas + prova ≥70%). */
 export function isModuleComplete(snap: ModuleProgressSnapshot | undefined): boolean {
   if (!snap) return false;

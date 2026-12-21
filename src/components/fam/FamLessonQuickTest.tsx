@@ -56,12 +56,18 @@ export default function FamLessonQuickTest({
   onPassed,
   onNext,
   onActiveChange,
+  suppressEmptyAutoPass = false,
 }: {
   courseSlug: string;
   moduleId: string;
   topicCode: string;
   /** Chamado quando a lição fica aprovada (inclui o caso sem perguntas). */
   onPassed?: () => void;
+  /** Preview do dono (21/dez/2026): numa lição aberta SÓ pela leitura
+   *  do dono (cadeia não cumprida), o caso "sem perguntas" NÃO dispara
+   *  onPassed — abrir para rever nunca escreve progresso. Uma
+   *  tentativa real continua a contar normalmente (submit → onPassed). */
+  suppressEmptyAutoPass?: boolean;
   /** CTA pós-aprovação: avançar para o próximo tópico. */
   onNext?: () => void;
   /** Avisa o fluxo quando uma tentativa está a decorrer (fase 'active'),
@@ -101,8 +107,11 @@ export default function FamLessonQuickTest({
   // Lição sem conjunto de perguntas: não há teste que possa trancar o
   // aluno — o fluxo trata a lição como atravessável (a marca manual de
   // concluída continua a contar para a conclusão do módulo).
+  // EXCEPÇÃO (preview do dono, 21/dez/2026): se a lição só está aberta
+  // pela leitura do dono (suppressEmptyAutoPass), montar o componente
+  // não aprova nada — ler não escreve progresso.
   useEffect(() => {
-    if (all !== null && set_.length === 0) onPassed?.();
+    if (all !== null && set_.length === 0 && !suppressEmptyAutoPass) onPassed?.();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [all, set_.length]);
 

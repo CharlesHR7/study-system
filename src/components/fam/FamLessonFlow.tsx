@@ -11,6 +11,7 @@ import {
   loadLessonsDone,
   saveLessonsDone,
 } from '@/lib/fam/completion';
+import { lessonChainUnlocked } from '@/lib/fam/completionRules';
 
 import FamLessonQuickTest from './FamLessonQuickTest';
 import Hf1DesignedLesson, { Hf1GlossaryCard } from './Hf1DesignedLesson';
@@ -47,12 +48,23 @@ export type FlowSection = {
 // explicações e pode reler antes de repetir (o ciclo de mestria fica).
 // É um dissuasor visual do lado do cliente, dentro do modelo de
 // progresso por aparelho — não é uma barreira de segurança de conteúdo.
+// Preview do DONO (proprietário, 21/dez/2026 17:00–17:01): com
+// ownerPreview (isOwnerEmail verificado no SERVIDOR pela página de
+// aulas — o cliente nunca o afirma), a conta dele abre qualquer
+// lição para NAVEGAÇÃO/LEITURA, sem cumprir a cadeia. Abrir não
+// escreve progresso: nenhuma escrita nasce da renderização — as
+// únicas escritas continuam a ser recordLessonTest (tentativa real)
+// e handlePassed (aprovação real). Nas lições abertas SÓ pelo
+// preview, o teste rápido recebe suppressEmptyAutoPass: nem o caso
+// "sem perguntas" marca a lição sem um teste feito de verdade.
+// Para todos os outros alunos, a régua fica exactamente igual.
 export default function FamLessonFlow({
   courseSlug,
   moduleId,
   sections,
   prevRef,
   nextHref,
+  ownerPreview = false,
 }: {
   courseSlug: string;
   moduleId: string;
@@ -61,6 +73,9 @@ export default function FamLessonFlow({
   prevRef: { moduleId: string; topicCode: string } | null;
   /** Para onde vai o CTA depois da última lição do módulo. */
   nextHref: string;
+  /** Conta do dono verificada no SERVIDOR (isOwnerEmail na página):
+   *  abre todas as lições para leitura, sem escrever progresso. */
+  ownerPreview?: boolean;
 }) {
   const { t } = useLang();
   const router = useRouter();
@@ -149,11 +164,25 @@ export default function FamLessonFlow({
         const isLesson = s.topicCode !== null;
         if (isLesson) lessonIdx += 1;
         const idx = lessonIdx;
-        const unlocked =
-          !isLesson ||
-          (idx === 0
-            ? prevPassed
-            : passedMap[lessons[idx - 1].topicCode!] === true);
+        // A régua da cadeia, sem preview (a mesma de sempre) — decide
+        // também o suppressEmptyAutoPass: uma lição aberta sem a
+        // cumprir (só leitura do dono) não se marca sozinha.
+        const chainUnlocked = lessonChainUnlocked({
+          isLesson,
+          index: idx,
+          prevModulePassed: prevPassed,
+          prevLessonPassed:
+            idx > 0 ? passedMap[lessons[idx - 1].topicCode!] === true : false,
+          ownerPreview: false,
+        });
+        const unlocked = lessonChainUnlocked({
+          isLesson,
+          index: idx,
+          prevModulePassed: prevPassed,
+          prevLessonPassed:
+            idx > 0 ? passedMap[lessons[idx - 1].topicCode!] === true : false,
+          ownerPreview,
+        });
 
         if (isLesson && !unlocked) {
           return (
@@ -201,6 +230,7 @@ export default function FamLessonFlow({
                 courseSlug={courseSlug}
                 moduleId={moduleId}
                 topicCode={s.topicCode!}
+                suppressEmptyAutoPass={!chainUnlocked}
                 onPassed={() => handlePassed(s)}
                 onNext={() => goNext(s.topicCode)}
                 onActiveChange={(a) =>

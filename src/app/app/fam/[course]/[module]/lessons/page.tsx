@@ -14,6 +14,7 @@ import {
 import { loadLessonSections } from '@/lib/fam/lessons';
 import { loadCourseDesignedModule } from '@/lib/fam/hf1Designed';
 import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverAuth';
+import { isOwnerEmail } from '@/lib/siteAdmin';
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
@@ -49,6 +50,13 @@ export default async function FamLessonsPage({
   const sessionUser = await getSessionUser();
   const access = sessionUser ? await getUserAccess(sessionUser) : null;
   const entitled = !!access && canAccessFamModule(access, course, num);
+  // Preview do dono (proprietário, 21/dez/2026): SÓ a conta dele
+  // (isOwnerEmail — ADMIN_EMAILS; admins concedidos não entram)
+  // abre as lições dos cursos com cadeia para leitura, sem o
+  // desbloqueio por 70%. Verificado AQUI, no servidor, a partir da
+  // sessão — o cliente recebe o booleano já derivado, nunca o
+  // afirma. Abrir não escreve progresso (ver FamLessonFlow).
+  const ownerPreview = isOwnerEmail(sessionUser?.email);
 
   if (!entitled) {
     return (
@@ -221,6 +229,7 @@ export default async function FamLessonsPage({
           <FamLessonFlow
             courseSlug={course.slug}
             moduleId={mod.id}
+            ownerPreview={ownerPreview}
             sections={displaySections.map((s): FlowSection => {
               const m = s.title?.match(/^Lesson\s+(\d+)\.(\d+)/);
               return {
