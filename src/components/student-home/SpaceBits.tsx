@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import type { ReactNode } from 'react';
 
 import { T } from '@/lib/i18n';
+import { groupSpacesByHouse } from '@/lib/spaces';
 import type { UserSpace } from '@/lib/spacesServer';
 
 // Peças partilhadas da Student Home e do My Hangar (Etapa 2 do
@@ -146,6 +148,46 @@ export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: 
           </Link>
         )}
       </div>
+    </div>
+  );
+}
+
+/**
+ * Espaços AGRUPADOS POR CASA (regra do dono, 21/dez/2026): cada casa
+ * é um grupo com o nome da casa como título e TODOS os espaços dela
+ * — a casa mostra o que tem para oferecer, nunca uma lista corrida
+ * misturada. A ordem dentro do grupo é a da lista recebida (a ordem
+ * fixa canónica da read-model). `footer` rende conteúdo por espaço
+ * sob o cartão (ex.: a nota de base partilhada ANAC no My Hangar).
+ */
+export function SpaceGroups({
+  spaces,
+  quiet = false,
+  footer,
+}: {
+  spaces: UserSpace[];
+  quiet?: boolean;
+  footer?: (space: UserSpace) => ReactNode;
+}) {
+  const groups = groupSpacesByHouse(spaces);
+  return (
+    <div className="space-y-6">
+      {groups.map((g) => (
+        <div key={g.house.family} className="space-y-3">
+          <div className="flex items-center gap-2.5">
+            <Image src={g.house.emblem} alt="" width={28} height={28} className="h-7 w-7 shrink-0" aria-hidden />
+            <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{g.house.name}</div>
+          </div>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {g.spaces.map((s) => (
+              <div key={s.def.id}>
+                <SpaceCard space={s} quiet={quiet} />
+                {footer?.(s)}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
     </div>
   );
 }

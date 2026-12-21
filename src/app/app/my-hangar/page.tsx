@@ -5,7 +5,7 @@ import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
-import { SpaceCard } from '@/components/student-home/SpaceBits';
+import { SpaceGroups } from '@/components/student-home/SpaceBits';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,6 +19,9 @@ export const dynamic = 'force-dynamic';
  * (acesso efectivo + actividade) — nunca de recibos; um bundle
  * explode nos espaços dos membros. Ferramentas NÃO são espaços: o
  * Logbook vive em Career & Professional Tools (nota de fecho).
+ * Dentro de cada estado, os espaços são AGRUPADOS POR CASA (regra
+ * do dono, 21/dez/2026): cada casa com o seu nome como título e o
+ * conjunto completo dela — a casa mostra o que tem para oferecer.
  */
 
 function Section({
@@ -89,37 +92,26 @@ export default async function MyHangarPage() {
               <T k="mhNoActive" />
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {model.activeOrdered.map((s) => (
-                <div key={s.def.id}>
-                  <SpaceCard space={s} />
-                  <SharedBaseNote space={s} all={model.spaces} />
-                </div>
-              ))}
-            </div>
+            <SpaceGroups
+              spaces={model.activeOrdered}
+              footer={(s) => <SharedBaseNote space={s} all={model.spaces} />}
+            />
           )}
         </Section>
 
         {model.expired.length > 0 && (
           <Section titleKey="mhExpiredT" descKey="mhExpiredD">
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {model.expired.map((s) => (
-                <div key={s.def.id}>
-                  <SpaceCard space={s} quiet />
-                  <SharedBaseNote space={s} all={model.spaces} />
-                </div>
-              ))}
-            </div>
+            <SpaceGroups
+              spaces={model.expired}
+              quiet
+              footer={(s) => <SharedBaseNote space={s} all={model.spaces} />}
+            />
           </Section>
         )}
 
         {model.available.length > 0 && (
           <Section titleKey="mhAvailableT" descKey="mhAvailableD">
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {model.available.map((s) => (
-                <SpaceCard key={s.def.id} space={s} quiet />
-              ))}
-            </div>
+            <SpaceGroups spaces={model.available} quiet />
           </Section>
         )}
 

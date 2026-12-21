@@ -142,6 +142,51 @@ export function courseSpaceDef(course: {
   };
 }
 
+// ── CASAS — agrupamento de apresentação (refinamento do dono,
+// 21/dez/2026, sobre a regra da ordem fixa do mesmo dia): cada
+// família é uma CASA e as superfícies do aluno (Student Home e
+// My Hangar) mostram os espaços AGRUPADOS POR CASA, com o nome da
+// casa como título de cada grupo — nunca uma lista corrida
+// misturada. A casa mostra TUDO o que tem para oferecer (o conjunto
+// completo com acesso); dentro de cada casa vale a ordem fixa já
+// registada em spacesServer (activeOrdered é a base — agrupar,
+// nunca reordenar nem cortar). Os nomes das casas são as marcas
+// fixas de produto (como os nomes das famílias na cromagem — não
+// traduzidos).
+
+export interface SpaceHouse {
+  family: SpaceFamily;
+  name: string;
+  emblem: string;
+}
+
+/** Ordem das casas = ordem de apresentação em toda a parte. */
+export const SPACE_HOUSES: SpaceHouse[] = [
+  { family: 'ame', name: 'AME One', emblem: '/emblems/ame.png' },
+  { family: 'faa', name: 'FAA One', emblem: '/emblems/faa.png' },
+  { family: 'anac', name: 'ANAC One', emblem: '/emblems/anac.png' },
+  { family: 'easa', name: 'EASA One', emblem: '/emblems/easa.png' },
+  { family: 'fam', name: 'FAM One', emblem: '/emblems/fam.png' },
+  { family: 'training', name: 'Continuing Training', emblem: '/emblems/fam.png' },
+];
+
+export interface SpaceHouseGroup<T> {
+  house: SpaceHouse;
+  spaces: T[];
+}
+
+/**
+ * Agrupa espaços por casa: grupos na ordem de SPACE_HOUSES, espaços
+ * na ordem de entrada dentro de cada casa (a ordem fixa canónica),
+ * casas sem espaços omitidas.
+ */
+export function groupSpacesByHouse<T extends { def: SpaceDef }>(spaces: T[]): SpaceHouseGroup<T>[] {
+  return SPACE_HOUSES.map((house) => ({
+    house,
+    spaces: spaces.filter((s) => s.def.family === house.family),
+  })).filter((g) => g.spaces.length > 0);
+}
+
 /** O Logbook NUNCA é um espaço: nenhum def pode nascer de produtos de logbook. */
 export function isSpaceProduct(productKey: string): boolean {
   const k = productKey.trim().toLowerCase();

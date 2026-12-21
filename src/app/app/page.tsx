@@ -6,7 +6,7 @@ import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
 import { FAMILIES } from '@/lib/families';
-import { ContentLine, ProgressBar, SpaceCard, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
+import { ContentLine, ProgressBar, SpaceGroups, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -294,7 +294,10 @@ export default async function AppHomePage() {
         {/* ── My Hangar — o conjunto COMPLETO dos espaços com acesso,
             na ordem fixa da casa (licenças → FAM → restantes), SEM
             corte nem ordenação por actividade (regra do dono,
-            21/dez/2026: a prévia slice(0,3) escondia a Licence S).
+            21/dez/2026: a prévia slice(0,3) escondia a Licence S),
+            AGRUPADO POR CASA (refinamento do dono, 21/dez/2026):
+            cada casa com o seu nome como título e tudo o que ela
+            oferece — nunca uma lista corrida misturada.
             A actividade recente só alimenta o cartão "Continuar".
             No estado A, honestamente vazio. ── */}
         <section aria-label="My Hangar" className="space-y-3">
@@ -316,11 +319,7 @@ export default async function AppHomePage() {
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {activeOrdered.map((s) => (
-                <SpaceCard key={s.def.id} space={s} />
-              ))}
-            </div>
+            <SpaceGroups spaces={activeOrdered} />
           )}
         </section>
 

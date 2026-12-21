@@ -138,10 +138,16 @@ check('home: conquistas escondidas no estado A',
 // REGRA DO DONO (21/dez/2026): a secção de espaços da home mostra o
 // conjunto COMPLETO com acesso, na ordem fixa (activeOrdered) — a
 // prévia slice(0,3) ordenada por actividade escondia a Licence S.
-check('home: espaços = conjunto completo na ordem fixa (activeOrdered, SEM slice)',
-  home.includes('activeOrdered.map') && !home.includes('active.slice(0, 3)') && !home.includes('active.slice(0,3)'));
+// REFINAMENTO DO DONO (21/dez/2026): agrupado POR CASA
+// (SpaceGroups sobre activeOrdered) — cada casa com o seu nome como
+// título e tudo o que ela oferece, nunca uma lista corrida.
+check('home: espaços = conjunto completo na ordem fixa, agrupados por casa (SEM slice)',
+  home.includes('spaces={activeOrdered}') && !home.includes('active.slice(0, 3)') && !home.includes('active.slice(0,3)'));
 check('read-model: activeOrdered existe (licenças → FAM → Training)',
   spacesServer.includes('activeOrdered') && spacesServer.includes('byCanonicalOrder'));
+check('casas: SPACE_HOUSES + groupSpacesByHouse registados em lib/spaces (6 casas, ordem fixa)',
+  spaces.includes('SPACE_HOUSES') && spaces.includes('groupSpacesByHouse') &&
+  spaces.includes("family: 'ame'") && spaces.includes("family: 'training'"));
 
 /* (5) My Hangar */
 check('my-hangar: três secções (active/expired/available)',
@@ -152,8 +158,9 @@ check('my-hangar: nota de fecho — ferramentas não são espaços',
   myHangar.includes('mhToolsNote'));
 check('my-hangar: base partilhada ANAC como ligação (mhSharedBasePre)',
   myHangar.includes('mhSharedBasePre'));
-check('my-hangar: Active na ordem fixa da casa (activeOrdered)',
-  myHangar.includes('model.activeOrdered.map'));
+check('my-hangar: Active na ordem fixa, agrupado por casa (SpaceGroups sobre activeOrdered)',
+  myHangar.includes('spaces={model.activeOrdered}') && myHangar.includes('spaces={model.expired}') &&
+  myHangar.includes('spaces={model.available}'));
 
 /* (6) sidebar */
 check('sidebar: My Hangar → rota real + espaços via /api/me/spaces',

@@ -78,6 +78,9 @@ export interface StudentHomeModel {
    * depois os cursos FAM, depois os Training. A actividade recente
    * NUNCA decide quem aparece nem a ordem de apresentação — só o
    * cartão "Continuar a aprender" (focus).
+   * Refinamento do mesmo dia: a apresentação AGRUPA POR CASA
+   * (lib/spaces groupSpacesByHouse sobre esta lista) — cada casa
+   * com o seu nome como título e tudo o que ela oferece.
    */
   activeOrdered: UserSpace[];
   expired: UserSpace[];
