@@ -12,10 +12,11 @@
 // FAM One: os cursos de aeronaves NÃO passavam por esta revisão —
 // compravam-se directo ao Stripe a partir da página do curso
 // (FamBuyButton). Entram agora no seletor como o quinto bloco, com o
-// MESMO /api/checkout por trás (compra única, 6 meses). Os cursos
-// Training (HF1/DGR/CS1/Insp1) NÃO entram: são gratuitos na fundação
-// (Alternativa F) e não têm preço Stripe — vender aqui o que não se
-// vende seria o bug clássico da casa.
+// MESMO /api/checkout por trás (compra única, 6 meses).
+// Training (21/dez/2026): os 6 cursos Training ganham bloco próprio
+// + o pacote — rota de compra pela primeira vez (antes abriam com o
+// acesso do curso; a Alternativa F fechou a 21/dez). O HF1 NÃO
+// entra: é a demo da casa, não se vende.
 //
 // Ajustes do veredicto de UX (15/dez/2026, aprovados pelo
 // proprietário): sub-grupos visuais (Licenças / Pacote / Logbook —
@@ -26,6 +27,7 @@
 import { FAMILIES, type FamilyId } from './families';
 import {
   FAM_COURSES,
+  isDemoCourse,
   isFoundingFreeCourse,
   isTrainingCourse,
 } from './fam/courses';
@@ -39,7 +41,7 @@ export interface CheckoutGroup {
 }
 
 export interface CheckoutBlock {
-  family: FamilyId | 'courses';
+  family: FamilyId | 'courses' | 'training';
   /** Chave i18n do cabeçalho do bloco. */
   headerKey: DictKey;
   /** Chave i18n da descrição de uma linha sob o cabeçalho. */
@@ -100,6 +102,15 @@ export function purchasableFamProducts(): string[] {
 
 const COURSE_PRODUCTS = ['english', 'math', 'metrology', 'english-bundle', 'licence-math-bundle', 'math-bundle'];
 
+/** Cursos Training compráveis: os 6 pagos (o HF1 é demo, fora). */
+export function purchasableTrainingProducts(): string[] {
+  return FAM_COURSES.filter(
+    (c) => isTrainingCourse(c) && !isDemoCourse(c),
+  ).map((c) => c.product);
+}
+
+const TRAINING_PRODUCTS = [...purchasableTrainingProducts(), 'training-bundle'];
+
 export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
   ...FAMILIES.map((family) => {
   const products =
@@ -117,6 +128,16 @@ export const CHECKOUT_BLOCKS: CheckoutBlock[] = [
         : groupsFor(family.products),
   };
   }),
+  {
+    family: 'training',
+    headerKey: 'coBlockTraining',
+    descKey: 'coBlockTrainingDesc',
+    products: TRAINING_PRODUCTS,
+    groups: [
+      { labelKey: 'coGroupCourses', products: purchasableTrainingProducts() },
+      { labelKey: 'coGroupBundle', products: ['training-bundle'] },
+    ],
+  },
   {
     family: 'courses',
     headerKey: 'coBlockCourses',

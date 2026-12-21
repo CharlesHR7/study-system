@@ -22,6 +22,7 @@ import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import { SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
 import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
+import { oneTimePriceOf } from '@/lib/checkoutClient';
 import FinalTestCard from '@/components/fam/FinalTestCard';
 import RelatedCases from '@/components/cases/RelatedCases';
 import { LevelPin } from '@/components/hub/LevelPin';
@@ -57,9 +58,9 @@ export default function CoursePageClient({ slug }: { slug: string }) {
   // (hoje só o HF1) é a MONTRA — selo "Curso demo" em vez de "amostra
   // grátis", e os módulos na grelha visual do mock das casas.
   const isDemoCourse = isDemoCourseFn(course);
-  // Training fechado (21/dez/2026): abre com o acesso do curso — sem
-  // preço nem botão de compra (decisão comercial do dono pendente).
-  const closedTraining = isTrainingCourse(course) && !isDemoCourse;
+  // Training VENDE desde 21/dez/2026 (tabela final do dono): os
+  // cursos Training têm preço e botão de compra como os FAM — só o
+  // curso demo (HF1) não se vende.
   const moduleTitle = (m: (typeof course.modules)[number]) =>
     lang === 'pt' || lang === 'es' || lang === 'fr'
       ? (m.titleByLang?.[lang] ?? m.title)
@@ -143,15 +144,10 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                 <span className="inline-flex items-center gap-1 rounded-full border border-sky-400/40 bg-sky-400/10 px-3 py-1 font-semibold text-sky-300">
                   <Sparkles className="h-3 w-3" /> {t('fmDemoCourse')}
                 </span>
-              ) : premium ? null : closedTraining ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-semibold text-emerald-300">
-                  <Sparkles className="h-3 w-3" /> {t('fmCourseAccessNote')}
-                </span>
-              ) : (
+              ) : premium ? null : (
                 <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/50 bg-amber-400/10 px-3 py-1 font-semibold text-amber-200">
                   <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
-                  {course.foundingPrice} ({t('fmFoundingWord')} · <s>{course.price}</s> ·{' '}
-                  {t('prSaveSmall')})
+                  {oneTimePriceOf(course.product) ?? course.price}
                 </span>
               )}
             </div>
@@ -159,8 +155,8 @@ export default function CoursePageClient({ slug }: { slug: string }) {
 
           {/* Único CTA de compra da página (não-owners): o mesmo
               FamBuyButton do LockedCard — uma implementação só.
-              Training fechado e curso demo não têm compra: sem botão. */}
-          {ready && !premium && !closedTraining && !isDemoCourse ? (
+              Só o curso demo não tem compra: sem botão. */}
+          {ready && !premium && !isDemoCourse ? (
             <div className="pt-1">
               <FamBuyButton course={course} />
             </div>

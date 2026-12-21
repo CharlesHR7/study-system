@@ -11,10 +11,9 @@
 // como LINHA DE TEXTO com link sob o cartão, nunca como segundo botão.
 //
 // Estados:
-// - Não tem o passe → o cartão de venda (preço fundador grande +
-//   regular riscado + selo do corte EXATO, tudo do registro único
-//   lib/families; forma único × mensal dentro do cartão, só quando o
-//   produto tem mensal — prova avulsa do FAA não tem).
+// - Não tem o passe → o cartão de venda (preço único grande, tudo
+//   do registro único lib/families; forma único × mensal dentro do
+//   cartão — desde 21/dez/2026 todos os produtos têm mensal).
 // - Já tem o passe → só uma LINHA DE ESTADO fina (nome + vigência),
 //   sem cartão, sem botão. Venda some quando a compra acontece.
 // - Carregando / snapshot indisponível → nada (nunca oferecer compra a
@@ -29,7 +28,6 @@ import { useLang, type DictKey } from '@/lib/i18n';
 import {
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
-  REGULAR_PRICE,
   checkoutReviewHref,
   hasMonthly,
   type CheckoutPlan,
@@ -39,7 +37,6 @@ import {
   bundleProduct,
   bundleSaveVsSeparately,
   getProduct,
-  oneTimeCut,
 } from '@/lib/families';
 import {
   getLicenseExperience,
@@ -75,7 +72,7 @@ const TITLE_KEY: Partial<Record<CheckoutProduct, DictKey>> = {
   'easa-b3': 'apEasaB3Name',
 };
 
-// Nome curto pro rótulo do botão ("Unlock M — C$98.40", design 6.1).
+// Nome curto pro rótulo do botão ("Unlock M — C$128.20", design 6.1).
 // Letras de licença e nomes das provas FAA são nomes próprios, iguais
 // nos três idiomas; Balloons vem do dicionário.
 const SHORT_NAME: Partial<Record<CheckoutProduct, string>> = {
@@ -169,8 +166,6 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
     effPlan === 'monthly'
       ? `${MONTHLY_PRICE[productId]}${t('stPerMonth')}`
       : ONE_TIME_PRICE[productId];
-  const regular = effPlan === 'one-time' ? REGULAR_PRICE[productId] : undefined;
-  const cut = effPlan === 'one-time' ? oneTimeCut(product, lang) : null;
 
   const title =
     productId === 'regs'
@@ -200,18 +195,10 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
               {t('ucPremium').toUpperCase()}
             </span>
           </div>
-          {cut ? (
-            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
-              −{cut}
-            </span>
-          ) : null}
         </div>
 
         <div className="mt-3 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
           <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{price}</span>
-          {regular ? (
-            <s className="text-base font-medium text-[#94a3b8]">{regular}</s>
-          ) : null}
         </div>
 
         {effPlan === 'monthly' ? (
@@ -220,7 +207,7 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
           </div>
         ) : (
           <div className="mt-1 text-sm text-[#64748b]">
-            {t('fmFoundingPrice')} · {t('plOneTimeLabel')}
+            {t('plOneTimeLabel')}
           </div>
         )}
 
@@ -233,7 +220,7 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
             <PlanOption
               active={effPlan === 'one-time'}
               onSelect={() => setPlan('one-time')}
-              title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[productId]}`}
+              title={`${t('plPassOneTime')} — ${ONE_TIME_PRICE[productId]}`}
               subtitle={t('plOneTimeLabel')}
             />
             <PlanOption
@@ -264,7 +251,7 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
         <p className="px-1 text-sm text-[#64748b]">
           {fill(t('ucBundleLine'), {
             name: t(bundleNameKey),
-            price: bundle.oneTime.founding,
+            price: bundle.oneTime.price,
             save: bundleSave,
             count: bundle.bundleOf?.length ?? 0,
           })}{' '}

@@ -1,6 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES, ALL_ANAC_LICENCES, ALL_EASA_LICENCES } from '@/lib/stripe';
+import { getStripe, ALL_LICENCES } from '@/lib/stripe';
 import {
   classifyRefund,
   revokedEntitlementUpdate,
@@ -44,10 +44,6 @@ import { notifyOwnerOfPurchase } from '@/lib/purchaseNotify';
 // dela concede [a habilitação, o Básico]; o Básico avulso concede só
 // ele.
 const grantTargets = grantTargetsFor;
-
-function isBundleLicence(licence: string | null | undefined): boolean {
-  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle' || licence === 'easa-bundle' || licence === 'english-bundle' || licence === 'math-bundle' || licence === 'licence-math-bundle';
-}
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
 //
@@ -698,14 +694,15 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
           where: { userId, logbook: true },
           data: { logbookExpiresAt: periodEnd },
         });
-      } else if (
-        licence &&
-        (isBundleLicence(licence) ||
-          ALL_LICENCES.includes(licence) ||
-          ALL_FAA_LICENCES.includes(licence) ||
-          ALL_ANAC_LICENCES.includes(licence) ||
-          ALL_EASA_LICENCES.includes(licence))
-      ) {
+      } else if (licence) {
+        // Generalizado a 21/dez/2026 (tabela final: mensal em TUDO):
+        // qualquer produto com plano mensal renova as linhas
+        // 'monthly' dos seus alvos pelo novo fim de período — antes
+        // a lista fechada (licenças/bundles) deixava de fora os
+        // mensais novos: FAM aeronave, cursos Training e pacote,
+        // Skills avulsos (english/math/metrology). Os alvos vêm de
+        // grantTargetsFor, a mesma fonte da concessão; produto
+        // desconhecido concede [ele próprio] e não casa linha nenhuma.
         const targets = grantTargets(licence);
         await prisma.licenseEntitlement.updateMany({
           where: { userId, licenseId: { in: targets }, planType: 'monthly' },
@@ -729,14 +726,12 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
     const sub: any = event.data.object;
     const userId = sub?.metadata?.userId;
     const licence = sub?.metadata?.licence;
-    if (
-      userId &&
-      (isBundleLicence(licence) ||
-        ALL_LICENCES.includes(licence) ||
-        ALL_FAA_LICENCES.includes(licence) ||
-        ALL_ANAC_LICENCES.includes(licence) ||
-        ALL_EASA_LICENCES.includes(licence))
-    ) {
+    if (userId && licence && licence !== 'logbook') {
+      // Generalizado a 21/dez/2026 como o subscription.updated
+      // acima: o fim de QUALQUER assinatura mensal rebaixa as
+      // linhas 'monthly' dos alvos do produto (grantTargetsFor).
+      // O logbook (anual ou o mensal novo) mantém o ramo próprio
+      // no else-if abaixo.
       // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
       // pra basic (bundle → as 5; faa-bundle → as 3 provas; anac-bundle
       // → os 4 módulos; easa-bundle → as 4 trilhas; english-bundle →

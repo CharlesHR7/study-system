@@ -82,13 +82,14 @@ ok(src('src/lib/metrologyAccess.ts').includes("licenseId: 'metrology'"), 'entitl
 ok(src('src/lib/metrologyAccess.ts').includes('isSiteAdmin') && src('src/lib/metrologyAccess.ts').includes("'blanket'"),
   'dono/admin/validador pleno direto');
 ok(src('src/lib/stripe.ts').includes("metrology: 'STRIPE_PRICE_METROLOGY'"), 'env STRIPE_PRICE_METROLOGY');
-ok(!src('src/lib/stripe.ts').includes('STRIPE_PRICE_METROLOGY_MONTHLY'), 'sem mensal avulso');
+ok(src('src/lib/stripe.ts').includes('STRIPE_PRICE_METROLOGY_MONTHLY'), 'mensal avulso C$5.90 (tabela final 21/dez/2026)');
 ok(src('src/lib/checkoutClient.ts').includes("metrology: 'C$39.90'"), 'checkoutClient C$39.90');
 ok(src('src/components/metrology/MetrologyBuy.tsx').includes("startCheckout('metrology', 'one-time')")
-  && src('src/components/metrology/MetrologyBuy.tsx').includes('C$39,90'), 'MetrologyBuy avulso 39,90');
+  && src('src/components/metrology/MetrologyBuy.tsx').includes("startCheckout('metrology', 'monthly')")
+  && src('src/components/metrology/MetrologyBuy.tsx').includes('C$39,90'), 'MetrologyBuy avulso 39,90 + mensal 5,90');
 ok(src('src/app/metrology-for-mechanics/page.tsx').includes('C$39,90')
   && src('src/app/metrology-for-mechanics/page.tsx').includes('<MetrologyHero />'), 'página pública preço + hero');
-ok(src('src/app/pricing/page.tsx').includes("buy('metrology', 'one-time'")
+ok(src('src/app/pricing/page.tsx').includes("skillFooter('metrology'")
   && src('src/app/pricing/page.tsx').includes('pvBundleNoMetrology'), 'pricing cartão + bundles sem Metrology');
 ok(src('src/components/layout/AppSidebar.tsx').includes("'SHELF 09'")
   && src('src/components/layout/AppSidebar.tsx').includes('ROUTES.metrology'), 'sidebar Shelf 09');

@@ -10,10 +10,11 @@ import { useLang, type DictKey } from '@/lib/i18n';
 import {
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
-  REGULAR_PRICE,
   hasMonthly,
   isMonthlyOnly,
+  monthlyPriceOf,
   normalizeCheckoutProduct,
+  oneTimePriceOf,
   startCheckout,
   type CheckoutPlan,
   type CheckoutProduct,
@@ -24,15 +25,15 @@ import {
   isCheckoutSelectable,
   isFamProduct,
 } from '@/lib/checkoutGroups';
-import { getProduct } from '@/lib/families';
 import { FAM_COURSES } from '@/lib/fam/courses';
+import { isTrainingProduct } from '@/lib/purchaseRules';
 import {
   getLicenseExperience,
   getProductTier,
   getStudentState,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { activeCoverage, grantTargetsFor } from '@/lib/purchaseRules';
+import { activeCoverage, grantTargetsFor, TRAINING_COURSE_PRODUCTS } from '@/lib/purchaseRules';
 import { PlanOption } from '@/components/student/PlansSection';
 
 import { Button } from '@/components/ui/button';
@@ -43,8 +44,8 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
  * da página pública /pricing. O produto e a forma (único × mensal)
  * chegam JÁ escolhidos na página pública (?product=&plan=) e aparecem
  * selecionados aqui — o comprador confirma ou troca NESTA tela, com o
- * preço fundador sempre visível, e UM botão leva ao /api/checkout de
- * sempre (Stripe). O que está selecionado aqui é exatamente o que é
+ * preço sempre visível, e UM botão leva ao /api/checkout de sempre
+ * (Stripe). O que está selecionado aqui é exatamente o que é
  * cobrado: nada de default escondido herdado de outro cartão.
  *
  * Sem sessão, o middleware desvia pro login com este endereço no
@@ -117,6 +118,8 @@ function productName(t: TFn, p: string): string {
       return t('pvBundleMathT');
     case 'math-bundle':
       return t('pvBundleAllT');
+    case 'training-bundle':
+      return t('pvTrainingBundleT');
     default:
       // Cursos FAM: o título vem do registro de cursos (metadata),
       // como no catálogo e no /pricing — não há chave i18n por curso.
@@ -124,20 +127,20 @@ function productName(t: TFn, p: string): string {
   }
 }
 
-function oneTimePriceOf(p: string): string {
-  if (isFamProduct(p)) return getProduct(p)?.product.oneTime?.founding ?? '';
-  return ONE_TIME_PRICE[p as CheckoutProduct];
-}
-
-function regularPriceOf(p: string): string | undefined {
-  if (isFamProduct(p)) return getProduct(p)?.product.oneTime?.regular;
-  return REGULAR_PRICE[p as CheckoutProduct];
-}
-
 function productRowSubtitle(t: TFn, p: string): string {
-  if (isFamProduct(p)) return `${t('coOneTime6')} ${oneTimePriceOf(p)}`;
+  // FAM aeronave: passe de 6 meses; Training: 12 meses (tabela final
+  // 21/dez/2026 — ambos com mensal, mostrado na mesma linha).
+  if (isFamProduct(p)) {
+    const label = isTrainingProduct(p) ? t('plOneTimeLabel') : t('coOneTime6');
+    const monthly = monthlyPriceOf(p);
+    return monthly
+      ? `${label} ${oneTimePriceOf(p) ?? ''} · ${t('stMonthly')} ${monthly}${t('stPerMonth')}`
+      : `${label} ${oneTimePriceOf(p) ?? ''}`;
+  }
   const cp = p as CheckoutProduct;
-  if (cp === 'logbook') return `${ONE_TIME_PRICE[cp]} · ${t('coLogbookNote')}`;
+  if (cp === 'logbook') {
+    return `${ONE_TIME_PRICE[cp]} · ${t('coLogbookNote')} · ${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
+  }
   if (isMonthlyOnly(cp)) return `${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
   if (hasMonthly(cp)) {
     return `${t('plOneTimeLabel')} ${ONE_TIME_PRICE[cp]} · ${t('stMonthly')} ${MONTHLY_PRICE[cp]}${t('stPerMonth')}`;
@@ -169,6 +172,11 @@ function isOwned(student: StudentState | null, p: string): boolean {
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
     );
   }
+  if (p === 'training-bundle') {
+    return TRAINING_COURSE_PRODUCTS.every(
+      (k) => getLicenseExperience(student, k)?.plan === 'premium',
+    );
+  }
   if (p === 'english-bundle' || p === 'math-bundle' || p === 'licence-math-bundle') {
     const keys =
       p === 'math-bundle'
@@ -190,7 +198,7 @@ function isOwned(student: StudentState | null, p: string): boolean {
 // do aluno — a MESMA régua pura do servidor (lib/purchaseRules). A UI
 // só antecipa o que o servidor vai decidir: mensal bloqueado com
 // passe único activo; único sobre mensal activo = upgrade.
-function coverageFor(student: StudentState | null, p: CheckoutProduct) {
+function coverageFor(student: StudentState | null, p: string) {
   if (!student) return { oneTimeTargets: [] as string[], monthlyTargets: [] as string[] };
   const targets = grantTargetsFor(p);
   const rows = targets.map((id) => {
@@ -245,8 +253,7 @@ function CheckoutReview() {
     : 'm';
   const initialPlan: CheckoutPlan =
     isMonthlyOnly(initialProduct) ||
-    (params?.get('plan') === 'monthly' &&
-      hasMonthly(initialProduct as CheckoutProduct))
+    (params?.get('plan') === 'monthly' && hasMonthly(initialProduct))
       ? 'monthly'
       : 'one-time';
 
@@ -285,10 +292,12 @@ function CheckoutReview() {
   const [renewalWaived, setRenewalWaived] = useState(false);
   const [renewalConfirmed, setRenewalConfirmed] = useState(false);
 
-  // Produto sem mensal (logbook, FAM) nunca fica com 'monthly' selecionado.
+  // Produto sem mensal nunca fica com 'monthly' selecionado (desde
+  // 21/dez/2026 todos os produtos vendidos têm mensal; a régua fica
+  // para produtos futuros sem mensal).
   useEffect(() => {
     if (isMonthlyOnly(product)) setPlan('monthly');
-    else if (!hasMonthly(product as CheckoutProduct)) setPlan('one-time');
+    else if (!hasMonthly(product)) setPlan('one-time');
   }, [product]);
 
   useEffect(() => {
@@ -302,12 +311,11 @@ function CheckoutReview() {
     };
   }, []);
 
-  // Cobertura (upgrade/renovação/bloqueios) é régua dos passes de
-  // licença; um curso FAM selecionado não tem cobertura nem mensal.
-  const famSelected = isFamProduct(product);
-  const cov = famSelected
-    ? { oneTimeTargets: [] as string[], monthlyTargets: [] as string[] }
-    : coverageFor(student, product as CheckoutProduct);
+  // Cobertura (upgrade/renovação/bloqueios): desde 21/dez/2026 os
+  // cursos FAM/Training também têm mensal e passe — a mesma régua
+  // pura corre para eles (alvos = o próprio produto; pacote Training
+  // = os 6 cursos), como no servidor.
+  const cov = coverageFor(student, product);
   const monthlyBlocked = cov.oneTimeTargets.length > 0;
   const hasMonthlyCoverage = cov.monthlyTargets.length > 0;
   // Extensão do dono (3/dez/2026, 15:58): segundo mensal bloqueado —
@@ -324,7 +332,12 @@ function CheckoutReview() {
   }, [monthlyBlocked, monthlyDuplicate, plan]);
 
   const owned = isOwned(student, product) && !hasMonthlyCoverage;
-  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook' && product !== 'english' && product !== 'math' && product !== 'metrology';
+  // Desde 21/dez/2026 english/math/metrology TÊM mensal avulso: o
+  // passe único sobre o mensal avulso é upgrade como outro qualquer
+  // (a exclusão antiga existia porque o mensal deles só vivia em
+  // bundle — nesse caso a decisão do servidor é bloqueio de overlap,
+  // e a cotação responde isUpgrade=false, sem painel enganador).
+  const isUpgrade = plan === 'one-time' && hasMonthlyCoverage && product !== 'logbook';
   const selectedBlocked = plan === 'monthly' && (monthlyBlocked || monthlyDuplicate);
 
   // A conta do upgrade vem do servidor (valores reais da subscrição);
@@ -418,25 +431,33 @@ function CheckoutReview() {
   }, [isRenewal, product]);
   const showRenewal = isRenewal && !renewalWaived;
 
-  const monthly = plan === 'monthly' && hasMonthly(product as CheckoutProduct);
+  const monthly = plan === 'monthly' && hasMonthly(product);
   const upgradeFinalLabel =
     isUpgrade && quote?.finalCents !== null && quote?.finalCents !== undefined
       ? fmtMoney(quote.finalCents, quote.currency, lang)
       : null;
   const priceLabel = upgradeFinalLabel ?? (monthly
-    ? `${MONTHLY_PRICE[product as CheckoutProduct]}${t('stPerMonth')}`
-    : oneTimePriceOf(product));
-  const regular = !monthly && !isUpgrade ? regularPriceOf(product) : undefined;
+    ? `${monthlyPriceOf(product)}${t('stPerMonth')}`
+    : oneTimePriceOf(product) ?? '');
   // O prazo de acesso dito com todas as letras: passe único = 12 meses
   // da compra, NÃO vitalício; mensal = assinatura que renova; logbook
-  // = assinatura anual; curso FAM = 6 meses da compra.
-  const periodNote = famSelected
-    ? t('coAccess6')
-    : product === 'logbook'
-      ? t('coLogbookNote')
-      : monthly
+  // = assinatura anual ou mensal; curso FAM = 6 meses da compra;
+  // curso Training = 12 meses da compra.
+  const periodNote = isTrainingProduct(product)
+    ? monthly
+      ? t('acnPlanMonthly')
+      : t('coAccess12')
+    : isFamProduct(product)
+      ? monthly
         ? t('acnPlanMonthly')
-        : t('coAccess12');
+        : t('coAccess6')
+      : product === 'logbook'
+        ? monthly
+          ? t('acnPlanMonthly')
+          : t('coLogbookNote')
+        : monthly
+          ? t('acnPlanMonthly')
+          : t('coAccess12');
 
   async function proceed() {
     setLoading(true);
@@ -539,7 +560,7 @@ function CheckoutReview() {
             </div>
           </div>
 
-          {hasMonthly(product as CheckoutProduct) ? (
+          {hasMonthly(product) ? (
             <div>
               <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                 {t('plChoosePlan')}
@@ -549,15 +570,19 @@ function CheckoutReview() {
                   <PlanOption
                     active={plan === 'one-time'}
                     onSelect={() => setPlan('one-time')}
-                    title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product as CheckoutProduct]}`}
-                    subtitle={t('plOneTimeLabel')}
+                    title={`${t('plPassOneTime')} — ${oneTimePriceOf(product) ?? ''}`}
+                    subtitle={
+                      isFamProduct(product) && !isTrainingProduct(product)
+                        ? t('coOneTime6')
+                        : t('plOneTimeLabel')
+                    }
                   />
                 ) : null}
                 <div className={monthlyBlocked || monthlyDuplicate ? 'pointer-events-none opacity-50' : undefined}>
                   <PlanOption
                     active={plan === 'monthly'}
                     onSelect={() => setPlan('monthly')}
-                    title={`${t('stMonthly')} — ${MONTHLY_PRICE[product as CheckoutProduct]}${t('stPerMonth')}`}
+                    title={`${t('stMonthly')} — ${monthlyPriceOf(product)}${t('stPerMonth')}`}
                     subtitle={t('acnPlanMonthly')}
                   />
                 </div>
@@ -580,9 +605,6 @@ function CheckoutReview() {
               <span className="font-mono text-2xl font-bold text-[#0b1e3a]">
                 {priceLabel}
               </span>
-              {regular ? (
-                <s className="text-sm font-medium text-[#94a3b8]">{regular}</s>
-              ) : null}
             </div>
             <div className="mt-1 text-sm text-[#334155]">
               {productName(t, product)} · {periodNote}

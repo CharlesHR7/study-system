@@ -526,7 +526,8 @@ check('checkout route surfaces MATH_BUNDLE_ACTIVE',
 {
   const webhookSrc = fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8');
   check('webhook treats math-bundle as a bundle licence (subscription updated/deleted)',
-    webhookSrc.includes("licence === 'math-bundle'"));
+    webhookSrc.includes('grantTargets(licence)') &&
+      webhookSrc.includes('Generalizado a 21/dez/2026'));
   check('webhook monthly downgrade/renewal touches ONLY planType monthly rows (one-time math pass never shortened)',
     (webhookSrc.match(/planType: 'monthly'/g) ?? []).length >= 2);
 }
@@ -604,7 +605,7 @@ check('checkoutClient: licence-math-bundle C$14.90 one-time + monthly',
 check('checkout route surfaces LICENCE_MATH_BUNDLE_ACTIVE',
   fs.readFileSync('src/app/api/checkout/route.ts', 'utf8').includes('LICENCE_MATH_BUNDLE_ACTIVE'));
 check('webhook treats licence-math-bundle as a bundle licence',
-  fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8').includes("licence === 'licence-math-bundle'"));
+  fs.readFileSync('src/app/api/stripe/webhook/route.ts', 'utf8').includes('grantTargets(licence)'));
 
 /* ---- Metrology for Mechanics (20 Dec 2026) ----
    Standalone one-time C$39.90/12mo granting only 'metrology';
@@ -612,7 +613,8 @@ check('webhook treats licence-math-bundle as a bundle licence',
    math-bundle): never blocked, never cancels a bundle, and a
    bundle subscription ending/renewing never touches the
    'metrology' one-time row (outside every bundle's targets +
-   webhook planType 'monthly' filter). No monthly standalone. */
+   webhook planType 'monthly' filter). Monthly standalone
+   C$5.90 added 21 Dec 2026 (final table: monthly on everything). */
 console.log('metrology guard:');
 check('metrology → [metrology]', JSON.stringify(lib.grantTargetsFor('metrology')) === JSON.stringify(['metrology']));
 check('bundles unchanged, none grants metrology',
@@ -641,12 +643,12 @@ check('no bundle sub is cancelled by the metrology add-on purchase',
   ['english-bundle', 'licence-math-bundle', 'math-bundle'].every(
     (p) => lib.selectMonthlyCancellations([sub('sub_x', p)], 'metrology').length === 0));
 /* wiring pins */
-check('stripe env STRIPE_PRICE_METROLOGY (no monthly env)',
+check('stripe env STRIPE_PRICE_METROLOGY + monthly env (21/dez/2026)',
   fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("metrology: 'STRIPE_PRICE_METROLOGY'") &&
-    !fs.readFileSync('src/lib/stripe.ts', 'utf8').includes('STRIPE_PRICE_METROLOGY_MONTHLY'));
-check('checkoutClient: metrology C$39.90, no monthly price',
+    fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("metrology: 'STRIPE_PRICE_METROLOGY_MONTHLY'"));
+check('checkoutClient: metrology C$39.90 + monthly C$5.90 (21/dez/2026)',
   fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("metrology: 'C$39.90'") &&
-    !fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("out['metrology']"));
+    fs.readFileSync('src/lib/checkoutClient.ts', 'utf8').includes("out['metrology'] = 'C$5.90'"));
 check('serverAuth override list includes metrology',
   fs.readFileSync('src/lib/serverAuth.ts', 'utf8').includes("'english', 'math', 'metrology', 'faa-general'"));
 {
@@ -655,6 +657,40 @@ check('serverAuth override list includes metrology',
     webhookSrc.includes("linha 'metrology'") &&
       (webhookSrc.match(/planType: 'monthly'/g) ?? []).length >= 2);
 }
+
+/* ---- Mensal AVULSO das Skills + Training (21 Dec 2026) ----
+   Final table: english/math/metrology get a standalone monthly
+   (C$5.90). A lone english monthly row (NO m row) is NOT a bundle:
+   the one-time english pass is a plain upgrade (discount + cancel),
+   and buying M one-time does not touch it. Training sells for the
+   first time: 6 courses + bundle, 12-month passes (FAM aircraft
+   stays 6). */
+console.log('standalone-skill-monthly + training guard:');
+const engMonthlyAlone = [row('english', 'monthly', T0 + 20 * DAY)];
+check('standalone english monthly → english one-time is UPGRADE (not bundle-blocked)',
+  lib.evaluatePurchase({ rows: engMonthlyAlone, product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'upgrade');
+check('standalone english monthly → M one-time ALLOWED (no overlap)',
+  lib.evaluatePurchase({ rows: engMonthlyAlone, product: 'm', plan: 'one-time', nowMs: T0 }).kind === 'allow');
+check('standalone english monthly → english monthly duplicate blocked',
+  lib.evaluatePurchase({ rows: engMonthlyAlone, product: 'english', plan: 'monthly', nowMs: T0 }).kind === 'block-monthly-duplicate');
+check('standalone english+math monthlies (no M) → math one-time is UPGRADE',
+  lib.evaluatePurchase({ rows: [...engMonthlyAlone, row('math', 'monthly', T0 + 20 * DAY)], product: 'math', plan: 'one-time', nowMs: T0 }).kind === 'upgrade');
+check('english-bundle monthly (m+english) → english one-time STILL bundle-blocked',
+  lib.evaluatePurchase({ rows: engBundleMonthly, product: 'english', plan: 'one-time', nowMs: T0 }).kind === 'block-english-bundle-overlap');
+check('standalone english sub IS cancelled by the english one-time upgrade (subset rule)',
+  JSON.stringify(lib.selectMonthlyCancellations([sub('sub_eng', 'english')], 'english')) === JSON.stringify(['sub_eng']));
+check('training-bundle → the 6 training courses',
+  JSON.stringify(lib.grantTargetsFor('training-bundle')) === JSON.stringify(['fam-dgr1', 'fam-cs1', 'fam-insp1', 'fam-fts1', 'fam-ewis1', 'fam-wops1']));
+check('passDurationMonths: training courses + bundle 12, FAM aircraft 6',
+  lib.passDurationMonths('fam-dgr1') === 12 && lib.passDurationMonths('training-bundle') === 12 && lib.passDurationMonths('fam-a320') === 6);
+check('stripe envs: training one-time + monthly + bundle',
+  fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("'fam-dgr1': 'STRIPE_PRICE_TRAINING_DGR1'") &&
+    fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("'fam-dgr1': 'STRIPE_PRICE_TRAINING_DGR1_MONTHLY'") &&
+    fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("'training-bundle': 'STRIPE_PRICE_TRAINING_BUNDLE'") &&
+    fs.readFileSync('src/lib/stripe.ts', 'utf8').includes("'training-bundle': 'STRIPE_PRICE_TRAINING_BUNDLE_MONTHLY'"));
+check('stripe envs: new monthlies (faa/anac singles, fam, skills, logbook)',
+  ['STRIPE_PRICE_FAA_GENERAL_MONTHLY', 'STRIPE_PRICE_ANAC_CELULA_MONTHLY', 'STRIPE_PRICE_FAM_A220_MONTHLY', 'STRIPE_PRICE_ENGLISH_MONTHLY', 'STRIPE_PRICE_MATH_MONTHLY', 'STRIPE_PRICE_LOGBOOK_MONTHLY']
+    .every((e) => fs.readFileSync('src/lib/stripe.ts', 'utf8').includes(e)));
 
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);

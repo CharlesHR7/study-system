@@ -13,7 +13,7 @@ import {
   licenceProducts,
   bundleProduct,
   familyUniqueQuestions,
-  minOneTimeFounding,
+  minOneTimePrice,
   type Family,
 } from '@/lib/families';
 import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
@@ -122,7 +122,7 @@ export default function CatalogPage() {
   const fam = getFamily('fam');
   const famCourses = FAM_COURSES.filter((c) => !isTrainingCourse(c));
   const trainingCourses = FAM_COURSES.filter((c) => isTrainingCourse(c));
-  const famFrom = minOneTimeFounding(fam);
+  const famFrom = minOneTimePrice(fam);
 
   const bundlePriceLine = (product: 'bundle' | 'faa-bundle' | 'anac-bundle' | 'easa-bundle') =>
     `${ONE_TIME_PRICE[product]} · ${MONTHLY_PRICE[product]}${t('stPerMonth')}`;
@@ -221,7 +221,7 @@ export default function CatalogPage() {
           <div className="grid items-stretch gap-6 md:grid-cols-2">
             {licenceFamilies.map((f) => {
               const licences = licenceProducts(f);
-              const from = minOneTimeFounding(f);
+              const from = minOneTimePrice(f);
               const counts =
                 f.id === 'faa'
                   ? `${licences.length} ${t('pvExams')} · ${fmtNum(familyUniqueQuestions(f))} ${t('pvQuestions')}`

@@ -109,17 +109,12 @@ export function pathVolume(
 export function shelfPricing(licence: SheetLicence): ShelfPricing {
   const family = getFamily(licence);
   const bundle = bundleProduct(family);
-  const founding = new Date() <= new Date('2027-05-31T23:59:59');
+  // Preço único (tabela final 21/dez/2026): sem par fundador/regular
+  // e sem data de virada — o registro já traz O preço.
   let bundlePriceLine: string | undefined;
   if (bundle?.oneTime) {
-    const oneTime = founding
-      ? bundle.oneTime.founding
-      : (bundle.oneTime.regular ?? bundle.oneTime.founding);
-    const monthly = bundle.monthly
-      ? founding
-        ? bundle.monthly.founding
-        : (bundle.monthly.regular ?? bundle.monthly.founding)
-      : undefined;
+    const oneTime = bundle.oneTime.price;
+    const monthly = bundle.monthly?.price;
     bundlePriceLine = monthly ? `${oneTime} · ${monthly}/mês` : oneTime;
   }
   return {

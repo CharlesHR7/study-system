@@ -62,8 +62,9 @@ export async function POST(req: NextRequest) {
   let planType: string;
 
   if (plan === 'monthly') {
-    // FAM One (compra única) e logbook (já é assinatura anual) não têm
-    // preço mensal no mapa — rejeita aqui, antes de qualquer chamada.
+    // Sem preço mensal no mapa → rejeita aqui, antes de qualquer
+    // chamada. Desde 21/dez/2026 todos os produtos vendidos têm
+    // mensal no mapa (FAM e logbook incluídos).
     const monthlyEnvName = LICENCE_MONTHLY_PRICE_ENV[licence];
     if (!monthlyEnvName) {
       return NextResponse.json({ ok: false, error: 'Monthly plan is not available for this product' }, { status: 400 });

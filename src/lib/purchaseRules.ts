@@ -57,6 +57,22 @@ export const FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 export const ANAC_LICENCES = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];
 export const EASA_LICENCES = ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'];
 
+/** Os 6 cursos Training vendidos (21/dez/2026): produtos fam-* da
+ *  categoria 'training' — passe de 12 meses, ao contrário dos 6 do
+ *  FAM aeronave (ver passDurationMonths). */
+export const TRAINING_COURSE_PRODUCTS = [
+  'fam-dgr1',
+  'fam-cs1',
+  'fam-insp1',
+  'fam-fts1',
+  'fam-ewis1',
+  'fam-wops1',
+];
+
+export function isTrainingProduct(product: string): boolean {
+  return product === 'training-bundle' || TRAINING_COURSE_PRODUCTS.includes(product);
+}
+
 /**
  * Alvos de concessão de um produto de checkout: o pacote AME libera
  * as 5 licenças; o A&P as 3 provas; o MMA os 4 módulos; o pacote
@@ -86,9 +102,14 @@ export function grantTargetsFor(product: string): string[] {
   // mensal (english/licence-math/math-bundle): não toca m/english/
   // math, logo cov.monthlyTargets vem vazio e a guarda de overlap
   // nem entra — zero combinatória anti-dupla nova. Recompra com
-  // passe activo RENOVA (soma 12 meses ao fim actual). Não há
-  // mensal avulso: pedido 'monthly' cai no "not available" da rota.
+  // passe activo RENOVA (soma 12 meses ao fim actual). Desde
+  // 21/dez/2026 há mensal avulso C$5,90 (como english/math): as
+  // regras F17 tratam-no como qualquer mensal da mesma licença.
   if (product === 'metrology') return ['metrology'];
+  // Pacote Training (21/dez/2026): os 6 cursos Training num passe só
+  // (C$119,00 único / C$21,20 mensal, 12 meses). Os cursos avulsos
+  // concedem só a si próprios (ramo final).
+  if (product === 'training-bundle') return [...TRAINING_COURSE_PRODUCTS];
   // Study Sheets (20/dez/2026): pack avulso por licença, C$39,90/12
   // meses, concede só a si próprio ('sheets-ame' etc.). Add-on
   // legítimo sobre qualquer bundle mensal — não toca m/english/math/
@@ -192,9 +213,11 @@ export function evaluatePurchase(args: {
   if (cov.monthlyTargets.length > 0) {
     // Bundle overlap (19/dez/2026, auditoria anti-duplicado;
     // generalizado 20/dez/2026 para o Math e para o bundle
-    // Licença M + Math): 'english' e 'math' mensais só existem via
-    // bundle — não há mensal avulso de inglês nem de matemática.
-    // As linhas mensais identificam QUAL bundle vive:
+    // Licença M + Math): até 20/dez/2026 'english' e 'math' mensais
+    // só existiam via bundle; desde 21/dez/2026 há mensal avulso das
+    // Skills, por isso a identificação do bundle exige a linha
+    // mensal de M (ver a correcção abaixo). As linhas mensais
+    // identificam QUAL bundle vive:
     //   english + math (+ m) mensais → math-bundle (M+English+Math,
     //     C$16,90/mês);
     //   m + math mensais, SEM english mensal → licence-math-bundle
@@ -222,16 +245,23 @@ export function evaluatePurchase(args: {
       );
     const mathMonthly = hasMonthlyRow('math');
     const englishMonthly = hasMonthlyRow('english');
+    // CORRECÇÃO 21/dez/2026: english/math ganharam mensal AVULSO —
+    // uma linha mensal de english (ou math) SEM a linha mensal de M
+    // NÃO é bundle nenhum: é o mensal avulso dessa Skill, e o passe
+    // único dela é upgrade normal (desconto + cancelamento). A
+    // classificação de bundle exige a linha mensal de M viva, que é
+    // o que distingue o combo (M+…) do avulso.
+    const mMonthly = hasMonthlyRow('m');
     // O bundle mensal vivo e os alvos que ele cobre, pela régua
     // acima: english+math = completo; só math = M+Math; só english
     // = M+English. (M mensal sozinho não é bundle nenhum — segue
     // upgrade normal.)
     const bundle: { targets: string[]; kind: PurchaseDecision['kind'] } | null =
-      englishMonthly && mathMonthly
+      mMonthly && englishMonthly && mathMonthly
         ? { targets: ['m', 'english', 'math'], kind: 'block-math-bundle-overlap' }
-        : mathMonthly
+        : mMonthly && mathMonthly
           ? { targets: ['m', 'math'], kind: 'block-licence-math-bundle-overlap' }
-          : englishMonthly
+          : mMonthly && englishMonthly
             ? { targets: ['m', 'english'], kind: 'block-english-bundle-overlap' }
             : null;
     if (bundle) {
@@ -256,8 +286,10 @@ export function evaluatePurchase(args: {
   return { kind: 'allow' };
 }
 
-/** Duração (meses) de um passe único: licenças 12; FAM One 6. */
+/** Duração (meses) de um passe único: licenças 12; FAM aeronave 6;
+ *  Training 12 (cursos e pacote — tabela final 21/dez/2026). */
 export function passDurationMonths(product: string): number {
+  if (isTrainingProduct(product)) return 12;
   return product.startsWith('fam-') ? 6 : 12;
 }
 

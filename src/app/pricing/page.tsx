@@ -19,9 +19,10 @@ import { useLang, type DictKey } from '@/lib/i18n';
 import {
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
-  REGULAR_PRICE,
   checkoutReviewHref,
   hasMonthly,
+  monthlyPriceOf,
+  oneTimePriceOf,
   type CheckoutPlan,
   type CheckoutProduct,
 } from '@/lib/checkoutClient';
@@ -32,24 +33,21 @@ import {
   licenceProducts,
   bundleProduct,
   familyUniqueQuestions,
-  minOneTimeFounding,
-  oneTimeCut,
+  minOneTimePrice,
   bundleSaveVsSeparately,
   type Family,
   type FamilyId,
 } from '@/lib/families';
 import { FAM_COURSES, isDemoCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { EASA_TRACKS, trackAvailability } from '@/lib/easa';
-import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
-// Superfícies da casa (padrão aprovado 20/dez/2026): substituem o
-// GlassCard/GlassPanel nesta página — mesmo papel, raio e sombra do
-// padrão (cartão 20px, painel 24px, sombra suave da casa).
+// Superfícies da casa (padrão aprovado 20/dez/2026): cartão 20px,
+// painel 24px, sombra suave da casa.
 function HouseCard({
   children,
   className,
@@ -83,19 +81,30 @@ function HousePanel({
 }
 
 /**
- * /pricing — Esqueleto da Vitrine, estágio 1 (30/nov/2026, design
- * aprovado pelo Charles): alternador de famílias + um painel visível
- * por vez. Overview compara (cartões-família gerados do registro
- * único, lib/families); o painel de cada família vende com o cartão
- * canônico (seletor de irmãos, fundador grande + regular riscado +
- * selo do corte EXATO, forma dentro do cartão, bundle por último e
- * destacado, Buy com o preço no rótulo carregando a seleção EXATA pra
- * revisão de compra). Família 'coming' tem painel informativo que
- * não vende nada; o EASA ganha o painel de venda (EasaPanel) no dia
- * em que o registro virar 'live' — a troca é por ESTADO do registro,
- * sem código novo nesse dia (fiação comercial, 12/dez/2026). FAM é
- * grade de cursos; Logbook é faixa transversal (sem aba).
- * Âncora profunda: /pricing#faa abre direto no painel do FAA.
+ * /pricing — REFEITO DO ZERO a 21/dez/2026 (ordem do dono: "fazer do
+ * zero pra não errarmos nela"), na virada da TABELA FINAL de preços:
+ *
+ * - PREÇO ÚNICO em tudo: acabou o par fundador/regular — sem preço
+ *   riscado, sem selo de corte, sem linguagem de lançamento/fundador
+ *   em lado nenhum da página. O único "save" que aparece é a economia
+ *   REAL de um pacote contra os mesmos passes comprados avulsos,
+ *   computada do registro (lib/families).
+ * - MENSAL EM TUDO: licenças, provas e módulos avulsos, FAM, Training,
+ *   Skills avulsos e o logbook têm os dois planos; os cartões mostram
+ *   os dois preços e o Buy carrega produto+forma exactos pra revisão
+ *   de compra (/app/checkout).
+ * - Compra isolada por licença dita com todas as letras (pvOnlyLicence
+ *   em cada painel de licenças) e o prazo escrito: compra única = 12
+ *   meses de acesso (FAM aeronave: 6 meses), NÃO vitalício
+ *   (pvAccessNote sob o alternador, visível em todos os painéis).
+ * - O cartão gratuito antigo MORREU: no lugar dele, o cartão da DEMO
+ *   da casa — Human Factors One, o curso demo aberto a todos.
+ * - Training vende pela primeira vez: 6 cursos + o pacote dos seis.
+ *
+ * Estrutura (a mesma leitura de sempre): alternador de famílias +
+ * um painel visível por vez; Overview compara (cartões-família do
+ * registro único); âncora profunda /pricing#faa abre no painel certo
+ * (os botões da landing apontam para estes painéis).
  */
 
 type PanelId = 'overview' | FamilyId | 'training';
@@ -128,7 +137,7 @@ function Feature({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** Cartão informativo sem compra (o tier gratuito das famílias). */
+/** Cartão informativo sem compra (demo, folhas incluídas, bundles só-mensais). */
 function Plan({
   title,
   price,
@@ -164,22 +173,19 @@ function Plan({
 }
 
 /**
- * Cartão COMPRÁVEL canônico (design, seção 5.4): a escolha acontece
- * AQUI — QUAL produto (seletor de irmãos, quando o cartão cobre mais
- * de um do mesmo preço/formato) e a FORMA (único × mensal, só quando
- * o produto tem mensal) — e o preço exibido acompanha a seleção. O
- * selo é o corte EXATO fundador × regular, computado do registro. O
- * botão Buy carrega EXATAMENTE essa seleção (produto + forma) pra
- * revisão de compra (/app/checkout), passando por registro/login se
- * precisar. Sem mensal = sem seletor de forma, sem linha de mensal.
+ * Cartão COMPRÁVEL canônico: a escolha acontece AQUI — QUAL produto
+ * (seletor de irmãos, quando o cartão cobre mais de um do mesmo
+ * preço/formato) e a FORMA (único × mensal) — e o preço exibido
+ * acompanha a seleção. O botão Buy carrega EXATAMENTE essa seleção
+ * (produto + forma) pra revisão de compra. Preço único, sem riscado:
+ * a economia de pacote, quando existe, é a conta real contra os
+ * passes avulsos (bundleSaveVsSeparately, do registro).
  */
 function BuyPlanCard({
   products,
   selectorLabels,
   selectorTextClass = 'text-sm',
   title,
-  subtitle,
-  monthlyHint,
   features,
   highlight,
 }: {
@@ -187,8 +193,6 @@ function BuyPlanCard({
   selectorLabels?: string[];
   selectorTextClass?: string;
   title: string;
-  subtitle: string;
-  monthlyHint?: string;
   features: string[];
   highlight?: boolean;
 }) {
@@ -203,13 +207,8 @@ function BuyPlanCard({
     effPlan === 'monthly'
       ? `${MONTHLY_PRICE[product]}${t('stPerMonth')}`
       : ONE_TIME_PRICE[product];
-  const regular = effPlan === 'one-time' ? REGULAR_PRICE[product] : undefined;
 
   const registryProduct = getProduct(product)?.product;
-  const cut =
-    effPlan === 'one-time' && registryProduct
-      ? oneTimeCut(registryProduct, lang)
-      : null;
   const bundleSave =
     effPlan === 'one-time' && registryProduct?.bundleOf
       ? bundleSaveVsSeparately(registryProduct, lang)
@@ -218,14 +217,7 @@ function BuyPlanCard({
   return (
     <HouseCard className={highlight ? 'border-[#0b1e3a] ring-2 ring-[#0b1e3a] shadow-[0_10px_35px_rgba(13,33,63,0.14)]' : ''}>
       <div className="p-7 space-y-3">
-        <div className="flex items-start justify-between gap-3">
-          <div className="text-[#0b1e3a] font-semibold text-lg">{title}</div>
-          {cut ? (
-            <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
-              −{cut}
-            </span>
-          ) : null}
-        </div>
+        <div className="text-[#0b1e3a] font-semibold text-lg">{title}</div>
 
         {products.length > 1 && (
           <div className="flex gap-2" role="radiogroup" aria-label={t('coChooseProduct')}>
@@ -251,9 +243,6 @@ function BuyPlanCard({
 
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
           <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{price}</span>
-          {regular ? (
-            <s className="text-base font-medium text-[#94a3b8]">{regular}</s>
-          ) : null}
         </div>
 
         <div>
@@ -263,10 +252,10 @@ function BuyPlanCard({
             </div>
           ) : (
             <>
-              <div className="text-[#64748b] text-sm">{subtitle}</div>
-              {monthlyHint ? (
+              <div className="text-[#64748b] text-sm">{t('plOneTimeLabel')}</div>
+              {monthlyAvailable ? (
                 <div className="text-sm font-semibold text-[#b45309] mt-0.5">
-                  {monthlyHint}
+                  {fill(t('pvOrMonthly'), { price: MONTHLY_PRICE[product] ?? '' })}
                 </div>
               ) : null}
             </>
@@ -286,7 +275,7 @@ function BuyPlanCard({
             <PlanOption
               active={effPlan === 'one-time'}
               onSelect={() => setPlan('one-time')}
-              title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product]}`}
+              title={`${t('plPassOneTime')} — ${ONE_TIME_PRICE[product]}`}
               subtitle={t('plOneTimeLabel')}
             />
             <PlanOption
@@ -314,41 +303,40 @@ function BuyPlanCard({
   );
 }
 
-/** Cartão do tier gratuito de uma família (design 5.4: depois do bundle). */
-function FreeCard() {
+/**
+ * O cartão da DEMO da casa (substitui o antigo cartão gratuito):
+ * Human Factors One — o curso demo completo, aberto até sem conta.
+ * É a única coisa grátis da casa, e diz-se com todas as letras.
+ */
+function DemoCard() {
   const { t } = useLang();
   return (
-    <Plan
-      title={t('prFreeTitle')}
-      price="C$0"
-      subtitle={t('prSubFree')}
-      features={[t('prF16'), t('prF17'), t('prF18')]}
-      footer={
-        <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
-          <Link href={ROUTES.register}>{t('prCreate')}</Link>
+    <HouseCard>
+      <div className="p-7 space-y-3">
+        <div className="text-[#0b1e3a] font-semibold text-lg">Human Factors One</div>
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+            {t('fmDemoCourse')}
+          </span>
+        </div>
+        <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
+        <div className="space-y-2.5">
+          <Feature>{t('prF16')}</Feature>
+          <Feature>{t('prF18')}</Feature>
+        </div>
+        <Button asChild className="w-full rounded-full bg-[#0b1e3a] font-bold text-white hover:bg-[#122e56]">
+          <Link href="/demo/human-factors-one">{t('pvTryDemo')}</Link>
         </Button>
-      }
-    />
+      </div>
+    </HouseCard>
   );
 }
 
 /**
- * Linha do Logbook (design 5.4/5.3): produto transversal, sem painel
- * próprio — uma linha com o Buy avulso. Mora no fim dos painéis de
- * licença e, com o texto completo, na faixa transversal do Overview
- * (um painel visível por vez: nunca dois controles na mesma tela).
+ * Linha do Logbook: produto transversal, sem painel próprio. Desde
+ * 21/dez/2026 tem os DOIS planos à vista — assinatura anual e o
+ * mensal novo — cada botão com a sua forma exacta pra revisão.
  */
-function LogbookBuy() {
-  const { t } = useLang();
-  return (
-    <Button asChild className="shrink-0 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
-      <Link href={checkoutReviewHref('logbook', 'one-time')}>
-        {t('prBuy')} — {ONE_TIME_PRICE.logbook} {t('prPerYear')}
-      </Link>
-    </Button>
-  );
-}
-
 function LogbookLine() {
   const { t } = useLang();
   return (
@@ -356,24 +344,31 @@ function LogbookLine() {
       <p className="flex-1 text-sm font-medium text-[#0b1e3a]">
         {fill(t('pvLogbookLine'), { price: ONE_TIME_PRICE.logbook })}
       </p>
-      <LogbookBuy />
+      <div className="flex shrink-0 flex-wrap gap-2">
+        <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
+          <Link href={checkoutReviewHref('logbook', 'one-time')}>
+            {t('prBuy')} — {ONE_TIME_PRICE.logbook} {t('prPerYear')}
+          </Link>
+        </Button>
+        <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
+          <Link href={checkoutReviewHref('logbook', 'monthly')}>
+            {t('stMonthly')} — {MONTHLY_PRICE.logbook}
+            {t('stPerMonth')}
+          </Link>
+        </Button>
+      </div>
     </div>
   );
 }
 
 /**
- * English, Math & Metrology for Mechanics (20/dez/2026, Charles):
- * as Shelves 07, 08 e 09 ganham cartões no /pricing. Seis cartões
- * consistentes: inglês avulso, Math avulso, Metrology avulso
- * (C$39,90/12 meses, add-on — os bundles NÃO o incluem, dito nos
- * cartões de bundle), bundle Licença M + Inglês (C$14,90/mês, SEM
- * Math), bundle Licença M + Math (C$14,90/mês, SEM Inglês) e o
- * bundle completo Licença M + Inglês + Math (C$16,90/mês,
- * destacado).
- * Preços dos mapas do checkoutClient (fonte da vitrine); Buy carrega
- * produto+forma exactos pra revisão de compra, e os avulsos ligam
- * também às amostras grátis públicas. Renderiza no Overview e no
- * painel AME (um painel visível por vez — nunca duplicado no ecrã).
+ * English, Math & Metrology for Mechanics: cartões das Skills.
+ * Desde 21/dez/2026 os avulsos têm os DOIS planos (único C$39,90 e
+ * mensal novo C$5,90 — dois botões, cada um com a sua forma); os
+ * bundles com a Licença M continuam só-mensais. As Study Sheets NÃO
+ * se vendem: vivem dentro do passe de cada licença (cartão
+ * informativo). Renderiza no Overview e no painel AME (um painel
+ * visível por vez — nunca duplicado no ecrã).
  */
 function EnglishMathSection() {
   const { t } = useLang();
@@ -384,10 +379,25 @@ function EnglishMathSection() {
       </Link>
     </Button>
   );
+  const buyMonthly = (product: CheckoutProduct) => (
+    <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
+      <Link href={checkoutReviewHref(product, 'monthly')}>
+        {t('stMonthly')} — {MONTHLY_PRICE[product]}
+        {t('stPerMonth')}
+      </Link>
+    </Button>
+  );
   const sample = (href: string, label: string) => (
     <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
       <Link href={href}>{label}</Link>
     </Button>
+  );
+  const skillFooter = (product: CheckoutProduct, sampleHref: string, sampleLabel: string) => (
+    <div className="space-y-2">
+      {buy(product, 'one-time', ONE_TIME_PRICE[product])}
+      {buyMonthly(product)}
+      {sample(sampleHref, sampleLabel)}
+    </div>
   );
   return (
     <div className="space-y-4">
@@ -401,42 +411,27 @@ function EnglishMathSection() {
           price={ONE_TIME_PRICE.english}
           subtitle={t('pvAloneSub')}
           features={[t('pvEnglishF1'), t('pvEnglishFree')]}
-          footer={
-            <div className="space-y-2">
-              {buy('english', 'one-time', ONE_TIME_PRICE.english)}
-              {sample('/english-for-mechanics', t('hmEnglishCta'))}
-            </div>
-          }
+          footer={skillFooter('english', '/english-for-mechanics', t('hmEnglishCta'))}
         />
         <Plan
           title={t('shMath')}
           price={ONE_TIME_PRICE.math}
           subtitle={t('pvAloneSub')}
           features={[t('pvMathF1'), t('pvMathFree')]}
-          footer={
-            <div className="space-y-2">
-              {buy('math', 'one-time', ONE_TIME_PRICE.math)}
-              {sample('/math-for-mechanics', t('hmMathCta'))}
-            </div>
-          }
+          footer={skillFooter('math', '/math-for-mechanics', t('hmMathCta'))}
         />
         <Plan
           title={t('shMetrology')}
           price={ONE_TIME_PRICE.metrology}
           subtitle={t('pvAloneSub')}
           features={[t('pvMetrologyF1'), t('pvMetrologyFree'), t('pvMetrologyNoBundle')]}
-          footer={
-            <div className="space-y-2">
-              {buy('metrology', 'one-time', ONE_TIME_PRICE.metrology)}
-              {sample('/metrology-for-mechanics', t('hmMetrologyCta'))}
-            </div>
-          }
+          footer={skillFooter('metrology', '/metrology-for-mechanics', t('hmMetrologyCta'))}
         />
         <Plan
           title="Study Sheets"
           price={t('pvSheetsIncludedPrice')}
           subtitle={t('pvSheetsIncludedSub')}
-          features={[t('pvSheetsF1'), t('ctSheetsFree')]}
+          features={[t('ctSheetsFree')]}
           footer={
             <div className="space-y-2">
               {sample('/study-sheets', t('pvSheetsCta'))}
@@ -483,9 +478,8 @@ function EnglishMathSection() {
 }
 
 /** Alternador de famílias: pills com medalhão; família 'coming' é
- *  pill morta (medalhão dessaturado + Soon) — o painel informativo
- *  dela se alcança pelo cartão do Overview ou por link direto
- *  (decisão 5 do design, default recomendado). */
+ *  pill morta (medalhão dessaturado + Soon). O Training tem pill
+ *  própria com o selo dele, ao mesmo nível das casas. */
 function Switcher({
   active,
   onSelect,
@@ -553,11 +547,6 @@ function Switcher({
           </button>
         );
       })}
-      {/* Continuing Training (21/dez/2026, correção do dono): a
-          prateleira de treinamento ganha pill PRÓPRIA no alternador,
-          ao mesmo nível das casas, com o selo próprio do Training —
-          antes os 7 cursos viviam empilhados sob o painel FAM e não
-          havia botão para eles na linha de filtros. */}
       <button
         type="button"
         role="tab"
@@ -576,7 +565,7 @@ function Switcher({
   );
 }
 
-/** Cartão-família do Overview (design 5.3), gerado do registro. */
+/** Cartão-família do Overview, gerado do registro. */
 function OverviewFamilyCard({
   family,
   onOpen,
@@ -624,7 +613,7 @@ function OverviewFamilyCard({
 
   const licences = licenceProducts(family);
   const bundle = bundleProduct(family);
-  const from = minOneTimeFounding(family);
+  const from = minOneTimePrice(family);
   const save = bundle ? bundleSaveVsSeparately(bundle, lang) : null;
   const counts =
     family.id === 'faa'
@@ -652,7 +641,7 @@ function OverviewFamilyCard({
         ) : null}
         {bundle?.oneTime ? (
           <div className="text-sm text-[#334155]">
-            {fill(t('pvBundleLine'), { price: bundle.oneTime.founding })}
+            {fill(t('pvBundleLine'), { price: bundle.oneTime.price })}
             {save ? (
               <span className="font-semibold text-[#b45309]">
                 {' '}
@@ -671,10 +660,8 @@ function OverviewFamilyCard({
   );
 }
 
-/* Fase 1 da reorganização (16/dez/2026): cada painel do /pricing
-   declara a prateleira a que pertence + a linha "o que você compra"
-   da prateleira — o visitante sabe sempre onde está no mapa e o que
-   está a comprar, sem mudar preços, produtos nem acessos. */
+/* Cada painel declara a prateleira a que pertence + a linha "o que
+   você compra" da prateleira. */
 function ShelfCaption({ shelf, caption }: { shelf: string; caption: string }) {
   return (
     <div className="space-y-0.5">
@@ -686,10 +673,16 @@ function ShelfCaption({ shelf, caption }: { shelf: string; caption: string }) {
   );
 }
 
+/** Linha "compra isolada" dos painéis de licenças. */
+function OnlyLicenceNote() {
+  const { t } = useLang();
+  return <p className="text-sm font-medium text-[#334155]">{t('pvOnlyLicence')}</p>;
+}
+
 function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
   const { t } = useLang();
   const fam = getFamily('fam');
-  const famFrom = minOneTimeFounding(fam);
+  const famFrom = minOneTimePrice(fam);
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />
@@ -698,19 +691,12 @@ function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
           <OverviewFamilyCard key={f.id} family={f} onOpen={onOpen} />
         ))}
       </div>
-      {/* Faixa transversal: Logbook e FAM sem aba própria de planos.
-          Fase 1: cada faixa declara a sua prateleira (o logbook é
-          Career; o FAM é a Prateleira 2). */}
+      {/* Faixas transversais: Logbook (Career) e FAM (prateleira 2). */}
       <div className="space-y-3">
         <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {t('shCareer')}
         </div>
-        <div className="flex flex-col gap-3 rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:flex-row sm:items-center">
-          <p className="flex-1 text-sm font-medium text-[#0b1e3a]">
-            {fill(t('pvLogbookStrip'), { price: ONE_TIME_PRICE.logbook })}
-          </p>
-          <LogbookBuy />
-        </div>
+        <LogbookLine />
         <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {t('shFam')}
         </div>
@@ -724,6 +710,17 @@ function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
           <Button asChild variant="outline" className="shrink-0 rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
             <button type="button" onClick={() => onOpen('fam')}>
               {t('pvSeeCourses')}
+            </button>
+          </Button>
+        </div>
+        <div className="flex flex-col gap-3 rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] sm:flex-row sm:items-center">
+          <div className="flex flex-1 items-center gap-3">
+            <Image src="/emblems/training.png" alt="" width={32} height={32} className="h-8 w-8 shrink-0" />
+            <p className="text-sm font-medium text-[#0b1e3a]">{t('shBuyTraining')}</p>
+          </div>
+          <Button asChild variant="outline" className="shrink-0 rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
+            <button type="button" onClick={() => onOpen('training')}>
+              {t('pvSeeAllTrainingCourses')}
             </button>
           </Button>
         </div>
@@ -741,6 +738,7 @@ function AmePanel() {
       <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('pvAmeHeading')}
       </h2>
+      <OnlyLicenceNote />
 
       {/* Licence tiles */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-start">
@@ -773,39 +771,31 @@ function AmePanel() {
       </div>
 
       {/* Cartões compráveis: avulsos → bundle por último e destacado →
-          tier gratuito → linha do Logbook (design 5.4). */}
+          cartão da demo → linha do Logbook. */}
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
         <BuyPlanCard
           products={['m', 'e', 's']}
           selectorLabels={['M', 'E', 'S']}
           title={t('hmPlanLicence')}
-          subtitle={t('prSub99')}
-          monthlyHint={t('prOrMonthly1199')}
           features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
         />
         <BuyPlanCard
           products={['regs']}
           title={t('hmPlanRegs')}
-          subtitle={t('prSub39')}
-          monthlyHint={t('prOrMonthly499')}
           features={[t('prF9'), t('prF10'), t('prF11')]}
         />
         <BuyPlanCard
           products={['balloons']}
           title={t('hmPlanBalloons')}
-          subtitle={t('prSub39')}
-          monthlyHint={t('prOrMonthly499')}
           features={[t('prF12'), t('prF2'), t('prF11')]}
         />
         <BuyPlanCard
           products={['bundle']}
           title={t('hmPlanBundle')}
-          subtitle={t('prSub199')}
-          monthlyHint={t('prOrMonthly2199')}
           highlight
           features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
         />
-        <FreeCard />
+        <DemoCard />
       </div>
 
       <EnglishMathSection />
@@ -823,26 +813,24 @@ function FaaPanel() {
       <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prFaaHeading')}
       </h2>
-      {/* Prova avulsa é COMPRA ÚNICA (sem mensal — o cartão não mostra
-          seletor de forma); o mensal mora só no pacote A&P. */}
+      <OnlyLicenceNote />
+      {/* Desde 21/dez/2026 a prova avulsa TAMBÉM tem mensal (C$7,20):
+          o cartão mostra o seletor de forma como os outros. */}
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
         <BuyPlanCard
           products={['faa-general', 'faa-airframe', 'faa-powerplant']}
           selectorLabels={['General', 'Airframe', 'Powerplant']}
           selectorTextClass="text-[13px]"
           title={t('hmPlanFaaLicence')}
-          subtitle={t('prSub99')}
           features={[t('prFaaF1'), t('prFaaF2'), t('prFaaF3'), t('prFaaF4')]}
         />
         <BuyPlanCard
           products={['faa-bundle']}
           title={t('hmPlanFaaBundle')}
-          subtitle={t('prSub199')}
-          monthlyHint={t('prOrMonthlyFaaBundle')}
           highlight
           features={[t('prFaaB1'), t('prFaaF1'), t('prFaaF2'), t('prFaaF4')]}
         />
-        <FreeCard />
+        <DemoCard />
       </div>
 
       <LogbookLine />
@@ -858,27 +846,25 @@ function AnacPanel() {
       <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prAnacHeading')}
       </h2>
-      {/* Módulo avulso é COMPRA ÚNICA (sem mensal — o cartão não mostra
-          seletor de forma); o mensal mora só no pacote MMA. O Básico é
-          o módulo comum: avulso E incluído em cada habilitação. */}
+      <OnlyLicenceNote />
+      {/* Desde 21/dez/2026 o módulo avulso TAMBÉM tem mensal (C$4,90).
+          O Básico é o módulo comum: avulso E incluído em cada
+          habilitação. */}
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
         <BuyPlanCard
           products={['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi']}
           selectorLabels={['Básico', 'Célula', 'GMP', 'Aviônicos']}
           selectorTextClass="text-[13px]"
           title={t('hmPlanAnacLicence')}
-          subtitle={t('prSub99')}
           features={[t('prAnacF1'), t('prAnacF2'), t('prAnacF3'), t('prAnacF4')]}
         />
         <BuyPlanCard
           products={['anac-bundle']}
           title={t('hmPlanAnacBundle')}
-          subtitle={t('prSub199')}
-          monthlyHint={t('prOrMonthlyAnacBundle')}
           highlight
           features={[t('prAnacB1'), t('prAnacF1'), t('prAnacF2'), t('prAnacF4')]}
         />
-        <FreeCard />
+        <DemoCard />
       </div>
 
       <LogbookLine />
@@ -887,11 +873,11 @@ function AnacPanel() {
 }
 
 /**
- * Disponibilidade ANTES da compra (condição do lançamento pago,
- * 12/dez/2026): por trilha, os módulos disponíveis agora vs os que
- * abrem depois — TUDO derivado das flags via lib/easa
+ * Disponibilidade ANTES da compra (condição do lançamento pago
+ * EASA): por trilha, os módulos disponíveis agora vs os que abrem
+ * depois — TUDO derivado das flags via lib/easa
  * (trackAvailability), nunca texto escrito à mão. O passe inclui os
- * módulos futuros sem custo extra (é o que a linha-resumo diz).
+ * módulos futuros sem custo extra.
  */
 function EasaAvailability() {
   const { t } = useLang();
@@ -948,13 +934,7 @@ function EasaAvailability() {
   );
 }
 
-/**
- * Painel de VENDA do EASA One — só renderiza quando a família está
- * 'live' no registro (o flip é do dono; ver PricingPage). Espelha o
- * FAA/ANAC: cartão de trilhas (com mensal em CADA trilha, decisão do
- * dono de 12/dez/2026), pacote destacado, tier gratuito — e a
- * disponibilidade por módulo ANTES da compra (EasaAvailability).
- */
+/** Painel de venda do EASA One (só com a família 'live' no registro). */
 function EasaPanel() {
   const { t } = useLang();
   return (
@@ -963,24 +943,21 @@ function EasaPanel() {
       <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('prEasaHeading')}
       </h2>
+      <OnlyLicenceNote />
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
         <BuyPlanCard
           products={['easa-a', 'easa-b1', 'easa-b2', 'easa-b3']}
           selectorLabels={['A', 'B1', 'B2', 'B3']}
           title={t('hmPlanEasaLicence')}
-          subtitle={t('prSub99')}
-          monthlyHint={t('prOrMonthlyEasaTrack')}
           features={[t('prEasaF1'), t('prEasaF2'), t('prEasaF3'), t('prEasaF4')]}
         />
         <BuyPlanCard
           products={['easa-bundle']}
           title={t('hmPlanEasaBundle')}
-          subtitle={t('prSub199')}
-          monthlyHint={t('prOrMonthlyEasaBundle')}
           highlight
           features={[t('prEasaB1'), t('prEasaF1'), t('prEasaF3'), t('prEasaF4')]}
         />
-        <FreeCard />
+        <DemoCard />
       </div>
 
       <EasaAvailability />
@@ -990,8 +967,102 @@ function EasaPanel() {
   );
 }
 
+/**
+ * Cartão de curso FAM/Training comprável: título, contagens, o preço
+ * único do registro e os DOIS planos como botões pra revisão de
+ * compra (único = primário; mensal = secundário). O curso demo
+ * (HF1) NÃO usa este cartão — tem o cartão próprio da demo.
+ */
+function CourseBuyCard({
+  product,
+  heading,
+  title,
+  counts,
+  periodLabel,
+}: {
+  product: string;
+  heading: string;
+  title?: string;
+  counts: string;
+  periodLabel: string;
+}) {
+  const { t } = useLang();
+  const oneTime = oneTimePriceOf(product);
+  const monthly = monthlyPriceOf(product);
+  if (!oneTime) return null;
+  return (
+    <HouseCard>
+      <div className="space-y-3 p-6">
+        <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
+          {heading}
+        </div>
+        {title ? (
+          <div className="text-sm font-semibold text-[#0b1e3a]">{title}</div>
+        ) : null}
+        <div className="text-sm text-[#64748b]">{counts}</div>
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{oneTime}</span>
+        </div>
+        <div className="text-sm text-[#64748b]">
+          {periodLabel}
+          {monthly ? (
+            <span className="font-semibold text-[#b45309]">
+              {' '}
+              · {fill(t('pvOrMonthly'), { price: monthly })}
+            </span>
+          ) : null}
+        </div>
+        <div className="space-y-2">
+          <Button asChild className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
+            <Link href={checkoutReviewHref(product, 'one-time')}>
+              {t('prBuy')} — {oneTime}
+            </Link>
+          </Button>
+          {monthly ? (
+            <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
+              <Link href={checkoutReviewHref(product, 'monthly')}>
+                {t('stMonthly')} — {monthly}
+                {t('stPerMonth')}
+              </Link>
+            </Button>
+          ) : null}
+        </div>
+      </div>
+    </HouseCard>
+  );
+}
+
+/** Cartão do curso demo dentro das grelhas FAM/Training. */
+function DemoCourseCard() {
+  const { t } = useLang();
+  const course = FAM_COURSES.find((c) => isDemoCourse(c));
+  if (!course) return null;
+  return (
+    <HouseCard>
+      <div className="space-y-3 p-6">
+        <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
+          {course.title}
+        </div>
+        <div className="text-sm text-[#64748b]">
+          {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
+          {course.questionCount} {t('fmQuestions')}
+        </div>
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+            {t('fmDemoCourse')}
+          </span>
+        </div>
+        <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
+        <Button asChild className="w-full rounded-full bg-[#0b1e3a] font-bold text-white hover:bg-[#122e56]">
+          <Link href="/demo/human-factors-one">{t('pvTryDemo')}</Link>
+        </Button>
+      </div>
+    </HouseCard>
+  );
+}
+
 function FamPanel() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shFam')} caption={t('shBuyFam')} />
@@ -1000,57 +1071,16 @@ function FamPanel() {
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
-        {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => {
-          const rp = getProduct(course.product)?.product;
-          const cut = rp ? oneTimeCut(rp, lang) : null;
-          return (
-            <HouseCard key={course.slug}>
-              <div className="space-y-3 p-6">
-                <div className="flex items-start justify-between gap-3">
-                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
-                    {course.aircraft}
-                  </div>
-                  {cut ? (
-                    <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
-                      −{cut}
-                    </span>
-                  ) : null}
-                </div>
-                <div className="text-sm font-semibold text-[#0b1e3a]">{course.title}</div>
-                <div className="text-sm text-[#64748b]">
-                  {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
-                  {course.questionCount} {t('fmQuestions')}
-                </div>
-                {isDemoCourse(course) ? (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
-                        {t('fmDemoCourse')}
-                      </span>
-                    </div>
-                    <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
-                  </>
-                ) : (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-mono text-3xl font-bold text-[#0b1e3a]">
-                        {course.foundingPrice}
-                      </span>
-                      <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
-                    </div>
-                    <div className="text-sm text-[#64748b]">
-                      {t('fmOneTime')} · {t('fmSixMonths')}
-                    </div>
-                    {/* A implementação ÚNICA de compra do FAM (FamGate):
-                        nunca duplicar — o botão carrega o curso exato pro
-                        checkout do Stripe e degrada sem quebrar. */}
-                    <FamBuyButton course={course} />
-                  </>
-                )}
-              </div>
-            </HouseCard>
-          );
-        })}
+        {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => (
+          <CourseBuyCard
+            key={course.slug}
+            product={course.product}
+            heading={course.aircraft}
+            title={course.title}
+            counts={`${course.moduleCount} ${t('fmModules')} · ${course.lessonCount} ${t('fmLessons')} · ${course.questionCount} ${t('fmQuestions')}`}
+            periodLabel={`${t('fmOneTime')} · ${t('fmSixMonths')}`}
+          />
+        ))}
       </div>
       <div className="text-center">
         <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
@@ -1062,72 +1092,74 @@ function FamPanel() {
 }
 
 /**
- * Painel de TREINAMENTO (decisão do proprietário, 6/dez/2026): os cursos
- * de treinamento têm secção própria no /pricing, fora da grade de
- * familiarização de aeronaves, com o aviso próprio de treinamento.
- * O motor é o mesmo; a apresentação é outra. (14/dez/2026: já são 4
- * cursos — HF, DGR, CS, Inspection — e o título do painel foi corrigido
- * de «Training — Human Factors» para o nome da prateleira.)
+ * Painel Training — VENDE pela primeira vez (21/dez/2026): o HF1 é o
+ * cartão da demo; os 6 cursos vendem avulsos (único 12 meses ou
+ * mensal) e no pacote dos seis, destacado no fim da grelha.
  */
 function TrainingPanel() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
   const courses = FAM_COURSES.filter((c) => isTrainingCourse(c));
   if (!courses.length) return null;
   return (
     <div className="space-y-4">
-      {/* Fase 1 (decisão 1 do dono): o painel do Training passa a
-          chamar-se pelo nome da prateleira — Continuing Training —
-          com a linha "o que você compra" da prateleira (grátis na
-          fundação). A chave antiga pvTrainingHeading fica no
-          dicionário por compatibilidade. */}
       <ShelfCaption shelf={t('shTraining')} caption={t('shBuyTraining')} />
       <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
         {t('shTraining')}
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('trNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
-        {courses.map((course) => {
-          const rp = getProduct(course.product)?.product;
-          const cut = rp ? oneTimeCut(rp, lang) : null;
-          return (
-            <HouseCard key={course.slug}>
-              <div className="space-y-3 p-6">
-                <div className="flex items-start justify-between gap-3">
-                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
-                    {course.title}
-                  </div>
-                  {cut ? (
-                    <span className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-xs font-bold text-[#0b1e3a]">
-                      −{cut}
-                    </span>
-                  ) : null}
-                </div>
-                <div className="text-sm text-[#64748b]">
-                  {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
-                  {course.questionCount} {t('fmQuestions')}
-                </div>
-                {isDemoCourse(course) ? (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
-                        {t('fmDemoCourse')}
-                      </span>
-                    </div>
-                    <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
-                  </>
-                ) : (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">
-                        {t('fmCourseAccessNote')}
-                      </span>
-                    </div>
-                  </>
-                )}
-              </div>
-            </HouseCard>
-          );
-        })}
+        {courses.map((course) =>
+          isDemoCourse(course) ? (
+            <DemoCourseCard key={course.slug} />
+          ) : (
+            <CourseBuyCard
+              key={course.slug}
+              product={course.product}
+              heading={course.title}
+              counts={`${course.moduleCount} ${t('fmModules')} · ${course.lessonCount} ${t('fmLessons')} · ${course.questionCount} ${t('fmQuestions')}`}
+              periodLabel={t('plOneTimeLabel')}
+            />
+          ),
+        )}
+        {/* Pacote Training: os 6 cursos num passe só. */}
+        <HouseCard className="border-[#0b1e3a] ring-2 ring-[#0b1e3a] shadow-[0_10px_35px_rgba(13,33,63,0.14)]">
+          <div className="space-y-3 p-6">
+            <div className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
+              {t('pvTrainingBundleT')}
+            </div>
+            <div className="text-sm text-[#64748b]">
+              {courses
+                .filter((c) => !isDemoCourse(c))
+                .reduce((sum, c) => sum + c.questionCount, 0)}{' '}
+              {t('fmQuestions')}
+            </div>
+            <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+              <span className="font-mono text-3xl font-bold text-[#0b1e3a]">
+                {ONE_TIME_PRICE['training-bundle']}
+              </span>
+            </div>
+            <div className="text-sm text-[#64748b]">
+              {t('plOneTimeLabel')}
+              <span className="font-semibold text-[#b45309]">
+                {' '}
+                · {fill(t('pvOrMonthly'), { price: MONTHLY_PRICE['training-bundle'] ?? '' })}
+              </span>
+            </div>
+            <div className="space-y-2">
+              <Button asChild className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
+                <Link href={checkoutReviewHref('training-bundle', 'one-time')}>
+                  {t('prBuy')} — {ONE_TIME_PRICE['training-bundle']}
+                </Link>
+              </Button>
+              <Button asChild variant="outline" className="w-full rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
+                <Link href={checkoutReviewHref('training-bundle', 'monthly')}>
+                  {t('stMonthly')} — {MONTHLY_PRICE['training-bundle']}
+                  {t('stPerMonth')}
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </HouseCard>
       </div>
       <div className="text-center">
         <Button asChild variant="outline" className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]">
@@ -1138,9 +1170,8 @@ function TrainingPanel() {
   );
 }
 
-/** Painel informativo de família 'coming' (design 5.6): existe desde
- *  já, não vende NADA — nenhum preço exibido. Um CTA só: a conta
- *  gratuita, que deixa a pessoa pronta pro dia do lançamento. */
+/** Painel informativo de família 'coming': não vende NADA — nenhum
+ *  preço exibido. Um CTA só: a conta gratuita. */
 function ComingPanel({ family }: { family: Family }) {
   const { t } = useLang();
   const isAnac = family.id === 'anac';
@@ -1280,8 +1311,8 @@ export default function PricingPage() {
           </div>
         </HousePanel>
 
-        {/* Catálogo por objetivo (20/dez/2026): quem prefere escolher
-            pela meta em vez de pela família entra por aqui. */}
+        {/* Catálogo por objetivo: quem prefere escolher pela meta em
+            vez de pela família entra por aqui. */}
         <div className="text-center">
           <Link
             href={ROUTES.catalog}
@@ -1292,6 +1323,10 @@ export default function PricingPage() {
         </div>
 
         <Switcher active={panel} onSelect={select} />
+
+        {/* O prazo, dito com todas as letras em todos os painéis:
+            compra única = 12 meses (FAM 6), não vitalício. */}
+        <p className="text-sm font-medium text-[#334155]">{t('pvAccessNote')}</p>
 
         {panel === 'overview' && <OverviewPanel onOpen={select} />}
         {panel === 'ame' && <AmePanel />}

@@ -27,37 +27,39 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'fam-a350': 'STRIPE_PRICE_FAM_A350',
   'fam-atr72': 'STRIPE_PRICE_FAM_ATR72',
   'fam-b737': 'STRIPE_PRICE_FAM_B737',
+  // Training (21/dez/2026): os 6 cursos Training ganham rota de
+  // compra pela primeira vez (antes abriam com o acesso do curso) +
+  // o pacote dos 6. Preços da tabela final: cursos C$29,90 (Inspection
+  // C$39,90); pacote C$119,00. Validade do passe único: 12 meses
+  // (purchaseRules), ao contrário dos 6 do FAM aeronave.
+  'fam-dgr1': 'STRIPE_PRICE_TRAINING_DGR1',
+  'fam-cs1': 'STRIPE_PRICE_TRAINING_CS1',
+  'fam-insp1': 'STRIPE_PRICE_TRAINING_INSP1',
+  'fam-fts1': 'STRIPE_PRICE_TRAINING_FTS1',
+  'fam-ewis1': 'STRIPE_PRICE_TRAINING_EWIS1',
+  'fam-wops1': 'STRIPE_PRICE_TRAINING_WOPS1',
+  'training-bundle': 'STRIPE_PRICE_TRAINING_BUNDLE',
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
-  // A&P (as três). Preços APROVADOS pelo Charles em 30/nov/2026,
-  // ancorados no mercado dos EUA e cobrados em CAD (substituem o
-  // espelho do AME do lançamento): fundador C$36,40 / regular C$47,20
-  // por prova; pacote C$94,40 / C$122,40. Sem a env definida, o
-  // checkout responde "price not configured" (degrada bem, padrão FAM).
+  // A&P (as três). Tabela final 21/dez/2026: prova C$47,20; pacote
+  // C$122,40. Sem a env definida, o checkout responde "price not
+  // configured" (degrada bem, padrão FAM).
   'faa-general': 'STRIPE_PRICE_FAA_GENERAL',
   'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME',
   'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT',
   'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE',
   // ANAC One (LIVE 30/nov/2026): um passe por módulo + o pacote MMA
-  // completo. Preços APROVADOS pelo Charles em 30/nov/2026, ancorados
-  // no mercado brasileiro e cobrados em CAD: módulo avulso fundador
-  // C$13,20 / regular C$17,20; pacote C$36,40 / C$47,20. Sem a env
-  // definida, o checkout responde "price not configured" (degrada
-  // bem, padrão FAM/FAA) — os produtos/preços LIVE no Stripe são
-  // criados pelo dono, como no FAA.
+  // completo. Tabela final 21/dez/2026: módulo C$17,20; pacote
+  // C$47,20. Sem a env definida, o checkout responde "price not
+  // configured" (degrada bem, padrão FAM/FAA).
   'anac-basico': 'STRIPE_PRICE_ANAC_BASICO',
   'anac-cel': 'STRIPE_PRICE_ANAC_CELULA',
   'anac-gmp': 'STRIPE_PRICE_ANAC_GMP',
   'anac-avi': 'STRIPE_PRICE_ANAC_AVIONICOS',
   'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE',
-  // EASA One (fiação comercial 12/dez/2026, lançamento antecipado
-  // PAGO — decisão do proprietário de 12/dez/2026): um passe por
-  // trilha Part-66 (A/B1/B2/B3) + o pacote das 4 trilhas. Preços
-  // APROVADOS pelo Charles em 12/dez/2026, cobrados em CAD: trilha
-  // avulsa fundador C$61,20 / regular C$79,20; pacote fundador
-  // C$94,40 / regular C$122,40. Sem a env definida, o checkout
-  // responde "price not configured" (degrada bem, padrão FAM/FAA/
-  // ANAC) — os produtos/preços LIVE no Stripe são criados pelo dono,
-  // como no FAA/ANAC.
+  // EASA One: um passe por trilha Part-66 (A/B1/B2/B3) + o pacote
+  // das 4 trilhas. Tabela final 21/dez/2026: trilha C$47,20; pacote
+  // C$122,40. Sem a env definida, o checkout responde "price not
+  // configured" (degrada bem, padrão FAM/FAA/ANAC).
   'easa-a': 'STRIPE_PRICE_EASA_A',
   'easa-b1': 'STRIPE_PRICE_EASA_B1',
   'easa-b2': 'STRIPE_PRICE_EASA_B2',
@@ -71,8 +73,8 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   // mesmo padrão do English. Sem env, degrada bem.
   math: 'STRIPE_PRICE_MATH',
   // Metrology for Mechanics (aprovado Charles 20/dez/2026): avulso
-  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle — sem
-  // mensal nem bundle nesta fase. Sem env, degrada bem.
+  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle; mensal
+  // C$5,90 desde 21/dez/2026 (mapa mensal abaixo). Sem env, degrada.
   metrology: 'STRIPE_PRICE_METROLOGY',
   // Study Sheets (aprovado Charles 20/dez/2026): pack avulso por
   // licença C$39,90 uma vez / 12 meses — as folhas da licença (tronco
@@ -87,12 +89,10 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
 // Produtos vendidos como assinatura (o resto é pagamento único).
 export const SUBSCRIPTION_LICENCES = ['logbook'];
 
-// Opção MENSAL dos passes de licença (decisão do Charles, 28/nov/2026:
-// mensal PRÉ-beta, ao lado do passe único — preços fundador M/E/S C$11,20,
-// Balloons/REGS C$4,40, Bundle C$21,20). Sem a env definida, o checkout
-// responde "monthly not available" e a UI degrada sem quebrar (padrão FamGate).
-// FAM One e logbook NÃO têm mensal: FAM é compra única e o logbook já é
-// assinatura anual.
+// Opção MENSAL dos passes (decisão do Charles, 28/nov/2026; tabela
+// final 21/dez/2026: mensal em TUDO o que se vende — licenças, FAM,
+// Training, Skills avulsos e logbook). Sem a env definida, o checkout
+// responde "monthly not available" e a UI degrada sem quebrar.
 export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   m: 'STRIPE_PRICE_M_MONTHLY',
   e: 'STRIPE_PRICE_E_MONTHLY',
@@ -100,15 +100,46 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   balloons: 'STRIPE_PRICE_BALLOONS_MONTHLY',
   regs: 'STRIPE_PRICE_REGS_MONTHLY',
   bundle: 'STRIPE_PRICE_BUNDLE_MONTHLY',
-  // FAA One: mensal SÓ no pacote A&P (fundador C$13,20 / regular
-  // C$17,20) — as provas avulsas são compra única, sem env mensal
-  // (decisão do Charles, 30/nov/2026). Pedido 'monthly' pra prova
-  // avulsa cai no "Monthly plan is not available for this product".
+  // Logbook mensal NOVO (21/dez/2026): C$5,40/mês ao lado da
+  // assinatura anual (o passe único segue em SUBSCRIPTION_LICENCES).
+  logbook: 'STRIPE_PRICE_LOGBOOK_MONTHLY',
+  // FAA One: pacote A&P C$17,20 + mensais NOVOS das provas avulsas
+  // C$7,20 (21/dez/2026 — antes eram compra única).
+  'faa-general': 'STRIPE_PRICE_FAA_GENERAL_MONTHLY',
+  'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME_MONTHLY',
+  'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT_MONTHLY',
   'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE_MONTHLY',
-  // ANAC One: mensal SÓ no pacote MMA completo (fundador C$5,40 /
-  // regular C$7,20) — os módulos avulsos são compra única, sem env
-  // mensal (decisão do Charles, 30/nov/2026, mesmo padrão do FAA).
+  // ANAC One: pacote MMA C$7,20 + mensais NOVOS dos módulos avulsos
+  // C$4,90 (21/dez/2026 — antes eram compra única).
+  'anac-basico': 'STRIPE_PRICE_ANAC_BASICO_MONTHLY',
+  'anac-cel': 'STRIPE_PRICE_ANAC_CELULA_MONTHLY',
+  'anac-gmp': 'STRIPE_PRICE_ANAC_GMP_MONTHLY',
+  'anac-avi': 'STRIPE_PRICE_ANAC_AVIONICOS_MONTHLY',
   'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE_MONTHLY',
+  // FAM One: mensal NOVO C$8,40 por aeronave (21/dez/2026 — antes era
+  // compra única). A concessão mensal corre enquanto a assinatura
+  // estiver ativa (webhook renova pelo período da subscrição).
+  'fam-a220': 'STRIPE_PRICE_FAM_A220_MONTHLY',
+  'fam-b767': 'STRIPE_PRICE_FAM_B767_MONTHLY',
+  'fam-a320': 'STRIPE_PRICE_FAM_A320_MONTHLY',
+  'fam-a330': 'STRIPE_PRICE_FAM_A330_MONTHLY',
+  'fam-b727': 'STRIPE_PRICE_FAM_B727_MONTHLY',
+  'fam-a350': 'STRIPE_PRICE_FAM_A350_MONTHLY',
+  'fam-atr72': 'STRIPE_PRICE_FAM_ATR72_MONTHLY',
+  'fam-b737': 'STRIPE_PRICE_FAM_B737_MONTHLY',
+  // Training: mensal NOVO C$5,90 por curso; pacote C$21,20.
+  'fam-dgr1': 'STRIPE_PRICE_TRAINING_DGR1_MONTHLY',
+  'fam-cs1': 'STRIPE_PRICE_TRAINING_CS1_MONTHLY',
+  'fam-insp1': 'STRIPE_PRICE_TRAINING_INSP1_MONTHLY',
+  'fam-fts1': 'STRIPE_PRICE_TRAINING_FTS1_MONTHLY',
+  'fam-ewis1': 'STRIPE_PRICE_TRAINING_EWIS1_MONTHLY',
+  'fam-wops1': 'STRIPE_PRICE_TRAINING_WOPS1_MONTHLY',
+  'training-bundle': 'STRIPE_PRICE_TRAINING_BUNDLE_MONTHLY',
+  // Skills avulsos: mensal NOVO C$5,90 (English, Math, Metrology —
+  // 21/dez/2026; antes eram compra única).
+  english: 'STRIPE_PRICE_ENGLISH_MONTHLY',
+  math: 'STRIPE_PRICE_MATH_MONTHLY',
+  metrology: 'STRIPE_PRICE_METROLOGY_MONTHLY',
   // EASA One: ao contrário do FAA/ANAC, o mensal existe em CADA
   // trilha E no pacote (decisão do proprietário, 12/dez/2026):
   // trilha fundador C$13,20 / regular C$17,20; pacote fundador

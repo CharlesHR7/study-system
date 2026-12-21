@@ -83,9 +83,9 @@ const { CHECKOUT_BLOCKS, CHECKOUT_SELECTABLE, blockForProduct, isCheckoutSelecta
 
 // 1. Ordem e composição dos blocos
 check(
-  'ordem dos blocos: ame, faa, anac, easa, fam, courses',
+  'ordem dos blocos: ame, faa, anac, easa, fam, training, courses',
   JSON.stringify(CHECKOUT_BLOCKS.map((b) => b.family)) ===
-    JSON.stringify(['ame', 'faa', 'anac', 'easa', 'fam', 'courses']),
+    JSON.stringify(['ame', 'faa', 'anac', 'easa', 'fam', 'training', 'courses']),
   CHECKOUT_BLOCKS.map((b) => b.family).join(','),
 );
 const byFamily = Object.fromEntries(CHECKOUT_BLOCKS.map((b) => [b.family, b.products]));
@@ -111,7 +111,9 @@ check(
     JSON.stringify(['easa-a', 'easa-b1', 'easa-b2', 'easa-b3', 'easa-bundle']),
 );
 
-// 2. FAM: só aeronaves compráveis; Training fora de tudo
+// 2. FAM: só aeronaves compráveis. Training (21/dez/2026): os 6
+// cursos pagos + o pacote ganham bloco próprio; o HF1 é a demo —
+// fora do seletor, não se vende.
 check(
   'FAM: os 8 cursos de aeronaves, na ordem do catálogo',
   JSON.stringify(byFamily.fam) ===
@@ -121,8 +123,12 @@ check(
     ]),
   byFamily.fam.join(','),
 );
-for (const training of ['fam-hf1', 'fam-dgr1', 'fam-cs1', 'fam-insp1']) {
-  check(`Training ${training} fora do seletor`, !isCheckoutSelectable(training));
+check('Training fam-hf1 (demo) fora do seletor', !isCheckoutSelectable('fam-hf1'));
+for (const training of ['fam-dgr1', 'fam-cs1', 'fam-insp1', 'fam-fts1', 'fam-ewis1', 'fam-wops1', 'training-bundle']) {
+  check(
+    `Training ${training} selecionável no bloco training`,
+    isCheckoutSelectable(training) && blockForProduct(training)?.family === 'training',
+  );
 }
 
 // 3. Os 22 produtos de licença continuam, uma vez cada
@@ -131,8 +137,8 @@ check(
   new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
 );
 check(
-  'total selecionável = 21 licenças + 8 FAM + 6 cursos/bundles = 35 (packs Study Sheets fora de venda desde 21/dez/2026)',
-  CHECKOUT_SELECTABLE.length === 35,
+  'total selecionável = 21 licenças + 8 FAM + 6 Training + 1 pacote Training + 6 cursos/bundles = 42 (packs Study Sheets fora de venda desde 21/dez/2026)',
+  CHECKOUT_SELECTABLE.length === 42,
   String(CHECKOUT_SELECTABLE.length),
 );
 for (const p of ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa']) {
@@ -164,18 +170,18 @@ for (const alias of ['licence-math', 'license-math-bundle', 'licence-m-math-bund
   check(`alias ${alias} → licence-math-bundle`, client.normalizeCheckoutProduct(alias) === 'licence-math-bundle');
 }
 check('bundles de cursos são só mensais', client.isMonthlyOnly('english-bundle') && client.isMonthlyOnly('licence-math-bundle') && client.isMonthlyOnly('math-bundle') && !client.isMonthlyOnly('english') && !client.isMonthlyOnly('math') && !client.isMonthlyOnly('metrology'));
-check('metrology avulso C$39.90 sem mensal', client.ONE_TIME_PRICE.metrology === 'C$39.90' && !client.hasMonthly('metrology'));
+check('metrology avulso C$39.90 com mensal C$5.90 (tabela final 21/dez/2026)', client.ONE_TIME_PRICE.metrology === 'C$39.90' && client.hasMonthly('metrology') && client.MONTHLY_PRICE.metrology === 'C$5.90');
 
 // 5. i18n ×4 + página usa os blocos
 const i18n = read('src/lib/i18n.tsx');
-for (const key of ['coBlockAme', 'coBlockFaa', 'coBlockAnac', 'coBlockEasa', 'coBlockFam', 'coBlockCourses', 'coBlockCoursesDesc', 'coGroupCourses', 'coAccess6', 'coOneTime6']) {
+for (const key of ['coBlockAme', 'coBlockFaa', 'coBlockAnac', 'coBlockEasa', 'coBlockFam', 'coBlockTraining', 'coBlockTrainingDesc', 'coBlockCourses', 'coBlockCoursesDesc', 'coGroupCourses', 'coAccess6', 'coOneTime6']) {
   const n = (i18n.match(new RegExp(`^    ${key}:`, 'gm')) || []).length;
   check(`i18n ${key} nas 4 línguas`, n === 4, `found ${n}`);
 }
 for (const b of CHECKOUT_BLOCKS) {
   check(
     `cabeçalho do bloco ${b.family} é uma chave coBlock*`,
-    /^coBlock(Ame|Faa|Anac|Easa|Fam|Courses)$/.test(b.headerKey),
+    /^coBlock(Ame|Faa|Anac|Easa|Fam|Training|Courses)$/.test(b.headerKey),
     b.headerKey,
   );
 }
@@ -263,22 +269,38 @@ check('rótulo «Passo 1 de 2» no topo do cartão', page.includes("t('coStepLab
 
 // 7. Cenários de QA do veredicto — dados e coerções verificáveis
 const { ONE_TIME_PRICE, MONTHLY_PRICE, hasMonthly } = client;
-check('QA1: M fundador C$98.40 vs Bundle C$198.40 comparáveis no bloco',
-  ONE_TIME_PRICE.m === 'C$98.40' && ONE_TIME_PRICE.bundle === 'C$198.40');
+check('QA1: M C$128.20 vs Bundle C$248.20 comparáveis no bloco (preço único, tabela final)',
+  ONE_TIME_PRICE.m === 'C$128.20' && ONE_TIME_PRICE.bundle === 'C$248.20');
 check('QA2: M tem mensal (C$11.20/mês)', hasMonthly('m') && MONTHLY_PRICE.m === 'C$11.20');
 check(
-  'QA3: EASA B1 e Bundle no mesmo bloco, ambos com mensal',
+  'QA3: EASA B1 e Bundle no mesmo bloco, ambos com mensal (tabela final)',
   blockForProduct('easa-b1') === blockForProduct('easa-bundle') &&
     hasMonthly('easa-b1') && hasMonthly('easa-bundle') &&
-    ONE_TIME_PRICE['easa-b1'] === 'C$61.20' &&
-    ONE_TIME_PRICE['easa-bundle'] === 'C$94.40',
+    ONE_TIME_PRICE['easa-b1'] === 'C$47.20' &&
+    MONTHLY_PRICE['easa-b1'] === 'C$9.90' &&
+    ONE_TIME_PRICE['easa-bundle'] === 'C$122.40' &&
+    MONTHLY_PRICE['easa-bundle'] === 'C$22.40',
 );
 const fams = loadTs(path.join(root, 'src/lib/families.ts'));
 for (const fp of ['fam-a220', 'fam-a320']) {
   const entry = fams.getProduct(fp);
   check(
-    `QA4: ${fp} compra única com preço fundador, sem mensal no registro`,
-    !!entry?.product.oneTime?.founding && !entry?.product.monthly,
+    `QA4: ${fp} preço único C$38.40 com mensal C$8.40 no registro (tabela final)`,
+    entry?.product.oneTime?.price === 'C$38.40' && entry?.product.monthly?.price === 'C$8.40',
+  );
+}
+{
+  const entry = fams.getProduct('fam-dgr1');
+  check(
+    'QA4b: Training fam-dgr1 C$29.90 / C$5.90 no registro, validade 12',
+    entry?.product.oneTime?.price === 'C$29.90' &&
+      entry?.product.monthly?.price === 'C$5.90' &&
+      entry?.product.validityMonths === 12,
+  );
+  const hf1 = fams.getProduct('fam-hf1');
+  check(
+    'QA4c: HF1 (demo) sem preço no registro — não se vende',
+    !!hf1 && !hf1.product.oneTime && !hf1.product.monthly,
   );
 }
 check('QA6: troca de idioma sem reload (i18n por contexto + localStorage)',

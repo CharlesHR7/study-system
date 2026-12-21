@@ -8,6 +8,7 @@ import { FAM_COURSES, isTrainingCourse, type FamCourse } from '@/lib/fam/courses
 import { isFamCourseComplete } from '@/lib/fam/completion';
 import { getStudentState, hasProductPremium, type StudentState } from '@/lib/entitlementsClient';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
+import { monthlyPriceOf, oneTimePriceOf } from '@/lib/checkoutClient';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import { LevelPin } from '@/components/hub/LevelPin';
@@ -71,13 +72,11 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
 
         <CardFooter className="px-5 pt-0 pb-5 flex items-center justify-between gap-3">
           <div className="text-sm text-[#0d213f]">
-            <strong>{course.foundingPrice}</strong> {t('fmFoundingWord')}{' '}
-            <s className="text-[#94a3b8]">{course.price}</s>{' '}
-            <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
-              {t('prSaveSmall')}
-            </span>
+            <strong>{oneTimePriceOf(course.product) ?? course.price}</strong>
             <div className="text-xs text-[#64748b]">
-              {t('fmOneTime')} · {t('fmSixMonths')}
+              {t('fmOneTime')} · {t('fmSixMonths')} · {t('stMonthly')}{' '}
+              {monthlyPriceOf(course.product)}
+              {t('stPerMonth')}
             </div>
           </div>
           <div className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm font-semibold px-4 py-2 inline-flex items-center gap-2">

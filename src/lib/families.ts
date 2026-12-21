@@ -20,7 +20,7 @@
 // superfícies mapeiam produto → chave, como sempre); o registro guarda
 // os FATOS: id, família, preços, contagens, validade, estado.
 
-import { FAM_COURSES } from './fam/courses';
+import { FAM_COURSES, isDemoCourse, isTrainingCourse } from './fam/courses';
 
 export type FamilyId = 'ame' | 'faa' | 'anac' | 'easa' | 'fam';
 export type FamilyStatus = 'live' | 'coming';
@@ -30,12 +30,15 @@ export interface RegistryProduct {
   id: string;
   /** Questões reais do banco deste produto (verdade da vitrine). */
   questions?: number;
-  /** Passe único: fundador exibido + regular riscado (ausente = sem par). */
-  oneTime?: { founding: string; regular?: string };
-  /** Mensal, quando existe. Ausente = produto SEM mensal, sem exceção na UI.
-   *  `regular` só onde o Charles já definiu (FAA bundle); nos demais o
-   *  mensal regular nasce na virada de 1/jun/2027 (ver stripe-precos.md). */
-  monthly?: { founding: string; regular?: string };
+  /** Passe único: O preço (ausente = produto não se vende avulso).
+   *  PREÇO ÚNICO desde 21/dez/2026 (decisão do dono): acabou o par
+   *  fundador/regular — a tabela final aprovada nesse dia (com os 3
+   *  ajustes da segunda opinião) é A tabela, sem data de virada. */
+  oneTime?: { price: string };
+  /** Mensal, quando existe — desde 21/dez/2026 TODOS os produtos
+   *  vendidos têm mensal. Ausente = produto SEM mensal, sem exceção
+   *  na UI. */
+  monthly?: { price: string };
   /** Meses de acesso do passe único (licenças 12; FAM 6 nas compras novas). */
   validityMonths: number;
   /** Passes de licença incluem o logbook profissional. */
@@ -68,11 +71,27 @@ export interface Family {
   products: RegistryProduct[];
 }
 
-const LICENCE_98 = { founding: 'C$98.40', regular: 'C$128.20' };
-const LICENCE_98_MONTHLY = { founding: 'C$11.20' };
-const SMALL_38 = { founding: 'C$38.20', regular: 'C$48.40' };
-const SMALL_38_MONTHLY = { founding: 'C$4.40' };
-const FAA_EXAM = { founding: 'C$36.40', regular: 'C$47.20' };
+// Tabela final (21/dez/2026): preço único, mensal em tudo.
+const LICENCE_AM = { price: 'C$128.20' };
+const LICENCE_AM_MONTHLY = { price: 'C$11.20' };
+const SMALL_AM = { price: 'C$48.40' };
+const SMALL_AM_MONTHLY = { price: 'C$11.20' };
+const FAA_EXAM = { price: 'C$47.20' };
+const FAA_EXAM_MONTHLY = { price: 'C$7.20' };
+
+/**
+ * Preços dos cursos Training (tabela final, 21/dez/2026). Os
+ * metadata.json trazem o par uniforme herdado do FAM (C$38,40); os
+ * valores Training vivem AQUI, no registro, como em todas as casas.
+ */
+const TRAINING_PRICES: Record<string, { oneTime: string; monthly: string }> = {
+  'fam-dgr1': { oneTime: 'C$29.90', monthly: 'C$5.90' },
+  'fam-cs1': { oneTime: 'C$29.90', monthly: 'C$5.90' },
+  'fam-insp1': { oneTime: 'C$39.90', monthly: 'C$5.90' },
+  'fam-fts1': { oneTime: 'C$29.90', monthly: 'C$5.90' },
+  'fam-ewis1': { oneTime: 'C$29.90', monthly: 'C$5.90' },
+  'fam-wops1': { oneTime: 'C$29.90', monthly: 'C$5.90' },
+};
 
 export const FAMILIES: Family[] = [
   {
@@ -144,22 +163,22 @@ export const FAMILIES: Family[] = [
       // 2.592 contadas uma vez) + FAM 1.701 + Training 882 =
       // 12.077 — é esse o número que a landing computa daqui e
       // rotula "unique questions in total".
-      { id: 'm', questions: 1655, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'e', questions: 996, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 313, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'regs', questions: 538, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'm', questions: 1655, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'e', questions: 996, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 313, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'regs', questions: 538, oneTime: SMALL_AM, monthly: SMALL_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'balloons', questions: 40, oneTime: SMALL_AM, monthly: SMALL_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
         id: 'bundle',
-        oneTime: { founding: 'C$198.40', regular: 'C$248.20' },
-        monthly: { founding: 'C$21.20' },
+        oneTime: { price: 'C$248.20' },
+        monthly: { price: 'C$21.20' },
         validityMonths: 12,
         includesLogbook: true,
         bundleOf: ['m', 'e', 's', 'regs', 'balloons'],
       },
-      // Logbook avulso: assinatura anual, preço único (sem par fundador/
-      // regular e sem mensal — o "oneTime" aqui é o valor anual exibido).
-      { id: 'logbook', oneTime: { founding: 'C$48.20' }, validityMonths: 12 },
+      // Logbook avulso: passe único anual C$48,20 ou mensal C$5,40
+      // (tabela final 21/dez/2026 — mensal novo, criado na Stripe).
+      { id: 'logbook', oneTime: { price: 'C$48.20' }, monthly: { price: 'C$5.40' }, validityMonths: 12 },
     ],
   },
   {
@@ -172,13 +191,13 @@ export const FAMILIES: Family[] = [
     products: [
       // 445 auditado a 14/dez/2026 (walk de data/): 400 + 45 da produção
       // Human Factors (FAA AMG.I.L, 6/dez/2026).
-      { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
-      { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
-      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
         id: 'faa-bundle',
-        oneTime: { founding: 'C$94.40', regular: 'C$122.40' },
-        monthly: { founding: 'C$13.20', regular: 'C$17.20' },
+        oneTime: { price: 'C$122.40' },
+        monthly: { price: 'C$17.20' },
         validityMonths: 12,
         includesLogbook: true,
         bundleOf: ['faa-general', 'faa-airframe', 'faa-powerplant'],
@@ -190,7 +209,9 @@ export const FAMILIES: Family[] = [
     // ancorados no mercado brasileiro e cobrados em CAD via Stripe
     // (mensal ou anual, como toda a família; a ideia de Hotmart/BRL foi
     // SUPERADA pela decisão dele de 30/nov/2026). Módulo avulso
-    // fundador C$13,20 / regular C$17,20; pacote dos 4 módulos
+    // SUPERADO a 21/dez/2026 pela tabela final (preço único:
+    // módulo C$17,20 com mensal NOVO C$4,90; pacote C$47,20 / C$7,20).
+    // Histórico: fundador C$13,20 / regular C$17,20; pacote dos 4 módulos
     // C$36,40 / C$47,20; mensal SÓ no pacote (C$5,40 / C$7,20).
     // O Básico é o módulo comum: produto avulso E incluído em cada
     // habilitação (CEL/GMP/AVI) — a inclusão é concedida pelo webhook.
@@ -203,14 +224,14 @@ export const FAMILIES: Family[] = [
     products: [
       // 415 auditado a 14/dez/2026 (walk de data/): 400 + 15 da produção
       // Human Factors (ANAC BAS.15, 6/dez/2026).
-      { id: 'anac-basico', questions: 415, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-cel', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-gmp', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-avi', questions: 400, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-basico', questions: 415, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-cel', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-gmp', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-avi', questions: 400, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
       {
         id: 'anac-bundle',
-        oneTime: { founding: 'C$36.40', regular: 'C$47.20' },
-        monthly: { founding: 'C$5.40', regular: 'C$7.20' },
+        oneTime: { price: 'C$47.20' },
+        monthly: { price: 'C$7.20' },
         validityMonths: 12,
         includesLogbook: true,
         bundleOf: ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'],
@@ -224,7 +245,9 @@ export const FAMILIES: Family[] = [
     // (A/B1/B2/B3) único fundador C$61,20 / regular C$79,20, mensal
     // fundador C$13,20 / regular C$17,20; pacote das 4 trilhas único
     // fundador C$94,40 / regular C$122,40, mensal fundador C$17,20 /
-    // regular C$22,40. Fundador até 31/mai/2027, como toda a casa. O
+    // regular C$22,40. SUPERADO a 21/dez/2026 pela tabela final
+    // (preço único: trilha C$47,20 / C$9,90; pacote C$122,40 /
+    // C$22,40 — ajustes aprovados pelo dono após segunda opinião). O
     // passe único INCLUI os módulos que abrirem depois (sem custo
     // extra) — a disponibilidade por módulo lê-se das flags
     // (lib/moduleFlags), nunca daqui. FLIP EXECUTADO a 12/dez/2026
@@ -253,14 +276,14 @@ export const FAMILIES: Family[] = [
     locale: 'site',
     homeRoute: '/app/easa',
     products: [
-      { id: 'easa-a', questions: 2432, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b1', questions: 2592, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b2', questions: 1980, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
-      { id: 'easa-b3', questions: 2592, oneTime: { founding: 'C$61.20', regular: 'C$79.20' }, monthly: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-a', questions: 2432, oneTime: { price: 'C$47.20' }, monthly: { price: 'C$9.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b1', questions: 2592, oneTime: { price: 'C$47.20' }, monthly: { price: 'C$9.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b2', questions: 1980, oneTime: { price: 'C$47.20' }, monthly: { price: 'C$9.90' }, validityMonths: 12, includesLogbook: true },
+      { id: 'easa-b3', questions: 2592, oneTime: { price: 'C$47.20' }, monthly: { price: 'C$9.90' }, validityMonths: 12, includesLogbook: true },
       {
         id: 'easa-bundle',
-        oneTime: { founding: 'C$94.40', regular: 'C$122.40' },
-        monthly: { founding: 'C$17.20', regular: 'C$22.40' },
+        oneTime: { price: 'C$122.40' },
+        monthly: { price: 'C$22.40' },
         validityMonths: 12,
         includesLogbook: true,
         bundleOf: ['easa-a', 'easa-b1', 'easa-b2', 'easa-b3'],
@@ -276,12 +299,34 @@ export const FAMILIES: Family[] = [
     homeRoute: '/app/fam',
     // Os cursos são a fonte (lib/fam/courses, dos metadata.json reais);
     // o registro só os enquadra como produtos da família.
-    products: FAM_COURSES.map((c) => ({
-      id: c.product,
-      questions: c.questionCount,
-      oneTime: { founding: c.foundingPrice, regular: c.price },
-      validityMonths: 6,
-    })),
+    // Tabela final (21/dez/2026): FAM aeronave único C$38,40 (o `price`
+    // dos metadata, já final) + mensal NOVO C$8,40, validade 6 meses;
+    // Training com preços próprios (abaixo) + mensal C$5,90, validade
+    // 12 meses — e rota de compra pela primeira vez; o HF1 é a DEMO
+    // da casa: sem preço, não se vende.
+    products: FAM_COURSES.map((c) => {
+      if (isDemoCourse(c)) {
+        return { id: c.product, questions: c.questionCount, validityMonths: 12 };
+      }
+      if (isTrainingCourse(c)) {
+        const tp = TRAINING_PRICES[c.product];
+        return {
+          id: c.product,
+          questions: c.questionCount,
+          ...(tp
+            ? { oneTime: { price: tp.oneTime }, monthly: { price: tp.monthly } }
+            : {}),
+          validityMonths: 12,
+        };
+      }
+      return {
+        id: c.product,
+        questions: c.questionCount,
+        oneTime: { price: c.price },
+        monthly: { price: 'C$8.40' },
+        validityMonths: 6,
+      };
+    }),
   },
 ];
 
@@ -340,11 +385,11 @@ export function famFamiliarizationQuestions(): number {
   );
 }
 
-/** Menor passe único fundador da família ("Passes from …"). */
-export function minOneTimeFounding(family: Family): string | undefined {
+/** Menor passe único da família ("Passes from …"). */
+export function minOneTimePrice(family: Family): string | undefined {
   const values = family.products
     .filter((p) => p.oneTime)
-    .map((p) => parsePrice(p.oneTime!.founding));
+    .map((p) => parsePrice(p.oneTime!.price));
   if (!values.length) return undefined;
   return fmtPrice(Math.min(...values));
 }
@@ -360,22 +405,10 @@ export function fmtPrice(v: number, lang: 'en' | 'pt' | 'es' | 'fr' = 'en'): str
   return `C$${lang === 'en' ? fixed : fixed.replace('.', ',')}`;
 }
 
-/** Corte EXATO fundador × regular do passe único ('C$29.80'), ou null. */
-export function oneTimeCut(
-  product: RegistryProduct,
-  lang: 'en' | 'pt' | 'es' | 'fr' = 'en',
-): string | null {
-  if (!product.oneTime?.regular) return null;
-  return fmtPrice(
-    parsePrice(product.oneTime.regular) - parsePrice(product.oneTime.founding),
-    lang,
-  );
-}
-
 /**
- * Economia COMPUTADA do bundle contra os membros comprados avulsos, ao
- * preço fundador ('C$173.20' no AME; 'C$14.80' no FAA) — a conta sai do
- * registro, nunca é digitada (régua da seção 5.4 do design).
+ * Economia COMPUTADA do bundle contra os membros comprados avulsos
+ * ('C$292.80' no AME; 'C$19.20' no FAA) — a conta sai do registro,
+ * nunca é digitada (régua da seção 5.4 do design).
  */
 export function bundleSaveVsSeparately(
   bundle: RegistryProduct,
@@ -386,7 +419,7 @@ export function bundleSaveVsSeparately(
   for (const id of bundle.bundleOf) {
     const member = getProduct(id)?.product;
     if (!member?.oneTime) return null;
-    sum += parsePrice(member.oneTime.founding);
+    sum += parsePrice(member.oneTime.price);
   }
-  return fmtPrice(sum - parsePrice(bundle.oneTime.founding), lang);
+  return fmtPrice(sum - parsePrice(bundle.oneTime.price), lang);
 }

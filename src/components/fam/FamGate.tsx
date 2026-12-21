@@ -11,6 +11,7 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 import { isDemoCourse, isFamModuleFree, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { monthlyPriceOf, oneTimePriceOf } from '@/lib/checkoutClient';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -98,7 +99,7 @@ export function FamBuyButton({ course }: { course: FamCourse }) {
         className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
       >
         <Unlock className="h-4 w-4 mr-2" />
-        {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${course.foundingPrice}`}
+        {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${oneTimePriceOf(course.product) ?? course.price}`}
       </Button>
     </div>
   );
@@ -114,9 +115,12 @@ function LockedCard({
   moduleNum: number;
 }) {
   const { t } = useLang();
-  // Training fechado (21/dez/2026): abre com o acesso do curso — sem
-  // preço nem botão de compra (decisão comercial do dono pendente).
-  const closedTraining = isTrainingCourse(course) && !isDemoCourse(course);
+  // Training VENDE desde 21/dez/2026 (tabela final do dono): preço e
+  // botão de compra como nos cursos FAM — o passe Training dura 12
+  // meses, o de aeronave 6 (registro lib/families).
+  const training = isTrainingCourse(course);
+  const price = oneTimePriceOf(course.product);
+  const monthly = monthlyPriceOf(course.product);
 
   return (
     <div className="p-4 md:p-8">
@@ -135,33 +139,22 @@ function LockedCard({
             {t('fmGateBodyB')}
           </p>
 
-          {closedTraining ? (
-            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
-              <div className="text-sm font-semibold text-[#0b1e3a]">
-                {t('fmCourseAccessNote')}
-              </div>
-              <div className="text-xs text-[#64748b]">
-                {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
-                {t('fmLessons')} · {course.questionCount} {t('fmQuestions')}
-              </div>
+          <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
+            <div className="text-sm text-[#0b1e3a]">
+              <strong>{price}</strong> ·{' '}
+              {training ? t('plOneTimeLabel') : `${t('fmOneTime')} · ${t('fmSixMonths')}`}
+              {monthly ? (
+                <>
+                  {' '}· {t('stMonthly')} {monthly}
+                  {t('stPerMonth')}
+                </>
+              ) : null}
             </div>
-          ) : (
-            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
-              <div className="text-sm text-[#0b1e3a]">
-                <strong>{course.foundingPrice}</strong> {t('fmFoundingPrice')} ·{' '}
-                <s className="text-[#94a3b8]">{course.price}</s>{' '}
-                <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
-                  {t('prSaveSmall')}
-                </span>{' '}
-                · {t('fmOneTime')} · {t('fmSixMonths')}
-              </div>
-              <div className="text-xs text-[#64748b]">
-                {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
-                {t('fmLessons')} · {course.questionCount} {t('fmQuestions')} ·{' '}
-                {t('fmYoursToKeep')}
-              </div>
+            <div className="text-xs text-[#64748b]">
+              {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
+              {t('fmLessons')} · {course.questionCount} {t('fmQuestions')}
             </div>
-          )}
+          </div>
 
           {/* Familiarization ≠ certification — must be unmistakable at the point of sale.
               Cursos de treinamento levam o aviso próprio de treinamento. */}
@@ -170,7 +163,7 @@ function LockedCard({
           </div>
 
           <div className="flex flex-col gap-2 sm:flex-row">
-            {closedTraining ? null : <FamBuyButton course={course} />}
+            <FamBuyButton course={course} />
 
             <Button
               asChild

@@ -18,6 +18,9 @@ export default function EnglishBuy() {
       <button disabled={!!busy} onClick={() => buy('english', 'one-time')} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-bold text-white disabled:opacity-60">
         Só o inglês — C$39,90 / 12 meses
       </button>
+      <button disabled={!!busy} onClick={() => buy('english', 'monthly')} className="rounded-full border border-[#0b1e3a] px-5 py-2.5 font-bold disabled:opacity-60">
+        Só o inglês — C$5,90/mês
+      </button>
       {err ? <p className="w-full text-sm text-red-700">{err}</p> : null}
     </div>
   );

@@ -21,36 +21,25 @@ export type CheckoutProduct =
   | 'bundle'
   | 'logbook'
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
-  // A&P. Preços APROVADOS pelo Charles em 30/nov/2026, ancorados no
-  // mercado dos EUA e cobrados em CAD: prova avulsa fundador C$36,40 /
-  // regular C$47,20; pacote fundador C$94,40 / regular C$122,40; mensal
-  // SÓ no pacote (fundador C$13,20 / regular C$17,20) — prova avulsa é
-  // compra única.
+  // A&P. Tabela final 21/dez/2026: prova C$47,20 com mensal NOVO
+  // C$7,20; pacote C$122,40 / C$17,20.
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
   | 'faa-bundle'
   // ANAC One (LIVE 30/nov/2026): um passe por módulo (Básico, Célula,
-  // GMP, Aviônicos) + o pacote MMA completo. Preços APROVADOS pelo
-  // Charles, ancorados no mercado brasileiro e cobrados em CAD: módulo
-  // avulso fundador C$13,20 / regular C$17,20; pacote fundador
-  // C$36,40 / regular C$47,20; mensal SÓ no pacote (fundador C$5,40 /
-  // regular C$7,20) — módulo avulso é compra única.
+  // GMP, Aviônicos) + o pacote MMA completo. Tabela final
+  // 21/dez/2026: módulo C$17,20 com mensal NOVO C$4,90; pacote
+  // C$47,20 / C$7,20.
   | 'anac-basico'
   | 'anac-cel'
   | 'anac-gmp'
   | 'anac-avi'
   | 'anac-bundle'
-  // EASA One (fiação comercial 12/dez/2026, lançamento antecipado
-  // PAGO — decisão do proprietário): um passe por trilha Part-66
-  // (A, B1, B2, B3) + o pacote das 4 trilhas. Preços APROVADOS pelo
-  // Charles, cobrados em CAD: trilha avulsa fundador C$61,20 /
-  // regular C$79,20, mensal fundador C$13,20 / regular C$17,20;
-  // pacote fundador C$94,40 / regular C$122,40, mensal fundador
-  // C$17,20 / regular C$22,40. Ao contrário do FAA/ANAC, o mensal
-  // existe em CADA trilha e no pacote. A família fica 'coming' no
-  // registro até ao flip do dono — estes ids só vendem quando ela
-  // estiver 'live' E as envs STRIPE_PRICE_EASA_* existirem.
+  // EASA One: um passe por trilha Part-66 (A, B1, B2, B3) + o
+  // pacote das 4 trilhas. Tabela final 21/dez/2026: trilha C$47,20 /
+  // C$9,90; pacote C$122,40 / C$22,40. O mensal existe em CADA trilha
+  // e no pacote.
   | 'easa-a'
   | 'easa-b1'
   | 'easa-b2'
@@ -70,10 +59,15 @@ export type CheckoutProduct =
   // (M + English + Math, C$16,90/mês) fica como está.
   | 'licence-math-bundle'
   // Metrology for Mechanics (aprovado Charles 20/dez/2026): avulso
-  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle. Sem
-  // mensal — fora do MONTHLY_PRICE, hasMonthly() falso esconde a
-  // opção e o servidor rejeita 'monthly'.
-  | 'metrology';
+  // C$39,90 uma vez / 12 meses, add-on sobre qualquer bundle. Tabela
+  // final 21/dez/2026: ganha mensal NOVO C$5,90, como English e Math.
+  | 'metrology'
+  // Pacote Training (21/dez/2026): os 6 cursos Training num passe só
+  // — C$119,00 único / C$21,20 mensal. Produto de checkout como os
+  // bundles de Skills: fora do registro de famílias (os cursos
+  // individuais vivem na família FAM), com preços nos mapas abaixo e
+  // alvos de concessão em lib/purchaseRules.
+  | 'training-bundle';
   // Study Sheets: os packs avulsos por licença SAÍRAM DE VENDA a
   // 21/dez/2026 (decisão do dono) — as folhas estão incluídas no
   // passe da licença e os produtos 'sheets-*' já não são compráveis
@@ -107,7 +101,7 @@ export const CHECKOUT_PRODUCTS: CheckoutProduct[] = [
 ];
 
 function registryOneTime(
-  pick: (p: { founding: string; regular?: string }) => string | undefined,
+  pick: (p: { price: string }) => string | undefined,
 ): Record<CheckoutProduct, string> {
   const out = {} as Record<CheckoutProduct, string>;
   for (const id of CHECKOUT_PRODUCTS) {
@@ -118,44 +112,58 @@ function registryOneTime(
   return out;
 }
 
-// Preço fundador do passe único (logbook = assinatura anual avulsa).
+// Preço do passe único (tabela final 21/dez/2026 — preço ÚNICO, sem
+// par fundador/regular: o REGULAR_PRICE riscado MORREU nesta virada).
 export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
-  ...registryOneTime((o) => o.founding),
+  ...registryOneTime((o) => o.price),
   english: 'C$39.90',
   'english-bundle': 'C$14.90',
   math: 'C$39.90',
   'math-bundle': 'C$16.90',
   'licence-math-bundle': 'C$14.90',
   metrology: 'C$39.90',
+  'training-bundle': 'C$119.00',
 };
 
-// Preço regular do passe único (riscado ao lado do fundador). Logbook
-// tem preço único — sem par fundador/regular.
-export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> =
-  registryOneTime((o) => o.regular);
-
-// Mensal fundador — licenças AME, os bundles e o pacote A&P. FAM é
-// compra única e o logbook já é assinatura anual: nenhum dos dois tem
-// mensal (o /api/checkout rejeita 'monthly' pra eles). FAA One: o
-// mensal é SÓ o pacote A&P — as provas avulsas NÃO têm mensal (decisão
-// do Charles, 30/nov/2026): sem entrada no mapa, hasMonthly() falso
-// esconde a opção na UI e o servidor rejeita. EASA One (12/dez/2026):
-// o mensal existe em CADA trilha e no pacote — entra no mapa pelo
-// registro, como tudo o resto.
+// Mensal — desde 21/dez/2026 TODOS os produtos vendidos têm mensal:
+// licenças e bundles pelo registro (incl. FAA/ANAC avulsos e o logbook
+// C$5,40), FAM aeronave C$8,40 e Training C$5,90 pelo registro da
+// família FAM (via monthlyPriceOf), Skills avulsos C$5,90 e os combos
+// só-mensais à mão aqui.
 export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
   const out: Partial<Record<CheckoutProduct, string>> = {};
   for (const id of CHECKOUT_PRODUCTS) {
     const monthly = getProduct(id)?.product.monthly;
-    if (monthly) out[id] = monthly.founding;
+    if (monthly) out[id] = monthly.price;
   }
+  out['english'] = 'C$5.90';
+  out['math'] = 'C$5.90';
+  out['metrology'] = 'C$5.90';
   out['english-bundle'] = 'C$14.90';
   out['math-bundle'] = 'C$16.90';
   out['licence-math-bundle'] = 'C$14.90';
+  out['training-bundle'] = 'C$21.20';
   return out;
 })();
 
-export function hasMonthly(product: CheckoutProduct): boolean {
-  return !!MONTHLY_PRICE[product];
+/** Preço mensal de QUALQUER produto vendido (mapa + registro FAM). */
+export function monthlyPriceOf(product: string): string | undefined {
+  return (
+    (MONTHLY_PRICE as Record<string, string | undefined>)[product] ??
+    getProduct(product)?.product.monthly?.price
+  );
+}
+
+/** Preço do passe único de QUALQUER produto vendido (mapa + registro). */
+export function oneTimePriceOf(product: string): string | undefined {
+  return (
+    (ONE_TIME_PRICE as Record<string, string | undefined>)[product] ??
+    getProduct(product)?.product.oneTime?.price
+  );
+}
+
+export function hasMonthly(product: string): boolean {
+  return !!monthlyPriceOf(product);
 }
 
 /** Bundles com cursos são só mensais — não existe passe único deles. */
@@ -197,7 +205,7 @@ export function normalizeCheckoutProduct(raw: string): string {
  * sobrevive a login, registro e Google.
  */
 export function checkoutReviewHref(
-  product: CheckoutProduct,
+  product: string,
   plan: CheckoutPlan,
 ): string {
   return `/app/checkout?product=${product}&plan=${plan}`;
