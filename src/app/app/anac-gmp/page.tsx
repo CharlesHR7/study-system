@@ -1,102 +1,69 @@
-'use client';
-
-import React from 'react';
 import Link from 'next/link';
-import { FileText, Wrench } from 'lucide-react';
+import { redirect } from 'next/navigation';
 
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-  CardContent,
-} from '@/components/ui/card';
-
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
-import UnlockCard from '@/components/student/UnlockCard';
+import ForcePtBr from '@/components/anac/ForcePtBr';
+import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import { AnacExamNote } from '@/components/spaces/ExamNotes';
+import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
+import { getHubUser } from '@/lib/hub/server';
 import { ROUTES } from '@/lib/routes';
+import { LICENCE_SPACE_DEFS } from '@/lib/spaces';
 
-export default function AnacLicenceHomePage() {
+export const dynamic = 'force-dynamic';
+
+// LEARNING SPACE — ANAC Grupo Motopropulsor (GMP) (separadores
+// reais, dono 21/dez/2026 — "o site todo"): a antiga "GMP — Início"
+// entra na concha dos espaços (ExamSpaceHome), como a Licence M em
+// a0be9f2. Com o Básico partilhado na mesma lista de matérias e no
+// progresso (ver a nota na página da CEL). Área ANAC em PT-BR fixa
+// (ForcePtBr). Destinos e textos de hoje verbatim.
+const DEF = LICENCE_SPACE_DEFS.find((d) => d.id === 'anac-gmp')!;
+
+export default async function AnacGmpSpacePage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+
+  const [space, world, basico] = await Promise.all([
+    getExamSpace({ id: user.id, email: user.email }, DEF),
+    getExamWorldData(user.id, 'anac-gmp'),
+    getExamWorldData(user.id, 'anac-basico'),
+  ]);
+
   return (
-    <div className="space-y-6">
-      {/* Header */}
-      <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-          <span>ANAC One — Grupo Motopropulsor (GMP)</span>
-        </div>
-
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          GMP — Início
-        </h1>
-
-        <p className="text-sm text-[#334155] max-w-2xl">
-          Prepare-se para a habilitação Grupo Motopropulsor do MMA (RBAC 65): teoria e construção de motores, admissão e escapamento, combustível de motores, ignição e sistema elétrico, partida, lubrificação e refrigeração, hélices, remoção e instalação, inspeção e operação — 500 questões em 10 matérias, cada uma explicada com a fonte oficial. O módulo Básico está incluído neste passe.
-        </p>
-      </div>
-
-      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
-      <UnlockCard productId="anac-gmp" />
-
-      {/* O módulo de estudo */}
-      <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-          Módulo de estudo
-        </h2>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          <ModuleShortcutCard
-            title="Habilitação GMP — exame teórico"
-            description="Flashcards, prática inteligente e simulados de 20 questões (o caderno da ANAC) nas 10 matérias do blueprint."
-            href={ROUTES.anacGmpModule}
-            moduleKey="anac-gmp.gmp"
-            icon={<Wrench className="h-4 w-4 text-[#0d213f]" />}
-          />
-        </div>
-
-        <p className="text-sm text-[#64748b]">
-          O módulo Básico está incluído neste passe —{' '}
-          <Link
-            href={ROUTES.anacBasicoModule}
-            className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
-          >
-            abrir o Módulo Básico
-          </Link>
-        </p>
-
-      </section>
-
-      {/* Nota obrigatória (DESIGN): preparação pro exame teórico; a
-          ANAC concede o CCT e a CHT. */}
-      <section>
-        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-          <div className="relative">
-            <CardHeader>
-              <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-                <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                  <FileText className="h-4 w-4 text-[#0d213f]" />
-                </span>
-                Nota de estudo
-              </CardTitle>
-              <CardDescription className="text-xs text-[#334155]">
-                Este app prepara você para o exame teórico — nada mais, nada menos.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>
-                O exame teórico da ANAC é por módulo, em cadernos de 20
-                questões por matéria, com aprovação a partir de nota 7
-                (70%). Os simulados aqui espelham o caderno: 20 questões,
-                70% para passar, 1 minuto por questão.
-              </p>
-              <p>
-                O CCT, a experiência prática e o exame prático da CHT são
-                conduzidos pela ANAC. Passar nos simulados daqui não
-                concede certificado nenhum.
-              </p>
-            </CardContent>
-          </div>
-        </Card>
-      </section>
-    </div>
+    <>
+      <ForcePtBr />
+      <ExamSpaceHome
+        space={space}
+        familyLabel="ANAC One"
+        familyHref={ROUTES.anac}
+        productId="anac-gmp"
+        rows={[
+          { world: 'anac-gmp', moduleId: 'gmp', href: ROUTES.anacGmpModule },
+          { world: 'anac-basico', moduleId: 'basico', href: ROUTES.anacBasicoModule },
+        ]}
+        groups={[
+          { world: 'anac-gmp', label: 'ANAC — GMP', modules: world.modules },
+          { world: 'anac-basico', label: 'ANAC — Básico', modules: basico.modules },
+        ]}
+        sessions={[...world.sessions, ...basico.sessions]}
+        intro={
+          <p>
+            Prepare-se para a habilitação Grupo Motopropulsor do MMA (RBAC 65): teoria e construção de motores, admissão e escapamento, combustível de motores, ignição e sistema elétrico, partida, lubrificação e refrigeração, hélices, remoção e instalação, inspeção e operação — 500 questões em 10 matérias, cada uma explicada com a fonte oficial. O módulo Básico está incluído neste passe.
+          </p>
+        }
+        subjectsNote={
+          <p className="text-sm text-[#64748b]">
+            O módulo Básico está incluído neste passe —{' '}
+            <Link
+              href={ROUTES.anacBasicoModule}
+              className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+            >
+              abrir o Módulo Básico
+            </Link>
+          </p>
+        }
+        note={<AnacExamNote />}
+      />
+    </>
   );
 }

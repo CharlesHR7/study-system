@@ -1,91 +1,61 @@
-'use client';
+import { redirect } from 'next/navigation';
 
-import React from 'react';
-import { FileText, BookOpen } from 'lucide-react';
-
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-  CardContent,
-} from '@/components/ui/card';
-
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
-import UnlockCard from '@/components/student/UnlockCard';
+import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import { FaaExamNote } from '@/components/spaces/ExamNotes';
+import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
+import { getHubUser } from '@/lib/hub/server';
 import { ROUTES } from '@/lib/routes';
+import type { SpaceDef } from '@/lib/spaces';
 
-export default function FaaLicenceHomePage() {
+export const dynamic = 'force-dynamic';
+
+// LEARNING SPACE — FAA General (AMG) (separadores reais, dono
+// 21/dez/2026 — "o site todo"): a antiga "General — Home" (cartões
+// soltos) entra na concha dos espaços (ExamSpaceHome), como a
+// Licence M em a0be9f2. A FAA só tem UMA def agregada no registo
+// (faa-ap, a portaria) — o espaço DESTA prova usa uma def sintética,
+// calculada em lib/examSpaceServer com as mesmas fontes e regras
+// da read-model canónica, sem tocar nos defs da Student Home.
+// Destinos de hoje intactos: o módulo (ROUTES.faaGeneralExam) e o
+// UnlockCard da prova; textos da home antiga verbatim (introdução
+// e nota, em components/spaces/ExamNotes).
+const DEF: SpaceDef = {
+  id: 'faa-general',
+  family: 'faa',
+  name: 'FAA — General (AMG)',
+  meta: 'FAA · Mechanic General written exam',
+  productKeys: ['faa-general'],
+  home: '/app/faa-general',
+  progressWorlds: ['faa-general'],
+  modulePrefix: null,
+  sharedBaseId: null,
+  emblem: '/emblems/faa.png',
+};
+
+export default async function FaaGeneralSpacePage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+
+  const [space, world] = await Promise.all([
+    getExamSpace({ id: user.id, email: user.email }, DEF),
+    getExamWorldData(user.id, 'faa-general'),
+  ]);
+
   return (
-    <div className="space-y-6">
-      {/* Header */}
-      <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-          <span>FAA One — General (AMG)</span>
-        </div>
-
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          General — Home
-        </h1>
-
-        <p className="text-sm text-[#334155] max-w-2xl">
-          Prepare for the FAA Mechanic General written exam: regulations and mechanic privileges, applied physics and mathematics, drawings, weight & balance, materials and hardware, fluid lines, cleaning and corrosion control, ground operations, inspection concepts and basic electricity — 400 questions across the 10 ACS areas, each explained with its official source.
+    <ExamSpaceHome
+      space={space}
+      familyLabel="FAA One"
+      familyHref={ROUTES.faa}
+      productId="faa-general"
+      rows={[{ world: 'faa-general', moduleId: 'general', href: ROUTES.faaGeneralExam }]}
+      groups={[{ world: 'faa-general', label: 'FAA — General (AMG)', modules: world.modules }]}
+      sessions={world.sessions}
+      intro={
+        <p>
+          Prepare for the FAA Mechanic General written exam: regulations and mechanic privileges, applied physics and mathematics, drawings, weight &amp; balance, materials and hardware, fluid lines, cleaning and corrosion control, ground operations, inspection concepts and basic electricity — 400 questions across the 10 ACS areas, each explained with its official source.
         </p>
-      </div>
-
-      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
-      <UnlockCard productId="faa-general" />
-
-      {/* O módulo da prova */}
-      <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-          Study module
-        </h2>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          <ModuleShortcutCard
-            title="General Written Exam (AMG)"
-            description="Flashcards, smart practice and full 100-question mock exams across the 10 ACS areas."
-            href={ROUTES.faaGeneralExam}
-            moduleKey="faa-general.general"
-            icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
-          />
-        </div>
-      </section>
-
-      {/* Nota obrigatória (DESIGN): preparação pras escritas; a FAA
-          concede o certificado. */}
-      <section>
-        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-          <div className="relative">
-            <CardHeader>
-              <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-                <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                  <FileText className="h-4 w-4 text-[#0d213f]" />
-                </span>
-                Study note
-              </CardTitle>
-              <CardDescription className="text-xs text-[#334155]">
-                This app prepares you for the written exam — nothing more, nothing less.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>
-                The real FAA written exam has 60 questions and a 70% pass
-                mark, with 2 hours to complete it. The mock exams here use
-                the house training format: 100 questions, 70% to pass,
-                1 minute per question.
-              </p>
-              <p>
-                Eligibility, the experience requirements of 14 CFR Part 65 and
-                the oral &amp; practical test with a Designated Mechanic
-                Examiner are handled by the FAA. Passing these mock exams does
-                not grant any certificate.
-              </p>
-            </CardContent>
-          </div>
-        </Card>
-      </section>
-    </div>
+      }
+      note={<FaaExamNote realQuestions={60} />}
+    />
   );
 }
