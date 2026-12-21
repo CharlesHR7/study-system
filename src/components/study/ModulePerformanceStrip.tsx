@@ -30,9 +30,14 @@ import type {
 //    última. Sem prova qualificante, nenhum dos dois campos existe
 //    (nada de 0% fabricado).
 //  - O mini-gráfico de evolução desenha a partir de UMA prova
-//    qualificante (ponto único com a nota e a linha da nota de
-//    corte); com mais provas, a linha liga os pontos. Sem provas,
-//    sem gráfico.
+//    qualificante; a série nasce na ORIGEM 0% (antes da primeira
+//    prova) e a linha sobe daí até cada prova, terminando na
+//    última nota — a mesma régua do gráfico da conta (dono,
+//    16/dez/2026), pedida também aqui a 21/dez/2026 09:12: com
+//    uma prova só, o ponto solto a flutuar não contava a
+//    evolução. A origem é APRESENTAÇÃO (zero provas = zero):
+//    não é nota, não entra na última/melhor nota nem em médias.
+//    Sem provas, sem gráfico.
 //  - Cada estatística com detalhe (Sessões de prática · Questões
 //    praticadas · Testes feitos · Dominadas) é um BOTÃO que abre o
 //    painel isolado daquele item: as sessões de prática do módulo,
@@ -257,10 +262,13 @@ export default function ModulePerformanceStrip({
 
   // Mini-gráfico de evolução: um ponto por prova qualificante, escala
   // vertical fixa 0–100 (honesta pra percentagens), linha tracejada na
-  // nota de corte quando conhecida. Com UMA prova, o ponto vai ao
-  // centro (não há linha pra ligar); com mais, a linha liga os pontos
-  // em ordem de data. Simples de propósito — o gráfico completo por
-  // licença vive no Progresso do espaço/conta.
+  // nota de corte quando conhecida. A série NASCE na origem 0% (borda
+  // esquerda, antes da primeira prova) e a linha liga origem → provas
+  // em ordem de data, terminando na última nota — por isso há sempre
+  // linha a partir de 1 prova. A origem não leva círculo e não entra
+  // em nota nenhuma: é só o ponto de partida da evolução. Simples de
+  // propósito — o gráfico completo por licença vive no Progresso do
+  // espaço/conta.
   const W = 560;
   const H = 72;
   const PAD_X = 6;
@@ -269,9 +277,13 @@ export default function ModulePerformanceStrip({
   const plotW = W - PAD_X * 2;
   const plotH = H - PAD_T - PAD_B;
   const y = (pct: number) => PAD_T + plotH * (1 - Math.min(100, Math.max(0, pct)) / 100);
-  const x = (i: number) =>
-    series.length <= 1 ? W / 2 : PAD_X + (plotW * i) / (series.length - 1);
-  const line = series.map((p, i) => `${x(i).toFixed(1)},${y(p.pct).toFixed(1)}`).join(' ');
+  // A origem ocupa a borda esquerda (x = PAD_X); as provas dividem o
+  // resto do eixo em ordem de data, a última na borda direita.
+  const x = (i: number) => PAD_X + (plotW * (i + 1)) / series.length;
+  const line = [
+    `${PAD_X.toFixed(1)},${y(0).toFixed(1)}`,
+    ...series.map((p, i) => `${x(i).toFixed(1)},${y(p.pct).toFixed(1)}`),
+  ].join(' ');
 
   const bandChip = (band: TopicBreakdownRow['band']) =>
     band === 'strong'
@@ -503,16 +515,16 @@ export default function ModulePerformanceStrip({
                 strokeDasharray="5 4"
               />
             )}
-            {series.length >= 2 && (
-              <polyline
-                points={line}
-                fill="none"
-                stroke="#f59e0b"
-                strokeWidth="2"
-                strokeLinejoin="round"
-                strokeLinecap="round"
-              />
-            )}
+            {/* A linha desenha sempre que há gráfico: origem + ≥1
+                prova = ≥2 pontos, mesmo com uma prova só. */}
+            <polyline
+              points={line}
+              fill="none"
+              stroke="#f59e0b"
+              strokeWidth="2"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
             {series.map((p, i) => (
               <circle
                 key={`${p.date}-${i}`}
