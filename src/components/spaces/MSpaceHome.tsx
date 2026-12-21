@@ -17,9 +17,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Cog, Plane, ShieldCheck, Wrench } from 'lucide-react';
 
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
@@ -37,33 +35,23 @@ function fill(template: string, vars: Record<string, string | number>): string {
   return s;
 }
 
-const SUBJECTS: { moduleId: string; href: string; moduleKey: string; desc: string; icon: React.ReactNode }[] = [
-  {
-    moduleId: 'standard-practices',
-    href: ROUTES.mStandardPractices,
-    moduleKey: 'm.standard-practices',
-    desc: 'Hardware, tools, processes, measurements and best practices.',
-    icon: <Cog className="h-4 w-4 text-[#0d213f]" />,
-  },
-  {
-    moduleId: 'airframe',
-    href: ROUTES.mAirframe,
-    moduleKey: 'm.airframe',
-    desc: 'Structures, flight controls, systems, and airframe maintenance topics.',
-    icon: <Plane className="h-4 w-4 text-[#0d213f]" />,
-  },
-  {
-    moduleId: 'powerplant',
-    href: ROUTES.mPowerplant,
-    moduleKey: 'm.powerplant',
-    desc: 'Engines, fuel & lubrication systems, ignition, starting and performance.',
-    icon: <Wrench className="h-4 w-4 text-[#0d213f]" />,
-  },
+const SUBJECTS: { moduleId: string; href: string }[] = [
+  { moduleId: 'standard-practices', href: ROUTES.mStandardPractices },
+  { moduleId: 'airframe', href: ROUTES.mAirframe },
+  { moduleId: 'powerplant', href: ROUTES.mPowerplant },
 ];
 
 const SUBJECT_HREF: Record<string, string> = Object.fromEntries(SUBJECTS.map((s) => [s.moduleId, s.href]));
 
-export default function MSpaceHome({ space, modules }: { space: UserSpace; modules: ProgressModuleSummary[] }) {
+export default function MSpaceHome({
+  space,
+  modules,
+  regsModule,
+}: {
+  space: UserSpace;
+  modules: ProgressModuleSummary[];
+  regsModule: ProgressModuleSummary;
+}) {
   const { t } = useLang();
   const byModule = new Map(modules.map((m) => [m.moduleId, m]));
   const next = space.subject;
@@ -126,10 +114,14 @@ export default function MSpaceHome({ space, modules }: { space: UserSpace; modul
         </Link>
       </section>
 
-      {/* MATÉRIAS — linhas com seen/mastered separados + chip do
-          último exame qualificante; os atalhos directos de hoje
-          (com o estado de bloqueio) ficam logo abaixo, e o REGS
-          transversal mantém a sua porta com ?from=m. */}
+      {/* MATÉRIAS — UMA entrada por matéria (deduplicação 21/dez,
+          correcção do dono: a grelha de ModuleShortcutCard repetia
+          SP/AF/PP com descrições genéricas e um segundo botão pros
+          mesmos destinos — removida; regra da casa: um controlo por
+          destino). A lista informativa é a entrada única: linhas com
+          seen/mastered separados + chip do último exame qualificante.
+          O REGS transversal, que só existia na grelha, vive agora
+          nesta lista com os seus dados reais e a porta ?from=m. */}
       <section id="subjects" data-space-subjects className="space-y-3">
         <div>
           <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spSubjectsT')}</h2>
@@ -137,14 +129,17 @@ export default function MSpaceHome({ space, modules }: { space: UserSpace; modul
         </div>
         <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
           <ul className="divide-y divide-[#eef1f5]">
-            {SUBJECTS.map((s) => {
-              const mod = byModule.get(s.moduleId);
-              const nameKey = progressModule('m', s.moduleId)?.nameKey;
+            {[
+              ...SUBJECTS.map((s) => ({ moduleId: s.moduleId, href: s.href, world: 'm' })),
+              { moduleId: 'regs', href: `${ROUTES.regs}?from=m`, world: 'regs' },
+            ].map((row) => {
+              const mod = row.moduleId === 'regs' ? regsModule : byModule.get(row.moduleId);
+              const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
               const lastExam = mod?.examSeries && mod.examSeries.length > 0 ? mod.examSeries[mod.examSeries.length - 1] : null;
               return (
-                <li key={s.moduleId} className="flex flex-wrap items-center gap-3 py-4">
+                <li key={row.moduleId} className="flex flex-wrap items-center gap-3 py-4">
                   <div className="min-w-0">
-                    <div className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : s.moduleId}</div>
+                    <div className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</div>
                     <div className="text-xs text-[#64748b]">
                       {mod?.total != null ? fill(t('spDeckLine'), { total: mod.total }) : ''}
                     </div>
@@ -166,7 +161,7 @@ export default function MSpaceHome({ space, modules }: { space: UserSpace; modul
                       </span>
                     )}
                     <Link
-                      href={s.href}
+                      href={row.href}
                       className="inline-flex h-9 items-center rounded-xl border border-[#d7dee8] bg-white px-3 text-sm font-bold text-[#0d213f] transition hover:bg-[#f7f8fa]"
                     >
                       {t('spOpenSubject')}
@@ -176,29 +171,6 @@ export default function MSpaceHome({ space, modules }: { space: UserSpace; modul
               );
             })}
           </ul>
-        </div>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          {SUBJECTS.map((s) => {
-            const nameKey = progressModule('m', s.moduleId)?.nameKey;
-            return (
-              <ModuleShortcutCard
-                key={s.moduleKey}
-                title={nameKey ? t(nameKey) : s.moduleId}
-                description={s.desc}
-                href={s.href}
-                moduleKey={s.moduleKey}
-                icon={s.icon}
-              />
-            );
-          })}
-          <ModuleShortcutCard
-            title="Regulatory Requirements (CARs / REGS)"
-            description="Regulations & standards relevant to AME licensing and maintenance."
-            href={`${ROUTES.regs}?from=m`}
-            moduleKey="regs.core"
-            icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
-          />
         </div>
       </section>
 

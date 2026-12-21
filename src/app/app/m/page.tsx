@@ -35,28 +35,34 @@ export default async function MMenuPage() {
   // registo com zeros de ACTIVIDADE reais (seen 0) — nunca notas.
   const world = summary?.agencies.flatMap((a) => a.worlds).find((w) => w.world === 'm');
   const reg = progressWorld('m');
-  const modules: ProgressModuleSummary[] = (reg?.modules ?? []).map((rm) => {
-    const found = world?.modules.find((m) => m.moduleId === rm.moduleId);
-    return (
-      found ?? {
-        moduleId: rm.moduleId,
-        total: null,
-        seen: 0,
-        mastered: 0,
-        pctMastered: null,
-        tests: 0,
-        practices: 0,
-        firstTestPct: null,
-        latestTestPct: null,
-        examCount: null,
-        bestExamPct: null,
-        avgExamPct: null,
-        recentAvgExamPct: null,
-        passMark: null,
-        examSeries: null,
-      }
-    );
+  const emptyModule = (moduleId: string): ProgressModuleSummary => ({
+    moduleId,
+    total: null,
+    seen: 0,
+    mastered: 0,
+    pctMastered: null,
+    tests: 0,
+    practices: 0,
+    firstTestPct: null,
+    latestTestPct: null,
+    examCount: null,
+    bestExamPct: null,
+    avgExamPct: null,
+    recentAvgExamPct: null,
+    passMark: null,
+    examSeries: null,
   });
+  const modules: ProgressModuleSummary[] = (reg?.modules ?? []).map(
+    (rm) => world?.modules.find((m) => m.moduleId === rm.moduleId) ?? emptyModule(rm.moduleId),
+  );
 
-  return <MSpaceHome space={space} modules={modules} />;
+  // REGS transversal (mundo próprio 'regs', módulo 'core'): a linha
+  // vive na MESMA lista de matérias do espaço (deduplicação 21/dez —
+  // antes só existia na grelha de atalhos removida), com os dados
+  // reais do mesmo resumo; sem resumo, zeros de actividade.
+  const regsWorld = summary?.agencies.flatMap((a) => a.worlds).find((w) => w.world === 'regs');
+  const regsModule: ProgressModuleSummary =
+    regsWorld?.modules.find((m) => m.moduleId === 'regs') ?? emptyModule('regs');
+
+  return <MSpaceHome space={space} modules={modules} regsModule={regsModule} />;
 }
