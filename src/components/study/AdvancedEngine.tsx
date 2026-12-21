@@ -10,6 +10,7 @@ import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
 import ModulePerformanceStrip, {
   type TopicBandHighlight,
+  type TopicBreakdownRow,
 } from '@/components/study/ModulePerformanceStrip';
 import { progressContextFor, progressModule } from '@/lib/progress';
 import { getExamConfig, isEasaLicenseId } from '@/lib/examConfig';
@@ -580,21 +581,29 @@ function safeTopicKey(q: Question) {
 // MESMA régua da faixa de desempenho do módulo
 // (ModulePerformanceStrip/topicBands): dominada = score ≥3
 // (lib/progress.ts); assunto só é classificado com ≥5 questões
-// VISTAS; Forte ≥75% dominadas das vistas · Pode melhorar
-// 40–74% · Fraco <40%. Fonte ÚNICA: o mapa de scores
-// (questionScores, local mesclado com o servidor) — nenhuma
-// segunda contagem. Sem nenhuma vista → null (sem selo);
-// 1–4 vistas → 'nodata' (há começo, não há juízo — nunca se
-// inventa uma faixa sem dados suficientes).
+// VISTAS (abaixo disso, 'nodata'/sem selo — há começo, não há
+// juízo). CORREÇÃO DE RÉGUA (dono, 21/dez/2026 08:55): a % é a
+// PRONTIDÃO no tópico inteiro — dominadas sobre o TOTAL de
+// questões do tópico, NÃO só sobre as vistas ("como pode estar
+// forte se viu apenas algumas questões?"). Limiares mantidos:
+// Forte ≥75% · Pode melhorar 40–74% · Fraco <40% (da prontidão).
+// Fonte ÚNICA: o mapa de scores (questionScores, local mesclado
+// com o servidor) — nenhuma segunda contagem. Sem nenhuma
+// vista → null (sem selo).
 // --------------------------------------------------------
 export type MasteryBand =
   | { kind: 'strong' | 'improve' | 'weak'; pct: number }
   | { kind: 'nodata' };
 
-function classifyMasteryBand(seen: number, mastered: number): MasteryBand | null {
+function classifyMasteryBand(
+  seen: number,
+  mastered: number,
+  total: number,
+): MasteryBand | null {
   if (seen <= 0) return null;
   if (seen < 5) return { kind: 'nodata' };
-  const pct = mastered / seen;
+  if (total <= 0) return null;
+  const pct = mastered / total;
   return {
     kind: pct >= 0.75 ? 'strong' : pct >= 0.4 ? 'improve' : 'weak',
     pct: Math.round(pct * 100),
@@ -1304,16 +1313,22 @@ function AdvancedEngine({
   // pras seções do deck. Limiares registados:
   //   - tópico só é classificado com ≥5 questões VISTAS (abaixo
   //     disso o juízo não vale — fica fora, sem adivinhar);
-  //   - Forte ≥75% dominadas das vistas · Pode melhorar 40–74% ·
-  //     Fraco <40% (dominada = score ≥3, a régua da casa);
+  //   - Forte ≥75% · Pode melhorar 40–74% · Fraco <40% — da
+  //     PRONTIDÃO: dominadas sobre o TOTAL de questões do tópico
+  //     (correção de régua do dono, 21/dez/2026 08:55; dominada =
+  //     score ≥3, a régua da casa);
   //   - um destaque por faixa: Forte = maior % da faixa; Pode
   //     melhorar = mais vistas da faixa (é onde há mais trabalho
   //     pra empurrar pra Forte); Fraco = menor % da faixa.
   //     Empates: mais vistas, depois a ordem do curso.
-  const topicBands = useMemo<TopicBandHighlight[]>(() => {
-    const MIN_TOPIC_SEEN = 5;
-    type Row = { name: string; seen: number; mastered: number; pct: number };
-    const rows: Row[] = [];
+  // Linhas por tópico (nome, vistas, dominadas): a base ÚNICA dos
+  // destaques por faixa (topicBands, logo abaixo) e da repartição
+  // completa do painel das Dominadas (topicBreakdown) — o mesmo
+  // mapa de scores e a mesma agregação por folha/seção. Tópico sem
+  // nenhuma vista fica fora das duas.
+  type TopicRow = { name: string; seen: number; mastered: number; total: number };
+  const topicRows = useMemo<TopicRow[]>(() => {
+    const rows: TopicRow[] = [];
     const tally = (name: string, qs: { id: string }[]) => {
       let seen = 0;
       let mastered = 0;
@@ -1324,8 +1339,8 @@ function AdvancedEngine({
           if (sc >= 3) mastered += 1;
         }
       }
-      if (seen >= MIN_TOPIC_SEEN) {
-        rows.push({ name, seen, mastered, pct: mastered / seen });
+      if (seen > 0) {
+        rows.push({ name, seen, mastered, total: qs.length });
       }
     };
     if (moduleSheets.length > 0) {
@@ -1352,6 +1367,15 @@ function AdvancedEngine({
         );
       }
     }
+    return rows;
+  }, [moduleSheets, rawSections, questionScores, lang]);
+
+  const topicBands = useMemo<TopicBandHighlight[]>(() => {
+    const MIN_TOPIC_SEEN = 5;
+    type Row = TopicRow & { pct: number };
+    const rows: Row[] = topicRows
+      .filter((r) => r.seen >= MIN_TOPIC_SEEN)
+      .map((r) => ({ ...r, pct: r.total > 0 ? r.mastered / r.total : 0 }));
     const pick = (
       band: TopicBandHighlight['band'],
       inBand: (r: Row) => boolean,
@@ -1386,7 +1410,32 @@ function AdvancedEngine({
     );
     if (weak) out.push(weak);
     return out;
-  }, [moduleSheets, rawSections, questionScores, lang]);
+  }, [topicRows]);
+
+  // Repartição completa por tópico pro painel das Dominadas da
+  // faixa de desempenho (dono, 21/dez/2026 08:51): todos os tópicos
+  // com atividade, classificados pela régua da casa (classificar só
+  // com ≥5 vistas; 1–4 = 'nodata', sem juízo), ordenados do mais
+  // fraco pro mais forte — é a vista onde o aluno decide o foco.
+  // A classificação usa a fração exata; a % mostrada é arredondada.
+  const topicBreakdown = useMemo<TopicBreakdownRow[]>(() => {
+    const order = { weak: 0, improve: 1, strong: 2, nodata: 3 } as const;
+    return topicRows
+      .map((r) => {
+        const frac = r.total > 0 ? r.mastered / r.total : 0;
+        const band: TopicBreakdownRow['band'] =
+          r.seen < 5 ? 'nodata' : frac >= 0.75 ? 'strong' : frac >= 0.4 ? 'improve' : 'weak';
+        return {
+          name: r.name,
+          seen: r.seen,
+          mastered: r.mastered,
+          total: r.total,
+          pct: Math.round(frac * 100),
+          band,
+        };
+      })
+      .sort((a, b) => order[a.band] - order[b.band] || a.pct - b.pct || b.seen - a.seen);
+  }, [topicRows]);
 
   // Faixa de domínio POR SEÇÃO do seletor (extensão do dono,
   // 21/dez/2026 02:54): cada cartão de seção/assunto do
@@ -1409,7 +1458,7 @@ function AdvancedEngine({
           if (sc >= 3) mastered += 1;
         }
       }
-      const band = classifyMasteryBand(seen, mastered);
+      const band = classifyMasteryBand(seen, mastered, (s.questions ?? []).length);
       if (band) out.set(s.id, band);
     }
     return out;
@@ -1423,21 +1472,23 @@ function AdvancedEngine({
   // régua. (Os resultados da prática não têm repartição por
   // assunto — nada a selar lá; nenhuma superfície nova criada.)
   const topicBandByCode = useMemo(() => {
-    const tally = new Map<string, { seen: number; mastered: number }>();
+    const tally = new Map<string, { seen: number; mastered: number; total: number }>();
     for (const s of rawSections) {
       for (const q of s.questions ?? []) {
         if (!q.tcTopicCode) continue;
+        const e = tally.get(q.tcTopicCode) ?? { seen: 0, mastered: 0, total: 0 };
+        e.total += 1;
         const sc = questionScores[q.id];
-        if (sc === undefined) continue;
-        const e = tally.get(q.tcTopicCode) ?? { seen: 0, mastered: 0 };
-        e.seen += 1;
-        if (sc >= 3) e.mastered += 1;
+        if (sc !== undefined) {
+          e.seen += 1;
+          if (sc >= 3) e.mastered += 1;
+        }
         tally.set(q.tcTopicCode, e);
       }
     }
     const out = new Map<string, MasteryBand>();
     for (const [code, e] of tally) {
-      const band = classifyMasteryBand(e.seen, e.mastered);
+      const band = classifyMasteryBand(e.seen, e.mastered, e.total);
       if (band) out.set(code, band);
     }
     return out;
@@ -2432,6 +2483,7 @@ function AdvancedEngine({
                   moduleId={moduleId}
                   bankTotal={bankQuestions}
                   topicBands={topicBands}
+                  topicBreakdown={topicBreakdown}
                 />
               )}
 
