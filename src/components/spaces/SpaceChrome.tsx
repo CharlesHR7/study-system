@@ -12,7 +12,7 @@
 // Peças de apresentação apenas — os dados vêm da read-model
 // lib/spacesServer (a mesma da Student Home e do My Hangar).
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -21,7 +21,41 @@ import { useLang, type DictKey } from '@/lib/i18n';
 import type { SpaceState } from '@/lib/spaces';
 
 export type Crumb = { label: React.ReactNode; href?: string };
-export type SpaceTab = { labelKey: DictKey; href: string; active?: boolean };
+export type SpaceTab = { labelKey: DictKey; href: string; active?: boolean; onSelect?: () => void };
+
+/**
+ * Estado dos separadores REAIS do espaço (dono, 21/dez/2026): cada
+ * separador é uma vista isolada, endereçável pelo hash do URL —
+ * os hashes antigos (#next-step, #subjects, #progress) continuam a
+ * abrir o separador certo, e escolher um separador actualiza o hash
+ * sem recarregar a página (replaceState, sem saltos de scroll).
+ */
+export function useSpaceTab<T extends string>(
+  hashToTab: Record<string, T>,
+  tabToHash: Record<T, string>,
+  fallback: T,
+): [T, (next: T) => void] {
+  const [tab, setTab] = useState<T>(fallback);
+  useEffect(() => {
+    const read = () => {
+      const h = window.location.hash.replace(/^#/, '');
+      if (h && hashToTab[h]) setTab(hashToTab[h]);
+    };
+    read();
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
+    // hashToTab é um literal estável por página — lido na montagem.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const select = (next: T) => {
+    setTab(next);
+    const h = tabToHash[next];
+    if (h && window.location.hash !== `#${h}`) {
+      window.history.replaceState(null, '', `#${h}`);
+    }
+  };
+  return [tab, select];
+}
 
 export function SpaceBreadcrumb({ crumbs }: { crumbs: Crumb[] }) {
   return (
@@ -95,19 +129,35 @@ export function SpaceTabs({ tabs, label }: { tabs: SpaceTab[]; label: string }) 
   const { t } = useLang();
   return (
     <nav aria-label={label} data-space-tabs className="flex flex-wrap gap-1 border-b border-[#d7dee8]">
-      {tabs.map((tab) => (
-        <a
-          key={tab.labelKey}
-          href={tab.href}
-          className={
-            tab.active
-              ? 'border-b-2 border-[#f59e0b] px-3 py-2 text-sm font-bold text-[#0d213f]'
-              : 'px-3 py-2 text-sm font-medium text-[#64748b] hover:text-[#0d213f]'
-          }
-        >
-          {t(tab.labelKey)}
-        </a>
-      ))}
+      {tabs.map((tab) =>
+        tab.onSelect ? (
+          <button
+            key={tab.labelKey}
+            type="button"
+            onClick={tab.onSelect}
+            aria-current={tab.active ? 'page' : undefined}
+            className={
+              tab.active
+                ? 'border-b-2 border-[#f59e0b] px-3 py-2 text-sm font-bold text-[#0d213f]'
+                : 'px-3 py-2 text-sm font-medium text-[#64748b] hover:text-[#0d213f]'
+            }
+          >
+            {t(tab.labelKey)}
+          </button>
+        ) : (
+          <a
+            key={tab.labelKey}
+            href={tab.href}
+            className={
+              tab.active
+                ? 'border-b-2 border-[#f59e0b] px-3 py-2 text-sm font-bold text-[#0d213f]'
+                : 'px-3 py-2 text-sm font-medium text-[#64748b] hover:text-[#0d213f]'
+            }
+          >
+            {t(tab.labelKey)}
+          </a>
+        ),
+      )}
     </nav>
   );
 }

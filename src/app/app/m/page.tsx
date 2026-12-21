@@ -6,7 +6,9 @@ import { ROUTES } from '@/lib/routes';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces } from '@/lib/spacesServer';
 import { getProgressSummary } from '@/lib/progressServer';
-import { progressWorld, type ProgressModuleSummary } from '@/lib/progress';
+import { progressWorld, type ProgressModuleSummary, type ProgressSessionRow } from '@/lib/progress';
+
+type SpaceSession = ProgressSessionRow & { world: string };
 
 export const dynamic = 'force-dynamic';
 
@@ -64,5 +66,13 @@ export default async function MMenuPage() {
   const regsModule: ProgressModuleSummary =
     regsWorld?.modules.find((m) => m.moduleId === 'regs') ?? emptyModule('regs');
 
-  return <MSpaceHome space={space} modules={modules} regsModule={regsModule} />;
+  // Sessões reais dos dois mundos do espaço (m + regs transversal),
+  // do MESMO resumo — alimentam os separadores Prática/Testes
+  // (contagens por matéria e histórico recente). Sem resumo, [].
+  const sessions: SpaceSession[] = [
+    ...(world?.sessions ?? []).map((s) => ({ ...s, world: 'm' })),
+    ...(regsWorld?.sessions ?? []).map((s) => ({ ...s, world: 'regs' })),
+  ];
+
+  return <MSpaceHome space={space} modules={modules} regsModule={regsModule} sessions={sessions} />;
 }

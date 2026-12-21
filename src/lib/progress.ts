@@ -262,6 +262,14 @@ export type ProgressModuleSummary = {
   pctMastered: number | null;
   tests: number;
   practices: number;
+  /**
+   * Questões trabalhadas nas sessões de PRÁTICA desta matéria (soma
+   * dos totais de todas as sessões de prática registradas — não só
+   * das recentes listadas em sessions). Aditivo (21/dez/2026) para o
+   * separador Prática dos espaços; opcional para não obrigar os
+   * construtores antigos.
+   */
+  practicedQuestions?: number;
   /** Tendência simples: primeira × última nota de TESTE da matéria. */
   firstTestPct: number | null;
   latestTestPct: number | null;

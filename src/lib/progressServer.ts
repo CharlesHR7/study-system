@@ -508,6 +508,9 @@ export async function getProgressSummary(userId: string): Promise<ProgressSummar
         pctMastered: total && total > 0 ? Math.round((mastered / total) * 100) : null,
         tests: tests.length,
         practices: modSessions.length - tests.length,
+        practicedQuestions: modSessions
+          .filter((s) => s.mode !== 'test')
+          .reduce((sum, s) => sum + s.total, 0),
         firstTestPct,
         latestTestPct,
         examCount,

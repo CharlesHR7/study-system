@@ -8,12 +8,22 @@
 // (src/app/app/m/page.tsx) lê a read-model de espaços
 // (lib/spacesServer) + getProgressSummary e entrega os dados; esta
 // peça renderiza a anatomia do espaço:
-//   breadcrumb → cabeçalho → tabs contextuais → PRÓXIMO PASSO
-//   (primeiro) → matérias → progresso (dois blocos separados) →
-//   acesso. Paridade de destinos com a antiga home /app/m: atalhos
-//   SP/AF/PP, REGS (?from=m), Compass do mundo m, UnlockCard e a
-//   nota de estudo (guia /become-ame) — guarda
-//   scripts/test-redesign-stage3.mjs.
+//   breadcrumb → cabeçalho → separadores → a vista do separador.
+// SEPARADORES REAIS (dono, 21/dez/2026): deixaram de ser âncoras
+// sobre uma folha corrida — cada separador mostra SÓ a informação
+// dele, com estado endereçável pelo hash (os hashes antigos
+// #next-step/#subjects/#progress abrem o separador certo):
+//   Visão geral → próximo passo + resumo curto + bússola/acesso/nota
+//   Matérias    → a lista de matérias (a mesma de sempre, REGS incl.)
+//   Prática     → sessões de prática e questões praticadas, por
+//                 matéria e no total + histórico recente de sessões
+//   Testes      → testes feitos por matéria, melhor nota e mais
+//                 recente (régua de exames qualificantes)
+//   Progresso   → domínio por matéria + gráfico de evolução nas
+//                 provas (os dois blocos separados de sempre)
+// Paridade de destinos com a antiga home /app/m: atalhos SP/AF/PP,
+// REGS (?from=m), Compass do mundo m, UnlockCard e a nota de estudo
+// (guia /become-ame) — guarda scripts/test-redesign-stage3.mjs.
 
 import React from 'react';
 import Link from 'next/link';
@@ -22,11 +32,11 @@ import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
-import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs } from '@/components/spaces/SpaceChrome';
+import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
 import { ContentLine } from '@/components/student-home/SpaceBits';
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
-import { progressModule, type ProgressModuleSummary } from '@/lib/progress';
+import { progressModule, type ProgressModuleSummary, type ProgressSessionRow } from '@/lib/progress';
 import type { UserSpace } from '@/lib/spacesServer';
 
 function fill(template: string, vars: Record<string, string | number>): string {
@@ -43,21 +53,76 @@ const SUBJECTS: { moduleId: string; href: string }[] = [
 
 const SUBJECT_HREF: Record<string, string> = Object.fromEntries(SUBJECTS.map((s) => [s.moduleId, s.href]));
 
+// Linhas do espaço: as três matérias do mundo m + o REGS transversal
+// (mundo próprio), na mesma ordem da lista de matérias.
+const ROWS: { moduleId: string; href: string; world: string }[] = [
+  ...SUBJECTS.map((s) => ({ moduleId: s.moduleId, href: s.href, world: 'm' })),
+  { moduleId: 'regs', href: `${ROUTES.regs}?from=m`, world: 'regs' },
+];
+
+type MTab = 'overview' | 'subjects' | 'practice' | 'tests' | 'progress';
+const HASH_TO_TAB: Record<string, MTab> = {
+  'next-step': 'overview',
+  overview: 'overview',
+  subjects: 'subjects',
+  practice: 'practice',
+  tests: 'tests',
+  progress: 'progress',
+};
+const TAB_TO_HASH: Record<MTab, string> = {
+  overview: 'next-step',
+  subjects: 'subjects',
+  practice: 'practice',
+  tests: 'tests',
+  progress: 'progress',
+};
+
+export type SpaceSession = ProgressSessionRow & { world: string };
+
 export default function MSpaceHome({
   space,
   modules,
   regsModule,
+  sessions,
 }: {
   space: UserSpace;
   modules: ProgressModuleSummary[];
   regsModule: ProgressModuleSummary;
+  sessions: SpaceSession[];
 }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const [tab, select] = useSpaceTab(HASH_TO_TAB, TAB_TO_HASH, 'overview');
   const byModule = new Map(modules.map((m) => [m.moduleId, m]));
+  const moduleFor = (row: (typeof ROWS)[number]): ProgressModuleSummary | undefined =>
+    row.moduleId === 'regs' ? regsModule : byModule.get(row.moduleId);
   const next = space.subject;
   const nextHref = next ? (SUBJECT_HREF[next.moduleId] ?? ROUTES.mStandardPractices) : ROUTES.mStandardPractices;
   const nextNameKey = next ? progressModule('m', next.moduleId)?.nameKey ?? null : null;
   const starterNameKey = progressModule('m', 'standard-practices')?.nameKey ?? null;
+
+  const fmtDate = (iso: string): string => {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA', {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+    }).format(d);
+  };
+
+  // PRÁTICA — contagens exactas dos resumos por matéria (fonte
+  // única); histórico recente = as sessões devolvidas pelo resumo.
+  const totalPractices = ROWS.reduce((n, r) => n + (moduleFor(r)?.practices ?? 0), 0);
+  const totalPracticedQuestions = ROWS.reduce((n, r) => n + (moduleFor(r)?.practicedQuestions ?? 0), 0);
+  const recentPractice = sessions
+    .filter((s) => s.mode === 'practice')
+    .slice()
+    .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1))
+    .slice(0, 5);
+
+  // TESTES — contagens exactas por matéria; melhor/mais recente com
+  // a régua de qualificantes do resumo (bestExamPct/latestTestPct).
+  const totalTests = ROWS.reduce((n, r) => n + (moduleFor(r)?.tests ?? 0), 0);
 
   return (
     <div className="space-y-6">
@@ -75,129 +140,261 @@ export default function MSpaceHome({
       <SpaceTabs
         label={space.def.name}
         tabs={[
-          { labelKey: 'spOverview', href: '#next-step', active: true },
-          { labelKey: 'spSubjects', href: '#subjects' },
-          { labelKey: 'spPractice', href: '#subjects' },
-          { labelKey: 'spTests', href: '#progress' },
-          { labelKey: 'spProgress', href: '#progress' },
+          { labelKey: 'spOverview', href: '#next-step', active: tab === 'overview', onSelect: () => select('overview') },
+          { labelKey: 'spSubjects', href: '#subjects', active: tab === 'subjects', onSelect: () => select('subjects') },
+          { labelKey: 'spPractice', href: '#practice', active: tab === 'practice', onSelect: () => select('practice') },
+          { labelKey: 'spTests', href: '#tests', active: tab === 'tests', onSelect: () => select('tests') },
+          { labelKey: 'spProgress', href: '#progress', active: tab === 'progress', onSelect: () => select('progress') },
         ]}
       />
 
-      {/* PRÓXIMO PASSO — primeiro conteúdo do espaço: a matéria mais
-          recentemente tocada (read-model), ou o arranque honesto em
-          Standard Practices quando ainda não há actividade M. */}
-      <section id="next-step" data-space-next-step className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
-        <div className="text-xs font-semibold uppercase tracking-wider text-[#92400e]">{t('spNextStep')}</div>
-        {next ? (
-          <>
-            <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
-              {fill(t('spContinue'), { subject: nextNameKey ? t(nextNameKey) : next.moduleId })}
-            </div>
-            <div className="mt-2">
-              <ContentLine space={space} />
-            </div>
-            <p className="mt-1 text-sm text-[#475569]">{t('spPickUpD')}</p>
-          </>
-        ) : (
-          <>
-            <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
-              {fill(t('spStartSubject'), { subject: starterNameKey ? t(starterNameKey) : 'Standard Practices' })}
-            </div>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">{t('spStartFirstD')}</p>
-          </>
-        )}
-        <Link
-          href={nextHref}
-          className="mt-4 inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
-        >
-          {t('stResume')} →
-        </Link>
-      </section>
+      {tab === 'overview' && (
+        <>
+          {/* PRÓXIMO PASSO — primeiro conteúdo do espaço: a matéria mais
+              recentemente tocada (read-model), ou o arranque honesto em
+              Standard Practices quando ainda não há actividade M. */}
+          <section id="next-step" data-space-next-step className="rounded-[26px] border-2 border-[#f59e0b] bg-[#fff8e6] p-6 shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#92400e]">{t('spNextStep')}</div>
+            {next ? (
+              <>
+                <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                  {fill(t('spContinue'), { subject: nextNameKey ? t(nextNameKey) : next.moduleId })}
+                </div>
+                <div className="mt-2">
+                  <ContentLine space={space} />
+                </div>
+                <p className="mt-1 text-sm text-[#475569]">{t('spPickUpD')}</p>
+              </>
+            ) : (
+              <>
+                <div className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                  {fill(t('spStartSubject'), { subject: starterNameKey ? t(starterNameKey) : 'Standard Practices' })}
+                </div>
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">{t('spStartFirstD')}</p>
+              </>
+            )}
+            <Link
+              href={nextHref}
+              className="mt-4 inline-flex h-11 items-center rounded-xl bg-[#f59e0b] px-5 text-sm font-bold text-[#0d213f] transition hover:bg-[#fbbf24]"
+            >
+              {t('stResume')} →
+            </Link>
+          </section>
 
-      {/* MATÉRIAS — UMA entrada por matéria (deduplicação 21/dez,
-          correcção do dono: a grelha de ModuleShortcutCard repetia
-          SP/AF/PP com descrições genéricas e um segundo botão pros
-          mesmos destinos — removida; regra da casa: um controlo por
-          destino). A lista informativa é a entrada única: linhas com
-          seen/mastered separados + chip do último exame qualificante.
-          O REGS transversal, que só existia na grelha, vive agora
-          nesta lista com os seus dados reais e a porta ?from=m. */}
-      <section id="subjects" data-space-subjects className="space-y-3">
-        <div>
-          <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spSubjectsT')}</h2>
-          <p className="mt-1 text-sm text-[#64748b]">{t('spSubjectsD')}</p>
-        </div>
-        <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
-          <ul className="divide-y divide-[#eef1f5]">
-            {[
-              ...SUBJECTS.map((s) => ({ moduleId: s.moduleId, href: s.href, world: 'm' })),
-              { moduleId: 'regs', href: `${ROUTES.regs}?from=m`, world: 'regs' },
-            ].map((row) => {
-              const mod = row.moduleId === 'regs' ? regsModule : byModule.get(row.moduleId);
-              const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
-              const lastExam = mod?.examSeries && mod.examSeries.length > 0 ? mod.examSeries[mod.examSeries.length - 1] : null;
-              return (
-                <li key={row.moduleId} className="flex flex-wrap items-center gap-3 py-4">
-                  <div className="min-w-0">
-                    <div className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</div>
-                    <div className="text-xs text-[#64748b]">
+          {/* RESUMO CURTO DO ESPAÇO — as matérias e os tamanhos de
+              baralho, em texto (as entradas vivem no separador
+              Matérias; aqui não há um segundo controlo por destino). */}
+          <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <h2 className="font-display text-base font-extrabold text-[#0d213f]">{t('spInThisSpace')}</h2>
+            <ul className="mt-3 space-y-2">
+              {ROWS.map((row) => {
+                const mod = moduleFor(row);
+                const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
+                return (
+                  <li key={row.moduleId} className="flex flex-wrap items-baseline justify-between gap-2">
+                    <span className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</span>
+                    <span className="text-xs text-[#64748b]">
                       {mod?.total != null ? fill(t('spDeckLine'), { total: mod.total }) : ''}
-                    </div>
-                    {mod && mod.seen > 0 && (
-                      <div className="mt-1 text-xs text-[#64748b]">
-                        {mod.total !== null && (
-                          <>
-                            {fill(t('stSeenOf'), { seen: mod.seen, total: mod.total })}{' '}
-                          </>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+
+          {/* Bússola / Compass — entrada única deste mundo (paridade). */}
+          <CompassEntryCard
+            world="m"
+            blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
+          />
+
+          {/* Acesso: o cartão de desbloqueio/estado de hoje + o cartão do
+              espaço com o estado do passe e a porta das compras. */}
+          <UnlockCard productId="m" />
+          <SpaceAccessCard
+            body={space.state === 'active' ? t('spAccessActive') : space.state === 'expired' ? t('spAccessExpired') : t('spAccessFree')}
+          />
+
+          {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026). */}
+          <LicenceStudyNote variant="mes" />
+        </>
+      )}
+
+      {tab === 'subjects' && (
+        <>
+          {/* MATÉRIAS — UMA entrada por matéria (deduplicação 21/dez,
+              correcção do dono: a grelha de ModuleShortcutCard repetia
+              SP/AF/PP com descrições genéricas e um segundo botão pros
+              mesmos destinos — removida; regra da casa: um controlo por
+              destino). A lista informativa é a entrada única: linhas com
+              seen/mastered separados + chip do último exame qualificante.
+              O REGS transversal, que só existia na grelha, vive agora
+              nesta lista com os seus dados reais e a porta ?from=m. */}
+          <section id="subjects" data-space-subjects className="space-y-3">
+            <div>
+              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spSubjectsT')}</h2>
+              <p className="mt-1 text-sm text-[#64748b]">{t('spSubjectsD')}</p>
+            </div>
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
+              <ul className="divide-y divide-[#eef1f5]">
+                {ROWS.map((row) => {
+                  const mod = moduleFor(row);
+                  const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
+                  const lastExam = mod?.examSeries && mod.examSeries.length > 0 ? mod.examSeries[mod.examSeries.length - 1] : null;
+                  return (
+                    <li key={row.moduleId} className="flex flex-wrap items-center gap-3 py-4">
+                      <div className="min-w-0">
+                        <div className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</div>
+                        <div className="text-xs text-[#64748b]">
+                          {mod?.total != null ? fill(t('spDeckLine'), { total: mod.total }) : ''}
+                        </div>
+                        {mod && mod.seen > 0 && (
+                          <div className="mt-1 text-xs text-[#64748b]">
+                            {mod.total !== null && (
+                              <>
+                                {fill(t('stSeenOf'), { seen: mod.seen, total: mod.total })}{' '}
+                              </>
+                            )}
+                            {mod.pctMastered !== null && fill(t('stMastered'), { pct: mod.pctMastered })}
+                          </div>
                         )}
-                        {mod.pctMastered !== null && fill(t('stMastered'), { pct: mod.pctMastered })}
                       </div>
-                    )}
-                  </div>
-                  <span className="ml-auto flex items-center gap-2">
-                    {lastExam && (
-                      <span className="rounded-full bg-[#fef3c7] px-2.5 py-1 text-[11px] font-bold text-[#92400e]">
-                        {fill(t('spExamChip'), { pct: lastExam.pct })}
+                      <span className="ml-auto flex items-center gap-2">
+                        {lastExam && (
+                          <span className="rounded-full bg-[#fef3c7] px-2.5 py-1 text-[11px] font-bold text-[#92400e]">
+                            {fill(t('spExamChip'), { pct: lastExam.pct })}
+                          </span>
+                        )}
+                        <Link
+                          href={row.href}
+                          className="inline-flex h-9 items-center rounded-xl border border-[#d7dee8] bg-white px-3 text-sm font-bold text-[#0d213f] transition hover:bg-[#f7f8fa]"
+                        >
+                          {t('spOpenSubject')}
+                        </Link>
                       </span>
-                    )}
-                    <Link
-                      href={row.href}
-                      className="inline-flex h-9 items-center rounded-xl border border-[#d7dee8] bg-white px-3 text-sm font-bold text-[#0d213f] transition hover:bg-[#f7f8fa]"
-                    >
-                      {t('spOpenSubject')}
-                    </Link>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </section>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
+        </>
+      )}
 
-      {/* PROGRESSO — dois blocos fisicamente separados (componente próprio). */}
-      <section id="progress" data-space-progress-section className="space-y-3">
-        <div>
-          <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spProgressT')}</h2>
-          <p className="mt-1 text-sm text-[#64748b]">{t('spProgressD')}</p>
-        </div>
-        <MSpaceProgress modules={modules} />
-      </section>
+      {tab === 'practice' && (
+        <section id="practice" className="space-y-3">
+          <div>
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spPracticeT')}</h2>
+            <p className="mt-1 text-sm text-[#64748b]">{t('spPracticeD')}</p>
+          </div>
+          {totalPractices === 0 ? (
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <p className="text-sm leading-relaxed text-[#64748b]">{t('spPracticeNone')}</p>
+            </div>
+          ) : (
+            <>
+              <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
+                <div className="border-b border-[#eef1f5] py-4 text-sm font-bold text-[#0d213f]">
+                  {fill(t('spPracticeLine'), { sessions: totalPractices, questions: totalPracticedQuestions })}
+                </div>
+                <ul className="divide-y divide-[#eef1f5]">
+                  {ROWS.map((row) => {
+                    const mod = moduleFor(row);
+                    const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
+                    return (
+                      <li key={row.moduleId} className="flex flex-wrap items-baseline justify-between gap-2 py-4">
+                        <span className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</span>
+                        <span className="text-xs text-[#64748b]">
+                          {fill(t('spPracticeLine'), {
+                            sessions: mod?.practices ?? 0,
+                            questions: mod?.practicedQuestions ?? 0,
+                          })}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+              {recentPractice.length > 0 && (
+                <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
+                  <div className="pt-4 text-xs font-semibold uppercase tracking-wider text-[#64748b]">{t('pgHistory')}</div>
+                  <ul className="divide-y divide-[#eef1f5]">
+                    {recentPractice.map((s) => {
+                      const nameKey = progressModule(s.world, s.moduleId)?.nameKey;
+                      return (
+                        <li key={`${s.world}-${s.id}`} className="flex flex-wrap items-baseline justify-between gap-2 py-3">
+                          <span className="text-sm text-[#0d213f]">
+                            {nameKey ? t(nameKey) : s.moduleId}
+                            <span className="ml-2 text-xs text-[#64748b]">{fmtDate(s.createdAt)}</span>
+                          </span>
+                          <span className="text-xs font-semibold text-[#0d213f]">
+                            {s.correct}/{s.total} · {s.pct}%
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              )}
+            </>
+          )}
+        </section>
+      )}
 
-      {/* Bússola / Compass — entrada única deste mundo (paridade). */}
-      <CompassEntryCard
-        world="m"
-        blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
-      />
+      {tab === 'tests' && (
+        <section id="tests" className="space-y-3">
+          <div>
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spTestsT')}</h2>
+            <p className="mt-1 text-sm text-[#64748b]">{t('spTestsD')}</p>
+          </div>
+          {totalTests === 0 ? (
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <p className="text-sm leading-relaxed text-[#64748b]">{t('spTestsNone')}</p>
+            </div>
+          ) : (
+            <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
+              <ul className="divide-y divide-[#eef1f5]">
+                {ROWS.map((row) => {
+                  const mod = moduleFor(row);
+                  const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
+                  return (
+                    <li key={row.moduleId} className="py-4">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <span className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</span>
+                        <span className="text-xs text-[#64748b]">{fill(t('spTestsLine'), { tests: mod?.tests ?? 0 })}</span>
+                      </div>
+                      {mod && (mod.bestExamPct !== null || mod.latestTestPct !== null) && (
+                        <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#64748b]">
+                          {mod.bestExamPct !== null && <span>{fill(t('spBestShort'), { pct: mod.bestExamPct })}</span>}
+                          {mod.latestTestPct !== null && <span>{fill(t('spLatestShort'), { pct: mod.latestTestPct })}</span>}
+                          {mod.examCount !== null && mod.examCount > 0 && (
+                            <span>
+                              {mod.examCount} {t('pgFullExams')}
+                            </span>
+                          )}
+                        </div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
 
-      {/* Acesso: o cartão de desbloqueio/estado de hoje + o cartão do
-          espaço com o estado do passe e a porta das compras. */}
-      <UnlockCard productId="m" />
-      <SpaceAccessCard
-        body={space.state === 'active' ? t('spAccessActive') : space.state === 'expired' ? t('spAccessExpired') : t('spAccessFree')}
-      />
-
-      {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026). */}
-      <LicenceStudyNote variant="mes" />
+      {tab === 'progress' && (
+        <>
+          {/* PROGRESSO — dois blocos fisicamente separados (componente próprio). */}
+          <section id="progress" data-space-progress-section className="space-y-3">
+            <div>
+              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spProgressT')}</h2>
+              <p className="mt-1 text-sm text-[#64748b]">{t('spProgressD')}</p>
+            </div>
+            <MSpaceProgress modules={modules} />
+          </section>
+        </>
+      )}
     </div>
   );
 }
