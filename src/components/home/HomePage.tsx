@@ -411,10 +411,11 @@ export default function HomePage({
         <HeroDemo />
 
         {/* Garantias junto à entrada (ordem do dono, 14/dez/2026 —
-            «deixar isso claro já na landing»): o nível gratuito que
-            se liga no registo e a garantia de reembolso de 7 dias.
-            Viviam na coluna da hero antiga; na Variante C descem
-            para logo abaixo da demo, em cartões claros. */}
+            «deixar isso claro já na landing»): a demo grátis (desde
+            21/dez/2026 é a única amostra de estudo da casa) e a
+            garantia de reembolso de 7 dias. Viviam na coluna da
+            hero antiga; na Variante C descem para logo abaixo da
+            demo, em cartões claros. */}
         <div className="grid gap-3 sm:grid-cols-2">
           <div className="flex gap-3 rounded-2xl border border-[#d7dee8] bg-white p-4">
             <Gift className="mt-0.5 h-5 w-5 shrink-0 text-[#b45309]" />
@@ -542,16 +543,17 @@ export default function HomePage({
         {/* ============ COMEÇA GRÁTIS — a porta única =============
             §8 do levantamento (20/dez/2026): o grátis da casa
             estava disperso por produto e por página. Esta secção
-            junta TODAS as portas gratuitas num sítio só: amostras
-            sem conta, nível gratuito das licenças, Training
-            grátis registado, folhas grátis e o handbook. */}
+            junta as portas gratuitas num sítio só: a demo (a única
+            amostra de estudo desde 21/dez/2026 — decisão do dono:
+            "o cara testa só pelo modo demo"; o free tier de prática
+            20/2/1 e as folhas grátis saíram), Training grátis
+            registado, amostras das habilidades e o handbook. */}
         <section id="free" className="scroll-mt-24 space-y-6">
           <SectionTitle eyebrow={t('hmBadgeFree')} title={t('frTitle')} sub={t('frSub')} />
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {(
               [
                 ['sqTitle', 'sqIntro', ROUTES.sampleQuiz, 'sqHeroCta', 'sample-quiz'],
-                ['hmGuarFreeT', 'hmGuarFreeP', ROUTES.register, 'hmStart', 'free-tier'],
                 ['shTraining', 'shTrainingP', '/app/training', 'shTrainingFree', 'training'],
                 ['frSheetsT', 'frSheetsP', '/study-sheets', 'frSheetsCta', 'sheets'],
                 ['frSkillsT', 'frSkillsP', '#skills', 'znSkills', 'skills-samples'],

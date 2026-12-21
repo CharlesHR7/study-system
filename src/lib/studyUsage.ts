@@ -1,8 +1,10 @@
 // src/lib/studyUsage.ts
 //
-// Missão 4 · F1 — régua de uso do free tier, LÓGICA PURA partilhada
+// Missão 4 · F1 — régua de uso por plano, LÓGICA PURA partilhada
 // (cliente + servidor + testes). Os tetos vêm de planCaps
-// (lib/planEntitlements.ts:112-120 — basic 20/2/1, standard ∞/∞/3,
+// (lib/planEntitlements.ts — basic 0/0/0 desde 21/dez/2026, decisão
+// do dono "o cara testa só pelo modo demo": o free tier de prática
+// acabou e sem passe a resposta é a porta de Unlock; standard ∞/∞/3,
 // premium ∞/∞/∞), a contagem é POR USO (sessão iniciada) — decisão
 // do dono, 3/dez/2026. HIGH-2 (trilho P2, 7/dez/2026): o ÂMBITO da
 // contagem é a LICENÇA — por (utilizador, licença, modo) — que é o

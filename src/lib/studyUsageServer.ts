@@ -12,8 +12,10 @@ import {
 
 // src/lib/studyUsageServer.ts
 //
-// Missão 4 · F1 — contagem de uso do free tier NO SERVIDOR. Até aqui os
-// contadores 20/2/1 viviam em localStorage e o servidor entregava o
+// Missão 4 · F1 — contagem de uso por plano NO SERVIDOR (os tetos do
+// basic foram 20/2/1 até 20/dez/2026; desde 21/dez/2026 são 0/0/0 —
+// sem passe não há prática, só o modo demo). Até aqui os
+// contadores viviam em localStorage e o servidor entregava o
 // deck inteiro a qualquer basic: limpar o browser repunha tudo e a
 // API directa furava o limite. Agora:
 //
@@ -97,6 +99,10 @@ export async function consumeUsage(args: {
   cap: number;
   now?: Date;
 }): Promise<ConsumeResult> {
+  // Teto 0 (basic desde 21/dez/2026 — sem passe não há prática): o
+  // INSERT criaria a linha com count=1 e furava o teto zero; a recusa
+  // tem de ser antes de tocar na tabela.
+  if (args.cap <= 0) return { ok: false, reason: 'limit' };
   const now = args.now ?? new Date();
   const windowKey = windowKeyFor(args.mode, now);
   try {

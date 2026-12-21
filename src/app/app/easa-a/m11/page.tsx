@@ -5,6 +5,7 @@ import EntitlementGuard from '@/components/EntitlementGuard';
 import { useLang } from '@/lib/i18n';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
+import DeckLocked from '@/components/study/DeckLocked';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
@@ -20,6 +21,7 @@ export default function EasaStudyPage() {
   const { t } = useLang();
   const [deck, setDeck] = useState<Deck | null>(null);
   const [loadError, setLoadError] = useState(false);
+  const [locked, setLocked] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -28,6 +30,7 @@ export default function EasaStudyPage() {
         const res = await fetch('/api/study/deck?license=easa-a&module=m11');
         const data = await res.json().catch(() => null);
         if (alive && res.ok && data?.ok) setDeck(data.deck as Deck);
+        else if (alive && data?.error === 'limit_reached') setLocked(true);
         else if (alive) setLoadError(true);
       } catch {
         if (alive) setLoadError(true);
@@ -57,6 +60,8 @@ export default function EasaStudyPage() {
           sections={deck.sections}
           defaultTestQuestionCount={108}
         />
+      ) : locked ? (
+        <DeckLocked licenseId="easa-a" title={title} />
       ) : loadError ? (
         <div className="p-4 md:p-8 space-y-3">
           <p className="text-sm text-[#334155]">

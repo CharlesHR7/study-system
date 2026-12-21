@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
+import DeckLocked from '@/components/study/DeckLocked';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
@@ -12,6 +13,7 @@ type Deck = { title: string; description: string; sections: DeckSection[] };
 export default function ERatingAvionicsPage() {
   const [deck, setDeck] = useState<Deck | null>(null);
   const [loadError, setLoadError] = useState(false);
+  const [locked, setLocked] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -20,6 +22,7 @@ export default function ERatingAvionicsPage() {
         const res = await fetch('/api/study/deck?license=e&module=rating-avionics');
         const data = await res.json().catch(() => null);
         if (alive && res.ok && data?.ok) setDeck(data.deck as Deck);
+        else if (alive && data?.error === 'limit_reached') setLocked(true);
         else if (alive) setLoadError(true);
       } catch {
         if (alive) setLoadError(true);
@@ -43,6 +46,8 @@ export default function ERatingAvionicsPage() {
           sections={deck.sections}
           defaultTestQuestionCount={90}
         />
+      ) : locked ? (
+        <DeckLocked licenseId="e" title={title} />
       ) : loadError ? (
         <div className="p-4 md:p-8 space-y-3">
           <p className="text-sm text-[#334155]">

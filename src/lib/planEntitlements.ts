@@ -152,5 +152,12 @@ export function planCaps(plan: PlanTier) {
   if (plan === 'standard') {
     return { flashcardsPerDay: Infinity, practicePerDay: Infinity, testsPerWeek: 3 };
   }
-  return { flashcardsPerDay: 20, practicePerDay: 2, testsPerWeek: 1 };
+  // basic — decisão do dono, 21/dez/2026 ("O cara testa só pelo modo
+  // demo"): o free tier de PRÁTICA acabou. Sem passe ativo da licença,
+  // Flashcards/Prática/Teste não têm cota nenhuma — a única amostra
+  // gratuita da casa é o MODO DEMO (demo jogável da home + /sample-quiz).
+  // Tetos 0/0/0: o servidor recusa o arranque (429) e não serve o deck
+  // (403); a porta que o aluno vê é a de Unlock. Contas com passe
+  // (standard/premium) não mudam nada.
+  return { flashcardsPerDay: 0, practicePerDay: 0, testsPerWeek: 0 };
 }

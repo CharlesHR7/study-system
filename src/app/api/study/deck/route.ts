@@ -52,13 +52,17 @@ export async function GET(req: Request) {
   // Missão 4 · F1 (protecção contra extracção em massa): um plano com
   // teto em TODOS os modos (basic) só recebe o deck — que traz as
   // respostas — enquanto tiver algum uso disponível; esgotados os
-  // três tetos, o deck deixa de ser servido (403). Planos com algum
-  // modo ilimitado (standard/premium) mantêm o comportamento actual.
+  // três tetos, o deck deixa de ser servido (403). Desde 21/dez/2026
+  // os tetos do basic são 0/0/0 (decisão do dono: sem passe, a única
+  // amostra é o modo demo) — um basic nunca tem uso disponível, por
+  // isso o deck nunca lhe é servido e a página do módulo mostra a
+  // porta de Unlock. Planos com algum modo ilimitado
+  // (standard/premium) mantêm o comportamento actual.
   // Contagem indisponível (tabela por criar) = fail-closed pros
   // planos com teto: study-usage-prod.sql tem de correr no Neon
   // antes/com este deploy.
   // HIGH-2 (7/dez/2026): a contagem é POR LICENÇA — esgotados os
-  // tetos da licença (20/2/1 somando todos os módulos), nenhum deck
+  // tetos da licença somando todos os módulos, nenhum deck
   // da licença é servido. O deck continua a não consumir por si: ele
   // é buscado uma vez por página, antes de o aluno escolher o modo;
   // o medidor é o arranque da sessão (POST /api/study/start, por

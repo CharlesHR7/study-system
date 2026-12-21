@@ -2396,7 +2396,7 @@ function AdvancedEngine({
                   <p className="mt-2 flex-1 text-xs leading-relaxed text-[#64748b]">
                     {t('stPracticeDesc')}
                   </p>
-                  {plan === 'basic' && caps ? (
+                  {plan === 'basic' && caps && caps.practicePerDay > 0 ? (
                     <p className="mt-2 text-xs font-medium text-[#64748b]">
                       {t('ucBalanceToday')
                         .replace(
@@ -2455,7 +2455,7 @@ function AdvancedEngine({
                   <p className="mt-2 flex-1 text-xs leading-relaxed text-[#64748b]">
                     {t('stFlashDesc')}
                   </p>
-                  {plan === 'basic' && caps ? (
+                  {plan === 'basic' && caps && caps.flashcardsPerDay > 0 ? (
                     <p className="mt-2 text-xs font-medium text-[#64748b]">
                       {t('ucBalanceToday')
                         .replace(
@@ -2541,7 +2541,7 @@ function AdvancedEngine({
                   <p className="text-xs font-medium text-[#0d213f]">
                     {t('stTestStrategy')}
                   </p>
-                  {plan === 'basic' && caps ? (
+                  {plan === 'basic' && caps && caps.testsPerWeek > 0 ? (
                     <p className="text-xs font-medium text-[#64748b]">
                       {t('ucBalanceWeek')
                         .replace(

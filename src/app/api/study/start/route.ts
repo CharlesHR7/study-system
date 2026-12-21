@@ -11,10 +11,11 @@ export const runtime = 'nodejs';
 // POST /api/study/start — { license, module, mode }
 //
 // Missão 4 · F1: o arranque de uma sessão de estudo é AUTORIZADO e
-// CONTADO no servidor. É aqui que o teto do free tier (planCaps:
-// basic 20 flashcards/dia, 2 practice/dia, 1 test/semana; standard
-// ∞/∞/3; premium ∞/∞/∞) é imposto de verdade — POR LICENÇA desde o
-// HIGH-2 (7/dez/2026), como a casa publica:
+// CONTADO no servidor. É aqui que o teto é imposto de verdade
+// (planCaps: basic 0/0/0 desde 21/dez/2026 — decisão do dono, "o cara
+// testa só pelo modo demo": sem passe ativo da licença não há
+// Flashcards/Prática/Teste, a resposta é a porta de Unlock; standard
+// ∞/∞/3; premium ∞/∞/∞) — POR LICENÇA desde o HIGH-2 (7/dez/2026):
 //   - modo ilimitado → ok imediato, sem tocar na contagem;
 //   - modo com teto → consumo ATÓMICO (INSERT ... ON CONFLICT ...
 //     WHERE count < cap): pedidos concorrentes não furam o teto, e
