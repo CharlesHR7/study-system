@@ -146,17 +146,21 @@ export default function FamLessonQuickTest({
   const passed = record?.passed === true;
 
   return (
-    <div className="mt-6 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4 md:p-5">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
-          <Lock className="h-4 w-4" /> {t('ltQuickTest')} · {topicCode}
+    <div className="mt-6 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-[#0b1e3a] px-4 py-3 md:px-5">
+        <h3 className="flex items-center gap-2 font-display text-sm font-extrabold uppercase tracking-wide text-white">
+          <Lock className="h-4 w-4 text-amber-400" /> {t('ltQuickTest')}{' '}
+          <span className="font-mono font-semibold normal-case tracking-[0.08em] text-amber-400">
+            {topicCode}
+          </span>
         </h3>
         {record && record.attempts > 0 && (
-          <span className="text-xs font-medium text-[#64748b]">
+          <span className="font-mono text-xs font-semibold text-slate-300">
             {t('ltYourBest')}: {record.best}% · {record.attempts}×
           </span>
         )}
       </div>
+      <div className="p-4 md:p-5">
 
       {phase === 'idle' && (
         <>
@@ -169,7 +173,7 @@ export default function FamLessonQuickTest({
           <Button
             size="sm"
             onClick={start}
-            className="mt-3 border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            className="mt-3 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
           >
             {t('ltTakeQuickTest')} ({set_.length})
           </Button>
@@ -180,14 +184,21 @@ export default function FamLessonQuickTest({
         <div className="mt-3 space-y-5">
           {round.map((q, qi) => (
             <fieldset key={q.id} className="space-y-2">
-              <legend className="text-sm font-medium text-[#0d213f]">
-                {qi + 1}. {q.stem}
+              <legend className="font-display text-sm font-bold text-[#0b1e3a]">
+                <span className="mr-1.5 font-mono text-xs font-bold text-[#b45309]">
+                  {qi + 1}
+                </span>
+                {q.stem}
               </legend>
               <div className="space-y-1.5">
                 {q.options.map((o) => (
                   <label
                     key={o.id}
-                    className="flex cursor-pointer items-start gap-2 rounded-xl border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#334155] hover:bg-[#f7f8fa]"
+                    className={`flex cursor-pointer items-start gap-2 rounded-xl border px-3 py-2 text-sm transition ${
+                      answers[q.id] === o.id
+                        ? 'border-amber-500 bg-[#fef3c7] font-medium text-[#0b1e3a]'
+                        : 'border-[#d7dee8] bg-white text-[#334155] hover:border-amber-400'
+                    }`}
                   >
                     <input
                       type="radio"
@@ -208,7 +219,7 @@ export default function FamLessonQuickTest({
             size="sm"
             disabled={round.some((q) => !answers[q.id])}
             onClick={submit}
-            className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56] disabled:opacity-40"
+            className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-40"
           >
             {t('ltCheckAnswers')}
           </Button>
@@ -218,12 +229,14 @@ export default function FamLessonQuickTest({
       {phase === 'result' && lastScore !== null && (
         <div className="mt-3 space-y-4">
           {lastScore >= FAM_PASS_MARK ? (
-            <p className="flex items-center gap-1.5 text-sm font-semibold text-emerald-700">
-              <CheckCircle2 className="h-4 w-4" /> {t('ltPassed')} — {lastScore}%
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500 px-3.5 py-1.5 text-sm font-bold text-white">
+              <CheckCircle2 className="h-4 w-4" /> {t('ltPassed')} —{' '}
+              <span className="font-display">{lastScore}%</span>
             </p>
           ) : (
-            <p className="flex items-center gap-1.5 text-sm font-semibold text-[#b45309]">
-              <XCircle className="h-4 w-4" /> {lastScore}% — {t('ltNotYet')}
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-[#fef3c7] px-3.5 py-1.5 text-sm font-bold text-[#92400e]">
+              <XCircle className="h-4 w-4" />{' '}
+              <span className="font-display">{lastScore}%</span> — {t('ltNotYet')}
             </p>
           )}
           <div className="space-y-3">
@@ -232,28 +245,32 @@ export default function FamLessonQuickTest({
               const ok = chosen === q.correctOptionId;
               return (
                 <div key={q.id} className="rounded-xl border border-[#e2e8f0] bg-white px-3 py-2.5 text-sm">
-                  <p className="font-medium text-[#0d213f]">
+                  <p className="font-medium text-[#0b1e3a]">
                     {qi + 1}. {q.stem}
                   </p>
-                  <p className={ok ? 'mt-1 text-emerald-700' : 'mt-1 text-[#b45309]'}>
+                  <p className={ok ? 'mt-1 font-medium text-emerald-700' : 'mt-1 font-medium text-red-600'}>
                     {ok ? t('ltCorrect') : t('ltWrong')} —{' '}
                     {q.options.find((o) => o.id === q.correctOptionId)?.text}
                   </p>
                   {q.explanation?.correct && (
-                    <p className="mt-1 text-[#475569]">{q.explanation.correct}</p>
+                    <div className="mt-2 rounded-[10px] border border-emerald-200 bg-emerald-50 px-3 py-2">
+                      <p className="text-emerald-900">{q.explanation.correct}</p>
+                    </div>
                   )}
                   {!ok &&
                     chosen &&
                     (q.explanation?.whyOthersAreWrong as Record<string, string> | undefined)?.[
                       chosen
                     ] && (
-                      <p className="mt-1 text-[#475569]">
-                        {
-                          (q.explanation?.whyOthersAreWrong as Record<string, string>)[
-                            chosen
-                          ]
-                        }
-                      </p>
+                      <div className="mt-2 rounded-[10px] border-2 border-[#f59e0b] bg-[#fef3c7] px-3 py-2">
+                        <p className="text-[#92400e]">
+                          {
+                            (q.explanation?.whyOthersAreWrong as Record<string, string>)[
+                              chosen
+                            ]
+                          }
+                        </p>
+                      </div>
                     )}
                 </div>
               );
@@ -263,7 +280,7 @@ export default function FamLessonQuickTest({
             <Button
               size="sm"
               onClick={onNext}
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               {t('ltGoNextTopic')} <ArrowRight className="ml-1.5 h-4 w-4" />
             </Button>
@@ -272,13 +289,14 @@ export default function FamLessonQuickTest({
               size="sm"
               variant="outline"
               onClick={start}
-              className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+              className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
             >
               <RotateCcw className="mr-1.5 h-4 w-4" /> {t('ltTryAgain')}
             </Button>
           )}
         </div>
       )}
+      </div>
     </div>
   );
 }

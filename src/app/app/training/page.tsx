@@ -47,7 +47,7 @@ export default function TrainingIndexPage() {
     <div className="space-y-6">
       {/* Header */}
       <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0b1e3a]">
           {/* Moeda da área (arte aprovada pelo proprietário,
               6/dez/2026 ~23:19) no lugar do ícone provisório. */}
           <Image
@@ -61,7 +61,7 @@ export default function TrainingIndexPage() {
           <span>{t('trChip')}</span>
         </div>
 
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-2xl md:text-3xl font-black tracking-tight text-[#0b1e3a]">
           {t('trCatalogTitle')}
         </h1>
 

@@ -23,7 +23,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 // Certificado de conclusão de curso (Fase 1 do enquadramento FAA,
-// 16/dez/2026). Documento gerado no servidor a partir do registo de
+// 16/dez/2026). Documento gerado no servidor a partir do registro de
 // conclusão do servidor — só existe quando a régua fechou (todos os
 // módulos + Prova Final aprovada, nos cursos K-17). Os campos seguem
 // a lista do guia FAA-G-8082-19 (parecer §2): nome do aluno, curso,
@@ -61,9 +61,9 @@ export default async function FamCertificatePage({
   if (!sessionUser) {
     return (
       <div className="mx-auto w-full max-w-2xl px-4 py-10">
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
               <Award className="h-5 w-5" />
               <T k="certTitle" />
             </CardTitle>
@@ -72,7 +72,7 @@ export default async function FamCertificatePage({
             <p className="text-sm text-[#334155]">
               <T k="certSignIn" />
             </p>
-            <Button asChild size="sm" className="bg-[#0b1e3a] text-white hover:bg-[#122e56]">
+            <Button asChild size="sm" className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
               <Link href={ROUTES.login}>
                 <T k="certSignInCta" />
               </Link>
@@ -93,9 +93,9 @@ export default async function FamCertificatePage({
   if (!completion || !compliance) {
     return (
       <div className="mx-auto w-full max-w-2xl px-4 py-10">
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
               <Award className="h-5 w-5" />
               <T k="certTitle" />
             </CardTitle>
@@ -108,7 +108,7 @@ export default async function FamCertificatePage({
               asChild
               size="sm"
               variant="outline"
-              className="border-[#d7dee8] text-[#0d213f]"
+              className="rounded-full border-[#d7dee8] font-semibold text-[#0b1e3a]"
             >
               <Link href={ROUTES.famCourse(slug)}>
                 <ArrowLeft className="mr-2 h-4 w-4" />
@@ -147,7 +147,7 @@ export default async function FamCertificatePage({
           asChild
           size="sm"
           variant="outline"
-          className="border-[#d7dee8] text-[#0d213f]"
+          className="rounded-full border-[#d7dee8] font-semibold text-[#0b1e3a]"
         >
           <Link href={ROUTES.famCourse(slug)}>
             <ArrowLeft className="mr-2 h-4 w-4" />
@@ -177,7 +177,7 @@ export default async function FamCertificatePage({
         <p className="mt-6 text-center text-sm text-[#334155]">
           This is to certify that
         </p>
-        <p className="mt-2 border-b border-[#d7dee8] pb-3 text-center font-serif text-2xl font-semibold text-[#0d213f] md:text-3xl">
+        <p className="mt-2 border-b border-[#d7dee8] pb-3 text-center font-serif text-2xl font-semibold text-[#0b1e3a] md:text-3xl">
           {studentName}
         </p>
         <p className="mt-4 text-center text-sm text-[#334155]">
@@ -192,19 +192,19 @@ export default async function FamCertificatePage({
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Course identification No.
             </dt>
-            <dd className="font-medium text-[#0d213f]">{compliance.courseIdNumber}</dd>
+            <dd className="font-medium text-[#0b1e3a]">{compliance.courseIdNumber}</dd>
           </div>
           <div>
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Certificate No.
             </dt>
-            <dd className="font-medium text-[#0d213f]">{completion.certificateId}</dd>
+            <dd className="font-medium text-[#0b1e3a]">{completion.certificateId}</dd>
           </div>
           <div>
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Instruction hours
             </dt>
-            <dd className="font-medium text-[#0d213f]">
+            <dd className="font-medium text-[#0b1e3a]">
               {compliance.declaredHours.toFixed(1)} hours
             </dd>
           </div>
@@ -212,19 +212,19 @@ export default async function FamCertificatePage({
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Date of completion
             </dt>
-            <dd className="font-medium text-[#0d213f]">{completedDate}</dd>
+            <dd className="font-medium text-[#0b1e3a]">{completedDate}</dd>
           </div>
           <div>
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Location
             </dt>
-            <dd className="font-medium text-[#0d213f]">{compliance.location}</dd>
+            <dd className="font-medium text-[#0b1e3a]">{compliance.location}</dd>
           </div>
           <div>
             <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
               Expiration date
             </dt>
-            <dd className="font-medium text-[#0d213f]">
+            <dd className="font-medium text-[#0b1e3a]">
               None — record of completion
             </dd>
           </div>
@@ -233,7 +233,7 @@ export default async function FamCertificatePage({
               <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
                 Final Test result
               </dt>
-              <dd className="font-medium text-[#0d213f]">
+              <dd className="font-medium text-[#0b1e3a]">
                 {completion.finalPct}% (pass mark {passMark}%)
               </dd>
             </div>
@@ -243,7 +243,7 @@ export default async function FamCertificatePage({
               <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748b]">
                 Licence (declared by the student)
               </dt>
-              <dd className="font-medium text-[#0d213f]">{declaredLicence}</dd>
+              <dd className="font-medium text-[#0b1e3a]">{declaredLicence}</dd>
             </div>
           )}
         </dl>
@@ -262,7 +262,7 @@ export default async function FamCertificatePage({
             {INSTRUCTOR_OF_RECORD.name}
           </p>
           <div className="mt-1 border-t border-[#0b1e3a] pt-2">
-            <p className="text-sm font-semibold text-[#0d213f]">
+            <p className="text-sm font-semibold text-[#0b1e3a]">
               {INSTRUCTOR_OF_RECORD.name}
             </p>
             <p className="text-xs text-[#64748b]">

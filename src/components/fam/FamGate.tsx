@@ -95,7 +95,7 @@ export function FamBuyButton({ course }: { course: FamCourse }) {
       <Button
         onClick={buy}
         disabled={busy}
-        className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+        className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
       >
         <Unlock className="h-4 w-4 mr-2" />
         {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${course.foundingPrice}`}
@@ -117,9 +117,9 @@ function LockedCard({
 
   return (
     <div className="p-4 md:p-8">
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+          <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
             <Lock className="h-5 w-5" />
             {title}
           </CardTitle>
@@ -134,7 +134,7 @@ function LockedCard({
 
           {isFoundingFreeCourse(course) ? (
             <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
-              <div className="text-sm font-semibold text-[#0d213f]">
+              <div className="text-sm font-semibold text-[#0b1e3a]">
                 {t('fmFoundingFreeChip')}
               </div>
               <div className="text-xs text-[#64748b]">{t('fmFoundingFreeNote')}</div>
@@ -145,10 +145,10 @@ function LockedCard({
             </div>
           ) : (
             <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
-              <div className="text-sm text-[#0d213f]">
+              <div className="text-sm text-[#0b1e3a]">
                 <strong>{course.foundingPrice}</strong> {t('fmFoundingPrice')} ·{' '}
                 <s className="text-[#94a3b8]">{course.price}</s>{' '}
-                <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+                <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
                   {t('prSaveSmall')}
                 </span>{' '}
                 · {t('fmOneTime')} · {t('fmSixMonths')}
@@ -176,7 +176,7 @@ function LockedCard({
             <Button
               asChild
               variant="outline"
-              className="btn-outline-light"
+              className="btn-outline-light rounded-full font-semibold"
             >
               <Link href={ROUTES.famCourse(course.slug)}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
@@ -210,9 +210,9 @@ export default function FamGate({
   if (!ready) {
     return (
       <div className="p-4 md:p-8">
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="text-[#0d213f]">{title}</CardTitle>
+            <CardTitle className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{title}</CardTitle>
           </CardHeader>
           <CardContent className="text-[#334155] text-sm">{t('fbLoading')}</CardContent>
         </Card>

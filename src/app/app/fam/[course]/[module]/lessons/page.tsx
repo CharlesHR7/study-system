@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ClipboardCheck } from 'lucide-react';
 
 import {
   getFamCourse,
@@ -96,7 +96,7 @@ export default async function FamLessonsPage({
         }
         /* Figuras de lição (K-18: os rótulos/marcas regulados do
            Dangerous Goods One e fotografias creditadas): azulejo
-           branco próprio — os rótulos são objectos físicos claros e
+           branco próprio — os rótulos são objetos físicos claros e
            têm de se ler iguais nos dois temas; largura contida. */
         .fam-lessons .lesson-prose img {
           background: #ffffff;
@@ -108,12 +108,12 @@ export default async function FamLessonsPage({
         }
       `}</style>
       <div className="fam-lessons space-y-6">
-        {/* Header */}
-        <div className="space-y-3">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-            <BookOpen className="h-3 w-3" />
-            <span>
-              {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} · <T k="fmModule" /> {mod.id}
+        {/* Header — faixa navy do padrão aprovado da casa */}
+        <section className="overflow-hidden rounded-[24px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
+          <div className="space-y-3 p-6 md:p-8">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
+              {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} ·{' '}
+              <T k="fmModule" /> {mod.id}
               {mod.free ? (
                 <>
                   {' '}
@@ -122,47 +122,47 @@ export default async function FamLessonsPage({
               ) : (
                 ''
               )}
-            </span>
-          </div>
+            </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            {mod.title}
-          </h1>
+            <h1 className="font-display text-3xl font-black tracking-tight md:text-4xl">
+              {mod.title}
+            </h1>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="text-sm text-[#334155]">
-              {mod.lessonCount} <T k="fmLessonsThenTest" />
-            </p>
-            <Button
-              asChild
-              size="sm"
-              className="shrink-0 border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-            >
-              <Link href={ROUTES.famCourseSub(course.slug, `${mod.id}/test`)}>
-                <ClipboardCheck className="h-4 w-4 mr-2" />
-                <T k="fmTakeTest" /> ({mod.questionCount} <T k="fmQuestions" />)
-              </Link>
-            </Button>
-          </div>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <p className="text-sm text-slate-200">
+                {mod.lessonCount} <T k="fmLessonsThenTest" />
+              </p>
+              <Button
+                asChild
+                size="sm"
+                className="shrink-0 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
+              >
+                <Link href={ROUTES.famCourseSub(course.slug, `${mod.id}/test`)}>
+                  <ClipboardCheck className="h-4 w-4 mr-2" />
+                  <T k="fmTakeTest" /> ({mod.questionCount} <T k="fmQuestions" />)
+                </Link>
+              </Button>
+            </div>
 
-          {/* Section index */}
-          <div className="flex flex-wrap gap-1.5 pt-1 pb-1">
-            {displaySections
-              .filter((s) => s.title)
-              .map((s) => (
-                <a
-                  key={s.id}
-                  href={`#${s.id}`}
-                  className="max-w-[240px] truncate whitespace-nowrap rounded-full border border-[#d7dee8] bg-white px-2.5 py-1 text-[11px] text-[#334155] hover:bg-[#f7f8fa]"
-                >
-                  {s.title!.replace(/^Lesson\s+/, '')}
-                </a>
-              ))}
+            {/* Section index */}
+            <div className="flex flex-wrap gap-1.5 pt-1 pb-1">
+              {displaySections
+                .filter((s) => s.title)
+                .map((s) => (
+                  <a
+                    key={s.id}
+                    href={`#${s.id}`}
+                    className="max-w-[240px] truncate whitespace-nowrap rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-medium text-slate-100 hover:bg-white/20"
+                  >
+                    {s.title!.replace(/^Lesson\s+/, '')}
+                  </a>
+                ))}
+            </div>
           </div>
-        </div>
+        </section>
 
         {/* Sincronização do progresso com o servidor (Fase 1 FAA):
-            invisível, fail-soft — o registo de verdade das conclusões. */}
+            invisível, fail-soft — o registro de verdade das conclusões. */}
         <FamProgressSync courseSlug={course.slug} />
 
         {/* Module progress: mark lessons done + module test state.
@@ -209,7 +209,7 @@ export default async function FamLessonsPage({
               <section
                 key={s.id}
                 id={s.id}
-                className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+                className="scroll-mt-24 rounded-[20px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
               >
                 <div
                   className="lesson-prose"
@@ -226,7 +226,7 @@ export default async function FamLessonsPage({
             <Button
               asChild
               variant="outline"
-              className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+              className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
             >
               <Link href={ROUTES.famCourseSub(course.slug, `${prev.id}/lessons`)}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
@@ -240,7 +240,7 @@ export default async function FamLessonsPage({
           <Button
             asChild
             variant="outline"
-            className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+            className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.famCourse(course.slug)}>
               <T k="fmAllModules" />
@@ -250,7 +250,7 @@ export default async function FamLessonsPage({
           {next ? (
             <Button
               asChild
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               <Link href={ROUTES.famCourseSub(course.slug, `${next.id}/lessons`)}>
                 <T k="fmModule" /> {next.id} — {next.title}

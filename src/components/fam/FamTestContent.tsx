@@ -86,15 +86,15 @@ export default function FamTestContent({
   if (!course || !mod) {
     return (
       <div className="p-4 md:p-8">
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="text-[#0d213f]">{t('fmModuleNotFound')}</CardTitle>
+            <CardTitle className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('fmModuleNotFound')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm text-[#334155]">
             <p>{t('fmModuleNotExist')}</p>
             <Button
               asChild
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               <Link href={course ? ROUTES.famCourse(course.slug) : ROUTES.fam}>
                 {t('fmBackToCourse')}

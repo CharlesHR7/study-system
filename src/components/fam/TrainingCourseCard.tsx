@@ -35,9 +35,9 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
   const foundingFree = isFoundingFreeCourse(course);
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
-      <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+      <Card className="relative h-full cursor-pointer overflow-hidden rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:shadow-md">
         <CardHeader className="px-5 pt-5 pb-1">
-          <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex items-center justify-between gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <span className="flex items-center gap-2">
               {/* Moeda própria da área de Treinamento (arte aprovada
                   pelo proprietário, 6/dez/2026 ~23:19) — substitui o
@@ -97,10 +97,10 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
               </div>
             </div>
           ) : (
-            <div className="text-sm text-[#0d213f]">
+            <div className="text-sm text-[#0b1e3a]">
               <strong>{course.foundingPrice}</strong> {t('fmFoundingWord')}{' '}
               <s className="text-[#94a3b8]">{course.price}</s>{' '}
-              <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+              <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
                 {t('prSaveSmall')}
               </span>
               <div className="text-xs text-[#64748b]">
@@ -108,7 +108,7 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
               </div>
             </div>
           )}
-          <div className="rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm px-4 py-2 inline-flex items-center gap-2 shrink-0">
+          <div className="rounded-full bg-[#0b1e3a] text-white text-sm font-bold px-4 py-2 inline-flex items-center gap-2 shrink-0">
             {t('fmOpenCourse')} <ArrowRight className="h-4 w-4" />
           </div>
         </CardFooter>

@@ -88,10 +88,10 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
   const held = new Set(st?.tiersHeld ?? []);
 
   return (
-    <Card className="rounded-[30px] border-[#e3b505] bg-white shadow-sm">
+    <Card className="rounded-[20px] border-[#f59e0b] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="px-5 pb-2 pt-5">
-        <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
-          <Award className="h-5 w-5 text-[#b8860b]" />
+        <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
+          <Award className="h-5 w-5 text-[#b45309]" />
           {t('cmCardTitle')}
         </CardTitle>
       </CardHeader>
@@ -102,7 +102,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
           {COURSE_TIERS.map((tier) => (
             <div key={tier} className="flex flex-col items-center gap-1">
               <CourseMedalPin tier={tier} label={reg.shortLabel} dim={!held.has(tier)} />
-              <span className="text-xs font-semibold text-[#0d213f]">
+              <span className="text-xs font-semibold text-[#0b1e3a]">
                 {t(COURSE_TIER_NAME_KEYS[tier])}
               </span>
             </div>
@@ -119,7 +119,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
         </ul>
 
         {st?.standing?.bestTier ? (
-          <p className="font-medium text-[#0d213f]">
+          <p className="font-medium text-[#0b1e3a]">
             {t('cmYourBest').replace('{score}', String(st.standing.bestPct))} ·{' '}
             {st.standing.totalAttempts === 1
               ? t('cmAttemptOneWord')
@@ -143,7 +143,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
           ) : (
             <Button
               asChild
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
             >
               <Link href={ROUTES.famCourseSub(course.slug, 'final')}>
                 {st?.hasOpenSession ? t('cmResumeFinal') : t('cmStartFinal')}
@@ -153,7 +153,7 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
           <Button
             asChild
             variant="outline"
-            className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+            className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.famCourseSub(course.slug, 'mural')}>{t('cmSeeMural')}</Link>
           </Button>
@@ -162,36 +162,36 @@ export default function FinalTestCard({ course }: { course: FamCourse }) {
         {data && data.board.top.length > 0 ? (
           <div className="grid gap-4 border-t border-[#e6ebf1] pt-4 sm:grid-cols-2">
             <div>
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+              <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                 {t('cmMuralTopTitle')}
               </p>
               <ol className="space-y-1.5">
                 {data.board.top.map((r, i) => (
                   <li key={i} className="flex items-center gap-2 text-[13px]">
                     <span className="w-5 text-right font-bold text-[#64748b]">{i + 1}</span>
-                    <span className="min-w-0 flex-1 truncate font-medium text-[#0d213f]">
+                    <span className="min-w-0 flex-1 truncate font-medium text-[#0b1e3a]">
                       {r.displayName || r.username}
                       {r.isMe ? ' ★' : ''}
                     </span>
                     <span>{t(COURSE_TIER_NAME_KEYS[r.bestTier])}</span>
-                    <span className="font-semibold text-[#0d213f]">{r.bestPct}%</span>
+                    <span className="font-display font-extrabold text-[#0b1e3a]">{r.bestPct}%</span>
                   </li>
                 ))}
               </ol>
             </div>
             <div>
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+              <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                 {t('cmMuralRecentTitle')}
               </p>
               <ul className="space-y-1.5">
                 {data.board.recent.map((r, i) => (
                   <li key={i} className="flex items-center gap-2 text-[13px]">
-                    <span className="min-w-0 flex-1 truncate font-medium text-[#0d213f]">
+                    <span className="min-w-0 flex-1 truncate font-medium text-[#0b1e3a]">
                       {r.displayName || r.username}
                       {r.isMe ? ' ★' : ''}
                     </span>
                     <span>{t(COURSE_TIER_NAME_KEYS[r.bestTier])}</span>
-                    <span className="font-semibold text-[#0d213f]">{r.bestPct}%</span>
+                    <span className="font-display font-extrabold text-[#0b1e3a]">{r.bestPct}%</span>
                   </li>
                 ))}
               </ul>

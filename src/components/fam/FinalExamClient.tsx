@@ -189,25 +189,25 @@ export default function FinalExamClient({ slug }: { slug: string }) {
       <div>
         <Link
           href={ROUTES.famCourse(slug)}
-          className="inline-flex items-center gap-1 text-sm font-medium text-[#1d4ed8] hover:underline"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4"
         >
           <ArrowLeft className="h-4 w-4" /> {t('cmBackToCourse')}
         </Link>
-        <h1 className="mt-2 text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">
+        <h1 className="mt-2 font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">
           {t('cmExamTitle').replace('{course}', courseName)}
         </h1>
       </div>
 
       {phase === 'intro' && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
               <ClipboardCheck className="h-5 w-5" /> {t('cmCardTitle')}
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-sm text-[#334155]">
             <p>{t('cmExamIntro')}</p>
-            <p className="font-medium text-[#0d213f]">{t('cmTierLine')}</p>
+            <p className="font-medium text-[#0b1e3a]">{t('cmTierLine')}</p>
             {status?.standing?.bestTier ? (
               <p>
                 {t('cmYourBest').replace('{score}', String(status.standing.bestPct))} ·{' '}
@@ -230,7 +230,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
             ) : (
               <Button
                 onClick={start}
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
               >
                 {status?.hasOpenSession ? t('cmResumeFinal') : t('cmExamStart')}
               </Button>
@@ -245,17 +245,17 @@ export default function FinalExamClient({ slug }: { slug: string }) {
           quem tem o acesso da Prova Final, quer o curso esteja
           completo ou não — é treino, não desbloqueia nada. */}
       {phase === 'intro' && ready && premium && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
-              <Flame className="h-5 w-5" /> {t('cmWarmupTitle')}
+            <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
+              <Flame className="h-5 w-5 text-[#b45309]" /> {t('cmWarmupTitle')}
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-sm text-[#334155]">
             <p>{t('cmWarmupIntro')}</p>
             <Button
               onClick={() => setPhase('warmup')}
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               {t('cmWarmupStart')}
             </Button>
@@ -271,24 +271,24 @@ export default function FinalExamClient({ slug }: { slug: string }) {
 
       {(phase === 'running' || phase === 'submitting') && questions.length > 0 && (
         <div className="space-y-4">
-          <div className="flex items-center justify-between text-sm text-[#334155]">
-            <span className="font-medium">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-[#334155]">
+            <span className="rounded-full bg-[#0b1e3a] px-3 py-1 font-mono text-xs font-bold text-white">
               {t('cmQuestionOf')
                 .replace('{n}', String(idx + 1))
                 .replace('{total}', String(questions.length))}
             </span>
-            <span className="tabular-nums">
+            <span className="inline-flex items-center rounded-full bg-[#0b1e3a] px-3.5 py-1.5 font-mono text-sm font-bold tabular-nums text-white">
               {String(Math.floor(elapsed / 60)).padStart(2, '0')}:
               {String(elapsed % 60).padStart(2, '0')}
             </span>
-            <span>
+            <span className="font-mono text-sm font-bold text-[#0b1e3a]">
               {answeredCount}/{questions.length}
             </span>
           </div>
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="space-y-4 px-5 py-5">
-              <p className="text-base font-medium text-[#0d213f]">{questions[idx].stem}</p>
+              <p className="font-display text-lg font-bold leading-snug text-[#0b1e3a]">{questions[idx].stem}</p>
               <div className="space-y-2">
                 {questions[idx].options.map((o) => {
                   const chosen = answers[questions[idx].id] === o.id;
@@ -300,13 +300,13 @@ export default function FinalExamClient({ slug }: { slug: string }) {
                       onClick={() =>
                         setAnswers((a) => ({ ...a, [questions[idx].id]: o.id }))
                       }
-                      className={`flex w-full items-start gap-3 rounded-2xl border px-4 py-3 text-left text-sm transition-colors ${
+                      className={`flex w-full items-start gap-3 rounded-[12px] border px-4 py-3 text-left text-[15px] transition-colors ${
                         chosen
-                          ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                          : 'border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
+                          ? 'border-amber-500 bg-[#fef3c7] font-semibold text-[#0b1e3a]'
+                          : 'border-[#d7dee8] bg-white text-[#334155] hover:border-amber-400'
                       }`}
                     >
-                      <span className="font-bold">{o.id}</span>
+                      <span className="font-mono font-bold">{o.id}</span>
                       <span>{o.text}</span>
                     </button>
                   );
@@ -321,12 +321,12 @@ export default function FinalExamClient({ slug }: { slug: string }) {
                 key={q.id}
                 type="button"
                 onClick={() => setIdx(i)}
-                className={`h-8 w-8 rounded-full border text-xs font-semibold ${
+                className={`h-7 w-7 rounded-full font-mono text-[11px] font-bold ${
                   i === idx
-                    ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                    ? 'bg-[#0b1e3a] text-white ring-2 ring-amber-400'
                     : answers[q.id]
-                      ? 'border-[#15803d] bg-[#dcfce7] text-[#15803d]'
-                      : 'border-[#d7dee8] bg-white text-[#64748b]'
+                      ? 'bg-amber-400 text-[#0b1e3a]'
+                      : 'bg-[#e7e2d4] text-slate-500'
                 }`}
               >
                 {i + 1}
@@ -339,7 +339,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
               variant="outline"
               disabled={idx === 0 || phase === 'submitting'}
               onClick={() => setIdx((i) => Math.max(0, i - 1))}
-              className="border-[#d7dee8] bg-white text-[#0d213f]"
+              className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a]"
             >
               <ArrowLeft className="mr-1 h-4 w-4" /> {t('cmPrevious')}
             </Button>
@@ -347,7 +347,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
               <Button
                 disabled={phase === 'submitting'}
                 onClick={() => setIdx((i) => Math.min(questions.length - 1, i + 1))}
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
               >
                 {t('cmNext')} <ArrowRight className="ml-1 h-4 w-4" />
               </Button>
@@ -356,7 +356,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
             )}
           </div>
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="flex flex-col items-start gap-3 px-5 py-4">
               <p className="text-sm text-[#334155]">
                 {answeredCount === questions.length
@@ -369,7 +369,7 @@ export default function FinalExamClient({ slug }: { slug: string }) {
               <Button
                 onClick={submit}
                 disabled={phase === 'submitting'}
-                className="border border-[#b8860b] bg-[#b8860b] text-white hover:bg-[#9a7209]"
+                className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
               >
                 <Award className="mr-2 h-4 w-4" />
                 {phase === 'submitting' ? t('cmSubmitting') : t('cmSubmitTest')}
@@ -380,74 +380,86 @@ export default function FinalExamClient({ slug }: { slug: string }) {
       )}
 
       {phase === 'result' && result && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
-          <CardHeader>
-            <CardTitle className="text-[#0d213f]">{t('cmResultTitle')}</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-4 text-sm text-[#334155]">
-            <p className="text-lg font-semibold text-[#0d213f]">
+        <div className="space-y-5">
+          <section className="rounded-[24px] bg-[#0b1e3a] px-6 py-7 text-center text-white">
+            <div className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-amber-400">
+              {t('cmResultTitle')}
+            </div>
+            <div className="mt-3 font-display text-5xl font-black">{result.pct}%</div>
+            <div className="mt-2 text-sm text-slate-300">
               {t('cmResultScore')
                 .replace('{score}', String(result.pct))
                 .replace('{correct}', String(result.correct))
                 .replace('{total}', String(result.total))}
-            </p>
-            {result.tier ? (
-              <>
-                <div className="flex items-center gap-3">
-                  <CourseMedalPin tier={result.tier} label={reg.shortLabel} size="lg" />
-                  <p className="font-medium text-[#0d213f]">
-                    {t('cmResultPassed').replace('{tier}', t(COURSE_TIER_NAME_KEYS[result.tier]))}
-                  </p>
-                </div>
-                {result.newTiers.filter((x) => x !== result.tier).length > 0 && (
-                  <p>
-                    {t('cmResultAlsoEarned').replace(
-                      '{tiers}',
-                      result.newTiers
-                        .filter((x) => x !== result.tier)
-                        .map((x) => t(COURSE_TIER_NAME_KEYS[x]))
-                        .join(' · '),
-                    )}
-                  </p>
-                )}
-                {result.position ? (
-                  <p>{t('cmResultPosition').replace('{position}', String(result.position))}</p>
-                ) : null}
-              </>
-            ) : (
-              <p className="font-medium text-[#92400e]">
-                {t('cmResultFailed')
-                  .replace('{score}', String(result.pct))
-                  .replace('{pass}', String(result.passMark))}
-              </p>
-            )}
-            <div className="flex flex-wrap gap-2 pt-1">
-              <Button
-                asChild
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-              >
-                <Link href={ROUTES.famCourse(slug)}>{t('cmBackToCourse')}</Link>
-              </Button>
-              <Button
-                asChild
-                variant="outline"
-                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
-              >
-                <Link href={ROUTES.famCourseSub(slug, 'mural')}>{t('cmSeeMural')}</Link>
-              </Button>
             </div>
-            <p className="border-t border-[#e6ebf1] pt-3 text-xs text-[#64748b]">{boundary}</p>
-          </CardContent>
-        </Card>
+            <div
+              className={`mt-4 inline-block rounded-full px-5 py-2 font-display text-sm font-extrabold tracking-[0.1em] ${
+                result.tier ? 'bg-emerald-500 text-white' : 'bg-red-500 text-white'
+              }`}
+            >
+              {result.tier
+                ? t('cmResultPassed').replace(
+                    '{tier}',
+                    t(COURSE_TIER_NAME_KEYS[result.tier]),
+                  )
+                : t('cmResultFailed')
+                    .replace('{score}', String(result.pct))
+                    .replace('{pass}', String(result.passMark))}
+            </div>
+            {result.tier ? (
+              <div className="mt-4 flex items-center justify-center gap-3">
+                <CourseMedalPin tier={result.tier} label={reg.shortLabel} size="lg" />
+                <p className="text-sm font-semibold text-amber-300">
+                  {t(COURSE_TIER_NAME_KEYS[result.tier])}
+                </p>
+              </div>
+            ) : null}
+          </section>
+
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+            <CardContent className="space-y-4 px-5 py-5 text-sm text-[#334155]">
+              {result.tier && result.newTiers.filter((x) => x !== result.tier).length > 0 && (
+                <p>
+                  {t('cmResultAlsoEarned').replace(
+                    '{tiers}',
+                    result.newTiers
+                      .filter((x) => x !== result.tier)
+                      .map((x) => t(COURSE_TIER_NAME_KEYS[x]))
+                      .join(' · '),
+                  )}
+                </p>
+              )}
+              {result.tier && result.position ? (
+                <p>{t('cmResultPosition').replace('{position}', String(result.position))}</p>
+              ) : null}
+              <div className="flex flex-wrap gap-2 pt-1">
+                <Button
+                  asChild
+                  className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
+                >
+                  <Link href={ROUTES.famCourse(slug)}>{t('cmBackToCourse')}</Link>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
+                >
+                  <Link href={ROUTES.famCourseSub(slug, 'mural')}>{t('cmSeeMural')}</Link>
+                </Button>
+              </div>
+              <p className="border-t border-[#e6ebf1] pt-3 text-xs text-[#64748b]">{boundary}</p>
+            </CardContent>
+          </Card>
+        </div>
       )}
 
       {phase === 'error' && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-3 px-5 py-5 text-sm text-[#334155]">
             <p>{t('cmLoadError')}</p>
             <Button
               onClick={() => window.location.reload()}
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               Reload
             </Button>
@@ -456,12 +468,12 @@ export default function FinalExamClient({ slug }: { slug: string }) {
       )}
 
       {phase === 'gone' && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-3 px-5 py-5 text-sm text-[#334155]">
             <p>{t('cmSessionGone')}</p>
             <Button
               asChild
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
             >
               <Link href={ROUTES.famCourse(slug)}>{t('cmBackToCourse')}</Link>
             </Button>

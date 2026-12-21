@@ -24,7 +24,7 @@ type WarmupQuestion = {
  * proprietário 16/dez/2026): sorteio estratificado servido por
  * /api/fam/<slug>/review, uma pergunta de cada vez, feedback imediato
  * com a explicação do banco após cada resposta. É treino puro: o
- * componente não grava nada, não conhece nota de corte e o ecrã final
+ * componente não grava nada, não conhece nota de corte e o tela final
  * diz exactamente isso. Repetível à vontade — cada ronda é um sorteio
  * novo vindo do servidor.
  */
@@ -39,7 +39,7 @@ export default function WarmupReview({
   const [phase, setPhase] = useState<'loading' | 'running' | 'done' | 'error'>('loading');
   const [questions, setQuestions] = useState<WarmupQuestion[]>([]);
   const [idx, setIdx] = useState(0);
-  /** Resposta escolhida na pergunta actual; null = ainda não respondeu. */
+  /** Resposta escolhida na pergunta atual; null = ainda não respondeu. */
   const [picked, setPicked] = useState<string | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [round, setRound] = useState(0);
@@ -90,10 +90,10 @@ export default function WarmupReview({
 
   return (
     <div className="space-y-4">
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-[#0d213f]">
-            <Flame className="h-5 w-5" /> {t('cmWarmupTitle')}
+          <CardTitle className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
+            <Flame className="h-5 w-5 text-[#b45309]" /> {t('cmWarmupTitle')}
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4 text-sm text-[#334155]">
@@ -104,7 +104,7 @@ export default function WarmupReview({
               <p>{t('cmLoadError')}</p>
               <Button
                 onClick={onExit}
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
               >
                 <ArrowLeft className="mr-1 h-4 w-4" /> {t('cmWarmupBack')}
               </Button>
@@ -114,28 +114,28 @@ export default function WarmupReview({
           {phase === 'running' && q && (
             <>
               <div className="flex items-center justify-between text-sm text-[#334155]">
-                <span className="font-medium">
+                <span className="rounded-full bg-[#0b1e3a] px-3 py-1 font-mono text-xs font-bold text-white">
                   {t('cmQuestionOf')
                     .replace('{n}', String(idx + 1))
                     .replace('{total}', String(questions.length))}
                 </span>
-                <span>
+                <span className="font-mono text-sm font-bold text-[#0b1e3a]">
                   {correctCount}/{questions.length}
                 </span>
               </div>
 
-              <p className="text-base font-medium text-[#0d213f]">{q.stem}</p>
+              <p className="font-display text-base font-bold leading-snug text-[#0b1e3a]">{q.stem}</p>
 
               <div className="space-y-2">
                 {q.options.map((o) => {
                   const isKey = o.id === q.correctOptionId;
                   const isPicked = picked === o.id;
                   const cls = !revealed
-                    ? 'border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
+                    ? 'border-[#d7dee8] bg-white text-[#334155] hover:border-amber-400'
                     : isKey
-                      ? 'border-[#15803d] bg-[#dcfce7] text-[#14532d]'
+                      ? 'border-emerald-500 bg-emerald-50 font-semibold text-emerald-900'
                       : isPicked
-                        ? 'border-[#b45309] bg-[#fef3c7] text-[#92400e]'
+                        ? 'border-red-400 bg-red-50 text-red-900'
                         : 'border-[#d7dee8] bg-white text-[#64748b]';
                   return (
                     <button
@@ -153,22 +153,30 @@ export default function WarmupReview({
               </div>
 
               {revealed && (
-                <div className="space-y-2 rounded-2xl border border-[#e6ebf1] bg-[#f7f8fa] px-4 py-3">
+                <div className="space-y-2">
                   {wasCorrect ? (
                     <p className="flex items-center gap-1.5 font-medium text-emerald-700">
                       <CheckCircle2 className="h-4 w-4" /> {t('ltCorrect')}
                     </p>
                   ) : (
-                    <p className="flex items-center gap-1.5 font-medium text-[#92400e]">
+                    <p className="flex items-center gap-1.5 font-medium text-red-600">
                       <XCircle className="h-4 w-4" /> {t('ltWrong')} —{' '}
                       {q.options.find((o) => o.id === q.correctOptionId)?.text}
                     </p>
                   )}
-                  {q.explanation?.correct && <p>{q.explanation.correct}</p>}
+                  {q.explanation?.correct && (
+                    <div className="rounded-[12px] border border-emerald-200 bg-emerald-50 px-4 py-3">
+                      <p className="text-emerald-900">{q.explanation.correct}</p>
+                    </div>
+                  )}
                   {!wasCorrect &&
                     picked &&
                     q.explanation?.whyOthersAreWrong?.[picked] && (
-                      <p>{q.explanation.whyOthersAreWrong[picked]}</p>
+                      <div className="rounded-[12px] border-2 border-[#f59e0b] bg-[#fef3c7] px-4 py-3">
+                        <p className="text-[#92400e]">
+                          {q.explanation.whyOthersAreWrong[picked]}
+                        </p>
+                      </div>
                     )}
                 </div>
               )}
@@ -177,14 +185,14 @@ export default function WarmupReview({
                 <Button
                   variant="outline"
                   onClick={onExit}
-                  className="border-[#d7dee8] bg-white text-[#0d213f]"
+                  className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a]"
                 >
                   <ArrowLeft className="mr-1 h-4 w-4" /> {t('cmWarmupBack')}
                 </Button>
                 <Button
                   onClick={next}
                   disabled={!revealed}
-                  className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56] disabled:opacity-40"
+                  className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56] disabled:opacity-40"
                 >
                   {t('cmNext')} <ArrowRight className="ml-1 h-4 w-4" />
                 </Button>
@@ -194,10 +202,10 @@ export default function WarmupReview({
 
           {phase === 'done' && (
             <>
-              <p className="flex items-center gap-1.5 text-base font-semibold text-[#0d213f]">
+              <p className="flex items-center gap-1.5 font-display text-base font-extrabold text-[#0b1e3a]">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600" /> {t('cmWarmupDone')}
               </p>
-              <p>
+              <p className="font-display text-2xl font-black text-[#0b1e3a]">
                 {t('cmWarmupScore')
                   .replace('{correct}', String(correctCount))
                   .replace('{total}', String(questions.length))}
@@ -208,14 +216,14 @@ export default function WarmupReview({
                     setPhase('loading');
                     setRound((r) => r + 1);
                   }}
-                  className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                  className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
                 >
                   <RotateCcw className="mr-2 h-4 w-4" /> {t('cmWarmupAgain')}
                 </Button>
                 <Button
                   variant="outline"
                   onClick={onExit}
-                  className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+                  className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
                 >
                   <ArrowLeft className="mr-1 h-4 w-4" /> {t('cmWarmupBack')}
                 </Button>

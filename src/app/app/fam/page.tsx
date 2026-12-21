@@ -26,9 +26,9 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
   const { t } = useLang();
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
-      <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+      <Card className="relative h-full cursor-pointer overflow-hidden rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:shadow-md">
         <CardHeader className="px-5 pt-5 pb-1">
-          <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex items-center justify-between gap-2 font-display text-base font-extrabold text-[#0b1e3a]">
             <span className="flex items-center gap-2">
               <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
                 <Plane className="h-4 w-4 text-white" />
@@ -76,14 +76,14 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
           <div className="text-sm text-[#0d213f]">
             <strong>{course.foundingPrice}</strong> {t('fmFoundingWord')}{' '}
             <s className="text-[#94a3b8]">{course.price}</s>{' '}
-            <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+            <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
               {t('prSaveSmall')}
             </span>
             <div className="text-xs text-[#64748b]">
               {t('fmOneTime')} · {t('fmSixMonths')}
             </div>
           </div>
-          <div className="rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm px-4 py-2 inline-flex items-center gap-2">
+          <div className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm font-semibold px-4 py-2 inline-flex items-center gap-2">
             {t('fmOpenCourse')} <ArrowRight className="h-4 w-4" />
           </div>
         </CardFooter>
@@ -118,12 +118,12 @@ export default function FamCatalogPage() {
     <div className="space-y-6">
       {/* Header */}
       <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-          <Plane className="h-3 w-3" />
+        <div className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
+          <Plane className="h-3.5 w-3.5" />
           <span>{t('fmCatalogChip')}</span>
         </div>
 
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-2xl md:text-3xl font-black tracking-tight text-[#0b1e3a]">
           {t('fmCatalogH1')}
         </h1>
 

@@ -74,11 +74,11 @@ export default function MuralClient({ slug }: { slug: string }) {
       <div>
         <Link
           href={ROUTES.famCourse(slug)}
-          className="inline-flex items-center gap-1 text-sm font-medium text-[#1d4ed8] hover:underline"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4"
         >
           <ArrowLeft className="h-4 w-4" /> {t('cmBackToCourse')}
         </Link>
-        <h1 className="mt-2 text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">
+        <h1 className="mt-2 font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">
           {t('cmMuralTitle').replace('{course}', courseName)}
         </h1>
         <p className="mt-1 text-sm text-[#334155]">{t('cmMuralSubtitle')}</p>
@@ -87,7 +87,7 @@ export default function MuralClient({ slug }: { slug: string }) {
       {!loaded ? (
         <p className="text-sm text-[#64748b]">…</p>
       ) : !board || board.top.length === 0 ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="px-5 py-6 text-sm text-[#334155]">
             {t('cmMuralEmpty')}
           </CardContent>
@@ -95,14 +95,14 @@ export default function MuralClient({ slug }: { slug: string }) {
       ) : (
         <>
           {champion && (
-            <Card className="rounded-[30px] border-[#e3b505] bg-[#fffdf2] shadow-sm">
+            <Card className="rounded-[20px] border-[#f59e0b] bg-[#fffdf7] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
               <CardContent className="flex items-center gap-4 px-5 py-5">
                 <CourseMedalPin tier={champion.bestTier} label={reg.shortLabel} size="lg" />
                 <div className="space-y-1">
-                  <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-[#7a5b06]">
+                  <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#92400e]">
                     <Crown className="h-3.5 w-3.5" /> {t('cmMuralChampion')}
                   </p>
-                  <p className="text-lg font-bold text-[#0d213f]">
+                  <p className="font-display text-lg font-extrabold text-[#0b1e3a]">
                     {champion.displayName || champion.username}
                     {champion.isMe ? ' ★' : ''}
                   </p>
@@ -115,9 +115,9 @@ export default function MuralClient({ slug }: { slug: string }) {
             </Card>
           )}
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('cmMuralTopTitle')}</CardTitle>
+              <CardTitle className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('cmMuralTopTitle')}</CardTitle>
             </CardHeader>
             <CardContent className="px-5 pb-5">
               <ol className="divide-y divide-[#eef1f5]">
@@ -125,10 +125,10 @@ export default function MuralClient({ slug }: { slug: string }) {
                   <li
                     key={`${r.displayName || r.username}-${i}`}
                     className={`flex items-center gap-3 py-2.5 text-sm ${
-                      r.isMe ? 'font-semibold text-[#0d213f]' : 'text-[#334155]'
+                      r.isMe ? 'font-semibold text-[#0b1e3a]' : 'text-[#334155]'
                     }`}
                   >
-                    <span className="w-7 shrink-0 text-right font-bold text-[#64748b]">
+                    <span className="w-7 shrink-0 text-right font-display font-extrabold text-[#64748b]">
                       {i + 1}
                     </span>
                     <span className="min-w-0 flex-1 truncate">
@@ -140,7 +140,7 @@ export default function MuralClient({ slug }: { slug: string }) {
                       label={reg.shortLabel}
                       tierName={t(COURSE_TIER_NAME_KEYS[r.bestTier])}
                     />
-                    <span className="w-14 shrink-0 text-right font-semibold text-[#0d213f]">
+                    <span className="w-14 shrink-0 text-right font-display font-extrabold text-[#0b1e3a]">
                       {r.bestPct}%
                     </span>
                     <span className="hidden w-36 shrink-0 text-right text-xs text-[#64748b] sm:block">
@@ -155,9 +155,9 @@ export default function MuralClient({ slug }: { slug: string }) {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('cmMuralRecentTitle')}</CardTitle>
+              <CardTitle className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('cmMuralRecentTitle')}</CardTitle>
             </CardHeader>
             <CardContent className="px-5 pb-5">
               <ul className="flex flex-wrap gap-2">
@@ -166,7 +166,7 @@ export default function MuralClient({ slug }: { slug: string }) {
                     key={`${r.displayName || r.username}-${i}`}
                     className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1.5 text-xs text-[#334155]"
                   >
-                    <span className="font-semibold text-[#0d213f]">{r.displayName || r.username}</span>
+                    <span className="font-semibold text-[#0b1e3a]">{r.displayName || r.username}</span>
                     <span>
                       {t(COURSE_TIER_NAME_KEYS[r.bestTier])} · {r.bestPct}%
                     </span>

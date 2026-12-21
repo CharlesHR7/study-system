@@ -39,59 +39,70 @@ export default function CoursePageClient({ slug }: { slug: string }) {
 
   return (
     <div className="space-y-6">
-      {/* Header */}
-      <div className="flex items-start justify-between gap-4">
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-            <BookOpen className="h-3 w-3" />
-            {/* Cursos de treinamento têm selo próprio (decisão do
-                proprietário, 6/dez/2026): nunca "FAM One". */}
-            <span>{isTrainingCourse(course) ? t('trChip') : `FAM One · ${course.aircraft}`}</span>
+      {/* Header — faixa navy do padrão aprovado da casa: kicker
+          âmbar, título display, contadores em display com rótulos
+          uppercase e o estado de acesso em pílula. */}
+      <section className="overflow-hidden rounded-[24px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
+        <div className="space-y-3 p-6 md:p-8">
+          {/* Cursos de treinamento têm selo próprio (decisão do
+              proprietário, 6/dez/2026): nunca "FAM One". */}
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
+            {isTrainingCourse(course) ? t('trChip') : `FAM One · ${course.aircraft}`}
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+          <h1 className="font-display text-3xl font-black tracking-tight md:text-4xl">
             {course.title}
           </h1>
 
-          <p className="text-sm text-[#334155] max-w-2xl">{course.subtitle}</p>
+          <p className="max-w-2xl text-[15px] leading-relaxed text-slate-200">
+            {course.subtitle}
+          </p>
 
-          <div className="flex flex-wrap items-center gap-2 text-xs text-[#334155]">
-            <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {course.moduleCount} {t('fmModules')}
-            </span>
-            <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {course.lessonCount} {t('fmLessons')}
-            </span>
-            <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {course.questionCount} {t('fmQuestions')}
-            </span>
-            {ready ? (
-              premium ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-[#15803d]">
+          <div className="flex flex-wrap gap-x-7 gap-y-3 pt-1">
+            {[
+              [course.moduleCount, t('fmModules')],
+              [course.lessonCount, t('fmLessons')],
+              [course.questionCount, t('fmQuestions')],
+            ].map(([v, l]) => (
+              <span key={l}>
+                <b className="block font-display text-2xl font-extrabold leading-none">
+                  {v}
+                </b>
+                <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                  {l}
+                </span>
+              </span>
+            ))}
+          </div>
+
+          {ready ? (
+            <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
+              {premium ? (
+                <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-semibold text-emerald-300">
                   <Unlock className="h-3 w-3" /> {t('fmFullUnlocked')}
                 </span>
               ) : isFoundingFreeCourse(course) ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-[#15803d]">
+                <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-semibold text-emerald-300">
                   <Sparkles className="h-3 w-3" /> {t('fmFoundingFreeChip')}
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-[#92400e]">
+                <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/50 bg-amber-400/10 px-3 py-1 font-semibold text-amber-200">
                   <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
                   {course.foundingPrice} ({t('fmFoundingWord')} · <s>{course.price}</s> ·{' '}
                   {t('prSaveSmall')})
                 </span>
-              )
-            ) : null}
-          </div>
+              )}
+            </div>
+          ) : null}
 
           {ready && !premium && !isFoundingFreeCourse(course) ? (
-            <p className="text-xs font-medium text-[#b45309]">
+            <p className="text-xs font-medium text-amber-300">
               {t('foundingEndsNote')}
             </p>
           ) : null}
 
           {ready && !premium && isFoundingFreeCourse(course) ? (
-            <p className="text-xs font-medium text-[#15803d]">
+            <p className="text-xs font-medium text-emerald-300">
               {t('fmFoundingFreeNote')}
             </p>
           ) : null}
@@ -110,13 +121,13 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           {ready && premium && courseComplete && (
             <div className="flex flex-wrap items-center gap-2 pt-1">
               <LevelPin pin={{ kind: 'fam', aircraft: hubAircraftShortLabel(course.slug) }} />
-              <span className="text-sm font-medium text-emerald-700">
+              <span className="text-sm font-medium text-emerald-300">
                 {t('fmCourseCompleted')}
               </span>
             </div>
           )}
         </div>
-      </div>
+      </section>
 
       {/* Familiarization ≠ certification notice — ou, nos cursos de
           treinamento, o aviso próprio de treinamento (nunca o de
@@ -140,19 +151,19 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           return (
             <Card
               key={m.id}
-              className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm overflow-hidden"
+              className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] overflow-hidden"
             >
-              <CardHeader className="px-5 pt-5 pb-2">
-                <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
+              <CardHeader className="bg-[#0b1e3a] px-5 py-4 text-white">
+                <CardTitle className="flex items-center justify-between gap-2 font-display text-base font-extrabold tracking-tight text-white">
                   <span className="leading-tight">
-                    <span className="text-[#64748b] font-mono text-sm mr-2">
+                    <span className="font-mono text-sm font-semibold tracking-[0.08em] text-amber-400 mr-2">
                       {m.id}
                     </span>
                     {m.title}
                   </span>
 
                   {!ready ? (
-                    <Badge className="border-[#d7dee8] bg-white text-[#0d213f]" variant="outline">
+                    <Badge className="border-[#d7dee8] bg-white text-[#0b1e3a]" variant="outline">
                       …
                     </Badge>
                   ) : m.free ? (
@@ -163,12 +174,12 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                       <Sparkles className="h-3 w-3" /> {t('fmFreeSample')}
                     </Badge>
                   ) : locked ? (
-                    <Badge className="gap-1 border-[#d7dee8] bg-white text-[#0d213f]" variant="outline">
+                    <Badge className="gap-1 border-[#d7dee8] bg-white text-[#0b1e3a]" variant="outline">
                       <Lock className="h-3 w-3" /> {t('fmLocked')}
                     </Badge>
                   ) : (
                     <Badge
-                      className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                      className="gap-1 bg-[#e6ebf1] text-[#0b1e3a] border border-[#d7dee8]"
                       variant="secondary"
                     >
                       <Unlock className="h-3 w-3" /> {t('fmUnlocked')}
@@ -176,14 +187,14 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                   )}
                 </CardTitle>
 
-                <CardDescription className="text-xs text-[#334155]">
+                <CardDescription className="text-xs text-slate-300">
                   {m.lessonCount} {t('fmLessons')} · {m.questionCount} {t('fmQuestions')}
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="space-y-3 px-5 pb-5 pt-0">
+              <CardContent className="space-y-3 px-5 pb-5 pt-4">
                 <details className="group">
-                  <summary className="inline-flex cursor-pointer items-center gap-1 text-xs font-medium text-[#1d4ed8] hover:underline list-none">
+                  <summary className="inline-flex cursor-pointer items-center gap-1 text-xs font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4 list-none">
                     <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" />
                     {t('fmLessonsInModule')}
                   </summary>
@@ -197,7 +208,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                 <div className="flex flex-col gap-2 sm:flex-row">
                   <Button
                     asChild
-                    className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                    className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
                   >
                     <Link href={ROUTES.famCourseSub(course.slug, `${m.id}/lessons`)}>
                       <BookOpen className="h-4 w-4 mr-2" />
@@ -207,8 +218,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
 
                   <Button
                     asChild
-                    variant="outline"
-                    className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+                    className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
                   >
                     <Link href={ROUTES.famCourseSub(course.slug, `${m.id}/test`)}>
                       <ClipboardCheck className="h-4 w-4 mr-2" />

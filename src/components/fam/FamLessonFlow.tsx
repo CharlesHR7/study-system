@@ -18,7 +18,7 @@ export type FlowSection = {
   id: string;
   title: string | null;
   html: string;
-  /** Código do tópico da lição ("3.1"); null = secção que não é lição. */
+  /** Código do tópico da lição ("3.1"); null = seção que não é lição. */
   topicCode: string | null;
 };
 
@@ -27,10 +27,10 @@ export type FlowSection = {
 // a primeira lição da página abre se o teste rápido da ÚLTIMA lição do
 // módulo anterior estiver aprovado (ou se for o primeiro módulo); cada
 // lição seguinte abre quando a anterior passa no teste rápido (≥70%).
-// Secções que não são lições (introdução, glossário) nunca trancam.
+// Seções que não são lições (introdução, glossário) nunca trancam.
 // A lição trancada mostra só o título e o aviso — o corpo não renderiza.
 // O progresso é o registro local do aparelho (completion.ts), o mesmo
-// modelo documentado de todo o progresso FAM; a protecção de CONTEÚDO
+// modelo documentado de todo o progresso FAM; a proteção de CONTEÚDO
 // pago continua a ser a porta de entitlement no servidor, intocada.
 // Anti-cola (proprietário 2026-12-06 ~23:09): enquanto o aluno faz o
 // teste rápido de uma lição, o corpo DESSA lição fica desfocado e
@@ -122,10 +122,10 @@ export default function FamLessonFlow({
           <section
             key={s.id}
             id={s.id}
-            className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+            className="scroll-mt-24 rounded-[20px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
           >
             {s.title && (
-              <h2 className="text-lg font-semibold text-[#0d213f]">{s.title}</h2>
+              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{s.title}</h2>
             )}
           </section>
         ))}
@@ -151,9 +151,9 @@ export default function FamLessonFlow({
             <section
               key={s.id}
               id={s.id}
-              className="scroll-mt-24 rounded-[30px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 md:p-7"
+              className="scroll-mt-24 rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 md:p-7"
             >
-              <h2 className="flex items-center gap-2 text-lg font-semibold text-[#0d213f]">
+              <h2 className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
                 <Lock className="h-5 w-5 text-[#64748b]" /> {s.title}
               </h2>
               <p className="mt-2 text-sm font-medium text-[#334155]">{t('ltLocked')}</p>
@@ -167,7 +167,7 @@ export default function FamLessonFlow({
           <section
             key={s.id}
             id={s.id}
-            className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+            className="scroll-mt-24 rounded-[20px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
           >
             <div
               className={

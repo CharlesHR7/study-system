@@ -70,16 +70,32 @@ export default function FamLessonTracker({
   const moduleComplete = lessonsDone && passed;
 
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+    <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="px-5 pt-5 pb-2">
-        <CardTitle className="flex flex-wrap items-center justify-between gap-2 text-base text-[#0d213f]">
+        <CardTitle className="flex flex-wrap items-center justify-between gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
           <span>{t('fmProgress')}</span>
-          <span className="text-xs font-medium text-[#64748b]">
-            {done.length}/{sections.length} {t('fmLessonsDone')}
+          <span className="font-display text-sm font-extrabold text-[#0b1e3a]">
+            {done.length}/{sections.length}{' '}
+            <span className="text-xs font-semibold uppercase tracking-[0.08em] text-[#64748b]">
+              {t('fmLessonsDone')}
+            </span>
           </span>
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 px-5 pb-5 pt-0">
+        <div>
+          <div className="h-2 overflow-hidden rounded-full bg-[#e7e2d4]">
+            <div
+              className="h-full rounded-full bg-amber-500"
+              style={{
+                width: `${sections.length ? Math.round((done.length / sections.length) * 100) : 0}%`,
+              }}
+            />
+          </div>
+          <div className="mt-1.5 text-[12px] font-bold text-[#0b1e3a]">
+            {sections.length ? Math.round((done.length / sections.length) * 100) : 0}%
+          </div>
+        </div>
         <ul className="divide-y divide-[#eef1f5]">
           {sections.map((s) => {
             const isDone = done.includes(s.id);
@@ -87,7 +103,7 @@ export default function FamLessonTracker({
               <li key={s.id} className="flex items-center justify-between gap-3 py-2">
                 <a
                   href={`#${s.id}`}
-                  className="min-w-0 truncate text-[13px] text-[#334155] hover:text-[#0d213f] hover:underline"
+                  className="min-w-0 truncate text-[13px] text-[#334155] hover:text-[#0b1e3a] hover:underline"
                 >
                   {s.title.replace(/^Lesson\s+/, '')}
                 </a>
