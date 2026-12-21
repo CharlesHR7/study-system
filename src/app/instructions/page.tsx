@@ -6,7 +6,7 @@ import {
   BookOpen,
   ClipboardList,
   Coins,
-  Compass,
+  NotebookPen,
   Trophy,
   HelpCircle,
   Navigation,
@@ -398,11 +398,14 @@ export default async function InstructionsPage() {
           </CardContent>
         </Card>
 
-        {/* COMPASS */}
+        {/* O CURSO — folhas de estudo (a Bússola como nome/marca foi
+            aposentada por ordem do dono, 21/dez/2026: as folhas são o
+            curso de cada matéria; textos insCompass* renomeados para a
+            linguagem do curso nas 4 línguas) */}
         <Card className="card-std">
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">
-              <Compass className="h-5 w-5" />
+              <NotebookPen className="h-5 w-5" />
               <T k="insCompassT" />
             </CardTitle>
             <CardDescription className="text-[#64748b]">

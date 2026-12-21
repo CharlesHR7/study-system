@@ -97,7 +97,7 @@ export default async function CompassSheetPage({
     const nextMeta = nextSheet ? compassSheetMeta(nextSheet.id) : undefined;
     // Contexto do leitor no caminho das casas: a casa primária
     // desta folha, o volume dela, o índice do volume e a volta.
-    const base = '/app/compass/sheets';
+    const base = '/app/sheets';
     const primary = sheetLicences(study.id)[0];
     const vol = volumeOfSheet(primary, study.id);
     const inVolume = vol?.sheetIds ?? [];
@@ -135,13 +135,13 @@ export default async function CompassSheetPage({
         </div>
         <StudySheetView
           sheet={study}
-          legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
+          legacyHref={`/app/sheets/${sheet}?legacy=1`}
           reader={reader}
           nextHref={
             nextInVolume && nextInVolumeMeta
-              ? `/app/compass/sheets/${nextInVolumeMeta.slug}`
+              ? `/app/sheets/${nextInVolumeMeta.slug}`
               : nextSheet && nextMeta
-                ? `/app/compass/sheets/${nextMeta.slug}`
+                ? `/app/sheets/${nextMeta.slug}`
                 : undefined
           }
         />

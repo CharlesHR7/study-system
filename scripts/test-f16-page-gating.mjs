@@ -68,7 +68,7 @@ for (const p of MUST_BE_DB_GATED) check(p, dbGated(p));
 // - student: redirect only. regs/cars + regs/standards: TODO stubs
 //   (F14, another lot — no content served).
 console.log('documented exceptions serve no paid content:');
-check('compass sheet page loads only Compass sheets (free tier)', /loadCompassSheet/.test(read('src/app/app/compass/sheets/[sheet]/page.tsx')));
+check('compass sheet page loads only Compass sheets (free tier)', /loadCompassSheet/.test(read('src/app/app/sheets/[sheet]/page.tsx')));
 check('fam course page renders only registry metadata + client shell',
   /getFamCourse/.test(read('src/app/app/fam/[course]/page.tsx')) && !/prisma|loadLesson/.test(read('src/app/app/fam/[course]/page.tsx')));
 check('student page is a redirect only', /redirect\(ROUTES\.plans\)/.test(read('src/app/app/student/page.tsx')));

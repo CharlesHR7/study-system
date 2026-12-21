@@ -153,7 +153,7 @@ ok(view.includes('legacyHref'), 'leitor liga à folha legada completa');
 const engine = read('src/components/study/AdvancedEngine.tsx');
 ok(engine.includes("get('sheet')"), 'motor de prática aceita ?sheet=');
 ok(engine.includes("get('mode')"), 'motor de prática aceita ?mode=');
-const sheetPage = read('src/app/app/compass/sheets/[sheet]/page.tsx');
+const sheetPage = read('src/app/app/sheets/[sheet]/page.tsx');
 ok(sheetPage.includes("legacy === '1'"), 'rota da folha serve o legado com ?legacy=1');
 
 console.log(`\n${checks} verificações, ${failures} falhas`);

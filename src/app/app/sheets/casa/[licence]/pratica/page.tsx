@@ -21,7 +21,7 @@ export default async function CompassPracticePage({
   if (!isSheetLicence(licence)) notFound();
   const access = (await studySheetLicencesForUser()) ?? [];
   const openSheets = await openSheetIdsForUser();
-  const base = '/app/compass/sheets';
+  const base = '/app/sheets';
   const items = pathItemsForLicence(licence, base, appCanOpen(openSheets), `${base}/:slug`);
   const volumes = pathVolumesForLicence(licence, items);
   const cut = examCut(licence);

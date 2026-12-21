@@ -7,7 +7,6 @@ import { Wind, BookOpen, ClipboardList } from 'lucide-react';
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import UnlockCard from '@/components/student/UnlockCard';
-import SheetsEntryCard from '@/components/spaces/SheetsEntryCard';
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 
 import {
@@ -134,10 +133,6 @@ export default function BalloonsMenuPage() {
           </Card>
         </Link>
       </div>
-
-      {/* Study Sheets — entrada única da casa AME (a família Compass
-          legada foi aposentada, 21/dez/2026) */}
-      <SheetsEntryCard href={ROUTES.compassSheetsCasa('ame')} blurb={t('stCompassD')} />
 
       {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
       <LicenceStudyNote variant="balloons" />

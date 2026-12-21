@@ -158,9 +158,15 @@ check(
   read('src/app/app/hub-one/page.tsx').includes('ROUTES.hubQueue'),
 );
 check(
-  'aposentação da Bússola: /app/compass redireciona no middleware para o índice de folhas',
+  'aposentação da Bússola: /app/compass redireciona no middleware para o índice de folhas (caminho novo /app/sheets)',
   read('src/middleware.ts').includes("pathname === '/app/compass'") &&
-    read('src/middleware.ts').includes("url.pathname = '/app/compass/sheets'"),
+    read('src/middleware.ts').includes("url.pathname = '/app/sheets'"),
+);
+check(
+  'leitor das folhas no caminho novo: /app/compass/sheets/* redireciona 308 para /app/sheets/* no middleware',
+  read('src/middleware.ts').includes("pathname === '/app/compass/sheets'") &&
+    read('src/middleware.ts').includes("pathname.startsWith('/app/compass/sheets/')") &&
+    read('src/lib/routes.ts').includes("compassSheets: '/app/sheets'"),
 );
 const BEFORE = [
   // cabeçalho do app

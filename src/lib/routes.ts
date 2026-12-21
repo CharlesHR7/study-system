@@ -177,15 +177,18 @@ export const ROUTES = {
   // barra superior do app leva pra cá.
   ranking: '/app/ranking',
   // Study Sheets (caminho atual das folhas, 20/dez/2026): entrada da
-  // casa, casa por licença e folha individual. A família legada da
-  // Bússola (/app/compass, /app/compass/[world]/[subject] — guias
-  // ilustrados por assunto) foi APOSENTADA por ordem do dono
-  // (21/dez/2026); os URLs antigos redirecionam no middleware para os
-  // destinos atuais equivalentes.
-  compassSheets: '/app/compass/sheets',
+  // casa, casa por licença e folha individual. O caminho canónico é
+  // /app/sheets (sem "compass"): a Bússola como conceito/marca foi
+  // APOSENTADA por ordem do dono (21/dez/2026) — as folhas são o
+  // curso. Os URLs antigos (/app/compass/sheets/* e a família legada
+  // /app/compass/[world]/[subject]) redirecionam em 308 no middleware
+  // para os destinos atuais equivalentes. (As chaves internas
+  // compassSheets* mantêm o nome por estabilidade do código; o que
+  // morreu foi o nome visível e o URL.)
+  compassSheets: '/app/sheets',
   compassSheetsCasa: (licence: string) =>
-    `/app/compass/sheets/casa/${licence}` as const,
-  compassSheet: (sheet: string) => `/app/compass/sheets/${sheet}` as const,
+    `/app/sheets/casa/${licence}` as const,
+  compassSheet: (sheet: string) => `/app/sheets/${sheet}` as const,
   // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
   // id="plans" na página da conta). Links antigos pra /app/hub#plans são
   // redirecionados pela própria página do hub.

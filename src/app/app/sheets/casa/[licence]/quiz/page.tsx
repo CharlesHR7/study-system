@@ -28,7 +28,7 @@ export default async function CompassQuizPage({
   const examMode = mode === 'exam' ? 'exam' : 'practice';
   const access = (await studySheetLicencesForUser()) ?? [];
   const openSheets = await openSheetIdsForUser();
-  const base = '/app/compass/sheets';
+  const base = '/app/sheets';
   const { questions, volume: vol } = quizQuestions({
     licence,
     volumeId: volume,

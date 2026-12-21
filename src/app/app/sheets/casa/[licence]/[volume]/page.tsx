@@ -22,7 +22,7 @@ export default async function CompassVolumePage({
   if (!isSheetLicence(licence)) notFound();
   const access = (await studySheetLicencesForUser()) ?? [];
   const openSheets = await openSheetIdsForUser();
-  const base = '/app/compass/sheets';
+  const base = '/app/sheets';
   const items = pathItemsForLicence(licence, base, appCanOpen(openSheets), `${base}/:slug`);
   const vol = pathVolume(licence, volume, items);
   if (!vol) notFound();

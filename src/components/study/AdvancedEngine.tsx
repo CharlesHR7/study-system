@@ -539,7 +539,7 @@ function SheetTeachBlock({ sheetIds }: { sheetIds?: string[] }) {
           />
           <p>
             <a
-              href={`/app/compass/sheets/${sheet.slug}`}
+              href={`/app/sheets/${sheet.slug}`}
               target="_blank"
               rel="noreferrer"
               className="text-sm font-medium text-[#92400e] underline hover:text-[#0d213f]"
@@ -2587,7 +2587,7 @@ function AdvancedEngine({
                               Este componente é o motor de TODOS os
                               módulos/casas: o padrão fica uniforme. */}
                           <Link
-                            href={`/app/compass/sheets/${ms.sheetId.toLowerCase()}`}
+                            href={`/app/sheets/${ms.sheetId.toLowerCase()}`}
                             className="absolute inset-0 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b1e3a]"
                             aria-label={`${t('mdReadSheet')}: ${lang === 'pt' ? ms.titlePt : ms.titleEn}`}
                           />

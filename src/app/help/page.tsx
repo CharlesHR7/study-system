@@ -33,7 +33,7 @@ const MODULES: { value: string; labelKey: DictKey }[] = [
   { value: 'ANAC One', labelKey: 'hpModAnac' },
   { value: 'FAM One', labelKey: 'hpModFam' },
   { value: 'Hub One', labelKey: 'hpModHub' },
-  { value: 'Compass', labelKey: 'hpModCompass' },
+  { value: 'Course — Study Sheets', labelKey: 'hpModCompass' },
   { value: 'Study / Practice / Test', labelKey: 'hpModModes' },
   { value: 'CARs / REGS', labelKey: 'hpModRegs' },
   { value: 'Standard Practices', labelKey: 'hpModStd' },

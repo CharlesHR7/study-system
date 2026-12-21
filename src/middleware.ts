@@ -131,17 +131,27 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 Leitor das folhas: caminho canónico novo /app/sheets/*
+  // (ordem do dono, 21/dez/2026 — a Bússola como conceito/marca
+  // morreu; as folhas são o curso). Cada URL antigo
+  // /app/compass/sheets/* cai, em 308 com a query preservada, no
+  // equivalente novo /app/sheets/*. Este bloco corre ANTES do mapa
+  // legado de mundos abaixo, para 'sheets' nunca ser lido como mundo.
+  if (pathname === '/app/compass/sheets' || pathname.startsWith('/app/compass/sheets/')) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/sheets${pathname.slice('/app/compass/sheets'.length)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   // 🔀 Família Compass aposentada (ordem do dono, 21/dez/2026): as
   // páginas legadas /app/compass (casa), /app/compass/[world] e
   // /app/compass/[world]/[subject] (guias ilustrados por assunto)
   // saíram. Os URLs antigos caem, em 308 com a query preservada, no
   // destino atual equivalente: a casa entra nas folhas; o mundo cai
-  // na home do espaço; o assunto cai na página do módulo irmão. O
-  // caminho atual das folhas (/app/compass/sheets/*) NÃO é tocado —
-  // 'sheets' não está no mapa de mundos, por construção.
+  // na home do espaço; o assunto cai na página do módulo irmão.
   if (pathname === '/app/compass') {
     const url = req.nextUrl.clone();
-    url.pathname = '/app/compass/sheets';
+    url.pathname = '/app/sheets';
     return NextResponse.redirect(url, 308);
   }
   const compassLegacy = pathname.match(/^\/app\/compass\/([a-z-]+)(?:\/([a-z-]+))?$/);

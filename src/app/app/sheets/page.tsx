@@ -10,7 +10,7 @@ import HouseEntry from '@/components/study-sheets/HouseEntry';
 export default async function CompassSheetsPage() {
   const access = (await studySheetLicencesForUser()) ?? [];
   const openSheets = await openSheetIdsForUser();
-  const base = '/app/compass/sheets';
+  const base = '/app/sheets';
   const items = pathItemsAll(base, appCanOpen(openSheets), `${base}/:slug`);
   return <HouseEntry items={items} access={access} base={base} />;
 }
