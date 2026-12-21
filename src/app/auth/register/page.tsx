@@ -30,7 +30,10 @@ function RegisterPageForm() {
   // o registro. Só caminhos internos (começa com '/', sem '//').
   const nextParam = searchParams?.get('next');
   const next =
-    nextParam && nextParam.startsWith('/') && !nextParam.startsWith('//')
+    nextParam &&
+    nextParam.startsWith('/') &&
+    !nextParam.startsWith('//') &&
+    !nextParam.startsWith('/auth')
       ? nextParam
       : null;
 

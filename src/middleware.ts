@@ -30,6 +30,38 @@ async function verifySignedCookie(value: string | undefined): Promise<boolean> {
   return expectedHex === sigHex;
 }
 
+// --- P0 (QA logado, 21/dez/2026): quebra-ciclos de redirect -------------
+// O middleware (edge) só consegue conferir a ASSINATURA do cookie; quem
+// sabe se a sessão ainda vive é a BD (serverAuth: linha Session +
+// expiresAt). Com a sessão única (30/nov/2026), um login noutro aparelho
+// APAGA a linha desta sessão — o cookie continua bem assinado, a guarda
+// das páginas /app redireciona pra /auth/login, e o middleware (que só vê
+// a assinatura) devolvia pra /app: ping-pong infinito
+// (ERR_TOO_MANY_REDIRECTS observado em dois browsers no QA).
+// Defesas, por ordem:
+//  1. `next` saneado: destino interno que aponte pra /auth/* (ou pra a
+//     própria página) nunca é honrado — cai pra casa da app.
+//  2. Redirects de autenticação com 303 (POST vira GET no destino): um
+//     POST que apanhe um redirect pra uma página já não morre em 405.
+//  3. Contador de redirects (cookie ameone_rc, 120 s): cada redirect
+//     /auth→/app incrementa; ao 3.º, o middleware assume sessão morta na
+//     BD, APAGA o cookie de sessão e manda pra /auth/login?reason=session
+//     (o aviso que a página de login já sabe mostrar). O contador apaga-se
+//     em qualquer passagem pública normal, por isso um fluxo saudável
+//     (no máximo 1 redirect) nunca o faz disparar.
+const REDIRECT_COUNT_COOKIE = 'ameone_rc';
+const REDIRECT_COUNT_LIMIT = 3;
+
+function clearCookie(res: NextResponse, name: string) {
+  res.cookies.set(name, '', {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    path: '/',
+    expires: new Date(0),
+  });
+}
+
 export async function middleware(req: NextRequest) {
   const pathname = req.nextUrl.pathname;
 
@@ -114,17 +146,50 @@ export async function middleware(req: NextRequest) {
     const next = `${req.nextUrl.pathname}${req.nextUrl.search || ''}`;
     url.searchParams.set('next', next);
 
-    return NextResponse.redirect(url);
+    // 303: um pedido que não seja GET (ex.: POST perdido pra /app) tem de
+    // chegar à página de login como GET — com 307 o método conservava-se
+    // e a página respondia 405 Method Not Allowed (observado no QA).
+    const res = NextResponse.redirect(url, 303);
+    // Cookie presente mas com assinatura inválida = lixo (segredo rodado,
+    // valor truncado): limpa-o já, pra não acompanhar o utilizador.
+    if (cookie) clearCookie(res, 'ameone_session');
+    return res;
   }
 
   // 🔁 If logged in, avoid auth pages (but allow landing "/")
   if (isAuth && hasValidSession) {
+    // Quebra-ciclos (ver cabeçalho): redirects /auth/login→/app repetidos
+    // em janela curta = a BD já não reconhece esta sessão (sessão única
+    // noutro aparelho, linha expirada/apagada). Apagar o cookie e
+    // entregar a página de login com o aviso quebra o ping-pong. Só a
+    // página de LOGIN conta: é ela a metade do ciclo (as guardas das
+    // páginas apontam todas pra lá); register/forgot com sessão válida
+    // redirecionam sem contar, pra um clique humano nunca disparar isto.
+    const isLoginPage = pathname === ROUTES.login;
+    const countRaw = Number(req.cookies.get(REDIRECT_COUNT_COOKIE)?.value ?? 0);
+    const count = Number.isFinite(countRaw) && countRaw > 0 ? Math.floor(countRaw) : 0;
+    if (isLoginPage && count + 1 >= REDIRECT_COUNT_LIMIT) {
+      const url = req.nextUrl.clone();
+      url.pathname = ROUTES.login;
+      url.search = '?reason=session';
+      const res = NextResponse.redirect(url, 303);
+      clearCookie(res, 'ameone_session');
+      clearCookie(res, REDIRECT_COUNT_COOKIE);
+      return res;
+    }
+
     const url = req.nextUrl.clone();
     // Preservar um destino interno seguro (ex.: revisão de compra com
     // ?product=licence-math-bundle&plan=monthly). Limpar a query aqui
     // fazia o checkout perder a pré-seleção e cair no default Licence M.
+    // MAS: um `next` que aponte pra /auth/* (ou pra a própria página de
+    // login) é um ciclo garantido — nunca é honrado.
     const next = req.nextUrl.searchParams.get('next');
-    if (next && next.startsWith('/') && !next.startsWith('//')) {
+    const nextPath =
+      next && next.startsWith('/') && !next.startsWith('//')
+        ? new URL(next, req.nextUrl.origin).pathname
+        : null;
+    if (next && nextPath && !nextPath.startsWith('/auth') && nextPath !== pathname) {
       const destination = new URL(next, req.nextUrl.origin);
       url.pathname = destination.pathname;
       url.search = destination.search;
@@ -132,11 +197,27 @@ export async function middleware(req: NextRequest) {
       url.pathname = ROUTES.appHome;
       url.search = '';
     }
-    return NextResponse.redirect(url);
+    const res = NextResponse.redirect(url, 303);
+    if (isLoginPage) {
+      res.cookies.set(REDIRECT_COUNT_COOKIE, String(count + 1), {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === 'production',
+        sameSite: 'lax',
+        path: '/',
+        maxAge: 120,
+      });
+    }
+    return res;
   }
 
   // ✅ Landing "/" is always accessible (logged in or not)
-  return NextResponse.next();
+  const res = NextResponse.next();
+  // Navegação pública normal zera o contador de redirects: o ciclo
+  // /app↔/auth nunca passa por aqui, um utilizador saudável sim.
+  if (!isPrivate && !isAuth && req.cookies.get(REDIRECT_COUNT_COOKIE)) {
+    clearCookie(res, REDIRECT_COUNT_COOKIE);
+  }
+  return res;
 }
 
 export const config = {

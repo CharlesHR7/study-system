@@ -29,7 +29,11 @@ export async function POST(req: Request) {
     nextParam && nextParam.startsWith('/') && !nextParam.startsWith('//')
       ? nextParam
       : '/';
-  const res = NextResponse.redirect(new URL(next, req.url));
+  // 303 (QA logado, 21/dez/2026): o logout é chamado por um form POST de
+  // navegação real (guarda de sessão do layout); com o 307 por omissão o
+  // browser repetia o POST sobre a página de login e recebia
+  // 405 Method Not Allowed em vez da tela de login com o aviso.
+  const res = NextResponse.redirect(new URL(next, req.url), 303);
 
   // delete cookie
   res.cookies.set('ameone_session', '', {

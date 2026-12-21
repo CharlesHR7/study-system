@@ -66,9 +66,15 @@ function LoginPageForm() {
       return;
     }
 
-    // ✅ If middleware provided a "next" path, go there; otherwise go to app home
+    // ✅ If middleware provided a "next" path, go there; otherwise go to app home.
+    // Um "next" que aponte pra /auth/* seria um ciclo (o middleware devolve
+    // quem tem sessão pra fora das páginas de auth) — nunca é honrado aqui.
     const next = searchParams?.get('next');
-    router.push(next || ROUTES.appHome);
+    const safeNext =
+      next && next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/auth')
+        ? next
+        : null;
+    router.push(safeNext || ROUTES.appHome);
   }
 
   return (
