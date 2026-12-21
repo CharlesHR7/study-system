@@ -24,6 +24,7 @@ import {
   type Hf1MediaEntry,
 } from './hf1Media';
 import { BAL1_MEDIA } from './bal1Media';
+import { REG1_MEDIA } from './reg1Media';
 
 function slugify(text: string): string {
   return text
@@ -175,6 +176,7 @@ export async function loadCourseDesignedModule(
 ): Promise<Hf1DesignedModule | null> {
   if (courseSlug === 'hf1') return loadDesignedModule('hf1', moduleNum, HF1_MEDIA);
   if (courseSlug === 'bal1') return loadDesignedModule('bal1', moduleNum, BAL1_MEDIA);
+  if (courseSlug === 'reg1') return loadDesignedModule('reg1', moduleNum, REG1_MEDIA);
   return null;
 }
 

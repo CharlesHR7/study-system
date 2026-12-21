@@ -185,9 +185,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
       <div className="callout-amber text-sm" role="note">
         {isTrainingCourse(course)
           ? t('trNotCertFull')
-          : isLicenceCourse(course)
-            ? t('lcNotCertFull')
-            : t('fmNotCertFull')}
+          : course.slug === 'reg1'
+            ? t('rgcNotCertFull')
+            : isLicenceCourse(course)
+              ? t('lcNotCertFull')
+              : t('fmNotCertFull')}
       </div>
 
       {showTabs && (

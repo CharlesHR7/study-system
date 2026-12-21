@@ -26,6 +26,7 @@ import wops1Meta from '../../../data/fam/wops1/metadata.json';
 import ewis1Meta from '../../../data/fam/ewis1/metadata.json';
 import fts1Meta from '../../../data/fam/fts1/metadata.json';
 import bal1Meta from '../../../data/fam/bal1/metadata.json';
+import reg1Meta from '../../../data/fam/reg1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -224,6 +225,18 @@ export const FAM_COURSES: FamCourse[] = [
   // o exame BREGS continua a cobrar só o programa da TC (banco de 40
   // questões intocado). Páginas desenhadas como o HF1 (bal1Designed).
   toCourse('bal1', bal1Meta),
+  // REGS — The Canadian Regulations Course (21/dez/2026, pedido do
+  // dono "Fazer um curso regs para ame transporte Canada"): o segundo
+  // curso de LICENÇA sobre este motor (category 'licence'). Produto =
+  // a própria licença 'regs': quem tem o passe REGS (C$48.40 /
+  // C$11.20 mensal) tem o curso — famTiers deriva do entitlement da
+  // licença sem código novo de acesso. 12 módulos, 48 lições, 144
+  // perguntas, espinha nos textos oficiais (CARs, Standards 566/571/
+  // 573/625, TP 12881) e nos temas do próprio baralho REGS: o curso
+  // cobre a matéria de regulamentos do AME; o banco REGS (538
+  // questões) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-REG1). Páginas desenhadas como o HF1/Balões.
+  toCourse('reg1', reg1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {

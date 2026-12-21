@@ -23,6 +23,9 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   const licence = FAM_COURSES.filter((c) => isLicenceCourse(c)).some((c) =>
     pathname?.startsWith(`/app/fam/${c.slug}`),
   );
+  // Curso REGS (21/dez/2026): aviso próprio — o de Balões nomeia o
+  // handbook de balões e não pode servir a outro curso de licença.
+  const regs = pathname?.startsWith('/app/fam/reg1') ?? false;
   return (
     <AppShell
       title={training ? t('trChip') : licence ? 'AME One' : 'FAM One'}
@@ -32,7 +35,13 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
       maxWidthClass="max-w-6xl"
     >
       <p className="text-xs font-medium text-[#92400e]">
-        {training ? t('trNotCertShort') : licence ? t('lcNotCertShort') : t('fmNotCertShort')}
+        {training
+          ? t('trNotCertShort')
+          : regs
+            ? t('rgcNotCertShort')
+            : licence
+              ? t('lcNotCertShort')
+              : t('fmNotCertShort')}
       </p>
       {children}
     </AppShell>
