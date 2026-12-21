@@ -36,7 +36,7 @@ check('nav pública: news/history/cases', chrome.includes('ROUTES.publicNews') &
 
 const home = read('src/components/home/HomePage.tsx');
 check('landing secção revista + manchetes', home.includes('id="magazine"') && home.includes('headlines.map'));
-check('landing herói intacto (hmH1a)', home.includes("t('hmH1a')"));
+check('landing herói Variante C aprovada (tagline)', home.includes('A house for'));
 check('landing house cards públicos', home.includes('ROUTES.publicHistory') && home.includes('ROUTES.publicCases'));
 
 const page = read('src/app/page.tsx');

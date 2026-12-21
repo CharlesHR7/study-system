@@ -62,10 +62,10 @@ check(
 /* (5) posicionamento presente; H1 e frase-padrão intactos */
 check('landing renderiza a linha de posicionamento', home.includes("t('shPositioning')"));
 check(
-  'H1 continua hmH1a + hmH1b',
-  home.includes("t('hmH1a')") && home.includes("t('hmH1b')"),
+  'H1 é a tagline aprovada da Variante C (dono, 20/dez/2026)',
+  home.includes('A house for') && home.includes('aircraft mechanics'),
 );
-check('frase-padrão continua hmPromise', home.includes("t('hmPromise')"));
+check('promessa completa da Variante C (hcPromise)', home.includes("t('hcPromise')"));
 
 /* contagens honestas computadas (nunca digitadas) */
 check(
