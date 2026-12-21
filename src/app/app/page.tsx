@@ -6,7 +6,7 @@ import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
 import { FAMILIES } from '@/lib/families';
-import { ContentLine, SpaceCard, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
+import { ContentLine, ProgressBar, SpaceCard, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -77,6 +77,13 @@ function Achievements({ focus }: { focus: UserSpace }) {
             <div className="mt-2">
               <ContentLine space={focus} />
             </div>
+            <div className="mt-3">
+              <ProgressBar
+                seen={focus.subject.seen}
+                total={focus.subject.total}
+                masteredPct={focus.subject.masteredPct}
+              />
+            </div>
           </div>
         )}
       </div>
@@ -96,25 +103,28 @@ export default async function AppHomePage() {
   return (
     <div className="py-2">
       <div className="space-y-8">
-        {/* Cabeçalho — boas-vindas; no estado A, "sem espaço ainda". */}
-        <div className="flex items-center gap-4">
-          <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
-            <Image src="/mascot.webp" alt="Hangar 101" width={64} height={64} priority />
-          </div>
-          <div className="space-y-0.5">
-            <div className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
-              {homeState === 'A' ? <T k="stWelcome" /> : <T k="stWelcomeBack" />}
-              {user.username ? `, ${user.username}` : ''}
+        {/* Cabeçalho — boas-vindas em faixa navy desenhada (novo
+            padrão, 20/dez/2026); no estado A, "sem espaço ainda". */}
+        <div className="overflow-hidden rounded-[30px] bg-[#0b1e3a] text-white shadow-sm">
+          <div className="flex items-center gap-4 p-6 md:p-8">
+            <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] bg-white shadow-sm">
+              <Image src="/mascot.webp" alt="Hangar 101" width={64} height={64} priority />
             </div>
-            <div className="text-sm text-[#64748b]">
-              {homeState === 'A' ? <T k="stIntroA" /> : <T k="mhSub" />}
-            </div>
-            <div className="pt-1">
-              <Button asChild size="sm" className="btn-amber h-10">
-                <Link href={ROUTES.instructions}>
-                  <T k="chNewHere" />
-                </Link>
-              </Button>
+            <div className="space-y-0.5">
+              <div className="font-display text-2xl font-extrabold tracking-tight">
+                {homeState === 'A' ? <T k="stWelcome" /> : <T k="stWelcomeBack" />}
+                {user.username ? `, ${user.username}` : ''}
+              </div>
+              <div className="text-sm text-[#c3cede]">
+                {homeState === 'A' ? <T k="stIntroA" /> : <T k="mhSub" />}
+              </div>
+              <div className="pt-1.5">
+                <Button asChild size="sm" className="btn-amber h-10">
+                  <Link href={ROUTES.instructions}>
+                    <T k="chNewHere" />
+                  </Link>
+                </Button>
+              </div>
             </div>
           </div>
         </div>
@@ -217,6 +227,13 @@ export default async function AppHomePage() {
                   <T k="stNextStepPre" /> <SubjectName space={focus} />
                 </p>
                 <ContentLine space={focus} />
+                <div className="mt-3 max-w-xl">
+                  <ProgressBar
+                    seen={focus.subject.seen}
+                    total={focus.subject.total}
+                    masteredPct={focus.subject.masteredPct}
+                  />
+                </div>
               </>
             ) : (
               <p className="mt-2 text-sm leading-relaxed text-[#475569]">
@@ -248,6 +265,13 @@ export default async function AppHomePage() {
                   {focus.lastActivityAt ? ` · ${fmtDate(focus.lastActivityAt)}` : ''}
                 </p>
                 <ContentLine space={focus} />
+                <div className="mt-3 max-w-xl">
+                  <ProgressBar
+                    seen={focus.subject.seen}
+                    total={focus.subject.total}
+                    masteredPct={focus.subject.masteredPct}
+                  />
+                </div>
               </>
             )}
             <div className="mt-4 flex flex-wrap gap-2">

@@ -75,7 +75,11 @@ check('corte derivado da config nos DOIS cálculos (histórico + ecrã de result
 check('nenhum tempo hardcoded (length * 60) resta no motor',
   !/\.length \* 60\)/.test(engine));
 check('tempo derivado da config no arranque E no repeat do teste',
-  (engine.match(/examConfig\.secondsPerQuestion/g) || []).length === 2,
+  // >= 2: arranque + repeat; a 3.ª ocorrência (20/dez/2026, novo
+  // padrão da página do módulo) é a DURAÇÃO MOSTRADA no cabeçalho e
+  // nas regras do separador Exame — derivada da mesma config, nunca
+  // hardcoded. O invariante é "nenhum tempo fora da config".
+  (engine.match(/examConfig\.secondsPerQuestion/g) || []).length >= 2,
   `encontrados ${(engine.match(/examConfig\.secondsPerQuestion/g) || []).length}`);
 check('ecrã de resultados continua a mostrar o corte via rsPassMark com o valor da config',
   /t\('rsPassMark'\)\.replace\('\{mark\}', String\(passMark\)\)/.test(engine));

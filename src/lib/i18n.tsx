@@ -1,6 +1,7 @@
 'use client';
 
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
+import { Check, ChevronDown } from 'lucide-react';
 
 // Idiomas da INTERFACE. As questões, alternativas e explicações nunca são
 // traduzidas — ficam sempre em inglês técnico, como na prova da TC.
@@ -57,6 +58,38 @@ const dict = {
     stTestDesc: 'A fresh exam drawn at random every time, balanced across the topics. 1 minute per question on the clock, and you can change answers until you finish. At the end: your score, pass or fail (pass mark 70%), a breakdown by topic and the review of the questions you missed.',
     stTestDescEasa: 'A fresh exam drawn at random every time, balanced across the topics. 75 seconds per question on the clock, and you can change answers until you finish. At the end: your score, pass or fail (pass mark 75%), a breakdown by topic and the review of the questions you missed.',
     stStart: 'Start',
+    mdTabCourse: 'Course',
+    mdTabPractice: 'Practice',
+    mdTabExam: 'Exam',
+    mdStatBank: 'Questions in the bank',
+    mdStatSeen: 'Seen',
+    mdStatMastered: 'Mastered',
+    mdExamFormat: '{count} questions · {time} · pass {mark}%',
+    mdProgress: 'Your progress in this module',
+    mdCourseT: 'The course — learn first',
+    mdCourseD: 'The designed sheets teach this module in small steps. Read a sheet, then practice exactly its questions.',
+    mdSheetQuestions: '{count} linked questions',
+    mdReadSheet: 'Read the sheet',
+    mdPracticeSheet: 'Practice this topic',
+    mdCourseOutlineT: 'Course outline — the sections of this module',
+    mdNoSheets: 'No designed sheets are linked to this module yet — the outline below is your course path, and bank practice lives in the Practice tab.',
+    mdHubT: 'Practice hub',
+    mdSmartT: 'Smart practice',
+    mdErrorsT: 'My errors',
+    mdErrorsD: 'Questions you have seen but not mastered yet come back here, in smart order, until they stick.',
+    mdErrorsWaiting: '{count} waiting',
+    mdErrorsNone: 'Nothing waiting — every question you have seen here is mastered.',
+    mdReviewErrors: 'Review errors',
+    mdExamT: 'Mock exam',
+    mdExamRulesT: 'Before you start',
+    mdExamRuleDraw: '{count} questions drawn from the selected sections',
+    mdExamRuleTime: '{time} on the clock, always visible',
+    mdExamRulePass: 'Pass mark: {mark}%',
+    mdExamRuleFeedback: 'No feedback during the exam; full review with explanations at the end',
+    mdExamRuleBlank: 'Questions left blank count as wrong when you submit',
+    mdStartExam: 'Start exam',
+    mdStartPractice: 'Start practice',
+    mdStartFlash: 'Start flashcards',
     stBack: 'Back',
     stPrev: 'Previous',
     stNext: 'Next',
@@ -2716,6 +2749,38 @@ const dict = {
     stTestDesc: 'Uma prova nova sorteada a cada vez, equilibrada pelos tópicos. 1 minuto por questão no relógio, e podes trocar respostas até finalizar. No fim: a tua nota, aprovado ou reprovado (nota de corte 70%), o detalhe por tópico e a revisão das questões que errou.',
     stTestDescEasa: 'Uma prova nova sorteada a cada vez, equilibrada pelos tópicos. 75 segundos por questão no relógio, e podes trocar respostas até finalizar. No fim: a tua nota, aprovado ou reprovado (nota de corte 75%), o detalhe por tópico e a revisão das questões que errou.',
     stStart: 'Começar',
+    mdTabCourse: 'Curso',
+    mdTabPractice: 'Prática',
+    mdTabExam: 'Exame',
+    mdStatBank: 'Questões no banco',
+    mdStatSeen: 'Vistas',
+    mdStatMastered: 'Dominadas',
+    mdExamFormat: '{count} questões · {time} · corte {mark}%',
+    mdProgress: 'Seu progresso neste módulo',
+    mdCourseT: 'O curso — aprenda primeiro',
+    mdCourseD: 'As folhas desenhadas ensinam este módulo em passos pequenos. Leia uma folha e pratique exatamente as questões dela.',
+    mdSheetQuestions: '{count} questões ligadas',
+    mdReadSheet: 'Ler a folha',
+    mdPracticeSheet: 'Praticar este tópico',
+    mdCourseOutlineT: 'Roteiro do curso — as seções deste módulo',
+    mdNoSheets: 'Ainda não há folhas desenhadas ligadas a este módulo — o roteiro abaixo é o seu caminho do curso, e a prática do banco fica na aba Prática.',
+    mdHubT: 'Central de prática',
+    mdSmartT: 'Prática inteligente',
+    mdErrorsT: 'Meus erros',
+    mdErrorsD: 'As questões que você já viu mas ainda não dominou voltam aqui, em ordem inteligente, até fixarem.',
+    mdErrorsWaiting: '{count} esperando',
+    mdErrorsNone: 'Nada esperando — todas as questões que você viu aqui estão dominadas.',
+    mdReviewErrors: 'Revisar erros',
+    mdExamT: 'Exame simulado',
+    mdExamRulesT: 'Antes de começar',
+    mdExamRuleDraw: '{count} questões sorteadas das seções selecionadas',
+    mdExamRuleTime: '{time} de relógio, sempre visível',
+    mdExamRulePass: 'Nota de corte: {mark}%',
+    mdExamRuleFeedback: 'Sem feedback durante o exame; revisão completa com explicações no fim',
+    mdExamRuleBlank: 'Questões em branco contam como erradas na entrega',
+    mdStartExam: 'Começar exame',
+    mdStartPractice: 'Começar prática',
+    mdStartFlash: 'Começar flashcards',
     stBack: 'Voltar',
     stPrev: 'Anterior',
     stNext: 'Próxima',
@@ -5375,6 +5440,38 @@ const dict = {
     stTestDesc: 'Un examen nuevo sorteado cada vez, equilibrado por temas. 1 minuto por pregunta en el reloj, y puedes cambiar respuestas hasta finalizar. Al final: tu nota, aprobado o reprobado (nota de corte 70%), el detalle por tema y la revisión de las preguntas que fallaste.',
     stTestDescEasa: 'Un examen nuevo sorteado cada vez, equilibrado por temas. 75 segundos por pregunta en el reloj, y puedes cambiar respuestas hasta finalizar. Al final: tu nota, aprobado o reprobado (nota de corte 75%), el detalle por tema y la revisión de las preguntas que fallaste.',
     stStart: 'Empezar',
+    mdTabCourse: 'Curso',
+    mdTabPractice: 'Práctica',
+    mdTabExam: 'Examen',
+    mdStatBank: 'Preguntas en el banco',
+    mdStatSeen: 'Vistas',
+    mdStatMastered: 'Dominadas',
+    mdExamFormat: '{count} preguntas · {time} · aprobación {mark}%',
+    mdProgress: 'Tu progreso en este módulo',
+    mdCourseT: 'El curso — aprende primero',
+    mdCourseD: 'Las fichas diseñadas enseñan este módulo en pasos pequeños. Lee una ficha y practica exactamente sus preguntas.',
+    mdSheetQuestions: '{count} preguntas vinculadas',
+    mdReadSheet: 'Leer la ficha',
+    mdPracticeSheet: 'Practicar este tema',
+    mdCourseOutlineT: 'Temario del curso — las secciones de este módulo',
+    mdNoSheets: 'Todavía no hay fichas diseñadas vinculadas a este módulo — el temario siguiente es tu ruta del curso, y la práctica del banco está en la pestaña Práctica.',
+    mdHubT: 'Centro de práctica',
+    mdSmartT: 'Práctica inteligente',
+    mdErrorsT: 'Mis errores',
+    mdErrorsD: 'Las preguntas que ya viste pero aún no dominas vuelven aquí, en orden inteligente, hasta que se fijen.',
+    mdErrorsWaiting: '{count} en espera',
+    mdErrorsNone: 'Nada en espera — todas las preguntas que viste aquí están dominadas.',
+    mdReviewErrors: 'Revisar errores',
+    mdExamT: 'Examen simulado',
+    mdExamRulesT: 'Antes de empezar',
+    mdExamRuleDraw: '{count} preguntas sorteadas de las secciones seleccionadas',
+    mdExamRuleTime: '{time} de reloj, siempre visible',
+    mdExamRulePass: 'Nota de aprobación: {mark}%',
+    mdExamRuleFeedback: 'Sin retroalimentación durante el examen; revisión completa con explicaciones al final',
+    mdExamRuleBlank: 'Las preguntas en blanco cuentan como incorrectas al entregar',
+    mdStartExam: 'Empezar examen',
+    mdStartPractice: 'Empezar práctica',
+    mdStartFlash: 'Empezar tarjetas',
     stBack: 'Volver',
     stPrev: 'Anterior',
     stNext: 'Siguiente',
@@ -8032,6 +8129,38 @@ const dict = {
     stTestDesc: 'Un nouvel examen tiré au hasard à chaque fois, équilibré entre les sujets. 1 minute par question au chronomètre, et vous pouvez modifier vos réponses jusqu’à la fin. À la fin : votre note, réussite ou échec (note de passage 70 %), une ventilation par sujet et la révision des questions manquées.',
     stTestDescEasa: 'Un nouvel examen tiré au hasard à chaque fois, équilibré entre les sujets. 75 secondes par question au chronomètre, et vous pouvez modifier vos réponses jusqu’à la fin. À la fin : votre note, réussite ou échec (note de passage 75 %), une ventilation par sujet et la révision des questions manquées.',
     stStart: 'Commencer',
+    mdTabCourse: 'Cours',
+    mdTabPractice: 'Pratique',
+    mdTabExam: 'Examen',
+    mdStatBank: 'Questions dans la banque',
+    mdStatSeen: 'Vues',
+    mdStatMastered: 'Maîtrisées',
+    mdExamFormat: '{count} questions · {time} · réussite {mark}%',
+    mdProgress: 'Votre progression dans ce module',
+    mdCourseT: 'Le cours — apprenez d’abord',
+    mdCourseD: 'Les fiches dessinées enseignent ce module en petits pas. Lisez une fiche, puis pratiquez exactement ses questions.',
+    mdSheetQuestions: '{count} questions liées',
+    mdReadSheet: 'Lire la fiche',
+    mdPracticeSheet: 'Pratiquer ce sujet',
+    mdCourseOutlineT: 'Plan du cours — les sections de ce module',
+    mdNoSheets: 'Aucune fiche dessinée n’est encore liée à ce module — le plan ci-dessous est votre parcours de cours, et la pratique de la banque se trouve dans l’onglet Pratique.',
+    mdHubT: 'Centre de pratique',
+    mdSmartT: 'Pratique intelligente',
+    mdErrorsT: 'Mes erreurs',
+    mdErrorsD: 'Les questions que vous avez vues sans encore les maîtriser reviennent ici, en ordre intelligent, jusqu’à ce qu’elles restent.',
+    mdErrorsWaiting: '{count} en attente',
+    mdErrorsNone: 'Rien en attente — toutes les questions vues ici sont maîtrisées.',
+    mdReviewErrors: 'Revoir les erreurs',
+    mdExamT: 'Examen blanc',
+    mdExamRulesT: 'Avant de commencer',
+    mdExamRuleDraw: '{count} questions tirées des sections sélectionnées',
+    mdExamRuleTime: '{time} au chronomètre, toujours visible',
+    mdExamRulePass: 'Note de passage : {mark}%',
+    mdExamRuleFeedback: 'Aucun retour pendant l’examen ; révision complète avec explications à la fin',
+    mdExamRuleBlank: 'Les questions laissées vides comptent comme fausses à la remise',
+    mdStartExam: 'Commencer l’examen',
+    mdStartPractice: 'Commencer la pratique',
+    mdStartFlash: 'Commencer les cartes',
     stBack: 'Retour',
     stPrev: 'Précédent',
     stNext: 'Suivant',
@@ -10719,24 +10848,86 @@ export function Plural({
   );
 }
 
+const LANG_NAMES: Record<Lang, string> = {
+  en: 'English',
+  pt: 'Português',
+  es: 'Español',
+  fr: 'Français',
+};
+
+/**
+ * Seletor de idioma do cabeçalho — dropdown único (pedido do dono,
+ * 20/dez/2026, modelo do seletor do leitor da Lockwire): um botão com
+ * o idioma atual e a lista das 4 línguas a abrir. Substitui as quatro
+ * pílulas EN/PT/ES/FR; a troca de idioma é a mesma (setLang).
+ */
 export function LanguageSwitcher() {
   const { lang, setLang } = useLang();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    function onDoc(e: MouseEvent) {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') setOpen(false);
+    }
+    document.addEventListener('mousedown', onDoc);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDoc);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [open ]);
+
+  const current = LANGS.find((l) => l.code === lang) ?? LANGS[0];
+
   return (
-    <div className="flex items-center gap-1" aria-label="Language">
-      {LANGS.map(({ code, label }) => (
-        <button
-          key={code}
-          type="button"
-          onClick={() => setLang(code)}
-          className={`px-2 py-1 rounded-md text-[11px] font-bold border ${
-            lang === code
-              ? 'bg-white text-black border-white'
-              : 'bg-white/5 text-white/70 border-white/15 hover:text-white'
-          }`}
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label="Language"
+        className="flex items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/10"
+      >
+        {current.label}
+        <ChevronDown className={`h-3.5 w-3.5 opacity-70 transition-transform ${open ? 'rotate-180' : ''}`} />
+      </button>
+      {open && (
+        <div
+          role="listbox"
+          aria-label="Language"
+          className="absolute left-0 top-full z-50 mt-2 w-44 overflow-hidden rounded-xl border border-white/10 bg-[#0d2547] py-1 shadow-2xl md:left-auto md:right-0"
         >
-          {label}
-        </button>
-      ))}
+          {LANGS.map(({ code, label }) => (
+            <button
+              key={code}
+              type="button"
+              role="option"
+              aria-selected={lang === code}
+              onClick={() => {
+                setLang(code);
+                setOpen(false);
+              }}
+              className={`flex w-full items-center justify-between px-3.5 py-2.5 text-left text-[13px] font-semibold ${
+                lang === code
+                  ? 'bg-white/10 text-white'
+                  : 'text-white/75 hover:bg-white/10 hover:text-white'
+              }`}
+            >
+              <span>
+                {LANG_NAMES[code]}
+                <span className="ml-1.5 text-[11px] font-bold text-white/50">{label}</span>
+              </span>
+              {lang === code && <Check className="h-4 w-4 shrink-0" />}
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

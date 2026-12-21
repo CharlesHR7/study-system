@@ -10,6 +10,7 @@ import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
 import { progressContextFor, progressModule } from '@/lib/progress';
 import { getExamConfig, isEasaLicenseId } from '@/lib/examConfig';
+import { sheetsForModule } from '@/lib/studySheets/moduleSheets';
 import {
   fetchServerScoreMap,
   flushProgressOutbox,
@@ -36,9 +37,12 @@ import {
   BookOpen,
   Brain,
   Check,
+  ClipboardList,
   GraduationCap,
+  Layers,
   Lock,
   RefreshCw,
+  Timer,
   Trophy,
   X,
 } from 'lucide-react';
@@ -536,6 +540,16 @@ function SheetTeachBlock({ sheetIds }: { sheetIds?: string[] }) {
   );
 }
 
+// Duração do exame no formato do cabeçalho/regras (ex.: "2 h",
+// "1 h 30", "45 min") — a partir do ritmo da licença (examConfig).
+function formatExamDuration(totalSeconds: number): string {
+  const minutes = Math.round(totalSeconds / 60);
+  if (minutes < 60) return `${minutes} min`;
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return m === 0 ? `${h} h` : `${h} h ${String(m).padStart(2, '0')}`;
+}
+
 function formatTime(seconds: number) {
   const m = Math.floor(seconds / 60);
   const s = seconds % 60;
@@ -738,7 +752,7 @@ function AdvancedEngine({
   backLabel,
   defaultTestQuestionCount = 50,
 }: AdvancedEngineProps) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   // Configuração de exame DESTA licença (12/dez/2026): EASA Part-66
   // usa o molde real do Appendix II (corte 75%, 75 s/questão); as
   // restantes famílias mantêm o molde da casa (70%, 60 s). Fonte
@@ -809,6 +823,23 @@ function AdvancedEngine({
       if (typeof window === 'undefined') return 'flashcard';
       const m = new URLSearchParams(window.location.search).get('mode');
       return m === 'test' || m === 'practice' ? m : 'flashcard';
+    },
+  );
+
+  // Separadores da página do módulo (novo padrão aprovado pelo dono,
+  // 20/dez/2026 — mock secção 3): Curso · Prática · Exame. ?tab= vence;
+  // ?mode= (deep links antigos e os links vindos das folhas) cai no
+  // separador do modo correspondente.
+  const [homeTab, setHomeTab] = useState<'curso' | 'pratica' | 'exame'>(
+    () => {
+      if (typeof window === 'undefined') return 'curso';
+      const p = new URLSearchParams(window.location.search);
+      const tab = p.get('tab');
+      if (tab === 'curso' || tab === 'pratica' || tab === 'exame') return tab;
+      const m = p.get('mode');
+      if (m === 'test') return 'exame';
+      if (m === 'practice' || m === 'flashcards') return 'pratica';
+      return 'curso';
     },
   );
 
@@ -1182,6 +1213,41 @@ function AdvancedEngine({
     [selectedSections, sections],
   );
 
+  // Estatísticas do cabeçalho desenhado (novo padrão): banco inteiro
+  // do módulo (rawSections, sem o filtro de folha), vistas/dominadas
+  // do mapa de scores — régua da casa: dominada = score >= 3
+  // (lib/progress.ts). "Erros à espera" = vistas ainda não dominadas,
+  // o mesmo poço que a prática inteligente prioriza.
+  const bankQuestions = useMemo(
+    () => rawSections.reduce((a, s) => a + (s.questions?.length ?? 0), 0),
+    [rawSections],
+  );
+  const moduleSheets = useMemo(
+    () => sheetsForModule(licenseId, moduleId),
+    [licenseId, moduleId],
+  );
+  const seenInModule = useMemo(() => {
+    let seen = 0;
+    let mastered = 0;
+    for (const s of rawSections) {
+      for (const q of s.questions ?? []) {
+        const sc = questionScores[q.id];
+        if (sc !== undefined) {
+          seen += 1;
+          if (sc >= 3) mastered += 1;
+        }
+      }
+    }
+    return { seen, mastered };
+  }, [rawSections, questionScores]);
+  const weakQuestions = useMemo(() => {
+    if (seenInModule.seen === 0) return [];
+    return buildDeckForSections(sectionIds).filter((q) => {
+      const sc = questionScores[q.id];
+      return sc !== undefined && sc < 3;
+    });
+  }, [sectionIds, questionScores, seenInModule.seen]);
+
   // ----------------------------------------------------
   // Efeitos: carregar scores
   // ----------------------------------------------------
@@ -1352,6 +1418,41 @@ function AdvancedEngine({
     setIsCorrect(false);
     setLockedQuestions({});
     testAnswerBaseRef.current = {};
+  };
+
+  // "Os meus erros" (hub de prática, novo padrão): sessão de prática
+  // só com as questões vistas e ainda não dominadas deste módulo, na
+  // ordem inteligente. Conta como prática no teto do plano (o servidor
+  // autoriza e conta, como em qualquer arranque).
+  const handleStartErrors = async () => {
+    if (weakQuestions.length === 0) return;
+
+    savedResultRef.current = false;
+    autoFinishRef.current = false;
+    meritReportedRef.current = false;
+    practiceReportedRef.current = false;
+    setMeritNotice(null);
+    meritFullDeckRef.current = false;
+
+    const allowed = await authorizeStart('practice');
+    if (!allowed) return;
+
+    setLimitNotice(null);
+    void refreshUsage();
+
+    setQuestions(orderPracticeDeck(weakQuestions, questionScores));
+    setAllQuestions(weakQuestions);
+    setStudyMode('practice');
+    setScreenMode('quiz');
+    setCurrentQuestionIndex(0);
+    setSelectedAnswer('');
+    setUserAnswers([]);
+    setShowFeedback(false);
+    setIsCorrect(false);
+    setLockedQuestions({});
+    testAnswerBaseRef.current = {};
+    setTimeLeft(null);
+    setIsTimerRunning(false);
   };
 
   const handleGoHome = () => {
@@ -1825,58 +1926,24 @@ function AdvancedEngine({
 
   // 1) Home
   if (screenMode === 'home') {
-    return (
-      <div className="space-y-6 text-[#0d213f]">
-        <div className="max-w-3xl mx-auto space-y-8">
-          <div className="flex items-start justify-between gap-4">
-            <div className="space-y-2">
-              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-[#0d213f]">
-                {moduleTitle}
-              </h1>
-              <p className="text-sm text-[#64748b]">{moduleDescription}</p>
-            </div>
+    const examDrawCount = Math.min(
+      defaultTestQuestionCount ?? totalQuestionsSelected,
+      totalQuestionsSelected,
+    );
+    const examTimeLabel = formatExamDuration(
+      examDrawCount * examConfig.secondsPerQuestion,
+    );
+    const seenPct =
+      bankQuestions > 0
+        ? Math.round((seenInModule.seen / bankQuestions) * 100)
+        : 0;
+    const masteredBarPct =
+      bankQuestions > 0 ? (seenInModule.mastered / bankQuestions) * 100 : 0;
+    const seenBarPct =
+      bankQuestions > 0 ? (seenInModule.seen / bankQuestions) * 100 : 0;
 
-          </div>
-
-          {sheetFilterActive ? (
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-[#fde68a] bg-[#fffbeb] px-4 py-3 text-sm text-amber-900">
-              <GraduationCap className="h-4 w-4 shrink-0" />
-              <p className="min-w-0 flex-1">
-                {t('stSheetFilter')}{' '}
-                <b translate="no" className="notranslate">{sheetParam}</b> ·{' '}
-                {sheetQuestionCount} {t('stSheetFilterCount')}
-              </p>
-              <Link
-                href={typeof window !== 'undefined' ? window.location.pathname : '#'}
-                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
-              >
-                {t('stSheetFilterAll')}
-              </Link>
-            </div>
-          ) : null}
-
-          {limitNotice ? (
-            <div className="flex items-start gap-2 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-              <Lock className="mt-0.5 h-4 w-4 shrink-0" />
-              <p>
-                {t(
-                  limitNotice === 'flashcards'
-                    ? 'ucLimitFlashcards'
-                    : limitNotice === 'practice'
-                      ? 'ucLimitPractice'
-                      : 'ucLimitTest',
-                )}{' '}
-                <Link
-                  href={licenceUnlockHref(licenseId)}
-                  className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
-                >
-                  {t('ucLimitUnlock')}
-                </Link>
-              </p>
-            </div>
-          ) : null}
-
-          <GlassCard>
+    const sectionsCard = (
+<GlassCard>
             <CardHeader>
               <CardTitle className="text-[#0d213f]">{t('stSections')}</CardTitle>
               <CardDescription className="text-[#64748b]">
@@ -2010,96 +2077,420 @@ function AdvancedEngine({
               )}
             </CardContent>
           </GlassCard>
+    );
 
-          <GlassCard>
-            <CardHeader>
-              <CardTitle className="text-[#0d213f]">{t('stModes')}</CardTitle>
-              <CardDescription className="text-[#64748b]">
-                {t('stModesSub')}
-              </CardDescription>
-            </CardHeader>
+    const homeTabs = [
+      { id: 'curso', label: t('mdTabCourse'), Icon: BookOpen },
+      { id: 'pratica', label: t('mdTabPractice'), Icon: Brain },
+      { id: 'exame', label: t('mdTabExam'), Icon: ClipboardList },
+    ] as const;
 
-            <CardContent className="space-y-4">
+    return (
+      <div className="space-y-6 text-[#0d213f]">
+        <div className="mx-auto max-w-3xl space-y-6">
+          {/* Cabeçalho desenhado do módulo (novo padrão, mock secção 3):
+              faixa navy com título, os números do módulo, o progresso
+              do aluno e os separadores Curso · Prática · Exame. */}
+          <div className="overflow-hidden rounded-[30px] bg-[#0b1e3a] text-white shadow-sm">
+            <div className="space-y-5 p-6 md:p-8">
+              <div className="space-y-2">
+                <h1 className="font-display text-3xl font-extrabold tracking-tight md:text-4xl">
+                  {moduleTitle}
+                </h1>
+                <p className="max-w-2xl text-sm leading-relaxed text-[#c3cede]">
+                  {moduleDescription}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-3 gap-3">
+                <div className="rounded-2xl bg-white/10 px-4 py-3">
+                  <p className="text-2xl font-extrabold">{bankQuestions}</p>
+                  <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
+                    {t('mdStatBank')}
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white/10 px-4 py-3">
+                  <p className="text-2xl font-extrabold">{seenInModule.seen}</p>
+                  <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
+                    {t('mdStatSeen')} · {seenPct}%
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white/10 px-4 py-3">
+                  <p className="text-2xl font-extrabold">
+                    {examDrawCount} q · {examTimeLabel}
+                  </p>
+                  <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
+                    {t('mdExamRulePass').replace(
+                      '{mark}',
+                      String(examConfig.passMark),
+                    )}
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <div className="flex items-baseline justify-between gap-3 text-xs text-[#9fb3cc]">
+                  <span className="font-semibold uppercase tracking-wider">
+                    {t('mdProgress')}
+                  </span>
+                  <span>
+                    {seenInModule.mastered} {t('mdStatMastered')} · {seenPct}%{' '}
+                    {t('mdStatSeen')}
+                  </span>
+                </div>
+                <div className="mt-1.5 flex h-2.5 overflow-hidden rounded-full bg-white/15">
+                  <div
+                    className="h-full bg-[#f59e0b]"
+                    style={{ width: `${masteredBarPct}%` }}
+                  />
+                  <div
+                    className="h-full bg-white/60"
+                    style={{ width: `${Math.max(0, seenBarPct - masteredBarPct)}%` }}
+                  />
+                </div>
+              </div>
+
+              <div
+                className="flex flex-wrap gap-2 border-t border-white/10 pt-4"
+                role="tablist"
+                aria-label={moduleTitle}
+              >
+                {homeTabs.map(({ id, label, Icon }) => (
+                  <button
+                    key={id}
+                    type="button"
+                    role="tab"
+                    aria-selected={homeTab === id}
+                    onClick={() => setHomeTab(id)}
+                    className={[
+                      'inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-bold transition',
+                      homeTab === id
+                        ? 'bg-[#f59e0b] text-[#0b1e3a]'
+                        : 'bg-white/10 text-white hover:bg-white/20',
+                    ].join(' ')}
+                  >
+                    <Icon className="h-4 w-4" />
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+
+{sheetFilterActive ? (
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-[#fde68a] bg-[#fffbeb] px-4 py-3 text-sm text-amber-900">
+              <GraduationCap className="h-4 w-4 shrink-0" />
+              <p className="min-w-0 flex-1">
+                {t('stSheetFilter')}{' '}
+                <b translate="no" className="notranslate">{sheetParam}</b> ·{' '}
+                {sheetQuestionCount} {t('stSheetFilterCount')}
+              </p>
+              <Link
+                href={typeof window !== 'undefined' ? window.location.pathname : '#'}
+                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+              >
+                {t('stSheetFilterAll')}
+              </Link>
+            </div>
+          ) : null}
+
+{limitNotice ? (
+            <div className="flex items-start gap-2 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+              <Lock className="mt-0.5 h-4 w-4 shrink-0" />
+              <p>
+                {t(
+                  limitNotice === 'flashcards'
+                    ? 'ucLimitFlashcards'
+                    : limitNotice === 'practice'
+                      ? 'ucLimitPractice'
+                      : 'ucLimitTest',
+                )}{' '}
+                <Link
+                  href={licenceUnlockHref(licenseId)}
+                  className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+                >
+                  {t('ucLimitUnlock')}
+                </Link>
+              </p>
+            </div>
+          ) : null}
+
+          {homeTab === 'curso' && (
+            <div className="space-y-6">
+              <GlassCard>
+                <CardHeader>
+                  <CardTitle className="text-[#0d213f]">
+                    {t('mdCourseT')}
+                  </CardTitle>
+                  <CardDescription className="text-[#64748b]">
+                    {t('mdCourseD')}
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  {moduleSheets.length === 0 ? (
+                    <p className="text-sm leading-relaxed text-[#64748b]">
+                      {t('mdNoSheets')}
+                    </p>
+                  ) : (
+                    <ul className="space-y-2">
+                      {moduleSheets.map((ms) => (
+                        <li
+                          key={ms.sheetId}
+                          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3"
+                        >
+                          <div className="min-w-0">
+                            <p className="text-sm font-semibold text-[#0d213f]">
+                              <span
+                                translate="no"
+                                className="notranslate mr-2 rounded-md bg-[#0b1e3a] px-1.5 py-0.5 text-[11px] font-bold text-white"
+                              >
+                                {ms.sheetId}
+                              </span>
+                              {lang === 'pt' ? ms.titlePt : ms.titleEn}
+                            </p>
+                            <p className="mt-0.5 text-xs text-[#64748b]">
+                              {t('mdSheetQuestions').replace(
+                                '{count}',
+                                String(ms.count),
+                              )}
+                            </p>
+                          </div>
+                          <div className="flex shrink-0 flex-wrap gap-2">
+                            <Link
+                              href={`/app/compass/sheets/${ms.sheetId.toLowerCase()}`}
+                              className="inline-flex h-9 items-center rounded-full bg-[#0b1e3a] px-3.5 text-xs font-bold text-white transition hover:bg-[#122e56]"
+                            >
+                              {t('mdReadSheet')}
+                            </Link>
+                            <Link
+                              href={`${
+                                typeof window !== 'undefined'
+                                  ? window.location.pathname
+                                  : '#'
+                              }?sheet=${ms.sheetId}`}
+                              className="inline-flex h-9 items-center rounded-full border border-[#0b1e3a] bg-white px-3.5 text-xs font-bold text-[#0b1e3a] transition hover:bg-[#f7f8fa]"
+                            >
+                              {t('mdPracticeSheet')}
+                            </Link>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </CardContent>
+              </GlassCard>
+
+              <GlassCard>
+                <CardHeader>
+                  <CardTitle className="text-[#0d213f]">
+                    {t('mdCourseOutlineT')}
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  {sections.length === 0 ? (
+                    <p className="text-sm text-[#64748b]">
+                      {t('stNoSections')}
+                    </p>
+                  ) : (
+                    <ol className="space-y-2">
+                      {sections.map((section, i) => {
+                        const count = section.questions?.length ?? 0;
+                        return (
+                          <li
+                            key={section.id}
+                            className="flex items-start gap-3 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3"
+                          >
+                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0b1e3a] text-xs font-bold text-white">
+                              {i + 1}
+                            </span>
+                            <div className="min-w-0 flex-1">
+                              <p className="text-sm font-semibold text-[#0d213f]">
+                                {section.shortTitle || section.title}
+                              </p>
+                              {section.topics && section.topics.length > 0 ? (
+                                <p className="mt-0.5 text-xs leading-relaxed text-[#64748b]">
+                                  {section.topics.slice(0, 4).join(' · ')}
+                                  {section.topics.length > 4
+                                    ? ` · ${t('stMoreTopics').replace(
+                                        '{count}',
+                                        String(section.topics.length - 4),
+                                      )}`
+                                    : ''}
+                                </p>
+                              ) : section.subtitle ? (
+                                <p className="mt-0.5 whitespace-pre-line text-xs text-[#64748b]">
+                                  {section.subtitle}
+                                </p>
+                              ) : null}
+                            </div>
+                            <span className="shrink-0 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2 py-1 text-xs text-[#64748b]">
+                              {count}{' '}
+                              <Plural
+                                count={count}
+                                one="stQuestionWordOne"
+                                many="stQuestionWordMany"
+                              />
+                            </span>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  )}
+                </CardContent>
+              </GlassCard>
+            </div>
+          )}
+
+          {homeTab === 'pratica' && (
+            <div className="space-y-6">
               {totalQuestionsSelected === 0 && (
                 <p className="text-xs font-medium text-[#b45309]">
                   {t('stSelectSectionWarn')}
                 </p>
               )}
-
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                <div>
-                  <p className="font-semibold text-[#0d213f]">{t('stFlash')}</p>
-                  <p className="text-xs text-[#64748b]">
-                    {t('stFlashDesc')}
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                <div className="flex flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                  <p className="flex items-center gap-2 font-display text-base font-extrabold text-[#0d213f]">
+                    <Brain className="h-5 w-5 text-[#b45309]" />
+                    {t('mdSmartT')}
+                  </p>
+                  <p className="mt-2 flex-1 text-xs leading-relaxed text-[#64748b]">
+                    {t('stPracticeDesc')}
                   </p>
                   {plan === 'basic' && caps ? (
-                    <p className="mt-1 text-xs font-medium text-[#64748b]">
+                    <p className="mt-2 text-xs font-medium text-[#64748b]">
                       {t('ucBalanceToday')
                         .replace(
                           '{left}',
                           String(
-                            Math.max(0, caps.flashcardsPerDay - usage.flashcards),
+                            Math.max(0, caps.practicePerDay - usage.practice),
+                          ),
+                        )
+                        .replace('{total}', String(caps.practicePerDay))}
+                    </p>
+                  ) : null}
+                  <Button
+                    disabled={totalQuestionsSelected === 0}
+                    onClick={() => handleStartQuiz('practice')}
+                    className={`${primaryBtn} mt-4`}
+                  >
+                    {t('mdStartPractice')}
+                  </Button>
+                </div>
+
+                <div className="flex flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                  <p className="flex items-center gap-2 font-display text-base font-extrabold text-[#0d213f]">
+                    <RefreshCw className="h-5 w-5 text-[#b45309]" />
+                    {t('mdErrorsT')}
+                  </p>
+                  <p className="mt-2 flex-1 text-xs leading-relaxed text-[#64748b]">
+                    {t('mdErrorsD')}
+                  </p>
+                  <p className="mt-2 text-xs font-semibold text-[#0d213f]">
+                    {weakQuestions.length > 0
+                      ? t('mdErrorsWaiting').replace(
+                          '{count}',
+                          String(weakQuestions.length),
+                        )
+                      : t('mdErrorsNone')}
+                  </p>
+                  <Button
+                    disabled={weakQuestions.length === 0}
+                    onClick={() => void handleStartErrors()}
+                    className={`${primaryBtn} mt-4`}
+                  >
+                    {t('mdReviewErrors')}
+                  </Button>
+                </div>
+
+                <div className="flex flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+                  <p className="flex items-center gap-2 font-display text-base font-extrabold text-[#0d213f]">
+                    <Layers className="h-5 w-5 text-[#b45309]" />
+                    {t('stFlash')}
+                  </p>
+                  <p className="mt-2 flex-1 text-xs leading-relaxed text-[#64748b]">
+                    {t('stFlashDesc')}
+                  </p>
+                  {plan === 'basic' && caps ? (
+                    <p className="mt-2 text-xs font-medium text-[#64748b]">
+                      {t('ucBalanceToday')
+                        .replace(
+                          '{left}',
+                          String(
+                            Math.max(
+                              0,
+                              caps.flashcardsPerDay - usage.flashcards,
+                            ),
                           ),
                         )
                         .replace('{total}', String(caps.flashcardsPerDay))}
                     </p>
                   ) : null}
+                  <Button
+                    disabled={totalQuestionsSelected === 0}
+                    onClick={() => handleStartQuiz('flashcard')}
+                    className={`${primaryBtn} mt-4`}
+                  >
+                    {t('mdStartFlash')}
+                  </Button>
                 </div>
-                <Button
-                  disabled={totalQuestionsSelected === 0}
-                  onClick={() => handleStartQuiz('flashcard')}
-                  className={primaryBtn}
-                >
-                  {t('stStart')}
-                </Button>
               </div>
 
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                <div>
-                  <p className="font-semibold text-[#0d213f]">{t('stPractice')}</p>
-                  <p className="text-xs text-[#64748b]">
-                    {t('stPracticeDesc')}
-                  </p>
-                  {plan === 'basic' && caps ? (
-                    <p className="mt-1 text-xs font-medium text-[#64748b]">
-                      {t('ucBalanceToday')
-                        .replace(
-                          '{left}',
-                          String(Math.max(0, caps.practicePerDay - usage.practice)),
-                        )
-                        .replace('{total}', String(caps.practicePerDay))}
-                    </p>
-                  ) : null}
-                </div>
-                <Button
-                  disabled={totalQuestionsSelected === 0}
-                  onClick={() => handleStartQuiz('practice')}
-                  className={primaryBtn}
-                >
-                  {t('stStart')}
-                </Button>
-              </div>
+              {sectionsCard}
+            </div>
+          )}
 
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                <div>
-                  <p className="font-semibold text-[#0d213f]">{t('stTest')}</p>
-                  <p className="text-xs text-[#64748b]">
-                    {/* A descrição do teste anuncia o molde CERTO da
-                        licença (12/dez/2026): EASA = 75 s/questão e
-                        corte 75% (stTestDescEasa); resto = molde da casa. */}
+          {homeTab === 'exame' && (
+            <div className="space-y-6">
+              <GlassCard>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+                    <Timer className="h-5 w-5 text-[#b45309]" />
+                    {t('mdExamT')}
+                  </CardTitle>
+                  <CardDescription className="text-[#64748b]">
                     {isEasaLicenseId(licenseId)
                       ? t('stTestDescEasa')
                       : t('stTestDesc')}
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+                    {t('mdExamRulesT')}
                   </p>
-                  {/* Linha de estratégia no arranque do teste (Alternativa
-                      A, 4/dez/2026): as duas dicas de estratégia do antigo
-                      letreiro, no ponto onde são aplicadas. O motor é
-                      único — a linha aparece igual em AME, FAA e ANAC. */}
-                  <p className="mt-1 text-xs font-medium text-[#0d213f]">
+                  <ul className="space-y-2 text-sm text-[#334155]">
+                    <li className="flex gap-2">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
+                      {t('mdExamRuleDraw').replace(
+                        '{count}',
+                        String(examDrawCount),
+                      )}
+                    </li>
+                    <li className="flex gap-2">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
+                      {t('mdExamRuleTime').replace('{time}', examTimeLabel)}
+                    </li>
+                    <li className="flex gap-2">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
+                      {t('mdExamRulePass').replace(
+                        '{mark}',
+                        String(examConfig.passMark),
+                      )}
+                    </li>
+                    <li className="flex gap-2">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
+                      {t('mdExamRuleFeedback')}
+                    </li>
+                    <li className="flex gap-2">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
+                      {t('mdExamRuleBlank')}
+                    </li>
+                  </ul>
+                  <p className="text-xs font-medium text-[#0d213f]">
                     {t('stTestStrategy')}
                   </p>
                   {plan === 'basic' && caps ? (
-                    <p className="mt-1 text-xs font-medium text-[#64748b]">
+                    <p className="text-xs font-medium text-[#64748b]">
                       {t('ucBalanceWeek')
                         .replace(
                           '{left}',
@@ -2108,19 +2499,26 @@ function AdvancedEngine({
                         .replace('{total}', String(caps.testsPerWeek))}
                     </p>
                   ) : null}
-                </div>
-                <Button
-                  disabled={totalQuestionsSelected === 0}
-                  onClick={() => handleStartQuiz('test')}
-                  className={primaryBtn}
-                >
-                  {t('stStart')}
-                </Button>
-              </div>
-            </CardContent>
-          </GlassCard>
+                  {totalQuestionsSelected === 0 && (
+                    <p className="text-xs font-medium text-[#b45309]">
+                      {t('stSelectSectionWarn')}
+                    </p>
+                  )}
+                  <Button
+                    disabled={totalQuestionsSelected === 0}
+                    onClick={() => handleStartQuiz('test')}
+                    className={primaryBtn}
+                  >
+                    {t('mdStartExam')}
+                  </Button>
+                </CardContent>
+              </GlassCard>
 
-          <div className="flex justify-between items-center gap-3 text-xs text-[#64748b]">
+              {sectionsCard}
+            </div>
+          )}
+
+<div className="flex justify-between items-center gap-3 text-xs text-[#64748b]">
             <Button asChild variant="outline" size="sm" className="btn-outline-light">
               <Link href={backHref ?? ROUTES.appHub} className="flex items-center">
                 <ArrowLeft className="mr-2 h-4 w-4" />

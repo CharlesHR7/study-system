@@ -36,6 +36,38 @@ export function ContentLine({ space }: { space: UserSpace }) {
   );
 }
 
+/**
+ * Barra de progresso de conteúdo (novo padrão, 20/dez/2026): duas
+ * medidas separadas, como na ContentLine — dominado (âmbar) e visto
+ * ainda não dominado (cinzento), sobre o total do banco da matéria.
+ */
+export function ProgressBar({
+  seen,
+  total,
+  masteredPct,
+}: {
+  seen: number;
+  total: number | null;
+  masteredPct: number | null;
+}) {
+  if (total === null || total <= 0) return null;
+  const seenPct = Math.min(100, (seen / total) * 100);
+  const mastered = Math.min(masteredPct ?? 0, seenPct);
+  return (
+    <div
+      className="flex h-2 overflow-hidden rounded-full bg-[#e6ebf1]"
+      role="img"
+      aria-label={`${seen}/${total}`}
+    >
+      <div className="h-full bg-[#f59e0b]" style={{ width: `${mastered}%` }} />
+      <div
+        className="h-full bg-[#94a3b8]"
+        style={{ width: `${Math.max(0, seenPct - mastered)}%` }}
+      />
+    </div>
+  );
+}
+
 export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: boolean }) {
   const d = space.def;
   return (
@@ -83,6 +115,13 @@ export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: 
             <SubjectName space={space} />
           </p>
           <ContentLine space={space} />
+          <div className="mt-2">
+            <ProgressBar
+              seen={space.subject.seen}
+              total={space.subject.total}
+              masteredPct={space.subject.masteredPct}
+            />
+          </div>
         </div>
       )}
       {!space.progressTracked && (
