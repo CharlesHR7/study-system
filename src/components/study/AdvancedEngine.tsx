@@ -8,6 +8,9 @@ import { Plural, useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
+import ModulePerformanceStrip, {
+  type TopicBandHighlight,
+} from '@/components/study/ModulePerformanceStrip';
 import { progressContextFor, progressModule } from '@/lib/progress';
 import { getExamConfig, isEasaLicenseId } from '@/lib/examConfig';
 import { sheetsForModule } from '@/lib/studySheets/moduleSheets';
@@ -1261,6 +1264,100 @@ function AdvancedEngine({
     });
   }, [sectionIds, questionScores, seenInModule.seen]);
 
+  // Destaques por faixa de domínio do tópico (dono, 21/dez/2026 —
+  // TRÊS categorias: Forte / Pode melhorar / Fraco). Fonte: o mapa
+  // de scores DESTE módulo (local mesclado com o servidor na
+  // abertura — os mesmos scores que alimentam o resumo de
+  // progresso), agregado por tópico. Tópico = folha desenhada
+  // ligada ao módulo (moduleSheets; questões por sheetIds, a mesma
+  // ligação da prática por folha); módulo sem folhas ligadas cai
+  // pras seções do deck. Limiares registados:
+  //   - tópico só é classificado com ≥5 questões VISTAS (abaixo
+  //     disso o juízo não vale — fica fora, sem adivinhar);
+  //   - Forte ≥75% dominadas das vistas · Pode melhorar 40–74% ·
+  //     Fraco <40% (dominada = score ≥3, a régua da casa);
+  //   - um destaque por faixa: Forte = maior % da faixa; Pode
+  //     melhorar = mais vistas da faixa (é onde há mais trabalho
+  //     pra empurrar pra Forte); Fraco = menor % da faixa.
+  //     Empates: mais vistas, depois a ordem do curso.
+  const topicBands = useMemo<TopicBandHighlight[]>(() => {
+    const MIN_TOPIC_SEEN = 5;
+    type Row = { name: string; seen: number; mastered: number; pct: number };
+    const rows: Row[] = [];
+    const tally = (name: string, qs: { id: string }[]) => {
+      let seen = 0;
+      let mastered = 0;
+      for (const q of qs) {
+        const sc = questionScores[q.id];
+        if (sc !== undefined) {
+          seen += 1;
+          if (sc >= 3) mastered += 1;
+        }
+      }
+      if (seen >= MIN_TOPIC_SEEN) {
+        rows.push({ name, seen, mastered, pct: mastered / seen });
+      }
+    };
+    if (moduleSheets.length > 0) {
+      const all = rawSections.flatMap((s) => s.questions ?? []);
+      for (const ms of moduleSheets) {
+        const want = ms.sheetId.trim().toUpperCase();
+        tally(
+          lang === 'pt' ? ms.titlePt : ms.titleEn,
+          all.filter((q) =>
+            (q.sheetIds ?? []).some(
+              (id) => String(id).trim().toUpperCase() === want,
+            ),
+          ),
+        );
+      }
+    } else {
+      for (const s of rawSections) {
+        tally(
+          s.shortTitle ||
+            (lang === 'pt' || lang === 'es' || lang === 'fr'
+              ? (s.titleByLang?.[lang] ?? s.title)
+              : s.title),
+          s.questions ?? [],
+        );
+      }
+    }
+    const pick = (
+      band: TopicBandHighlight['band'],
+      inBand: (r: Row) => boolean,
+      better: (a: Row, b: Row) => boolean,
+    ): TopicBandHighlight | null => {
+      let best: Row | null = null;
+      for (const r of rows) {
+        if (!inBand(r)) continue;
+        if (!best || better(r, best)) best = r;
+      }
+      return best
+        ? { band, name: best.name, pct: Math.round(best.pct * 100) }
+        : null;
+    };
+    const out: TopicBandHighlight[] = [];
+    const strong = pick(
+      'strong',
+      (r) => r.pct >= 0.75,
+      (a, b) => a.pct > b.pct || (a.pct === b.pct && a.seen > b.seen),
+    );
+    if (strong) out.push(strong);
+    const improve = pick(
+      'improve',
+      (r) => r.pct >= 0.4 && r.pct < 0.75,
+      (a, b) => a.seen > b.seen || (a.seen === b.seen && a.pct > b.pct),
+    );
+    if (improve) out.push(improve);
+    const weak = pick(
+      'weak',
+      (r) => r.pct < 0.4,
+      (a, b) => a.pct < b.pct || (a.pct === b.pct && a.seen > b.seen),
+    );
+    if (weak) out.push(weak);
+    return out;
+  }, [moduleSheets, rawSections, questionScores, lang]);
+
   // ----------------------------------------------------
   // Efeitos: carregar scores
   // ----------------------------------------------------
@@ -2184,6 +2281,22 @@ function AdvancedEngine({
                   />
                 </div>
               </div>
+
+              {/* Faixa de desempenho DESTE módulo (dono, 21/dez/2026):
+                  práticas/questões/testes/melhor nota do resumo de
+                  progresso (fonte única, /api/progress) — o resumo no
+                  sítio onde ele estuda, sem duplicar os separadores
+                  Prática/Testes/Progresso do espaço. Sem contexto de
+                  progresso (mundo fora do registro), nada é mostrado. */}
+              {progressCtx && (
+                <ModulePerformanceStrip
+                  agency={progressCtx.agency}
+                  world={progressCtx.world}
+                  moduleId={moduleId}
+                  bankTotal={bankQuestions}
+                  topicBands={topicBands}
+                />
+              )}
 
               <div
                 className="flex flex-wrap gap-2 border-t border-white/10 pt-4"
