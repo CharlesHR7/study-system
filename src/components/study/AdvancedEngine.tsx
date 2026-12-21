@@ -45,8 +45,11 @@ import {
   GraduationCap,
   Layers,
   Lock,
+  Minus,
   RefreshCw,
   Timer,
+  TrendingDown,
+  TrendingUp,
   Trophy,
   X,
 } from 'lucide-react';
@@ -569,6 +572,33 @@ function safeTopicKey(q: Question) {
   // ✅ chave TC-like (preferência: tcTopicCode)
   // fallback: sectionId (pra não quebrar se tcTopicCode vier vazio)
   return q.tcTopicCode || `SECTION:${q.sectionId}`;
+}
+
+// --------------------------------------------------------
+// Faixas de domínio por assunto (dono, 21/dez/2026 02:40 +
+// extensão 02:54/02:55): Forte / Pode melhorar / Fraco — a
+// MESMA régua da faixa de desempenho do módulo
+// (ModulePerformanceStrip/topicBands): dominada = score ≥3
+// (lib/progress.ts); assunto só é classificado com ≥5 questões
+// VISTAS; Forte ≥75% dominadas das vistas · Pode melhorar
+// 40–74% · Fraco <40%. Fonte ÚNICA: o mapa de scores
+// (questionScores, local mesclado com o servidor) — nenhuma
+// segunda contagem. Sem nenhuma vista → null (sem selo);
+// 1–4 vistas → 'nodata' (há começo, não há juízo — nunca se
+// inventa uma faixa sem dados suficientes).
+// --------------------------------------------------------
+export type MasteryBand =
+  | { kind: 'strong' | 'improve' | 'weak'; pct: number }
+  | { kind: 'nodata' };
+
+function classifyMasteryBand(seen: number, mastered: number): MasteryBand | null {
+  if (seen <= 0) return null;
+  if (seen < 5) return { kind: 'nodata' };
+  const pct = mastered / seen;
+  return {
+    kind: pct >= 0.75 ? 'strong' : pct >= 0.4 ? 'improve' : 'weak',
+    pct: Math.round(pct * 100),
+  };
 }
 
 function roundRobinPick<T>(pools: Record<string, T[]>, count: number): T[] {
@@ -1358,6 +1388,104 @@ function AdvancedEngine({
     return out;
   }, [moduleSheets, rawSections, questionScores, lang]);
 
+  // Faixa de domínio POR SEÇÃO do seletor (extensão do dono,
+  // 21/dez/2026 02:54): cada cartão de seção/assunto do
+  // construtor do baralho (separadores Prática E Exame — o
+  // cartão é partilhado) mostra a faixa do aluno NAQUELE
+  // assunto, pra ele decidir onde focar o estudo. Agregado das
+  // questões da própria seção tal como o cartão a apresenta,
+  // sobre o mesmo mapa de scores — sem segunda contagem e SEM
+  // mexer na pré-seleção (continua o banco inteiro marcado; o
+  // selo informa, não decide pelo aluno).
+  const sectionBands = useMemo(() => {
+    const out = new Map<string, MasteryBand>();
+    for (const s of sections) {
+      let seen = 0;
+      let mastered = 0;
+      for (const q of s.questions ?? []) {
+        const sc = questionScores[q.id];
+        if (sc !== undefined) {
+          seen += 1;
+          if (sc >= 3) mastered += 1;
+        }
+      }
+      const band = classifyMasteryBand(seen, mastered);
+      if (band) out.set(s.id, band);
+    }
+    return out;
+  }, [sections, questionScores]);
+
+  // Faixa de domínio POR TÓPICO TC (extensão 02:55): o ecrã de
+  // resultados da prova reparte por tópicos TC — é a superfície
+  // de assuntos que o modo prova tem — e cada linha ganha o
+  // mesmo selo, agregado de todas as questões do módulo com
+  // esse tcTopicCode, sobre o mesmo mapa de scores e a mesma
+  // régua. (Os resultados da prática não têm repartição por
+  // assunto — nada a selar lá; nenhuma superfície nova criada.)
+  const topicBandByCode = useMemo(() => {
+    const tally = new Map<string, { seen: number; mastered: number }>();
+    for (const s of rawSections) {
+      for (const q of s.questions ?? []) {
+        if (!q.tcTopicCode) continue;
+        const sc = questionScores[q.id];
+        if (sc === undefined) continue;
+        const e = tally.get(q.tcTopicCode) ?? { seen: 0, mastered: 0 };
+        e.seen += 1;
+        if (sc >= 3) e.mastered += 1;
+        tally.set(q.tcTopicCode, e);
+      }
+    }
+    const out = new Map<string, MasteryBand>();
+    for (const [code, e] of tally) {
+      const band = classifyMasteryBand(e.seen, e.mastered);
+      if (band) out.set(code, band);
+    }
+    return out;
+  }, [rawSections, questionScores]);
+
+  // Selo curto da faixa (cartões claros): mesma linguagem visual
+  // dos chips da faixa de desempenho — esmeralda/âmbar/rosa, e
+  // cinzento discreto pra "sem dados ainda" (1–4 vistas).
+  const renderBandChip = (band: MasteryBand | null | undefined) => {
+    if (!band) return null;
+    const conf =
+      band.kind === 'strong'
+        ? {
+            Icon: TrendingUp,
+            label: t('mdBandStrong'),
+            cls: 'border-emerald-600/30 bg-emerald-50 text-emerald-700',
+          }
+        : band.kind === 'improve'
+          ? {
+              Icon: Minus,
+              label: t('mdBandImprove'),
+              cls: 'border-amber-600/30 bg-amber-50 text-amber-700',
+            }
+          : band.kind === 'weak'
+            ? {
+                Icon: TrendingDown,
+                label: t('mdBandWeak'),
+                cls: 'border-rose-600/30 bg-rose-50 text-rose-700',
+              }
+            : {
+                Icon: null,
+                label: t('mdBandNoData'),
+                cls: 'border-slate-300 bg-slate-50 text-slate-500',
+              };
+    return (
+      <span
+        className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-semibold ${conf.cls}`}
+      >
+        {conf.Icon ? (
+          <conf.Icon className="h-3 w-3 shrink-0" aria-hidden />
+        ) : null}
+        {band.kind === 'nodata'
+          ? conf.label
+          : `${conf.label} · ${band.pct}%`}
+      </span>
+    );
+  };
+
   // ----------------------------------------------------
   // Efeitos: carregar scores
   // ----------------------------------------------------
@@ -2086,6 +2214,7 @@ function AdvancedEngine({
                     {sections.map((section) => {
                       const isActive = selectedSections.includes(section.id);
                       const count = section.questions?.length ?? 0;
+                      const sectionBand = sectionBands.get(section.id) ?? null;
                       const subtitle =
                         section.subtitle ||
                         `${count} ${t(count === 1 ? 'stQuestionWordOne' : 'stQuestionWordMany')}`;
@@ -2156,26 +2285,34 @@ function AdvancedEngine({
   ) : null}
 </div>
 
-                            {/* Pílula de contagem só quando há um
+                            {/* Coluna direita do cartão: selo da faixa
+                                de domínio do aluno NESTA seção (02:54)
+                                por cima da pílula de contagem.
+                                Pílula de contagem só quando há um
                                 subtítulo REAL: sem subtítulo, o fallback
                                 já diz "N questões" e a pílula repetia a
                                 mesma contagem ("40 40 questões" —
                                 QA logado, 21/dez/2026). */}
-                            {section.subtitle ? (
-                              <span
-                                className={[
-                                  'text-xs px-2 py-1 rounded-full border',
-                                  isActive
-                                    ? 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
-                                    : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
-                                ].join(' ')}
-                              >
-                                <Plural
-                                  count={count}
-                                  one="stQuestionWordOne"
-                                  many="stQuestionWordMany"
-                                />
-                              </span>
+                            {section.subtitle || sectionBand ? (
+                              <div className="ml-3 flex shrink-0 flex-col items-end gap-1.5 self-center">
+                                {renderBandChip(sectionBand)}
+                                {section.subtitle ? (
+                                  <span
+                                    className={[
+                                      'text-xs px-2 py-1 rounded-full border',
+                                      isActive
+                                        ? 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
+                                        : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
+                                    ].join(' ')}
+                                  >
+                                    <Plural
+                                      count={count}
+                                      one="stQuestionWordOne"
+                                      many="stQuestionWordMany"
+                                    />
+                                  </span>
+                                ) : null}
+                              </div>
                             ) : null}
                           </button>
                         </li>
@@ -3261,6 +3398,11 @@ function AdvancedEngine({
                                 {r.sectionTitle ? ` – ${r.sectionTitle}` : ''}
                               </p>
                             )}
+                            {/* Selo da faixa de domínio NESTE tópico
+                                (02:55): o estado acumulado do aluno
+                                (mapa de scores), distinto da
+                                classificação DESTA prova à direita. */}
+                            {renderBandChip(topicBandByCode.get(r.topicCode))}
                           </div>
 
                           <div className="text-right">
