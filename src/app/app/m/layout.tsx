@@ -8,9 +8,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <AppShell
       title="M Hub"
-      subtitle="Prepare for Transport Canada exams — M1 & M2"
+      subtitleKey="shlMHubSub"
       backHref={ROUTES.appHub}
-      backLabel="Back to Study Hub"
+      backLabelKey="bkBackToStudyHub"
       maxWidthClass="max-w-6xl"
     >
       <ModuleGate licenseId="m" title="M" backHref={ROUTES.appHub}>

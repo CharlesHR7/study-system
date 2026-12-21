@@ -6,12 +6,22 @@ import { usePathname } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
+import { useLang, type DictKey } from '@/lib/i18n';
 
 type AppShellHeaderProps = {
   title?: string;
   subtitle?: string;
   backHref: string;
   backLabel: string;
+  // Variantes por CHAVE do dicionário (QA logado, 21/dez/2026): os
+  // layouts de secção são componentes de servidor e passavam o chrome
+  // (título/subtítulo/rótulo de voltar) em inglês fixo — a página
+  // inteira aparecia em inglês na interface PT. Quem passa a chave
+  // ganha o texto no idioma activo; as props de texto continuam a
+  // funcionar para os layouts ainda não convertidos.
+  titleKey?: DictKey;
+  subtitleKey?: DictKey;
+  backLabelKey?: DictKey;
 };
 
 /**
@@ -32,11 +42,11 @@ const HIDE_TITLE_PATHS = new Set([
  * ("M Hub", "Avionics"…), which is wrong on the logbook pages. Override
  * the shell title there so the header reflects the current page.
  */
-const TITLE_OVERRIDES: Record<string, string> = {
-  '/app/m/logbook': 'M Logbook',
-  '/app/e/logbook': 'E Logbook',
-  '/app/s/logbook': 'S Logbook',
-  '/app/balloons/logbook': 'Balloons Logbook',
+const TITLE_OVERRIDE_KEYS: Record<string, DictKey> = {
+  '/app/m/logbook': 'shlLogbookM',
+  '/app/e/logbook': 'shlLogbookE',
+  '/app/s/logbook': 'shlLogbookS',
+  '/app/balloons/logbook': 'shlLogbookB',
 };
 
 export default function AppShellHeader({
@@ -44,19 +54,26 @@ export default function AppShellHeader({
   subtitle,
   backHref,
   backLabel,
+  titleKey,
+  subtitleKey,
+  backLabelKey,
 }: AppShellHeaderProps) {
   const pathname = usePathname() ?? '';
+  const { t } = useLang();
 
   const hideTitle = HIDE_TITLE_PATHS.has(pathname);
-  const displayTitle = TITLE_OVERRIDES[pathname] ?? title;
-  const showTitle = !hideTitle && !!(displayTitle || subtitle);
+  const overrideKey = TITLE_OVERRIDE_KEYS[pathname];
+  const displayTitle = overrideKey ? t(overrideKey) : titleKey ? t(titleKey) : title;
+  const displaySubtitle = subtitleKey ? t(subtitleKey) : subtitle;
+  const displayBackLabel = backLabelKey ? t(backLabelKey) : backLabel;
+  const showTitle = !hideTitle && !!(displayTitle || displaySubtitle);
 
   return (
     <div className="flex items-center justify-between gap-3">
       <Button asChild variant="outline" className="btn-outline-light">
         <Link href={backHref}>
           <ArrowLeft className="h-4 w-4" />
-          {backLabel}
+          {displayBackLabel}
         </Link>
       </Button>
 
@@ -67,8 +84,8 @@ export default function AppShellHeader({
               {displayTitle}
             </div>
           )}
-          {subtitle && (
-            <div className="text-xs text-[#64748b]">{subtitle}</div>
+          {displaySubtitle && (
+            <div className="text-xs text-[#64748b]">{displaySubtitle}</div>
           )}
         </div>
       )}

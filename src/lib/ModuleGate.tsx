@@ -20,7 +20,7 @@ type Props = {
 // Rótulo do retorno derivado do destino (padrão da casa, 2026-12-01):
 // o dizer nomeia SEMPRE o destino real do href — nunca mente.
 const BACK_LABEL_BY_HREF: Record<string, string> = {
-  '/app': 'Back to the Lobby',
+  '/app': 'Back to Student Home',
   '/app/hub': 'Back to Study Hub',
   '/app/m': 'Back to M',
   '/app/e': 'Back to Avionics',
@@ -28,7 +28,7 @@ const BACK_LABEL_BY_HREF: Record<string, string> = {
   '/app/balloons': 'Back to Balloons',
   '/app/balloons/hub': 'Back to Balloons',
   '/app/faa': 'Back to FAA One',
-  '/app/anac': 'Voltar ao ANAC One',
+  '/app/anac': 'Back to ANAC One',
 };
 
 export default async function ModuleGate({
@@ -74,7 +74,7 @@ export default async function ModuleGate({
             <Button asChild variant="outline" className="btn-outline-light">
               <Link href={backHref}>
                 <ArrowLeft className="h-4 w-4" />
-                {backLabel ?? BACK_LABEL_BY_HREF[backHref] ?? 'Back to the Lobby'}
+                {backLabel ?? BACK_LABEL_BY_HREF[backHref] ?? 'Back to Student Home'}
               </Link>
             </Button>
           </div>

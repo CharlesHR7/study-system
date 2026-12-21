@@ -1,11 +1,16 @@
 import React from "react";
 import AppShellHeader from "@/components/AppShellHeader";
+import type { DictKey } from "@/lib/i18n";
 
 type AppShellProps = {
   title?: string;
   subtitle?: string;
   backHref?: string;
   backLabel?: string;
+  // Variantes por chave do dicionário — ver AppShellHeader (QA 21/dez).
+  titleKey?: DictKey;
+  subtitleKey?: DictKey;
+  backLabelKey?: DictKey;
   maxWidthClass?: string; // ex.: "max-w-5xl" | "max-w-6xl"
   children: React.ReactNode;
 };
@@ -24,17 +29,28 @@ export default function AppShell({
   title,
   subtitle,
   backHref = "/app",
-  backLabel = "Back to the Lobby",
+  backLabel,
+  titleKey,
+  subtitleKey,
+  backLabelKey,
   maxWidthClass = "max-w-6xl",
   children,
 }: AppShellProps) {
+  // Sem rótulo explícito, o voltar é para a Student Home (texto da casa,
+  // localizado) — o antigo default "Back to the Lobby" era inglês fixo
+  // e usava um nome que a casa já não usa (QA logado, 21/dez/2026).
+  const resolvedBackLabelKey =
+    backLabelKey ?? (backLabel ? undefined : ("bkBackToStudentHome" as DictKey));
   return (
     <div className={`${maxWidthClass} mx-auto w-full space-y-4`}>
       <AppShellHeader
         title={title}
         subtitle={subtitle}
         backHref={backHref}
-        backLabel={backLabel}
+        backLabel={backLabel ?? ""}
+        titleKey={titleKey}
+        subtitleKey={subtitleKey}
+        backLabelKey={resolvedBackLabelKey}
       />
 
       {children}

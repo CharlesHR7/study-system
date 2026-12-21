@@ -5,10 +5,10 @@ import AppShell from "@/components/AppShell";
 export default function StudyLayout({ children }: { children: React.ReactNode }) {
   return (
     <AppShell
-      title="Study Hub"
-      subtitle="Choose your licence. Modules show lock status based on your licence plans."
+      titleKey="shlStudyHub"
+      subtitleKey="shlStudyHubSub"
       backHref="/app"
-      backLabel="Back to the Lobby"
+      backLabelKey="bkBackToStudentHome"
       maxWidthClass="max-w-6xl"
     >
       {children}

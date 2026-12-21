@@ -7,10 +7,10 @@ import { ROUTES } from '@/lib/routes';
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <AppShell
-      title="Balloons"
-      subtitle="Licence B — Study & Logbook"
+      titleKey="shlBalloons"
+      subtitleKey="shlBalloonsSub"
       backHref="/app"
-      backLabel="Back to the Lobby"
+      backLabelKey="bkBackToStudentHome"
       maxWidthClass="max-w-6xl"
     >
       <ModuleGate licenseId="balloons" title="Balloons" backHref={ROUTES.appHome}>

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Wind, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import LicenceStudyNote from '@/components/LicenceStudyNote';
@@ -18,7 +19,12 @@ import {
   CardFooter,
 } from '@/components/ui/card';
 
+// Página da casa Balloons — chrome 100% localizado (QA logado,
+// 21/dez/2026: a página aparecia inteira em inglês na interface PT).
+// Nome uniforme da casa: "Balloons (BREGS)" (chave blnTitle), o mesmo
+// do cartão da home e da sidebar.
 export default function BalloonsMenuPage() {
+  const { t } = useLang();
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -26,17 +32,16 @@ export default function BalloonsMenuPage() {
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <Wind className="h-3 w-3 text-[#0d213f]" />
-            <span>Licence B – Balloons</span>
+            <span>
+              {t('blnChip')} – {t('shlBalloons')}
+            </span>
           </div>
 
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            Balloons – Licence Home
+            {t('blnTitle')}
           </h1>
 
-          <p className="text-sm text-[#334155] max-w-2xl">
-            Study for BREGS and balloon operations/maintenance, plus a TC-style
-            experience logbook for the B rating.
-          </p>
+          <p className="text-sm text-[#334155] max-w-2xl">{t('blnIntro')}</p>
         </div>
       </div>
 
@@ -61,19 +66,18 @@ export default function BalloonsMenuPage() {
                   <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
                     <BookOpen className="h-4 w-4 text-[#0d213f]" />
                   </span>
-                  Study Hub (Balloons)
+                  {t('blnHubT')}
                 </CardTitle>
                 <CardDescription className="text-xs md:text-sm text-[#334155]">
-                  Central place to practice, run quizzes, and navigate balloon
-                  study topics.
+                  {t('blnHubD')}
                 </CardDescription>
               </CardHeader>
 
               <CardContent className="text-xs text-[#334155]">
                 <ul className="list-disc pl-4 space-y-1">
-                  <li>Choose what to study first</li>
-                  <li>Flashcards, practice, and test mode</li>
-                  <li>Review regulatory and operational requirements</li>
+                  <li>{t('blnHubL1')}</li>
+                  <li>{t('blnHubL2')}</li>
+                  <li>{t('blnHubL3')}</li>
                 </ul>
               </CardContent>
 
@@ -81,7 +85,7 @@ export default function BalloonsMenuPage() {
                 {/* Visual label only — the whole card is the Link
                     (one control per destination). */}
                 <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                  Open Study Hub
+                  {t('blnHubOpen')}
                 </div>
               </CardFooter>
             </div>
@@ -104,19 +108,18 @@ export default function BalloonsMenuPage() {
                   <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
                     <ClipboardList className="h-4 w-4 text-[#0d213f]" />
                   </span>
-                  Balloons Logbook (B)
+                  {t('blnLogT')}
                 </CardTitle>
                 <CardDescription className="text-xs md:text-sm text-[#334155]">
-                  TC-style experience logbook for the B rating, aligned with
-                  sample tasks.
+                  {t('blnLogD')}
                 </CardDescription>
               </CardHeader>
 
               <CardContent className="text-xs text-[#334155]">
                 <ul className="list-disc pl-4 space-y-1">
-                  <li>Envelope inspections and load tape checks</li>
-                  <li>Parachute, vent, burner and fuel system tasks</li>
-                  <li>Basket, instruments and technical records inspections</li>
+                  <li>{t('blnLogL1')}</li>
+                  <li>{t('blnLogL2')}</li>
+                  <li>{t('blnLogL3')}</li>
                 </ul>
               </CardContent>
 
@@ -124,7 +127,7 @@ export default function BalloonsMenuPage() {
                 {/* Visual label only — the whole card is the Link
                     (one control per destination). */}
                 <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                  Open Balloons Logbook
+                  {t('blnLogOpen')}
                 </div>
               </CardFooter>
             </div>
@@ -133,10 +136,7 @@ export default function BalloonsMenuPage() {
       </div>
 
       {/* Bússola / Compass — entrada única deste mundo */}
-      <CompassEntryCard
-        world="balloons"
-        blurb="The illustrated guide for BREGS — free for every account."
-      />
+      <CompassEntryCard world="balloons" blurb={t('blnCompassBlurb')} />
 
       {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
       <LicenceStudyNote variant="balloons" />
