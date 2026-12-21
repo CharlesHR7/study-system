@@ -9,7 +9,6 @@ import { getHubAircraftList } from '@/lib/hub/aircraft';
 import { forumBoardBySlug } from '@/lib/forum/constants';
 import { ForumNewTopicForm } from '@/components/forum/ForumNewTopicForm';
 
-import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
 export const dynamic = 'force-dynamic';
@@ -47,17 +46,15 @@ export default async function ForumNewTopicPage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={`/app/forum/${board.slug}`}>
+        <Link href={`/app/forum/${board.slug}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k={board.nameKey} />
           </Link>
-        </Button>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">
           <T k="fmNewTopicIn" /> · <T k={board.nameKey} />
         </h1>
       </div>
 
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardContent className="pt-6">
           <ForumNewTopicForm board={board.slug} tagOptions={tagOptions} />
         </CardContent>

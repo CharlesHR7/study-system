@@ -467,12 +467,12 @@ function CheckoutReview() {
         </Link>
       </Button>
 
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+      <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="px-5 pb-2 pt-4">
-          <div className="text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             {t('coStepLabel')}
           </div>
-          <CardTitle className="text-[#0d213f]">{t('coTitle')}</CardTitle>
+          <CardTitle className="font-display text-2xl font-black tracking-tight text-[#0b1e3a]">{t('coTitle')}</CardTitle>
           <p className="mt-1 text-sm font-medium text-[#b45309]">
             {t('foundingEndsNote')}
           </p>
@@ -480,7 +480,7 @@ function CheckoutReview() {
 
         <CardContent className="space-y-5 px-5 pb-5">
           <div>
-            <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+            <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
               {t('coChooseProduct')}
             </div>
             <div className="space-y-3" role="radiogroup" aria-label={t('coChooseProduct')}>
@@ -489,7 +489,7 @@ function CheckoutReview() {
                 return (
                   <section
                     key={block.family}
-                    className="overflow-hidden rounded-xl border border-[#d7dee8]"
+                    className="overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white"
                   >
                     <button
                       type="button"
@@ -498,7 +498,7 @@ function CheckoutReview() {
                       className="flex w-full items-start justify-between gap-2 bg-[#f7f8fa] px-3 py-2.5 text-left"
                     >
                       <span className="min-w-0">
-                        <span className="block text-sm font-bold text-[#0d213f]">
+                        <span className="block text-sm font-bold text-[#0b1e3a]">
                           {t(block.headerKey)}
                         </span>
                         <span className="block text-xs text-[#64748b]">
@@ -525,7 +525,7 @@ function CheckoutReview() {
                           <div key={gi} className="space-y-2">
                             {block.groups.length > 1 && group.labelKey ? (
                               <div className="flex items-center gap-2 px-1 pt-1">
-                                <span className="text-[11px] font-semibold uppercase tracking-wide text-[#64748b]">
+                                <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#64748b]">
                                   {t(group.labelKey)}
                                 </span>
                                 <span className="h-px flex-1 bg-[#e2e8f0]" />
@@ -552,7 +552,7 @@ function CheckoutReview() {
 
           {hasMonthly(product as CheckoutProduct) ? (
             <div>
-              <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+              <div className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                 {t('plChoosePlan')}
               </div>
               <div className="space-y-2" role="radiogroup" aria-label={t('plChoosePlan')}>
@@ -574,21 +574,21 @@ function CheckoutReview() {
                 </div>
               </div>
               {monthlyBlocked ? (
-                <div className="mt-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
+                <div className="mt-2 rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
                   {t('coMonthlyBlocked')}
                 </div>
               ) : null}
               {!monthlyBlocked && monthlyDuplicate ? (
-                <div className="mt-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
+                <div className="mt-2 rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
                   {t('coMonthlyAlreadyActive')}
                 </div>
               ) : null}
             </div>
           ) : null}
 
-          <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4">
+          <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-              <span className="font-mono text-2xl font-bold text-[#0d213f]">
+              <span className="font-mono text-2xl font-bold text-[#0b1e3a]">
                 {priceLabel}
               </span>
               {regular ? (
@@ -601,8 +601,8 @@ function CheckoutReview() {
           </div>
 
           {isUpgrade ? (
-            <div className="space-y-3 rounded-2xl border border-[#0b1e3a] bg-[#f7f8fa] p-4">
-              <div className="text-sm font-bold text-[#0d213f]">
+            <div className="space-y-3 rounded-[20px] border border-[#0b1e3a] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-bold text-[#0b1e3a]">
                 {t('coUpgradeTitle')}
               </div>
               <p className="text-sm text-[#334155]">{t('coUpgradeIntro')}</p>
@@ -611,7 +611,7 @@ function CheckoutReview() {
                   {quote.oneTimeCents !== null ? (
                     <div className="flex items-baseline justify-between gap-3">
                       <dt>{t('coUpgradePassPrice')}</dt>
-                      <dd className="font-mono font-semibold text-[#0d213f]">
+                      <dd className="font-mono font-semibold text-[#0b1e3a]">
                         {fmtMoney(quote.oneTimeCents, quote.currency, lang)}
                       </dd>
                     </div>
@@ -630,8 +630,8 @@ function CheckoutReview() {
                   </div>
                   {quote.finalCents !== null ? (
                     <div className="flex items-baseline justify-between gap-3 border-t border-[#d7dee8] pt-1.5">
-                      <dt className="font-semibold text-[#0d213f]">{t('coUpgradeFinal')}</dt>
-                      <dd className="font-mono text-base font-bold text-[#0d213f]">
+                      <dt className="font-semibold text-[#0b1e3a]">{t('coUpgradeFinal')}</dt>
+                      <dd className="font-mono text-base font-bold text-[#0b1e3a]">
                         {fmtMoney(quote.finalCents, quote.currency, lang)}
                       </dd>
                     </div>
@@ -645,10 +645,10 @@ function CheckoutReview() {
               {quote && quote.subscriptions.length > 0 ? (
                 <p className="text-sm text-[#334155]">{t('coUpgradeCancelNote')}</p>
               ) : null}
-              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0d213f]">
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0b1e3a]">
                 <input
                   type="checkbox"
-                  className="mt-0.5 h-4 w-4 shrink-0"
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-amber-500"
                   checked={upgradeConfirmed}
                   onChange={(e) => setUpgradeConfirmed(e.target.checked)}
                 />
@@ -658,8 +658,8 @@ function CheckoutReview() {
           ) : null}
 
           {showRenewal ? (
-            <div className="space-y-3 rounded-2xl border border-[#0b1e3a] bg-[#f7f8fa] p-4">
-              <div className="text-sm font-bold text-[#0d213f]">
+            <div className="space-y-3 rounded-[20px] border border-[#0b1e3a] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-bold text-[#0b1e3a]">
                 {t('coRenewTitle')}
               </div>
               <p className="text-sm text-[#334155]">{t('coRenewIntro')}</p>
@@ -667,7 +667,7 @@ function CheckoutReview() {
                 <dl className="space-y-2.5 text-sm text-[#334155]">
                   {renewal.items.map((i) => (
                     <div key={i.licence} className="space-y-0.5">
-                      <div className="font-semibold text-[#0d213f]">
+                      <div className="font-semibold text-[#0b1e3a]">
                         {productName(t, i.licence)}
                       </div>
                       <div className="flex items-baseline justify-between gap-3">
@@ -676,7 +676,7 @@ function CheckoutReview() {
                       </div>
                       <div className="flex items-baseline justify-between gap-3">
                         <dt>{t('coRenewNewEnd')}</dt>
-                        <dd className="font-mono font-semibold text-[#0d213f]">
+                        <dd className="font-mono font-semibold text-[#0b1e3a]">
                           {fmtDate(i.newEnd, lang)}
                         </dd>
                       </div>
@@ -686,10 +686,10 @@ function CheckoutReview() {
               ) : (
                 <p className="text-sm text-[#334155]">…</p>
               )}
-              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0d213f]">
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm font-medium text-[#0b1e3a]">
                 <input
                   type="checkbox"
-                  className="mt-0.5 h-4 w-4 shrink-0"
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-amber-500"
                   checked={renewalConfirmed}
                   disabled={!renewal}
                   onChange={(e) => setRenewalConfirmed(e.target.checked)}
@@ -701,16 +701,16 @@ function CheckoutReview() {
 
           {owned ? (
             <div className="space-y-3">
-              <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
+              <div className="rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] p-3 text-sm text-[#92400e]">
                 {t('coAlreadyOwned')}
               </div>
-              <Button asChild className="w-full border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]">
+              <Button asChild className="w-full rounded-full border border-[#0b1e3a] bg-[#0b1e3a] font-bold text-white hover:bg-[#122e56]">
                 <Link href={ROUTES.plans}>{t('myPlans')}</Link>
               </Button>
             </div>
           ) : (
             <Button
-              className="w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
+              className="w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
               onClick={proceed}
               disabled={
                 loading ||

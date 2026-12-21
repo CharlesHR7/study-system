@@ -22,14 +22,14 @@ export default function LogbookClientWrapper() {
   if (bootError) {
     return (
       <div className="p-6">
-        <div className="text-red-600 font-semibold">Bootstrap error</div>
+        <div className="font-display font-extrabold tracking-tight text-red-600">Bootstrap error</div>
         <div className="text-sm mt-2">{bootError}</div>
       </div>
     );
   }
 
   if (!logbookId) {
-    return <div className="p-6 text-gray-700">Loading logbook…</div>;
+    return <div className="p-6 font-semibold text-[#0b1e3a]">Loading logbook…</div>;
   }
 
   return <LogbookUI logbookId={logbookId} licenceKey="balloons" />;

@@ -192,9 +192,9 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
 
   return (
     <section id="unlock" className="scroll-mt-28 space-y-2">
-      <div className="rounded-[30px] border border-[#d7dee8] bg-white p-5 shadow-sm md:p-6">
+      <div className="rounded-[20px] border border-[#d7dee8] bg-white p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:p-6">
         <div className="flex items-start justify-between gap-3">
-          <div className="text-base font-semibold text-[#0d213f] md:text-lg">
+          <div className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a] md:text-lg">
             {title}
             <span className="ml-2 inline-block rounded-full border border-amber-300 bg-amber-100 px-2 py-0.5 align-middle text-[11px] font-bold tracking-wide text-amber-800">
               {t('ucPremium').toUpperCase()}
@@ -208,7 +208,7 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
         </div>
 
         <div className="mt-3 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          <span className="font-mono text-3xl font-bold text-[#0b1e3a]">{price}</span>
           {regular ? (
             <s className="text-base font-medium text-[#94a3b8]">{regular}</s>
           ) : null}
@@ -252,7 +252,7 @@ export default function UnlockCard({ productId }: { productId: CheckoutProduct }
 
         <Button
           asChild
-          className="mt-4 w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
+          className="mt-4 w-full rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
         >
           <Link href={checkoutReviewHref(productId, effPlan)}>
             {t('ucUnlock')} {short} — {price}

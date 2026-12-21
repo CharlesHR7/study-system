@@ -68,8 +68,8 @@ function FeedbackForm() {
   if (sent) {
     return (
       <div className="max-w-xl mx-auto p-6">
-        <div className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm p-6 space-y-3">
-          <h1 className="text-xl font-bold text-[#0d213f]">{t('fbThanksTitle')}</h1>
+        <div className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-6 space-y-3">
+          <h1 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('fbThanksTitle')}</h1>
           <p className="text-sm text-[#64748b]">
             {t('fbThanksBody')}
           </p>
@@ -85,7 +85,7 @@ function FeedbackForm() {
   }
 
   const inputCls =
-    'w-full rounded-lg bg-[#f7f8fa] border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
+    'w-full rounded-xl bg-[#f7f8fa] border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8] outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/30';
   const labelCls = 'block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1';
 
   return (
@@ -99,10 +99,11 @@ function FeedbackForm() {
         </Button>
       </div>
 
-      <div className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm p-6 space-y-5">
+      <div className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-6 space-y-5">
       <div>
-        <h1 className="text-xl font-bold text-[#0d213f]">{t('fbTitle')}</h1>
-        <p className="text-sm text-[#64748b]">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Hangar 101</div>
+        <h1 className="mt-1.5 font-display text-2xl font-black tracking-tight text-[#0b1e3a]">{t('fbTitle')}</h1>
+        <p className="mt-1 text-sm text-[#64748b]">
           {t('fbSubtitle')}
         </p>
       </div>
@@ -122,7 +123,7 @@ function FeedbackForm() {
             className={`px-3 py-2 rounded-full text-xs font-semibold border ${
               tab === t
                 ? 'bg-[#0b1e3a] text-white border-[#0b1e3a]'
-                : 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
+                : 'bg-[#f7f8fa] text-[#0b1e3a] border-[#d7dee8]'
             }`}
           >
             {label}
@@ -242,7 +243,7 @@ function FeedbackForm() {
         <button
           type="submit"
           disabled={busy}
-          className="px-5 py-2.5 rounded-full bg-[#0b1e3a] text-white text-sm font-bold disabled:opacity-50"
+          className="px-5 py-2.5 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400 text-sm disabled:opacity-50"
         >
           {busy ? t('fbSending') : t('fbSend')}
         </button>

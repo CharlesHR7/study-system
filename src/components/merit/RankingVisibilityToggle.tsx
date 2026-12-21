@@ -67,13 +67,13 @@ export function RankingVisibilityToggle({
   return (
     <div className="space-y-4">
       <div className="space-y-1">
-        <label className="flex cursor-pointer items-center gap-2.5 text-sm text-[#0d213f]">
+        <label className="flex cursor-pointer items-center gap-2.5 text-sm text-[#0b1e3a]">
           <input
             type="checkbox"
             checked={nameValue}
             disabled={busy}
             onChange={(e) => toggleShowRealName(e.target.checked)}
-            className="h-4 w-4 rounded border-[#d7dee8] accent-[#0b1e3a]"
+            className="h-4 w-4 rounded border-[#d7dee8] accent-amber-500"
           />
           <span className="font-medium">{t('rkShowNameLabel')}</span>
         </label>
@@ -81,13 +81,13 @@ export function RankingVisibilityToggle({
       </div>
 
       <div className="space-y-1">
-        <label className="flex cursor-pointer items-center gap-2.5 text-sm text-[#0d213f]">
+        <label className="flex cursor-pointer items-center gap-2.5 text-sm text-[#0b1e3a]">
           <input
             type="checkbox"
             checked={value}
             disabled={busy}
             onChange={(e) => toggleHidden(e.target.checked)}
-            className="h-4 w-4 rounded border-[#d7dee8] accent-[#0b1e3a]"
+            className="h-4 w-4 rounded border-[#d7dee8] accent-amber-500"
           />
           <span className="font-medium">{t('rkHideLabel')}</span>
         </label>

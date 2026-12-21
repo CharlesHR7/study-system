@@ -30,15 +30,13 @@ export default async function CommunityRoomsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.hubOne}>
+        <Link href={ROUTES.hubOne} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="rmBackToHub" />
           </Link>
-        </Button>
       </div>
 
       <div className="space-y-2">
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
           <T k="rmTitle" />
         </h1>
         <p className="text-sm text-[#334155] max-w-2xl">
@@ -48,7 +46,7 @@ export default async function CommunityRoomsPage() {
 
       {canCreateRoom(actor) ? (
         <div>
-          <Button asChild className="btn-amber h-10">
+          <Button asChild className="h-10 rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={ROUTES.hubRoomsNew}>
               <Plus className="h-4 w-4" /> <T k="rmNewRoom" />
             </Link>
@@ -68,10 +66,10 @@ export default async function CommunityRoomsPage() {
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {rooms.map((room) => (
             <Link key={room.id} href={`/app/hub-one/rooms/${room.slug}`} className="block">
-              <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+              <Card className="h-full rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:bg-[#f7f8fa] hover:shadow-md">
                 <CardHeader className="pb-2">
-                  <CardTitle className="flex items-center gap-2 text-sm text-[#0d213f]">
-                    <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                  <CardTitle className="flex items-center gap-2 font-display font-extrabold tracking-tight text-sm text-[#0b1e3a]">
+                    <span className="h-8 w-8 flex items-center justify-center rounded-[10px] bg-[#0b1e3a]">
                       <DoorOpen className="h-4 w-4 text-white" />
                     </span>
                     {room.name}
@@ -92,7 +90,7 @@ export default async function CommunityRoomsPage() {
                       {room.language}
                     </span>
                   </div>
-                  <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+                  <p className="mt-3 text-xs font-semibold text-[#b45309]">
                     <T k="rmEnter" /> →
                   </p>
                 </CardContent>

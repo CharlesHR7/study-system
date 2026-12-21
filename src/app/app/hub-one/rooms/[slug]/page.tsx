@@ -23,7 +23,6 @@ import {
   RoomReplyForm,
 } from '@/components/rooms/RoomControls';
 
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export const dynamic = 'force-dynamic';
@@ -55,13 +54,11 @@ export default async function MemberRoomPage({
     return (
       <div className="space-y-6">
         <div>
-          <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.hubRooms}>
+          <Link href={ROUTES.hubRooms} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
               <ArrowLeft className="h-4 w-4" /> <T k="rmBackToRooms" />
             </Link>
-          </Button>
         </div>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{room.name}</h1>
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">{room.name}</h1>
         <p className="text-sm text-[#334155]">
           <T k="rmInviteOnly" />
         </p>
@@ -88,11 +85,9 @@ export default async function MemberRoomPage({
   return (
     <div className="space-y-6">
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.hubRooms}>
+        <Link href={ROUTES.hubRooms} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="rmBackToRooms" />
           </Link>
-        </Button>
       </div>
 
       {/* Etiqueta permanente + banner de suporte (pacote §1/§3) */}
@@ -101,26 +96,26 @@ export default async function MemberRoomPage({
           <ShieldAlert className="h-3 w-3" />
           <T k="rmMemberLabel" />
         </div>
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">{room.name}</h1>
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">{room.name}</h1>
         <p className="text-xs font-medium text-[#64748b]">
           <T k="rmNotModeratedBanner" />
         </p>
         {room.status === 'suspended' && (
-          <p className="rounded-2xl border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm font-semibold text-[#991b1b]">
+          <p className="rounded-[20px] border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm font-semibold text-[#991b1b]">
             <T k="rmSuspendedBanner" />
           </p>
         )}
         {room.status === 'archived' && (
-          <p className="rounded-2xl border border-[#d7dee8] bg-[#f1f5f9] px-4 py-3 text-sm font-semibold text-[#334155]">
+          <p className="rounded-[20px] border border-[#d7dee8] bg-[#f1f5f9] px-4 py-3 text-sm font-semibold text-[#334155]">
             <T k="rmArchivedBanner" />
           </p>
         )}
       </div>
 
       {/* Carta da sala (pacote §3, na íntegra) */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <ShieldCheck className="h-5 w-5" /> <T k="rmCharterTitle" />
           </CardTitle>
         </CardHeader>
@@ -136,12 +131,12 @@ export default async function MemberRoomPage({
             <T k="rmCharterHouseRules" />
           </p>
           <p className="text-xs text-[#64748b]">
-            <T k="rmCharterOwner" />: <strong className="text-[#0d213f]">{room.ownerName}</strong>
+            <T k="rmCharterOwner" />: <strong className="text-[#0b1e3a]">{room.ownerName}</strong>
             {moderators.length > 0 && (
               <>
                 {' · '}
                 <T k="rmCharterSubstitutes" />:{' '}
-                <strong className="text-[#0d213f]">
+                <strong className="text-[#0b1e3a]">
                   {moderators.map((m) => m.name).join(', ')}
                 </strong>
               </>
@@ -155,7 +150,7 @@ export default async function MemberRoomPage({
 
       {/* Conversa */}
       <div className="space-y-3">
-        <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+        <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           <T k="rmDiscussions" />
         </h2>
         {posts.length === 0 ? (
@@ -167,10 +162,10 @@ export default async function MemberRoomPage({
             {posts.map((post) => {
               const replies = repliesByPost.get(post.id) ?? [];
               return (
-                <Card key={post.id} className="rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
+                <Card key={post.id} className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
                   <CardContent className="space-y-3 pt-5">
                     <div>
-                      <div className="text-sm font-bold text-[#0d213f]">{post.title}</div>
+                      <div className="font-display text-sm font-extrabold tracking-tight text-[#0b1e3a]">{post.title}</div>
                       <div className="mt-0.5 text-xs text-[#64748b]">
                         {post.authorName} · {fmtDate(post.createdAt)} ·{' '}
                         <Plural count={post.replyCount} one="rmReplies1" many="rmRepliesN" />
@@ -189,7 +184,7 @@ export default async function MemberRoomPage({
                       <ul className="space-y-2 border-t border-[#eef1f5] pt-3">
                         {replies.map((r) => (
                           <li key={r.id} className="text-sm">
-                            <span className="font-semibold text-[#0d213f]">{r.authorName}</span>{' '}
+                            <span className="font-semibold text-[#0b1e3a]">{r.authorName}</span>{' '}
                             <span className="text-xs text-[#64748b]">{fmtDate(r.createdAt)}</span>
                             <p className="whitespace-pre-wrap leading-relaxed text-[#334155]">{r.body}</p>
                             {canModerate && (
@@ -207,7 +202,7 @@ export default async function MemberRoomPage({
           </div>
         )}
         {canPost && (
-          <Card className="rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
+          <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="pt-5">
               <RoomPostForm roomId={room.id} />
             </CardContent>
@@ -217,7 +212,7 @@ export default async function MemberRoomPage({
 
       {/* Gestão da sala: dono (co-moderadores + edição) */}
       {canManage && room.status !== 'archived' && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-6 pt-5">
             <RoomModeratorsPanel roomId={room.id} moderators={moderators} />
             <RoomEditForm
@@ -232,7 +227,7 @@ export default async function MemberRoomPage({
 
       {/* Poderes da casa — só admin do site, sempre com registo */}
       {actor.isHouse && (
-        <Card className="rounded-[30px] border-[#f59e0b] bg-[#fffbeb] shadow-sm">
+        <Card className="rounded-[20px] border-[#f59e0b] bg-[#fffbeb] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-5">
             <RoomHouseControls
               roomId={room.id}

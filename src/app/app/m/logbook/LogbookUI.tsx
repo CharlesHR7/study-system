@@ -1073,13 +1073,13 @@ export default function LogbookUI({
   }, [copies]);
 
   const btnBase = 'px-2 py-[2px] text-[10px] rounded border transition-colors';
-  const btnInactive = 'border-gray-300 bg-white text-gray-700 hover:bg-gray-100';
-  const btnActive = 'border-gray-500 bg-gray-300 text-gray-900';
+  const btnInactive = 'border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]';
+  const btnActive = 'border-[#0b1e3a] bg-[#0b1e3a] font-semibold text-white';
   const btnDisabled =
-    'border-gray-200 bg-gray-100 text-gray-400 cursor-not-allowed';
+    'border-[#d7dee8] bg-[#f7f8fa] text-gray-400 cursor-not-allowed';
 
   const uploadBtn =
-    'inline-flex items-center gap-2 px-3 py-1 rounded border border-gray-300 bg-white text-gray-800 hover:bg-gray-100 text-[11px] cursor-pointer';
+    'inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-white px-3 py-1 font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa] text-[11px] cursor-pointer';
 
   const licenceSubtitle =
     licenceType === 'M'
@@ -1152,19 +1152,19 @@ export default function LogbookUI({
         `}</style>
 
         {/* TOOLBAR (screen-only) */}
-        <div className="screen-only sticky top-24 z-10 bg-white border-b border-gray-200">
+        <div className="screen-only sticky top-24 z-10 rounded-[20px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
           <div className="flex items-center justify-between px-3 py-2">
             <button
               type="button"
               onClick={() => window.history.back()}
-              className="px-3 py-1 rounded border border-gray-300 bg-white text-gray-800 hover:bg-gray-100"
+              className="rounded-full border border-white/40 px-3 py-1 font-semibold text-white transition hover:bg-white/10"
             >
               ← Return
             </button>
 
             <div className="flex items-center gap-2">
               <select
-                className="px-2 py-1 rounded border border-gray-300 bg-white text-gray-800"
+                className="rounded-full border border-white/40 bg-[#0b1e3a] px-2 py-1 font-semibold text-white"
                 value={licenceType}
                 onChange={(e) =>
                   setLicenceType(e.target.value as 'M' | 'E' | 'S' | 'B')
@@ -1180,21 +1180,21 @@ export default function LogbookUI({
               <button
                 type="button"
                 onClick={expandAll}
-                className="px-3 py-1 rounded border border-gray-300 bg-white text-gray-800 hover:bg-gray-100"
+                className="rounded-full border border-white/40 px-3 py-1 font-semibold text-white transition hover:bg-white/10"
               >
                 Expand all
               </button>
               <button
                 type="button"
                 onClick={collapseAll}
-                className="px-3 py-1 rounded border border-gray-300 bg-white text-gray-800 hover:bg-gray-100"
+                className="rounded-full border border-white/40 px-3 py-1 font-semibold text-white transition hover:bg-white/10"
               >
                 Collapse all
               </button>
               {featuresLocked ? (
                 <Link
                   href={licenceUnlockHref(licenceKey)}
-                  className="px-3 py-1 rounded border border-gray-300 bg-gray-100 text-gray-500 hover:bg-gray-200"
+                  className="rounded-full border border-white/40 px-3 py-1 font-semibold text-slate-300 transition hover:bg-white/10"
                   title="Printing is included with a pass"
                 >
                   Print logbook — with a pass
@@ -1203,7 +1203,7 @@ export default function LogbookUI({
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="px-3 py-1 rounded border border-gray-500 bg-gray-800 text-white hover:bg-gray-900"
+                  className="rounded-full bg-amber-500 px-3 py-1 font-bold text-[#0b1e3a] transition hover:bg-amber-400"
                 >
                   Print logbook
                 </button>
@@ -1213,7 +1213,7 @@ export default function LogbookUI({
 
           {/* Progress bar (screen-only) */}
           <div className="px-3 pb-2">
-            <div className="flex items-center justify-between text-[11px] text-gray-700">
+            <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
               <div>
                 Progress: <strong>{signedCount}</strong> signed off
                 (verified)
@@ -1230,9 +1230,9 @@ export default function LogbookUI({
                 <strong>{progressPercent}%</strong>
               </div>
             </div>
-            <div className="mt-1 h-2 w-full rounded bg-gray-200 overflow-hidden">
+            <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-white/20">
               <div
-                className="h-full bg-gray-700"
+                className="h-full rounded-full bg-amber-500"
                 style={{ width: `${progressPercent}%` }}
               />
             </div>
@@ -1295,7 +1295,7 @@ export default function LogbookUI({
                     type="text"
                     value={applicantName}
                     onChange={(e) => setApplicantName(e.target.value)}
-                    className="w-full h-6 border border-gray-300 bg-blue-100"
+                    className="w-full h-6 border border-gray-300 bg-[#f7f8fa]"
                   />
                 </div>
               </td>
@@ -1306,7 +1306,7 @@ export default function LogbookUI({
                     type="text"
                     value={fileNumber}
                     onChange={(e) => setFileNumber(e.target.value)}
-                    className="w-full h-6 border border-gray-300 bg-blue-100"
+                    className="w-full h-6 border border-gray-300 bg-[#f7f8fa]"
                   />
                 </div>
               </td>
@@ -1402,7 +1402,7 @@ export default function LogbookUI({
         {signatoriesExpanded && (
         <table className="w-full border-b border-black border-collapse">
           <thead>
-            <tr>
+            <tr className="bg-[#0b1e3a] uppercase text-white print:bg-transparent print:text-black">
               <th className="border-t border-b border-black px-1 py-1 w-[5%]">
                 #
               </th>
@@ -1450,7 +1450,7 @@ export default function LogbookUI({
                           // ignore
                         }
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
+                      className="w-full h-6 border border-gray-300 bg-[#f7f8fa] disabled:bg-gray-200 disabled:text-gray-500"
                     />
 
                     {/* UI-only: email + verify */}
@@ -1585,7 +1585,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
+                      className="w-full h-6 border border-gray-300 bg-[#f7f8fa] disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
 
@@ -1602,7 +1602,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100 disabled:bg-gray-200 disabled:text-gray-500"
+                      className="w-full h-6 border border-gray-300 bg-[#f7f8fa] disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
 
@@ -1614,7 +1614,7 @@ export default function LogbookUI({
                         loaded as <img> cannot run script or handlers, so
                         even already-stored SVGs are neutralised. Never go
                         back to dangerouslySetInnerHTML for stored SVGs. */}
-                    <div className="w-full min-h-[24px] border border-gray-300 bg-blue-50 flex items-center">
+                    <div className="w-full min-h-[24px] border border-gray-300 bg-[#f7f8fa] flex items-center">
                       {s.signatureSvg ? (
                         <div
                           className="w-full h-[24px] overflow-hidden"
@@ -1650,7 +1650,7 @@ export default function LogbookUI({
                           await saveSignatoryRow(idx);
                         } catch {}
                       }}
-                      className="w-full h-6 border border-gray-300 bg-blue-100 text-[10px] disabled:bg-gray-200 disabled:text-gray-500"
+                      className="w-full h-6 border border-gray-300 bg-[#f7f8fa] text-[10px] disabled:bg-gray-200 disabled:text-gray-500"
                     />
                   </td>
                 </tr>
@@ -1726,7 +1726,7 @@ export default function LogbookUI({
 
         <table className="w-full border-t border-black border-collapse">
           <thead>
-            <tr>
+            <tr className="bg-[#0b1e3a] uppercase text-white print:bg-transparent print:text-black">
               <th className="border-b border-black px-2 py-1 w-[10%]">ATA</th>
               <th className="border-b border-l border-black px-2 py-1 text-left">
                 Maintenance Tasks
@@ -1763,7 +1763,7 @@ export default function LogbookUI({
                     <tr>
                       <td
                         colSpan={6}
-                        className="border-t border-black bg-gray-100 px-2 py-1 font-semibold"
+                        className="border-t border-black bg-[#e7e2d4] px-2 py-1 font-semibold"
                       >
                         SPECIFIC TASKS ASSOCIATED WITH THE S RATING
                       </td>
@@ -1930,7 +1930,7 @@ export default function LogbookUI({
                               }
                               disabled={locked}
                               className={cx(
-                                'w-full h-6 border border-gray-300 bg-blue-100 text-[10px]',
+                                'w-full h-6 border border-gray-300 bg-[#f7f8fa] text-[10px]',
                                 locked && 'bg-gray-200 text-gray-700',
                               )}
                             />
@@ -1949,7 +1949,7 @@ export default function LogbookUI({
                               }
                               readOnly={locked}
                               className={cx(
-                                'w-full h-6 border border-gray-300 bg-blue-100',
+                                'w-full h-6 border border-gray-300 bg-[#f7f8fa]',
                                 locked && 'bg-gray-200 text-gray-700',
                               )}
                             />
@@ -1968,7 +1968,7 @@ export default function LogbookUI({
                               }
                               readOnly={locked}
                               className={cx(
-                                'w-full h-6 border border-gray-300 bg-blue-100',
+                                'w-full h-6 border border-gray-300 bg-[#f7f8fa]',
                                 locked && 'bg-gray-200 text-gray-700',
                               )}
                             />
@@ -1988,7 +1988,7 @@ export default function LogbookUI({
                               }
                               readOnly={locked}
                               className={cx(
-                                'w-full h-6 border border-gray-300 bg-blue-100',
+                                'w-full h-6 border border-gray-300 bg-[#f7f8fa]',
                                 locked && 'bg-gray-200 text-gray-700',
                               )}
                             />

@@ -21,7 +21,6 @@ import {
 } from '@/components/hub/ModerationQueue';
 import { ROUTES } from '@/lib/routes';
 
-import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
@@ -173,47 +172,50 @@ export default async function HubOneIndexPage() {
       {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
           (News/History/Library): um link só, acima do cabeçalho. */}
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.appHome}>
-            <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
-          </Link>
-        </Button>
+        <Link
+          href={ROUTES.appHome}
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4"
+        >
+          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+        </Link>
       </div>
 
-      {/* Header */}
-      <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-          <Users className="h-3 w-3" />
-          <span>
-            <T k="hbCommunityTitle" />
-          </span>
-        </div>
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          <T k="hbH1" />
-        </h1>
-        <p className="text-sm text-[#334155] max-w-2xl">
-          <T k="hbIntroA" />{' '}
-          <strong>
-            <T k="hbLevelBeginner" />
-          </strong>
-          <T k="hbIntroB" />{' '}
-          <Link
-            href="/app/hub-one/como-funciona"
-            className="font-semibold text-[#1d4ed8] underline underline-offset-2"
-          >
-            <T k="hbHowItWorks" />
-          </Link>
-        </p>
+      {/* Header — faixa navy de abertura do padrão da casa */}
+      <section className="overflow-hidden rounded-[24px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
+        <div className="space-y-2 p-6 md:p-8">
+          <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
+            <Users className="h-3.5 w-3.5" />
+            <span>
+              <T k="hbCommunityTitle" />
+            </span>
+          </div>
+          <h1 className="font-display text-3xl font-black tracking-tight md:text-4xl">
+            <T k="hbH1" />
+          </h1>
+          <p className="max-w-2xl text-sm leading-relaxed text-slate-200">
+            <T k="hbIntroA" />{' '}
+            <strong>
+              <T k="hbLevelBeginner" />
+            </strong>
+            <T k="hbIntroB" />{' '}
+            <Link
+              href="/app/hub-one/como-funciona"
+              className="font-semibold text-amber-400 underline underline-offset-2"
+            >
+              <T k="hbHowItWorks" />
+            </Link>
+          </p>
         {/* Guarda-chuva (direcção A, dono 4/dez): o subtítulo nomeia
             as três áreas e a linha de promessa diz o que a casa é —
             existência das áreas no primeiro ecrã, sem scroll. */}
-        <p className="text-sm font-bold tracking-wide text-[#0d213f]">
-          <T k="huAreasLine" />
-        </p>
-        <p className="text-sm text-[#64748b] max-w-2xl">
-          <T k="huPromise" />
-        </p>
-      </div>
+          <p className="text-sm font-bold uppercase tracking-[0.12em] text-slate-300">
+            <T k="huAreasLine" />
+          </p>
+          <p className="max-w-2xl text-sm leading-relaxed text-slate-200">
+            <T k="huPromise" />
+          </p>
+        </div>
+      </section>
 
       {/* Disclaimer */}
       <HubDisclaimer />
@@ -222,7 +224,7 @@ export default async function HubOneIndexPage() {
           nunca em lista (desenho aprovado): perguntas sem resposta ·
           validados da semana · fila de validação de quem tem direitos. */}
       <div className="flex flex-wrap gap-2">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3 py-1.5 text-xs font-semibold text-[#0d213f] shadow-sm">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3 py-1.5 text-xs font-semibold text-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <MessageCircleQuestion className="h-3.5 w-3.5 text-[#d97706]" />
           <Plural
             count={forumUmbrella.unansweredCount}
@@ -251,9 +253,9 @@ export default async function HubOneIndexPage() {
       </div>
 
       {/* My Hub profile */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="flex flex-wrap items-center gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex flex-wrap items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <ShieldCheck className="h-5 w-5" />
             <T k="hbMyProfile" /> — {hubDisplayName(user)}
             <LevelPins pins={hubPinDescriptors(profile, { labels: aircraftLabels })} />
@@ -294,7 +296,7 @@ export default async function HubOneIndexPage() {
           )}
           {profile.isAdmin && (
             <p className="mt-3 text-xs">
-              <Link href="/app/admin/hub" className="font-semibold text-[#1d4ed8] underline">
+              <Link href="/app/admin/hub" className="font-semibold text-[#b45309] underline">
                 <T k="hbAdminLog" />
               </Link>
             </p>
@@ -306,7 +308,7 @@ export default async function HubOneIndexPage() {
       {hasQueueRights(profile) && (
         <Link href={ROUTES.hubQueue} className="block transition hover:-translate-y-0.5">
           <div
-            className={`flex items-center justify-between gap-3 rounded-[26px] border p-5 shadow-sm ${
+            className={`flex items-center justify-between gap-3 rounded-[20px] border p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] ${
               validationPending > 0
                 ? 'border-[#f59e0b] bg-[#fef3c7]'
                 : 'border-[#d7dee8] bg-white'
@@ -317,7 +319,7 @@ export default async function HubOneIndexPage() {
                 className={`h-6 w-6 ${validationPending > 0 ? 'text-[#d97706]' : 'text-[#15803d]'}`}
               />
               <div>
-                <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+                <div className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
                   <T k="hbQueueTitle" />
                 </div>
                 <div className="text-sm text-[#64748b]">
@@ -333,7 +335,7 @@ export default async function HubOneIndexPage() {
               </div>
             </div>
             {validationPending > 0 && (
-              <span className="rounded-full bg-[#f59e0b] px-3 py-1 text-sm font-bold text-white">
+              <span className="rounded-full bg-amber-500 px-3 py-1 font-display text-sm font-extrabold text-[#0b1e3a]">
                 {validationPending}
               </span>
             )}
@@ -360,10 +362,10 @@ export default async function HubOneIndexPage() {
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {/* Cartão 1 — Hub (Casos e Soluções) */}
         <Link id="hub-cases" href={ROUTES.hubCases} className="block scroll-mt-32">
-          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+          <Card className="h-full rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:bg-[#f7f8fa] hover:shadow-md">
             <CardHeader className="pb-2">
-              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
-                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+              <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
+                <span className="h-9 w-9 flex items-center justify-center rounded-[10px] bg-[#0b1e3a]">
                   <Plane className="h-5 w-5 text-white" />
                 </span>
                 <T k="huCardHubName" />
@@ -388,7 +390,7 @@ export default async function HubOneIndexPage() {
                   />
                 </span>
               </div>
-              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+              <p className="mt-3 text-xs font-semibold text-[#b45309]">
                 <T k="huCardEnter" /> →
               </p>
             </CardContent>
@@ -397,10 +399,10 @@ export default async function HubOneIndexPage() {
 
         {/* Cartão 2 — Dúvidas e Respostas */}
         <Link id="hub-qa" href={ROUTES.hubQuestions} className="block scroll-mt-32">
-          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+          <Card className="h-full rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:bg-[#f7f8fa] hover:shadow-md">
             <CardHeader className="pb-2">
-              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
-                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+              <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
+                <span className="h-9 w-9 flex items-center justify-center rounded-[10px] bg-[#0b1e3a]">
                   <MessageCircleQuestion className="h-5 w-5 text-white" />
                 </span>
                 <T k="huCardQAName" />
@@ -422,7 +424,7 @@ export default async function HubOneIndexPage() {
                   />
                 </span>
               </div>
-              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+              <p className="mt-3 text-xs font-semibold text-[#b45309]">
                 <T k="huCardEnter" /> →
               </p>
             </CardContent>
@@ -431,10 +433,10 @@ export default async function HubOneIndexPage() {
 
         {/* Cartão 3 — Comunidades (Salas da Comunidade) */}
         <Link id="hub-rooms" href={ROUTES.hubRooms} className="block scroll-mt-32">
-          <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+          <Card className="h-full rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:bg-[#f7f8fa] hover:shadow-md">
             <CardHeader className="pb-2">
-              <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
-                <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+              <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
+                <span className="h-9 w-9 flex items-center justify-center rounded-[10px] bg-[#0b1e3a]">
                   <DoorOpen className="h-5 w-5 text-white" />
                 </span>
                 <T k="huCardRoomsName" />
@@ -456,7 +458,7 @@ export default async function HubOneIndexPage() {
                   />
                 </span>
               </div>
-              <p className="mt-3 text-xs font-semibold text-[#1d4ed8]">
+              <p className="mt-3 text-xs font-semibold text-[#b45309]">
                 <T k="huCardEnter" /> →
               </p>
             </CardContent>
@@ -470,7 +472,7 @@ export default async function HubOneIndexPage() {
         <p className="text-sm text-[#334155]">
           <Link
             href="/app/hub-one/como-funciona"
-            className="font-semibold text-[#1d4ed8] underline underline-offset-2"
+            className="font-semibold text-[#b45309] underline underline-offset-2"
           >
             <T k="hbHowItWorks" />
           </Link>

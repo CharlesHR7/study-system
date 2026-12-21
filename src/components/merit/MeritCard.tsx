@@ -48,9 +48,9 @@ export default function MeritCard() {
   }, []);
 
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+    <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="pb-2">
-        <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+        <CardTitle className="flex items-center gap-2 font-display font-extrabold tracking-tight text-[#0b1e3a]">
           <Trophy className="h-5 w-5 text-[#d97706]" />
           {t('rkMedalsTitle')}
         </CardTitle>
@@ -75,7 +75,7 @@ export default function MeritCard() {
           asChild
           size="sm"
           variant="outline"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a] hover:bg-[#e6ebf1]"
         >
           <Link href={ROUTES.ranking}>{t('rkSeeRanking')}</Link>
         </Button>

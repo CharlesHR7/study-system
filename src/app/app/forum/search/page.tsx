@@ -32,26 +32,24 @@ export default async function ForumSearchPage({
   return (
     <div className="mx-auto max-w-4xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={ROUTES.forum}>
+        <Link href={ROUTES.forum} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="fmBackForum" />
           </Link>
-        </Button>
-        <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          <Search className="h-6 w-6 text-[#d97706]" />
+        <h1 className="flex items-center gap-2 font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
+          <Search className="h-6 w-6 text-[#b45309]" />
           <T k="fmSearchTitle" />
         </h1>
       </div>
 
       <form action="/app/forum/search" method="get" className="flex items-center gap-2">
         <Input name="q" defaultValue={query} className="min-w-0 flex-1 rounded-full bg-white" />
-        <Button type="submit" className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56]">
+        <Button type="submit" className="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400">
           <Search className="h-4 w-4" /> <T k="fmSearch" />
         </Button>
       </form>
 
       {query.length >= 3 && hits.length === 0 && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-6 text-sm text-[#64748b]">
             <T k="fmSearchEmpty" />
           </CardContent>
@@ -62,14 +60,14 @@ export default async function ForumSearchPage({
         {hits.map((h, i) => {
           const board = forumBoardBySlug(h.board);
           return (
-            <Card key={`${h.topicId}-${i}`} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+            <Card key={`${h.topicId}-${i}`} className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
               <CardContent className="pt-4 space-y-1.5">
-                <div className="text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
+                <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                   {board ? <T k={board.nameKey} /> : h.board}
                 </div>
                 <Link
                   href={`/app/forum/topic/${h.topicId}`}
-                  className="block text-base font-semibold text-[#0d213f] hover:underline"
+                  className="block font-display text-base font-extrabold tracking-tight text-[#0b1e3a] hover:underline"
                 >
                   {h.title}
                 </Link>

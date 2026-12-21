@@ -9,8 +9,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
 const inputCls =
-  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
-const labelCls = 'block text-xs font-semibold uppercase tracking-wide text-[#0d213f] mb-1';
+  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]';
+const labelCls = 'block text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309] mb-1';
 
 // Formulário "abrir espaço de aeronave nova": qualquer usuário logado.
 // Se o servidor aponta espaços parecidos (409), eles aparecem e a
@@ -81,11 +81,11 @@ export function NewAircraftForm() {
       </div>
 
       {similars.length > 0 && (
-        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-[#92400e]">
+        <div className="rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#92400e]">
             {t('hbSimilarSpaces')}
           </p>
-          <ul className="space-y-1 text-sm text-[#0d213f]">
+          <ul className="space-y-1 text-sm text-[#0b1e3a]">
             {similars.map((s) => (
               <li key={s.slug}>
                 <a href={`/app/hub-one/${s.slug}`} target="_blank" className="font-medium underline">
@@ -109,7 +109,7 @@ export function NewAircraftForm() {
         <Button
           type="submit"
           disabled={busy}
-          className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-amber-500 px-5 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-50"
         >
           {busy ? t('hbCreatingSpace') : t('hbCreateSpace')}
         </Button>
@@ -176,7 +176,7 @@ export function ManageSpacePanel({
           type="button"
           disabled={busy !== ''}
           onClick={() => call('rename', { name: newName, shortLabel: newShort })}
-          className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#0b1e3a] disabled:opacity-50"
         >
           {t('hbRename')}
         </Button>
@@ -198,7 +198,7 @@ export function ManageSpacePanel({
             disabled={busy !== '' || !target}
             onClick={() => call('merge', { targetSlug: target })}
             variant="outline"
-            className="rounded-full border-[#d7dee8] bg-white text-[#0d213f] px-4 py-2 text-sm font-semibold hover:bg-[#f7f8fa]"
+            className="rounded-full border-[#d7dee8] bg-white text-[#0b1e3a] px-4 py-2 text-sm font-semibold hover:bg-[#f7f8fa]"
           >
             {t('hbMerge')}
           </Button>
@@ -271,8 +271,8 @@ export function ProposeMergePanel({
   }
 
   return (
-    <div className="rounded-2xl border border-[#e2e8f0] bg-white p-4">
-      <p className="text-sm font-bold text-[#0b1e3a]">{t('hbProposeMergeTitle')}</p>
+    <div className="rounded-[20px] border border-[#d7dee8] bg-white p-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+      <p className="font-display text-sm font-extrabold tracking-tight text-[#0b1e3a]">{t('hbProposeMergeTitle')}</p>
       <p className="mt-1 text-xs leading-5 text-[#64748b]">{t('hbProposeMergeBody')}</p>
       {done ? (
         <p className="mt-3 text-sm font-medium text-emerald-700">{t('hbProposeMergeSent')}</p>

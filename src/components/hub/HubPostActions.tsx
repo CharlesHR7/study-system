@@ -12,8 +12,8 @@ import { Textarea } from '@/components/ui/textarea';
 const hubPillBtn =
   'inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3 py-1 text-[11px] font-semibold text-[#475569] transition hover:bg-[#f1f5f9] disabled:opacity-50';
 const hubFieldCls =
-  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
-const hubLabelCls = 'text-xs font-semibold text-[#475569]';
+  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]';
+const hubLabelCls = 'text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]';
 
 export function WorkedButton({
   postId,
@@ -50,7 +50,7 @@ export function WorkedButton({
         className={
           marked
             ? 'rounded-full border-[#15803d] bg-[#dcfce7] text-[#15803d] hover:bg-[#dcfce7]'
-            : 'rounded-full border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+            : 'rounded-full border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]'
         }
       >
         <CheckCircle2 className="h-4 w-4 mr-2" />
@@ -97,13 +97,13 @@ export function ReplyForm({ postId }: { postId: string }) {
         onChange={(e) => setBody(e.target.value)}
         rows={3}
         placeholder={t('hbReplyPh')}
-        className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]"
+        className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]"
       />
       <div className="flex items-center gap-3">
         <Button
           type="submit"
           disabled={busy || !body.trim()}
-          className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-50"
         >
           {busy ? t('hbPosting') : t('hbReply')}
         </Button>
@@ -144,7 +144,7 @@ export function ValidatePanel({ postId }: { postId: string }) {
         onChange={(e) => setNote(e.target.value)}
         rows={2}
         placeholder={t('hbValidatePh')}
-        className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]"
+        className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]"
       />
       <div className="flex items-center gap-3">
         <Button
@@ -237,7 +237,7 @@ export function QuestionStateButtons({
         <span className="font-semibold text-[#15803d]">{t('hbPublishedAsSolution')}</span>
         <a
           href={`/app/hub-one/${aircraft}/${convertedId}`}
-          className="font-medium text-[#1d4ed8] underline"
+          className="font-medium text-[#b45309] underline"
         >
           {t('hbViewSolution')}
         </a>
@@ -348,7 +348,7 @@ export function FlagPostButton({ postId }: { postId: string }) {
           type="button"
           disabled={busy}
           onClick={submit}
-          className="rounded-full bg-[#0b1e3a] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-[#12294d] disabled:opacity-50"
+          className="rounded-full bg-amber-500 px-3 py-1.5 text-xs font-bold text-[#0b1e3a] transition hover:bg-amber-400 disabled:opacity-50"
         >
           {busy ? t('hbWorking') : t('hbFlagSend')}
         </button>
@@ -431,7 +431,7 @@ export function HubEditPostButton({
   }
 
   return (
-    <div className="w-full space-y-3 rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm">
+    <div className="w-full space-y-3 rounded-[20px] border border-[#d7dee8] bg-white p-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <div className="space-y-1">
         <label className={hubLabelCls}>{t('hbTitle')}</label>
         <Input value={form.title} onChange={set('title')} maxLength={160} className={hubFieldCls} />

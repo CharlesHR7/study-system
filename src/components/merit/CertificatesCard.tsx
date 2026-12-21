@@ -61,9 +61,9 @@ export default function CertificatesCard() {
   };
 
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+    <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="pb-2">
-        <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+        <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
           <Award className="h-5 w-5 text-[#b45309]" />
           {t('certTitle')}
         </CardTitle>
@@ -78,7 +78,7 @@ export default function CertificatesCard() {
                 className="flex flex-wrap items-center justify-between gap-2 py-2.5"
               >
                 <div className="min-w-0">
-                  <p className="text-sm font-medium text-[#0d213f]">
+                  <p className="text-sm font-medium text-[#0b1e3a]">
                     {course?.title ?? row.course}
                   </p>
                   <p className="text-xs text-[#64748b]">

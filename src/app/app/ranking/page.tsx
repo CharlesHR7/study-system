@@ -99,18 +99,19 @@ export default function RankingPage() {
         </Button>
       </div>
 
-      <div>
-        <h1 className="flex items-center gap-2 text-2xl font-semibold text-[#0d213f]">
-          <Trophy className="h-6 w-6 text-[#d97706]" />
+      <section className="rounded-[24px] bg-[#0b1e3a] p-6 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-8">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Hangar 101</div>
+        <h1 className="mt-2 flex items-center gap-2 font-display text-3xl font-black tracking-tight">
+          <Trophy className="h-7 w-7 text-amber-400" />
           {t('rkTitle')}
         </h1>
-        <p className="mt-1 text-sm text-[#64748b]">{t('rkSubtitle')}</p>
-      </div>
+        <p className="mt-2 text-[15px] leading-relaxed text-slate-200">{t('rkSubtitle')}</p>
+      </section>
 
       {/* Como o mérito funciona — as regras na própria página. */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+      <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="text-base text-[#0d213f]">{t('rkHowTitle')}</CardTitle>
+          <CardTitle className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">{t('rkHowTitle')}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-1.5 text-sm text-[#334155]">
           <p>{t('rkHow1')}</p>
@@ -131,7 +132,7 @@ export default function RankingPage() {
               className={
                 active
                   ? 'flex items-center gap-2 rounded-full bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white'
-                  : 'flex items-center gap-2 rounded-full border border-[#d7dee8] bg-white px-4 py-2 text-sm font-semibold text-[#0d213f] hover:bg-[#f7f8fa]'
+                  : 'flex items-center gap-2 rounded-full border border-[#d7dee8] bg-white px-4 py-2 text-sm font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]'
               }
             >
               <img src={w.emblem} alt="" className="h-5 w-5 rounded-full object-contain" />
@@ -142,9 +143,9 @@ export default function RankingPage() {
       </div>
 
       {/* Quadro Top 10 do mundo escolhido. */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+      <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+          <CardTitle className="flex items-center gap-2 font-display font-extrabold tracking-tight text-[#0b1e3a]">
             {(() => {
               const w = meritWorld(world);
               return w ? (
@@ -185,7 +186,7 @@ export default function RankingPage() {
                     ) : null;
                   })()}
                   <span className="min-w-0">
-                    <span className="block truncate text-sm font-semibold text-[#0d213f]">
+                    <span className="block truncate text-sm font-semibold text-[#0b1e3a]">
                       {row.displayName || row.username}
                       {row.showRealName && row.displayName !== row.username && (
                         <span className="ml-2 text-xs font-medium text-[#64748b]">
@@ -202,7 +203,7 @@ export default function RankingPage() {
                       {meritBreakdownText(row.byKind, t) || meritEventsText(row.events, t)}
                     </span>
                   </span>
-                  <span className="ml-auto text-sm font-bold text-[#0d213f]">
+                  <span className="ml-auto text-sm font-bold text-[#0b1e3a]">
                     {row.events}
                   </span>
                 </li>
@@ -214,9 +215,9 @@ export default function RankingPage() {
 
       {/* Standing do próprio usuário neste mundo + opt-out. */}
       {me && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader className="pb-2">
-            <CardTitle className="text-base text-[#0d213f]">
+            <CardTitle className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
               {t('rkYourStanding').replace('{world}', worldName(world))}
             </CardTitle>
           </CardHeader>
@@ -225,7 +226,7 @@ export default function RankingPage() {
               {me.hidden ? (
                 t('rkHiddenState')
               ) : me.position ? (
-                <span className="font-semibold text-[#0d213f]">
+                <span className="font-semibold text-[#0b1e3a]">
                   {t('rkPosition').replace('{position}', String(me.position))}
                 </span>
               ) : (
@@ -254,9 +255,9 @@ export default function RankingPage() {
       )}
 
       {/* Caixa de medalhas do usuário (todos os mundos). */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+      <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="text-base text-[#0d213f]">{t('rkMedalsTitle')}</CardTitle>
+          <CardTitle className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">{t('rkMedalsTitle')}</CardTitle>
         </CardHeader>
         <CardContent>
           <MeritMedals medals={medals} />

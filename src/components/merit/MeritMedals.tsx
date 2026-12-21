@@ -45,7 +45,7 @@ export function MeritMedals({ medals }: { medals: MeritMedal[] }) {
         return (
           <li
             key={m.world}
-            className="flex items-center gap-2.5 rounded-2xl border border-amber-300 bg-amber-50 px-3 py-2"
+            className="flex items-center gap-2.5 rounded-full border border-amber-300 bg-amber-50 px-3 py-2"
           >
             {w && (
               <img
@@ -55,7 +55,7 @@ export function MeritMedals({ medals }: { medals: MeritMedal[] }) {
               />
             )}
             <span className="leading-tight">
-              <span className="block text-sm font-semibold text-[#0d213f]">
+              <span className="block text-sm font-semibold text-[#0b1e3a]">
                 {nameKey ? t(nameKey) : m.world}
               </span>
               <span className="block text-xs text-[#64748b]">

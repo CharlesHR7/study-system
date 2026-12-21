@@ -18,7 +18,6 @@ import {
 } from '@/components/forum/ForumTopicActions';
 
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
 export const dynamic = 'force-dynamic';
@@ -51,15 +50,13 @@ export default async function ForumTopicPage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={board ? `/app/forum/${board.slug}` : ROUTES.forum}>
+        <Link href={board ? `/app/forum/${board.slug}` : ROUTES.forum} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" />{' '}
             {board ? <T k={board.nameKey} /> : <T k="fmBackForum" />}
           </Link>
-        </Button>
         <div className="flex flex-wrap items-center gap-2">
           {topic.tag && (
-            <Badge variant="outline" className="border-[#d7dee8] text-[#0d213f]">
+            <Badge variant="outline" className="border-[#d7dee8] text-[#0b1e3a]">
               {forumTagLabel(topic.tag, labels)}
             </Badge>
           )}
@@ -73,7 +70,7 @@ export default async function ForumTopicPage({
             </Badge>
           )}
         </div>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{topic.title}</h1>
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">{topic.title}</h1>
         <p className="text-xs text-[#64748b]">
           {topic.authorName} · {topic.createdAt.toLocaleDateString('en-CA')}
           {topic.editedAt && (
@@ -85,7 +82,7 @@ export default async function ForumTopicPage({
         </p>
       </div>
 
-      <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardContent className="pt-5 space-y-4">
           <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{topic.body}</p>
           <div className="flex flex-wrap items-center gap-2 border-t border-[#eef1f5] pt-3">
@@ -105,9 +102,9 @@ export default async function ForumTopicPage({
       )}
 
       {accepted && (
-        <Card className="rounded-[24px] border-[#15803d] bg-[#f0fdf4] shadow-sm">
+        <Card className="rounded-[20px] border-[#15803d] bg-[#f0fdf4] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-5 space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-[#15803d]">
+            <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#15803d]">
               <BadgeCheck className="h-4 w-4" /> <T k="fmAccepted" />
             </div>
             <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{accepted.body}</p>
@@ -134,7 +131,7 @@ export default async function ForumTopicPage({
 
       <div className="space-y-3">
         {rest.map((r) => (
-          <Card key={r.id} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+          <Card key={r.id} className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="pt-4 space-y-3">
               <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{r.body}</p>
               <div className="flex flex-wrap items-center gap-2">
@@ -162,7 +159,7 @@ export default async function ForumTopicPage({
         ))}
       </div>
 
-      <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardContent className="pt-5">
           <ForumReplyForm topicId={topic.id} />
         </CardContent>

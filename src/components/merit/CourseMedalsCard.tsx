@@ -57,9 +57,9 @@ export default function CourseMedalsCard() {
   }, []);
 
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+    <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="pb-2">
-        <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+        <CardTitle className="flex items-center gap-2 font-display font-extrabold tracking-tight text-[#0b1e3a]">
           <Award className="h-5 w-5 text-[#b8860b]" />
           {t('cmMyMedalsTitle')}
         </CardTitle>
@@ -77,7 +77,7 @@ export default function CourseMedalsCard() {
             return (
               <div key={m.course} className="space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="text-sm font-semibold text-[#0d213f]">{t(reg.nameKey)}</p>
+                  <p className="text-sm font-semibold text-[#0b1e3a]">{t(reg.nameKey)}</p>
                   <p className="text-xs text-[#64748b]">
                     {t('cmMedalBestLabel')} {m.bestPct}% ·{' '}
                     {m.totalAttempts === 1
@@ -94,7 +94,7 @@ export default function CourseMedalsCard() {
                         size="sm"
                         dim={!held.has(tier)}
                       />
-                      <span className="text-[11px] font-semibold text-[#0d213f]">
+                      <span className="text-[11px] font-semibold text-[#0b1e3a]">
                         {t(COURSE_TIER_NAME_KEYS[tier])}
                       </span>
                     </div>
@@ -104,7 +104,7 @@ export default function CourseMedalsCard() {
                   asChild
                   size="sm"
                   variant="outline"
-                  className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+                  className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a] hover:bg-[#e6ebf1]"
                 >
                   <Link href={ROUTES.famCourseSub(m.course, 'mural')}>{t('cmSeeMural')}</Link>
                 </Button>

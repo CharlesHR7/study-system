@@ -260,7 +260,7 @@ export default function StudyChooserPage() {
             onClick={refreshStudent}
             variant="outline"
             size="sm"
-            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+            className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
             disabled={!ready || refreshing}
           >
             <RefreshCw
@@ -273,9 +273,9 @@ export default function StudyChooserPage() {
 
       {/* Find a Question (by ID) result — consumes ?find= from the home */}
       {findId && findResult ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader className="pb-2">
-            <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
+            <CardTitle className="flex items-center justify-between gap-2 font-display text-sm font-extrabold tracking-tight text-[#0b1e3a]">
               <span className="flex items-center gap-2">
                 <Search className="h-4 w-4" />
                 {t('fbQuestionId')}:{' '}
@@ -285,7 +285,7 @@ export default function StudyChooserPage() {
                 type="button"
                 onClick={dismissFind}
                 aria-label="Dismiss"
-                className="rounded-full p-1 text-[#64748b] hover:bg-[#f7f8fa] hover:text-[#0d213f]"
+                className="rounded-full p-1 text-[#64748b] hover:bg-[#f7f8fa] hover:text-[#0b1e3a]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -299,7 +299,7 @@ export default function StudyChooserPage() {
               <>
                 <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748b]">
                   <Badge
-                    className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                    className="gap-1 bg-[#e6ebf1] text-[#0b1e3a] border border-[#d7dee8]"
                     variant="secondary"
                   >
                     {t('fqFound')}
@@ -312,12 +312,12 @@ export default function StudyChooserPage() {
                   ) : null}
                 </div>
 
-                <p className="text-[#0d213f]">{findResult.q.question}</p>
+                <p className="text-[#0b1e3a]">{findResult.q.question}</p>
 
                 <Button
                   asChild
                   size="sm"
-                  className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                  className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
                 >
                   <Link
                     href={`/question/${encodeURIComponent(findResult.q.qid)}`}
@@ -335,7 +335,7 @@ export default function StudyChooserPage() {
                   asChild
                   size="sm"
                   variant="outline"
-                  className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+                  className="rounded-full border-[#d7dee8] bg-white font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
                 >
                   <Link href={ROUTES.plans}>{t('myPlans')}</Link>
                 </Button>
@@ -351,9 +351,9 @@ export default function StudyChooserPage() {
           4/dez/2026): o letreiro em movimento foi aposentado como
           veículo das dicas (banner blindness, sem releitura); a lista
           fica no mesmo sítio, escaneável e re-lível. */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="text-sm text-[#0d213f]">
+          <CardTitle className="font-display text-sm font-extrabold tracking-tight text-[#0b1e3a]">
             {t('hubTipsTitle')}
           </CardTitle>
         </CardHeader>
@@ -378,9 +378,9 @@ export default function StudyChooserPage() {
             <Link key={it.href} href={it.href} className="block">
               <Card
                 className="
-                  relative h-full cursor-pointer overflow-hidden rounded-[30px]
-                  border-[#d7dee8] bg-white backdrop-blur-md
-                  transition-all hover:bg-[#e6ebf1] hover:shadow-md
+                  relative h-full cursor-pointer overflow-hidden rounded-[20px]
+                  border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]
+                  transition-all hover:border-amber-300 hover:shadow-md
                 "
               >
                 {/* Stronger readability overlay inside each card */}
@@ -388,24 +388,24 @@ export default function StudyChooserPage() {
 
                 <div className="relative">
                   <CardHeader className="pb-2">
-                    <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
+                    <CardTitle className="flex items-center justify-between gap-2 font-display text-sm font-extrabold tracking-tight text-[#0b1e3a]">
                       <span className="flex items-center gap-2">
-                        <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                          <Icon className="h-4 w-4 text-[#0d213f]" />
+                        <span className="flex h-8 w-8 items-center justify-center rounded-[10px] bg-[#0b1e3a]">
+                          <Icon className="h-4 w-4 text-amber-400" />
                         </span>
                         <span className="leading-tight">{it.name}</span>
                       </span>
 
                       {!ready ? (
                         <Badge
-                          className="border-[#d7dee8] bg-white text-[#0d213f]"
+                          className="border-[#d7dee8] bg-white text-[#0b1e3a]"
                           variant="outline"
                         >
                           …
                         </Badge>
                       ) : allUnlocked ? (
                         <Badge
-                          className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                          className="gap-1 bg-[#e6ebf1] text-[#0b1e3a] border border-[#d7dee8]"
                           variant="secondary"
                         >
                           <Unlock className="h-3 w-3" />
@@ -413,7 +413,7 @@ export default function StudyChooserPage() {
                         </Badge>
                       ) : (
                         <Badge
-                          className="gap-1 border-[#d7dee8] bg-white text-[#0d213f]"
+                          className="gap-1 border-[#d7dee8] bg-white text-[#0b1e3a]"
                           variant="outline"
                         >
                           <Lock className="h-3 w-3" />
@@ -422,7 +422,7 @@ export default function StudyChooserPage() {
                       )}
                     </CardTitle>
 
-                    <CardDescription className="text-xs text-[#0d213f]">
+                    <CardDescription className="text-xs text-[#0b1e3a]">
                       {it.desc}
                     </CardDescription>
                   </CardHeader>
@@ -430,7 +430,7 @@ export default function StudyChooserPage() {
                   {it.badgeText ? (
                     <div className="px-6 -mt-1">
                       <Badge
-                        className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]"
+                        className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a]"
                         variant="outline"
                       >
                         {it.badgeText}
@@ -440,7 +440,7 @@ export default function StudyChooserPage() {
 
                   <CardFooter className="pt-0">
                     {/* Button is visual; Link already wraps the card */}
-                    <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
+                    <div className="w-full rounded-full bg-[#0b1e3a] py-2 text-center text-sm font-bold text-white">
                       {t('apOpen')}
                     </div>
                   </CardFooter>

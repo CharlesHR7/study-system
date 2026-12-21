@@ -18,10 +18,10 @@ import type { HubPinDescriptor } from '@/lib/hub/constants';
 const KIND_STYLE: Record<HubPinDescriptor['kind'], string> = {
   beginner: 'border-[#d7dee8] bg-[#eef1f5] text-[#64748b]',
   contributor: 'border-[#0b1e3a] bg-[#0b1e3a] text-white',
-  specialist: 'border-[#d97706] bg-[#f59e0b] text-[#0b1e3a]',
+  specialist: 'border-amber-500 bg-amber-500 text-[#0b1e3a]',
   founding: 'border-[#d97706] bg-[#0b1e3a] text-white',
-  moderator: 'border-[#0b1e3a] bg-[#1e3a5f] text-white',
-  admin: 'border-[#0b1e3a] bg-[#0b1e3a] text-[#fbbf24]',
+  moderator: 'border-[#0b1e3a] bg-[#0b1e3a] text-white',
+  admin: 'border-[#0b1e3a] bg-[#0b1e3a] text-amber-400',
   fam: 'border-[#d97706] bg-[#fffbeb] text-[#0b1e3a]',
 };
 

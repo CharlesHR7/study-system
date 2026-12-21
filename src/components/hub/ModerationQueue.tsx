@@ -167,11 +167,11 @@ export function ModerationQueue({
     'rounded-full border border-[#d7dee8] px-3 py-1 text-[11px] font-semibold text-[#475569] transition hover:bg-[#f1f5f9] disabled:opacity-50';
 
   return (
-    <section className="rounded-2xl border border-[#f59e0b]/50 bg-[#fffbeb] p-5">
-      <h2 className="font-display text-base font-bold text-[#0b1e3a]">{t('hbQueueTitle')}</h2>
+    <section className="rounded-[20px] border border-[#f59e0b]/50 bg-[#fffbeb] p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+      <h2 className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">{t('hbQueueTitle')}</h2>
       {error ? <p className="mt-2 text-xs font-medium text-red-600">{error}</p> : null}
 
-      <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+      <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         {t('hbQueueFlags')} ({flags.length})
       </p>
       {flags.length === 0 ? (
@@ -196,7 +196,7 @@ export function ModerationQueue({
 
       {forumFlags && forumFlags.length > 0 && (
         <>
-          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             {t('fmQueueForumFlags')} ({forumFlags.length})
           </p>
           <ul className="mt-1 space-y-2">
@@ -220,7 +220,7 @@ export function ModerationQueue({
 
       {roomFlags && roomFlags.length > 0 && (
         <>
-          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+          <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             {t('rmFlagQueueTitle')} ({roomFlags.length})
           </p>
           <ul className="mt-1 space-y-2">
@@ -241,7 +241,7 @@ export function ModerationQueue({
         </>
       )}
 
-      <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+      <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         {t('hbQueueProposals')} ({proposals.length})
       </p>
       {proposals.length === 0 ? (
@@ -266,7 +266,7 @@ export function ModerationQueue({
         </ul>
       )}
 
-      <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#64748b]">
+      <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         {t('hbQueueModerators')}
       </p>
       {moderators.length === 0 ? (
@@ -301,7 +301,7 @@ export function ModerationQueue({
             type="button"
             disabled={busyId === 'appoint'}
             onClick={appoint}
-            className="rounded-full bg-[#0b1e3a] px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-[#12294d] disabled:opacity-50"
+            className="rounded-full bg-[#0b1e3a] px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-[#0b1e3a] disabled:opacity-50"
           >
             {busyId === 'appoint' ? t('hbWorking') : t('hbModAppoint')}
           </button>

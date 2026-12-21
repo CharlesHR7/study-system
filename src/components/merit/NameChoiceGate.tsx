@@ -110,11 +110,11 @@ export default function NameChoiceGate() {
       aria-modal="true"
       aria-label={t('ncTitle')}
     >
-      <div className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl">
-        <h2 className="text-xl font-bold text-[#0d213f]">{t('ncTitle')}</h2>
+      <div className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[20px] bg-white p-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('ncTitle')}</h2>
         <p className="mt-2 text-sm leading-relaxed text-[#475569]">{t('ncBody')}</p>
 
-        <label className="mt-5 block text-sm font-semibold text-[#0d213f]">
+        <label className="mt-5 block text-sm font-semibold text-[#0b1e3a]">
           {t('ncFullNameLabel')}
           <input
             value={fullName}
@@ -122,7 +122,7 @@ export default function NameChoiceGate() {
             placeholder={t('ncFullNamePlaceholder')}
             maxLength={120}
             autoComplete="name"
-            className={`mt-1.5 w-full rounded-xl border px-3 py-2.5 text-base font-normal text-[#0d213f] outline-none focus:border-[#f59e0b] ${
+            className={`mt-1.5 w-full rounded-xl border px-3 py-2.5 text-base font-normal text-[#0b1e3a] outline-none focus:border-[#f59e0b] ${
               needName ? 'border-[#dc2626]' : 'border-[#d7dee8]'
             }`}
           />
@@ -138,7 +138,7 @@ export default function NameChoiceGate() {
               disabled={!!saving}
               className="block w-full rounded-xl border border-[#d7dee8] bg-white px-4 py-3 text-left transition-colors hover:border-[#f59e0b] hover:bg-[#fff7e8] disabled:opacity-50"
             >
-              <span className="text-sm font-semibold text-[#0d213f]">
+              <span className="text-sm font-semibold text-[#0b1e3a]">
                 {saving === opt.value ? t('ncSaving') : opt.label}
               </span>
               <span className="mt-1 block text-xs leading-relaxed text-[#64748b]">
@@ -160,7 +160,7 @@ export default function NameChoiceGate() {
             type="button"
             onClick={later}
             disabled={!!saving}
-            className="shrink-0 rounded-xl px-3 py-2 text-sm font-semibold text-[#64748b] hover:bg-[#f1f5f9] disabled:opacity-50"
+            className="shrink-0 rounded-full px-3 py-2 text-sm font-semibold text-[#64748b] hover:bg-[#f1f5f9] disabled:opacity-50"
           >
             {t('ncLater')}
           </button>

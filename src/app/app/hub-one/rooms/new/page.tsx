@@ -9,7 +9,6 @@ import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import { NewRoomForm } from '@/components/rooms/RoomControls';
 
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export const dynamic = 'force-dynamic';
@@ -31,16 +30,14 @@ export default async function NewRoomPage() {
   return (
     <div className="space-y-6">
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.hubRooms}>
+        <Link href={ROUTES.hubRooms} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="rmBackToRooms" />
           </Link>
-        </Button>
       </div>
 
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader>
-          <CardTitle className="text-base text-[#0d213f]">
+          <CardTitle className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <T k="rmNewRoom" />
           </CardTitle>
         </CardHeader>

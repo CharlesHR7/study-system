@@ -70,21 +70,22 @@ export default async function MyHangarPage() {
   return (
     <div className="py-2">
       <div className="space-y-8">
-        <div className="space-y-1">
-          <div className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
+        <section className="rounded-[24px] bg-[#0b1e3a] p-6 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-8">
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Hangar 101</div>
+          <h1 className="mt-2 font-display text-3xl font-black tracking-tight">
             <T k="stMyHangarT" />
-          </div>
-          <div className="text-base font-semibold text-[#0d213f]">
+          </h1>
+          <div className="mt-2 text-base font-semibold text-slate-100">
             <T k="mhSub" />
           </div>
-          <p className="max-w-2xl text-sm leading-relaxed text-[#64748b]">
+          <p className="mt-1 max-w-2xl text-sm leading-relaxed text-slate-300">
             <T k="mhIntro" />
           </p>
-        </div>
+        </section>
 
         <Section titleKey="mhActiveT" descKey="mhActiveD">
           {model.active.length === 0 ? (
-            <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 text-sm leading-relaxed text-[#64748b]">
+            <div className="rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 text-sm leading-relaxed text-[#64748b]">
               <T k="mhNoActive" />
             </div>
           ) : (

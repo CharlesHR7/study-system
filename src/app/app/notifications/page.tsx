@@ -64,12 +64,15 @@ export default async function NotificationsPage() {
           </Link>
         </Button>
       </div>
-      <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-        <Mail className="h-6 w-6 text-[#f59e0b]" />
-        <T k="ntTitle" />
-      </h1>
+      <section className="rounded-[24px] bg-[#0b1e3a] p-6 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-8">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Hangar 101</div>
+        <h1 className="mt-2 flex items-center gap-2 font-display text-3xl font-black tracking-tight">
+          <Mail className="h-7 w-7 text-amber-400" />
+          <T k="ntTitle" />
+        </h1>
+      </section>
       {rows.length === 0 ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-6 text-sm text-[#64748b]">
             <T k="ntEmpty" />
           </CardContent>

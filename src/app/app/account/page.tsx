@@ -360,7 +360,7 @@ export default function MyAccountPage() {
           onClick={refresh}
           variant="outline"
           size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a] hover:bg-[#e6ebf1]"
           disabled={!ready}
         >
           <RefreshCw className="h-4 w-4 mr-2" />
@@ -368,22 +368,23 @@ export default function MyAccountPage() {
         </Button>
       </div>
 
-      <div>
-        <h1 className="text-2xl font-semibold text-[#0d213f]">{t('myAccount')}</h1>
-        <p className="text-sm text-[#64748b]">{t('acnProfileSettings')} · {t('acnPurchasesAccess')} · {t('acnBillingTitle')} · {t('acnAchievementsTitle')}</p>
-      </div>
+      <section className="rounded-[24px] bg-[#0b1e3a] p-6 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-8">
+        <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">{t('acnAccountSection')}</div>
+        <h1 className="mt-2 font-display text-3xl font-black tracking-tight">{t('myAccount')}</h1>
+        <p className="mt-2 text-[15px] leading-relaxed text-slate-200">{t('acnProfileSettings')} · {t('acnPurchasesAccess')} · {t('acnBillingTitle')} · {t('acnAchievementsTitle')}</p>
+      </section>
 
       {!ready ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="px-5 py-6 text-sm text-[#64748b]">{t('acnLoading')}</CardContent>
         </Card>
       ) : loadError || !data ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-3 px-5 py-6 text-sm text-[#64748b]">
             <p>{t('acnLoadError')}</p>
             <Button
               size="sm"
-              className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
               onClick={refresh}
             >
               {t('plTryAgain')}
@@ -402,7 +403,7 @@ export default function MyAccountPage() {
 
           {/* ── (a) PROFILE & SETTINGS ──────────────────────────── */}
           <section id="profile" className="space-y-4 scroll-mt-28">
-          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnProfileSettings')}</h2>
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnProfileSettings')}</h2>
 
           {/* Convite dispensável (sem gate): só aparece enquanto não
               houver nome legal guardado. Quem dispensa não volta a
@@ -425,23 +426,23 @@ export default function MyAccountPage() {
             </div>
           )}
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('acnAccountSection')}</CardTitle>
+              <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{t('acnAccountSection')}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <dl className="grid gap-3 sm:grid-cols-3">
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnName')}</dt>
-                  <dd className="text-sm font-medium text-[#0d213f]">{data.user.name || '—'}</dd>
+                  <dd className="text-sm font-medium text-[#0b1e3a]">{data.user.name || '—'}</dd>
                 </div>
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnEmail')}</dt>
-                  <dd className="text-sm font-medium text-[#0d213f]">{data.user.email}</dd>
+                  <dd className="text-sm font-medium text-[#0b1e3a]">{data.user.email}</dd>
                 </div>
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnMemberSince')}</dt>
-                  <dd className="text-sm font-medium text-[#0d213f]">{fmtDate(data.user.memberSince) || '—'}</dd>
+                  <dd className="text-sm font-medium text-[#0b1e3a]">{fmtDate(data.user.memberSince) || '—'}</dd>
                 </div>
               </dl>
 
@@ -467,7 +468,7 @@ export default function MyAccountPage() {
               </div>
 
               <div className="border-t border-[#e6ebf1] pt-4 text-sm text-[#334155]">
-                <span className="font-semibold text-[#0d213f]">{t('hdrLanguage')}</span>
+                <span className="font-semibold text-[#0b1e3a]">{t('hdrLanguage')}</span>
                 {' · '}
                 <span className="text-[#64748b]">{t('acnLangNote')}</span>
               </div>
@@ -483,12 +484,12 @@ export default function MyAccountPage() {
               detalhe de direitos dentro de <details> e o grant de
               revisor como linha discreta. */}
           <section className="space-y-4">
-          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnPurchasesAccess')}</h2>
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnPurchasesAccess')}</h2>
           <PlansSection hideRefreshButton refreshSignal={plansRefreshSignal} />
 
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('acnAccessTitle')}</CardTitle>
+              <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{t('acnAccessTitle')}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               {paidItems.length === 0 && !standaloneLogbook && !data.reviewer.active ? (
@@ -497,13 +498,13 @@ export default function MyAccountPage() {
                 <>
                 {(paidItems.length > 0 || standaloneLogbook) && (
                 <details>
-                  <summary className="cursor-pointer text-sm font-semibold text-[#0d213f]">
+                  <summary className="cursor-pointer text-sm font-semibold text-[#0b1e3a]">
                     {t('acnAccessDetails')}
                   </summary>
                 <ul className="divide-y divide-[#eef1f5]">
                   {paidItems.map((a) => (
                     <li key={a.licenseId} className="flex flex-wrap items-center justify-between gap-2 py-2">
-                      <span className="text-sm font-medium text-[#0d213f]">{licenceTitle(a.licenseId)}</span>
+                      <span className="text-sm font-medium text-[#0b1e3a]">{licenceTitle(a.licenseId)}</span>
                       <span className="flex items-center gap-2 text-xs text-[#64748b]">
                         <Badge className="rounded-full border border-amber-300 bg-amber-100 text-amber-800">PREMIUM</Badge>
                         {planTypeLabel(a.planType) && <span>{planTypeLabel(a.planType)}</span>}
@@ -524,7 +525,7 @@ export default function MyAccountPage() {
 
                   {standaloneLogbook && (
                     <li className="flex flex-wrap items-center justify-between gap-2 py-2">
-                      <span className="text-sm font-medium text-[#0d213f]">{t('acnLogbookAccess')}</span>
+                      <span className="text-sm font-medium text-[#0b1e3a]">{t('acnLogbookAccess')}</span>
                       <span className="text-xs text-[#64748b]">
                         {fmtDate(standaloneLogbook.grantedAt)
                           ? `${t('acnActiveSince')} ${fmtDate(standaloneLogbook.grantedAt)}`
@@ -559,11 +560,11 @@ export default function MyAccountPage() {
                   a página fica exatamente como era antes do histórico. */}
               {(data.purchases ?? []).length > 0 && (
                 <div className="border-t border-[#e6ebf1] pt-3">
-                  <div className="text-sm font-semibold text-[#0d213f]">{t('acnPurchaseHistory')}</div>
+                  <div className="text-sm font-semibold text-[#0b1e3a]">{t('acnPurchaseHistory')}</div>
                   <ul className="divide-y divide-[#eef1f5]">
                     {(data.purchases ?? []).map((p) => (
                       <li key={p.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
-                        <span className="text-sm font-medium text-[#0d213f]">{purchaseTitle(p.productKey)}</span>
+                        <span className="text-sm font-medium text-[#0b1e3a]">{purchaseTitle(p.productKey)}</span>
                         <span className="flex flex-wrap items-center gap-2 text-xs text-[#64748b]">
                           <Badge className={purchaseStatusCls(p.status)}>
                             {purchaseStatusLabel(p.status)}
@@ -599,10 +600,10 @@ export default function MyAccountPage() {
 
           {/* ── (c) BILLING ─────────────────────────────────────── */}
           <section id="billing" className="space-y-4 scroll-mt-28">
-          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnBillingTitle')}</h2>
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnBillingTitle')}</h2>
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('acnBillingTitle')}</CardTitle>
+              <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{t('acnBillingTitle')}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               {data.billing.hasStripeCustomer ? (
@@ -625,7 +626,7 @@ export default function MyAccountPage() {
               já vivem dentro dele). A mudança do ProgressCard para
               os Learning Spaces é a Etapa 3 — aqui ele NÃO sai. */}
           <section id="achievements" className="space-y-4 scroll-mt-28">
-          <h2 className="text-xl font-semibold text-[#0d213f]">{t('acnAchievementsTitle')}</h2>
+          <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnAchievementsTitle')}</h2>
           <p className="text-sm text-[#64748b]">{t('acnAchSummary')}</p>
           {/* ── MERIT BADGES (caixa de medalhas) ──────────────────
               Badges de mérito por licença (ranking Top 10) + o
@@ -660,9 +661,9 @@ export default function MyAccountPage() {
           </section>
 
           {/* ── HUB ONE ─────────────────────────────────────────── */}
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="flex flex-wrap items-center gap-2 text-[#0d213f]">
+              <CardTitle className="flex flex-wrap items-center gap-2 font-display font-extrabold tracking-tight text-[#0b1e3a]">
                 {t('acnHubTitle')}
                 <LevelPins pins={data.hub.pins} />
               </CardTitle>
@@ -670,7 +671,7 @@ export default function MyAccountPage() {
             <CardContent className="space-y-4">
               <div className="text-sm text-[#334155]">
                 <span className="text-[#64748b]">{t('acnHubTitle')} — </span>
-                <span className="font-semibold text-[#0d213f]">{levelLabel}</span>
+                <span className="font-semibold text-[#0b1e3a]">{levelLabel}</span>
               </div>
 
               {/* Validade do moderador fundador ao lado do status (o pin
@@ -680,7 +681,7 @@ export default function MyAccountPage() {
                 data.reviewer.active &&
                 fmtDate(data.reviewer.expiresAt) && (
                   <p className="text-sm text-[#334155]">
-                    <span className="font-medium text-[#0d213f]">{t('hbFoundingMod')}</span>
+                    <span className="font-medium text-[#0b1e3a]">{t('hbFoundingMod')}</span>
                     {' — '}
                     {t('acnValidUntil')} {fmtDate(data.reviewer.expiresAt)}
                   </p>
@@ -689,19 +690,19 @@ export default function MyAccountPage() {
               <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnPoints')}</dt>
-                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.pointsBalance}</dd>
+                  <dd className="text-lg font-semibold text-[#0b1e3a]">{data.hub.pointsBalance}</dd>
                 </div>
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnValidated')}</dt>
-                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.validatedTotal}</dd>
+                  <dd className="text-lg font-semibold text-[#0b1e3a]">{data.hub.validatedTotal}</dd>
                 </div>
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnPosts')}</dt>
-                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.postsCount}</dd>
+                  <dd className="text-lg font-semibold text-[#0b1e3a]">{data.hub.postsCount}</dd>
                 </div>
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnCouponCredit')}</dt>
-                  <dd className="text-lg font-semibold text-[#0d213f]">
+                  <dd className="text-lg font-semibold text-[#0b1e3a]">
                     C${(data.hub.couponCreditCents / 100).toFixed(2)}
                   </dd>
                 </div>
@@ -715,15 +716,15 @@ export default function MyAccountPage() {
                   <dl className="mt-2 grid grid-cols-3 gap-3">
                     <div>
                       <dt className="text-xs text-[#64748b]">{t('fmStatAccepted')}</dt>
-                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.accepted}</dd>
+                      <dd className="text-lg font-semibold text-[#0b1e3a]">{data.forum.accepted}</dd>
                     </div>
                     <div>
                       <dt className="text-xs text-[#64748b]">{t('fmStatTopics')}</dt>
-                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.topics}</dd>
+                      <dd className="text-lg font-semibold text-[#0b1e3a]">{data.forum.topics}</dd>
                     </div>
                     <div>
                       <dt className="text-xs text-[#64748b]">{t('fmStatFollowing')}</dt>
-                      <dd className="text-lg font-semibold text-[#0d213f]">{data.forum.following}</dd>
+                      <dd className="text-lg font-semibold text-[#0b1e3a]">{data.forum.following}</dd>
                     </div>
                   </dl>
                 </div>
@@ -764,9 +765,9 @@ export default function MyAccountPage() {
           </Card>
 
           {/* ── LOGBOOK ─────────────────────────────────────────── */}
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('acnLogbookTitle')}</CardTitle>
+              <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{t('acnLogbookTitle')}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               {data.logbooks.length === 0 && deviceEntries === 0 ? (
@@ -775,21 +776,21 @@ export default function MyAccountPage() {
                 <ul className="divide-y divide-[#eef1f5]">
                   {data.logbooks.map((lb, i) => (
                     <li key={`${lb.licenceKey ?? 'x'}-${i}`} className="flex flex-wrap items-center justify-between gap-2 py-2">
-                      <span className="text-sm font-medium text-[#0d213f]">
+                      <span className="text-sm font-medium text-[#0b1e3a]">
                         {lb.licenceKey ? licenceTitle(lb.licenceKey) : t('acnLogbookTitle')}
                       </span>
                       <span className="text-xs text-[#64748b]">
-                        {t('acnSignatories')}: <span className="text-[#0d213f]">{lb.signatoriesVerified}/{lb.signatoriesTotal}</span> {t('acnVerified')}
-                        {' · '}<span className="text-[#0d213f]">{lb.tasksSigned}</span> {t('acnTasksSigned')}
+                        {t('acnSignatories')}: <span className="text-[#0b1e3a]">{lb.signatoriesVerified}/{lb.signatoriesTotal}</span> {t('acnVerified')}
+                        {' · '}<span className="text-[#0b1e3a]">{lb.tasksSigned}</span> {t('acnTasksSigned')}
                         {lb.tasksPending > 0 && (
-                          <>{' · '}<span className="text-[#0d213f]">{lb.tasksPending}</span> {t('acnTasksPending')}</>
+                          <>{' · '}<span className="text-[#0b1e3a]">{lb.tasksPending}</span> {t('acnTasksPending')}</>
                         )}
                       </span>
                     </li>
                   ))}
                   {deviceEntries > 0 && (
                     <li className="flex flex-wrap items-center justify-between gap-2 py-2">
-                      <span className="text-sm font-medium text-[#0d213f]">{t('acnLogbookEntriesDevice')}</span>
+                      <span className="text-sm font-medium text-[#0b1e3a]">{t('acnLogbookEntriesDevice')}</span>
                       <span className="text-xs text-[#64748b]">{deviceEntries}</span>
                     </li>
                   )}
@@ -803,16 +804,16 @@ export default function MyAccountPage() {
               página. Render condicional de verdade: quem não é admin
               (isSiteAdmin calculado no servidor) não recebe nada no DOM. */}
           {data.admin?.isSiteAdmin && (
-            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
               <CardHeader className="pb-2">
-                <CardTitle className="text-[#0d213f]">{t('acnAdminPanel')}</CardTitle>
+                <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{t('acnAdminPanel')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <p className="text-sm text-[#64748b]">{t('acnAdminPanelBody')}</p>
                 <Button
                   asChild
                   size="sm"
-                  className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                  className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
                 >
                   <Link href="/app/admin">{t('acnAdminPanel')}</Link>
                 </Button>
@@ -871,11 +872,11 @@ function ChangePassword() {
   }
 
   const inputCls =
-    'w-full rounded-xl border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#0d213f] outline-none focus:border-[#0b1e3a]';
+    'w-full rounded-xl border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#0b1e3a] outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/30';
 
   return (
     <div className="space-y-3">
-      <div className="text-sm font-semibold text-[#0d213f]">{t('acnPasswordTitle')}</div>
+      <div className="text-sm font-semibold text-[#0b1e3a]">{t('acnPasswordTitle')}</div>
 
       <div className="grid gap-3 sm:grid-cols-3">
         <label className="block">
@@ -913,7 +914,7 @@ function ChangePassword() {
       <div className="flex flex-wrap items-center gap-3">
         <Button
           size="sm"
-          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+          className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
           onClick={submit}
           disabled={saving || !current || !next || !confirm}
         >
@@ -953,7 +954,7 @@ function ManageBilling() {
     <div className="flex flex-wrap items-center gap-3">
       <Button
         size="sm"
-        className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+        className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
         onClick={open}
         disabled={opening}
       >

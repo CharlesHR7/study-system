@@ -10,8 +10,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
 const inputCls =
-  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
-const labelCls = 'block text-xs font-semibold uppercase tracking-wide text-[#0d213f] mb-1';
+  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]';
+const labelCls = 'block text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309] mb-1';
 
 type Similar = { topicId: string; title: string; inReply: boolean };
 
@@ -98,11 +98,11 @@ export function ForumNewTopicForm({
       </div>
 
       {similars.length > 0 && (
-        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-[#92400e]">
+        <div className="rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#92400e]">
             {t('fmSimilar')}
           </p>
-          <ul className="space-y-1 text-sm text-[#0d213f]">
+          <ul className="space-y-1 text-sm text-[#0b1e3a]">
             {similars.map((s) => (
               <li key={s.topicId}>
                 <Link href={`/app/forum/topic/${s.topicId}`} target="_blank" className="font-medium underline">
@@ -147,7 +147,7 @@ export function ForumNewTopicForm({
         <Button
           type="submit"
           disabled={busy}
-          className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-amber-500 px-5 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-50"
         >
           {busy ? t('fmPosting') : t('fmPost')}
         </Button>

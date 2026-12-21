@@ -40,13 +40,11 @@ export default async function ForumBoardPage({
   return (
     <div className="mx-auto max-w-4xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={ROUTES.forum}>
+        <Link href={ROUTES.forum} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="fmBackForum" />
           </Link>
-        </Button>
-        <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          <MessagesSquare className="h-6 w-6 text-[#d97706]" />
+        <h1 className="flex items-center gap-2 font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
+          <MessagesSquare className="h-6 w-6 text-[#b45309]" />
           <T k={board.nameKey} />
           {board.houseOnly && (
             <Badge variant="outline" className="border-[#f59e0b] bg-[#fef3c7] text-[#92400e]">
@@ -61,7 +59,7 @@ export default async function ForumBoardPage({
 
       {canPost && (
         <div>
-          <Button asChild className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56]">
+          <Button asChild className="rounded-full bg-amber-500 px-5 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={`/app/forum/${board.slug}/new`}>
               <PenLine className="h-4 w-4" /> <T k="fmNewTopic" />
             </Link>
@@ -70,7 +68,7 @@ export default async function ForumBoardPage({
       )}
 
       {topics.length === 0 ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-6 text-sm text-[#64748b]">
             <T k="fmBoardEmpty" />
           </CardContent>
@@ -82,7 +80,7 @@ export default async function ForumBoardPage({
               devia ter de voltar ao topo para abrir o seu tópico. */}
           {canPost && topics.length >= 6 && (
             <div>
-              <Button asChild className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56]">
+              <Button asChild className="rounded-full bg-amber-500 px-5 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400">
                 <Link href={`/app/forum/${board.slug}/new`}>
                   <PenLine className="h-4 w-4" /> <T k="fmNewTopic" />
                 </Link>

@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 import { redirect } from 'next/navigation';
 import {
   ArrowLeft,
@@ -33,9 +32,9 @@ function SectionCard({
   children: React.ReactNode;
 }) {
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+    <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="pb-2">
-        <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+        <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
           {icon}
           {title}
         </CardTitle>
@@ -78,12 +77,10 @@ export default async function HubHowItWorksPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href="/app/hub-one">
+        <Link href="/app/hub-one" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="hbBackToHubOne" />
           </Link>
-        </Button>
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
           <T k="cfTitle" />
         </h1>
         <p className="text-sm text-[#334155] max-w-2xl">
@@ -99,16 +96,16 @@ export default async function HubHowItWorksPage() {
         title={<T k="cfKindsTitle" />}
       >
         <div className="grid gap-4 sm:grid-cols-2">
-          <div className="rounded-2xl border border-[#f59e0b]/50 bg-[#fef3c7]/40 px-4 py-3">
-            <p className="flex items-center gap-2 font-semibold text-[#0d213f]">
+          <div className="rounded-[20px] border border-[#f59e0b]/50 bg-[#fef3c7]/40 px-4 py-3">
+            <p className="flex items-center gap-2 font-semibold text-[#0b1e3a]">
               <HelpCircle className="h-4 w-4 text-[#d97706]" /> <T k="cfKindQTitle" />
             </p>
             <p className="mt-1">
               <T k="cfKindQBody" />
             </p>
           </div>
-          <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-            <p className="flex items-center gap-2 font-semibold text-[#0d213f]">
+          <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
+            <p className="flex items-center gap-2 font-semibold text-[#0b1e3a]">
               <Wrench className="h-4 w-4" /> <T k="cfKindSTitle" />
             </p>
             <p className="mt-1">
@@ -126,7 +123,7 @@ export default async function HubHowItWorksPage() {
         <ol className="space-y-2">
           {flowKeys.map((k, i) => (
             <li key={k} className="flex items-start gap-2">
-              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0b1e3a] text-[11px] font-bold text-white">
+              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0b1e3a] font-display text-[11px] font-extrabold text-amber-400">
                 {i + 1}
               </span>
               <span>
@@ -144,13 +141,13 @@ export default async function HubHowItWorksPage() {
         title={<T k="cfLayersTitle" />}
       >
         <p>
-          <strong className="text-[#0d213f]">
+          <strong className="text-[#0b1e3a]">
             <T k="cfLayerSignalTitle" />
           </strong>{' '}
           <T k="cfLayerSignalBody" />
         </p>
         <p>
-          <strong className="text-[#0d213f]">
+          <strong className="text-[#0b1e3a]">
             <T k="cfLayerFinalTitle" />
           </strong>{' '}
           <T k="cfLayerFinalBody" />
@@ -183,7 +180,7 @@ export default async function HubHowItWorksPage() {
             <div key={row.nameKey} className="flex flex-wrap items-start gap-2">
               <span className="min-w-44">
                 <LevelPins pins={row.pins} />{' '}
-                <strong className="text-[#0d213f]">
+                <strong className="text-[#0b1e3a]">
                   <T k={row.nameKey} />
                 </strong>
               </span>
@@ -209,7 +206,7 @@ export default async function HubHowItWorksPage() {
       </SectionCard>
 
       {/* Nota de segurança */}
-      <div className="rounded-2xl border border-[#fecaca] bg-[#fef2f2] px-4 py-3 text-sm text-[#7f1d1d]">
+      <div className="rounded-[20px] border border-[#fecaca] bg-[#fef2f2] px-4 py-3 text-sm text-[#7f1d1d]">
         <strong>
           <T k="cfSafetyTitle" />
         </strong>{' '}

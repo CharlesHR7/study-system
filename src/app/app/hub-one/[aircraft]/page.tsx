@@ -87,7 +87,7 @@ export default async function HubAircraftPage({
       className={
         filter === value
           ? 'rounded-full bg-[#0b1e3a] text-white px-3.5 py-1.5 text-xs font-semibold'
-          : 'rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0d213f] hover:bg-[#f7f8fa]'
+          : 'rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]'
       }
     >
       <T k={key} />
@@ -97,13 +97,11 @@ export default async function HubAircraftPage({
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={ROUTES.hubCases}>
+        <Link href={ROUTES.hubCases} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="hbBackToCases" />
           </Link>
-        </Button>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h1 className="flex flex-wrap items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+          <h1 className="flex flex-wrap items-center gap-2 font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
             {meta.name}
             {!meta.official && (
               <Badge className="border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
@@ -111,7 +109,7 @@ export default async function HubAircraftPage({
               </Badge>
             )}
           </h1>
-          <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
+          <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Link href={`/app/hub-one/${aircraft}/new`}>
               <PenLine className="h-4 w-4 mr-2" /> <T k="hbShareHub" />
             </Link>
@@ -130,12 +128,12 @@ export default async function HubAircraftPage({
           href={`${ROUTES.hubQueue}?aircraft=${aircraft}`}
           className="block transition hover:-translate-y-0.5"
         >
-          <div className="flex items-center justify-between gap-3 rounded-[26px] border border-[#f59e0b] bg-[#fef3c7] p-4 shadow-sm">
+          <div className="flex items-center justify-between gap-3 rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] p-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <span className="flex items-center gap-2 text-sm font-semibold text-[#92400e]">
               <ShieldCheck className="h-5 w-5 text-[#d97706]" />
               {pendingHere} <T k={pendingHere === 1 ? 'hbQueueWaiting1' : 'hbQueueWaitingN'} />
             </span>
-            <span className="rounded-full bg-[#f59e0b] px-2.5 py-0.5 text-xs font-bold text-white">
+            <span className="rounded-full bg-amber-500 px-2.5 py-0.5 font-display text-xs font-extrabold text-[#0b1e3a]">
               {pendingHere}
             </span>
           </div>
@@ -143,9 +141,9 @@ export default async function HubAircraftPage({
       )}
 
       {myProfile.isModerator && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader className="pb-2">
-            <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
               <ShieldCheck className="h-5 w-5" />
               <T k="hbManageSpace" />
             </CardTitle>
@@ -182,8 +180,8 @@ export default async function HubAircraftPage({
       </div>
 
       {posts.length === 0 ? (
-        <div className="rounded-[30px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] px-6 py-10 text-center">
-          <p className="text-sm font-semibold text-[#0d213f]">
+        <div className="rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] px-6 py-10 text-center">
+          <p className="text-sm font-semibold text-[#0b1e3a]">
             <T k="hbNoPosts" />
           </p>
           <p className="mt-1 text-sm text-[#64748b]">
@@ -199,7 +197,7 @@ export default async function HubAircraftPage({
               <Link
                 key={p.id}
                 href={`/app/hub-one/${aircraft}/${p.id}`}
-                className="block rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 hover:bg-[#f7f8fa]"
+                className="block rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] px-4 py-3 hover:bg-[#f7f8fa]"
               >
                 <div className="flex flex-wrap items-center gap-2">
                   {isQuestion ? (
@@ -207,7 +205,7 @@ export default async function HubAircraftPage({
                       <HelpCircle className="h-3 w-3" /> <T k="hbKindQuestion" />
                     </Badge>
                   ) : (
-                    <Badge className="gap-1 border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+                    <Badge className="gap-1 border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a]" variant="outline">
                       <Wrench className="h-3 w-3" /> <T k="hbKindSolution" />
                     </Badge>
                   )}
@@ -230,11 +228,11 @@ export default async function HubAircraftPage({
                     </Badge>
                   )}
                   {p.ataChapter && (
-                    <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+                    <Badge className="border-[#d7dee8] bg-[#f7f8fa] font-mono text-[#0b1e3a]" variant="outline">
                       ATA {p.ataChapter}
                     </Badge>
                   )}
-                  <span className="text-sm font-semibold text-[#0d213f]">{p.title}</span>
+                  <span className="text-sm font-semibold text-[#0b1e3a]">{p.title}</span>
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-[#64748b]">
                   <span>

@@ -234,7 +234,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
 
   if (rows.length === 0) {
     return (
-      <div className="rounded-[30px] border border-[#d7dee8] bg-white px-6 py-6 text-sm text-[#64748b] shadow-sm">
+      <div className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] px-6 py-6 text-sm text-[#64748b]">
         {t('ntEmpty')}
       </div>
     );
@@ -248,7 +248,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return (
           <div
             key={n.id}
-            className={`rounded-[24px] border px-5 py-4 shadow-sm transition ${
+            className={`rounded-[20px] border px-5 py-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition ${
               read
                 ? 'border-[#d7dee8] bg-white'
                 : 'border-[#f59e0b] bg-[#fffbeb]'
@@ -266,7 +266,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
                   <span
                     className={`block text-sm ${
                       open ? '' : 'truncate '
-                    }${read ? 'font-medium text-[#334155]' : 'font-bold text-[#0d213f]'}`}
+                    }${read ? 'font-medium text-[#334155]' : 'font-bold text-[#0b1e3a]'}`}
                   >
                     {displayTitle(n)}
                   </span>
@@ -282,7 +282,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
                 {n.kind !== 'feedback_handled' && (
                   <Link
                     href={n.url}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-[#0d213f] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#16305c]"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-[#0b1e3a] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#16305c]"
                   >
                     {linkLabel(n)}
                     <ArrowRight className="h-3.5 w-3.5" />

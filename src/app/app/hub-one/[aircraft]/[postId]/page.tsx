@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 import { notFound, redirect } from 'next/navigation';
 import {
   ArrowLeft,
@@ -50,7 +49,7 @@ function Section({
 }) {
   return (
     <div className="space-y-1">
-      <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-[#0d213f]">
+      <h3 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         {icon}
         {title}
       </h3>
@@ -174,9 +173,9 @@ export default async function HubPostPage({
     );
     if (check.ok) {
       validateUi = (
-        <Card className="rounded-[30px] border-[#bbf7d0] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#bbf7d0] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader className="pb-2">
-            <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
               <ShieldCheck className="h-5 w-5 text-[#15803d]" />
               <T k="hbModeratorPanel" />
             </CardTitle>
@@ -197,7 +196,7 @@ export default async function HubPostPage({
               ? 'hbReasonReporter'
               : 'hbReasonRole';
       validateUi = (
-        <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#64748b]">
+        <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#64748b]">
           <T k="hbCannotValidate" /> <T k={reasonKey} />
         </div>
       );
@@ -207,18 +206,16 @@ export default async function HubPostPage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={`/app/hub-one/${aircraft}`}>
+        <Link href={`/app/hub-one/${aircraft}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="hbBackToAircraft" vars={{ name: meta.name }} />
           </Link>
-        </Button>
         <div className="flex flex-wrap items-center gap-2">
           {isQuestion ? (
             <Badge className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
               <HelpCircle className="h-3 w-3" /> <T k="hbKindQuestion" />
             </Badge>
           ) : (
-            <Badge className="gap-1 border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+            <Badge className="gap-1 border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a]" variant="outline">
               <Wrench className="h-3 w-3" /> <T k="hbKindSolution" />
             </Badge>
           )}
@@ -241,12 +238,12 @@ export default async function HubPostPage({
             </Badge>
           )}
           {post.ataChapter && (
-            <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+            <Badge className="border-[#d7dee8] bg-[#f7f8fa] font-mono text-[#0b1e3a]" variant="outline">
               ATA {post.ataChapter}
             </Badge>
           )}
         </div>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{post.title}</h1>
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">{post.title}</h1>
         <p className="text-xs text-[#64748b]">
           <T k="hbBy" /> {hubDisplayName(post.author)}{' '}
           <LevelPins pins={pinsByUser.get(post.author.id) ?? []} /> ·{' '}
@@ -287,11 +284,11 @@ export default async function HubPostPage({
 
       {/* Solução convertida: de onde ela veio */}
       {!isQuestion && post.sourceQuestion && (
-        <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#334155]">
+        <div className="rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#334155]">
           <T k="hbFromQuestion" />{' '}
           <Link
             href={`/app/hub-one/${aircraft}/${post.sourceQuestion.id}`}
-            className="font-medium text-[#1d4ed8] underline"
+            className="font-medium text-[#b45309] underline"
           >
             <T k="hbViewQuestion" />
           </Link>
@@ -301,12 +298,12 @@ export default async function HubPostPage({
       {/* Estado da pergunta: nomeação pendente do crédito (âmbar) ou
           já creditada/convertida (verde). */}
       {isResolved && !post.convertedSolution && (
-        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
+        <div className="rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
           <T k="hbAwaitingValidation" />
         </div>
       )}
       {isResolved && post.convertedSolution && (
-        <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
+        <div className="rounded-[20px] border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
           <T k="hbResolvedBanner" />
         </div>
       )}
@@ -324,7 +321,7 @@ export default async function HubPostPage({
 
       {/* Validation status */}
       {validated && activeValidation && (
-        <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
+        <div className="rounded-[20px] border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
           <span className="font-semibold">
             <T k="hbFinallyValidated" />
           </span>{' '}
@@ -354,7 +351,7 @@ export default async function HubPostPage({
         </div>
       )}
       {annulledValidation && (
-        <div className="rounded-2xl border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm text-[#7f1d1d]">
+        <div className="rounded-[20px] border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm text-[#7f1d1d]">
           <T k="hbAnnulledA" />{' '}
           <strong>
             <T k="hbAnnulledStrong" />
@@ -364,7 +361,7 @@ export default async function HubPostPage({
       )}
 
       {/* Structured body */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardContent className="space-y-5 pt-6">
           <Section icon={<CircleCheck className="h-4 w-4" />} title={<T k="hbSymptom" />}>
             {post.symptom}
@@ -397,14 +394,14 @@ export default async function HubPostPage({
 
       {/* Resposta vencedora fixada (pergunta resolvida) */}
       {isQuestion && winningReply && (
-        <Card className="rounded-[30px] border-[#bbf7d0] bg-[#f0fdf4] shadow-sm">
+        <Card className="rounded-[20px] border-[#bbf7d0] bg-[#f0fdf4] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-2 pt-5">
-            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-[#15803d]">
+            <h3 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#15803d]">
               <CheckCircle2 className="h-4 w-4" />
               <T k="hbWinningAnswer" />
             </h3>
             <div className="text-xs text-[#64748b]">
-              <span className="font-semibold text-[#0d213f]">{hubDisplayName(winningReply.author)}</span>{' '}
+              <span className="font-semibold text-[#0b1e3a]">{hubDisplayName(winningReply.author)}</span>{' '}
               <LevelPins pins={pinsByUser.get(winningReply.authorId) ?? []} /> ·{' '}
               {winningReply.createdAt.toLocaleDateString('en-CA')}
               {replyEditedMap.has(winningReply.id) && (
@@ -425,7 +422,7 @@ export default async function HubPostPage({
       {/* Worked-for-me signal — só em soluções; na pergunta, o sinal é
           a resposta marcada como "a que funcionou". */}
       {!isQuestion && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-[#f7f8fa] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-5 space-y-2">
             <WorkedButton postId={post.id} initialMarked={myMark} initialCount={post.workedMarks.length} />
             <p className="text-xs text-[#64748b]">
@@ -440,7 +437,7 @@ export default async function HubPostPage({
 
       {/* Replies */}
       <div className="space-y-3">
-        <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+        <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           <T k="hbReplies" /> ({post.replies.length})
         </h2>
         {post.replies.map((r) => {
@@ -450,13 +447,13 @@ export default async function HubPostPage({
               key={r.id}
               className={
                 isWinning
-                  ? 'rounded-2xl border border-[#bbf7d0] bg-[#f0fdf4] px-4 py-3'
-                  : 'rounded-2xl border border-[#d7dee8] bg-white px-4 py-3'
+                  ? 'rounded-[20px] border border-[#bbf7d0] bg-[#f0fdf4] px-4 py-3 shadow-[0_8px_28px_rgba(13,33,63,0.05)]'
+                  : 'rounded-[20px] border border-[#d7dee8] bg-white px-4 py-3 shadow-[0_8px_28px_rgba(13,33,63,0.05)]'
               }
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="text-xs text-[#64748b]">
-                  <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span>{' '}
+                  <span className="font-semibold text-[#0b1e3a]">{hubDisplayName(r.author)}</span>{' '}
                   <LevelPins pins={pinsByUser.get(r.authorId) ?? []} /> ·{' '}
                   {r.createdAt.toLocaleDateString('en-CA')}
                   {replyEditedMap.has(r.id) && (
@@ -488,7 +485,7 @@ export default async function HubPostPage({
             </div>
           );
         })}
-        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-[#f7f8fa] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-5">
             <ReplyForm postId={post.id} />
           </CardContent>

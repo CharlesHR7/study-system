@@ -93,16 +93,16 @@ export default function AdminHubPanel() {
   }
 
   const inputCls =
-    'rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
+    'rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]';
 
   return (
     <div className="space-y-6">
-      {msg && <p className="text-sm text-[#0d213f]">{msg}</p>}
+      {msg && <p className="text-sm text-[#0b1e3a]">{msg}</p>}
 
       {/* Coupon issuance */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-[#f7f8fa] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <Ticket className="h-5 w-5" /> Issue coupon against credit balance
           </CardTitle>
         </CardHeader>
@@ -140,7 +140,7 @@ export default function AdminHubPanel() {
             />
             <Button
               type="submit"
-              className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56]"
+              className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#0b1e3a]"
             >
               Issue
             </Button>
@@ -153,9 +153,9 @@ export default function AdminHubPanel() {
       </Card>
 
       {/* Validations log */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+          <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <BadgeCheck className="h-5 w-5" /> Validations log
           </CardTitle>
         </CardHeader>
@@ -166,10 +166,10 @@ export default function AdminHubPanel() {
           {validations.map((v) => (
             <div
               key={v.id}
-              className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3"
+              className="flex flex-wrap items-center gap-3 rounded-[20px] border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3"
             >
               <div className="min-w-0 flex-1">
-                <div className="text-sm font-semibold text-[#0d213f] truncate">{v.postTitle}</div>
+                <div className="text-sm font-semibold text-[#0b1e3a] truncate">{v.postTitle}</div>
                 <div className="text-xs text-[#64748b]">
                   {v.aircraftName} · author {v.authorEmail} · validated by {v.validatorEmail} ·{' '}
                   {new Date(v.createdAt).toLocaleDateString('en-CA')} · {v.pointsAwarded} pts
@@ -197,16 +197,16 @@ export default function AdminHubPanel() {
 
       {/* Issuances */}
       {issuances.length > 0 && (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardHeader className="pb-2">
-            <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+            <CardTitle className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
               <Coins className="h-5 w-5" /> Coupon issuances
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-2">
             {issuances.map((i) => (
               <div key={i.id} className="text-sm text-[#334155]">
-                <strong>{i.code}</strong> — C${(i.amountCents / 100).toFixed(2)} to {i.userEmail} ·{' '}
+                <strong className="font-mono">{i.code}</strong> — C${(i.amountCents / 100).toFixed(2)} to {i.userEmail} ·{' '}
                 {new Date(i.createdAt).toLocaleDateString('en-CA')}
                 {i.note ? ` · ${i.note}` : ''}
               </div>

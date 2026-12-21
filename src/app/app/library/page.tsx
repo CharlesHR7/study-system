@@ -42,7 +42,7 @@ export default async function LibraryPage() {
             <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
           </Link>
         </Button>
-        <div className="mt-3 flex items-center gap-3">
+        <section className="mt-4 flex items-center gap-4 rounded-[24px] bg-[#0b1e3a] p-6 text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)] md:p-8">
           <Image
             src="/emblems/library.png"
             alt=""
@@ -52,19 +52,20 @@ export default async function LibraryPage() {
             aria-hidden
           />
           <div>
-            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Hangar 101</div>
+            <h1 className="mt-1.5 font-display text-3xl font-black tracking-tight">
               <T k="chLibName" />
             </h1>
-            <p className="text-sm text-[#64748b]">
+            <p className="mt-1 text-[15px] leading-relaxed text-slate-200">
               <T k="libSub" />
             </p>
           </div>
-        </div>
+        </section>
       </div>
 
       {docs.length === 0 ? (
-        <div className="rounded-[26px] border border-[#d7dee8] bg-white p-8 text-center shadow-sm">
-          <div className="font-semibold text-[#0d213f]">
+        <div className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-8 text-center">
+          <div className="font-semibold text-[#0b1e3a]">
             <T k="libEmptyTitle" />
           </div>
           <p className="mx-auto mt-1 max-w-md text-sm text-[#64748b]">
@@ -74,24 +75,24 @@ export default async function LibraryPage() {
       ) : (
         shelves.map((shelf) => (
           <section key={shelf.publisher} className="space-y-4">
-            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
               {shelf.publisher}
             </h2>
             {shelf.categories.map((cat) => (
               <div key={cat.category || '_'} className="space-y-3">
                 {cat.category && (
-                  <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
+                  <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
                     {cat.category}
                   </div>
                 )}
                 {cat.docs.map((d) => (
                   <article
                     key={d.id}
-                    className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+                    className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-6"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-4">
                       <div className="min-w-0 flex-1">
-                        <h3 className="font-display text-lg font-bold leading-snug text-[#0d213f]">
+                        <h3 className="font-display text-lg font-bold leading-snug text-[#0b1e3a]">
                           {d.title}
                         </h3>
                         <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
@@ -120,7 +121,7 @@ export default async function LibraryPage() {
                         download={d.fileName}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
+                        className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
                       >
                         <Download className="h-4 w-4 text-[#f59e0b]" />
                         <T k="libDownload" />
@@ -143,7 +144,7 @@ export default async function LibraryPage() {
         <div className="flex items-center gap-3">
           <BookOpen className="h-6 w-6 shrink-0 text-[#d97706]" aria-hidden />
           <div>
-            <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">
               <T k="libRefTitle" />
             </h2>
             <p className="text-sm text-[#64748b]">
@@ -154,17 +155,17 @@ export default async function LibraryPage() {
 
         {REFERENCE_FAMILIES.map((fam) => (
           <div key={fam.id} className="space-y-3">
-            <h3 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+            <h3 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">
               <T k={fam.titleKey} />
             </h3>
             {fam.items.map((m) => (
               <article
                 key={m.id}
-                className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+                className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] p-6"
               >
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div className="min-w-0 flex-1">
-                    <h4 className="font-display text-base font-bold leading-snug text-[#0d213f]">
+                    <h4 className="font-display text-base font-bold leading-snug text-[#0b1e3a]">
                       {m.title}
                     </h4>
                     <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
@@ -180,7 +181,7 @@ export default async function LibraryPage() {
                     href={m.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
                   >
                     <ExternalLink className="h-4 w-4 text-[#f59e0b]" />
                     <T k={m.kind === 'buy' ? 'libRefBuy' : 'libRefFree'} />

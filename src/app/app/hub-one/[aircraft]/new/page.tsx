@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
@@ -40,12 +39,10 @@ export default async function HubNewPostPage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={`/app/hub-one/${aircraft}`}>
+        <Link href={`/app/hub-one/${aircraft}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="hbBackToAircraft" vars={{ name: meta.name }} />
           </Link>
-        </Button>
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">
           {isQuestion ? <T k="hbAskQuestion" /> : isSolution ? <T k="hbShareFix" /> : <T k="hbShareHub" />}
         </h1>
         <p className="text-sm text-[#334155]">
@@ -55,9 +52,9 @@ export default async function HubNewPostPage({
 
       <HubDisclaimer />
 
-      <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+      <Card className="rounded-[20px] border-[#d7dee8] bg-[#f7f8fa] shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
         <CardHeader className="pb-2">
-          <CardTitle className="text-base text-[#0d213f]">
+          <CardTitle className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             {isQuestion ? <T k="hbQuestionSteps" /> : isSolution ? <T k="hbFaultSteps" /> : <T k="hbNewHubSteps" />}
           </CardTitle>
         </CardHeader>

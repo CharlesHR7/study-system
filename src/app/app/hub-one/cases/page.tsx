@@ -11,7 +11,6 @@ import { LevelPins } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 export const dynamic = 'force-dynamic';
@@ -103,15 +102,13 @@ export default async function HubCasesPage() {
   return (
     <div className="space-y-6">
       <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.hubOne}>
+        <Link href={ROUTES.hubOne} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="rmBackToHub" />
           </Link>
-        </Button>
       </div>
 
       <div className="space-y-2">
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
           <T k="huChipCases" />
         </h1>
         <p className="text-sm text-[#334155] max-w-2xl">
@@ -123,12 +120,12 @@ export default async function HubCasesPage() {
       {foundingPost && (
         <Link
           href={`/app/hub-one/${foundingPost.aircraft}/${foundingPost.id}`}
-          className="block rounded-[26px] border border-[#f59e0b] bg-[#fffbeb] p-5 shadow-sm transition hover:-translate-y-0.5"
+          className="block rounded-[20px] border border-[#f59e0b] bg-[#fffbeb] p-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition hover:-translate-y-0.5"
         >
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#92400e]">
             <Sparkles className="h-4 w-4" /> <T k="huFoundingCase" />
           </div>
-          <div className="mt-1.5 text-base font-bold text-[#0d213f]">{foundingPost.title}</div>
+          <div className="mt-1.5 text-base font-bold text-[#0b1e3a]">{foundingPost.title}</div>
           <div className="text-xs text-[#64748b]">
             {aircraftNames[foundingPost.aircraft] ?? foundingPost.aircraft}
           </div>
@@ -138,12 +135,12 @@ export default async function HubCasesPage() {
       {/* Aircraft shelves */}
       <div className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+          <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             <T k="hbPickAircraft" />
           </h2>
           <Link
             href="/app/hub-one/new-aircraft"
-            className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0d213f] hover:bg-[#f7f8fa]"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0b1e3a] hover:bg-[#f7f8fa]"
           >
             <Plane className="h-3.5 w-3.5" /> <T k="hbOpenAircraft" />
           </Link>
@@ -153,10 +150,10 @@ export default async function HubCasesPage() {
             const noteKey = hubSeedNoteKey(a.slug);
             return (
               <Link key={a.slug} href={`/app/hub-one/${a.slug}`} className="block">
-                <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+                <Card className="h-full rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:bg-[#f7f8fa] hover:shadow-md">
                   <CardHeader className="pb-2">
-                    <CardTitle className="flex items-center gap-2 text-sm text-[#0d213f]">
-                      <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                    <CardTitle className="flex items-center gap-2 font-display font-extrabold tracking-tight text-sm text-[#0b1e3a]">
+                      <span className="h-8 w-8 flex items-center justify-center rounded-[10px] bg-[#0b1e3a]">
                         <Plane className="h-4 w-4 text-white" />
                       </span>
                       {a.name}
@@ -194,7 +191,7 @@ export default async function HubCasesPage() {
       {/* Recently validated */}
       {recentValidated.length > 0 && (
         <div className="space-y-3">
-          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+          <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             <T k="hbRecent" />
           </h2>
           <div className="space-y-2">
@@ -202,13 +199,13 @@ export default async function HubCasesPage() {
               <Link
                 key={v.id}
                 href={`/app/hub-one/${v.post.aircraft}/${v.post.id}`}
-                className="block rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 hover:bg-[#f7f8fa]"
+                className="block rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] px-4 py-3 hover:bg-[#f7f8fa]"
               >
                 <div className="flex flex-wrap items-center gap-2">
                   <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
                     <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedBadge" />
                   </Badge>
-                  <span className="text-sm font-semibold text-[#0d213f]">{v.post.title}</span>
+                  <span className="text-sm font-semibold text-[#0b1e3a]">{v.post.title}</span>
                 </div>
                 <div className="mt-1 text-xs text-[#64748b]">
                   {aircraftNames[v.post.aircraft] ?? v.post.aircraft} · <T k="hbBy" />{' '}

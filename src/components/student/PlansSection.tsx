@@ -86,7 +86,7 @@ export function PlanOption({
         'flex min-h-[56px] w-full items-center gap-3 rounded-xl border px-3 py-3 text-left transition-colors',
         active
           ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-          : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
+          : 'border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]',
       ].join(' ')}
     >
       <span
@@ -166,7 +166,7 @@ function BuyLink({ product, label }: { product: CheckoutProduct; label: string }
     <Button
       asChild
       size="sm"
-      className="border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
+      className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
     >
       <Link href={checkoutReviewHref(product, 'one-time')}>{label}</Link>
     </Button>
@@ -214,7 +214,7 @@ function PlanRowItem({ row }: { row: PlanRow }) {
     <li className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-3">
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-sm font-semibold text-[#0d213f]">{row.name}</span>
+          <span className="text-sm font-semibold text-[#0b1e3a]">{row.name}</span>
           {row.badge && <StateBadge label={row.badge.label} tone={row.badge.tone} />}
           {row.marker && (
             <span className="text-xs font-medium text-[#b45309]">{row.marker}</span>
@@ -224,7 +224,7 @@ function PlanRowItem({ row }: { row: PlanRow }) {
           <div className="mt-0.5 text-sm text-[#64748b]">{row.secondary}</div>
         )}
         {row.detail && (
-          <div className="mt-0.5 text-xs text-[#0d213f]/55">{row.detail}</div>
+          <div className="mt-0.5 text-xs text-[#0b1e3a]/55">{row.detail}</div>
         )}
       </div>
 
@@ -275,7 +275,7 @@ function FamilyGroup({
   const showRows = !collapsible || open;
 
   return (
-    <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+    <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
       <CardHeader className="px-5 pt-4 pb-2">
         <div className="flex items-center gap-3">
           {emblem ? (
@@ -292,7 +292,7 @@ function FamilyGroup({
               {icon}
             </span>
           )}
-          <CardTitle className="text-[#0d213f]">{title}</CardTitle>
+          <CardTitle className="font-display font-extrabold tracking-tight text-[#0b1e3a]">{title}</CardTitle>
           {summary && (
             <span className="ml-auto text-xs text-[#64748b]">{summary}</span>
           )}
@@ -318,7 +318,7 @@ function FamilyGroup({
             <Button
               variant="outline"
               size="sm"
-              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a] hover:bg-[#e6ebf1]"
               onClick={() => setOpen((v) => !v)}
             >
               {open ? (
@@ -813,8 +813,8 @@ export default function PlansSection({
     <section id="plans" className="space-y-4 scroll-mt-28">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <div className="text-sm text-[#64748b]">{t('myPlans')}</div>
-          <h2 className="text-2xl font-semibold text-[#0d213f]">
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('myPlans')}</div>
+          <h2 className="mt-1.5 font-display text-2xl font-black tracking-tight text-[#0b1e3a]">
             {t('plHeading')}
           </h2>
           <p className="text-sm text-[#64748b]">{t('plSubtitle')}</p>
@@ -826,7 +826,7 @@ export default function PlansSection({
         {!hideRefreshButton && (
           <Button
             variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
+            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0b1e3a] hover:bg-[#f7f8fa]"
             onClick={() => refresh(true)}
             disabled={!ready || refreshing}
           >
@@ -839,7 +839,7 @@ export default function PlansSection({
           ownership / "Not owned" / "Locked" states before the data settles. */}
       {!ready ? (
         <div className="space-y-4" aria-busy="true">
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="px-5 py-4 text-sm text-[#64748b]">
               {t('plLoading')}
             </CardContent>
@@ -847,7 +847,7 @@ export default function PlansSection({
           {AME_LICENSE_IDS.map((id) => (
             <Card
               key={id}
-              className="rounded-[30px] border-[#d7dee8] bg-white"
+              className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
             >
               <CardContent className="px-5 py-4">
                 <div className="h-4 w-44 animate-pulse rounded bg-[#e6ebf1]" />
@@ -857,7 +857,7 @@ export default function PlansSection({
           ))}
         </div>
       ) : !student ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+        <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="space-y-3 px-5 py-4 text-sm text-[#64748b]">
             <p>{t('plLoadError')}</p>
             <Button

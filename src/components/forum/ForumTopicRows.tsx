@@ -25,16 +25,16 @@ export function ForumTopicRows({
       {rows.map((r) => {
         const board = showBoard ? forumBoardBySlug(r.board) : null;
         return (
-          <Card key={r.id} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+          <Card key={r.id} className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardContent className="pt-4 space-y-2">
               <div className="flex flex-wrap items-center gap-2">
                 {board && (
-                  <Badge variant="outline" className="border-[#d7dee8] text-[#0d213f]">
+                  <Badge variant="outline" className="border-[#d7dee8] text-[#0b1e3a]">
                     <T k={board.nameKey} />
                   </Badge>
                 )}
                 {r.tag && (
-                  <Badge variant="outline" className="border-[#d7dee8] text-[#0d213f]">
+                  <Badge variant="outline" className="border-[#d7dee8] text-[#0b1e3a]">
                     {forumTagLabel(r.tag, aircraftLabels)}
                   </Badge>
                 )}
@@ -54,7 +54,7 @@ export function ForumTopicRows({
               </div>
               <Link
                 href={`/app/forum/topic/${r.id}`}
-                className="block text-base font-semibold text-[#0d213f] hover:underline"
+                className="block font-display text-base font-extrabold tracking-tight text-[#0b1e3a] hover:underline"
               >
                 {r.title}
               </Link>

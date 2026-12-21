@@ -16,19 +16,16 @@ export default function ForgotPasswordPage() {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-4">
-      <div className="mb-5 flex flex-col items-center gap-2 text-center">
-        <div className="h-12 w-12 rounded-2xl bg-[#0b1e3a] flex items-center justify-center overflow-hidden">
-          <Image src="/logo.png" alt="HANGAR 101" width={30} height={30} priority />
+      <Card className="w-full max-w-md overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white py-0 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <div className="flex items-center justify-center gap-2.5 bg-[#0b1e3a] px-6 py-4 text-white">
+          <span className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-white/10">
+            <Image src="/logo.png" alt="HANGAR 101" width={24} height={24} priority />
+          </span>
+          <span className="font-display text-base font-extrabold tracking-tight">AME ONE</span>
+          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Hangar 101</span>
         </div>
-        <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-          AME ONE
-        </div>
-        <div className="eyebrow">Hangar 101</div>
-      </div>
-
-      <Card className="card-std w-full max-w-md">
         <CardHeader>
-          <CardTitle className="font-display text-[#0d213f]">{t('auForgotTitle')}</CardTitle>
+          <CardTitle className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('auForgotTitle')}</CardTitle>
           <CardDescription className="text-[#64748b]">
             {t('auForgotBody')}
           </CardDescription>

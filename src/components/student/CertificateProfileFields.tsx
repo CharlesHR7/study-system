@@ -92,7 +92,7 @@ export default function CertificateProfileFields({
     }
   }
 
-  const labelCls = 'text-xs font-semibold text-[#0d213f]';
+  const labelCls = 'text-xs font-semibold text-[#0b1e3a]';
   const optional = <span className="font-normal text-[#64748b]"> {t('auOptional')}</span>;
 
   return (
@@ -109,7 +109,7 @@ export default function CertificateProfileFields({
             setState('idle');
           }}
           maxLength={120}
-          className="max-w-sm border-[#d7dee8]"
+          className="max-w-sm border-[#d7dee8] focus-visible:border-amber-500 focus-visible:ring-amber-500/30"
           autoComplete="name"
         />
         <p className="text-xs text-[#64748b]">{t('certLegalNameHint')}</p>
@@ -131,7 +131,7 @@ export default function CertificateProfileFields({
                 setState('idle');
               }}
               maxLength={80}
-              className="border-[#d7dee8]"
+              className="border-[#d7dee8] focus-visible:border-amber-500 focus-visible:ring-amber-500/30"
               autoComplete="country-name"
             />
           </div>
@@ -148,7 +148,7 @@ export default function CertificateProfileFields({
                 setState('idle');
               }}
               maxLength={120}
-              className="border-[#d7dee8]"
+              className="border-[#d7dee8] focus-visible:border-amber-500 focus-visible:ring-amber-500/30"
               autoComplete="organization"
             />
           </div>
@@ -165,7 +165,7 @@ export default function CertificateProfileFields({
                 setState('idle');
               }}
               maxLength={40}
-              className="border-[#d7dee8]"
+              className="border-[#d7dee8] focus-visible:border-amber-500 focus-visible:ring-amber-500/30"
               placeholder="AME M2"
             />
           </div>
@@ -182,7 +182,7 @@ export default function CertificateProfileFields({
                 setState('idle');
               }}
               maxLength={60}
-              className="border-[#d7dee8]"
+              className="border-[#d7dee8] focus-visible:border-amber-500 focus-visible:ring-amber-500/30"
             />
           </div>
         </div>
@@ -195,7 +195,7 @@ export default function CertificateProfileFields({
           size="sm"
           disabled={!dirty || state === 'saving'}
           onClick={save}
-          className="bg-[#0b1e3a] text-white hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-50"
         >
           {t('certSave')}
         </Button>

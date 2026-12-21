@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 import { redirect } from 'next/navigation';
 import { ArrowLeft, BadgeCheck, HelpCircle, ShieldCheck } from 'lucide-react';
 
@@ -32,10 +31,10 @@ export default async function HubValidationQueuePage({
   if (!hasQueueRights(profile)) {
     return (
       <div className="mx-auto max-w-3xl space-y-6">
-        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="font-display text-3xl font-black tracking-tight text-[#0b1e3a]">
           <T k="hbQueueTitle" />
         </h1>
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-6 text-sm text-[#64748b]">
             <T k="hbQueueEmpty" />
           </CardContent>
@@ -53,16 +52,14 @@ export default async function HubValidationQueuePage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={ROUTES.hubOne}>
+        <Link href={ROUTES.hubOne} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <ArrowLeft className="h-4 w-4" /> <T k="hbBackToHubOne" />
           </Link>
-        </Button>
-        <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <h1 className="flex items-center gap-2 font-display text-3xl font-black tracking-tight text-[#0b1e3a] md:text-4xl">
           <ShieldCheck className="h-6 w-6 text-[#15803d]" />
           <T k="hbQueueTitle" />
           {items.length > 0 && (
-            <span className="rounded-full bg-[#f59e0b] px-2.5 py-0.5 text-sm font-bold text-white">
+            <span className="rounded-full bg-amber-500 px-2.5 py-0.5 font-display text-sm font-extrabold text-[#0b1e3a]">
               {items.length}
             </span>
           )}
@@ -73,7 +70,7 @@ export default async function HubValidationQueuePage({
       </div>
 
       {items.length === 0 ? (
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <Card className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
           <CardContent className="pt-6 text-sm text-[#64748b]">
             <T k="hbQueueEmpty" />
           </CardContent>
@@ -81,10 +78,10 @@ export default async function HubValidationQueuePage({
       ) : (
         <div className="space-y-3">
           {items.map((item) => (
-            <Card key={item.postId} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
+            <Card key={item.postId} className="rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
               <CardContent className="pt-4 space-y-2">
                 <div className="flex flex-wrap items-center gap-2">
-                  <Badge variant="outline" className="border-[#d7dee8] text-[#0d213f]">
+                  <Badge variant="outline" className="border-[#d7dee8] text-[#0b1e3a]">
                     {labels[item.aircraft] ?? item.aircraft}
                   </Badge>
                   {item.kind === 'question' ? (
@@ -102,7 +99,7 @@ export default async function HubValidationQueuePage({
                 </div>
                 <Link
                   href={`/app/hub-one/${item.aircraft}/${item.postId}`}
-                  className="block text-base font-semibold text-[#0d213f] hover:underline"
+                  className="block text-base font-semibold text-[#0b1e3a] hover:underline"
                 >
                   {item.title}
                 </Link>
@@ -121,7 +118,7 @@ export default async function HubValidationQueuePage({
                   <span className="inline-flex items-center gap-2">
                     <Link
                       href={`/app/hub-one/${item.aircraft}/${item.postId}`}
-                      className="rounded-full bg-[#0b1e3a] px-3 py-1 text-xs font-semibold text-white hover:bg-[#122e56]"
+                      className="rounded-full bg-[#0b1e3a] px-3 py-1 text-xs font-semibold text-white hover:bg-[#0b1e3a]"
                     >
                       <T k="hbQueueOpenTopic" />
                     </Link>

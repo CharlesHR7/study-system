@@ -28,68 +28,67 @@ export default async function ForumIndexPage() {
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
-      <div className="space-y-2">
-        <Button asChild variant="outline" size="sm" className="btn-outline-light">
-          <Link href={ROUTES.appHome}>
-            <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
-          </Link>
-        </Button>
-        <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          <MessagesSquare className="h-6 w-6 text-[#d97706]" />
-          <T k="fmTitle" />
-        </h1>
-        <p className="text-sm text-[#334155] max-w-2xl">
-          <T k="fmIntro" />
-        </p>
-        <p className="text-xs text-[#64748b] max-w-2xl">
-          <T k="fmRules" />
-        </p>
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
+          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+        </Link>
       </div>
+
+      {/* Faixa navy de abertura do padrão da casa: título + o meu
+          rasto na comunidade em contadores. */}
+      <section className="overflow-hidden rounded-[24px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
+        <div className="p-6 md:p-8">
+          <h1 className="flex items-center gap-2 font-display text-3xl font-black tracking-tight md:text-4xl">
+            <MessagesSquare className="h-7 w-7 text-amber-400" />
+            <T k="fmTitle" />
+          </h1>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-200">
+            <T k="fmIntro" />
+          </p>
+          <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-300">
+            <T k="fmRules" />
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-7 gap-y-3">
+            {[
+              { k: 'fmStatTopics' as const, v: stats.myTopics },
+              { k: 'fmStatFollowing' as const, v: stats.following },
+              { k: 'fmStatAccepted' as const, v: stats.accepted },
+            ].map((s) => (
+              <span key={s.k}>
+                <b className="block font-display text-2xl font-extrabold leading-none">{s.v}</b>
+                <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                  <T k={s.k} />
+                </span>
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Busca + os meus tópicos */}
       <div className="flex flex-wrap items-center gap-2">
         <form action="/app/forum/search" method="get" className="flex min-w-0 flex-1 items-center gap-2">
           <Input name="q" className="min-w-0 flex-1 rounded-full bg-white" />
-          <Button type="submit" className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56]">
+          <Button type="submit" className="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400">
             <Search className="h-4 w-4" /> <T k="fmSearch" />
           </Button>
         </form>
-        <Button asChild variant="outline" className="btn-outline-light rounded-full">
-          <Link href="/app/forum/mine">
+        <Link href="/app/forum/mine" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">
             <PenLine className="h-4 w-4" /> <T k="fmMine" />
           </Link>
-        </Button>
-      </div>
-
-      {/* O meu rasto na comunidade */}
-      <div className="grid grid-cols-3 gap-3">
-        {[
-          { k: 'fmStatTopics' as const, v: stats.myTopics },
-          { k: 'fmStatFollowing' as const, v: stats.following },
-          { k: 'fmStatAccepted' as const, v: stats.accepted },
-        ].map((s) => (
-          <Card key={s.k} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
-            <CardContent className="pt-4 text-center">
-              <div className="text-2xl font-extrabold text-[#0d213f]">{s.v}</div>
-              <div className="text-xs font-semibold uppercase tracking-wide text-[#64748b]">
-                <T k={s.k} />
-              </div>
-            </CardContent>
-          </Card>
-        ))}
       </div>
 
       {/* Quadros */}
       <div className="space-y-3">
         {boards.map(({ board, topics, last }) => (
-          <Card key={board.slug} className="relative rounded-[24px] border-[#d7dee8] bg-white shadow-sm transition-shadow hover:shadow-md">
+          <Card key={board.slug} className="relative rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-shadow hover:shadow-md">
             <CardContent className="pt-4 space-y-2">
               <div className="flex flex-wrap items-center gap-2">
                 {/* Carta inteira é a porta do quadro (link esticado);
                     o link do último tópico fica por cima (z-10). */}
                 <Link
                   href={`/app/forum/${board.slug}`}
-                  className="text-base font-bold text-[#0d213f] hover:underline after:absolute after:inset-0"
+                  className="font-display text-base font-extrabold tracking-tight text-[#0b1e3a] hover:underline after:absolute after:inset-0"
                 >
                   <T k={board.nameKey} />
                 </Link>
@@ -112,7 +111,7 @@ export default async function ForumIndexPage() {
                     <T k="fmLastTopic" />
                   </span>
                   {' · '}
-                  <Link href={`/app/forum/topic/${last.id}`} className="relative z-10 font-medium text-[#0d213f] hover:underline">
+                  <Link href={`/app/forum/topic/${last.id}`} className="relative z-10 font-medium text-[#0b1e3a] hover:underline">
                     {last.title}
                   </Link>
                   {' · '}

@@ -10,8 +10,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
 const inputCls =
-  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
-const labelCls = 'block text-xs font-semibold uppercase tracking-wide text-[#0d213f] mb-1';
+  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0b1e3a] placeholder:text-[#94a3b8]';
+const labelCls = 'block text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309] mb-1';
 
 type Suggestion = {
   id: string;
@@ -116,7 +116,7 @@ export default function NewPostForm({
   const kindBtn = (active: boolean) =>
     active
       ? 'rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold'
-      : 'rounded-full border border-[#d7dee8] bg-white text-[#0d213f] px-4 py-2 text-sm font-semibold hover:bg-[#f7f8fa]';
+      : 'rounded-full border border-[#d7dee8] bg-white text-[#0b1e3a] px-4 py-2 text-sm font-semibold hover:bg-[#f7f8fa]';
 
   return (
     <form onSubmit={submit} className="space-y-4">
@@ -166,8 +166,8 @@ export default function NewPostForm({
       </div>
 
       {kind === 'question' && suggestions.length > 0 && (
-        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-[#92400e]">
+        <div className="rounded-[20px] border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 space-y-2">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#92400e]">
             {t('hbSimilarTitle')}
           </p>
           <ul className="space-y-1.5">
@@ -176,7 +176,7 @@ export default function NewPostForm({
                 <Link
                   href={`/app/hub-one/${form.aircraft}/${s.id}`}
                   target="_blank"
-                  className="font-medium text-[#0d213f] underline"
+                  className="font-medium text-[#0b1e3a] underline"
                 >
                   {s.title}
                 </Link>{' '}
@@ -230,7 +230,7 @@ export default function NewPostForm({
         <Button
           type="submit"
           disabled={busy}
-          className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
+          className="rounded-full bg-amber-500 px-5 py-2 text-sm font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-50"
         >
           {busy
             ? t('hbPublishing')
