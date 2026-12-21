@@ -5,6 +5,8 @@ import { ArrowLeft, ArrowRight, ClipboardCheck } from 'lucide-react';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { getFamCourse, getFamModule, parseFamModuleParam } from '@/lib/fam/courses';
 import { loadLessonSections } from '@/lib/fam/lessons';
+import { loadHf1DesignedModule } from '@/lib/fam/hf1Designed';
+import Hf1DesignedLesson, { Hf1GlossaryCard } from '@/components/fam/Hf1DesignedLesson';
 
 // Aulas do curso demo (HF1) para visitantes anónimos: o MESMO
 // conteúdo da app (loadLessonSections), renderizado no servidor sem
@@ -26,6 +28,11 @@ export default async function DemoLessonsPage({
   if (!mod) notFound();
 
   const sections = await loadLessonSections(course.slug, num);
+
+  // Página desenhada do HF1 (21/dez/2026): o visitante anónimo vê o
+  // mesmo formato da app — blocos estruturados + media por lição.
+  const hf1Designed = await loadHf1DesignedModule(num);
+  const hf1ById = new Map(hf1Designed.lessons.map((l) => [l.id, l] as const));
   const displaySections = sections
     .map((s) =>
       s.title === null
@@ -56,17 +63,31 @@ export default async function DemoLessonsPage({
             </h1>
           </div>
 
-          {displaySections.map((s, i) => (
-            <section key={i} className="rounded-[20px] border border-[#d7dee8] bg-white p-5 md:p-7">
-              {s.title ? (
-                <h2 className="mb-3 font-display text-xl font-extrabold text-[#0c1f3f]">{s.title}</h2>
-              ) : null}
-              <div
-                className="prose prose-slate max-w-none prose-headings:font-display prose-headings:text-[#0c1f3f]"
-                dangerouslySetInnerHTML={{ __html: s.html }}
-              />
-            </section>
-          ))}
+          {displaySections.map((s, i) => {
+            const designed = hf1ById.get(s.id);
+            const isGlossary = hf1Designed.glossaryId === s.id && hf1Designed.glossary;
+            return (
+              <section key={i} className="rounded-[20px] border border-[#d7dee8] bg-white p-5 md:p-7">
+                {designed ? (
+                  <div className="prose prose-slate max-w-none prose-headings:font-display prose-headings:text-[#0c1f3f]">
+                    <Hf1DesignedLesson lesson={designed} />
+                  </div>
+                ) : isGlossary ? (
+                  <Hf1GlossaryCard rows={hf1Designed.glossary!} />
+                ) : (
+                  <>
+                    {s.title ? (
+                      <h2 className="mb-3 font-display text-xl font-extrabold text-[#0c1f3f]">{s.title}</h2>
+                    ) : null}
+                    <div
+                      className="prose prose-slate max-w-none prose-headings:font-display prose-headings:text-[#0c1f3f]"
+                      dangerouslySetInnerHTML={{ __html: s.html }}
+                    />
+                  </>
+                )}
+              </section>
+            );
+          })}
 
           <div className="flex flex-wrap items-center justify-between gap-3">
             {prev ? (

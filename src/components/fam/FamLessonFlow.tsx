@@ -13,6 +13,8 @@ import {
 } from '@/lib/fam/completion';
 
 import FamLessonQuickTest from './FamLessonQuickTest';
+import Hf1DesignedLesson, { Hf1GlossaryCard } from './Hf1DesignedLesson';
+import type { DesignedGlossaryRow, DesignedLesson } from '@/lib/fam/hf1Media';
 
 export type FlowSection = {
   id: string;
@@ -20,6 +22,11 @@ export type FlowSection = {
   html: string;
   /** Código do tópico da lição ("3.1"); null = seção que não é lição. */
   topicCode: string | null;
+  /** Página desenhada (HF1, 21/dez/2026): quando presente, o corpo da
+   *  lição renderiza no modelo das Study Sheets em vez do HTML corrido. */
+  designed?: DesignedLesson | null;
+  /** Linhas do glossário do módulo (HF1): tabela desenhada. */
+  glossary?: DesignedGlossaryRow[] | null;
 };
 
 // Fluxo de progressão por lição dos cursos Training (regra da tríade,
@@ -179,8 +186,16 @@ export default function FamLessonFlow({
               }
               aria-hidden={testing || undefined}
               inert={testing || undefined}
-              dangerouslySetInnerHTML={{ __html: s.html }}
-            />
+              {...(s.designed || s.glossary
+                ? {}
+                : { dangerouslySetInnerHTML: { __html: s.html } })}
+            >
+              {s.designed ? (
+                <Hf1DesignedLesson lesson={s.designed} />
+              ) : s.glossary ? (
+                <Hf1GlossaryCard rows={s.glossary} />
+              ) : null}
+            </div>
             {isLesson && (
               <FamLessonQuickTest
                 courseSlug={courseSlug}

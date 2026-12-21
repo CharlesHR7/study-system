@@ -10,6 +10,7 @@ import {
   parseFamModuleParam,
 } from '@/lib/fam/courses';
 import { loadLessonSections } from '@/lib/fam/lessons';
+import { loadHf1DesignedModule } from '@/lib/fam/hf1Designed';
 import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
@@ -56,6 +57,15 @@ export default async function FamLessonsPage({
   }
 
   const sections = await loadLessonSections(course.slug, num);
+
+  // Página desenhada do HF1 (21/dez/2026): blocos estruturados +
+  // media registada por lição, casados por id de secção com as secções
+  // de sempre (os ids não mudam — progresso e testes rápidos intactos).
+  const hf1Designed =
+    course.slug === 'hf1' ? await loadHf1DesignedModule(num) : null;
+  const hf1ById = new Map(
+    (hf1Designed?.lessons ?? []).map((l) => [l.id, l] as const),
+  );
 
   // The markdown files open with their own H1 (the module title), which
   // duplicates this page's H1 heading. Strip it render-side — the lesson
@@ -209,6 +219,11 @@ export default async function FamLessonsPage({
                 title: s.title,
                 html: s.html,
                 topicCode: m ? `${Number(m[1])}.${Number(m[2])}` : null,
+                designed: hf1ById.get(s.id) ?? null,
+                glossary:
+                  hf1Designed && hf1Designed.glossaryId === s.id
+                    ? hf1Designed.glossary
+                    : null,
               };
             })}
             prevRef={

@@ -1,0 +1,213 @@
+// src/lib/fam/hf1Designed.ts
+//
+// Server-only: lê as lições do HF1 (data/fam/hf1/module-NN/lessons.md) e
+// decompõe cada lição em blocos estruturados para a PÁGINA DESENHADA
+// (modelo das Study Sheets, ordem do proprietário 21/dez/2026): prosa,
+// listas, "On the ramp", "Key terms" (post-its), "Licence bridge" e a
+// media registada em hf1Media.ts. O conteúdo é o da casa, sem edição —
+// o parser é lossless: cada parágrafo do ficheiro entra num bloco, na
+// mesma ordem (verificado por comparação de texto no deploy).
+// Os IDs das secções são os MESMOS slugify de lessons.ts — as chaves de
+// progresso/conclusão dependem deles.
+
+import 'server-only';
+
+import fs from 'fs/promises';
+import path from 'path';
+import { marked } from 'marked';
+
+import {
+  HF1_MEDIA,
+  type DesignedBlock,
+  type DesignedGlossaryRow,
+  type DesignedLesson,
+} from './hf1Media';
+
+function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80);
+}
+
+export type Hf1DesignedModule = {
+  /** HTML do bloco de abertura do módulo (título H1 removido na página). */
+  introHtml: string;
+  lessons: DesignedLesson[];
+  glossary: DesignedGlossaryRow[] | null;
+  glossaryId: string | null;
+};
+
+async function inline(md: string): Promise<string> {
+  return marked.parseInline(md.trim());
+}
+
+/** Extrai "**Rótulo:** resto" → { label, rest } quando o parágrafo abre
+ *  com um rótulo a negrito terminado em dois-pontos. */
+function splitLabel(text: string): { label: string; rest: string } | null {
+  const m = text.match(/^\*\*([^*]+?):\*\*\s*/);
+  if (!m) return null;
+  return { label: m[1].trim(), rest: text.slice(m[0].length) };
+}
+
+/** "Key terms": segmentos "*Termo* — definição." repetidos. */
+async function parseKeyTerms(
+  rest: string,
+): Promise<{ term: string; defHtml: string }[]> {
+  const out: { term: string; defHtml: string }[] = [];
+  const re = /\*([^*]+)\*/g;
+  const marks: { term: string; start: number; end: number }[] = [];
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(rest)) !== null) {
+    marks.push({ term: m[1].trim(), start: m.index, end: m.index + m[0].length });
+  }
+  for (let i = 0; i < marks.length; i++) {
+    const from = marks[i].end;
+    const to = i + 1 < marks.length ? marks[i + 1].start : rest.length;
+    let def = rest.slice(from, to).trim();
+    def = def.replace(/^—\s*/, '').replace(/\.\s*$/, '').trim();
+    if (marks[i].term) out.push({ term: marks[i].term, defHtml: await inline(def) });
+  }
+  return out;
+}
+
+type RawBlock =
+  | { type: 'prose'; text: string }
+  | { type: 'list'; text: string }
+  | { type: 'table'; text: string };
+
+/** Agrupa o corpo de uma lição em blocos de nível de bloco (parágrafos,
+ *  listas, tabelas), preservando a ordem e o texto integral. */
+function groupBlocks(body: string): RawBlock[] {
+  const lines = body.split('\n');
+  const blocks: RawBlock[] = [];
+  let buf: string[] = [];
+  let mode: 'prose' | 'list' | 'table' | null = null;
+
+  const flush = () => {
+    if (buf.length === 0) return;
+    const text = buf.join('\n').trim();
+    if (text) blocks.push({ type: mode ?? 'prose', text });
+    buf = [];
+    mode = null;
+  };
+
+  for (const line of lines) {
+    const t = line.trim();
+    if (!t) {
+      flush();
+      continue;
+    }
+    const isList = /^([-*]|\d+\.)\s+/.test(t);
+    const isTable = t.startsWith('|');
+    const kind = isTable ? 'table' : isList ? 'list' : 'prose';
+    if (mode !== null && kind !== mode && !(mode === 'list' && kind === 'prose' && buf.length > 0 && /^\s/.test(line))) {
+      flush();
+    }
+    if (mode === null) mode = kind;
+    buf.push(line);
+  }
+  flush();
+  return blocks;
+}
+
+async function lessonBlocks(body: string): Promise<DesignedBlock[]> {
+  const out: DesignedBlock[] = [];
+  for (const raw of groupBlocks(body)) {
+    if (raw.type === 'list' || raw.type === 'table') {
+      out.push({ type: 'list', html: await marked.parse(raw.text) });
+      continue;
+    }
+    const labelled = splitLabel(raw.text);
+    if (labelled && /^on the ramp$/i.test(labelled.label)) {
+      out.push({ type: 'ramp', label: labelled.label, html: await marked.parse(labelled.rest) });
+      continue;
+    }
+    if (labelled && /^key terms$/i.test(labelled.label)) {
+      out.push({
+        type: 'keyTerms',
+        label: labelled.label,
+        terms: await parseKeyTerms(labelled.rest),
+      });
+      continue;
+    }
+    if (labelled && /^licence bridge$/i.test(labelled.label)) {
+      out.push({ type: 'bridge', label: labelled.label, html: await marked.parse(labelled.rest) });
+      continue;
+    }
+    out.push({ type: 'prose', html: await marked.parse(raw.text) });
+  }
+  return out;
+}
+
+function parseGlossary(body: string): DesignedGlossaryRow[] | null {
+  const rows: DesignedGlossaryRow[] = [];
+  for (const line of body.split('\n')) {
+    const t = line.trim();
+    if (!t.startsWith('|')) continue;
+    const cells = t.split('|').map((c) => c.trim()).filter((c) => c.length > 0);
+    if (cells.length < 2) continue;
+    if (/^term$/i.test(cells[0]) || /^-+$/.test(cells[0].replace(/[: ]/g, ''))) continue;
+    rows.push({ term: cells[0], meaningHtml: cells[1] });
+  }
+  return rows.length > 0 ? rows : null;
+}
+
+export async function loadHf1DesignedModule(
+  moduleNum: number,
+): Promise<Hf1DesignedModule> {
+  const id = String(moduleNum).padStart(2, '0');
+  const file = path.join(
+    process.cwd(),
+    'data',
+    'fam',
+    'hf1',
+    `module-${id}`,
+    'lessons.md',
+  );
+  const md = await fs.readFile(file, 'utf-8');
+
+  const parts = md.split(/^(?=## )/m);
+  let introHtml = '';
+  const lessons: DesignedLesson[] = [];
+  let glossary: DesignedGlossaryRow[] | null = null;
+  let glossaryId: string | null = null;
+
+  for (const part of parts) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    if (!trimmed.startsWith('## ')) {
+      introHtml = await marked.parse(trimmed);
+      continue;
+    }
+    const nl = trimmed.indexOf('\n');
+    const title = (nl === -1 ? trimmed.slice(3) : trimmed.slice(3, nl)).trim();
+    const body = nl === -1 ? '' : trimmed.slice(nl + 1);
+
+    if (/glossary/i.test(title)) {
+      const rows = parseGlossary(body);
+      if (rows) {
+        // Renderiza as definições (negritos internos) uma a uma.
+        glossary = await Promise.all(
+          rows.map(async (r) => ({ term: r.term, meaningHtml: await inline(r.meaningHtml) })),
+        );
+        glossaryId = slugify(title);
+      }
+      continue;
+    }
+
+    const m = title.match(/^Lesson\s+(\d+)\.(\d+)\s*[—–-]\s*(.*)$/);
+    if (!m) continue;
+    const topicCode = `${Number(m[1])}.${Number(m[2])}`;
+    lessons.push({
+      id: slugify(title),
+      topicCode,
+      title: m[3].trim(),
+      blocks: await lessonBlocks(body),
+      media: HF1_MEDIA[topicCode] ?? null,
+    });
+  }
+
+  return { introHtml, lessons, glossary, glossaryId };
+}
