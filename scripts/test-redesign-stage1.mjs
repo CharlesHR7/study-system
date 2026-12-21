@@ -21,8 +21,10 @@
    expansão;
    (6) montra: FamilyStrip enxuta — SEM contagens (pvQuestions /
    familyUniqueQuestions fora do cartão), preço "passes from" do
-   registo e UMA acção pvViewPlans para /pricing; /pricing carrega
-   foundingEndsNote (condição de fundador com fim em 31/mai/2027).
+   registo e UMA acção pvViewPlans para /pricing; a faixa de
+   fundador (foundingEndsNote) foi ABOLIDA a 21/dez/2026 — nenhuma
+   página comercial a renderiza; o /pricing tem pill própria
+   Continuing Training (painel 'training', selo /emblems/training.png).
    Run from the repo root:  node scripts/test-redesign-stage1.mjs
 */
 import fs from 'node:fs';
@@ -118,8 +120,11 @@ check('montra nova: sem FamilyStrip na landing',
   !home.includes('function FamilyStrip'));
 check('montra nova: tabela final 21/dez na landing (AME 128.2/248.2) + CTA → /pricing',
   home.includes('128.2') && home.includes('248.2') && home.includes('ROUTES.pricing'));
-check('pricing: condição de fundador com data de fim presente (foundingEndsNote)',
-  pricing.includes("t('foundingEndsNote')") && i18n.includes('May 31, 2027'));
+check('pricing: faixa de fundador ABOLIDA (21/dez/2026) — foundingEndsNote não renderiza',
+  !pricing.includes("t('foundingEndsNote')"));
+check('pricing: pill Continuing Training própria no alternador (painel training + selo)',
+  pricing.includes("'training'") && pricing.includes('/emblems/training.png') &&
+  pricing.includes("panel === 'training'") && pricing.includes('<TrainingPanel />'));
 
 /* i18n das chaves novas ×4 */
 for (const key of ['hdrProfile', 'hdrSettings', 'hdrBilling', 'hdrAchievements', 'hdrLanguage',

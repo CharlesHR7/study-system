@@ -98,9 +98,9 @@ function HousePanel({
  * Âncora profunda: /pricing#faa abre direto no painel do FAA.
  */
 
-type PanelId = 'overview' | FamilyId;
+type PanelId = 'overview' | FamilyId | 'training';
 
-const PANEL_IDS: PanelId[] = ['overview', 'ame', 'faa', 'anac', 'easa', 'fam'];
+const PANEL_IDS: PanelId[] = ['overview', 'ame', 'faa', 'anac', 'easa', 'fam', 'training'];
 
 function isPanelId(v: string): v is PanelId {
   return (PANEL_IDS as string[]).includes(v);
@@ -553,6 +553,25 @@ function Switcher({
           </button>
         );
       })}
+      {/* Continuing Training (21/dez/2026, correção do dono): a
+          prateleira de treinamento ganha pill PRÓPRIA no alternador,
+          ao mesmo nível das casas, com o selo próprio do Training —
+          antes os 7 cursos viviam empilhados sob o painel FAM e não
+          havia botão para eles na linha de filtros. */}
+      <button
+        type="button"
+        role="tab"
+        aria-selected={active === 'training'}
+        onClick={() => onSelect('training')}
+        className={`${pillBase} ${
+          active === 'training'
+            ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+            : 'border-[#d7dee8] bg-white text-[#0b1e3a] hover:bg-[#f7f8fa]'
+        }`}
+      >
+        <Image src="/emblems/training.png" alt="" width={20} height={20} className="h-5 w-5" aria-hidden />
+        {t('shTraining')}
+      </button>
     </div>
   );
 }
@@ -1261,11 +1280,6 @@ export default function PricingPage() {
           </div>
         </HousePanel>
 
-        {/* Faixa fundador ÚNICA, vale pra página inteira (design 5.2). */}
-        <p className="text-center text-sm font-medium text-[#b45309]">
-          {t('foundingEndsNote')}
-        </p>
-
         {/* Catálogo por objetivo (20/dez/2026): quem prefere escolher
             pela meta em vez de pela família entra por aqui. */}
         <div className="text-center">
@@ -1290,7 +1304,7 @@ export default function PricingPage() {
             <ComingPanel family={getFamily('easa')} />
           ))}
         {panel === 'fam' && <FamPanel />}
-        {panel === 'fam' && <TrainingPanel />}
+        {panel === 'training' && <TrainingPanel />}
 
         <HousePanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">

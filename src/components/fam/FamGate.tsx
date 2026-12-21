@@ -160,9 +160,6 @@ function LockedCard({
                 {t('fmLessons')} · {course.questionCount} {t('fmQuestions')} ·{' '}
                 {t('fmYoursToKeep')}
               </div>
-              <div className="text-xs font-medium text-[#b45309]">
-                {t('foundingEndsNote')}
-              </div>
             </div>
           )}
 

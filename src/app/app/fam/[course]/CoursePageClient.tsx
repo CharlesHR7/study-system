@@ -157,12 +157,6 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             </div>
           ) : null}
 
-          {ready && !premium && !closedTraining && !isDemoCourse ? (
-            <p className="text-xs font-medium text-amber-300">
-              {t('foundingEndsNote')}
-            </p>
-          ) : null}
-
           {/* Único CTA de compra da página (não-owners): o mesmo
               FamBuyButton do LockedCard — uma implementação só.
               Training fechado e curso demo não têm compra: sem botão. */}

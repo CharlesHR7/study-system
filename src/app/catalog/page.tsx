@@ -141,7 +141,6 @@ export default function CatalogPage() {
               {t('ctH1')}
             </h1>
             <p className="max-w-2xl text-[#334155]">{t('ctHero')}</p>
-            <p className="text-sm font-medium text-[#b45309]">{t('foundingEndsNote')}</p>
           </div>
         </GlassPanel>
 
@@ -283,7 +282,7 @@ export default function CatalogPage() {
               who={t('ctTrainingWho')}
               price={`${trainingCourses.length} ${t('ctCoursesWord')}`}
               free={t('ctTrainingFree')}
-              href={`${ROUTES.pricing}#fam`}
+              href={`${ROUTES.pricing}#training`}
               cta={t('pvSeeAllTrainingCourses')}
             />
           </div>

@@ -465,9 +465,6 @@ function CheckoutReview() {
             {t('coStepLabel')}
           </div>
           <CardTitle className="font-display text-2xl font-black tracking-tight text-[#0b1e3a]">{t('coTitle')}</CardTitle>
-          <p className="mt-1 text-sm font-medium text-[#b45309]">
-            {t('foundingEndsNote')}
-          </p>
         </CardHeader>
 
         <CardContent className="space-y-5 px-5 pb-5">
