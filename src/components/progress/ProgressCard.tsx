@@ -44,9 +44,13 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // por defeito abre a licença com atividade qualificante mais
 // recente. SVG inline leve, sem dependência de gráficos. Escala
 // vertical fixa 0–100 (honesta para percentagens: a linha de corte
-// significa o mesmo em qualquer licença); o eixo horizontal é o
-// TEMPO, partilhado por todas as linhas da licença (se todas as
-// provas caírem no mesmo instante, cai para espaçamento uniforme).
+// significa o mesmo em qualquer licença) — desde 21/dez/2026
+// (11:14, dono) com a escala VISÍVEL: linhas de grelha rotuladas
+// em 70/80/90/100% ao lado da marca de aprovação tracejada, pra
+// se ler de relance onde a nota está face à aprovação; o eixo
+// horizontal é o TEMPO, partilhado por todas as linhas da licença
+// (se todas as provas caírem no mesmo instante, cai para
+// espaçamento uniforme).
 // Visibilidade (dono, 16/dez/2026 — "deixa visível mesmo com
 // apenas uma e mostra onde o cara tá"; "antes também como
 // zerado"): o cartão NUNCA se esconde. Uma matéria entra com ≥1
@@ -120,7 +124,11 @@ export function ExamTrendCard({
 
   const W = 520;
   const H = 180;
-  const PAD_L = 8;
+  // PAD_L largo o bastante pra escala percentual visível à esquerda
+  // (dono, 21/dez/2026 11:14): linhas de grelha em 70/80/90/100%
+  // com os rótulos — ler de relance onde a nota está face à
+  // aprovação, sem adivinhar a altura da linha.
+  const PAD_L = 32;
   const PAD_R = 8;
   const PAD_T = 16;
   const PAD_B = 10;
@@ -180,6 +188,32 @@ export function ExamTrendCard({
         role="img"
         aria-label={`${t('pgTrendTitle')} — ${active.label}`}
       >
+        {/* Escala percentual visível (dono, 21/dez/2026 11:14):
+            grelha em 70/80/90/100% com o rótulo de cada linha à
+            esquerda; a marca de aprovação (tracejada) desenha-se
+            por cima da grelha. A escala continua 0–100 com a
+            origem no zero — só ganhou leitura. */}
+        {[70, 80, 90, 100].map((g) => (
+          <g key={g}>
+            <line
+              x1={PAD_L}
+              x2={W - PAD_R}
+              y1={y(g)}
+              y2={y(g)}
+              stroke="#e6ebf1"
+              strokeWidth="1"
+            />
+            <text
+              x={PAD_L - 5}
+              y={y(g) + 3}
+              textAnchor="end"
+              fontSize="9"
+              fill="#94a3b8"
+            >
+              {g}%
+            </text>
+          </g>
+        ))}
         <line
           x1={PAD_L}
           x2={W - PAD_R}

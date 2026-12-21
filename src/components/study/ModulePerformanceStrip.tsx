@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useMemo, useState } from 'react';
-import { ChevronDown, Minus, TrendingDown, TrendingUp } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 import ExamEvolutionChart from '@/components/study/ExamEvolutionChart';
 import { useLang } from '@/lib/i18n';
@@ -43,8 +43,9 @@ import type {
 //    praticadas · Testes feitos · Dominadas) é um BOTÃO que abre o
 //    painel isolado daquele item: as sessões de prática do módulo,
 //    as questões por sessão, os exames do módulo com nota e data, e
-//    a repartição das dominadas por tópico com as faixas Forte /
-//    Pode melhorar / Fraco. Um painel aberto de cada vez; clicar
+//    a repartição das dominadas por tópico com os QUATRO estados
+//    (Fraco / Pode melhorar / Forte / Masterizado). Um painel
+//    aberto de cada vez; clicar
 //    outra vez fecha. A lista de sessões do payload é a das mais
 //    recentes (o servidor limita por licença) — quando o contador
 //    da estatística é maior que o listado, o painel diz que está a
@@ -58,30 +59,18 @@ import type {
 // ---------------------------------------------------------------------------
 
 /**
- * Um destaque por categoria de domínio do tópico (dono, 21/dez/2026):
- * o tópico representativo de cada faixa — Forte / Pode melhorar /
- * Fraco — calculado no AdvancedEngine a partir do mapa de scores
- * (a mesma fonte do resumo: local mesclado com o servidor).
- * Limiares registados: tópico só é classificado com ≥5 questões
- * vistas; a % é a PRONTIDÃO — dominadas sobre o TOTAL de questões
- * do tópico (correção de régua do dono, 21/dez/2026 08:55):
- * Forte = ≥75%; Pode melhorar = 40–74%; Fraco = <40%. Faixa sem
- * tópico classificado não aparece.
- */
-export type TopicBandHighlight = {
-  band: 'strong' | 'improve' | 'weak';
-  /** Nome real do tópico/folha, na língua da interface. */
-  name: string;
-  /** % de prontidão no tópico: dominadas / total (0–100, arredondada). */
-  pct: number;
-};
-
-/**
  * Linha da repartição completa das dominadas por tópico (painel da
- * estatística Dominadas): todos os tópicos com atividade, calculados
- * no AdvancedEngine do MESMO mapa de scores dos destaques. Tópico
- * com 1–4 vistas vem 'nodata' (há começo, não há juízo — a faixa só
- * se classifica com ≥5 vistas, a régua registada).
+ * estatística Dominadas): todos os tópicos DESTA matéria com
+ * atividade, calculados no AdvancedEngine do mapa de scores.
+ * Tópico com 1–4 vistas vem 'nodata' (há começo, não há juízo —
+ * a faixa só se classifica com ≥5 vistas, a régua registada).
+ * Os estados são QUATRO (dono, 21/dez/2026 11:16): Fraco /
+ * Pode melhorar / Forte / Masterizado (dominou o tópico todo).
+ *
+ * Os antigos CHIPS de destaque por faixa que viviam nesta faixa
+ * ("Pode melhorar: …" / "Fraco em: …") foram REMOVIDOS pelo dono
+ * (21/dez/2026 11:14): a informação já vive neste painel das
+ * Dominadas — duplicá-la em chips era ruído.
  */
 export type TopicBreakdownRow = {
   name: string;
@@ -91,7 +80,7 @@ export type TopicBreakdownRow = {
   total: number;
   /** % de prontidão: dominadas / total (0–100, arredondada). */
   pct: number;
-  band: 'strong' | 'improve' | 'weak' | 'nodata';
+  band: 'strong' | 'improve' | 'weak' | 'mastered' | 'nodata';
 };
 
 type PanelKey = 'practices' | 'questions' | 'tests' | 'mastered';
@@ -104,8 +93,6 @@ type Props = {
    *  pra % de dominadas quando o módulo ainda não tem atividade no
    *  servidor (0 dominadas de N = 0%). */
   bankTotal: number;
-  /** Destaques por faixa de domínio do tópico (pode vir vazio). */
-  topicBands?: TopicBandHighlight[];
   /** Repartição completa por tópico, pro painel das Dominadas. */
   topicBreakdown?: TopicBreakdownRow[];
 };
@@ -134,7 +121,6 @@ export default function ModulePerformanceStrip({
   world,
   moduleId,
   bankTotal,
-  topicBands = [],
   topicBreakdown = [],
 }: Props) {
   const { t, lang } = useLang();
@@ -269,13 +255,15 @@ export default function ModulePerformanceStrip({
   // gráfico completo por licença vive no Progresso do espaço/conta.
 
   const bandChip = (band: TopicBreakdownRow['band']) =>
-    band === 'strong'
-      ? { label: t('mdBandStrong'), cls: 'border-emerald-300/30 bg-emerald-400/10 text-emerald-200' }
-      : band === 'improve'
-        ? { label: t('mdBandImprove'), cls: 'border-amber-300/30 bg-amber-400/10 text-amber-200' }
-        : band === 'weak'
-          ? { label: t('mdBandWeak'), cls: 'border-rose-300/30 bg-rose-400/10 text-rose-200' }
-          : { label: t('mdBandNoData'), cls: 'border-white/15 bg-white/5 text-[#9fb3cc]' };
+    band === 'mastered'
+      ? { label: t('mdBandMastered'), cls: 'border-amber-300/60 bg-amber-400/25 text-amber-100' }
+      : band === 'strong'
+        ? { label: t('mdBandStrong'), cls: 'border-emerald-300/30 bg-emerald-400/10 text-emerald-200' }
+        : band === 'improve'
+          ? { label: t('mdBandImprove'), cls: 'border-amber-300/30 bg-amber-400/10 text-amber-200' }
+          : band === 'weak'
+            ? { label: t('mdBandWeak'), cls: 'border-rose-300/30 bg-rose-400/10 text-rose-200' }
+            : { label: t('mdBandNoData'), cls: 'border-white/15 bg-white/5 text-[#9fb3cc]' };
 
   const listedQuestions = practiceSessions.reduce((sum, s) => sum + s.total, 0);
 
@@ -438,45 +426,9 @@ export default function ModulePerformanceStrip({
 
       {renderPanel()}
 
-      {/* Destaques por faixa de domínio do tópico (dono, 21/dez/2026):
-          um chip por faixa que tenha tópico classificado — Forte /
-          Pode melhorar / Fraco — com o nome real do tópico e a sua %
-          de dominadas. Faixa sem dados suficientes não aparece. */}
-      {topicBands.length > 0 && (
-        <div className="mt-3 flex flex-wrap gap-2">
-          {topicBands.map((b) => {
-            const chip =
-              b.band === 'strong'
-                ? {
-                    Icon: TrendingUp,
-                    label: t('mdPerfStrong'),
-                    cls: 'border-emerald-300/30 bg-emerald-400/10 text-emerald-200',
-                  }
-                : b.band === 'improve'
-                  ? {
-                      Icon: Minus,
-                      label: t('mdPerfImprove'),
-                      cls: 'border-amber-300/30 bg-amber-400/10 text-amber-200',
-                    }
-                  : {
-                      Icon: TrendingDown,
-                      label: t('mdPerfWeak'),
-                      cls: 'border-rose-300/30 bg-rose-400/10 text-rose-200',
-                    };
-            return (
-              <span
-                key={b.band}
-                className={`inline-flex max-w-full items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs ${chip.cls}`}
-              >
-                <chip.Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
-                <span className="min-w-0 truncate">
-                  <span className="font-bold">{chip.label}:</span> {b.name} · {b.pct}%
-                </span>
-              </span>
-            );
-          })}
-        </div>
-      )}
+      {/* Sem chips de destaque por tópico aqui (dono, 21/dez/2026
+          11:14): a repartição por tópico vive no painel das
+          Dominadas, com os quatro estados — nada de duplicar. */}
 
       {showChart && (
         <div className="mt-3">

@@ -12,15 +12,22 @@
 //       resumos de lib/progressServer.getProgressSummary que a
 //       conta e a Student Home lêem — fonte única, números iguais
 //       em todo o lado. Best · Latest sobre a mesma série.
-//   (b) CONCLUSÃO DE CONTEÚDO — por matéria: % dominado (régua por
-//       questão, score >= 3) + questões vistas, com a régua dita
-//       em palavras e a frase de que as duas medidas respondem a
-//       perguntas diferentes.
+//   (b) CONCLUSÃO DE CONTEÚDO — por matéria: o ESTADO da matéria
+//       pelas faixas da casa (dono, 21/dez/2026 11:14 + 11:16 —
+//       os QUATRO estados: Fraco · Pode melhorar · Forte ·
+//       Masterizado, prontidão = dominadas/total, régua única de
+//       lib/masteryBand) + questões vistas e a barra, em vez de
+//       percentagens soltas; com a régua dita em palavras e a
+//       frase de que as duas medidas respondem a perguntas
+//       diferentes. O gráfico de (a) traz a escala percentual
+//       visível (grelha 70/80/90/100% + marca de aprovação).
 
 import React, { useMemo } from 'react';
 
 import { useLang } from '@/lib/i18n';
 import { progressModule, type ProgressModuleSummary } from '@/lib/progress';
+import { classifyMasteryBand } from '@/lib/masteryBand';
+import MasteryBandChip from '@/components/spaces/MasteryBandChip';
 import { ExamTrendCard, type TrendLicence } from '@/components/progress/ProgressCard';
 
 const TREND_COLORS = ['#d97706', '#2563eb', '#059669'];
@@ -110,17 +117,19 @@ export default function MSpaceProgress({
         <ul className="mt-3 space-y-4">
           {modules.map((mod) => {
             const nameKey = progressModule(world, mod.moduleId)?.nameKey;
+            // Estado da matéria pelas faixas da casa (os QUATRO
+            // estados, prontidão sobre o total — lib/masteryBand,
+            // a régua única): o selo substitui a % solta; a % vive
+            // dentro do selo e na largura da barra.
+            const band = classifyMasteryBand(mod.seen, mod.mastered, mod.total ?? 0);
             return (
               <li key={mod.moduleId} className="space-y-1">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <span className="text-sm font-medium text-[#0d213f]">{nameKey ? t(nameKey) : mod.moduleId}</span>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="flex flex-wrap items-center gap-2">
+                    <span className="text-sm font-medium text-[#0d213f]">{nameKey ? t(nameKey) : mod.moduleId}</span>
+                    <MasteryBandChip band={band} />
+                  </span>
                   <span className="text-xs text-[#64748b]">
-                    {mod.pctMastered !== null && (
-                      <>
-                        <span className="font-semibold text-[#0d213f]">{mod.pctMastered}%</span> {t('pgMastered')}
-                        {' · '}
-                      </>
-                    )}
                     {t('pgSeen')}:{' '}
                     <span className="text-[#0d213f]">
                       {mod.seen}

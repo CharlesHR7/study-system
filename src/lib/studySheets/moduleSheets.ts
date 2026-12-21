@@ -7,6 +7,8 @@
 // como o AdvancedEngine. Regenerar quando os bankLinks mudarem:
 // derivar de src/lib/studySheets/sheets.json (campo bankLinks).
 
+import { COMPASS_SHEETS } from '@/lib/compassSheetsIndex';
+
 export type ModuleSheetLink = {
   sheetId: string;
   titlePt: string;
@@ -303,4 +305,72 @@ export const MODULE_SHEETS: Record<string, ModuleSheetLink[]> = {
 export function sheetsForModule(licenseId?: string, moduleId?: string): ModuleSheetLink[] {
   if (!licenseId || !moduleId) return [];
   return MODULE_SHEETS[`${licenseId}:${moduleId}`] ?? [];
+}
+
+// ---------------------------------------------------------------------------
+// Grupo (a "matéria-mãe") de cada folha + os grupos PRÓPRIOS de cada
+// módulo (dono, 21/dez/2026 11:14 — "o mastered mostrar só o que for
+// relacionado a matéria. Tipo AF mostrar só o que for de AF").
+//
+// O índice de ligações acima (bankLinks) é TRANSVERSAL: uma folha de
+// Powerplant (P10, proteção contra fogo do motor) tem questões no
+// deck de Airframe, e por isso aparecia como "tópico" na página de
+// Airframe — tópico de OUTRA matéria. A repartição das Dominadas da
+// página do módulo passa a listar SÓ as folhas do(s) grupo(s) da
+// própria matéria, onde o grupo de cada folha é o do índice Compass
+// (general · airframe · powerplant · avionics · regulation · maps ·
+// extensions — a mesma organização dos volumes das casas em
+// volumes.ts) e os grupos de cada módulo seguem a composição dos
+// volumes da sua casa: AME/ANAC um grupo por módulo; na FAA o volume
+// Airframe (31B) junta célula + aviônicos, como o handbook manda.
+// Módulo fora deste mapa (ex.: módulos EASA, que nem têm folhas
+// ligadas) não é filtrado. A lista completa de folhas ligadas
+// continua a servir o seletor de folhas do curso — isto é só a
+// régua da REPARTIÇÃO por tópico.
+// ---------------------------------------------------------------------------
+
+const SHEET_GROUP = new Map<string, string>(COMPASS_SHEETS.map((s) => [s.id, s.group]));
+
+/** Grupo da folha (a matéria a que a folha pertence), se conhecido. */
+export function sheetGroupOf(sheetId: string): string | null {
+  return SHEET_GROUP.get(sheetId.trim().toUpperCase()) ?? null;
+}
+
+/** Grupos próprios de cada módulo `${licenseId}:${moduleId}`. */
+export const MODULE_SHEET_GROUPS: Record<string, readonly string[]> = {
+  'm:standard-practices': ['general'],
+  'm:airframe': ['airframe'],
+  'm:powerplant': ['powerplant'],
+  'e:standard-practices': ['general'],
+  'e:rating-avionics': ['avionics'],
+  's:standard-practices': ['general'],
+  's:rating-structures': ['airframe'],
+  'faa-general:general': ['general'],
+  'faa-airframe:airframe': ['airframe', 'avionics'],
+  'faa-powerplant:powerplant': ['powerplant'],
+  'anac-basico:basico': ['general'],
+  'anac-cel:cel': ['airframe'],
+  'anac-gmp:gmp': ['powerplant'],
+  'anac-avi:avi': ['avionics'],
+  'regs:core': ['regulation'],
+  'balloons:bregs': ['regulation'],
+};
+
+/**
+ * As folhas ligadas ao módulo que são DA matéria dele (grupo
+ * próprio). Módulo sem mapa de grupos → a lista completa, sem
+ * filtro (comportamento anterior).
+ */
+export function ownSheetsForModule(
+  licenseId?: string,
+  moduleId?: string,
+): ModuleSheetLink[] {
+  const all = sheetsForModule(licenseId, moduleId);
+  if (!licenseId || !moduleId) return all;
+  const groups = MODULE_SHEET_GROUPS[`${licenseId}:${moduleId}`];
+  if (!groups) return all;
+  return all.filter((ms) => {
+    const g = sheetGroupOf(ms.sheetId);
+    return g !== null && groups.includes(g);
+  });
 }

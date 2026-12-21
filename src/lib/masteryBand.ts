@@ -16,9 +16,19 @@
 // (sem selo). Vive aqui, numa fonte só, pra nenhuma superfície
 // reinventar a conta (nasceu no AdvancedEngine e foi extraída
 // quando os espaços passaram a usar a mesma classificação).
+//
+// QUARTO ESTADO (dono, 21/dez/2026 11:16 — "E masterizado não
+// esqueça"): MASTERIZADO, o estado de topo — a matéria/tópico
+// está DOMINADO: todas as questões do assunto estão dominadas
+// (mastered = total, prontidão 100%), com evidência mínima (o
+// total tem ≥5 questões, a mesma régua de juízo das outras
+// faixas). Os estados são QUATRO: Fraco · Pode melhorar · Forte
+// · Masterizado. Rótulos EN em inglês americano natural (dono,
+// 21/dez/2026 11:16): Weak · Improving · Strong · Mastered —
+// nada de construções traduzidas à letra do português.
 
 export type MasteryBand =
-  | { kind: 'strong' | 'improve' | 'weak'; pct: number }
+  | { kind: 'strong' | 'improve' | 'weak' | 'mastered'; pct: number }
   | { kind: 'nodata' };
 
 export function classifyMasteryBand(
@@ -27,6 +37,9 @@ export function classifyMasteryBand(
   total: number,
 ): MasteryBand | null {
   if (seen <= 0) return null;
+  // Masterizado: dominou TUDO o que o assunto tem (a dominada
+  // implica vista, por isso mastered = total ⇒ seen = total).
+  if (total >= 5 && mastered >= total) return { kind: 'mastered', pct: 100 };
   if (seen < 5) return { kind: 'nodata' };
   if (total <= 0) return null;
   const pct = mastered / total;
