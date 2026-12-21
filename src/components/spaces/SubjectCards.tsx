@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { useLang } from '@/lib/i18n';
+import type { MasteryBand } from '@/lib/masteryBand';
+import MasteryBandChip from '@/components/spaces/MasteryBandChip';
 import { ProgressBar } from '@/components/student-home/SpaceBits';
 import { CardArtBand } from '@/components/student-home/HouseBits';
 
@@ -13,7 +15,10 @@ import { CardArtBand } from '@/components/student-home/HouseBits';
 // grelha de cartões — um por matéria, com os MESMOS dados reais da
 // lista antiga (total do baralho servido, vistas/dominado separados,
 // chip do último exame qualificante) e UM controlo por destino (o
-// botão Abrir matéria). Dentro da matéria, os módulos são a lista
+// botão Abrir matéria). Desde 21/dez/2026 (09:16) o cartão também
+// carrega a faixa de prontidão da matéria (lib/masteryBand) e a
+// data desse último exame — as mesmas informações da página da
+// matéria, sem sair do espaço. Dentro da matéria, os módulos são a lista
 // da guia oficial que o motor já serve (separador Curso da página
 // da matéria) — nada é inventado nesta camada.
 
@@ -24,6 +29,13 @@ export interface SubjectCardData {
   seen: number;
   pctMastered: number | null;
   examPct: number | null;
+  /** Faixa de prontidão da matéria (lib/masteryBand — a régua da
+   *  casa: dominadas ÷ total; null = sem vistas/sem total, sem
+   *  selo). Extensão dos espaços, dono 21/dez/2026 09:16. */
+  band?: MasteryBand | null;
+  /** Data localizada do último exame qualificante (a do chip de
+   *  exame); null quando não há exame. Já formatada por quem chama. */
+  examDate?: string | null;
   href: string;
   /** Arte do assunto (public/study-sheets-art, gerada em casa). */
   art: string | null;
@@ -113,13 +125,24 @@ export function SubjectCards({ cards }: { cards: SubjectCardData[] }) {
               <div className="mt-2">
                 <ProgressBar seen={c.seen} total={c.total} masteredPct={c.pctMastered} />
               </div>
+              {/* Faixa de prontidão da matéria (dono, 21/dez/2026
+                  09:16): o mesmo selo dos cartões de seção — a
+                  matéria diz onde o aluno está sem sair do espaço. */}
+              {c.band != null && (
+                <div className="mt-2">
+                  <MasteryBandChip band={c.band} />
+                </div>
+              )}
             </div>
           )}
-          <div className="mt-auto flex items-center gap-2 pt-4">
+          <div className="mt-auto flex flex-wrap items-center gap-2 pt-4">
             {c.examPct !== null && (
               <span className="rounded-full bg-[#fef3c7] px-2.5 py-1 text-[11px] font-bold text-[#92400e]">
                 {fill(t('spExamChip'), { pct: c.examPct })}
               </span>
+            )}
+            {c.examPct !== null && c.examDate && (
+              <span className="text-[11px] text-[#64748b]">{c.examDate}</span>
             )}
             <Link
               href={c.href}

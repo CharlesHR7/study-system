@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, Minus, TrendingDown, TrendingUp } from 'lucide-react';
 
+import ExamEvolutionChart from '@/components/study/ExamEvolutionChart';
 import { useLang } from '@/lib/i18n';
 import type {
   ProgressModuleSummary,
@@ -260,30 +261,12 @@ export default function ModulePerformanceStrip({
 
   const showChart = series.length >= 1;
 
-  // Mini-gráfico de evolução: um ponto por prova qualificante, escala
-  // vertical fixa 0–100 (honesta pra percentagens), linha tracejada na
-  // nota de corte quando conhecida. A série NASCE na origem 0% (borda
-  // esquerda, antes da primeira prova) e a linha liga origem → provas
-  // em ordem de data, terminando na última nota — por isso há sempre
-  // linha a partir de 1 prova. A origem não leva círculo e não entra
-  // em nota nenhuma: é só o ponto de partida da evolução. Simples de
-  // propósito — o gráfico completo por licença vive no Progresso do
-  // espaço/conta.
-  const W = 560;
-  const H = 72;
-  const PAD_X = 6;
-  const PAD_T = 8;
-  const PAD_B = 8;
-  const plotW = W - PAD_X * 2;
-  const plotH = H - PAD_T - PAD_B;
-  const y = (pct: number) => PAD_T + plotH * (1 - Math.min(100, Math.max(0, pct)) / 100);
-  // A origem ocupa a borda esquerda (x = PAD_X); as provas dividem o
-  // resto do eixo em ordem de data, a última na borda direita.
-  const x = (i: number) => PAD_X + (plotW * (i + 1)) / series.length;
-  const line = [
-    `${PAD_X.toFixed(1)},${y(0).toFixed(1)}`,
-    ...series.map((p, i) => `${x(i).toFixed(1)},${y(p.pct).toFixed(1)}`),
-  ].join(' ');
+  // Mini-gráfico de evolução: o componente partilhado
+  // ExamEvolutionChart (um ponto por prova qualificante, escala
+  // 0–100, origem em 0%, linha tracejada na nota de corte) — desde
+  // 21/dez/2026 (09:16) os separadores Testes dos espaços usam o
+  // MESMO componente em tom claro. Simples de propósito — o
+  // gráfico completo por licença vive no Progresso do espaço/conta.
 
   const bandChip = (band: TopicBreakdownRow['band']) =>
     band === 'strong'
@@ -497,62 +480,13 @@ export default function ModulePerformanceStrip({
 
       {showChart && (
         <div className="mt-3">
-          <svg
-            viewBox={`0 0 ${W} ${H}`}
-            className="w-full"
-            role="img"
-            aria-label={t('mdPerfTitle')}
-          >
-            {mod.passMark !== null && (
-              <line
-                x1={PAD_X}
-                x2={W - PAD_X}
-                y1={y(mod.passMark)}
-                y2={y(mod.passMark)}
-                stroke="#ffffff"
-                strokeOpacity="0.35"
-                strokeWidth="1"
-                strokeDasharray="5 4"
-              />
-            )}
-            {/* A linha desenha sempre que há gráfico: origem + ≥1
-                prova = ≥2 pontos, mesmo com uma prova só. */}
-            <polyline
-              points={line}
-              fill="none"
-              stroke="#f59e0b"
-              strokeWidth="2"
-              strokeLinejoin="round"
-              strokeLinecap="round"
-            />
-            {series.map((p, i) => (
-              <circle
-                key={`${p.date}-${i}`}
-                cx={x(i)}
-                cy={y(p.pct)}
-                r={i === series.length - 1 ? 3.4 : 2.8}
-                fill={i === series.length - 1 ? '#f59e0b' : '#0b1e3a'}
-                stroke="#f59e0b"
-                strokeWidth="1.8"
-              >
-                <title>
-                  {fmtDate(p.date)} · {p.pct}%
-                </title>
-              </circle>
-            ))}
-          </svg>
-          {series.length === 1 ? (
-            <div className="mt-1 text-center text-[11px] text-[#9fb3cc]">
-              {series[0].pct}% · {fmtDate(series[0].date)}
-            </div>
-          ) : (
-            <div className="mt-1 flex items-baseline justify-between gap-3 text-[11px] text-[#9fb3cc]">
-              <span>{fmtDate(series[0].date)}</span>
-              <span>
-                {series[series.length - 1].pct}% · {fmtDate(series[series.length - 1].date)}
-              </span>
-            </div>
-          )}
+          <ExamEvolutionChart
+            series={series}
+            passMark={mod.passMark}
+            fmtDate={fmtDate}
+            tone="dark"
+            ariaLabel={t('mdPerfTitle')}
+          />
         </div>
       )}
     </div>

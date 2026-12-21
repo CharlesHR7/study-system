@@ -38,6 +38,8 @@ import { ContentLine } from '@/components/student-home/SpaceBits';
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { progressModule, type ProgressModuleSummary, type ProgressSessionRow } from '@/lib/progress';
+import { classifyMasteryBand } from '@/lib/masteryBand';
+import ExamEvolutionChart from '@/components/study/ExamEvolutionChart';
 import type { UserSpace } from '@/lib/spacesServer';
 
 function fill(template: string, vars: Record<string, string | number>): string {
@@ -269,6 +271,15 @@ export default function LicenceSpaceHome({
                 seen: mod?.seen ?? 0,
                 pctMastered: mod?.pctMastered ?? null,
                 examPct: lastExam ? lastExam.pct : null,
+                // Faixa de prontidão + data do último exame
+                // (dono, 21/dez/2026 09:16): a mesma régua e a
+                // mesma fonte (resumo de progresso) da página da
+                // matéria — dominadas ÷ total, ≥5 vistas.
+                band:
+                  mod && mod.total !== null
+                    ? classifyMasteryBand(mod.seen, mod.mastered, mod.total)
+                    : null,
+                examDate: lastExam ? fmtDate(lastExam.date) : null,
                 href: row.href,
                 art: subjectArt(row.moduleId),
               };
@@ -368,6 +379,22 @@ export default function LicenceSpaceHome({
                               {mod.examCount} {t('pgFullExams')}
                             </span>
                           )}
+                        </div>
+                      )}
+                      {/* Mini-gráfico de evolução DESTA matéria
+                          (dono, 21/dez/2026 09:16): o mesmo
+                          componente do gráfico da página do módulo,
+                          em tom claro — origem em 0%, um ponto por
+                          prova qualificante da série do resumo. */}
+                      {mod?.examSeries && mod.examSeries.length >= 1 && (
+                        <div className="mt-2 max-w-md">
+                          <ExamEvolutionChart
+                            series={mod.examSeries}
+                            passMark={mod.passMark}
+                            fmtDate={fmtDate}
+                            tone="light"
+                            ariaLabel={t('spExamChart')}
+                          />
                         </div>
                       )}
                     </li>

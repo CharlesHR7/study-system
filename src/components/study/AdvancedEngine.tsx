@@ -12,7 +12,9 @@ import ModulePerformanceStrip, {
   type TopicBandHighlight,
   type TopicBreakdownRow,
 } from '@/components/study/ModulePerformanceStrip';
+import MasteryBandChip from '@/components/spaces/MasteryBandChip';
 import { progressContextFor, progressModule } from '@/lib/progress';
+import { classifyMasteryBand, type MasteryBand } from '@/lib/masteryBand';
 import { getExamConfig, isEasaLicenseId } from '@/lib/examConfig';
 import { sheetsForModule } from '@/lib/studySheets/moduleSheets';
 import {
@@ -46,11 +48,8 @@ import {
   GraduationCap,
   Layers,
   Lock,
-  Minus,
   RefreshCw,
   Timer,
-  TrendingDown,
-  TrendingUp,
   Trophy,
   X,
 } from 'lucide-react';
@@ -576,39 +575,13 @@ function safeTopicKey(q: Question) {
 }
 
 // --------------------------------------------------------
-// Faixas de domínio por assunto (dono, 21/dez/2026 02:40 +
-// extensão 02:54/02:55): Forte / Pode melhorar / Fraco — a
-// MESMA régua da faixa de desempenho do módulo
-// (ModulePerformanceStrip/topicBands): dominada = score ≥3
-// (lib/progress.ts); assunto só é classificado com ≥5 questões
-// VISTAS (abaixo disso, 'nodata'/sem selo — há começo, não há
-// juízo). CORREÇÃO DE RÉGUA (dono, 21/dez/2026 08:55): a % é a
-// PRONTIDÃO no tópico inteiro — dominadas sobre o TOTAL de
-// questões do tópico, NÃO só sobre as vistas ("como pode estar
-// forte se viu apenas algumas questões?"). Limiares mantidos:
-// Forte ≥75% · Pode melhorar 40–74% · Fraco <40% (da prontidão).
-// Fonte ÚNICA: o mapa de scores (questionScores, local mesclado
-// com o servidor) — nenhuma segunda contagem. Sem nenhuma
-// vista → null (sem selo).
+// Faixas de domínio por assunto: a classificação vive em
+// lib/masteryBand.ts (fonte única — cartões de seção, resultados
+// por tópico e, desde 21/dez/2026 09:16, os espaços de licença
+// usam a MESMA conta). Aqui a fonte dos números é o mapa de
+// scores (questionScores, local mesclado com o servidor) —
+// nenhuma segunda contagem.
 // --------------------------------------------------------
-export type MasteryBand =
-  | { kind: 'strong' | 'improve' | 'weak'; pct: number }
-  | { kind: 'nodata' };
-
-function classifyMasteryBand(
-  seen: number,
-  mastered: number,
-  total: number,
-): MasteryBand | null {
-  if (seen <= 0) return null;
-  if (seen < 5) return { kind: 'nodata' };
-  if (total <= 0) return null;
-  const pct = mastered / total;
-  return {
-    kind: pct >= 0.75 ? 'strong' : pct >= 0.4 ? 'improve' : 'weak',
-    pct: Math.round(pct * 100),
-  };
-}
 
 function roundRobinPick<T>(pools: Record<string, T[]>, count: number): T[] {
   const keys = Object.keys(pools).filter((k) => (pools[k]?.length ?? 0) > 0);
@@ -1494,48 +1467,13 @@ function AdvancedEngine({
     return out;
   }, [rawSections, questionScores]);
 
-  // Selo curto da faixa (cartões claros): mesma linguagem visual
-  // dos chips da faixa de desempenho — esmeralda/âmbar/rosa, e
-  // cinzento discreto pra "sem dados ainda" (1–4 vistas).
-  const renderBandChip = (band: MasteryBand | null | undefined) => {
-    if (!band) return null;
-    const conf =
-      band.kind === 'strong'
-        ? {
-            Icon: TrendingUp,
-            label: t('mdBandStrong'),
-            cls: 'border-emerald-600/30 bg-emerald-50 text-emerald-700',
-          }
-        : band.kind === 'improve'
-          ? {
-              Icon: Minus,
-              label: t('mdBandImprove'),
-              cls: 'border-amber-600/30 bg-amber-50 text-amber-700',
-            }
-          : band.kind === 'weak'
-            ? {
-                Icon: TrendingDown,
-                label: t('mdBandWeak'),
-                cls: 'border-rose-600/30 bg-rose-50 text-rose-700',
-              }
-            : {
-                Icon: null,
-                label: t('mdBandNoData'),
-                cls: 'border-slate-300 bg-slate-50 text-slate-500',
-              };
-    return (
-      <span
-        className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-semibold ${conf.cls}`}
-      >
-        {conf.Icon ? (
-          <conf.Icon className="h-3 w-3 shrink-0" aria-hidden />
-        ) : null}
-        {band.kind === 'nodata'
-          ? conf.label
-          : `${conf.label} · ${band.pct}%`}
-      </span>
-    );
-  };
+  // Selo curto da faixa (cartões claros): o componente partilhado
+  // MasteryBandChip (a mesma linguagem visual — esmeralda/âmbar/
+  // rosa, cinzento pra "sem dados ainda") — desde 21/dez/2026
+  // (09:16) os espaços de licença selam com o mesmo componente.
+  const renderBandChip = (band: MasteryBand | null | undefined) => (
+    <MasteryBandChip band={band} />
+  );
 
   // ----------------------------------------------------
   // Efeitos: carregar scores
