@@ -16,6 +16,16 @@ import { HOUSES, houseEntries, type HouseEntry, type HouseFamily, type HouseInfo
 // usam a def sintética de lib/examSpaceServer, como as páginas das
 // provas. Cursos founding-free (Alternative F) apresentam-se como
 // livres — nunca como bloqueados à venda.
+//
+// FONTE ÚNICA de entitlements (Adenda 2 do QA, 21/dez/2026): os
+// estados vêm de getUserSpaces/getExamSpace, que resolvem por
+// getUserAccess (serverAuth) — EXACTAMENTE a resolução que as
+// páginas de espaço/módulo aplicam (canAccessModule sobre a mesma
+// UserAccess). Nenhuma segunda fonte pode nascer aqui. E a régua de
+// apresentação do estado 'available' (sem passe, sem actividade) é
+// a do modelo das páginas: o nível gratuito ABRE a licença com
+// limites — 'available' apresenta-se "Não adquirido" e o cartão
+// abre a casa da licença; nunca "bloqueado".
 
 export type HouseEntryState = 'active' | 'expired' | 'available' | 'free';
 
