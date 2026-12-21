@@ -37,6 +37,7 @@ import {
   BookOpen,
   Brain,
   Check,
+  ChevronRight,
   ClipboardList,
   GraduationCap,
   Layers,
@@ -2270,9 +2271,25 @@ function AdvancedEngine({
                       {moduleSheets.map((ms) => (
                         <li
                           key={ms.sheetId}
-                          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3"
+                          className="group relative flex min-h-[64px] cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-4 transition hover:border-[#0b1e3a]/40 hover:bg-[#eef2f7]"
                         >
-                          <div className="min-w-0">
+                          {/* Alvo primário = a LINHA inteira (Adenda 3
+                              do QA, 21/dez/2026 — feedback do dono no
+                              Airframe: "não foi tão intuitivo clicar
+                              nos botões"): dois botões lado a lado
+                              competiam e a linha não se lia como
+                              clicável. Agora a linha abre a folha
+                              (acção primária, camada que cobre a linha)
+                              e a prática é a acção secundária — botão
+                              menor, com ícone, por cima da camada.
+                              Este componente é o motor de TODOS os
+                              módulos/casas: o padrão fica uniforme. */}
+                          <Link
+                            href={`/app/compass/sheets/${ms.sheetId.toLowerCase()}`}
+                            className="absolute inset-0 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b1e3a]"
+                            aria-label={`${t('mdReadSheet')}: ${lang === 'pt' ? ms.titlePt : ms.titleEn}`}
+                          />
+                          <div className="min-w-0 flex-1">
                             <p className="text-sm font-semibold text-[#0d213f]">
                               <span
                                 translate="no"
@@ -2291,21 +2308,20 @@ function AdvancedEngine({
                                   )}
                             </p>
                           </div>
-                          <div className="flex shrink-0 flex-wrap gap-2">
-                            <Link
-                              href={`/app/compass/sheets/${ms.sheetId.toLowerCase()}`}
-                              className="inline-flex h-9 items-center rounded-full bg-[#0b1e3a] px-3.5 text-xs font-bold text-white transition hover:bg-[#122e56]"
-                            >
-                              {t('mdReadSheet')}
-                            </Link>
+                          <ChevronRight
+                            className="h-5 w-5 shrink-0 text-[#94a3b8] transition group-hover:translate-x-0.5 group-hover:text-[#0b1e3a]"
+                            aria-hidden
+                          />
+                          <div className="relative z-10 shrink-0">
                             <Link
                               href={`${
                                 typeof window !== 'undefined'
                                   ? window.location.pathname
                                   : '#'
                               }?sheet=${ms.sheetId}`}
-                              className="inline-flex h-9 items-center rounded-full border border-[#0b1e3a] bg-white px-3.5 text-xs font-bold text-[#0b1e3a] transition hover:bg-[#f7f8fa]"
+                              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#0b1e3a] bg-white px-3 text-xs font-bold text-[#0b1e3a] transition hover:bg-[#f7f8fa]"
                             >
+                              <Brain className="h-3.5 w-3.5" aria-hidden />
                               {t('mdPracticeSheet')}
                             </Link>
                           </div>
