@@ -76,6 +76,15 @@ export interface SpaceDef {
   name: string;
   /** Linha meta curta (regulador/âmbito) — texto fixo de produto. */
   meta: string;
+  /**
+   * Chave de dicionário da linha meta, quando a meta é uma DESCRIÇÃO
+   * GENÉRICA (cursos FAM/Training: "curso de…") — segue o idioma activo
+   * no cartão (QA do dono, 21/dez/2026). null/ausente = meta literal de
+   * produto (licenças/trilhas: regulador e âmbito, não traduzidos).
+   * String simples: este ficheiro é puro e sem imports; quem renderiza
+   * (SpaceCard) converte para DictKey.
+   */
+  metaKey?: string | null;
   /** Produtos que alimentam este espaço. Um bundle concede os produtos dos membros — nunca um produto "bundle" aqui. */
   productKeys: string[];
   /** Casa existente do mundo (world home). */
@@ -133,6 +142,7 @@ export function courseSpaceDef(course: {
     family: course.category,
     name: course.category === 'training' ? course.title : `${course.aircraft} Familiarization`,
     meta: course.category === 'training' ? 'Continuing Training course' : 'Aircraft Familiarization course',
+    metaKey: course.category === 'training' ? 'spMetaTrainingCourse' : 'spMetaFamCourse',
     productKeys: [course.product],
     home: course.home,
     progressWorlds: ['fam'],

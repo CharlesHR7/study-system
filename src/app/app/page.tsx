@@ -6,7 +6,8 @@ import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
 import { FAMILIES } from '@/lib/families';
-import { ContentLine, ProgressBar, SpaceGroups, SubjectName, fmtDate } from '@/components/student-home/SpaceBits';
+import { ContentLine, ProgressBar, SpaceGroups, SubjectName } from '@/components/student-home/SpaceBits';
+import { LocalizedDate } from '@/components/student-home/LocalizedDate';
 import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
@@ -55,7 +56,7 @@ function Achievements({ focus }: { focus: UserSpace }) {
               {focus.latestExam.passMark !== null && (
                 <T k="stFullDeck" vars={{ mark: String(focus.latestExam.passMark) }} />
               )}{' '}
-              · {fmtDate(focus.latestExam.at)}
+              · <LocalizedDate iso={focus.latestExam.at} />
             </p>
           </div>
         ) : (
@@ -262,7 +263,12 @@ export default async function AppHomePage() {
               <>
                 <p className="mt-2 text-sm font-semibold text-[#0d213f]">
                   <T k="stLastActPre" /> <SubjectName space={focus} />
-                  {focus.lastActivityAt ? ` · ${fmtDate(focus.lastActivityAt)}` : ''}
+                  {focus.lastActivityAt && (
+                    <>
+                      {' '}
+                      · <LocalizedDate iso={focus.lastActivityAt} />
+                    </>
+                  )}
                 </p>
                 <ContentLine space={focus} />
                 <div className="mt-3 max-w-xl">

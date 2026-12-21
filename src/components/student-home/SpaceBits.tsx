@@ -2,19 +2,18 @@ import Link from 'next/link';
 import Image from 'next/image';
 import type { ReactNode } from 'react';
 
-import { T } from '@/lib/i18n';
+import { T, type DictKey } from '@/lib/i18n';
 import { groupSpacesByHouse } from '@/lib/spaces';
 import type { UserSpace } from '@/lib/spacesServer';
+import { LocalizedDate } from '@/components/student-home/LocalizedDate';
 
 // Peças partilhadas da Student Home e do My Hangar (Etapa 2 do
 // redesign): cartão de espaço + as duas medidas SEMPRE separadas
 // (seen/mastered numa linha rotulada; resultado de exame noutra) —
 // nenhum número agregado de "progresso geral" existe nestas peças.
-
-export function fmtDate(iso: string | null): string {
-  if (!iso) return '';
-  return new Intl.DateTimeFormat('en', { dateStyle: 'medium' }).format(new Date(iso));
-}
+// Datas: SEMPRE via LocalizedDate (idioma activo) — o fmtDate antigo
+// fixava 'en' e mostrava "Dec 29, 2026" na interface PT (QA do dono,
+// 21/dez/2026).
 
 export function SubjectName({ space }: { space: UserSpace }) {
   if (!space.subject) return null;
@@ -82,7 +81,9 @@ export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: 
         <Image src={d.emblem} alt="" width={40} height={40} className="h-10 w-10 shrink-0" aria-hidden />
         <div className="min-w-0">
           <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">{d.name}</div>
-          <div className="truncate text-xs text-[#64748b]">{d.meta}</div>
+          <div className="truncate text-xs text-[#64748b]">
+            {d.metaKey ? <T k={d.metaKey as DictKey} /> : d.meta}
+          </div>
         </div>
         <span
           className={`ml-auto shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide ${
@@ -98,17 +99,17 @@ export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: 
       </div>
       {space.state === 'active' && space.validUntil && (
         <p className="mt-2 text-xs text-[#64748b]">
-          <T k="stValidUntil" vars={{ date: fmtDate(space.validUntil) }} />
+          <T k="stValidUntilPre" /> <LocalizedDate iso={space.validUntil} />
         </p>
       )}
       {space.state === 'active' && space.lastActivityAt && (
         <p className="mt-2 text-xs text-[#64748b]">
-          <T k="stLastStudied" vars={{ date: fmtDate(space.lastActivityAt) }} />
+          <T k="stLastStudiedPre" /> <LocalizedDate iso={space.lastActivityAt} />
         </p>
       )}
       {space.state === 'expired' && space.validUntil && (
         <p className="mt-2 text-xs text-[#64748b]">
-          <T k="mhEnded" vars={{ date: fmtDate(space.validUntil) }} />
+          <T k="mhEndedPre" /> <LocalizedDate iso={space.validUntil} />
         </p>
       )}
       {space.subject && (
