@@ -70,6 +70,49 @@ export default function TrainingIndexPage() {
         </p>
       </div>
 
+      {/* Prateleira do Training (mock §10 do padrão aprovado,
+          20/dez/2026): totais reais computados do registro e a
+          faixa do período fundador. */}
+      {(() => {
+        const totals = {
+          courses: courses.length,
+          modules: courses.reduce((a, c) => a + c.moduleCount, 0),
+          lessons: courses.reduce((a, c) => a + c.lessonCount, 0),
+          questions: courses.reduce((a, c) => a + c.questionCount, 0),
+        };
+        return (
+          <section className="rounded-[24px] bg-[#0b1e3a] px-5 py-5 text-white md:px-6">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
+                Shelf 03 — Continuing Training
+              </span>
+              <span className="rounded-full bg-white px-3 py-1 text-[11px] font-extrabold tracking-[0.06em] text-[#0b1e3a]">
+                GRÁTIS COM CONTA · PERÍODO FUNDADOR
+              </span>
+            </div>
+            <div className="mt-3 flex flex-wrap gap-x-8 gap-y-3">
+              {[
+                [String(totals.courses), 'cursos'],
+                [String(totals.modules), 'módulos'],
+                [String(totals.lessons), 'lições'],
+                [totals.questions.toLocaleString('en-US'), 'questões'],
+              ].map(([v, l]) => (
+                <span key={l}>
+                  <b className="block font-display text-2xl font-extrabold leading-none">{v}</b>
+                  <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                    {l}
+                  </span>
+                </span>
+              ))}
+              <span className="ml-auto max-w-xs text-[13px] leading-relaxed text-slate-300">
+                O treino que a profissão pede todos os anos, no mesmo cartão de curso das
+                outras prateleiras — e uma medalha por curso quando você fecha.
+              </span>
+            </div>
+          </section>
+        );
+      })()}
+
       {/* Training ≠ AMO regulatory training — aviso próprio da área */}
       <div className="callout-amber text-sm" role="note">
         {t('trNotCertFull')}

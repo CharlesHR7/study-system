@@ -107,6 +107,27 @@ export default async function AviationHomePage() {
           </div>
         </section>
 
+        {/* ============ FORA DO CAMINHO DE CURSO (mock §12) ======
+            A revista diz em voz alta que NÃO usa o caminho de
+            curso: sem progresso, sem quiz, sem exame. A única
+            ponte é de leitura — Cases ↔ Study Sheets. */}
+        <section className="border-b border-[#d9d3c3] bg-[#fef3c7]">
+          <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-3 px-4 py-4">
+            <Newspaper className="h-5 w-5 shrink-0 text-[#92400e]" />
+            <p className="min-w-0 flex-1 text-sm leading-relaxed text-[#92400e]">
+              <b>This magazine does not use the course path.</b> No progress, no quiz, no exam —
+              read it like a magazine: public, no account. The only bridge is a reading one:
+              Cases link to the Study Sheets, and the sheets link back.
+            </p>
+            <Link
+              href="/study-sheets"
+              className="shrink-0 rounded-full bg-[#0b1e3a] px-4 py-2 text-[13px] font-bold text-white"
+            >
+              Study Sheets
+            </Link>
+          </div>
+        </section>
+
         {/* ============ TICKER — últimas manchetes reais ============ */}
         {latest.length > 0 && (
           <div className="border-b border-[#d7dee8] bg-white">
