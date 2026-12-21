@@ -299,13 +299,41 @@ export async function notifyDispute(
   }
 }
 
+/**
+ * Novidades da casa (kind 'release') antigas contam como LIDAS
+ * (QA logado, 21/dez/2026 — P1-D): os broadcasts só chegam a contas
+ * existentes ao disparo, mas uma conta antiga que nunca abriu a caixa
+ * acumulava o catálogo inteiro por ler (52 numa conta esparsa) e o
+ * badge mentia urgência onde já não há novidade nenhuma. Releases
+ * com mais de 30 dias por ler apresentam-se lidas e fora do badge;
+ * kinds pessoais (boas-vindas, mérito, fórum…) NUNCA auto-lêem.
+ */
+export const RELEASE_STALE_DAYS = 30;
+
+function releaseStaleCutoff(): Date {
+  return new Date(Date.now() - RELEASE_STALE_DAYS * 24 * 60 * 60 * 1000);
+}
+
+function isStaleRelease(r: { kind: string; readAt: Date | null; createdAt: Date }): boolean {
+  return r.kind === RELEASE_KIND && r.readAt === null && r.createdAt < releaseStaleCutoff();
+}
+
 export async function getNotificationSummary(
   userId: string,
 ): Promise<{ total: number; unread: number }> {
   try {
+    const cutoff = releaseStaleCutoff();
     const [total, unread] = await Promise.all([
       prisma.appNotification.count({ where: { userId, deletedAt: null } }),
-      prisma.appNotification.count({ where: { userId, readAt: null, deletedAt: null } }),
+      prisma.appNotification.count({
+        where: {
+          userId,
+          readAt: null,
+          deletedAt: null,
+          // Releases velhas não contam para o badge (ver acima).
+          OR: [{ kind: { not: RELEASE_KIND } }, { createdAt: { gte: cutoff } }],
+        },
+      }),
     ]);
     return { total, unread };
   } catch {
@@ -331,7 +359,12 @@ export async function listNotifications(userId: string): Promise<NotificationIte
       take: 50,
       select: { ...baseSelect, params: true },
     });
-    return rows.map((r) => ({ ...r, params: parseNotificationParams(r.params) }));
+    return rows.map((r) => ({
+      ...r,
+      // Release velha por ler apresenta-se lida (ver RELEASE_STALE_DAYS).
+      readAt: isStaleRelease(r) ? r.createdAt : r.readAt,
+      params: parseNotificationParams(r.params),
+    }));
   } catch {
     // Coluna params ainda não existe em produção (SQL é passo do
     // dono): repete sem ela — a caixa funciona com os snapshots, como
@@ -343,7 +376,11 @@ export async function listNotifications(userId: string): Promise<NotificationIte
         take: 50,
         select: baseSelect,
       });
-      return rows.map((r) => ({ ...r, params: null }));
+      return rows.map((r) => ({
+        ...r,
+        readAt: isStaleRelease(r) ? r.createdAt : r.readAt,
+        params: null,
+      }));
     } catch {
       return [];
     }
@@ -473,6 +510,22 @@ export function releaseSnapshot(title: string, body: string): string {
   return body ? `${title} — ${body}` : title;
 }
 
+/**
+ * Humaniza um segmento slug-like ("public-pages-signed-in-header" →
+ * "Public pages signed in header") — QA logado, 21/dez/2026 (P1-D):
+ * disparos antigos gravaram o SLUG interno como título da novidade e
+ * o aluno lia código. Só transforma segmentos que são inequivocamente
+ * slugs (minúsculas/dígitos separados por hífens, ≥2 hífens); títulos
+ * humanos passam intactos. Usado na exibição (NotificationList) e no
+ * snapshot de disparos futuros.
+ */
+export function humanizeSlugSegment(segment: string): string {
+  const s = segment.trim();
+  if (!/^[a-z0-9]+(-[a-z0-9]+){2,}$/.test(s)) return segment;
+  const words = s.replace(/-/g, ' ');
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
 export type ReleaseBroadcastResult = {
   target: number;
   inserted: number;
@@ -508,7 +561,8 @@ export async function broadcastReleaseNotice(args: {
       })
     ).map((r) => r.id),
   );
-  const snapshot = releaseSnapshot(args.title, args.body);
+  // Título slug-like nunca mais entra na caixa como título (P1-D).
+  const snapshot = releaseSnapshot(humanizeSlugSegment(args.title), args.body);
   const target = isValidReleaseTarget(args.target) ? args.target : undefined;
   const paramsJson = target ? serializeNotificationParams({ tpl: 'release', target }) : null;
   let inserted = 0;

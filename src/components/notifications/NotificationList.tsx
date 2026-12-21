@@ -17,9 +17,33 @@ export type NotificationRow = {
   params?: NotificationParams | null;
   url: string;
   aircraftLabel: string;
-  dateLabel: string;
+  /** ISO da criação — a data formata-se AQUI, no idioma de quem lê
+   *  (QA logado, 21/dez/2026: a página do servidor formatava com
+   *  'en-CA' fixo e a caixa mostrava datas ISO em qualquer língua). */
+  dateIso: string;
   read: boolean;
 };
+
+const DATE_LOCALES: Record<string, string> = {
+  en: 'en-US',
+  pt: 'pt-BR',
+  es: 'es',
+  fr: 'fr-CA',
+};
+
+/** Humaniza títulos-snapshot cujo primeiro segmento é um slug interno
+ *  ("Public-pages-signed-in-header — …" → "Public pages signed in
+ *  header — …"). Réplica local de humanizeSlugSegment (lib/notifications
+ *  é server-only e este componente é cliente). */
+function humanizeTitle(title: string): string {
+  const sep = title.indexOf(' — ');
+  const head = sep >= 0 ? title.slice(0, sep) : title;
+  const s = head.trim();
+  if (!/^[a-z0-9]+(-[a-z0-9]+){2,}$/.test(s)) return title;
+  const words = s.replace(/-/g, ' ');
+  const human = words.charAt(0).toUpperCase() + words.slice(1);
+  return sep >= 0 ? human + title.slice(sep) : human;
+}
 
 const MERIT_PHRASE_KEY: Record<'exam' | 'question' | 'exam_result', DictKey> = {
   exam: 'ntMeritPhraseExam',
@@ -36,7 +60,15 @@ const MERIT_PHRASE_KEY: Record<'exam' | 'question' | 'exam_result', DictKey> = {
 // renderizadas no idioma de quem lê (displayTitle) — o snapshot só
 // aparece nas linhas sem params e nos textos livres de humanos.
 export function NotificationList({ items }: { items: NotificationRow[] }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+
+  const fmtDate = (iso: string) => {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    return new Intl.DateTimeFormat(DATE_LOCALES[lang] ?? 'en-US', {
+      dateStyle: 'medium',
+    }).format(d);
+  };
   const [rows, setRows] = React.useState<NotificationRow[]>(items);
   const [openId, setOpenId] = React.useState('');
   const [readIds, setReadIds] = React.useState<ReadonlySet<string>>(new Set());
@@ -210,25 +242,25 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
   function kindLine(n: NotificationRow): string {
     switch (n.kind) {
       case 'merit_badge':
-        return `${n.aircraftLabel} · ${t('rkNotifKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('rkNotifKind')} · ${fmtDate(n.dateIso)}`;
       case 'forum_reply':
-        return `${n.aircraftLabel} · ${t('ntForumKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntForumKind')} · ${fmtDate(n.dateIso)}`;
       case 'forum_new_topic':
-        return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${fmtDate(n.dateIso)}`;
       case 'feedback_handled':
-        return `${n.aircraftLabel} · ${t('ntFeedbackKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntFeedbackKind')} · ${fmtDate(n.dateIso)}`;
       case 'dispute_opened':
-        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${fmtDate(n.dateIso)}`;
       case 'dispute_won':
-        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${fmtDate(n.dateIso)}`;
       case 'dispute_lost':
-        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${fmtDate(n.dateIso)}`;
       case 'release':
-        return `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${fmtDate(n.dateIso)}`;
       case 'welcome':
-        return `${n.aircraftLabel} · ${t('ntWelcomeKind')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntWelcomeKind')} · ${fmtDate(n.dateIso)}`;
       default:
-        return `${n.aircraftLabel} · ${t('ntWaitingValidation')} · ${n.dateLabel}`;
+        return `${n.aircraftLabel} · ${t('ntWaitingValidation')} · ${fmtDate(n.dateIso)}`;
     }
   }
 
@@ -268,7 +300,7 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
                       open ? '' : 'truncate '
                     }${read ? 'font-medium text-[#334155]' : 'font-bold text-[#0b1e3a]'}`}
                   >
-                    {displayTitle(n)}
+                    {humanizeTitle(displayTitle(n))}
                   </span>
                   <span className="mt-0.5 block text-xs text-[#64748b]">{kindLine(n)}</span>
                 </span>

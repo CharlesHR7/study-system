@@ -27,7 +27,6 @@ import {
 } from '@/components/ui/card';
 
 import {
-  canAccessModuleFromState,
   getStudentState,
   type StudentState,
 } from '@/lib/entitlementsClient';
@@ -224,12 +223,18 @@ export default function StudyChooserPage() {
     };
   }, []);
 
-  // Access comes ONLY from the licence-plan map (single source of truth).
-  const calcStatus = (keys: string[]) => {
-    if (!ready) return { unlocked: 0, total: keys.length };
-    const unlocked = keys.filter((k) => canAccessModuleFromState(student, k)).length;
-    return { unlocked, total: keys.length };
-  };
+  // Selo por POSSE DE PASSE (QA logado, 21/dez/2026 — P0-C): o hub
+  // usava canAccessModuleFromState, que devolve true para tudo no
+  // modelo de limites (tier basic abre os módulos com tetos), por
+  // isso TODAS as licenças apareciam "Desbloqueado" numa conta que
+  // só tinha Balloons + HF1 — contradizendo o Meu Hangar. O selo do
+  // cartão é posse: passe activo da licença (o payload de
+  // licenseEntitlements já dobra vigência e override/admin neste
+  // campo — a mesma fonte de hasAnyLicencePass). O botão "Abrir"
+  // mantém-se: a casa da licença abre em basic e mostra lá dentro
+  // o que está incluído e o que pede passe.
+  const ownsPass = (licenseId: LicenseId) =>
+    ready && student?.licenseEntitlements?.[licenseId]?.plan === 'premium';
 
   const iconFor = (licenseId: LicenseId) => {
     if (licenseId === 'regs') return ShieldCheck;
@@ -369,8 +374,7 @@ export default function StudyChooserPage() {
       {/* Licence cards */}
       <div className="grid gap-4 md:grid-cols-2">
         {items.map((it) => {
-          const { unlocked, total } = calcStatus(it.statusKeys);
-          const allUnlocked = ready && unlocked === total;
+          const owned = ownsPass(it.licenseId);
 
           const Icon = iconFor(it.licenseId);
 
@@ -403,7 +407,7 @@ export default function StudyChooserPage() {
                         >
                           …
                         </Badge>
-                      ) : allUnlocked ? (
+                      ) : owned ? (
                         <Badge
                           className="gap-1 bg-[#e6ebf1] text-[#0b1e3a] border border-[#d7dee8]"
                           variant="secondary"
@@ -417,7 +421,7 @@ export default function StudyChooserPage() {
                           variant="outline"
                         >
                           <Lock className="h-3 w-3" />
-                          {unlocked}/{total}
+                          {t('mhNotOwned')}
                         </Badge>
                       )}
                     </CardTitle>

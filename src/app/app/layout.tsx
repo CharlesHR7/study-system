@@ -184,7 +184,9 @@ function AvatarMenu() {
     router.refresh();
   }
 
-  const initials = identity ? initialsOf(identity.name, identity.email) : '…';
+  // Enquanto a identidade carrega, o avatar mostra o ícone de conta —
+  // nunca "…" (QA logado, 21/dez/2026 — P1-E).
+  const initials = identity ? initialsOf(identity.name, identity.email) : null;
   const displayName = identity?.name || identity?.email || '';
 
   return (
@@ -198,14 +200,14 @@ function AvatarMenu() {
           title={displayName || undefined}
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f59e0b] text-[13px] font-bold text-[#0b1e3a]">
-            {initials}
+            {initials ?? <User className="h-4 w-4" />}
           </span>
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-64">
         <div className="flex items-center gap-3 px-2 py-2">
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f59e0b] text-sm font-bold text-[#0b1e3a]">
-            {initials}
+            {initials ?? <User className="h-5 w-5" />}
           </span>
           <span className="min-w-0">
             <span className="block truncate text-sm font-semibold text-[#0d213f]">

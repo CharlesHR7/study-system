@@ -99,6 +99,12 @@ export default async function AppHomePage() {
 
   const model = await getUserSpaces({ id: user.id, email: user.email });
   const { homeState, focus, active } = model;
+  // Saudação por ACTIVIDADE real (QA logado, 21/dez/2026 — P1-E):
+  // "Bem-vindo de volta" é para quem já estudou; conta com espaços
+  // mas sem actividade nenhuma recebe a boas-vindas de chegada, e o
+  // botão "Novo aqui?" só aparece a quem ainda não tem actividade
+  // (antes aparecia também a recorrentes — P2.13 da lista original).
+  const hasStudied = model.lastActivityAt !== null;
   const houses = await getHousesOverview({ id: user.id, email: user.email });
 
   return (
@@ -113,19 +119,21 @@ export default async function AppHomePage() {
             </div>
             <div className="space-y-0.5">
               <div className="font-display text-2xl font-extrabold tracking-tight">
-                {homeState === 'A' ? <T k="stWelcome" /> : <T k="stWelcomeBack" />}
+                {hasStudied ? <T k="stWelcomeBack" /> : <T k="stWelcome" />}
                 {user.username ? `, ${user.username}` : ''}
               </div>
               <div className="text-sm text-[#c3cede]">
                 {homeState === 'A' ? <T k="stIntroA" /> : <T k="mhSub" />}
               </div>
-              <div className="pt-1.5">
-                <Button asChild size="sm" className="btn-amber h-10">
-                  <Link href={ROUTES.instructions}>
-                    <T k="chNewHere" />
-                  </Link>
-                </Button>
-              </div>
+              {!hasStudied ? (
+                <div className="pt-1.5">
+                  <Button asChild size="sm" className="btn-amber h-10">
+                    <Link href={ROUTES.instructions}>
+                      <T k="chNewHere" />
+                    </Link>
+                  </Button>
+                </div>
+              ) : null}
             </div>
           </div>
         </div>
@@ -374,11 +382,11 @@ export default async function AppHomePage() {
             </Button>
           </div>
           <div className="mt-2 flex flex-wrap gap-2">
-            <Button asChild size="sm" className="btn-amber h-10">
-              <Link href={ROUTES.instructions}>
-                <T k="pgAppInstructions" />
-              </Link>
-            </Button>
+            {/* Instruções NÃO repetem aqui (QA logado, 21/dez/2026 —
+                P2.10: um destino, uma entrada por superfície): a home
+                já liga às Instruções no botão "Novo aqui?" do
+                cabeçalho, e a sidebar tem a entrada da casa. O Suporte
+                fica: é a única entrada dele nesta superfície. */}
             <Button asChild size="sm" variant="outline" className="btn-outline-light h-10">
               <Link href={ROUTES.help}>
                 <T k="pgSupportHelp" />

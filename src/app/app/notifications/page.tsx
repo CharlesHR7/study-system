@@ -51,7 +51,9 @@ export default async function NotificationsPage() {
         : n.aircraft
           ? (labels[n.aircraft] ?? n.aircraft)
           : 'Hub One',
-    dateLabel: n.createdAt.toLocaleDateString('en-CA'),
+    // A formatação da data é do cliente, no idioma de quem lê
+    // (QA logado, 21/dez/2026 — antes 'en-CA' fixo no servidor).
+    dateIso: n.createdAt.toISOString(),
     read: !!n.readAt,
   }));
 

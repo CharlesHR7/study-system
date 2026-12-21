@@ -4,7 +4,7 @@ import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -21,7 +21,6 @@ import {
 
 function RegisterPageForm() {
   const { t } = useLang();
-  const router = useRouter();
   const searchParams = useSearchParams();
 
   // Destino pós-conta (30/nov/2026): quem veio de um botão Buy cai de
@@ -86,7 +85,10 @@ function RegisterPageForm() {
     }
 
     // ✅ user is logged in automatically after register
-    router.push(next || ROUTES.appHome);
+    // Navegação DURA, como no login (P0-B): router.push podia ser
+    // devolvido pelo cache do router pré-sessão e a página ficava
+    // parada no registo apesar da conta criada e da sessão activa.
+    window.location.assign(next || ROUTES.appHome);
   }
 
   return (

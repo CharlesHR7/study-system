@@ -4,7 +4,7 @@ import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -21,7 +21,6 @@ import {
 
 function LoginPageForm() {
   const { t } = useLang();
-  const router = useRouter();
   const searchParams = useSearchParams();
 
   const [email, setEmail] = useState('');
@@ -74,7 +73,14 @@ function LoginPageForm() {
       next && next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/auth')
         ? next
         : null;
-    router.push(safeNext || ROUTES.appHome);
+    // Navegação DURA pós-login (QA logado, 21/dez/2026 — P0-B): com
+    // router.push, o cache do router podia devolver o payload RSC de
+    // ANTES do login (a própria página de login com o seu redirect) e
+    // a página ficava parada em /auth/login?next=… sem erro nem
+    // redirect, embora a sessão já existisse — o aluno concluía que
+    // o login tinha falhado. window.location.assign faz o pedido
+    // fresco, com o cookie novo, e o middleware decide.
+    window.location.assign(safeNext || ROUTES.appHome);
   }
 
   return (
