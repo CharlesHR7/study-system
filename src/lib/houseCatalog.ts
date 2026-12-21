@@ -24,6 +24,7 @@ import { COMPASS_SHEETS } from './compassSheetsIndex';
 import { FAM_COURSES, type FamCourse } from './fam/courses';
 import { LICENCE_SPACE_DEFS, type SpaceFamily } from './spaces';
 import { ROUTES } from './routes';
+import { HOUSE_ART, cardArtFor } from './cardArt';
 import type { DictKey } from './i18n';
 
 export type HouseFamily = SpaceFamily;
@@ -33,6 +34,8 @@ export interface HouseInfo {
   /** Nome próprio da casa (marca de produto, não traduzido). */
   name: string;
   emblem: string;
+  /** Arte do cartão da casa (public/card-art, gerada em casa). */
+  art: string;
   /** Rota da página da casa (um clique a partir da home). */
   homeRoute: string;
   /** Título de posse da grelha da casa. */
@@ -63,10 +66,10 @@ export interface HouseEntry {
   /** Curso livre para registados na fundação (Alternative F) — nunca vendido. */
   freeAccess: boolean;
   /**
-   * Arte do assunto para a faixa do cartão (padrão visual do dono,
-   * 21/dez/2026): SÓ arte gerada em casa (public/study-sheets-art,
-   * registada no media-registry) — null = faixa blueprint com o
-   * emblema, nunca foto sem direitos verificados.
+   * Arte do cartão para a faixa visual (frente da arte dos cartões,
+   * 21/dez/2026): SÓ arte gerada em casa (public/card-art, mapa em
+   * lib/cardArt, registada no card-art-registry) — null = faixa
+   * blueprint com o emblema, nunca foto sem direitos verificados.
    */
   art: string | null;
 }
@@ -105,15 +108,15 @@ function licenceEntries(family: HouseFamily): HouseEntry[] {
     modules: null,
     lessons: null,
     freeAccess: false,
-    art: null,
+    art: cardArtFor(d.id),
   }));
 }
 
 /** As três provas FAA como entradas próprias (a def agregada faa-ap é só a portaria). */
 const FAA_EXAM_ENTRIES: HouseEntry[] = [
-  { id: 'faa-general', name: 'FAA — General (AMG)', meta: 'FAA · Mechanic General written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-general', productKey: 'faa-general', questions: productQuestions('faa-general'), modules: null, lessons: null, freeAccess: false, art: '/study-sheets-art/c01.jpg' },
-  { id: 'faa-airframe', name: 'FAA — Airframe (AMA)', meta: 'FAA · Mechanic Airframe written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-airframe', productKey: 'faa-airframe', questions: productQuestions('faa-airframe'), modules: null, lessons: null, freeAccess: false, art: '/study-sheets-art/a01.jpg' },
-  { id: 'faa-powerplant', name: 'FAA — Powerplant (AMP)', meta: 'FAA · Mechanic Powerplant written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-powerplant', productKey: 'faa-powerplant', questions: productQuestions('faa-powerplant'), modules: null, lessons: null, freeAccess: false, art: '/study-sheets-art/p01.jpg' },
+  { id: 'faa-general', name: 'FAA — General (AMG)', meta: 'FAA · Mechanic General written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-general', productKey: 'faa-general', questions: productQuestions('faa-general'), modules: null, lessons: null, freeAccess: false, art: cardArtFor('faa-general') },
+  { id: 'faa-airframe', name: 'FAA — Airframe (AMA)', meta: 'FAA · Mechanic Airframe written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-airframe', productKey: 'faa-airframe', questions: productQuestions('faa-airframe'), modules: null, lessons: null, freeAccess: false, art: cardArtFor('faa-airframe') },
+  { id: 'faa-powerplant', name: 'FAA — Powerplant (AMP)', meta: 'FAA · Mechanic Powerplant written exam', metaKey: null, emblem: '/emblems/faa.png', home: '/app/faa-powerplant', productKey: 'faa-powerplant', questions: productQuestions('faa-powerplant'), modules: null, lessons: null, freeAccess: false, art: cardArtFor('faa-powerplant') },
 ];
 
 function courseEntries(category: 'fam' | 'training'): HouseEntry[] {
@@ -129,7 +132,7 @@ function courseEntries(category: 'fam' | 'training'): HouseEntry[] {
     modules: c.moduleCount,
     lessons: c.lessonCount,
     freeAccess: c.accessModel === 'founding-free',
-    art: null,
+    art: cardArtFor(`course-${c.slug}`),
   }));
 }
 
@@ -169,6 +172,7 @@ export const HOUSES: HouseInfo[] = (Object.keys(HOUSE_META) as HouseFamily[]).ma
     family,
     name: meta.name,
     emblem: meta.emblem,
+    art: HOUSE_ART[family],
     homeRoute: meta.homeRoute,
     gridTitleKey: meta.gridTitleKey,
     itemsKey: meta.itemsKey,

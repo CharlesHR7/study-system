@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 
 import { ENGLISH_LESSONS, ENGLISH_LEVELS } from '@/lib/english-course';
 import { SHEETS as MATH_SHEETS } from '@/lib/math/sheets.mjs';
 import { SHEETS as METROLOGY_SHEETS } from '@/lib/metrology/sheets.mjs';
+import { SKILL_ART } from '@/lib/cardArt';
 
 export const metadata = { title: 'Habilidades — English · Math · Metrology | Hangar 101' };
 
@@ -18,6 +20,8 @@ export const metadata = { title: 'Habilidades — English · Math · Metrology |
 
 type SkillCard = {
   code: string;
+  /** Arte do cartão (public/card-art, gerada em casa — lib/cardArt). */
+  art: string;
   shelf: string;
   title: string;
   sub: string;
@@ -36,6 +40,7 @@ export default function SkillsShelfPage() {
   const cards: SkillCard[] = [
     {
       code: 'EN',
+      art: SKILL_ART.EN,
       shelf: 'Shelf 07',
       title: 'English for Mechanics',
       sub: 'Para falantes de português · do A1 ao B2',
@@ -47,6 +52,7 @@ export default function SkillsShelfPage() {
     },
     {
       code: 'MATH',
+      art: SKILL_ART.MATH,
       shelf: 'Shelf 08',
       title: 'Math for Mechanics',
       sub: 'A matemática do dia a dia, como quem ensina uma criança',
@@ -58,6 +64,7 @@ export default function SkillsShelfPage() {
     },
     {
       code: 'MET',
+      art: SKILL_ART.MET,
       shelf: 'Shelf 09',
       title: 'Metrology for Mechanics',
       sub: 'Medir bem, decidir bem',
@@ -92,6 +99,12 @@ export default function SkillsShelfPage() {
             key={card.code}
             className="flex flex-col overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]"
           >
+            {/* Arte do cartão (frente da arte dos cartões, 21/dez/2026):
+                uma imagem forte por curso, gerada em casa, sem texto. */}
+            <div className="relative h-32 shrink-0 overflow-hidden bg-[#0b1e3a]">
+              <Image src={card.art} alt="" fill sizes="(max-width: 1024px) 100vw, 33vw" className="object-cover" aria-hidden />
+              <div className="absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-[#0b1e3a]/60 to-transparent" aria-hidden />
+            </div>
             <div className="bg-[#0b1e3a] px-5 py-4 text-white">
               <div className="font-mono text-[11.5px] font-semibold tracking-[0.08em] text-amber-400">
                 {card.code} · {card.shelf}

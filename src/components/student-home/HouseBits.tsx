@@ -2,10 +2,14 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 import { T, type DictKey } from '@/lib/i18n';
-import type { HouseInfo } from '@/lib/houseCatalog';
 import type { HouseEntryWithState, HouseOverview } from '@/lib/houseCatalogServer';
-import { ProgressBar } from './SpaceBits';
+import { CardArtBand, ProgressBar } from './SpaceBits';
 import { LocalizedDate } from './LocalizedDate';
+
+// A faixa visual vive em SpaceBits (peça partilhada); re-exportada
+// daqui porque SubjectCards e a página do curso FAM a importam
+// deste módulo.
+export { CardArtBand } from './SpaceBits';
 
 // Peças da hierarquia CASAS → LICENÇAS (dono, 21/dez/2026):
 // a Student Home apresenta as CASAS como cartões de entrada (nome,
@@ -20,116 +24,50 @@ import { LocalizedDate } from './LocalizedDate';
 // 21/dez/2026 — o "BLOQUEADO" com cadeado era a queixa do dono
 // na própria conta, sobre licenças onde ele tem acesso).
 
-/** Cartão de casa na Student Home. */
+/**
+ * Cartão de casa na Student Home — com a arte da casa no topo
+ * (frente da arte dos cartões, 21/dez/2026 14:00). O estado NÃO se
+ * escreve no cartão (adenda 14:01): casa sem nada liberado = arte
+ * a preto e branco + cadeado; casa com algo do aluno = arte a
+ * cores. O selo de contagem "x/y LIBERADO" saiu pela mesma regra.
+ */
 export function HouseCard({ house }: { house: HouseOverview }) {
+  const locked = house.unlocked === 0;
   return (
     <Link
       href={house.homeRoute}
       className="card-link-focus block h-full transition hover:-translate-y-0.5"
     >
-      <div className="flex h-full flex-col rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
-        <div className="flex items-center gap-3">
-          <Image src={house.emblem} alt="" width={48} height={48} className="h-12 w-12 shrink-0" aria-hidden />
-          <div className="min-w-0">
-            <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{house.name}</div>
+      <div className="flex h-full flex-col overflow-hidden rounded-[26px] border border-[#d7dee8] bg-white shadow-sm">
+        <CardArtBand art={house.art} emblem={house.emblem} label="" locked={locked} />
+        <div className="flex flex-1 flex-col p-5">
+          <div className="flex items-center gap-3">
+            <Image src={house.emblem} alt="" width={48} height={48} className="h-12 w-12 shrink-0" aria-hidden />
+            <div className="min-w-0">
+              <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{house.name}</div>
+            </div>
           </div>
-          {house.unlocked > 0 && (
-            <span className="ml-auto shrink-0 rounded-full bg-[#dcfce7] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#166534]">
-              {house.unlocked}/{house.items} <T k="hsUnlocked" />
-            </span>
-          )}
-        </div>
-        <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-sm font-semibold text-[#0d213f]">
-          <span>
-            <T k="hsCountQuestions" vars={{ n: String(house.questions) }} />
-          </span>
-          {house.sheets > 0 && (
+          <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-sm font-semibold text-[#0d213f]">
             <span>
-              <T k="hsCountSheets" vars={{ n: String(house.sheets) }} />
+              <T k="hsCountQuestions" vars={{ n: String(house.questions) }} />
             </span>
-          )}
-          <span>
-            <T k={house.itemsKey} vars={{ n: String(house.items) }} />
-          </span>
-        </div>
-        <div className="mt-auto pt-4">
-          <span className="inline-flex h-10 items-center rounded-xl bg-[#0d213f] px-4 text-sm font-bold text-white">
-            <T k="hsEnterHouse" />
-          </span>
+            {house.sheets > 0 && (
+              <span>
+                <T k="hsCountSheets" vars={{ n: String(house.sheets) }} />
+              </span>
+            )}
+            <span>
+              <T k={house.itemsKey} vars={{ n: String(house.items) }} />
+            </span>
+          </div>
+          <div className="mt-auto pt-4">
+            <span className="inline-flex h-10 items-center rounded-xl bg-[#0d213f] px-4 text-sm font-bold text-white">
+              <T k="hsEnterHouse" />
+            </span>
+          </div>
         </div>
       </div>
     </Link>
-  );
-}
-
-/**
- * Faixa visual do cartão (padrão do dono, 21/dez/2026, sobre a
- * referência Lockwire — estrutura sim, marca não): foto/arte do
- * assunto sobre blueprint navy da casa. Arte = public/study-sheets-art
- * (gerada em casa, registada no media-registry); sem arte válida, a
- * faixa é o blueprint com o emblema — nunca foto sem direitos.
- */
-export function CardArtBand({ art, emblem, label }: { art: string | null; emblem: string; label: string }) {
-  return (
-    <div className="relative h-28 overflow-hidden bg-[#0b1e3a] sm:h-32">
-      <div
-        className="absolute inset-0 opacity-40"
-        style={{
-          backgroundImage:
-            'linear-gradient(rgba(147,178,224,0.25) 1px, transparent 1px), linear-gradient(90deg, rgba(147,178,224,0.25) 1px, transparent 1px)',
-          backgroundSize: '22px 22px',
-        }}
-        aria-hidden
-      />
-      {art ? (
-        <Image src={art} alt="" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover" aria-hidden />
-      ) : (
-        <div className="absolute inset-0 flex items-center justify-center">
-          <Image src={emblem} alt="" width={72} height={72} className="h-[72px] w-[72px] drop-shadow" aria-hidden />
-        </div>
-      )}
-      <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#0b1e3a]/70 to-transparent" aria-hidden />
-      {label && (
-        <span className="absolute left-3 top-3 max-w-[70%] truncate rounded-md bg-[#0b1e3a]/85 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
-          {label}
-        </span>
-      )}
-    </div>
-  );
-}
-
-function StateChip({ entry }: { entry: HouseEntryWithState }) {
-  if (entry.state === 'active')
-    return (
-      <span className="shrink-0 rounded-full bg-[#dcfce7] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#166534]">
-        <T k="hsUnlocked" />
-      </span>
-    );
-  if (entry.state === 'free')
-    return (
-      <span className="shrink-0 rounded-full bg-[#dcfce7] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#166534]">
-        <T k="hsFree" />
-      </span>
-    );
-  if (entry.state === 'expired')
-    return (
-      <span className="shrink-0 rounded-full bg-[#fee2e2] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#991b1b]">
-        <T k="stExpired" />
-      </span>
-    );
-  // 'available' = sem passe e sem actividade AINDA — mas NÃO é um
-  // cadeado (QA do dono na conta dele, 21/dez/2026 — Adenda 2):
-  // "BLOQUEADO" aqui dizia ao dono que as licenças onde ele tem
-  // acesso efectivo estavam trancadas. O selo honesto é o da
-  // read-model: "Não adquirido" (mhNotOwned, o mesmo do SpaceCard)
-  // — e o cartão abre a casa da licença, que é navegável e mostra
-  // conteúdos e a porta de Unlock (o estudo em si pede passe desde
-  // o fim do free tier de prática, 99b3edc — a porta vive na página
-  // do módulo, via DeckLocked, não neste cartão).
-  return (
-    <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#e2e8f0] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#475569]">
-      <T k="mhNotOwned" />
-    </span>
   );
 }
 
@@ -205,15 +143,16 @@ function EntryBody({ entry }: { entry: HouseEntryWithState }) {
 
 /** Cartão de licença/prova/curso na página da casa — modelo
  * empilhado (dono, 21/dez/2026): foto/arte no topo, rótulo curto,
- * título grande, linha de contagens, selo de estado sobre a faixa. */
+ * título grande, linha de contagens. O estado NÃO vai escrito:
+ * lê-se na faixa (cores = do aluno; preto e branco + cadeado =
+ * sem passe ou caducado — adenda 21/dez/2026 14:01). */
 export function CatalogCard({ entry }: { entry: HouseEntryWithState }) {
+  // Estado visual, nunca escrito (adenda 21/dez/2026 14:01): sem
+  // passe ('available') ou caducado ('expired') = arte a preto e
+  // branco + cadeado; do aluno ('active'/'free') = arte a cores.
+  const locked = entry.state === 'available' || entry.state === 'expired';
   const band = (
-    <div className="relative">
-      <CardArtBand art={entry.art} emblem={entry.emblem} label={shortLabel(entry)} />
-      <span className="absolute right-3 top-3">
-        <StateChip entry={entry} />
-      </span>
-    </div>
+    <CardArtBand art={entry.art} emblem={entry.emblem} label={shortLabel(entry)} locked={locked} />
   );
   // 'available' abre como os outros (Adenda 2, 21/dez/2026): a casa
   // da licença é navegável e é onde o UnlockCard apresenta o passe —

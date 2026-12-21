@@ -24,6 +24,9 @@ export default function TrainingIndexPage() {
   const courses = FAM_COURSES.filter((c) => isTrainingCourse(c));
   // Asas de conclusão: curso próprio (premium) + concluído neste aparelho.
   const [wingsBySlug, setWingsBySlug] = useState<Record<string, boolean>>({});
+  // Posse por curso (premium válido) — estado VISUAL do cartão
+  // (cores vs. preto e branco + cadeado); null = a carregar.
+  const [ownedBySlug, setOwnedBySlug] = useState<Record<string, boolean> | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -31,11 +34,14 @@ export default function TrainingIndexPage() {
       const student: StudentState | null = await getStudentState().catch(() => null);
       if (!alive) return;
       const map: Record<string, boolean> = {};
+      const owned: Record<string, boolean> = {};
       for (const c of courses) {
+        owned[c.slug] = hasProductPremium(student, c.product);
         map[c.slug] =
           hasProductPremium(student, c.product) && isFamCourseComplete(c);
       }
       setWingsBySlug(map);
+      setOwnedBySlug(owned);
     })();
     return () => {
       alive = false;
@@ -123,7 +129,12 @@ export default function TrainingIndexPage() {
       <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('hsYourCourses')}</h2>
       <div className="space-y-4">
         {courses.map((course) => (
-          <TrainingCourseCard key={course.slug} course={course} wings={!!wingsBySlug[course.slug]} />
+          <TrainingCourseCard
+            key={course.slug}
+            course={course}
+            wings={!!wingsBySlug[course.slug]}
+            owned={ownedBySlug === null ? null : !!ownedBySlug[course.slug]}
+          />
         ))}
       </div>
     </div>

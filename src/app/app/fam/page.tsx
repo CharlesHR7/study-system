@@ -7,6 +7,8 @@ import { Plane, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 import { FAM_COURSES, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { isFamCourseComplete } from '@/lib/fam/completion';
 import { getStudentState, hasProductPremium, type StudentState } from '@/lib/entitlementsClient';
+import { cardArtFor } from '@/lib/cardArt';
+import { CardArtBand } from '@/components/student-home/SpaceBits';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { monthlyPriceOf, oneTimePriceOf } from '@/lib/checkoutClient';
 import { useLang } from '@/lib/i18n';
@@ -23,11 +25,17 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 
-function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
+function CourseCard({ course, wings, owned }: { course: FamCourse; wings: boolean; owned: boolean | null }) {
   const { t } = useLang();
+  // Arte da aeronave no topo (frente da arte dos cartões,
+  // 21/dez/2026). Estado visual, nunca escrito (adenda 14:01):
+  // sem passe = arte a preto e branco + cadeado; owned === null =
+  // estado ainda a carregar, faixa neutra a cores sem cadeado.
+  const locked = owned === false;
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
       <Card className="relative h-full cursor-pointer overflow-hidden rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:shadow-md">
+        <CardArtBand art={cardArtFor(`course-${course.slug}`)} emblem="/emblems/fam.png" label="" locked={locked} />
         <CardHeader className="px-5 pt-5 pb-1">
           <CardTitle className="flex items-center justify-between gap-2 font-display text-base font-extrabold text-[#0b1e3a]">
             <span className="flex items-center gap-2">
@@ -92,6 +100,9 @@ export default function FamCatalogPage() {
   const { t } = useLang();
   // Asas de conclusão: curso próprio (premium) + concluído neste aparelho.
   const [wingsBySlug, setWingsBySlug] = useState<Record<string, boolean>>({});
+  // Posse por curso (premium válido) — alimenta o estado VISUAL do
+  // cartão (cores vs. preto e branco + cadeado); null = a carregar.
+  const [ownedBySlug, setOwnedBySlug] = useState<Record<string, boolean> | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -99,11 +110,14 @@ export default function FamCatalogPage() {
       const student: StudentState | null = await getStudentState().catch(() => null);
       if (!alive) return;
       const map: Record<string, boolean> = {};
+      const owned: Record<string, boolean> = {};
       for (const c of FAM_COURSES) {
+        owned[c.slug] = hasProductPremium(student, c.product);
         map[c.slug] =
           hasProductPremium(student, c.product) && isFamCourseComplete(c);
       }
       setWingsBySlug(map);
+      setOwnedBySlug(owned);
     })();
     return () => {
       alive = false;
@@ -179,7 +193,12 @@ export default function FamCatalogPage() {
       <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('hsYourCourses')}</h2>
       <div className="space-y-4">
         {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => (
-          <CourseCard key={course.slug} course={course} wings={!!wingsBySlug[course.slug]} />
+          <CourseCard
+            key={course.slug}
+            course={course}
+            wings={!!wingsBySlug[course.slug]}
+            owned={ownedBySlug === null ? null : !!ownedBySlug[course.slug]}
+          />
         ))}
       </div>
     </div>

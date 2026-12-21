@@ -8,6 +8,8 @@ import { isDemoCourse, type FamCourse } from '@/lib/fam/courses';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
+import { cardArtFor } from '@/lib/cardArt';
+import { CardArtBand } from '@/components/student-home/SpaceBits';
 import { LevelPin } from '@/components/hub/LevelPin';
 
 import { Badge } from '@/components/ui/badge';
@@ -30,14 +32,20 @@ import {
  * de lá por ordem expressa do dono ("tira ele de dentro do FAM One",
  * 6/dez/2026 ~22:03) — a casa dele é a área de Treinamento.
  */
-export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
+export function TrainingCourseCard({ course, wings, owned }: { course: FamCourse; wings: boolean; owned: boolean | null }) {
   const { t } = useLang();
   // 21/dez/2026: HF1 é o curso demo; os outros Training abrem com o
   // acesso do curso — sem preço, sem compra e sem gratuidade no cartão.
   const demo = isDemoCourse(course);
+  // Arte do curso no topo (frente da arte dos cartões, 21/dez/2026).
+  // Estado visual, nunca escrito (adenda 14:01): sem passe = arte a
+  // preto e branco + cadeado; o demo é da casa — sempre a cores.
+  // owned === null = estado ainda a carregar, faixa neutra sem cadeado.
+  const locked = !demo && owned === false;
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
       <Card className="relative h-full cursor-pointer overflow-hidden rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:shadow-md">
+        <CardArtBand art={cardArtFor(`course-${course.slug}`)} emblem="/emblems/training.png" label="" locked={locked} />
         <CardHeader className="px-5 pt-5 pb-1">
           <CardTitle className="flex items-center justify-between gap-2 font-display text-base font-extrabold tracking-tight text-[#0b1e3a]">
             <span className="flex items-center gap-2">
