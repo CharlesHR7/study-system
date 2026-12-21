@@ -107,13 +107,17 @@ Reading a label whole is therefore a fixed drill: **diamonds** (which families?)
 
 **Key terms:** *Hazard statement* — the standardised sentence describing a classified hazard (the H family). *Precautionary statement* — the standardised instruction sentence: prevention, response, storage, disposal (the P family). *The drill* — diamonds → signal word → H statements → P statements → hands, in that order, every time.
 
+**Licence bridge:** Pictograms, signal words and statements belong to no licence syllabus; they belong to the first two seconds of every task you will ever start with a container in your hand. Under WHMIS and HazCom alike, the label is the employer's program made visible at the point of use — and the drill of this module, diamonds to statements before hands, is how a trained worker honours it.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **Pictogram** — one of the nine GHS hazard symbols, black on white in a red diamond; several can share a label, subject to precedence.
-- **Signal word** — *Danger* (more severe) or *Warning* (less severe); at most one per label; some hazards carry none.
-- **Supplier label** — the manufacturer's label: product identifier, pictograms, signal word, hazard statements, precautionary statements, supplier identification.
-- **Workplace label** — your shop's label on containers it fills: identifier, safe-handling information, SDS availability (WHMIS form).
-- **Hazard / precautionary statements** — the label's two sentence families: what the harm is, and what to do about it (prevention, response, storage, disposal).
-- **Product identifier** — the name that must match between container and SDS; the link that makes the sheet findable.
+| Term | Meaning |
+|---|---|
+| Pictogram | one of the nine GHS hazard symbols, black on white in a red diamond; several can share a label, subject to precedence. |
+| Signal word | *Danger* (more severe) or *Warning* (less severe); at most one per label; some hazards carry none. |
+| Supplier label | the manufacturer's label: product identifier, pictograms, signal word, hazard statements, precautionary statements, supplier identification. |
+| Workplace label | your shop's label on containers it fills: identifier, safe-handling information, SDS availability (WHMIS form). |
+| Hazard / precautionary statements | the label's two sentence families: what the harm is, and what to do about it (prevention, response, storage, disposal). |
+| Product identifier | the name that must match between container and SDS; the link that makes the sheet findable. |

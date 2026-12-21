@@ -106,17 +106,21 @@ Categories 1A and 1B both carry the **health hazard pictogram**, the signal word
 
 **Key terms:** *Carcinogen* — a substance or mixture that induces cancer or increases its incidence. *Category 1A / 1B / 2* — known (human evidence) / presumed (largely animal evidence) / suspected (limited evidence) human carcinogen. *Strength of evidence* — what the carcinogenicity categories grade; not potency, and not an individual's risk. *Latency* — the long delay, often years or decades, between an exposure and the disease it may cause.
 
+**Licence bridge:** No AME written examination will ask you to rank a category — the bridge here is the bench, not the exam hall. Classes and categories are the grammar behind every label and sheet your employer's WHMIS or HazCom program puts in front of you, and the technician who reads them exactly — category 1 the most severe, categories graded by evidence and never compared across classes — is the worker that program can actually protect.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Hazard class** — a GHS division defined by the nature of the harm; classes group into three families: physical, health, environmental.
-- **Category** — the severity division inside a class: category 1 most severe, higher numbers less severe, comparable only within the same class.
-- **Classification criteria** — the defined property thresholds in each GHS class chapter; definitional, never set by workplace use.
-- **Oxidiser** — a substance that does not necessarily burn itself but feeds the burning of other materials (flame over circle).
-- **Self-heating** — heating by reaction with air until ignition is possible with no external source; the oily-rag fire.
-- **Acute toxicity** — serious harm or death from a single or short exposure, judged separately by route: swallowed, skin, inhaled.
-- **Corrosion / irritation** — irreversible tissue destruction versus reversible inflammation; the category draws exactly that line.
-- **Sensitisation** — induction, then elicitation: the body is taught an allergy, and later small contacts trigger it.
-- **Carcinogenicity 1A / 1B / 2** — known / presumed / suspected human carcinogen, graded by strength of evidence: human, largely animal, limited.
-- **Latency** — the years-to-decades delay between exposure and attributable disease; feeling fine today settles nothing.
+| Term | Meaning |
+|---|---|
+| Hazard class | a GHS division defined by the nature of the harm; classes group into three families: physical, health, environmental. |
+| Category | the severity division inside a class: category 1 most severe, higher numbers less severe, comparable only within the same class. |
+| Classification criteria | the defined property thresholds in each GHS class chapter; definitional, never set by workplace use. |
+| Oxidiser | a substance that does not necessarily burn itself but feeds the burning of other materials (flame over circle). |
+| Self-heating | heating by reaction with air until ignition is possible with no external source; the oily-rag fire. |
+| Acute toxicity | serious harm or death from a single or short exposure, judged separately by route: swallowed, skin, inhaled. |
+| Corrosion / irritation | irreversible tissue destruction versus reversible inflammation; the category draws exactly that line. |
+| Sensitisation | induction, then elicitation: the body is taught an allergy, and later small contacts trigger it. |
+| Carcinogenicity 1A / 1B / 2 | known / presumed / suspected human carcinogen, graded by strength of evidence: human, largely animal, limited. |
+| Latency | the years-to-decades delay between exposure and attributable disease; feeling fine today settles nothing. |

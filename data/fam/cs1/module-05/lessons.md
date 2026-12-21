@@ -97,15 +97,19 @@ Ask where most chronic exposure is decided and the honest answer is unglamorous:
 
 **Key terms:** *Take-home exposure* — exposure carried out of the workplace on skin, clothing or belongings, reaching people — family first — who never entered the work area. *Contaminated clothing* — work clothing carrying product; changed at work and kept out of the family laundry. *End-of-shift routine* — the fixed closing drill: protection off safely, clothing changed, skin washed, then food and drink. *Wash-before rule* — hands washed before eating, drinking or smoking, and at task's and shift's end — with soap and water, never with solvent.
 
+**Licence bridge:** PPE and hygiene sit in no AME syllabus; they sit in your employer's program and in section 8 of every sheet you will open. The licence makes you responsible for aircraft — the habits of this module are what keep the person holding that licence able to work a full career, and able to model for apprentices the discipline the program prescribes.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Route of exposure** — the door by which a chemical enters or strikes the body: inhalation, skin, eyes, ingestion; named in the label's H statements and guarded one by one in this module.
-- **Acute / chronic / latency** — the time-words of exposure: the short high event, the low repeated event, and the silent gap that can separate an exposure from its effect.
-- **Breakthrough** — a chemical's invisible passage through glove material over time; why a glove is a consumable with a clock, not armour.
-- **Degradation** — chemical attack on a glove's material itself — softening, swelling, brittleness — the visible cousin of breakthrough.
-- **Goggles** — eye protection sealed against the face; the splash barrier, where open-sided safety glasses are not a substitute.
-- **Eyewash** — the emergency eye-rinsing provision; its location is knowledge held before the shift, not searched for during it.
-- **Fit testing** — the regulated, face-to-face verification that a respirator seals on its wearer; the employer's duty under its respiratory protection program, and a deliberate exclusion of this course.
-- **Take-home exposure** — the dose that rides home on clothing and skin to the family's laundry and living room; stopped by changing and washing at work.
+| Term | Meaning |
+|---|---|
+| Route of exposure | the door by which a chemical enters or strikes the body: inhalation, skin, eyes, ingestion; named in the label's H statements and guarded one by one in this module. |
+| Acute / chronic / latency | the time-words of exposure: the short high event, the low repeated event, and the silent gap that can separate an exposure from its effect. |
+| Breakthrough | a chemical's invisible passage through glove material over time; why a glove is a consumable with a clock, not armour. |
+| Degradation | chemical attack on a glove's material itself — softening, swelling, brittleness — the visible cousin of breakthrough. |
+| Goggles | eye protection sealed against the face; the splash barrier, where open-sided safety glasses are not a substitute. |
+| Eyewash | the emergency eye-rinsing provision; its location is knowledge held before the shift, not searched for during it. |
+| Fit testing | the regulated, face-to-face verification that a respirator seals on its wearer; the employer's duty under its respiratory protection program, and a deliberate exclusion of this course. |
+| Take-home exposure | the dose that rides home on clothing and skin to the family's laundry and living room; stopped by changing and washing at work. |

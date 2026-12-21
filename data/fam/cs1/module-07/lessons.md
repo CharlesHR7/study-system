@@ -94,13 +94,17 @@ Every lesson in this course is a summary, and every summary ages. This closing l
 
 **Key terms:** *Justice Laws* — Canada's official site for consolidated federal statutes and regulations in force. *eCFR* — the Electronic Code of Federal Regulations, the daily-updated official text of US regulations. *gov.br* — the Brazilian federal portal publishing the Normas Regulamentadoras in force. *Review stamp* — this course's record of its last check against the official sources (December 2026), rechecked each January in the triad check.
 
+**Licence bridge:** This module is the bridge itself. Chemical safety's regulated home is the employer's program under the law of your jurisdiction — WHMIS, built on the Hazardous Products Act and the Hazardous Products Regulations, in Canada; HazCom, at 29 CFR 1910.1200, in the United States; NR-26 in Brazil — and the TC AME written examinations neither test it nor certify it. Your standing in that system is double: a worker entitled to specific training on the products you handle, and, as an experienced licensed technician, often the person a new worker watches to learn what that training looks like in practice.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **WHMIS / HazCom / NR-26** — Canada's, the United States' and Brazil's workplace chemical regimes: three separate laws transposing one GHS language, never interchangeable, and none of them is this course.
-- **HPA / HPR** — the Hazardous Products Act and Hazardous Products Regulations, the federal instruments under WHMIS (Health Canada; CCOHS public material).
-- **29 CFR 1910.1200** — the citation of OSHA's Hazard Communication Standard; its written program, labelling, SDS-access and training duties.
-- **FDS** — Ficha com Dados de Segurança, the Brazilian SDS under NR-26; ABNT NBR 14725 is its sold technical standard — topic reference only.
-- **Employer's program** — in all three laws: inventory of products, labels, accessible current sheets, specific training on the actual products, a named owner.
-- **Law in force** — the current consolidated text: Justice Laws (Canada), eCFR/OSHA (United States), gov.br (Brazil); it and the current sheet win over any course, including this one.
+| Term | Meaning |
+|---|---|
+| WHMIS / HazCom / NR-26 | Canada's, the United States' and Brazil's workplace chemical regimes: three separate laws transposing one GHS language, never interchangeable, and none of them is this course. |
+| HPA / HPR | the Hazardous Products Act and Hazardous Products Regulations, the federal instruments under WHMIS (Health Canada; CCOHS public material). |
+| 29 CFR 1910.1200 | the citation of OSHA's Hazard Communication Standard; its written program, labelling, SDS-access and training duties. |
+| FDS | Ficha com Dados de Segurança, the Brazilian SDS under NR-26; ABNT NBR 14725 is its sold technical standard — topic reference only. |
+| Employer's program | in all three laws: inventory of products, labels, accessible current sheets, specific training on the actual products, a named owner. |
+| Law in force | the current consolidated text: Justice Laws (Canada), eCFR/OSHA (United States), gov.br (Brazil); it and the current sheet win over any course, including this one. |

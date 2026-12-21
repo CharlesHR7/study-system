@@ -116,12 +116,16 @@ Maps are learned by travelling. This closing lesson works two real-type sheets �
 
 **Key terms:** *Identifier match* — the check that the label's product identifier and section 1 of the SDS are the same words; a mismatch means the wrong sheet. *Current version* — the sheet as last revised (date in section 16); it wins over older revisions and over any course text. *The five hangar sections* — 2, 4, 7, 8 and 11: hazards, first aid, handling and storage, exposure controls and PPE, toxicology.
 
+**Licence bridge:** The sixteen sections are not examination material for the AME licence; they are the map your employer's program assumes you can use when it hands you a sheet and a task. A technician who can find sections 2, 4, 7, 8 and 11 in seconds makes that program work as designed — and notices, as an untrained worker would not, when the sheet in the drawer is the wrong one, or an old revision.
+
 ---
 
 ## Module 3 Glossary (entry layer)
 
-- **SDS / FDS** — the safety data sheet: sixteen sections in fixed order (GHS Annex 4), the full document behind the label's summary.
-- **The sixteen sections** — 1 identification; 2 hazard(s) identification; 3 composition; 4 first aid; 5 fire-fighting; 6 accidental release; 7 handling and storage; 8 exposure controls / PPE; 9 physical and chemical properties; 10 stability and reactivity; 11 toxicology; 12 ecological; 13 disposal; 14 transport; 15 regulatory; 16 other information.
-- **The five hangar sections** — 2, 4, 7, 8 and 11: the sections maintenance works from daily.
-- **Exposure limit** — an ingredient's occupational limit, living in section 8 of the SDS and in the governing region's law; the course teaches the address, never the value.
-- **Identifier match / current version** — the bench checks of Lesson 3.5: the right sheet (label ↔ section 1), in its latest revision (section 16).
+| Term | Meaning |
+|---|---|
+| SDS / FDS | the safety data sheet: sixteen sections in fixed order (GHS Annex 4), the full document behind the label's summary. |
+| The sixteen sections | 1 identification; 2 hazard(s) identification; 3 composition; 4 first aid; 5 fire-fighting; 6 accidental release; 7 handling and storage; 8 exposure controls / PPE; 9 physical and chemical properties; 10 stability and reactivity; 11 toxicology; 12 ecological; 13 disposal; 14 transport; 15 regulatory; 16 other information. |
+| The five hangar sections | 2, 4, 7, 8 and 11: the sections maintenance works from daily. |
+| Exposure limit | an ingredient's occupational limit, living in section 8 of the SDS and in the governing region's law; the course teaches the address, never the value. |
+| Identifier match / current version | the bench checks of Lesson 3.5: the right sheet (label ↔ section 1), in its latest revision (section 16). |

@@ -76,13 +76,17 @@ This course is built the way this house builds every Training course: house-writ
 
 **Key terms:** *Purple Book* — the UN GHS publication, origin of the harmonised classes, pictograms and label elements. *Topic reference* — a publication used to define what a subject contains, never as text (here: ABNT NBR 14725). *Review stamp* — the date recording when this course's content was last verified against the official sources (December 2026 for this edition).
 
+**Licence bridge:** Chemical safety is not a subject of the Transport Canada AME written examinations, and this course claims no examination coverage for it. Its regulated home is workplace hazardous-products training — WHMIS in Canada, OSHA HazCom in the United States — an employer's duty that you will meet as a worker on every shift, and one day perhaps as the experienced technician who shows a new hire where the sheets live. What this module gives you is the reason that training matters: the hazards were already standing on your shelf before anyone trained you on them.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **Hazardous product** — a chemical product classified as hazardous under the GHS-based rules of your jurisdiction; the shelf of this course.
-- **GHS** — the UN Globally Harmonized System: the shared language of hazard classes, pictograms, labels and the 16-section SDS that WHMIS, HazCom and NR-26 each transpose into law.
-- **WHMIS / HazCom / NR-26** — the workplace chemical regimes of Canada, the United States and Brazil; each is its own law, and none of them is this course.
-- **Employer's duty** — the legal obligation of your employer to train you on the actual products, sheets and areas of your workplace; a generic course never discharges it.
-- **SDS** — safety data sheet: the 16-section document of the product, the highest authority on your bench (Module 3).
-- **Sensitiser** — a substance that can teach the body to react to it: repeated exposure first, allergic response after — the hidden hazard of resins, hardeners and sealants.
+| Term | Meaning |
+|---|---|
+| Hazardous product | a chemical product classified as hazardous under the GHS-based rules of your jurisdiction; the shelf of this course. |
+| GHS | the UN Globally Harmonized System: the shared language of hazard classes, pictograms, labels and the 16-section SDS that WHMIS, HazCom and NR-26 each transpose into law. |
+| WHMIS / HazCom / NR-26 | the workplace chemical regimes of Canada, the United States and Brazil; each is its own law, and none of them is this course. |
+| Employer's duty | the legal obligation of your employer to train you on the actual products, sheets and areas of your workplace; a generic course never discharges it. |
+| SDS | safety data sheet: the 16-section document of the product, the highest authority on your bench (Module 3). |
+| Sensitiser | a substance that can teach the body to react to it: repeated exposure first, allergic response after — the hidden hazard of resins, hardeners and sealants. |

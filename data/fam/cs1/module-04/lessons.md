@@ -92,16 +92,20 @@
 
 **Key terms:** *Phosphate-ester fluid* — the fire-resistant hydraulic fluid family of the Skydrol type; its main routes are eyes and skin. *Benzene* — a component of avgas, classified as a Category 1 carcinogen. *Aspiration hazard* — the danger of a swallowed liquid entering the airways. *Glycol* — the base of de-icing fluids; harmful if swallowed. *Alkaline cleaner* — a high-pH cleaner, typically corrosive to skin and eyes. *Oxidiser* — a substance that feeds fire without itself burning (oxygen). *Asphyxiant* — a gas that suffocates by displacing oxygen (nitrogen in an enclosed space).
 
+**Licence bridge:** Nothing on this shelf appears on a licence examination, and everything on it appears in your working week. These are the actual products a WHMIS or HazCom program must train you on — specifically, in your own shop — and this module has taught you the families' patterns so that when your employer's training names the real cans, you already know what kind of thing you are holding.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Dermal absorption** — entry through the skin; the forgotten route of the solvent family, made worse when defatting cracks the barrier.
-- **Defatting dermatitis** — dry, cracked, inflamed skin from repeated solvent stripping of the skin's own oils.
-- **Sensitisation** — the immune system learning an allergy: repeated exposure first, reactions to small contacts after; the pattern of sealants, adhesives and epoxy systems.
-- **Hardener** — the curing half of a two-part system; repeatedly the more corrosive or sensitising component (amine hardeners in epoxies).
-- **Chromates / Category 1** — the corrosion-inhibiting compounds in primers, classified carcinogenicity Category 1: known or presumed human carcinogens, evidence in SDS section 11.
-- **Cured / uncured** — the two states of a resin system: the hazard lives in the uncured liquids; the cured solid's hazard returns as dust when it is sanded or cut.
-- **Phosphate-ester fluid** — Skydrol-type hydraulic fluid; eyes and skin are its routes.
-- **Benzene** — the Category 1 carcinogen component present in avgas.
-- **Oxidiser / asphyxiant** — the two gas temperaments of the shelf: oxygen feeds fire; nitrogen displaces oxygen and suffocates without warning.
+| Term | Meaning |
+|---|---|
+| Dermal absorption | entry through the skin; the forgotten route of the solvent family, made worse when defatting cracks the barrier. |
+| Defatting dermatitis | dry, cracked, inflamed skin from repeated solvent stripping of the skin's own oils. |
+| Sensitisation | the immune system learning an allergy: repeated exposure first, reactions to small contacts after; the pattern of sealants, adhesives and epoxy systems. |
+| Hardener | the curing half of a two-part system; repeatedly the more corrosive or sensitising component (amine hardeners in epoxies). |
+| Chromates / Category 1 | the corrosion-inhibiting compounds in primers, classified carcinogenicity Category 1: known or presumed human carcinogens, evidence in SDS section 11. |
+| Cured / uncured | the two states of a resin system: the hazard lives in the uncured liquids; the cured solid's hazard returns as dust when it is sanded or cut. |
+| Phosphate-ester fluid | Skydrol-type hydraulic fluid; eyes and skin are its routes. |
+| Benzene | the Category 1 carcinogen component present in avgas. |
+| Oxidiser / asphyxiant | the two gas temperaments of the shelf: oxygen feeds fire; nitrogen displaces oxygen and suffocates without warning. |

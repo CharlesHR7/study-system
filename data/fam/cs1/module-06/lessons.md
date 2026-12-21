@@ -101,17 +101,21 @@ Work with a product ends; the product does not end with the work. **Waste** — 
 
 **Key terms:** *Waste* — residues, used product, contaminated absorbents and soaked rags: still a hazardous product, carrying the hazard it still has. *Self-heating* — the internal warming of a pile of oil-soaked rags or similar material, which can lead to ignition without an external flame or spark. *Contaminated absorbent* — a pad, granule or wipe that has taken up a product and therefore inherits that product's hazard. *Employer's program (waste)* — the employer's disposal route under regional waste law; the only road out — never the drain, never the general bin.
 
+**Licence bridge:** Storage, spill awareness and waste are governed where you work — by your employer's program under WHMIS, HazCom or your region's law — not by any licence examination. The technician's part in that system is daily and unglamorous: families kept apart, bottles labelled, spills reported, and waste sent by the program's road only. Done consistently, it is the part of chemical safety your colleagues will actually experience.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Segregation by family** — storing products grouped and separated by hazard classification; classification expressed in space.
-- **Flammables cabinet** — the dedicated cabinet provided for flammable products; any closed cabinet is not its equivalent.
-- **SDS section 7** — handling and storage: the individual product's own storage instruction.
-- **Incompatibility** — the property of a pair that reacts dangerously on meeting: oxidiser/flammable, acid/base, acid/cyanide-bearing salt are this module's named pairs.
-- **Workplace label** — identifier, safe-handling information and SDS statement, applied in the same motion as decanting; the immediate-use exception is narrow.
-- **Unknown product** — an unlabelled container: never used, sniffed or guessed at; reported through the employer's program.
-- **First response (awareness level)** — protect people first, isolate the area, notify per the employer's program; contain only if trained, equipped and safe.
-- **SDS sections 6 and 8** — accidental release measures, and exposure controls/personal protection: the spill reading for each product.
-- **Self-heating** — oil-soaked rags piled together can warm from inside and ignite with no spark applied.
-- **Waste** — the residue is still a hazardous product: labelled in its container, disposed of only through the employer's program under regional law — never the drain, never the general bin.
+| Term | Meaning |
+|---|---|
+| Segregation by family | storing products grouped and separated by hazard classification; classification expressed in space. |
+| Flammables cabinet | the dedicated cabinet provided for flammable products; any closed cabinet is not its equivalent. |
+| SDS section 7 | handling and storage: the individual product's own storage instruction. |
+| Incompatibility | the property of a pair that reacts dangerously on meeting: oxidiser/flammable, acid/base, acid/cyanide-bearing salt are this module's named pairs. |
+| Workplace label | identifier, safe-handling information and SDS statement, applied in the same motion as decanting; the immediate-use exception is narrow. |
+| Unknown product | an unlabelled container: never used, sniffed or guessed at; reported through the employer's program. |
+| First response (awareness level) | protect people first, isolate the area, notify per the employer's program; contain only if trained, equipped and safe. |
+| SDS sections 6 and 8 | accidental release measures, and exposure controls/personal protection: the spill reading for each product. |
+| Self-heating | oil-soaked rags piled together can warm from inside and ignite with no spark applied. |
+| Waste | the residue is still a hazardous product: labelled in its container, disposed of only through the employer's program under regional law — never the drain, never the general bin. |
