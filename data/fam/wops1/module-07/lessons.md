@@ -66,15 +66,19 @@
 
 **Key terms:** *Clean aircraft concept* — the principle that no contamination may remain on critical surfaces at takeoff; *Holdover time* — the estimated protection period of an anti-icing fluid in specified conditions; *Closed loop* — communication confirmed by repeat-back of the critical content.
 
+**Licence bridge:** this capstone changes nothing about the course's standing: winter ground operations are not a standalone subject of the TC AME written examinations, and Winter Operations One claims no exam credit. What the January departure rehearses is the maintenance side of the operator's approved ground icing programme — clean aircraft, honest clocks, closed loops, fit people — worked with the holdover guidelines that programme adopts. That is where winter competence is actually examined: on the ramp, on the next departure, by the weather itself.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **Clean aircraft concept** — the principle that no contamination may remain on critical surfaces at takeoff.
-- **Closed loop** — communication confirmed by repeat-back of the critical content.
-- **Cold soak** — the condition of an aircraft chilled throughout to ambient temperature.
-- **Frost point** — the temperature at which vapour deposits as frost on a surface.
-- **Holdover budget** — the planned time available between treatment and takeoff.
-- **Holdover time** — the estimated protection period of an anti-icing fluid in specified conditions.
-- **Normalisation of deviance** — the gradual acceptance of rule-breaking that has not yet caused an accident.
-- **Slot** — an allocated departure time window.
+| Term | Meaning |
+|---|---|
+| Clean aircraft concept | the principle that no contamination may remain on critical surfaces at takeoff. |
+| Closed loop | communication confirmed by repeat-back of the critical content. |
+| Cold soak | the condition of an aircraft chilled throughout to ambient temperature. |
+| Frost point | the temperature at which vapour deposits as frost on a surface. |
+| Holdover budget | the planned time available between treatment and takeoff. |
+| Holdover time | the estimated protection period of an anti-icing fluid in specified conditions. |
+| Normalisation of deviance | the gradual acceptance of rule-breaking that has not yet caused an accident. |
+| Slot | an allocated departure time window. |

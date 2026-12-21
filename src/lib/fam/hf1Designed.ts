@@ -30,6 +30,7 @@ import { CS1_MEDIA } from './cs1Media';
 import { INSP1_MEDIA } from './insp1Media';
 import { FTS1_MEDIA } from './fts1Media';
 import { EWIS1_MEDIA } from './ewis1Media';
+import { WOPS1_MEDIA } from './wops1Media';
 
 function slugify(text: string): string {
   return text
@@ -171,8 +172,10 @@ export async function loadHf1DesignedModule(
 /**
  * Cursos com PÁGINA DESENHADA (molde das Study Sheets): o parser é o
  * mesmo do HF1 — generalizado a 21/dez/2026 para o curso de Balões
- * (bal1), que nasce já neste molde. Cada curso tem o seu registo de
- * media (hf1Media / bal1Media); o parser casa a media por topicCode.
+ * (bal1) e para o REGS (reg1), que nascem já neste molde, e no mesmo
+ * dia para os restantes cursos Continuing Training (dgr1, cs1, insp1,
+ * fts1, ewis1, wops1), convertidos sem perda de conteúdo. Cada curso
+ * tem o seu registo de media; o parser casa a media por topicCode.
  * Devolve null nos cursos sem página desenhada.
  */
 export async function loadCourseDesignedModule(
@@ -187,6 +190,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'insp1') return loadDesignedModule('insp1', moduleNum, INSP1_MEDIA);
   if (courseSlug === 'fts1') return loadDesignedModule('fts1', moduleNum, FTS1_MEDIA);
   if (courseSlug === 'ewis1') return loadDesignedModule('ewis1', moduleNum, EWIS1_MEDIA);
+  if (courseSlug === 'wops1') return loadDesignedModule('wops1', moduleNum, WOPS1_MEDIA);
   return null;
 }
 

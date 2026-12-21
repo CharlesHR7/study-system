@@ -82,17 +82,21 @@
 
 **Key terms:** *Assumed contamination* — treating surfaces as contaminated until inspection proves them clean; *Winter mindset* — the disciplined, sceptical approach winter operations require; *Routine professionalism* — applying the same standard on every occurrence, not only in crises.
 
+**Licence bridge:** winter ground operations are not a standalone subject of the TC AME written examinations, and this course claims no exam credit for them. Their regulated home is the operator's approved ground icing programme — the document that turns the framework into named duties, forms and times at your station — worked with the holdover guidelines that programme adopts. The technician's part is the maintenance side of that programme: the servicing, the inspections and the honest, early reports every departure in this module depends on.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **Assumed contamination** — treating surfaces as contaminated until inspection proves them clean.
-- **Clean aircraft concept** — the principle that no contamination may remain on critical surfaces at takeoff.
-- **Closed loop** — communication confirmed by repeat-back of the critical content.
-- **Cold-soaked** — chilled to the ambient temperature after standing in cold air.
-- **Contamination** — frost, ice, snow or slush adhering to an aircraft surface.
-- **Ground icing programme** — the approved set of winter procedures, duties and forms for an operation.
-- **Holdover time** — the estimated protection time of an anti-icing fluid in given conditions.
-- **Precipitation intensity** — the rate at which snow or other precipitation is falling.
-- **Representative surface** — an approved surface checked as a proxy for the wing's condition.
-- **Tactile check** — checking a surface by touch where sight alone is unreliable.
+| Term | Meaning |
+|---|---|
+| Assumed contamination | treating surfaces as contaminated until inspection proves them clean. |
+| Clean aircraft concept | the principle that no contamination may remain on critical surfaces at takeoff. |
+| Closed loop | communication confirmed by repeat-back of the critical content. |
+| Cold-soaked | chilled to the ambient temperature after standing in cold air. |
+| Contamination | frost, ice, snow or slush adhering to an aircraft surface. |
+| Ground icing programme | the approved set of winter procedures, duties and forms for an operation. |
+| Holdover time | the estimated protection time of an anti-icing fluid in given conditions. |
+| Precipitation intensity | the rate at which snow or other precipitation is falling. |
+| Representative surface | an approved surface checked as a proxy for the wing's condition. |
+| Tactile check | checking a surface by touch where sight alone is unreliable. |

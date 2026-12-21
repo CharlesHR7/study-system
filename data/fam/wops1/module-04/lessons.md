@@ -82,17 +82,21 @@
 
 **Key terms:** *Anti-icing code* — the structured shorthand reporting fluid, concentration, start time and check; *De-ice report* — the formal communication of treatment details to the flight crew; *Repeat-back* — the receiver repeating critical information to confirm it was heard correctly.
 
+**Licence bridge:** holdover time is not a standalone subject of the TC AME written examinations, and this course claims no exam credit for it. Its regulated home is the holdover guidance system the operator's approved ground icing programme adopts — the published guidelines, read for this fluid, this weather and this temperature, every time. The technician's part is the maintenance side of that system: treatments honest enough for the estimate to mean something, checks that observe instead of assume, and reports that hand the flight crew the real clock.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Anti-icing code** — the structured shorthand reporting fluid, concentration, start time and check.
-- **De-ice report** — the formal communication of treatment details to the flight crew.
-- **Expired holdover** — a holdover time that has run out before takeoff.
-- **Holdover guidelines** — the published tables of holdover ranges by fluid, condition and temperature.
-- **Holdover time** — the estimated protection period of an anti-icing fluid in specified conditions.
-- **Lowest operational use temperature** — the coldest temperature at which a fluid is credited for use.
-- **Pre-takeoff contamination check** — the check of critical surfaces shortly before takeoff, where assigned.
-- **Representative surface** — an approved area checked as a proxy for a critical surface.
-- **Tactile check** — checking a surface by touch where sight alone is unreliable.
-- **Weather category** — the precipitation type and intensity band a holdover value assumes.
+| Term | Meaning |
+|---|---|
+| Anti-icing code | the structured shorthand reporting fluid, concentration, start time and check. |
+| De-ice report | the formal communication of treatment details to the flight crew. |
+| Expired holdover | a holdover time that has run out before takeoff. |
+| Holdover guidelines | the published tables of holdover ranges by fluid, condition and temperature. |
+| Holdover time | the estimated protection period of an anti-icing fluid in specified conditions. |
+| Lowest operational use temperature | the coldest temperature at which a fluid is credited for use. |
+| Pre-takeoff contamination check | the check of critical surfaces shortly before takeoff, where assigned. |
+| Representative surface | an approved area checked as a proxy for a critical surface. |
+| Tactile check | checking a surface by touch where sight alone is unreliable. |
+| Weather category | the precipitation type and intensity band a holdover value assumes. |

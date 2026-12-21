@@ -82,17 +82,21 @@
 
 **Key terms:** *De-ice rig* — the vehicle and boom system used to apply fluids; *Overspray* — fluid carried beyond the intended surface by wind or pattern; *Glycol* — the base chemical of most de-icing and anti-icing fluids; *Spotter* — a crew member assigned to watch clearances and hazards.
 
+**Licence bridge:** fluid types and application methods are not a standalone subject of the TC AME written examinations, and this course claims no exam credit for them. The four SAE fluid types and the methods in this module live inside the operator's approved ground icing programme, which fixes the fluids, concentrations and methods your station may use, and inside the holdover guidance that programme adopts. The technician's part is the maintenance side: the correct treatment, the coverage honestly checked, and the rig work done to the programme and the type's data.
+
 ---
 
 ## Module 3 Glossary (entry layer)
 
-- **Anti-icing** — protecting a clean surface against contamination returning.
-- **Concentration** — the fluid-to-water ratio of the applied mixture.
-- **Coverage** — the completeness and evenness of fluid over a surface.
-- **De-icing** — removing contamination already adhering to a surface.
-- **De-ice rig** — the vehicle and boom system used to apply fluids.
-- **Fluid failure** — the point where a fluid film no longer prevents ice formation.
-- **Glycol** — the base chemical of most de-icing and anti-icing fluids.
-- **One-step application** — a single application that removes contamination and leaves protection.
-- **Thickened fluid** — fluid formulated to cling as a protective film on the surface.
-- **Two-step application** — removal first, then a separate fresh anti-icing application.
+| Term | Meaning |
+|---|---|
+| Anti-icing | protecting a clean surface against contamination returning. |
+| Concentration | the fluid-to-water ratio of the applied mixture. |
+| Coverage | the completeness and evenness of fluid over a surface. |
+| De-icing | removing contamination already adhering to a surface. |
+| De-ice rig | the vehicle and boom system used to apply fluids. |
+| Fluid failure | the point where a fluid film no longer prevents ice formation. |
+| Glycol | the base chemical of most de-icing and anti-icing fluids. |
+| One-step application | a single application that removes contamination and leaves protection. |
+| Thickened fluid | fluid formulated to cling as a protective film on the surface. |
+| Two-step application | removal first, then a separate fresh anti-icing application. |

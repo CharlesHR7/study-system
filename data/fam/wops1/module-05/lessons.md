@@ -82,17 +82,21 @@
 
 **Key terms:** *Drain mast* — the heated outlet through which waste water leaves the aircraft; *Potable water* — the aircraft's drinking and galley water supply; *Sump drain* — a low-point drain used to check fuel for water and contamination; *Close-out check* — the final verification that panels and systems are secure after servicing.
 
+**Licence bridge:** deep-winter ground handling is not a standalone subject of the TC AME written examinations, and this course claims no exam credit for it. Its regulated home is the operator's approved ground icing programme together with the type's maintenance data, which fix the cold-start, movement and servicing procedures for your station. The technician's part is the maintenance side of that programme: starts, moves and servicing done by the written procedure — and closed out with proof, because winter punishes assumed servicing more reliably than any other kind.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Abort criteria** — the parameter limits at which a start must be discontinued.
-- **Braking action** — the assessed friction available for aircraft braking on a surface.
-- **Drain mast** — the heated outlet through which waste water leaves the aircraft.
-- **Hung start** — a start in which engine speed stagnates below idle.
-- **Jackknife** — the folding of a tug and towbar at an uncontrolled angle.
-- **Jet blast** — the high-velocity exhaust stream behind a jet engine.
-- **Potable water** — the aircraft's drinking and galley water supply.
-- **Rejected takeoff** — an aborted takeoff, demanding maximum braking performance.
-- **Traction** — the grip between tyre or boot and the surface.
-- **Wing walker** — a crew member monitoring clearance at the aircraft's wingtips.
+| Term | Meaning |
+|---|---|
+| Abort criteria | the parameter limits at which a start must be discontinued. |
+| Braking action | the assessed friction available for aircraft braking on a surface. |
+| Drain mast | the heated outlet through which waste water leaves the aircraft. |
+| Hung start | a start in which engine speed stagnates below idle. |
+| Jackknife | the folding of a tug and towbar at an uncontrolled angle. |
+| Jet blast | the high-velocity exhaust stream behind a jet engine. |
+| Potable water | the aircraft's drinking and galley water supply. |
+| Rejected takeoff | an aborted takeoff, demanding maximum braking performance. |
+| Traction | the grip between tyre or boot and the surface. |
+| Wing walker | a crew member monitoring clearance at the aircraft's wingtips. |

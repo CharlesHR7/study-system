@@ -82,17 +82,21 @@
 
 **Key terms:** *Dry snow* — low-water-content snow that blows and brushes off readily; *Wet snow* — high-water-content snow near 0 °C that sticks and adds weight; *Slush* — a water-saturated snow mixture that sprays and can refreeze; *Water content* — the proportion of liquid water in fallen snow.
 
+**Licence bridge:** the cold behaviour of an aircraft is not a standalone subject of the TC AME written examinations, and this course claims no exam credit for it. Day to day it is governed by the type's maintenance data and by the operator's approved ground icing programme, which decides how frost, snow and cold-soaked fuel are handled at your station. The technician's part is the maintenance side: knowing what the cold does to the machine in front of you, and judging what you find against the manual's limits — never against optimism.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Brittle behaviour** — loss of toughness in materials at low temperature.
-- **Clear ice** — smooth, transparent ice, difficult to see on a surface.
-- **Cold soak** — the condition of an aircraft chilled throughout to ambient temperature.
-- **Cold-soaked fuel frost** — frost formed by wing skin chilled by cold fuel inside the tanks.
-- **Freeze point** — the temperature at which wax crystals begin to form in jet fuel.
-- **Hoar frost** — white, opaque, crystalline frost deposited from water vapour.
-- **Slush** — a water-saturated snow mixture that sprays and can refreeze.
-- **Viscosity** — a fluid's resistance to flow, rising steeply as temperature falls.
-- **Wax crystals** — solid fuel components that appear as fuel approaches its freeze point.
-- **Wet snow** — high-water-content snow near 0 °C that sticks and adds weight.
+| Term | Meaning |
+|---|---|
+| Brittle behaviour | loss of toughness in materials at low temperature. |
+| Clear ice | smooth, transparent ice, difficult to see on a surface. |
+| Cold soak | the condition of an aircraft chilled throughout to ambient temperature. |
+| Cold-soaked fuel frost | frost formed by wing skin chilled by cold fuel inside the tanks. |
+| Freeze point | the temperature at which wax crystals begin to form in jet fuel. |
+| Hoar frost | white, opaque, crystalline frost deposited from water vapour. |
+| Slush | a water-saturated snow mixture that sprays and can refreeze. |
+| Viscosity | a fluid's resistance to flow, rising steeply as temperature falls. |
+| Wax crystals | solid fuel components that appear as fuel approaches its freeze point. |
+| Wet snow | high-water-content snow near 0 °C that sticks and adds weight. |

@@ -82,17 +82,21 @@
 
 **Key terms:** *Fatigue* — reduced capability from insufficient or poor-quality rest; *Microsleep* — a brief involuntary sleep episode during waking work; *Circadian low* — the body's early-morning period of lowest alertness; *Omission error* — a failure caused by leaving out a required step.
 
+**Licence bridge:** the human side of winter is not a standalone subject of the TC AME written examinations, and this course claims no exam credit for it. Its regulated home is the operator's approved ground icing programme, whose duties, checks and communications all assume people fit to perform them. The technician's part is the maintenance side: cold stress and fatigue declared like any other unfitness, bad news sent first, and the last departure of the night held to the first departure's standard.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Anti-icing code** — the structured shorthand reporting fluid, concentration, start time and check.
-- **Circadian low** — the body's early-morning period of lowest alertness.
-- **Cold stress** — the strain on the body from heat loss to a cold environment.
-- **Fatigue** — reduced capability from insufficient or poor-quality rest.
-- **Frostbite** — freezing injury of skin and underlying tissue.
-- **Hypothermia** — a dangerous fall in core body temperature.
-- **Omission error** — a failure caused by leaving out a required step.
-- **Phraseology** — the standard words and formats used for operational communication.
-- **Readback** — the receiver repeating critical information to confirm it was heard correctly.
-- **Schedule trap** — recovering lost time by shortening safety steps.
+| Term | Meaning |
+|---|---|
+| Anti-icing code | the structured shorthand reporting fluid, concentration, start time and check. |
+| Circadian low | the body's early-morning period of lowest alertness. |
+| Cold stress | the strain on the body from heat loss to a cold environment. |
+| Fatigue | reduced capability from insufficient or poor-quality rest. |
+| Frostbite | freezing injury of skin and underlying tissue. |
+| Hypothermia | a dangerous fall in core body temperature. |
+| Omission error | a failure caused by leaving out a required step. |
+| Phraseology | the standard words and formats used for operational communication. |
+| Readback | the receiver repeating critical information to confirm it was heard correctly. |
+| Schedule trap | recovering lost time by shortening safety steps. |

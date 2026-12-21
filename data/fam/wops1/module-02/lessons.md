@@ -82,17 +82,21 @@
 
 **Key terms:** *Pitot tube* — a probe measuring ram air pressure for airspeed indication; *Angle-of-attack vane* — a sensor measuring the wing's angle to the airflow; *Radome* — the nose cover protecting the weather radar antenna; *Cover discipline* — the controlled fitting and recorded removal of protective covers.
 
+**Licence bridge:** the clean aircraft concept is not a standalone subject of the TC AME written examinations, and this course claims no exam credit for it. Its regulated home is the operator's approved ground icing programme, which carries the rule — no takeoff with frost, ice or snow adhering to a critical surface — into the surface lists, checks and duties of your operation. The technician's part is the maintenance side of that programme: the inspections and reports that make 'clean' a verified fact before takeoff, not an assumption.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **Adhering contamination** — frost, ice or snow bonded or stuck to a surface.
-- **Angle of attack** — the angle between the wing and the oncoming airflow.
-- **Clean aircraft concept** — the principle that no contamination may remain on critical surfaces at takeoff.
-- **Critical surfaces** — surfaces that must be free of contamination for safe flight.
-- **Leading edge** — the forward part of the wing, most sensitive to contamination.
-- **Pitot tube** — a probe measuring ram air pressure for airspeed indication.
-- **Radome** — the nose cover protecting the weather radar antenna.
-- **Representative surface** — an approved area checked as a proxy for a critical surface.
-- **Separation** — the breakdown of smooth airflow over a surface, destroying lift.
-- **Stall** — the loss of lift when airflow separates at a high angle of attack.
+| Term | Meaning |
+|---|---|
+| Adhering contamination | frost, ice or snow bonded or stuck to a surface. |
+| Angle of attack | the angle between the wing and the oncoming airflow. |
+| Clean aircraft concept | the principle that no contamination may remain on critical surfaces at takeoff. |
+| Critical surfaces | surfaces that must be free of contamination for safe flight. |
+| Leading edge | the forward part of the wing, most sensitive to contamination. |
+| Pitot tube | a probe measuring ram air pressure for airspeed indication. |
+| Radome | the nose cover protecting the weather radar antenna. |
+| Representative surface | an approved area checked as a proxy for a critical surface. |
+| Separation | the breakdown of smooth airflow over a surface, destroying lift. |
+| Stall | the loss of lift when airflow separates at a high angle of attack. |
