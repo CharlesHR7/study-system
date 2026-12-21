@@ -135,11 +135,21 @@ check(
     !records.includes('Can improve'),
 );
 check(
-  'os estados EN são Weak / Improving / Strong / Mastered',
+  '"Pode melhorar" já não é selo em lado nenhum (régua de 6 níveis, 21/dez/2026 13:44)',
+  !i18n.includes("mdBandImprove: 'Pode melhorar'") &&
+    !i18n.includes("mdPerfImprove: 'Pode melhorar'") &&
+    !panel.includes('Pode melhorar') &&
+    !records.includes('Pode melhorar'),
+);
+check(
+  'os estados EN são Not started / Started / Weak / Progressing / Good / Strong / Mastered',
   i18n.includes("mdBandWeak: 'Weak'") &&
-    i18n.includes("mdBandImprove: 'Improving'") &&
+    i18n.includes("mdBandProgressing: 'Progressing'") &&
+    i18n.includes("mdBandGood: 'Good'") &&
     i18n.includes("mdBandStrong: 'Strong'") &&
-    i18n.includes("mdBandMastered: 'Mastered'"),
+    i18n.includes("mdBandMastered: 'Mastered'") &&
+    i18n.includes("mdBandStarted: 'Started'") &&
+    i18n.includes("mdBandNotStarted: 'Not started'"),
 );
 
 console.log(failures === 0 ? '\nALL MODULE-TABS CHECKS PASSED' : `\n${failures} FAILURE(S)`);

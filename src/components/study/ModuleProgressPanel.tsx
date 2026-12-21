@@ -17,10 +17,10 @@
 //       módulo (topicBreakdown do motor, só tópicos da matéria),
 //       cada um com barra, % de prontidão (dominadas/TOTAL do
 //       tópico), "vistas: X/Y" e o selo de estado da régua única
-//       (lib/masteryBand — Fraco / Pode melhorar / Forte /
-//       Masterizado), com as duas notas da colagem: a regra da
-//       pontuação ≥3 e a frase de que uma medida nunca substitui
-//       a outra.
+//       (lib/masteryBand — 6 níveis: Fraco / Progredindo / Bom /
+//       Forte / Dominado, mais o Iniciado auxiliar), com as duas
+//       notas da colagem: a regra da pontuação ≥3 e a frase de
+//       que uma medida nunca substitui a outra.
 //
 // Fontes: o resumo do servidor (useModuleProgress → /api/progress)
 // para os exames, e o mapa de scores do motor para os tópicos —
@@ -52,7 +52,7 @@ export type TopicBreakdownRow = {
   total: number;
   /** % de prontidão: dominadas / total (0–100, arredondada). */
   pct: number;
-  band: 'strong' | 'improve' | 'weak' | 'mastered' | 'nodata';
+  band: 'notstarted' | 'started' | 'weak' | 'progressing' | 'good' | 'strong' | 'mastered';
 };
 
 function fill(template: string, vars: Record<string, string | number>): string {

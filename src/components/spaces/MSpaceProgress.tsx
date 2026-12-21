@@ -13,10 +13,11 @@
 //       conta e a Student Home lêem — fonte única, números iguais
 //       em todo o lado. Best · Latest sobre a mesma série.
 //   (b) CONCLUSÃO DE CONTEÚDO — por matéria: o ESTADO da matéria
-//       pelas faixas da casa (dono, 21/dez/2026 11:14 + 11:16 —
-//       os QUATRO estados: Fraco · Pode melhorar · Forte ·
-//       Masterizado, prontidão = dominadas/total, régua única de
-//       lib/masteryBand) + questões vistas e a barra, em vez de
+//       pelas faixas da casa (dono, 21/dez/2026 13:44 — os SEIS
+//       níveis: Não iniciado · Fraco · Progredindo · Bom · Forte
+//       · Dominado, mais o Iniciado auxiliar; prontidão =
+//       dominadas/total, régua única de lib/masteryBand) +
+//       questões vistas e a barra, em vez de
 //       percentagens soltas; com a régua dita em palavras e a
 //       frase de que as duas medidas respondem a perguntas
 //       diferentes. O gráfico de (a) traz a escala percentual

@@ -1323,15 +1323,10 @@ function AdvancedEngine({
   // da matéria; as folhas de outras matérias ligadas ao deck
   // NÃO entram: na página de Airframe só tópicos de Airframe);
   // módulo sem folhas próprias cai pras seções do deck (que são
-  // as matérias do próprio exame). Limiares registados:
-  //   - tópico só é classificado com ≥5 questões VISTAS (abaixo
-  //     disso o juízo não vale — fica 'nodata', sem adivinhar);
-  //   - Forte ≥75% · Pode melhorar 40–74% · Fraco <40% — da
-  //     PRONTIDÃO: dominadas sobre o TOTAL de questões do tópico
-  //     (correção de régua do dono, 21/dez/2026 08:55; dominada =
-  //     score ≥3, a régua da casa);
-  //   - MASTERIZADO (dono, 21/dez/2026 11:16): dominou o tópico
-  //     todo (dominadas = total, com total ≥5).
+  // as matérias do próprio exame). A classificação é a régua
+  // única de lib/masteryBand (6 níveis + Iniciado, amostra
+  // mínima adaptativa, % = dominadas sobre o TOTAL do tópico;
+  // dominada = score ≥3, a régua da casa).
   // Tópico sem nenhuma vista fica fora da repartição.
   type TopicRow = { name: string; seen: number; mastered: number; total: number };
   const topicRows = useMemo<TopicRow[]>(() => {
@@ -1377,37 +1372,27 @@ function AdvancedEngine({
     return rows;
   }, [ownSheets, rawSections, questionScores, lang]);
 
-  // Repartição completa por tópico pro painel das Dominadas da
-  // faixa de desempenho (dono, 21/dez/2026 08:51): todos os tópicos
-  // DA MATÉRIA com atividade, classificados pela régua da casa
-  // (classificar só com ≥5 vistas; 1–4 = 'nodata', sem juízo) com
-  // os QUATRO estados (dono, 21/dez/2026 11:16: Fraco / Pode
-  // melhorar / Forte / Masterizado — dominou o tópico todo, com
-  // total ≥5), ordenados do mais fraco pro mais forte — é a vista
-  // onde o aluno decide o foco. A classificação usa a fração
-  // exata; a % mostrada é arredondada.
+  // Repartição completa por tópico pro painel de Progresso do
+  // módulo (dono, 21/dez/2026 08:51): todos os tópicos DA MATÉRIA
+  // com atividade, classificados pela régua ÚNICA da casa
+  // (lib/masteryBand — desde 21/dez/2026 13:44: 6 níveis, Fraco /
+  // Progredindo / Bom / Forte / Dominado, com amostra mínima
+  // adaptativa; abaixo dela 'started', estado auxiliar sem juízo),
+  // ordenados do mais fraco pro mais forte — é a vista onde o
+  // aluno decide o foco. A classificação usa a fração exata; a %
+  // mostrada é arredondada.
   const topicBreakdown = useMemo<TopicBreakdownRow[]>(() => {
-    const order = { weak: 0, improve: 1, strong: 2, mastered: 3, nodata: 4 } as const;
+    const order = { weak: 0, progressing: 1, good: 2, strong: 3, mastered: 4, started: 5, notstarted: 6 } as const;
     return topicRows
       .map((r) => {
         const frac = r.total > 0 ? r.mastered / r.total : 0;
-        const band: TopicBreakdownRow['band'] =
-          r.seen < 5
-            ? 'nodata'
-            : r.total >= 5 && r.mastered >= r.total
-              ? 'mastered'
-              : frac >= 0.75
-                ? 'strong'
-                : frac >= 0.4
-                  ? 'improve'
-                  : 'weak';
         return {
           name: r.name,
           seen: r.seen,
           mastered: r.mastered,
           total: r.total,
           pct: Math.round(frac * 100),
-          band,
+          band: classifyMasteryBand(r.seen, r.mastered, r.total).kind,
         };
       })
       .sort((a, b) => order[a.band] - order[b.band] || a.pct - b.pct || b.seen - a.seen);
@@ -1472,7 +1457,7 @@ function AdvancedEngine({
 
   // Selo curto da faixa (cartões claros): o componente partilhado
   // MasteryBandChip (a mesma linguagem visual — esmeralda/âmbar/
-  // rosa, cinzento pra "sem dados ainda") — desde 21/dez/2026
+  // rosa, cinzento pra Não iniciado/Iniciado) — desde 21/dez/2026
   // (09:16) os espaços de licença selam com o mesmo componente.
   const renderBandChip = (band: MasteryBand | null | undefined) => (
     <MasteryBandChip band={band} />

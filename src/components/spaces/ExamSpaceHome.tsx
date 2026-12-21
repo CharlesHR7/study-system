@@ -238,7 +238,8 @@ export default function ExamSpaceHome({
                 // Faixa de prontidão + data do último exame
                 // (dono, 21/dez/2026 09:16): a mesma régua e a
                 // mesma fonte (resumo de progresso) da página da
-                // matéria — dominadas ÷ total, ≥5 vistas.
+                // matéria — dominadas ÷ total, régua única
+                // (lib/masteryBand, amostra mínima adaptativa).
                 band:
                   mod && mod.total !== null
                     ? classifyMasteryBand(mod.seen, mod.mastered, mod.total)
