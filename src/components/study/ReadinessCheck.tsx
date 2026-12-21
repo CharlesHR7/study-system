@@ -136,7 +136,7 @@ export default function ReadinessCheck() {
       <div className="space-y-6">
         <div className="space-y-2">
           <span className="chip-std">{t('rcFreeNote')}</span>
-          <h1 className="text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">{t('rcTitle')}</h1>
+          <h1 className="font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">{t('rcTitle')}</h1>
           <p className="max-w-2xl text-sm leading-relaxed text-[#334155]">{t('rcIntro')}</p>
         </div>
 
@@ -147,7 +147,7 @@ export default function ReadinessCheck() {
         )}
 
         <div className="space-y-3">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-[#64748b]">{t('rcChooseTrack')}</h2>
+          <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('rcChooseTrack')}</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             {EASA_TRACKS.map((tr) => {
               const avail = trackAvailability(tr.licenceId);
@@ -155,7 +155,7 @@ export default function ReadinessCheck() {
                 <Card key={tr.licenceId} className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
                   <CardContent className="space-y-3 px-5 py-5">
                     <div className="space-y-1">
-                      <p className="text-base font-semibold text-[#0d213f]">{tr.name}</p>
+                      <p className="font-display text-base font-extrabold text-[#0b1e3a]">{tr.name}</p>
                       <p className="text-xs text-[#64748b]">{tr.subcategories}</p>
                       <p className="text-xs font-medium text-[#334155]">
                         {tt('rcOpenModules', { n: avail.available.length, total: avail.total })}
@@ -164,7 +164,7 @@ export default function ReadinessCheck() {
                     <Button
                       onClick={() => void start(tr.licenceId)}
                       disabled={avail.available.length === 0}
-                      className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]"
+                      className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-[#fbbf24]"
                     >
                       <span className="flex items-center gap-2">
                         {t('rcStart')} <ArrowRight className="h-4 w-4" />
@@ -197,7 +197,7 @@ export default function ReadinessCheck() {
     return (
       <div className="space-y-6">
         <div className="space-y-2">
-          <h1 className="text-2xl font-bold tracking-tight text-[#0d213f] md:text-3xl">{t('rcResultTitle')}</h1>
+          <h1 className="font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">{t('rcResultTitle')}</h1>
           <p className="flex items-center gap-2 text-sm font-medium text-[#334155]">
             {result.passed ? (
               <CheckCircle2 className="h-5 w-5 text-emerald-600" />
@@ -211,7 +211,7 @@ export default function ReadinessCheck() {
         <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
           <CardContent className="space-y-4 px-5 py-6">
             <div className="flex flex-wrap items-end gap-x-8 gap-y-2">
-              <p className="text-5xl font-extrabold tracking-tight text-[#0d213f]">{result.pct}%</p>
+              <p className="font-display text-5xl font-black tracking-tight text-[#0b1e3a]">{result.pct}%</p>
               <div className="space-y-1 text-sm text-[#334155]">
                 <p>{tt('rcCorrectOf', { c: result.correct, t: result.total })}</p>
                 {result.elapsedSeconds != null && <p>{tt('rcTimeUsed', { time: mmss(result.elapsedSeconds) })}</p>}
@@ -219,7 +219,7 @@ export default function ReadinessCheck() {
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-sm font-semibold uppercase tracking-wide text-[#64748b]">{t('rcPerModule')}</h2>
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{t('rcPerModule')}</h2>
               {result.perModule.map((m) => (
                 <div key={m.moduleNumber} className="space-y-1">
                   <div className="flex items-center justify-between text-xs font-medium text-[#334155]">
@@ -228,7 +228,7 @@ export default function ReadinessCheck() {
                       {m.correct}/{m.total} · {m.pct}%
                     </span>
                   </div>
-                  <div className="h-2 w-full overflow-hidden rounded-full bg-[#e2e8f0]">
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-[#e7e2d4]">
                     <div
                       className={`h-full ${m.pct >= result.passMark ? 'bg-emerald-500' : 'bg-[#f59e0b]'}`}
                       style={{ width: `${m.pct}%` }}
@@ -245,7 +245,7 @@ export default function ReadinessCheck() {
         </Card>
 
         <div className="flex flex-wrap items-center gap-3">
-          <Button onClick={() => setPhase('select')} className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+          <Button onClick={() => setPhase('select')} className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-[#fbbf24]">
             <span className="flex items-center gap-2">
               <RotateCcw className="h-4 w-4" /> {t('rcRetake')}
             </span>
@@ -263,10 +263,10 @@ export default function ReadinessCheck() {
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="text-lg font-bold tracking-tight text-[#0d213f] md:text-xl">{t('rcTitle')}</h1>
+        <h1 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a] md:text-xl">{t('rcTitle')}</h1>
         <span
-          className={`flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-sm font-semibold ${
-            secondsLeft <= 60 ? 'border-red-300 bg-red-50 text-red-700' : 'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]'
+          className={`flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-mono text-sm font-bold ${
+            secondsLeft <= 60 ? 'border-red-300 bg-red-50 text-red-700' : 'border-transparent bg-[#0b1e3a] text-white'
           }`}
           aria-label={t('rcTitle')}
         >
@@ -282,10 +282,10 @@ export default function ReadinessCheck() {
             onClick={() => setIndex(i)}
             className={`h-8 w-8 rounded-full border text-xs font-semibold transition ${
               i === index
-                ? 'border-[#0d213f] bg-[#0d213f] text-white'
+                ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
                 : answers[q.id]
-                  ? 'border-[#f59e0b] bg-amber-100 text-[#92400e]'
-                  : 'border-[#d7dee8] bg-white text-[#334155] hover:bg-[#f7f8fa]'
+                  ? 'border-amber-500 bg-[#fef3c7] text-[#92400e]'
+                  : 'border-[#d7dee8] bg-white text-[#334155] hover:border-amber-500'
             }`}
           >
             {i + 1}
@@ -302,11 +302,11 @@ export default function ReadinessCheck() {
       {current && (
         <Card className="rounded-[24px] border-[#d7dee8] bg-white shadow-sm">
           <CardContent className="space-y-4 px-5 py-6">
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-[#64748b]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#b45309]">
               {tt('rcModuleLine', { n: current.moduleNumber, title: current.moduleTitle })} ·{' '}
               {tt('rcQuestionOf', { n: index + 1, total: questions.length })}
             </p>
-            <h2 className="text-lg font-semibold leading-snug text-[#0d213f]">{current.stem}</h2>
+            <h2 className="font-display text-lg font-bold leading-snug text-[#0b1e3a]">{current.stem}</h2>
             <div className="space-y-2">
               {current.options.map((o) => {
                 const chosen = answers[current.id] === o.id;
@@ -345,14 +345,14 @@ export default function ReadinessCheck() {
         {index + 1 < questions.length ? (
           <Button
             onClick={() => setIndex((i) => Math.min(questions.length - 1, i + 1))}
-            className="rounded-full bg-[#0d213f] text-white hover:bg-[#16305c]"
+            className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]"
           >
             <span className="flex items-center gap-2">
               {t('rcNext')} <ArrowRight className="h-4 w-4" />
             </span>
           </Button>
         ) : (
-          <Button onClick={() => void submit()} className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+          <Button onClick={() => void submit()} className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-[#fbbf24]">
             {t('rcFinish')}
           </Button>
         )}
