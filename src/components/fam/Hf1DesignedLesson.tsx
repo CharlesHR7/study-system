@@ -142,14 +142,48 @@ function RenderBlock({ block }: { block: DesignedBlock }) {
   }
 }
 
+// Figuras-conjunto (dono, 21/dez/2026): grelha compacta responsiva —
+// no telemóvel 3 colunas de rótulos pequenos lado a lado (a página
+// tem ~330px úteis), no desktop mais colunas com cada rótulo contido
+// (máx. 148px, alinhado à esquerda — nunca uma coluna estreita
+// perdida na página larga). Uma só legenda por figura.
+const FIGSET_CSS = `
+.h101-figset { margin: 2px 0; }
+.h101-figset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 148px));
+  gap: 8px;
+  justify-content: start;
+  align-items: start;
+}
+.h101-figset-grid img {
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+  border: 1px solid #d7dee8;
+  border-radius: 10px;
+  padding: 6px;
+}
+.h101-figset figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #475569;
+}
+`;
+
 export default function Hf1DesignedLesson({ lesson }: { lesson: DesignedLesson }) {
   // A media entra logo após o primeiro bloco de prosa (a abertura da
   // lição) — o mesmo lugar onde a folha desenhada põe a ilustração.
   const firstProse = lesson.blocks.findIndex((b) => b.type === 'prose');
   const mediaAt = firstProse === -1 ? 0 : firstProse + 1;
+  const hasFigset = lesson.blocks.some(
+    (b) => b.type === 'prose' && b.html.includes('h101-figset'),
+  );
 
   return (
     <div>
+      {hasFigset && <style>{FIGSET_CSS}</style>}
       <div className="mb-4 flex flex-wrap items-center gap-2.5">
         <span className="rounded-full bg-[#b45309] px-3 py-1 font-display text-[12px] font-extrabold tracking-wide text-white">
           LESSON {lesson.topicCode}

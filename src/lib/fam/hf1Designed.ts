@@ -23,6 +23,11 @@ import {
   type DesignedLesson,
   type Hf1MediaEntry,
 } from './hf1Media';
+import {
+  buildFigureSetHtml,
+  figureCaptionInner,
+  figureSetImgs,
+} from './figureSets';
 import { BAL1_MEDIA } from './bal1Media';
 import { REG1_MEDIA } from './reg1Media';
 import { DGR1_MEDIA } from './dgr1Media';
@@ -123,7 +128,9 @@ function groupBlocks(body: string): RawBlock[] {
 
 async function lessonBlocks(body: string): Promise<DesignedBlock[]> {
   const out: DesignedBlock[] = [];
-  for (const raw of groupBlocks(body)) {
+  const raws = groupBlocks(body);
+  for (let i = 0; i < raws.length; i++) {
+    const raw = raws[i];
     if (raw.type === 'list' || raw.type === 'table') {
       out.push({ type: 'list', html: await marked.parse(raw.text) });
       continue;
@@ -145,7 +152,22 @@ async function lessonBlocks(body: string): Promise<DesignedBlock[]> {
       out.push({ type: 'bridge', label: labelled.label, html: await marked.parse(labelled.rest) });
       continue;
     }
-    out.push({ type: 'prose', html: await marked.parse(raw.text) });
+    const html = await marked.parse(raw.text);
+    // Figura-conjunto (dono, 21/dez/2026): um parágrafo só de imagens
+    // (≥2) é UMA figura — agrupa em grelha e funde o parágrafo
+    // "*Figure — …*" seguinte como a legenda única.
+    const imgs = figureSetImgs(html);
+    if (imgs) {
+      let caption: string | null = null;
+      const next = raws[i + 1];
+      if (next && next.type === 'prose') {
+        caption = figureCaptionInner(await marked.parse(next.text));
+        if (caption) i += 1;
+      }
+      out.push({ type: 'prose', html: buildFigureSetHtml(imgs, caption) });
+      continue;
+    }
+    out.push({ type: 'prose', html });
   }
   return out;
 }
