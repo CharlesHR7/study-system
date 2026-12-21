@@ -93,10 +93,14 @@ function groupsFor(products: RegistryProductLike[]): CheckoutGroup[] {
   return groups;
 }
 
-/** Cursos FAM compráveis: aeronaves, fora do modelo gratuito da fundação. */
+/** Cursos FAM compráveis: aeronaves, fora do modelo gratuito da fundação.
+ *  Só categoria 'fam' (21/dez/2026): o curso de Balões (bal1) é curso de
+ *  LICENÇA (categoria 'licence') e vende-se pelo passe Balloons do bloco
+ *  AME — o mesmo produto 'balloons', exactamente um bloco, sem duplicar
+ *  no seletor FAM nem na etiqueta "desde" da família FAM. */
 export function purchasableFamProducts(): string[] {
   return FAM_COURSES.filter(
-    (c) => !isTrainingCourse(c) && !isFoundingFreeCourse(c),
+    (c) => c.category === 'fam' && !isFoundingFreeCourse(c),
   ).map((c) => c.product);
 }
 

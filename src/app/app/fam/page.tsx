@@ -146,7 +146,7 @@ export default function FamCatalogPage() {
           20/dez/2026): os totais reais da prateleira, computados
           do registro — aeronaves, módulos, lições e questões. */}
       {(() => {
-        const fleet = FAM_COURSES.filter((c) => !isTrainingCourse(c));
+        const fleet = FAM_COURSES.filter((c) => c.category === 'fam');
         const totals = {
           aircraft: fleet.length,
           modules: fleet.reduce((a, c) => a + c.moduleCount, 0),
@@ -192,7 +192,7 @@ export default function FamCatalogPage() {
           por cartão — nunca linguagem de montra. */}
       <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('hsYourCourses')}</h2>
       <div className="space-y-4">
-        {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => (
+        {FAM_COURSES.filter((c) => c.category === 'fam').map((course) => (
           <CourseCard
             key={course.slug}
             course={course}

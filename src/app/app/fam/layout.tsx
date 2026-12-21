@@ -3,7 +3,7 @@
 import { usePathname } from 'next/navigation';
 
 import AppShell from '@/components/AppShell';
-import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isLicenceCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -17,16 +17,22 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   const training = FAM_COURSES.filter((c) => isTrainingCourse(c)).some((c) =>
     pathname?.startsWith(`/app/fam/${c.slug}`),
   );
+  // Curso de LICENÇA sobre este motor (Balões, 21/dez/2026): a casca
+  // é a da casa da licença — título AME One e o aviso próprio de curso
+  // de licença, nunca os de familiarização nem os de treinamento.
+  const licence = FAM_COURSES.filter((c) => isLicenceCourse(c)).some((c) =>
+    pathname?.startsWith(`/app/fam/${c.slug}`),
+  );
   return (
     <AppShell
-      title={training ? t('trChip') : 'FAM One'}
+      title={training ? t('trChip') : licence ? 'AME One' : 'FAM One'}
       subtitle={training ? t('trShellSubtitle') : t('fmShellSubtitle')}
       backHref={ROUTES.appHome}
       backLabel={t('libBack')}
       maxWidthClass="max-w-6xl"
     >
       <p className="text-xs font-medium text-[#92400e]">
-        {training ? t('trNotCertShort') : t('fmNotCertShort')}
+        {training ? t('trNotCertShort') : licence ? t('lcNotCertShort') : t('fmNotCertShort')}
       </p>
       {children}
     </AppShell>

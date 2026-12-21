@@ -1,0 +1,758 @@
+[
+  {
+    "id": "FAM-BAL1-M07-001",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Class G airspace is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Controlled airspace in which ATC provides separation services to all aircraft"
+      },
+      {
+        "id": "B",
+        "text": "The portion of airspace not designated Class A, B, C, D or E, extending from the surface to the base of the overlying Class E airspace"
+      },
+      {
+        "id": "C",
+        "text": "Airspace from 18,000 feet MSL to FL 600 in which all operations are conducted under IFR"
+      },
+      {
+        "id": "D",
+        "text": "Airspace surrounding towered airports, from the surface to 2,500 feet AGL"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Class G is uncontrolled airspace: the portion of the airspace that has not been designated as Class A, B, C, D or E. It extends from the surface to the base of the overlying Class E airspace, and ATC has no authority or responsibility to control air traffic within it, although VFR minimums still apply.",
+      "whyOthersAreWrong": {
+        "A": "ATC service according to classification defines controlled airspace (Classes A, B, C, D and E); Class G is the uncontrolled category.",
+        "C": "18,000 feet MSL to FL 600 under IFR describes Class A airspace.",
+        "D": "The surface to 2,500 feet AGL around a towered airport describes Class D airspace."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Uncontrolled Airspace — Class G Airspace",
+        "note": "",
+        "topic": "7.1"
+      }
+    ],
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "Controlled and Uncontrolled: Classes G, E, C, B and A",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.1",
+        "title": "Controlled and Uncontrolled: Classes G, E, C, B and A"
+      }
+    ],
+    "tags": [
+      "class-g"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-002",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon operating in Class G airspace more than 1,200 feet above the surface but below 10,000 feet MSL must have 1 statute mile visibility and remain:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clear of clouds at all times"
+      },
+      {
+        "id": "B",
+        "text": "500 feet above, 1,000 feet below, and 1 statute mile from clouds"
+      },
+      {
+        "id": "C",
+        "text": "1,000 feet above, 500 feet below, and 2,000 feet horizontally from clouds"
+      },
+      {
+        "id": "D",
+        "text": "Within 2,000 feet horizontally of clouds, with no vertical clearance required"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Above 1,200 feet AGL but below 10,000 feet MSL in Class G, visibility remains 1 statute mile and the cloud clearances are 1,000 feet above, 500 feet below and 2,000 feet horizontal — the clearances recalled by the 'C152' mnemonic (clouds 1,000, 500, 2,000).",
+      "whyOthersAreWrong": {
+        "A": "Remaining clear of clouds is the Class G requirement at or below 1,200 feet above the surface (and the Class B cloud rule), not the rule for this altitude band.",
+        "B": "The figures are transposed: 1,000 feet applies above the cloud and 500 feet below it, and the horizontal distance is 2,000 feet, not 1 statute mile.",
+        "D": "Both vertical and horizontal clearances apply; there is no band in which vertical clearance is waived."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Class G Airspace — VFR minimums",
+        "note": "",
+        "topic": "7.1"
+      }
+    ],
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "Controlled and Uncontrolled: Classes G, E, C, B and A",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.1",
+        "title": "Controlled and Uncontrolled: Classes G, E, C, B and A"
+      }
+    ],
+    "tags": [
+      "class-g-minimums"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-003",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "To operate an aircraft in Class C airspace, in addition to two-way radio communications with ATC, the aircraft must be equipped with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An operating encoding transponder"
+      },
+      {
+        "id": "B",
+        "text": "A light gun receiver"
+      },
+      {
+        "id": "C",
+        "text": "An IFR flight plan and an instrument rating"
+      },
+      {
+        "id": "D",
+        "text": "A permanently mounted, station-licensed radio"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Class C operations require not only a two-way radio to establish and maintain contact with ATC, but also an encoding transponder. Very few balloons carry one, which is why the handbook advises that balloon operations in Class C, while technically feasible, are usually not advisable.",
+      "whyOthersAreWrong": {
+        "B": "A light gun is a tower signalling device used when radio communication has failed; it is not aircraft equipment and does not meet Class C requirements.",
+        "C": "Class C is not IFR-only airspace; VFR operations are permitted with the required radio and transponder. IFR-only operation describes Class A.",
+        "D": "A station licence is not required for a handheld radio in a balloon in the United States, and licensing is not the Class C equipment requirement."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Class C Airspace",
+        "note": "",
+        "topic": "7.1"
+      }
+    ],
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "Controlled and Uncontrolled: Classes G, E, C, B and A",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.1",
+        "title": "Controlled and Uncontrolled: Classes G, E, C, B and A"
+      }
+    ],
+    "tags": [
+      "class-c-equipment"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-004",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A restricted area differs from a prohibited area in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A restricted area may never be entered under any circumstances"
+      },
+      {
+        "id": "B",
+        "text": "A restricted area contains activity hazardous to nonparticipating aircraft, and an active area may be penetrated only with authorisation from the controlling agency"
+      },
+      {
+        "id": "C",
+        "text": "A restricted area exists only over international waters beyond the three-mile limit"
+      },
+      {
+        "id": "D",
+        "text": "A restricted area is not shown on aeronautical charts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Restricted areas denote unusual, often invisible hazards to aircraft — artillery firing, aerial gunnery, guided missiles — and penetration of an active restricted area should not occur without authorisation from the controlling agency. If the area is inactive and released to the FAA, ATC may allow operations in it without a specific clearance.",
+      "whyOthersAreWrong": {
+        "A": "The absolute bar on civil flight describes a prohibited area; restricted areas can be used when inactive/released, or entered with authorisation.",
+        "C": "Airspace beyond the three-mile limit containing such hazards is a warning area, not a restricted area.",
+        "D": "Restricted areas are charted with an 'R' followed by a number, with details on the back of the sectional chart."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Special Use Airspace — Restricted Areas",
+        "note": "",
+        "topic": "7.2"
+      }
+    ],
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Special Use Airspace and Other Airspace Areas",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.2",
+        "title": "Special Use Airspace and Other Airspace Areas"
+      }
+    ],
+    "tags": [
+      "restricted-areas"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-005",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Regarding military operation areas (MOAs), the handbook states that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "VFR flight in an MOA is prohibited whenever the MOA is active"
+      },
+      {
+        "id": "B",
+        "text": "An MOA may be entered only with an ATC clearance"
+      },
+      {
+        "id": "C",
+        "text": "There is no restriction against a pilot operating VFR in an MOA, but the pilot should be alert because training activities may include acrobatic and abrupt manoeuvres"
+      },
+      {
+        "id": "D",
+        "text": "MOAs are identified on charts by an 'A' followed by a number"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "An MOA separates certain military training activity from IFR traffic. There is no restriction against a pilot operating VFR in these areas; however, a pilot should be alert since training activities may include acrobatic and abrupt manoeuvres. MOAs are depicted by name, not numbered.",
+      "whyOthersAreWrong": {
+        "A": "Unlike an active restricted area, an active MOA does not prohibit VFR flight — vigilance, not prohibition, is the rule.",
+        "B": "No ATC clearance is required for VFR operations in an MOA.",
+        "D": "An 'A' followed by a number (e.g., A-211) identifies an alert area; MOAs are shown by name."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Special Use Airspace — Military Operation Areas",
+        "note": "",
+        "topic": "7.2"
+      }
+    ],
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Special Use Airspace and Other Airspace Areas",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.2",
+        "title": "Special Use Airspace and Other Airspace Areas"
+      }
+    ],
+    "tags": [
+      "moa"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-006",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A temporary flight restriction (TFR) is issued:",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a permanent chart amendment on the sectional chart"
+      },
+      {
+        "id": "B",
+        "text": "Only for the protection of the President and Vice President"
+      },
+      {
+        "id": "C",
+        "text": "By radio broadcast on the CTAF of the nearest airport"
+      },
+      {
+        "id": "D",
+        "text": "As a NOTAM beginning with the phrase 'FLIGHT RESTRICTIONS', when traffic in the area would endanger or hamper air or ground activities"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "TFRs go into effect when traffic in the airspace would endanger or hamper air or ground activities, and they issue as a NOTAM beginning with 'FLIGHT RESTRICTIONS', followed by the location, effective time, area, altitudes affected, the FAA coordination facility and the reason. Checking for NOTAMs during flight planning is the pilot's responsibility.",
+      "whyOthersAreWrong": {
+        "A": "A TFR is temporary by definition and is promulgated by NOTAM, not by chart amendment.",
+        "B": "Protection of public figures is only one of several reasons; others include hazards to persons and property, disaster-relief operations, major events and space agency operations.",
+        "C": "CTAF broadcasts are traffic advisories at non-towered airports; they are not a means of issuing airspace restrictions."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Other Airspace Areas — Temporary Flight Restrictions",
+        "note": "",
+        "topic": "7.2"
+      }
+    ],
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Special Use Airspace and Other Airspace Areas",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.2",
+        "title": "Special Use Airspace and Other Airspace Areas"
+      }
+    ],
+    "tags": [
+      "tfr"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-007",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "According to the handbook, the single most important aspect of radio communication is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Speed of transmission"
+      },
+      {
+        "id": "B",
+        "text": "Clarity — keeping transmissions brief and using correct terminology and phraseology"
+      },
+      {
+        "id": "C",
+        "text": "Maintaining continuous contact with the chase crew"
+      },
+      {
+        "id": "D",
+        "text": "Using the full registration instead of the phonetic alphabet"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The handbook states that the single most important aspect of radio communication is clarity. Transmissions should be brief, with correct terminology and phraseology, because all frequencies are shared — idle chatter could block another pilot's emergency transmission at an airfield many miles away.",
+      "whyOthersAreWrong": {
+        "A": "Rapid speech works against clarity; the handbook calls for brief, clear transmissions and thinking before speaking.",
+        "C": "Chase-crew chatter is specifically the kind of traffic that must be minimised; VHF is not a telephone service.",
+        "D": "The ICAO phonetic alphabet should be used as necessary, particularly to identify the aircraft to ATC — the opposite of this option."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Radio Communications",
+        "note": "",
+        "topic": "7.3"
+      }
+    ],
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Radio Communications and the Phonetic Alphabet",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.3",
+        "title": "Radio Communications and the Phonetic Alphabet"
+      }
+    ],
+    "tags": [
+      "radio-procedures"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-008",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In the ICAO phonetic alphabet used in radio communications, the letters G, H and N are spoken as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "George, Henry, Nancy"
+      },
+      {
+        "id": "B",
+        "text": "Golf, Henry, November"
+      },
+      {
+        "id": "C",
+        "text": "Golf, Hotel, November"
+      },
+      {
+        "id": "D",
+        "text": "Gamma, Hotel, November"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The ICAO phonetic alphabet adopted for radio communications gives G as Golf, H as Hotel and N as November. The alphabet is used as necessary in radio communication, and pilots use it to identify their aircraft when communicating with air traffic control facilities.",
+      "whyOthersAreWrong": {
+        "A": "George, Henry and Nancy are informal names, not the ICAO phonetic alphabet.",
+        "B": "G and N are correct, but H is Hotel, not Henry.",
+        "D": "H and N are correct, but G is Golf, not Gamma."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Phonetic Alphabet",
+        "note": "",
+        "topic": "7.3"
+      }
+    ],
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Radio Communications and the Phonetic Alphabet",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.3",
+        "title": "Radio Communications and the Phonetic Alphabet"
+      }
+    ],
+    "tags": [
+      "phonetic-alphabet"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-009",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Regarding radio licensing for balloon operations, the handbook states that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every balloon pilot must hold an FCC station licence for a handheld radio"
+      },
+      {
+        "id": "B",
+        "text": "A pilot operating outside the United States requires no radio permits of any kind"
+      },
+      {
+        "id": "C",
+        "text": "A station licence is required for any radio carried in a balloon, mounted or not"
+      },
+      {
+        "id": "D",
+        "text": "There is no licence requirement for a pilot operating in the United States, but a pilot operating outside the country must hold an FCC restricted radiotelephone permit, and a station licence may also be required abroad"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The handbook states there is no licence requirement for a pilot operating in the United States; however, a pilot operating outside the country is required to hold a restricted radiotelephone permit issued by the FCC. There is also no station licence requirement for a handheld radio used in a balloon, as it is not permanently mounted, though a station licence may be required when operating outside the country.",
+      "whyOthersAreWrong": {
+        "A": "No pilot licence is required in the United States, and a handheld radio needs no station licence because it is not permanently mounted.",
+        "B": "Operating outside the country is exactly the case where the FCC restricted radiotelephone permit is required.",
+        "C": "The station licence exemption for a non-permanently-mounted handheld radio is stated explicitly in the handbook."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Radio Communications",
+        "note": "",
+        "topic": "7.3"
+      }
+    ],
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Radio Communications and the Phonetic Alphabet",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.3",
+        "title": "Radio Communications and the Phonetic Alphabet"
+      }
+    ],
+    "tags": [
+      "radio-licensing"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-010",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Approaching controlled airspace, a balloon pilot calls approach control. The reply is 'Aircraft calling, standby' — without the balloon's call sign. The pilot should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat the reply as an entry clearance and proceed into the airspace"
+      },
+      {
+        "id": "B",
+        "text": "Not enter the airspace, because communications (and entry clearance) are established only when the controller replies using the aircraft's call sign"
+      },
+      {
+        "id": "C",
+        "text": "Enter the airspace but remain clear of clouds until further instruction"
+      },
+      {
+        "id": "D",
+        "text": "Switch to the CTAF and self-announce the entry instead"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The handbook's example is direct: if approach replies 'Aircraft calling Huntsville Approach, standby', the balloon pilot does not have a clearance to enter the airspace. Only when the reply uses the aircraft call sign — 'Balloon 903 Hotel Delta, Huntsville, standby' — may the pilot enter. This is why the call is made with enough time to execute a landing if entry is denied.",
+      "whyOthersAreWrong": {
+        "A": "A reply that omits the call sign is expressly not a clearance; entering on it puts an unannounced balloon into controlled airspace.",
+        "C": "Remaining clear of clouds is the Class B cloud rule; it does not create an entry clearance where none was given.",
+        "D": "CTAF self-announce procedure applies at non-towered airports; it does not substitute for establishing communications with approach control."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Radio Procedures — When Approaching Controlled Airspace",
+        "note": "",
+        "topic": "7.4"
+      }
+    ],
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Operating Around Airports: Towered and Non-Towered",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.4",
+        "title": "Operating Around Airports: Towered and Non-Towered"
+      }
+    ],
+    "tags": [
+      "controlled-entry-calls"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-011",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon with a failed radio cannot avoid the vicinity of a towered airport. The tower flashes a steady red light signal at the balloon. For an aircraft in flight, this means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cleared to land"
+      },
+      {
+        "id": "B",
+        "text": "Airport unsafe — do not land"
+      },
+      {
+        "id": "C",
+        "text": "Exercise extreme caution"
+      },
+      {
+        "id": "D",
+        "text": "Give way to other aircraft and continue circling"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "In the light gun signal table, a steady red light to an aircraft in flight means 'give way to other aircraft and continue circling'. The tower uses the light gun — a directed beam of light — when radio communication has failed or no radio is available.",
+      "whyOthersAreWrong": {
+        "A": "Cleared to land is a steady green light for an aircraft in flight.",
+        "B": "'Airport unsafe, do not land' is a flashing red light.",
+        "C": "'Exercise extreme caution' is an alternating red and green light."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Radio Procedures — Light Gun Signals",
+        "note": "",
+        "topic": "7.4"
+      }
+    ],
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Operating Around Airports: Towered and Non-Towered",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.4",
+        "title": "Operating Around Airports: Towered and Non-Towered"
+      }
+    ],
+    "tags": [
+      "light-gun-signals"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M07-012",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon pilot departing a non-towered airport should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain an ATC clearance from the nearest approach control before inflating"
+      },
+      {
+        "id": "B",
+        "text": "Make a self-announce advisory call on the field's UNICOM or CTAF, stating location and intentions, so other traffic in the area is aware of the operation"
+      },
+      {
+        "id": "C",
+        "text": "Remain silent on all frequencies, since no communications are ever required at non-towered airports"
+      },
+      {
+        "id": "D",
+        "text": "Broadcast the departure on the emergency frequency so all stations can hear it"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "At a non-towered airport the pilot makes a call on the field's UNICOM or CTAF (Common Traffic Advisory Frequency), both generally shown on the sectional chart, as a self-announce advisory stating location and intentions — for example, 'balloon 3584 Golf departing the grass near hangar 12 to the east'. The same self-announce pattern applies when approaching to land and when transiting near the field.",
+      "whyOthersAreWrong": {
+        "A": "There is no ATC facility controlling a non-towered airport; departure advisories are self-announced on UNICOM or CTAF, not cleared by approach control.",
+        "C": "Self-announcing is the handbook's stated procedure precisely so other traffic is aware of the balloon; silence defeats that purpose.",
+        "D": "The emergency frequency plays no part in routine departure advisories at non-towered fields."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 5 — The National Airspace System",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 5, Radio Procedures — When Departing a Non-towered Airport",
+        "note": "",
+        "topic": "7.4"
+      }
+    ],
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Operating Around Airports: Towered and Non-Towered",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "Balloons - National Airspace System",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "Balloons - National Airspace System"
+      },
+      {
+        "code": "7.4",
+        "title": "Operating Around Airports: Towered and Non-Towered"
+      }
+    ],
+    "tags": [
+      "self-announce"
+    ]
+  }
+]

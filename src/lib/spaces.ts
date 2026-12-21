@@ -134,13 +134,16 @@ export function courseSpaceDef(course: {
   product: string;
   title: string;
   aircraft: string;
-  category: 'fam' | 'training';
+  category: 'fam' | 'training' | 'licence';
   home: string;
 }): SpaceDef {
+  // Cursos de LICENÇA (Balões) não passam por aqui — vivem dentro do
+  // espaço da própria licença (spacesServer filtra-os); o ramo
+  // 'licence' abaixo é só defesa de tipo, com a identidade da licença.
   return {
     id: `course-${course.slug}`,
-    family: course.category,
-    name: course.category === 'training' ? course.title : `${course.aircraft} Familiarization`,
+    family: course.category === 'licence' ? 'ame' : course.category,
+    name: course.category === 'fam' ? `${course.aircraft} Familiarization` : course.title,
     meta: course.category === 'training' ? 'Continuing Training course' : 'Aircraft Familiarization course',
     metaKey: course.category === 'training' ? 'spMetaTrainingCourse' : 'spMetaFamCourse',
     productKeys: [course.product],
@@ -148,7 +151,12 @@ export function courseSpaceDef(course: {
     progressWorlds: ['fam'],
     modulePrefix: `fam-${course.slug}-`,
     sharedBaseId: null,
-    emblem: course.category === 'training' ? '/emblems/training.png' : '/emblems/fam.png',
+    emblem:
+      course.category === 'training'
+        ? '/emblems/training.png'
+        : course.category === 'licence'
+          ? '/emblems/ame.png'
+          : '/emblems/fam.png',
   };
 }
 

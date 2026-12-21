@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Wind, BookOpen, ClipboardList } from 'lucide-react';
+import { Wind, BookOpen, ClipboardList, GraduationCap } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -127,6 +127,47 @@ export default function BalloonsMenuPage() {
                     (one control per destination). */}
                 <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   {t('blnLogOpen')}
+                </div>
+              </CardFooter>
+            </div>
+          </Card>
+        </Link>
+
+        {/* The Balloon Course (21/dez/2026): o curso desenhado no
+            molde do HF1, dentro do passe Balloons — o cartão leva à
+            página do curso (motor FAM, rota /app/fam/bal1). */}
+        <Link href={ROUTES.famCourse('bal1')} className="block">
+          <Card
+            className="
+              relative h-full overflow-hidden rounded-[30px]
+              border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md
+              transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer
+            "
+          >
+            <div className="relative">
+              <CardHeader>
+                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
+                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                    <GraduationCap className="h-4 w-4 text-[#0d213f]" />
+                  </span>
+                  {t('blnCourseT')}
+                </CardTitle>
+                <CardDescription className="text-xs md:text-sm text-[#334155]">
+                  {t('blnCourseD')}
+                </CardDescription>
+              </CardHeader>
+
+              <CardContent className="text-xs text-[#334155]">
+                <ul className="list-disc pl-4 space-y-1">
+                  <li>{t('blnCourseL1')}</li>
+                  <li>{t('blnCourseL2')}</li>
+                  <li>{t('blnCourseL3')}</li>
+                </ul>
+              </CardContent>
+
+              <CardFooter>
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
+                  {t('blnCourseOpen')}
                 </div>
               </CardFooter>
             </div>

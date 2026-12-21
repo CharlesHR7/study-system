@@ -6,11 +6,13 @@ import {
   getFamCourse,
   getFamModule,
   isDemoCourse,
+  isLicenceCourse,
   isTrainingCourse,
   parseFamModuleParam,
+  usesLessonFlow,
 } from '@/lib/fam/courses';
 import { loadLessonSections } from '@/lib/fam/lessons';
-import { loadHf1DesignedModule } from '@/lib/fam/hf1Designed';
+import { loadCourseDesignedModule } from '@/lib/fam/hf1Designed';
 import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
@@ -58,11 +60,11 @@ export default async function FamLessonsPage({
 
   const sections = await loadLessonSections(course.slug, num);
 
-  // Página desenhada do HF1 (21/dez/2026): blocos estruturados +
-  // media registada por lição, casados por id de secção com as secções
-  // de sempre (os ids não mudam — progresso e testes rápidos intactos).
-  const hf1Designed =
-    course.slug === 'hf1' ? await loadHf1DesignedModule(num) : null;
+  // Página desenhada (HF1, 21/dez/2026; generalizada ao bal1 no
+  // mesmo dia): blocos estruturados + media registada por lição,
+  // casados por id de secção com as secções de sempre (os ids não
+  // mudam — progresso e testes rápidos intactos).
+  const hf1Designed = await loadCourseDesignedModule(course.slug, num);
   const hf1ById = new Map(
     (hf1Designed?.lessons ?? []).map((l) => [l.id, l] as const),
   );
@@ -123,7 +125,14 @@ export default async function FamLessonsPage({
         <section className="overflow-hidden rounded-[24px] bg-[#0b1e3a] text-white shadow-[0_8px_28px_rgba(13,33,63,0.12)]">
           <div className="space-y-3 p-6 md:p-8">
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
-              {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} ·{' '}
+              {isTrainingCourse(course) ? (
+                <T k="trChip" />
+              ) : isLicenceCourse(course) ? (
+                'AME One'
+              ) : (
+                'FAM One'
+              )}{' '}
+              · {course.title} ·{' '}
               <T k="fmModule" /> {mod.id}
               {/* Selo do curso demo (Adenda 4, 21/dez/2026): no
                   curso demo da casa (HF1), o selo é "Curso demo" —
@@ -193,7 +202,7 @@ export default async function FamLessonsPage({
         <FamLessonTracker
           courseSlug={course.slug}
           moduleId={mod.id}
-          variant={isTrainingCourse(course) ? 'status' : 'full'}
+          variant={usesLessonFlow(course) ? 'status' : 'full'}
           sections={(() => {
             const titled = displaySections.filter((s) => s.title);
             const lessonsOnly = titled.filter((s) => /^Lesson\s+\d+\.\d+/.test(s.title!));
@@ -208,7 +217,7 @@ export default async function FamLessonsPage({
             lição com teste rápido (regra da tríade, 2026-12-06): o
             FamLessonFlow monta a cadeia de desbloqueio. Nos cursos FAM,
             a renderização é a de sempre, sem cadeia. */}
-        {isTrainingCourse(course) ? (
+        {usesLessonFlow(course) ? (
           <FamLessonFlow
             courseSlug={course.slug}
             moduleId={mod.id}

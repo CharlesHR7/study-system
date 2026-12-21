@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { getFamCourse, isDemoCourse as isDemoCourseFn, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { getFamCourse, isDemoCourse as isDemoCourseFn, isLicenceCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { CardArtBand } from '@/components/student-home/HouseBits';
 import type { DictKey } from '@/lib/i18n';
 import { useFamCourseComplete } from '@/lib/fam/completion';
@@ -94,7 +94,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           {/* Cursos de treinamento têm selo próprio (decisão do
               proprietário, 6/dez/2026): nunca "FAM One". */}
           <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
-            {isTrainingCourse(course) ? t('trChip') : `FAM One · ${course.aircraft}`}
+            {isTrainingCourse(course)
+              ? t('trChip')
+              : isLicenceCourse(course)
+                ? `AME One · ${course.aircraft}`
+                : `FAM One · ${course.aircraft}`}
           </div>
 
           <h1 className="font-display text-3xl font-black tracking-tight md:text-4xl">
@@ -179,7 +183,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           treinamento, o aviso próprio de treinamento (nunca o de
           familiarização). */}
       <div className="callout-amber text-sm" role="note">
-        {isTrainingCourse(course) ? t('trNotCertFull') : t('fmNotCertFull')}
+        {isTrainingCourse(course)
+          ? t('trNotCertFull')
+          : isLicenceCourse(course)
+            ? t('lcNotCertFull')
+            : t('fmNotCertFull')}
       </div>
 
       {showTabs && (

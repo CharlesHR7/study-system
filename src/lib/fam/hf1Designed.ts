@@ -21,7 +21,9 @@ import {
   type DesignedBlock,
   type DesignedGlossaryRow,
   type DesignedLesson,
+  type Hf1MediaEntry,
 } from './hf1Media';
+import { BAL1_MEDIA } from './bal1Media';
 
 function slugify(text: string): string {
   return text
@@ -157,12 +159,36 @@ function parseGlossary(body: string): DesignedGlossaryRow[] | null {
 export async function loadHf1DesignedModule(
   moduleNum: number,
 ): Promise<Hf1DesignedModule> {
+  return loadDesignedModule('hf1', moduleNum, HF1_MEDIA);
+}
+
+/**
+ * Cursos com PÁGINA DESENHADA (molde das Study Sheets): o parser é o
+ * mesmo do HF1 — generalizado a 21/dez/2026 para o curso de Balões
+ * (bal1), que nasce já neste molde. Cada curso tem o seu registo de
+ * media (hf1Media / bal1Media); o parser casa a media por topicCode.
+ * Devolve null nos cursos sem página desenhada.
+ */
+export async function loadCourseDesignedModule(
+  courseSlug: string,
+  moduleNum: number,
+): Promise<Hf1DesignedModule | null> {
+  if (courseSlug === 'hf1') return loadDesignedModule('hf1', moduleNum, HF1_MEDIA);
+  if (courseSlug === 'bal1') return loadDesignedModule('bal1', moduleNum, BAL1_MEDIA);
+  return null;
+}
+
+export async function loadDesignedModule(
+  courseSlug: string,
+  moduleNum: number,
+  mediaRegistry: Record<string, Hf1MediaEntry>,
+): Promise<Hf1DesignedModule> {
   const id = String(moduleNum).padStart(2, '0');
   const file = path.join(
     process.cwd(),
     'data',
     'fam',
-    'hf1',
+    courseSlug,
     `module-${id}`,
     'lessons.md',
   );
@@ -205,7 +231,7 @@ export async function loadHf1DesignedModule(
       topicCode,
       title: m[3].trim(),
       blocks: await lessonBlocks(body),
-      media: HF1_MEDIA[topicCode] ?? null,
+      media: mediaRegistry[topicCode] ?? null,
     });
   }
 

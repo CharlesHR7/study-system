@@ -120,7 +120,7 @@ export default function CatalogPage() {
 
   const licenceFamilies = FAMILIES.filter((f) => f.id !== 'fam');
   const fam = getFamily('fam');
-  const famCourses = FAM_COURSES.filter((c) => !isTrainingCourse(c));
+  const famCourses = FAM_COURSES.filter((c) => c.category === 'fam');
   const trainingCourses = FAM_COURSES.filter((c) => isTrainingCourse(c));
   const famFrom = minOneTimePrice(fam, famCourses.map((c) => c.product));
 

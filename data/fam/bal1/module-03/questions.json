@@ -1,0 +1,960 @@
+[
+  {
+    "id": "FAM-BAL1-M03-001",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In the balloon fuel system, the blast valve and the main liquid tank valve have different jobs. The blast valve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Controls the flow of liquid propane at the tank"
+      },
+      {
+        "id": "B",
+        "text": "Controls fuel flow at the heater"
+      },
+      {
+        "id": "C",
+        "text": "Regulates pilot light vapor pressure"
+      },
+      {
+        "id": "D",
+        "text": "Releases propane when tank pressure exceeds 375 psi"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The main liquid tank valve controls the flow of liquid propane from the tank, while the blast valve controls fuel flow at the heater; opening it admits liquid propane into the heat exchange coil.",
+      "whyOthersAreWrong": {
+        "A": "Flow at the tank is controlled by the main liquid tank valve.",
+        "C": "Pilot vapor pressure is handled by a regulator in the pilot system.",
+        "D": "Overpressure release is the job of the tank's pressure relief valve."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Heater System",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Heater System: Burners, Hoses and Fuel",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.1",
+        "title": "The Heater System: Burners, Hoses and Fuel"
+      }
+    ],
+    "tags": [
+      "blast-valve",
+      "heater"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-002",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "As long as a propane cylinder is neither completely full nor completely empty, the pressure inside it depends on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The amount of liquid propane remaining in the cylinder"
+      },
+      {
+        "id": "B",
+        "text": "The size of the cylinder"
+      },
+      {
+        "id": "C",
+        "text": "The prevailing temperature of the liquid"
+      },
+      {
+        "id": "D",
+        "text": "The altitude at which the balloon is flying"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "At the point of equilibrium, cylinder pressure is dependent upon the prevailing temperature of the liquid, not upon the amount of liquid in the cylinder — which is why maintaining proper propane temperature is necessary for sufficient burner pressure.",
+      "whyOthersAreWrong": {
+        "A": "The amount of liquid does not set the pressure while vapor remains over the liquid.",
+        "B": "Tank size affects capacity, not the temperature–pressure equilibrium.",
+        "D": "Altitude affects burner output, but cylinder pressure follows the liquid's temperature."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Propane Primer / Heater System",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Heater System: Burners, Hoses and Fuel",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.1",
+        "title": "The Heater System: Burners, Hoses and Fuel"
+      }
+    ],
+    "tags": [
+      "propane",
+      "equilibrium"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-003",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Using Appendix A (Vapor Pressures of LP Gases), the approximate pressure of propane at 70 °F is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 25 psi"
+      },
+      {
+        "id": "B",
+        "text": "About 65 psi"
+      },
+      {
+        "id": "C",
+        "text": "About 110 psi"
+      },
+      {
+        "id": "D",
+        "text": "About 177 psi"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Appendix A lists propane's approximate vapor pressure rising with temperature: about 25 psi at 0 °F, about 110 psi at 70 °F, and about 177 psi at 100 °F — the table is read by finding the temperature and reading across.",
+      "whyOthersAreWrong": {
+        "A": "25 psi is propane's approximate pressure at 0 °F.",
+        "B": "65 psi corresponds to about 40 °F.",
+        "D": "177 psi is propane's approximate pressure at 100 °F."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Appendix A, Vapor Pressures of LP Gases",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "The Heater System: Burners, Hoses and Fuel",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.1",
+        "title": "The Heater System: Burners, Hoses and Fuel"
+      }
+    ],
+    "tags": [
+      "appendix-a",
+      "vapor-pressure"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-004",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "As required by 14 CFR part 31, a balloon is equipped with which set of instruments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Altimeter, rate of climb indicator, fuel quantity gauges and an envelope temperature gauge"
+      },
+      {
+        "id": "B",
+        "text": "Airspeed indicator, attitude indicator, altimeter and a turn coordinator"
+      },
+      {
+        "id": "C",
+        "text": "Compass, clock, outside air temperature gauge and a radio altimeter"
+      },
+      {
+        "id": "D",
+        "text": "Variometer, pyrometer, GPS and a transponder"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Part 31 equipment for balloons is the altimeter, a rate of climb indicator, fuel quantity gauges, and an envelope temperature gauge — found grouped in the typical instrument pod with per-tank fuel gauges.",
+      "whyOthersAreWrong": {
+        "B": "Airspeed and attitude instruments belong to powered, steerable aircraft; a balloon drifts with the wind.",
+        "C": "A compass is a miscellaneous support item, not part of the part 31 instrument set.",
+        "D": "GPS and transponder are not in the part 31 list given in the handbook."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Instruments",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Instruments and Support Equipment",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.2",
+        "title": "Instruments and Support Equipment"
+      }
+    ],
+    "tags": [
+      "instruments",
+      "part-31"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-005",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Wireless envelope temperature systems, which send the signal to the basket by radio or infrared, have a known weakness:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sensor in the top of the envelope melts at normal operating temperatures"
+      },
+      {
+        "id": "B",
+        "text": "They read only from 0 to 100 percent"
+      },
+      {
+        "id": "C",
+        "text": "They are prohibited by 14 CFR part 31"
+      },
+      {
+        "id": "D",
+        "text": "Radio interference or the thermal plume from the burner can degrade the signal transmission"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Wireless temperature systems are popular but have reliability issues because radio interference or the thermal 'plume' from the burner can degrade the signal transmission.",
+      "whyOthersAreWrong": {
+        "A": "The handbook identifies signal degradation, not sensor melting, as the issue.",
+        "C": "The systems are in service with many manufacturers; they are not prohibited.",
+        "B": "The 0-to-100 percent reading limitation describes the mechanical fuel quantity gauges, not the temperature system."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Instruments",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Instruments and Support Equipment",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.2",
+        "title": "Instruments and Support Equipment"
+      }
+    ],
+    "tags": [
+      "instruments",
+      "pyrometer",
+      "wireless"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-006",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "An inflation fan must not be moved while it is running. Why, and what is the correct procedure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moving it voids the fan's certification; it must be carried only by two people"
+      },
+      {
+        "id": "B",
+        "text": "The spinning blade generates a significant gyroscopic effect; the fan should be shut off, repositioned and restarted"
+      },
+      {
+        "id": "C",
+        "text": "Moving it stirs dust into the envelope; it should be dragged slowly instead"
+      },
+      {
+        "id": "D",
+        "text": "The engine will stall under load; it should be throttled up before moving"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "A blade spinning at high rpm generates a significant gyroscopic effect, so fans should not be moved while running — shut off, reposition, and restart. The fan is one of the most dangerous pieces of equipment in ballooning.",
+      "whyOthersAreWrong": {
+        "A": "Fans are support equipment outside aircraft certification; the stated reason is the gyroscopic effect.",
+        "C": "Dust is not the handbook's reason; control of the running fan is.",
+        "D": "The procedure is to shut the fan off entirely before repositioning, not to throttle up."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Support Equipment — Inflation Fans",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Instruments and Support Equipment",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.2",
+        "title": "Instruments and Support Equipment"
+      }
+    ],
+    "tags": [
+      "inflation-fan",
+      "safety"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-007",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A Standard Airworthiness Certificate for a balloon remains in effect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "For three years from the date of issue"
+      },
+      {
+        "id": "B",
+        "text": "Until the aircraft is sold, in all cases"
+      },
+      {
+        "id": "C",
+        "text": "As long as the aircraft receives the required maintenance and is properly registered in the United States"
+      },
+      {
+        "id": "D",
+        "text": "Only until the next annual inspection is due"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "A Standard Airworthiness Certificate remains in effect as long as the aircraft receives the required maintenance and is properly registered in the United States.",
+      "whyOthersAreWrong": {
+        "A": "Three years is the life of the aircraft registration, not of the Standard Airworthiness Certificate.",
+        "B": "The certificate transfers with the aircraft, except on sale to a foreign purchaser.",
+        "D": "The annual is one element of the required maintenance; the certificate's condition is maintenance plus registration, not a single inspection date."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Aircraft Documents",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Aircraft Documents: Airworthiness and Registration",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.3",
+        "title": "Aircraft Documents: Airworthiness and Registration"
+      }
+    ],
+    "tags": [
+      "airworthiness-certificate"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-008",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "After compliance with 14 CFR part 47, section 47.41, the pink copy of the registration application authorizes operation of the unregistered aircraft for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not more than 90 days, and the aircraft may not be operated outside the United States until the permanent certificate is received and placed in the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "An unlimited period, anywhere"
+      },
+      {
+        "id": "C",
+        "text": "30 days, including international operations"
+      },
+      {
+        "id": "D",
+        "text": "Five months, matching the renewal filing period"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The pink copy is authorization to operate an unregistered aircraft for a period not to exceed 90 days, and the unregistered aircraft cannot be operated outside the United States until the permanent Certificate of Aircraft Registration is received and placed in the aircraft.",
+      "whyOthersAreWrong": {
+        "C": "The period is 90 days, and international operation is barred until the permanent certificate is on board.",
+        "D": "Five months is the advance filing period for registration renewal, a different rule.",
+        "B": "The authorization is time-limited to 90 days and geographically limited."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Aircraft Documents",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Aircraft Documents: Airworthiness and Registration",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.3",
+        "title": "Aircraft Documents: Airworthiness and Registration"
+      }
+    ],
+    "tags": [
+      "registration",
+      "pink-copy"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-009",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Aircraft registration expires, and the renewal application must be filed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every 12 calendar months; filed one month before expiration"
+      },
+      {
+        "id": "B",
+        "text": "Three years after registration or last renewal; the application must be filed five months before expiration"
+      },
+      {
+        "id": "C",
+        "text": "Every five years; filed at expiration"
+      },
+      {
+        "id": "D",
+        "text": "Never; registration is permanent once issued"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Registration expires three years after the aircraft was registered or last renewed, and the renewal application must be filed five months before expiration so the new certificate arrives before the old one expires.",
+      "whyOthersAreWrong": {
+        "A": "Twelve calendar months is the annual inspection interval, not the registration period.",
+        "C": "The period is three years, with filing five months ahead — not five years filed at expiration.",
+        "D": "Registration does expire; prompt filing does not change the new expiration date."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Aircraft Documents",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "Aircraft Documents: Airworthiness and Registration",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.3",
+        "title": "Aircraft Documents: Airworthiness and Registration"
+      }
+    ],
+    "tags": [
+      "registration",
+      "renewal"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-010",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon's annual inspection may be performed by all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A certificated and appropriately rated repair station"
+      },
+      {
+        "id": "B",
+        "text": "The manufacturer"
+      },
+      {
+        "id": "C",
+        "text": "A certificated A&P mechanic who holds an Inspection Authorization (IA)"
+      },
+      {
+        "id": "D",
+        "text": "A certificated A&P mechanic who does not hold an Inspection Authorization"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The annual must be performed by a certificated and appropriately rated repair station, by the manufacturer, or by a certificated A&P mechanic who holds an Inspection Authorization — an A&P without an IA cannot perform the annual.",
+      "whyOthersAreWrong": {
+        "A": "A repair station is expressly authorized to perform the annual.",
+        "B": "The manufacturer is expressly authorized to perform the annual.",
+        "C": "An A&P holding an IA is expressly authorized to perform the annual."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Balloon Inspections — Annual Inspection",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.4",
+        "title": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs"
+      }
+    ],
+    "tags": [
+      "annual-inspection",
+      "ia"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-011",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Which fabric work falls within preventive maintenance that a rated owner/operator pilot may perform on a balloon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any fabric repair, including load tape replacement"
+      },
+      {
+        "id": "B",
+        "text": "Re-sewing a complete gore into the envelope"
+      },
+      {
+        "id": "C",
+        "text": "Small fabric repairs to the envelope, per the manufacturer's instructions, not requiring load tape repair or replacement"
+      },
+      {
+        "id": "D",
+        "text": "Replacing the deflation panel and its actuation lines"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Part 43, appendix A permits the making of small fabric repairs to envelopes, as defined in and in accordance with the manufacturer's instructions, not requiring load tape repair or replacement.",
+      "whyOthersAreWrong": {
+        "A": "Load tape repair or replacement takes the work outside the preventive maintenance list.",
+        "D": "The deflation panel is not on the preventive maintenance list in the handbook.",
+        "B": "A complete gore replacement is far beyond 'small fabric repairs' and involves complex assembly."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Preventative Maintenance",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.4",
+        "title": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs"
+      }
+    ],
+    "tags": [
+      "preventive-maintenance",
+      "fabric-repair"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-012",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Airworthiness Directives fall into two categories. They are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Those applying to envelopes, and those applying to burners"
+      },
+      {
+        "id": "B",
+        "text": "Those issued by manufacturers and those issued by repair stations"
+      },
+      {
+        "id": "C",
+        "text": "Voluntary service bulletins and mandatory service bulletins"
+      },
+      {
+        "id": "D",
+        "text": "Those of an emergency nature requiring immediate compliance prior to further flight, and those of a less urgent nature requiring compliance within a specified period of time"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "ADs divide into emergency ADs requiring immediate compliance prior to further flight, and less urgent ADs requiring compliance within a specified period of time; ADs are regulatory and must be complied with unless a specific exemption is granted.",
+      "whyOthersAreWrong": {
+        "A": "The categories are defined by urgency of compliance, not by component.",
+        "C": "ADs are regulatory FAA requirements under part 39, not voluntary bulletins.",
+        "B": "ADs are issued under the Administrator's authority; manufacturers and stations do not issue ADs."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Airworthiness Directives (ADs)",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.4",
+        "title": "Inspections and Maintenance: Annuals, Preventive Maintenance, Repairs and ADs"
+      }
+    ],
+    "tags": [
+      "airworthiness-directives"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-013",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Compared with smaller balloons, bigger balloons generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use more fuel, operate hotter and wear out sooner"
+      },
+      {
+        "id": "B",
+        "text": "Are easier to handle, fly and pack up"
+      },
+      {
+        "id": "C",
+        "text": "Use less fuel, operate cooler and last longer"
+      },
+      {
+        "id": "D",
+        "text": "Are required for competition and sport flying"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Bigger balloons use less fuel, operate cooler, and last longer; smaller balloons are the ones considered easier to handle, fly and pack up, and suit competition and sport flying.",
+      "whyOthersAreWrong": {
+        "A": "Those disadvantages are reversed — larger envelopes run cooler and last longer.",
+        "B": "Ease of handling and packing is the advantage of smaller balloons.",
+        "D": "Competitions and sport flying require a smaller balloon, not a bigger one."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Choosing a Balloon",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Choosing a Balloon: Size, New or Used",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.5",
+        "title": "Choosing a Balloon: Size, New or Used"
+      }
+    ],
+    "tags": [
+      "balloon-size"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-014",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Most balloon envelopes are built of fabrics that last:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Well into the 300–400 hour range, with some newer fabrics exceeding that life span"
+      },
+      {
+        "id": "B",
+        "text": "About 50 hours before mandatory replacement"
+      },
+      {
+        "id": "C",
+        "text": "Exactly 1,000 hours in all cases"
+      },
+      {
+        "id": "D",
+        "text": "For the life of the aircraft, with no time limit"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Most balloon envelopes are constructed of fabrics that last well into the 300–400 hour range, with some newer fabrics exceeding that life span — a key figure when judging a used balloon.",
+      "whyOthersAreWrong": {
+        "B": "50 hours is far below the typical fabric life given in the handbook.",
+        "C": "No single exact figure applies to all fabrics; the range is 300–400 hours and beyond for newer fabrics.",
+        "D": "Envelope fabric is a life-limited material, which is why a pre-purchase inspection is prudent."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Choosing a Balloon",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Choosing a Balloon: Size, New or Used",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.5",
+        "title": "Choosing a Balloon: Size, New or Used"
+      }
+    ],
+    "tags": [
+      "envelope-life",
+      "used-balloon"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M03-015",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "The FAI balloon size categories (AX5 through AX9) rate a balloon's size by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basket capacity in passengers only"
+      },
+      {
+        "id": "B",
+        "text": "Envelope volume, with categories defined in metric units"
+      },
+      {
+        "id": "C",
+        "text": "Burner output in BTU"
+      },
+      {
+        "id": "D",
+        "text": "Total aircraft weight at maximum lift"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Balloon size is rated by envelope volume, with categories defined in metric units — for example AX7 covers 1,600–2,200 cubic metres for 2–4 people.",
+      "whyOthersAreWrong": {
+        "A": "Passenger numbers accompany the categories but the rating itself is by envelope volume.",
+        "C": "Burner output is a heater characteristic, not the size category basis.",
+        "D": "Weight is not the basis of the AX categories."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 2 — Hot Air Balloon Design, Systems & Theory",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 2, Choosing a Balloon",
+        "note": "",
+        "topic": "3.5"
+      }
+    ],
+    "tcTopicCode": "3.5",
+    "tcTopicTitle": "Choosing a Balloon: Size, New or Used",
+    "tcSectionCode": "03",
+    "tcSectionTitle": "Balloons - Design & Theory II",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "Balloons - Design & Theory II"
+      },
+      {
+        "code": "3.5",
+        "title": "Choosing a Balloon: Size, New or Used"
+      }
+    ],
+    "tags": [
+      "ax-categories",
+      "balloon-size"
+    ]
+  }
+]

@@ -1,0 +1,769 @@
+[
+  {
+    "id": "FAM-BAL1-M10-001",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why does the handbook insist that a balloon approach must be planned in two planes, not just the vertical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the burner controls both the descent rate and the balloon's ground speed directly"
+      },
+      {
+        "id": "B",
+        "text": "Because the balloon's track over the ground can turn as it descends through different wind layers, while the descent profile is managed vertically"
+      },
+      {
+        "id": "C",
+        "text": "Because the step-down approach requires level flight at two different altitudes before landing"
+      },
+      {
+        "id": "D",
+        "text": "Because obstacles must be cleared both on the way down and again on the way back up"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The approach happens in the vertical plane (the descent profile) and in the horizontal plane: winds below rarely match winds at altitude, so the ground track can turn during descent. The aware pilot plans for that turn and can even extend the approach in favourable winds before descending.",
+      "whyOthersAreWrong": {
+        "A": "The burner controls buoyancy and therefore the vertical plane only; a balloon has no direct control of ground speed or direction.",
+        "C": "The step-down uses staged descents to read lower winds, but that is not the two-planes point; the two planes are vertical and horizontal movement.",
+        "D": "There is no return climb built into an approach; obstacle clearance is planned once, on the way in."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, The Approach",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Approach: Step-Down, Obstacles and Congested Areas",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.1",
+        "title": "The Approach: Step-Down, Obstacles and Congested Areas"
+      }
+    ],
+    "tags": [
+      "approach",
+      "two-planes"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-002",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the primary purpose of the step-down approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To determine lower-level wind velocities and directions while keeping options open until the final descent"
+      },
+      {
+        "id": "B",
+        "text": "To descend as steeply as possible so the landing site cannot be overshot"
+      },
+      {
+        "id": "C",
+        "text": "To remain below minimum safe altitude for as long as possible before landing"
+      },
+      {
+        "id": "D",
+        "text": "To burn off excess fuel so the landing weight is reduced"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The step-down approach varies descent rates in stages so the pilot can determine lower-level wind velocities and directions and consider options until beginning the final descent phase to landing.",
+      "whyOthersAreWrong": {
+        "B": "That describes a steep (accelerated) approach, the opposite family; the step-down is a controlled approach.",
+        "C": "The handbook warns the opposite: long level segments below minimum safe altitudes without intending to land can make it appear the approach was abandoned.",
+        "D": "Fuel is managed by planning the landing early with reserve for further approaches, not by burning fuel off in a step-down."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Step-Down Approach",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Approach: Step-Down, Obstacles and Congested Areas",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.1",
+        "title": "The Approach: Step-Down, Obstacles and Congested Areas"
+      }
+    ],
+    "tags": [
+      "step-down",
+      "approach"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-003",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "An obstacle stands between the balloon and the chosen landing site. Which of the handbook's three safe choices is described as preferable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give the obstacle minimal clearance and drop in from altitude"
+      },
+      {
+        "id": "B",
+        "text": "Reject the landing and always look for another site"
+      },
+      {
+        "id": "C",
+        "text": "Fly a low approach to the obstacle, cross it with plenty of room — ideally while ascending — and land beyond it"
+      },
+      {
+        "id": "D",
+        "text": "Aim directly at the landing site and clear the obstacle by the smallest possible margin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The three safe choices are: drop in with appropriate clearance (most difficult), reject the site (most conservative), or fly a low approach, clear the obstacle with plenty of room — clearing while ascending is always the safest option — and land beyond. The handbook calls the third choice preferable, and it also lets the pilot check surface winds.",
+      "whyOthersAreWrong": {
+        "A": "Dropping in is a safe choice only with appropriate clearance, and it is the most difficult of the three, not the preferable one; minimal clearance is the classic error.",
+        "B": "Rejecting the site is the most conservative choice, not the preferable one, and it may not exist if this is the last site available.",
+        "D": "Aiming at the site with a two- or three-foot clearance invites overcontrol and a 'close shave'; the correct technique is to aim for a point of safe clearance above the obstacle."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Obstacles and Approach Angles",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "The Approach: Step-Down, Obstacles and Congested Areas",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.1",
+        "title": "The Approach: Step-Down, Obstacles and Congested Areas"
+      }
+    ],
+    "tags": [
+      "obstacles",
+      "approach"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-004",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In what order does the handbook rank the considerations when selecting a landing site?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ease of recovery first, then landowner relations, then safety"
+      },
+      {
+        "id": "B",
+        "text": "Landowner relations first, then safety, then ease of recovery"
+      },
+      {
+        "id": "C",
+        "text": "Safety of passengers and of persons and property on the ground first, then ease of recovery, then landowner relations"
+      },
+      {
+        "id": "D",
+        "text": "Safety of passengers and of persons and property on the ground first, then landowner relations, then ease of recovery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The three considerations in order of importance are: safety of passengers, as well as persons and property on the ground; landowner relations; and ease of recovery. Accessibility and recovery convenience never override preventing injury.",
+      "whyOthersAreWrong": {
+        "A": "Ease of recovery is last, not first; convenience never outranks safety.",
+        "B": "Landowner relations matter greatly but rank second, behind safety.",
+        "C": "The first two are right but the last two are swapped: landowner relations rank ahead of ease of recovery."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Landing Considerations",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Landing: The Basic Rules, High Wind and Water",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.2",
+        "title": "Landing: The Basic Rules, High Wind and Water"
+      }
+    ],
+    "tags": [
+      "landing-site",
+      "priorities"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-005",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A pilot has committed to a high-wind landing in a large field. What must be done with the fuel system at commitment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leave both burners lit so heat can be applied instantly at touchdown"
+      },
+      {
+        "id": "B",
+        "text": "Turn off the fuel valves, drain the fuel lines and turn off the pilot lights"
+      },
+      {
+        "id": "C",
+        "text": "Open the fuel valves fully so the deflation vent works faster"
+      },
+      {
+        "id": "D",
+        "text": "Nothing — the fuel system is shut down only after the envelope is fully deflated"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "When committed to the landing, the pilot briefs the passengers again, turns off the fuel valves, drains the fuel lines and turns off the pilot lights, then uses the deflation vent at the appropriate time to control ground travel.",
+      "whyOthersAreWrong": {
+        "A": "Some pilots leave one burner of a dual system operational during the approach in case a climb-out is needed, but at commitment the fuel is shut down; an instinctive grab of a live burner handle in a rough landing can fire the burner and damage fabric.",
+        "C": "The deflation vent is a fabric/air system worked by its line; opening fuel valves plays no part in it and adds fire risk.",
+        "D": "Shutdown happens at commitment, before touchdown, precisely so no live fuel system is present during the impact and drag."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, High-Wind Landing",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Landing: The Basic Rules, High Wind and Water",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.2",
+        "title": "Landing: The Basic Rules, High Wind and Water"
+      }
+    ],
+    "tags": [
+      "high-wind",
+      "landing"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-006",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Which statement about a water landing is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A deflated envelope floats and should be used as the flotation device"
+      },
+      {
+        "id": "B",
+        "text": "Fuel tanks sink even when empty, dragging the basket down"
+      },
+      {
+        "id": "C",
+        "text": "Passengers should keep a strong grip on the basket because it becomes a flotation device, while being ready to get clear if it inverts"
+      },
+      {
+        "id": "D",
+        "text": "Everyone should leave the basket immediately on touching the water, in all circumstances"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The basket becomes a flotation device, so passengers keep a strong grip on it — but they must also be ready to get clear if the basket inverts, which fuel tank placement can cause. A deflated envelope sinks (it is heavier than water) while fuel tanks float, even when full. Generally, staying with the basket is best unless the bank is close and those aboard are strong swimmers.",
+      "whyOthersAreWrong": {
+        "A": "It is the basket, not the envelope, that floats the occupants; a deflated envelope is heavier than water and sinks.",
+        "B": "Fuel tanks are lighter than water and float, even when full.",
+        "D": "Abandoning the basket is not the default; staying with it is generally the best course, with a close bank and strong swimmers as the exception."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Water Landings",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Landing: The Basic Rules, High Wind and Water",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.2",
+        "title": "Landing: The Basic Rules, High Wind and Water"
+      }
+    ],
+    "tags": [
+      "water-landing",
+      "ditching"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-007",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "According to the handbook, what is the greatest threat to the continued growth of ballooning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Poor landowner relations"
+      },
+      {
+        "id": "B",
+        "text": "Rising propane prices"
+      },
+      {
+        "id": "C",
+        "text": "Shortage of trained crew members"
+      },
+      {
+        "id": "D",
+        "text": "Increasing airspace restrictions"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The handbook states it directly: the greatest threat to the continued growth of ballooning is poor landowner relations. Balloonists are unexpected visitors at most landing sites, and the FAA does not initiate an investigation without a complaint — the balloonist initiates the problem.",
+      "whyOthersAreWrong": {
+        "B": "Fuel cost is an operating expense, not identified by the handbook as a threat to the sport's growth.",
+        "C": "Crew availability affects individual flights, but the handbook names landowner relations as the threat to ballooning as a whole.",
+        "D": "Airspace is a planning factor in flight, not the factor the handbook identifies as the greatest threat."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Landowner Relations",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Recovery and Packing the Balloon",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.3",
+        "title": "Recovery and Packing the Balloon"
+      }
+    ],
+    "tags": [
+      "landowner-relations"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-008",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "During deflation, when may the vent line be activated to start bringing the envelope down?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As soon as the basket touches down, before anything else is done"
+      },
+      {
+        "id": "B",
+        "text": "Only after the envelope has been walked out and squeezed"
+      },
+      {
+        "id": "C",
+        "text": "While the crown line crewperson is still walking toward the basket"
+      },
+      {
+        "id": "D",
+        "text": "Only after the pilot has shut off the pilot light and main fuel valves and vented the fuel system, so there is no risk of fire"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Deflation follows a strict order: the crown-line crewmember secures the line and moves downwind; the pilot turns off the burner pilot light and main fuel valves and vents the fuel system; only once the fuel system is shut off and there is no risk of fire is the vent line activated to start deflation.",
+      "whyOthersAreWrong": {
+        "A": "Touchdown alone does not make deflation safe; the fuel system must be shut down first.",
+        "B": "Walking out happens after the envelope is down and on its side; it cannot precede deflation.",
+        "C": "The crown-line crewperson is positioned downwind before deflation begins, but the gating item is the fuel shutdown, not crew movement."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Packing the Balloon",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Recovery and Packing the Balloon",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.3",
+        "title": "Recovery and Packing the Balloon"
+      }
+    ],
+    "tags": [
+      "deflation",
+      "packing"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-009",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon is usually laid out for inflation on ground with rocks and stubble that could damage the envelope. How should the envelope bag's flap be packed, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flap away from the balloon, so the bag opens faster at the next launch"
+      },
+      {
+        "id": "B",
+        "text": "Flap toward the balloon, so at the next layout the envelope passes over the flap before contacting the ground, reducing the risk of damage"
+      },
+      {
+        "id": "C",
+        "text": "The flap position makes no difference and is purely personal preference"
+      },
+      {
+        "id": "D",
+        "text": "Flap toward the balloon, so rain cannot enter the bag during transport"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The flap orientation is a reasoned choice. For grassy, smooth launch fields the flap is normally packed away from the balloon; where layout ground is rough — rocks, stubble, damaging objects — the flap is packed toward the balloon so the envelope passes over the flap before it touches the ground, minimising the risk of damage.",
+      "whyOthersAreWrong": {
+        "A": "Flap away is the practice for smooth, grassy fields, the opposite of the rough-ground case in the question.",
+        "C": "The handbook gives sound reasoning for each orientation; it is not a random or merely personal choice.",
+        "D": "The reason is ground protection of the fabric at layout, not weather protection of the bag."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Packing the Balloon",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Recovery and Packing the Balloon",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.3",
+        "title": "Recovery and Packing the Balloon"
+      }
+    ],
+    "tags": [
+      "packing",
+      "envelope-bag"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-010",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "During refueling, the fixed liquid level gauge (spit valve) on the tank being filled begins to spit liquid propane. What does this mean, and what is shut off first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tank is full; shut off the main tank valve first, then the spit valve, then the main supply line, then bleed the lines"
+      },
+      {
+        "id": "B",
+        "text": "The tank is half full; shut off the spit valve first so pressure can build"
+      },
+      {
+        "id": "C",
+        "text": "There is a leak in the supply line; shut off the supply line first and leave the tank valve open"
+      },
+      {
+        "id": "D",
+        "text": "The tank is full; close the spit valve first, then open the main supply valve fully to equalise pressure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "When the fixed liquid level gauge begins to spit liquid propane, the tank is full. The handbook's shutdown order is: main tank valve first, then the spit valve, then the main supply line, then bleed the lines — always following the balloon's flight manual for the specific procedure.",
+      "whyOthersAreWrong": {
+        "B": "Spitting liquid propane is the full indication, not half full; and the spit valve is closed second, not first.",
+        "C": "Spitting at the gauge is the normal full signal, not a leak, and the tank valve is closed first, not left open.",
+        "D": "The order is reversed and the last step is wrong: the supply is closed and the lines bled, never opened fully."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Refueling",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Refueling, Logbooks and Crew Responsibilities",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.4",
+        "title": "Refueling, Logbooks and Crew Responsibilities"
+      }
+    ],
+    "tags": [
+      "refueling",
+      "propane"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-011",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "How is balloon flight time defined for the aircraft logbook, and how is tethered time treated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From burner light-off to burner shutdown; tethered time does not count"
+      },
+      {
+        "id": "B",
+        "text": "From liftoff until the basket first touches down; tethered time counts at half value"
+      },
+      {
+        "id": "C",
+        "text": "From when the balloon is first made buoyant until it is deflated; all inflated time, including tethered time, must be recorded so inspection times are met"
+      },
+      {
+        "id": "D",
+        "text": "From when the envelope is laid out until it is packed in its bag; tethered time is optional"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Balloon flight time begins when the balloon is first made buoyant and lasts until the balloon is deflated — burner activation on inflation equates to an engine start. A balloon on tether is in a flight configuration, and all inflated time of a certificated balloon should be noted in the maintenance records to ensure inspection times are met; omitting tether time is an incorrect practice.",
+      "whyOthersAreWrong": {
+        "A": "The definition is buoyancy to deflation, not burner on/off, and tethered time does count.",
+        "B": "Flight time starts at buoyancy, before liftoff, and ends at deflation, after touchdown; tether time counts in full, not at half value.",
+        "D": "Layout and packing are ground handling, not flight time, and recording tethered inflated time is not optional."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Aircraft Log Books",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Refueling, Logbooks and Crew Responsibilities",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.4",
+        "title": "Refueling, Logbooks and Crew Responsibilities"
+      }
+    ],
+    "tags": [
+      "logbooks",
+      "flight-time"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M10-012",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the governing theory about crew assistance at a balloon landing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pilot should never attempt a landing unless the crew is already at the site"
+      },
+      {
+        "id": "B",
+        "text": "If the pilot cannot land the balloon without help, they should not be flying — the pilot plans to land unassisted, with a prepared crew ready for the occasions they are needed"
+      },
+      {
+        "id": "C",
+        "text": "Crew should race to every potential landing site so they are always present"
+      },
+      {
+        "id": "D",
+        "text": "Crew assistance is mainly a courtesy to passengers and has no safety function"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The theory is that the pilot must be able to land without help — traffic, wrong turns or the pilot's own decisions may keep the crew away — so every landing is planned unassisted. Crew still add real safety value when present (surface-wind reports, obstacle spotting, landowner permission, workload relief, redundancy), and a thoroughly prepared crew is trained and ready for the many occasions they are needed.",
+      "whyOthersAreWrong": {
+        "A": "The opposite is required: it is not always possible for crew to be present, and the pilot must be able to land regardless.",
+        "C": "Racing to every site is specifically criticised: it can mean inconsiderate or reckless driving and a poor impression of ballooning.",
+        "D": "Crew assistance has a documented safety function — landing is where most balloon accidents and injuries occur, and crew act as the pilot's redundancy."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 8 — Landing & Recovery",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 8, Crew Responsibilities",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Refueling, Logbooks and Crew Responsibilities",
+    "tcSectionCode": "10",
+    "tcSectionTitle": "Balloons - Landing and Recovery",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "Balloons - Landing and Recovery"
+      },
+      {
+        "code": "10.4",
+        "title": "Refueling, Logbooks and Crew Responsibilities"
+      }
+    ],
+    "tags": [
+      "crew",
+      "landing"
+    ]
+  }
+]

@@ -1072,7 +1072,7 @@ function FamPanel() {
       </h2>
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
-        {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => (
+        {FAM_COURSES.filter((c) => c.category === 'fam').map((course) => (
           <CourseBuyCard
             key={course.slug}
             product={course.product}

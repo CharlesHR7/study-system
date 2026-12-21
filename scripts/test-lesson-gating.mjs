@@ -48,8 +48,8 @@ check('quick test next-topic CTA present', /ltGoNextTopic/.test(quick));
 
 const page = read('src/app/app/fam/[course]/[module]/lessons/page.tsx');
 console.log('lessons page wiring:');
-check('flow mounts only for training courses',
-  /isTrainingCourse\(course\) \? \([\s\S]{0,200}<FamLessonFlow/.test(page));
+check('flow mounts for lesson-flow courses (training + bal1, 21/dez/2026)',
+  /usesLessonFlow\(course\) \? \([\s\S]{0,200}<FamLessonFlow/.test(page));
 check('topic code parsed from the lesson title',
   /\^Lesson\\s\+\(\\d\+\)\\\.\(\\d\+\)/.test(page));
 check('non-training rendering preserved', /displaySections\.map\(\(s\) => \(/.test(page));

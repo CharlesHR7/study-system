@@ -628,6 +628,7 @@ export default function PlansSection({
       const premium = exp?.plan === 'premium';
       const expired = isExpired(exp);
       if (!premium && !expired) continue;
+      if (course.category === 'licence') continue;
       (isTrainingCourse(course) ? trainingRows : famRows).push({
         key: course.product,
         name: course.title,
@@ -661,7 +662,7 @@ export default function PlansSection({
       title: famFamily.name,
       summary: fill(t('plGroupSummary'), {
         active: famRows.filter((r) => r.active).length,
-        total: FAM_COURSES.filter((c) => !isTrainingCourse(c)).length,
+        total: FAM_COURSES.filter((c) => c.category === 'fam').length,
       }),
       rows: famRows,
       emptyLine: t('plFamNone'),

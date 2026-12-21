@@ -127,7 +127,7 @@ const famPage = read('src/app/app/fam/page.tsx');
 check('fam catalogue has NO training section or card',
   !/TrainingCourseCard/.test(famPage) && !/trCatalogTitle/.test(famPage) && !/trNotCertFull/.test(famPage));
 check('fam catalogue still filters training courses out of the list',
-  /!isTrainingCourse\(c\)/.test(famPage));
+  /\.filter\(\(c\) => c\.category === 'fam'\)/.test(famPage));
 
 // A porta Training do Lobby (ChooserDoors) saiu com a aposentação
 // da família Compass (ordem do dono, 21/dez/2026); a porta viva é a

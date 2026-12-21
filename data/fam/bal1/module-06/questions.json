@@ -1,0 +1,758 @@
+[
+  {
+    "id": "FAM-BAL1-M06-001",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "For clouds to form, three conditions must come together. Which set does the handbook require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water vapour, condensation nuclei, and a method of cooling the air to saturation"
+      },
+      {
+        "id": "B",
+        "text": "Water vapour, a falling barometer, and calm surface winds"
+      },
+      {
+        "id": "C",
+        "text": "Condensation nuclei, a temperature inversion, and frontal lifting"
+      },
+      {
+        "id": "D",
+        "text": "Saturated air, precipitation, and a broken cloud layer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The handbook states that cloud formation requires adequate water vapour, condensation nuclei (minute particles such as dust, salt and smoke) for the moisture to condense or sublimate onto, and a method by which the air can be cooled to its saturation point.",
+      "whyOthersAreWrong": {
+        "B": "A falling barometer and calm winds are not formation requirements; cooling to saturation is the third element, not pressure trend.",
+        "C": "An inversion actually caps vertical motion, and frontal lifting is only one possible cooling mechanism, not a required ingredient.",
+        "D": "Precipitation is a possible result of cloud, not a condition for its formation."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Clouds — Cloud Formation",
+        "note": "",
+        "topic": "6.1"
+      }
+    ],
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Clouds, Ceilings, Visibility and Fog",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.1",
+        "title": "Clouds, Ceilings, Visibility and Fog"
+      }
+    ],
+    "tags": [
+      "cloud-formation"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-002",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "For aviation purposes, a ceiling is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The height of the highest cloud layer reported over the station"
+      },
+      {
+        "id": "B",
+        "text": "The lowest layer of clouds reported as broken or overcast, or the vertical visibility into an obscuration"
+      },
+      {
+        "id": "C",
+        "text": "Any cloud layer covering more than half the sky, regardless of its height"
+      },
+      {
+        "id": "D",
+        "text": "The vertical visibility in clear air, measured in hundreds of feet AGL"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The handbook defines a ceiling as the lowest layer of clouds reported as being broken or overcast, or the vertical visibility into an obscuration like fog or haze. Broken means five-eighths to seven-eighths of the sky covered; overcast means the entire sky.",
+      "whyOthersAreWrong": {
+        "A": "A ceiling is the lowest qualifying layer, not the highest layer reported.",
+        "C": "Scattered layers (less than five-eighths) do not constitute a ceiling, whatever their height.",
+        "D": "Vertical visibility applies into an obscuration, not in clear air, and a ceiling can equally be a broken or overcast layer."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Ceilings & Visibilities — Ceiling",
+        "note": "",
+        "topic": "6.1"
+      }
+    ],
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Clouds, Ceilings, Visibility and Fog",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.1",
+        "title": "Clouds, Ceilings, Visibility and Fog"
+      }
+    ],
+    "tags": [
+      "ceiling"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-003",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Radiation fog is most likely to form when the conditions are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overcast sky, low moisture content, and winds above 15 knots"
+      },
+      {
+        "id": "B",
+        "text": "Warm moist air flowing over a colder surface, day or night"
+      },
+      {
+        "id": "C",
+        "text": "Cold dense air draining into a valley during the evening"
+      },
+      {
+        "id": "D",
+        "text": "Clear sky, high moisture content, and light wind (less than 7 knots)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Radiation fog forms as the ground radiates away the day's heat after sunset. The handbook lists the favourable conditions as a clear sky (maximum radiational cooling), high moisture content (narrow temperature-dew point spread), and light wind of less than 7 knots.",
+      "whyOthersAreWrong": {
+        "A": "Cloud cover blocks radiational cooling, dry air widens the spread, and strong wind mixes the cooling away — the opposite of the required conditions.",
+        "B": "Warm moist air over a colder surface describes advection fog, not radiation fog.",
+        "C": "Cold air draining into low ground describes valley fog."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Fog — Radiation Fog",
+        "note": "",
+        "topic": "6.1"
+      }
+    ],
+    "tcTopicCode": "6.1",
+    "tcTopicTitle": "Clouds, Ceilings, Visibility and Fog",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.1",
+        "title": "Clouds, Ceilings, Visibility and Fog"
+      }
+    ],
+    "tags": [
+      "fog-types"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-004",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "An atmosphere is described as stable when it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows small vertical disturbances to grow into convective currents"
+      },
+      {
+        "id": "B",
+        "text": "Resists upward or downward movement, so small vertical disturbances dampen out and disappear"
+      },
+      {
+        "id": "C",
+        "text": "Has a lapse rate greater than the dry adiabatic lapse rate"
+      },
+      {
+        "id": "D",
+        "text": "Contains warm, moist air near the surface"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The handbook defines a stable atmosphere as one that resists upward or downward movement, with small vertical disturbances damping out and disappearing so the air returns to normal horizontal flow.",
+      "whyOthersAreWrong": {
+        "A": "Disturbances growing into convective currents is the definition of an unstable atmosphere.",
+        "C": "A lapse rate greater than the dry adiabatic rate is absolute instability.",
+        "D": "Warm, moist air is the least stable combination; the greatest instability occurs when air is moist and warm."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Atmospheric Stability & Instability",
+        "note": "",
+        "topic": "6.2"
+      }
+    ],
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Stability and Instability",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.2",
+        "title": "Stability and Instability"
+      }
+    ],
+    "tags": [
+      "stability"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-005",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "The dry adiabatic lapse rate — the rate at which unsaturated rising air cools — is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.1 °C (2 °F) per 1,000 feet"
+      },
+      {
+        "id": "B",
+        "text": "4.4 °F per 1,000 feet"
+      },
+      {
+        "id": "C",
+        "text": "3 °C (5.4 °F) per 1,000 feet"
+      },
+      {
+        "id": "D",
+        "text": "2.8 °C (5 °F) per 1,000 feet"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Unsaturated air cools at the dry adiabatic lapse rate of 3 °C (5.4 °F) per 1,000 feet. The moist adiabatic lapse rate is slower and variable, from 1.1 °C to 2.8 °C per 1,000 feet.",
+      "whyOthersAreWrong": {
+        "A": "1.1 °C per 1,000 feet is the lower end of the moist adiabatic lapse rate, not the dry rate.",
+        "B": "4.4 °F per 1,000 feet is the temperature/dew point convergence rate used to estimate cloud base height, not a lapse rate.",
+        "D": "2.8 °C per 1,000 feet is the upper end of the moist adiabatic lapse rate."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Atmospheric Stability & Instability",
+        "note": "",
+        "topic": "6.2"
+      }
+    ],
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Stability and Instability",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.2",
+        "title": "Stability and Instability"
+      }
+    ],
+    "tags": [
+      "lapse-rates"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-006",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Conditional instability exists when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The actual lapse rate is less than the moist adiabatic lapse rate"
+      },
+      {
+        "id": "B",
+        "text": "The air has the same temperature as its surroundings at every level"
+      },
+      {
+        "id": "C",
+        "text": "The actual lapse rate is greater than the dry adiabatic lapse rate"
+      },
+      {
+        "id": "D",
+        "text": "The lapse rate lies between the moist and dry adiabatic rates, so the air becomes unstable only after being lifted to where it is warmer than its surroundings"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Conditional instability exists when the temperature lapse rate lies between the moist and dry adiabatic rates. The displaced air becomes unstable only once it has been lifted to the point where it is warmer than the surrounding air, after which it rises freely.",
+      "whyOthersAreWrong": {
+        "A": "A lapse rate below the moist adiabatic rate is absolute stability — the air sinks back when the lifting force is removed.",
+        "B": "Air at the same temperature as its surroundings, with no tendency to rise or descend, is neutral stability.",
+        "C": "A lapse rate above the dry adiabatic rate is absolute instability — the air is unstable regardless of moisture."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Atmospheric Stability & Instability — Types of Stability",
+        "note": "",
+        "topic": "6.2"
+      }
+    ],
+    "tcTopicCode": "6.2",
+    "tcTopicTitle": "Stability and Instability",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.2",
+        "title": "Stability and Instability"
+      }
+    ],
+    "tags": [
+      "stability-types"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-007",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "A balloon caught in a thermal climbs without any heat being applied. According to the handbook, the pilot should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vent immediately and descend out of the thermal as fast as possible"
+      },
+      {
+        "id": "B",
+        "text": "Apply maximum heat to climb through the thermal before it strengthens"
+      },
+      {
+        "id": "C",
+        "text": "Maintain the temperature appropriate for level flight, keep enough altitude to clear obstacles, and let the thermal release the balloon"
+      },
+      {
+        "id": "D",
+        "text": "Open the top fully so the rising air escapes through the envelope"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The handbook's adage for a balloon in a thermal is 'altitude is your friend': ensure sufficient altitude to clear obstacles and maintain the temperature appropriate for level flight. Attempting an immediate descent risks an uncontrolled descent; most thermals have a short lift span and will 'spit' the balloon out the top.",
+      "whyOthersAreWrong": {
+        "A": "The handbook warns that trying to descend immediately may put the balloon and passengers at risk of an uncontrolled descent and injury.",
+        "B": "Adding heat compounds the climb, which can already exceed the flight manual's maximum rate of climb in a thermal.",
+        "D": "Because the air mass rises with the balloon, there is no significant pressure against the top; the top does not 'float' open, and venting is not the prescribed response."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Weather Hazards — Turbulence, Thermal",
+        "note": "",
+        "topic": "6.3"
+      }
+    ],
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.3",
+        "title": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms"
+      }
+    ],
+    "tags": [
+      "thermals"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-008",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Low level wind shear is especially hazardous to a balloon primarily because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It occurs only inside cumulonimbus clouds, which a balloon cannot see"
+      },
+      {
+        "id": "B",
+        "text": "It is a sudden, drastic change in wind speed and/or direction over a very small area, occurring close to the ground where there is little room to recover"
+      },
+      {
+        "id": "C",
+        "text": "It reduces visibility below three miles for long periods"
+      },
+      {
+        "id": "D",
+        "text": "It forms only above 10,000 feet MSL, where balloons rarely operate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Low level wind shear is a sudden, drastic change in wind speed and/or direction over a very small area — directional changes of 180° and speed changes of 50 knots or more are associated with it — and it is especially hazardous because of the balloon's proximity to the ground. It is commonly associated with frontal systems, thunderstorms and temperature inversions with strong upper winds.",
+      "whyOthersAreWrong": {
+        "A": "Low level wind shear is also associated with fronts and inversions; it is not confined to cumulonimbus cloud.",
+        "C": "Prolonged visibility reduction describes fog or dust/sandstorm conditions, not the shear hazard itself.",
+        "D": "Wind shear can occur at any altitude; the low-level form is hazardous precisely because it occurs near the surface."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Weather Hazards — Low Level Wind Shear",
+        "note": "",
+        "topic": "6.3"
+      }
+    ],
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.3",
+        "title": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms"
+      }
+    ],
+    "tags": [
+      "wind-shear"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-009",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In a mountain wave, the cap cloud must always be avoided in flight because of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Light turbulence and light icing in smooth, layered air"
+      },
+      {
+        "id": "B",
+        "text": "Heavy precipitation and hail falling from the cloud base"
+      },
+      {
+        "id": "C",
+        "text": "Its position downwind, where the airflow has already become smooth"
+      },
+      {
+        "id": "D",
+        "text": "Turbulence, concealed mountain peaks, and strong downdrafts on the lee slope"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The handbook states that the cap cloud must always be avoided in flight because of turbulence, concealed mountain peaks, and strong downdrafts on the lee slope. Mountain waves can produce sustained updrafts and downdrafts in excess of 3,000 feet per minute.",
+      "whyOthersAreWrong": {
+        "A": "The wave's severe turbulence is concentrated in the lower levels and near the crest and rotors — the opposite of smooth, light conditions.",
+        "B": "The cap cloud hazard named by the handbook is turbulence, hidden terrain and lee-slope downdrafts, not precipitation or hail.",
+        "C": "The cap cloud sits over the crest area, where the flow is breaking into downdrafts — not in the smoothed flow far downwind."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Weather Hazards — Mountain Wave",
+        "note": "",
+        "topic": "6.3"
+      }
+    ],
+    "tcTopicCode": "6.3",
+    "tcTopicTitle": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.3",
+        "title": "Weather Hazards: Turbulence, Wind Shear, Mountain Wave and Thunderstorms"
+      }
+    ],
+    "tags": [
+      "mountain-wave"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-010",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In a METAR, the modifier 'AUTO' tells the reader that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The report came from an automated source"
+      },
+      {
+        "id": "B",
+        "text": "The report is a corrected version of an earlier report"
+      },
+      {
+        "id": "C",
+        "text": "The observation was taken by an official weather observer"
+      },
+      {
+        "id": "D",
+        "text": "The report is a special (SPECI) update for rapidly changing conditions"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "In the METAR, the modifier AUTO indicates the report came from an automated source; automated stations also show AO1 or AO2 in the remarks to identify the precipitation sensor type.",
+      "whyOthersAreWrong": {
+        "B": "A corrected report is identified by the modifier COR, not AUTO.",
+        "C": "An observer-taken observation is a different case; AUTO specifically denotes an automated source.",
+        "D": "A special report issued at any time for rapidly changing weather is a SPECI — a type of report, not the AUTO modifier."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Aviation Routine Weather Report (METAR)",
+        "note": "",
+        "topic": "6.4"
+      }
+    ],
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Reading the Weather: Reports, Forecasts and the Go/No-Go",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.4",
+        "title": "Reading the Weather: Reports, Forecasts and the Go/No-Go"
+      }
+    ],
+    "tags": [
+      "metar"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-011",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "On a weather depiction chart, an area of IFR conditions — ceilings less than 1,000 feet and visibility less than 3 miles — is shown as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An unoutlined area with no shading"
+      },
+      {
+        "id": "B",
+        "text": "A non-hatched area outlined by a smooth line"
+      },
+      {
+        "id": "C",
+        "text": "A hatched area outlined by a smooth line"
+      },
+      {
+        "id": "D",
+        "text": "A box outlined with heavy dashed lines"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The weather depiction chart shows IFR conditions (ceilings less than 1,000 feet and visibility less than 3 miles) as a hatched area outlined by a smooth line. MVFR areas (ceilings 1,000 to 3,000 feet, visibility 3 to 5 miles) are non-hatched areas outlined by a smooth line, and VFR areas are not outlined.",
+      "whyOthersAreWrong": {
+        "A": "Unoutlined areas are VFR — no ceiling, or ceiling above 3,000 feet, and visibility above 5 miles.",
+        "B": "A non-hatched area inside a smooth line denotes MVFR, not IFR.",
+        "D": "Boxes outlined with heavy dashed lines depict severe weather watch areas on the radar summary chart, not IFR areas on the depiction chart."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, Weather Depiction Chart",
+        "note": "",
+        "topic": "6.4"
+      }
+    ],
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Reading the Weather: Reports, Forecasts and the Go/No-Go",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.4",
+        "title": "Reading the Weather: Reports, Forecasts and the Go/No-Go"
+      }
+    ],
+    "tags": [
+      "weather-charts"
+    ]
+  },
+  {
+    "id": "FAM-BAL1-M06-012",
+    "examCode": "FAM-BAL1",
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "AIRMET bulletins use three code names. AIRMET TANGO denotes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Icing and freezing levels"
+      },
+      {
+        "id": "B",
+        "text": "IFR conditions and mountain obscuration"
+      },
+      {
+        "id": "C",
+        "text": "Severe or extreme turbulence not associated with thunderstorms"
+      },
+      {
+        "id": "D",
+        "text": "Turbulence, strong surface winds, and low-level wind shear"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "In the AIRMET system, TANGO is the code used to denote turbulence, strong surface winds, and low-level wind shear. AIRMETs cover phenomena of operational interest to all aircraft but considered potentially hazardous mainly to light aircraft and aircraft with limited capabilities.",
+      "whyOthersAreWrong": {
+        "A": "Icing and freezing levels are denoted by AIRMET ZULU.",
+        "B": "IFR conditions and mountain obscuration are denoted by AIRMET SIERRA.",
+        "C": "Severe or extreme turbulence not associated with thunderstorms is SIGMET territory — an advisory hazardous to all aircraft — not an AIRMET."
+      }
+    },
+    "references": [
+      {
+        "area": "Chapter 4 — Weather Theory & Reports",
+        "doc": "FAA-H-8083-11B",
+        "locator": "Ch. 4, In-flight Weather Advisories — AIRMET",
+        "note": "",
+        "topic": "6.4"
+      }
+    ],
+    "tcTopicCode": "6.4",
+    "tcTopicTitle": "Reading the Weather: Reports, Forecasts and the Go/No-Go",
+    "tcSectionCode": "06",
+    "tcSectionTitle": "Balloons - Weather II",
+    "topicPath": [
+      {
+        "code": "06",
+        "title": "Balloons - Weather II"
+      },
+      {
+        "code": "6.4",
+        "title": "Reading the Weather: Reports, Forecasts and the Go/No-Go"
+      }
+    ],
+    "tags": [
+      "airmet"
+    ]
+  }
+]

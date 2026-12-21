@@ -111,7 +111,7 @@ export interface StudentHomeModel {
 function allDefs(): SpaceDef[] {
   return [
     ...LICENCE_SPACE_DEFS,
-    ...FAM_COURSES.map((c) =>
+    ...FAM_COURSES.filter((c) => c.category !== 'licence').map((c) =>
       courseSpaceDef({
         slug: c.slug,
         product: c.product,

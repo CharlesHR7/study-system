@@ -25,6 +25,7 @@ import insp1Meta from '../../../data/fam/insp1/metadata.json';
 import wops1Meta from '../../../data/fam/wops1/metadata.json';
 import ewis1Meta from '../../../data/fam/ewis1/metadata.json';
 import fts1Meta from '../../../data/fam/fts1/metadata.json';
+import bal1Meta from '../../../data/fam/bal1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -73,8 +74,14 @@ export type FamCourse = {
    * "Training" label, distinct from the FAM One familiarization line.
    * The engine underneath is shared; only the presentation differs.
    * Absent in metadata = 'fam'.
+   *
+   * 'licence' (21/dez/2026, curso de Balões): um curso de LICENÇA
+   * construído sobre o mesmo motor — vive DENTRO do espaço da sua
+   * licença (AME — Balloons), o produto é a própria licença
+   * ('balloons') e o passe da licença é quem abre o curso. Não é
+   * listrado nem na casa FAM One nem na Continuing Training.
    */
-  category: 'fam' | 'training';
+  category: 'fam' | 'training' | 'licence';
   modules: FamModuleMeta[];
 };
 
@@ -102,7 +109,12 @@ function toCourse(slug: string, meta: any): FamCourse {
       : (meta.accessModel as string | undefined) === 'founding-free'
         ? 'paid'
         : (meta.accessModel as string | undefined) ?? undefined,
-    category: meta.category === 'training' ? 'training' : 'fam',
+    category:
+      meta.category === 'training'
+        ? 'training'
+        : meta.category === 'licence'
+          ? 'licence'
+          : 'fam',
     // Selo "free" dos módulos (21/dez/2026, decisão do dono): os
     // módulos 0–1 grátis dos cursos pagos FECHARAM — o selo passa a
     // ser verdade só no curso demo (HF1), onde o curso inteiro é a
@@ -201,6 +213,17 @@ export const FAM_COURSES: FamCourse[] = [
   // during the founding period. NOT purchasable — no Stripe price
   // mapping exists for 'fam-wops1'. See src/lib/fam/foundingAccess.ts.
   toCourse('wops1', wops1Meta),
+  // Balloons — The Balloon Course (21/dez/2026, ordem do dono "depois
+  // disso façamos o curso do Balloons", no molde do Human Factors One):
+  // o primeiro curso de LICENÇA sobre este motor (category 'licence').
+  // Produto = a própria licença 'balloons': quem tem o passe Balloons
+  // (C$48.40 / C$11.20 mensal) tem o curso — famTiers deriva do
+  // entitlement da licença sem código novo de acesso. 14 módulos,
+  // 54 lições, 162 perguntas, espinha FAA-H-8083-11B (Balloon Flying
+  // Handbook, 2024) lida na íntegra: o curso cobre TODO o handbook;
+  // o exame BREGS continua a cobrar só o programa da TC (banco de 40
+  // questões intocado). Páginas desenhadas como o HF1 (bal1Designed).
+  toCourse('bal1', bal1Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {
@@ -248,4 +271,23 @@ export function isDemoCourse(course: FamCourse): boolean {
  */
 export function isTrainingCourse(course: FamCourse): boolean {
   return course.category === 'training';
+}
+
+/**
+ * True when the course is a LICENCE course (21/dez/2026, Balloons): runs
+ * on this engine but belongs to a licence house — the licence pass is
+ * the product, and the course is listed inside the licence's space,
+ * never in the FAM One fleet or the Continuing Training house.
+ */
+export function isLicenceCourse(course: FamCourse): boolean {
+  return course.category === 'licence';
+}
+
+/**
+ * True when the course uses the per-lesson flow (lesson chain + quick
+ * test per lesson, triad rule of 6 Dec 2026): the Training courses and
+ * the licence courses. Plain FAM courses render the classic open list.
+ */
+export function usesLessonFlow(course: FamCourse): boolean {
+  return course.category === 'training' || course.category === 'licence';
 }
