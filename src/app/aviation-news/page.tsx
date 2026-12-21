@@ -90,7 +90,7 @@ export default async function PublicAviationNewsPage() {
         <div className="rounded-[24px] bg-[#0b1e3a] shadow-[0_8px_28px_rgba(13,33,63,0.12)] p-6 text-white">
           <div className="font-display text-lg font-bold">Studying for a maintenance licence?</div>
           <p className="mt-1 text-sm text-slate-200">
-            Commented question banks for AME, A&amp;P, MMA and Part-66 — start free, no card.
+            Commented question banks for AME, A&amp;P, MMA and Part-66 — try the free demo, no card.
           </p>
           <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
             <Link href="/auth/register?source=aviation_news" className="rounded-full bg-amber-500 px-4 py-2 text-[#0b1e3a] transition hover:bg-amber-400">

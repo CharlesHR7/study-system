@@ -277,7 +277,7 @@ const DISPUTE_TITLES: Record<DisputeNoticeKind, string> = {
   dispute_won:
     'The bank decided in our favour — your premium access is back, with the paused days added to your pass.',
   dispute_lost:
-    'The bank returned your payment, so the premium access from that purchase has ended. Your free access continues, and you can buy a pass again whenever you like.',
+    'The bank returned your payment, so the premium access from that purchase has ended. Your account and the demo remain open, and you can buy a pass again whenever you like.',
 };
 
 export async function notifyDispute(

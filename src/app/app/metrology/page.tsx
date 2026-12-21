@@ -35,8 +35,8 @@ export default async function MetrologyCoursePage() {
         </p>
         <p className="mt-2 text-sm text-slate-200">
           {metrologyAccess
-            ? 'Níveis 1–5 desbloqueados na sua conta — as 42 folhas são suas.'
-            : 'Nível 0 (6 folhas) grátis para registrados. Níveis 1–5: Metrology avulso C$39,90/12 meses — add-on sobre qualquer bundle (os bundles mensais não incluem Metrology).'}
+            ? 'Curso completo desbloqueado na sua conta — as 42 folhas são suas.'
+            : 'O curso completo (42 folhas, Nível 0 incluído) abre com o passe: Metrology avulso C$39,90/12 meses — add-on sobre qualquer bundle (os bundles mensais não incluem Metrology).'}
         </p>
         {metrologyAccess ? null : <MetrologyBuy />}
       </header>

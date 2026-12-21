@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, ClipboardCheck } from 'lucide-react';
 import {
   getFamCourse,
   getFamModule,
-  isFoundingFreeCourse,
+  isDemoCourse,
   isTrainingCourse,
   parseFamModuleParam,
 } from '@/lib/fam/courses';
@@ -122,15 +122,10 @@ export default async function FamLessonsPage({
                   amostra (P1-H): quem tem o curso completo não vê o
                   selo de amostra na página que diz "Curso completo
                   desbloqueado". */}
-              {isFoundingFreeCourse(course) ? (
+              {isDemoCourse(course) ? (
                 <>
                   {' '}
                   · <T k="fmDemoCourse" />
-                </>
-              ) : mod.free && access?.famTiers[course.product] !== 'premium' ? (
-                <>
-                  {' '}
-                  · <T k="fmFreeSample" />
                 </>
               ) : (
                 ''

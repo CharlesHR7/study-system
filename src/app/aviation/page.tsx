@@ -266,10 +266,10 @@ export default async function AviationHomePage() {
 
           {/* ============ CTA discreto ============ */}
           <section className="rounded-[26px] bg-[#0b1e3a] p-6 text-white shadow-sm md:p-8">
-            <div className="font-display text-xl font-bold">Reading is free. Studying starts free too.</div>
+            <div className="font-display text-xl font-bold">Reading is free. Studying starts with the demo.</div>
             <p className="mt-1 max-w-2xl text-sm leading-relaxed text-white/80">
               Commented question banks for AME, A&amp;P, MMA and Part-66, Training courses linked to
-              the cases above — start free, no card.
+              the cases above — try the free demo, no card.
             </p>
             <div className="mt-4 flex flex-wrap gap-3 text-sm font-bold">
               <Link href="/auth/register?source=aviation_home" className="rounded-full bg-[#f59e0b] px-4 py-2 text-[#0b1e3a]">

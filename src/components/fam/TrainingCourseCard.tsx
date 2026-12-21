@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
 
-import { isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
+import { isDemoCourse, type FamCourse } from '@/lib/fam/courses';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
@@ -32,7 +32,9 @@ import {
  */
 export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
   const { t } = useLang();
-  const foundingFree = isFoundingFreeCourse(course);
+  // 21/dez/2026: HF1 é o curso demo; os outros Training abrem com o
+  // acesso do curso — sem preço, sem compra e sem gratuidade no cartão.
+  const demo = isDemoCourse(course);
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
       <Card className="relative h-full cursor-pointer overflow-hidden rounded-[20px] border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)] transition-all hover:shadow-md">
@@ -80,12 +82,7 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
               <ClipboardCheck className="h-3 w-3" /> {course.questionCount} {t('fmQuestions')}
             </span>
-            {!foundingFree && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs text-[#92400e]">
-                <Sparkles className="h-3 w-3" /> {t('fmFreeSampleChip')}
-              </span>
-            )}
-            {foundingFree && (
+            {demo && (
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#92400e]">
                 <Sparkles className="h-3 w-3" /> {t('fmDemoCourse')}
               </span>
@@ -94,23 +91,14 @@ export function TrainingCourseCard({ course, wings }: { course: FamCourse; wings
         </CardContent>
 
         <CardFooter className="px-5 pt-0 pb-5 flex items-center justify-between gap-3">
-          {foundingFree ? (
+          {demo ? (
             <div className="text-sm text-[#15803d]">
-              <strong>{t('fmFoundingFreeChip')}</strong>
-              <div className="text-xs text-[#64748b]">
-                {t('fmFoundingFreeNote')}
-              </div>
+              <strong>{t('fmDemoCourse')}</strong>
+              <div className="text-xs text-[#64748b]">{t('fmDemoNote')}</div>
             </div>
           ) : (
             <div className="text-sm text-[#0b1e3a]">
-              <strong>{course.foundingPrice}</strong> {t('fmFoundingWord')}{' '}
-              <s className="text-[#94a3b8]">{course.price}</s>{' '}
-              <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b1e3a]">
-                {t('prSaveSmall')}
-              </span>
-              <div className="text-xs text-[#64748b]">
-                {t('fmOneTime')} · {t('fmSixMonths')}
-              </div>
+              <strong>{t('fmCourseAccessNote')}</strong>
             </div>
           )}
           <div className="rounded-full bg-[#0b1e3a] text-white text-sm font-bold px-4 py-2 inline-flex items-center gap-2 shrink-0">

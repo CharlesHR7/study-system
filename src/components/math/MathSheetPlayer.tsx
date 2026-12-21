@@ -101,7 +101,7 @@ export default function MathSheetPlayer({
       const correctionNote = allOk ? '' : ' Agora corrija só os exercícios assinalados ✗ — os ✓ estão trancados. A solução só aparece se falhar outra vez.';
       if (mode === 'sample') {
         msg = sc.mastered
-          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. Crie a conta grátis: o Nível 0 inteiro é grátis para registrados.' + correctionNote }
+          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. A amostra da casa é a demo pública; o curso completo abre com o passe.' + correctionNote }
           : { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'O domínio pede 6 dos 7 sozinho na 1ª tentativa, em 2 dias diferentes — os guiados não mascaram, e acerto com a solução vista não conta solo.' + correctionNote };
       } else {
         const store = loadMathStore();
@@ -188,7 +188,7 @@ export default function MathSheetPlayer({
         <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {sheet.level} · Semente <b>{seed}</b>
           {mastered ? ' · ✓ dominada (2 dias)' : needsConfirm ? ' · ✅ 1º dia de domínio — confirmar outro dia' : ''}
-          {mode === 'sample' ? ' · amostra grátis, sem conta' : ''}
+          {mode === 'sample' ? ' · demo' : ''}
         </p>
         <h1 className="mt-1 font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">Folha {sheet.id} · {sheet.title}</h1>
         <p className="mt-2 text-slate-700">

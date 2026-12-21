@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Plane, ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
+import { Plane, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 
 import { FAM_COURSES, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { isFamCourseComplete } from '@/lib/fam/completion';
@@ -62,9 +62,6 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
               <ClipboardCheck className="h-3 w-3" /> {course.questionCount} {t('fmQuestions')}
-            </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs text-[#92400e]">
-              <Sparkles className="h-3 w-3" /> {t('fmFreeSampleChip')}
             </span>
           </div>
           <p>
@@ -167,8 +164,8 @@ export default function FamCatalogPage() {
                 </span>
               ))}
               <span className="ml-auto max-w-xs text-[13px] leading-relaxed text-slate-300">
-                Cada curso é uma aeronave de verdade, sistema a sistema. Os módulos 0 e 1 de
-                cada curso são grátis com conta — você entra antes de pagar.
+                Cada curso é uma aeronave de verdade, sistema a sistema, e abre com o passe
+                do curso — a amostra da casa é o curso demo.
               </span>
             </div>
           </section>

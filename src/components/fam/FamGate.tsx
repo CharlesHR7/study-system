@@ -10,7 +10,7 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { isFamModuleFree, isFoundingFreeCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { isDemoCourse, isFamModuleFree, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -114,6 +114,9 @@ function LockedCard({
   moduleNum: number;
 }) {
   const { t } = useLang();
+  // Training fechado (21/dez/2026): abre com o acesso do curso — sem
+  // preço nem botão de compra (decisão comercial do dono pendente).
+  const closedTraining = isTrainingCourse(course) && !isDemoCourse(course);
 
   return (
     <div className="p-4 md:p-8">
@@ -132,12 +135,11 @@ function LockedCard({
             {t('fmGateBodyB')}
           </p>
 
-          {isFoundingFreeCourse(course) ? (
+          {closedTraining ? (
             <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
               <div className="text-sm font-semibold text-[#0b1e3a]">
-                {t('fmFoundingFreeChip')}
+                {t('fmCourseAccessNote')}
               </div>
-              <div className="text-xs text-[#64748b]">{t('fmFoundingFreeNote')}</div>
               <div className="text-xs text-[#64748b]">
                 {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
                 {t('fmLessons')} · {course.questionCount} {t('fmQuestions')}
@@ -171,7 +173,7 @@ function LockedCard({
           </div>
 
           <div className="flex flex-col gap-2 sm:flex-row">
-            {isFoundingFreeCourse(course) ? null : <FamBuyButton course={course} />}
+            {closedTraining ? null : <FamBuyButton course={course} />}
 
             <Button
               asChild

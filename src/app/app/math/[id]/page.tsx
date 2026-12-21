@@ -5,9 +5,9 @@ import { hasMathAccess, sheetNeedsMath } from '@/lib/mathAccess';
 import MathBuy from '@/components/math/MathBuy';
 import MathSheetPlayer from '@/components/math/MathSheetPlayer';
 
-// Porta do servidor: folha dos níveis 1–5 sem entitlement 'math'
-// premium (ou dono/validador pleno) não renderiza exercício nenhum —
-// só a compra. Nível 0 é grátis para registrados.
+// Porta do servidor: folha sem entitlement 'math' premium (ou
+// dono/validador pleno) não renderiza exercício nenhum — só a
+// compra (21/dez/2026: Nível 0 também abre com o passe).
 export default async function MathSheetPage({
   params,
 }: {
@@ -27,8 +27,8 @@ export default async function MathSheetPage({
           Folha {sheet.id} · {sheet.title} — {sheet.level}
         </h1>
         <p className="text-slate-700">
-          Esta folha faz parte dos níveis 1–5 do Math for Mechanics. O Nível 0 (13 folhas)
-          continua grátis para registrados — comece por lá, ou desbloqueie as 84 folhas:
+          Esta folha faz parte do Math for Mechanics e abre com o passe do curso.
+          Desbloqueie as 84 folhas (Nível 0 incluído):
         </p>
         <p className="text-sm text-slate-600">
           Bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês, ou só a matemática C$39,90 por 12 meses.

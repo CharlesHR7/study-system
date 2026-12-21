@@ -124,7 +124,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
     saveMetrologyStore(store2);
     const start = sheets.find((s) => s.id === place.startId);
     setDiagResult(
-      `Diagnóstico: ${place.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — ${checkpoints.map((c) => `Folha ${c.sheetId}: ${c.passed ? '✓' : 'limite aqui'}`).join(' · ')}. ${place.reason} Partida: Folha ${place.startId} · ${start?.title ?? ''}${start?.locked ? ' (faz parte do curso completo — o Nível 0 continua grátis registrado)' : ''}.`,
+      `Diagnóstico: ${place.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — ${checkpoints.map((c) => `Folha ${c.sheetId}: ${c.passed ? '✓' : 'limite aqui'}`).join(' · ')}. ${place.reason} Partida: Folha ${place.startId} · ${start?.title ?? ''}${start?.locked ? ' (faz parte do curso completo — abre com o passe)' : ''}.`,
     );
     setDiag(null);
     setRefresh((r) => r + 1);
@@ -345,7 +345,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
               {lv}{' '}
               <small className="text-sm font-semibold text-slate-500">
                 {doneInLevel}/{inLevel.length}
-                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registrado'}
+                {inLevel[0]?.locked ? ' · 🔒 abre com o passe' : ''}
               </small>
             </h2>
             <div className="mt-3 grid gap-2.5">
@@ -404,12 +404,11 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                     {sh.locked && buyFor === sh.id ? (
                       <div className="mt-2 rounded-[20px] border-2 border-[#f59e0b] bg-[#fef3c7] px-5 py-4">
                         <p className="font-bold text-[#0b1e3a]">
-                          A Folha {sh.id} faz parte dos níveis 1–5 do Metrology for Mechanics.
+                          A Folha {sh.id} faz parte do Metrology for Mechanics e abre com o passe do curso.
                         </p>
                         <p className="mt-1 text-sm text-slate-600">
                           Curso completo (42 folhas): C$39,90 por 12 meses, avulso — add-on sobre
-                          qualquer bundle (os bundles mensais não incluem Metrology). O Nível 0
-                          continua grátis para registrados.
+                          qualquer bundle (os bundles mensais não incluem Metrology) — Nível 0 incluído.
                         </p>
                         <MetrologyBuy />
                       </div>

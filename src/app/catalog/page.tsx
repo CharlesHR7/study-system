@@ -16,7 +16,7 @@ import {
   minOneTimeFounding,
   type Family,
 } from '@/lib/families';
-import { FAM_COURSES, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isTrainingCourse } from '@/lib/fam/courses';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { Button } from '@/components/ui/button';
 import { GlassCard, GlassPanel } from '@/components/ui/glass';
@@ -281,7 +281,7 @@ export default function CatalogPage() {
               title={t('shTraining')}
               what={t('ctTrainingWhat')}
               who={t('ctTrainingWho')}
-              price={`${trainingCourses.length} ${t('ctCoursesWord')} · ${t('ctFreeTag')}`}
+              price={`${trainingCourses.length} ${t('ctCoursesWord')}`}
               free={t('ctTrainingFree')}
               href={`${ROUTES.pricing}#fam`}
               cta={t('pvSeeAllTrainingCourses')}

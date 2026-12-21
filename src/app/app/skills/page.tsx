@@ -82,7 +82,7 @@ export default function SkillsShelfPage() {
         <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-slate-600">
           Cada curso avança por <b className="text-[#0b1e3a]">níveis</b> — você domina um nível e
           abre o próximo. Método Hangar: passos pequenos, a mãozinha vai sumindo, aprender
-          sozinho. Amostras grátis sem conta em cada curso; o Nível 0 é grátis com conta.
+          sozinho. A amostra da casa é a demo pública; cada curso abre com o seu passe.
         </p>
       </div>
 

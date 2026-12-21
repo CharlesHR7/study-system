@@ -38,7 +38,7 @@ import {
   type Family,
   type FamilyId,
 } from '@/lib/families';
-import { FAM_COURSES, isDemoCourse, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isDemoCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { EASA_TRACKS, trackAvailability } from '@/lib/easa';
 import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
@@ -982,8 +982,7 @@ function FamPanel() {
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
         {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => {
-          const foundingFree = isFoundingFreeCourse(course);
-          const rp = foundingFree ? null : getProduct(course.product)?.product;
+          const rp = getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
           return (
             <HouseCard key={course.slug}>
@@ -1011,15 +1010,6 @@ function FamPanel() {
                       </span>
                     </div>
                     <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
-                  </>
-                ) : foundingFree ? (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
-                        {t('fmFoundingFreeChip')}
-                      </span>
-                    </div>
-                    <div className="text-sm text-[#64748b]">{t('fmFoundingFreeNote')}</div>
                   </>
                 ) : (
                   <>
@@ -1078,8 +1068,7 @@ function TrainingPanel() {
       <p className="text-xs font-medium text-[#92400e]">{t('trNotCertShort')}</p>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
         {courses.map((course) => {
-          const foundingFree = isFoundingFreeCourse(course);
-          const rp = foundingFree ? null : getProduct(course.product)?.product;
+          const rp = getProduct(course.product)?.product;
           const cut = rp ? oneTimeCut(rp, lang) : null;
           return (
             <HouseCard key={course.slug}>
@@ -1107,27 +1096,13 @@ function TrainingPanel() {
                     </div>
                     <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
                   </>
-                ) : foundingFree ? (
-                  <>
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
-                        {t('fmFoundingFreeChip')}
-                      </span>
-                    </div>
-                    <div className="text-sm text-[#64748b]">{t('fmFoundingFreeNote')}</div>
-                  </>
                 ) : (
                   <>
                     <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                      <span className="font-mono text-3xl font-bold text-[#0b1e3a]">
-                        {course.foundingPrice}
+                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#0b1e3a]">
+                        {t('fmCourseAccessNote')}
                       </span>
-                      <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
                     </div>
-                    <div className="text-sm text-[#64748b]">
-                      {t('fmOneTime')} · {t('fmSixMonths')}
-                    </div>
-                    <FamBuyButton course={course} />
                   </>
                 )}
               </div>

@@ -2,11 +2,13 @@ import fs from 'node:fs';
 let failures=0; const check=(l,c)=>{console.log(`${c?'  ok ':'FAIL '} ${l}`); if(!c)failures++;};
 const read=p=>fs.readFileSync(p,'utf8');
 const page=read('src/app/english-for-mechanics/page.tsx');
-check('3 licoes', page.includes('First Day at the Hangar') && page.includes('Tools: The Names') && page.includes('Walkaround: Small Aircraft'));
-check('walkaround audio+img+diagrama', page.includes('/english/lesson9-dialogue.mp3') && fs.existsSync('public/english/lesson9-dialogue.mp3') && fs.existsSync('public/english/walkaround.webp') && page.includes('WalkaroundDiagram') && page.includes('dent found here'));
-check('audio licao1', page.includes('/english/lesson1-dialogue.mp3') && fs.existsSync('public/english/lesson1-dialogue.mp3'));
-check('imagens', fs.existsSync('public/english/first-day.webp') && fs.existsSync('public/english/tools-names.webp'));
-check('chunks+missao+gabarito', page.includes('Os 5 chunks') && page.includes('Missão no hangar') && page.includes('Gabarito'));
+// 21/dez/2026 (dono: "nada de graça mais"): as 3 lições de amostra
+// saíram da landing — a amostra da casa é a demo (HF1). A landing
+// apresenta o curso e NÃO serve conteúdo de lição nenhum; os assets
+// continuam no disco porque pertencem ao curso dentro da app.
+check('landing sem licoes servidas (amostra=demos, 21/dez/2026)', !page.includes('First Day at the Hangar') && !page.includes('Tools: The Names') && !page.includes('Walkaround: Small Aircraft') && !page.includes('/english/lesson1-dialogue.mp3') && !page.includes('/english/lesson9-dialogue.mp3') && !page.includes('WalkaroundDiagram') && !page.includes('dent found here') && !page.includes('Gabarito'));
+check('landing sem promessa de licao gratis', !/lições completas grátis|lições grátis|lessons free/i.test(page) && page.includes('/demo/human-factors-one'));
+check('assets do curso intactos no disco', fs.existsSync('public/english/lesson1-dialogue.mp3') && fs.existsSync('public/english/lesson9-dialogue.mp3') && fs.existsSync('public/english/first-day.webp') && fs.existsSync('public/english/tools-names.webp') && fs.existsSync('public/english/walkaround.webp'));
 check('cta source', page.includes('/auth/register?source=english_sample'));
 check('allowlist', read('src/app/api/auth/register/route.ts').includes("'english_sample'"));
 check('sitemap', read('src/app/sitemap.ts').includes("'/english-for-mechanics'"));
@@ -32,7 +34,7 @@ check('stripe envs', read('src/lib/stripe.ts').includes('STRIPE_PRICE_ENGLISH') 
 check('grant targets', read('src/lib/purchaseRules.ts').includes("['m', 'english']"));
 check('gating niveis pagos', read('src/lib/englishAccess.ts').includes('ENGLISH_FREE_MAX_LESSON = 20') && read('src/app/app/english/[n]/page.tsx').includes('lessonNeedsEnglish'));
 check('dono/admin destrava english (sem comprar o proprio produto)', read('src/lib/englishAccess.ts').includes('isSiteAdmin(user.email)') && read('src/lib/englishAccess.ts').includes("grantScope.kind === 'blanket'") && read('src/lib/serverAuth.ts').includes("'regs', 'english', 'math', 'faa-general'"));
-check('drill em todas as licoes (bloco partilhado), sem mic extra em baixo', read('src/components/english/LessonBlock.tsx').includes('RepeatDrill') && page.includes('RepeatDrill') && !fs.existsSync('src/components/english/VoiceMission.tsx'));
+check('drill em todas as licoes (bloco partilhado), sem mic extra em baixo', read('src/components/english/LessonBlock.tsx').includes('RepeatDrill') && !fs.existsSync('src/components/english/VoiceMission.tsx'));
 check('srs intervalos+fila', read('src/lib/english-srs.ts').includes('[1, 3, 7, 14, 30]') && read('src/app/app/english/page.tsx').includes('ReviewQueue'));
 check('instructions drill+progresso+srs 4 idiomas', (read('src/lib/i18n.tsx').match(/1→3→7→14→30/g)||[]).length>=4 && !/missão de voz|voice mission|misión de voz|mission vocale/.test(read('src/lib/i18n.tsx')));
 const prog=read('src/lib/english-progress.ts');

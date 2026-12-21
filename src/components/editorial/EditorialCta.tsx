@@ -10,22 +10,22 @@ export type EditorialSection = 'aviation_news' | 'history' | 'investigation_case
 
 const COPY: Record<EditorialSection, Record<string, { title: string; body: string; cta: string; sample: string }>> = {
   aviation_news: {
-    en: { title: 'Go deeper than the headline', body: 'Understand the technical knowledge behind stories like this — commented questions and training courses, free to start, no card.', cta: 'Create a free account and study', sample: 'Try a sample quiz' },
-    pt: { title: 'Vá além da manchete', body: 'Entenda o conhecimento técnico por trás de histórias como esta — questões comentadas e cursos de treino, grátis para começar, sem cartão.', cta: 'Criar conta grátis e estudar', sample: 'Experimentar um quiz' },
-    es: { title: 'Ve más allá del titular', body: 'Entiende el conocimiento técnico detrás de historias como esta: preguntas comentadas y cursos de formación, gratis para empezar, sin tarjeta.', cta: 'Crear cuenta gratis y estudiar', sample: 'Probar un quiz' },
-    fr: { title: 'Allez au-delà du titre', body: 'Comprenez les connaissances techniques derrière des histoires comme celle-ci — questions commentées et formations, gratuit pour commencer, sans carte.', cta: 'Créer un compte gratuit et étudier', sample: 'Essayer un quiz' },
+    en: { title: 'Go deeper than the headline', body: 'Understand the technical knowledge behind stories like this — commented questions and training courses — try the free demo, no card.', cta: 'Create a free account', sample: 'Try a sample quiz' },
+    pt: { title: 'Vá além da manchete', body: 'Entenda o conhecimento técnico por trás de histórias como esta — questões comentadas e cursos de treino — experimente a demo grátis, sem cartão.', cta: 'Criar conta grátis', sample: 'Experimentar um quiz' },
+    es: { title: 'Ve más allá del titular', body: 'Entiende el conocimiento técnico detrás de historias como esta: preguntas comentadas y cursos de formación — prueba la demo gratis, sin tarjeta.', cta: 'Crear cuenta gratis', sample: 'Probar un quiz' },
+    fr: { title: 'Allez au-delà du titre', body: 'Comprenez les connaissances techniques derrière des histoires comme celle-ci — questions commentées et formations — essayez la démo gratuite, sans carte.', cta: 'Créer un compte gratuit', sample: 'Essayer un quiz' },
   },
   history: {
-    en: { title: 'Know the aircraft — pass the licence', body: 'You just read its story. Now prepare for the licence questions behind aircraft like this — commented banks, free to start, no card.', cta: 'Create a free account and study', sample: 'Try a sample quiz' },
-    pt: { title: 'Conheça a aeronave — passe na licença', body: 'Acabou de ler a história dela. Agora prepare-se para as questões de licença por trás de aeronaves como esta — bancos comentados, grátis para começar, sem cartão.', cta: 'Criar conta grátis e estudar', sample: 'Experimentar um quiz' },
-    es: { title: 'Conoce la aeronave, aprueba la licencia', body: 'Acabas de leer su historia. Ahora prepárate para las preguntas de licencia detrás de aeronaves como esta: bancos comentados, gratis para empezar, sin tarjeta.', cta: 'Crear cuenta gratis y estudiar', sample: 'Probar un quiz' },
-    fr: { title: 'Connaissez l’avion — réussissez la licence', body: 'Vous venez de lire son histoire. Préparez-vous maintenant aux questions de licence derrière des avions comme celui-ci — banques commentées, gratuit pour commencer, sans carte.', cta: 'Créer un compte gratuit et étudier', sample: 'Essayer un quiz' },
+    en: { title: 'Know the aircraft — pass the licence', body: 'You just read its story. Now prepare for the licence questions behind aircraft like this — commented banks — try the free demo, no card.', cta: 'Create a free account', sample: 'Try a sample quiz' },
+    pt: { title: 'Conheça a aeronave — passe na licença', body: 'Acabou de ler a história dela. Agora prepare-se para as questões de licença por trás de aeronaves como esta — bancos comentados — experimente a demo grátis, sem cartão.', cta: 'Criar conta grátis', sample: 'Experimentar um quiz' },
+    es: { title: 'Conoce la aeronave, aprueba la licencia', body: 'Acabas de leer su historia. Ahora prepárate para las preguntas de licencia detrás de aeronaves como esta: bancos comentados — prueba la demo gratis, sin tarjeta.', cta: 'Crear cuenta gratis', sample: 'Probar un quiz' },
+    fr: { title: 'Connaissez l’avion — réussissez la licence', body: 'Vous venez de lire son histoire. Préparez-vous maintenant aux questions de licence derrière des avions comme celui-ci — banques commentées — essayez la démo gratuite, sans carte.', cta: 'Créer un compte gratuit', sample: 'Essayer un quiz' },
   },
   investigation_cases: {
-    en: { title: 'Learn from the investigation', body: 'Test your knowledge where this lesson lives — the related training course and commented questions, free to start, no card.', cta: 'Create a free account and study', sample: 'Try a sample quiz' },
-    pt: { title: 'Aprenda com a investigação', body: 'Teste seus conhecimentos onde esta lição vive — o curso de treino relacionado e questões comentadas, grátis para começar, sem cartão.', cta: 'Criar conta grátis e estudar', sample: 'Experimentar um quiz' },
-    es: { title: 'Aprende de la investigación', body: 'Pon a prueba tus conocimientos donde vive esta lección: el curso de formación relacionado y preguntas comentadas, gratis para empezar, sin tarjeta.', cta: 'Crear cuenta gratis y estudiar', sample: 'Probar un quiz' },
-    fr: { title: 'Apprenez de l’enquête', body: 'Testez vos connaissances là où vit cette leçon — la formation liée et des questions commentées, gratuit pour commencer, sans carte.', cta: 'Créer un compte gratuit et étudier', sample: 'Essayer un quiz' },
+    en: { title: 'Learn from the investigation', body: 'Test your knowledge where this lesson lives — the related training course and commented questions — try the free demo, no card.', cta: 'Create a free account', sample: 'Try a sample quiz' },
+    pt: { title: 'Aprenda com a investigação', body: 'Teste seus conhecimentos onde esta lição vive — o curso de treino relacionado e questões comentadas — experimente a demo grátis, sem cartão.', cta: 'Criar conta grátis', sample: 'Experimentar um quiz' },
+    es: { title: 'Aprende de la investigación', body: 'Pon a prueba tus conocimientos donde vive esta lección: el curso de formación relacionado y preguntas comentadas — prueba la demo gratis, sin tarjeta.', cta: 'Crear cuenta gratis', sample: 'Probar un quiz' },
+    fr: { title: 'Apprenez de l’enquête', body: 'Testez vos connaissances là où vit cette leçon — la formation liée et des questions commentées — essayez la démo gratuite, sans carte.', cta: 'Créer un compte gratuit', sample: 'Essayer un quiz' },
   },
 };
 

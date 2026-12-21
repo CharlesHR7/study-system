@@ -87,10 +87,10 @@ export default async function EnglishCoursePage() {
       <header className="rounded-[24px] bg-[#0b1e3a] text-white px-5 py-8 md:px-10">
         <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Shelf 07 · English for Mechanics · para falantes de português</p>
         <h1 className="mt-3 font-display text-3xl font-black tracking-tight md:text-4xl">Inglês para falantes de português, da vida real do hangar.</h1>
-        <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios, missão real e drill ouve-e-repete com progresso salvo e revisão espaçada. Você fala desde a primeira lição. <b>Nível 0 grátis para contas registradas</b> — as 100 lições estão completas e no ar, subindo de nível aos poucos do primeiro dia ao lead.</p>
+        <p className="mt-3 text-slate-200 max-w-2xl">100 lições em 5 níveis, 15 minutos por dia: diálogo do hangar, áudio, chunks, shadowing, exercícios, missão real e drill ouve-e-repete com progresso salvo e revisão espaçada. Você fala desde a primeira lição. <b>O curso abre com o passe do English</b> — as 100 lições estão completas e no ar, subindo de nível aos poucos do primeiro dia ao lead.</p>
         <p className="mt-2 text-sm text-slate-300">Meta: do A1 ao B2, com caminho aberto para o C1 — sem garantia, o nível vem da prática diária.</p>
         <p className="mt-2 text-sm text-slate-300">Módulo de entrevista dentro do curso: tell me about yourself até questions for them.</p>
-        <p className="mt-2 text-sm text-slate-200">{englishAccess ? 'Níveis 1–4 desbloqueados na sua conta.' : 'Níveis 1–4 (lições 21–100): bundle Licença M + Inglês C$14,90/mês ou só inglês C$39,90/12 meses.'}</p>
+        <p className="mt-2 text-sm text-slate-200">{englishAccess ? 'Curso completo desbloqueado na sua conta.' : 'Curso completo (100 lições, Nível 0 e entrevista incluídos): bundle Licença M + Inglês C$14,90/mês ou só inglês C$39,90/12 meses.'}</p>
         {englishAccess ? null : <EnglishBuy />}
       </header>
       <EnglishHomeTabs overview={overview} lessons={lessons} progress={progress} review={review} contexts={contexts} />

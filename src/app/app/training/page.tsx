@@ -87,7 +87,7 @@ export default function TrainingIndexPage() {
                 Shelf 03 — Continuing Training
               </span>
               <span className="rounded-full bg-white px-3 py-1 text-[11px] font-extrabold tracking-[0.06em] text-[#0b1e3a]">
-                GRÁTIS COM CONTA · PERÍODO FUNDADOR
+                HUMAN FACTORS ONE · CURSO DEMO ABERTO
               </span>
             </div>
             <div className="mt-3 flex flex-wrap gap-x-8 gap-y-3">

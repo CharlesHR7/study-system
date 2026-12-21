@@ -17,7 +17,7 @@ import { STUDY_SHEET_META } from '@/lib/studySheets/data';
 export const metadata: Metadata = {
   title: 'Hangar 101 — Aircraft Maintenance Exam Prep & Training',
   description:
-    'Pass your aircraft maintenance licence exam — AME (Transport Canada), FAA A&P, ANAC MMA and EASA Part-66 question banks in the real exam format, aircraft familiarization courses and continuing training. Start free, no card required.',
+    'Pass your aircraft maintenance licence exam — AME (Transport Canada), FAA A&P, ANAC MMA and EASA Part-66 question banks in the real exam format, aircraft familiarization courses and continuing training. Try the free demo, no card required.',
   alternates: { canonical: '/' },
 };
 

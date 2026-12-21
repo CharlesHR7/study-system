@@ -243,7 +243,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
               {lv}{' '}
               <small className="text-sm font-semibold text-slate-500">
                 {doneInLevel}/{inLevel.length}
-                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registrado'}
+                {inLevel[0]?.locked ? ' · 🔒 abre com o passe' : ''}
               </small>
             </h2>
             <div className="mt-3 grid gap-2.5">
@@ -301,13 +301,12 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                     {sh.locked && buyFor === sh.id ? (
                       <div className="mt-2 rounded-[20px] border-2 border-[#f59e0b] bg-[#fef3c7] px-5 py-4">
                         <p className="font-bold text-[#0b1e3a]">
-                          A Folha {sh.id} faz parte dos níveis 1–5 do Math for Mechanics.
+                          A Folha {sh.id} faz parte do Math for Mechanics e abre com o passe do curso.
                         </p>
                         <p className="mt-1 text-sm text-slate-600">
                           Curso completo (84 folhas): bundle Licença M + Math C$14,90/mês,
                           bundle completo Licença M + English + Math C$16,90/mês, ou só a
-                          matemática C$39,90 por 12 meses. O Nível 0 continua
-                          grátis para registrados.
+                          matemática C$39,90 por 12 meses — Nível 0 incluído.
                         </p>
                         <MathBuy />
                       </div>
