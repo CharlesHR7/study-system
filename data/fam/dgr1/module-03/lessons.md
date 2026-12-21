@@ -130,17 +130,21 @@ And when the four readings and the table still leave doubt? This course's answer
 
 **Key terms:** *Full classification* — a substance's primary class together with all its subsidiary risks; the only form in which a package may enter a segregation judgement. *Stop condition* — a finding — including unresolved doubt — on which work halts and escalation replaces improvisation.
 
+**Licence bridge:** Packing and segregation decisions are regulated functions, not bench judgements: they belong to the trained and authorised people of your employer or operator's programme — the CBTA framework in air, Canada's TDG training-certificate regime, or 49 CFR hazmat-employee training in the United States — and dangerous goods is not a subject of the TC AME written examinations, so this course claims no exam coverage for them. What this module leaves with you is the reading skill underneath those functions: the full classification, primary plus subsidiary, carried into every pair you will ever be asked about.
+
 ---
 
 ## Module 3 Glossary (entry layer)
 
-- **UN specification mark** — the coded mark (symbol, type code, X/Y/Z packing-group letter, test data, year, country, maker) certifying a packaging **design** passed the UN performance tests its code shows.
-- **Packing group (I / II / III)** — the danger ranking a packaging's X/Y/Z letter refers to: X covers I–III, Y covers II–III, Z covers III only.
-- **Single packaging** — one receptacle that is itself the package (a drum, a jerrican, a cylinder).
-- **Combination packaging** — inner packagings (receptacles) inside one outer packaging; the outer is the package.
-- **Overpack** — an enclosure holding one or more complete packages as a handling unit; inner packages remain packages, and their marks/labels must stay visible or be reproduced outside.
-- **Limited quantity (LQ)** — dangerous goods in small inner packagings under a simplified, conditional regime; LQ mark, with a centred "Y" for air transport.
-- **Excepted quantity (EQ)** — very small amounts under a lighter regime earned by strict inner-packaging construction and package performance tests; EQ mark.
-- **Segregation** — arranging goods so incompatible contents cannot interact dangerously if a package leaks; decided per pair, from full classifications.
-- **Incompatible pair** — two goods whose contact could produce fire, heat, toxic gas or escalation (oxidiser/flammable; acid/base).
-- **Segregation table** — the current binding grid of your region/operator for pair decisions; consulted before loading, never replaced by memory or distance alone.
+| Term | Meaning |
+|---|---|
+| UN specification mark | the coded mark (symbol, type code, X/Y/Z packing-group letter, test data, year, country, maker) certifying a packaging **design** passed the UN performance tests its code shows. |
+| Packing group (I / II / III) | the danger ranking a packaging's X/Y/Z letter refers to: X covers I–III, Y covers II–III, Z covers III only. |
+| Single packaging | one receptacle that is itself the package (a drum, a jerrican, a cylinder). |
+| Combination packaging | inner packagings (receptacles) inside one outer packaging; the outer is the package. |
+| Overpack | an enclosure holding one or more complete packages as a handling unit; inner packages remain packages, and their marks/labels must stay visible or be reproduced outside. |
+| Limited quantity (LQ) | dangerous goods in small inner packagings under a simplified, conditional regime; LQ mark, with a centred "Y" for air transport. |
+| Excepted quantity (EQ) | very small amounts under a lighter regime earned by strict inner-packaging construction and package performance tests; EQ mark. |
+| Segregation | arranging goods so incompatible contents cannot interact dangerously if a package leaks; decided per pair, from full classifications. |
+| Incompatible pair | two goods whose contact could produce fire, heat, toxic gas or escalation (oxidiser/flammable; acid/base). |
+| Segregation table | the current binding grid of your region/operator for pair decisions; consulted before loading, never replaced by memory or distance alone. |

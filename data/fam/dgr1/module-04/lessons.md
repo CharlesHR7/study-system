@@ -107,15 +107,19 @@ Hold the positive side of the lesson too: the technician who stops a shipment ha
 
 **Key terms:** *Discrepancy* — any disagreement between a shipment's documentation and the physical shipment, or within the documentation itself. *Quarantine* — the physical separation and identification of a held shipment so it cannot enter the transport flow while a question is open. *Escalation* — referral of a discrepancy to the trained, authorised person under the operator's procedures, with both versions of the facts reported as found.
 
+**Licence bridge:** The functions in this module — signing a declaration, performing acceptance — are exactly the functions the law assigns to trained and authorised people: under the CBTA framework in air transport, under Part 6 of Canada's TDG Regulations with its training certificate, and under the hazmat-employer and hazmat-employee duties of 49 CFR part 172 in the United States. They are not TC AME licence-examination subjects, and this course claims none. Your link in the chain needs no certificate to be decisive: stop, quarantine, escalate is a complete professional act, available to you today.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Shipper's declaration** — the formal document in which the shipper describes dangerous goods offered for transport and certifies, by signature, their preparation under the rules.
-- **Certification / signature** — the signed attestation that makes a named person at the shipper answerable for the declaration's truth; a regulated act for the shipper's trained, authorised staff only.
-- **NOTOC** — notification to the pilot-in-command: the operator's pre-departure statement of the dangerous goods on board, their quantities and loading positions. Information for command — not a loading instruction.
-- **Acceptance** — the operator's regulated verification of a shipment against its documentation and the rules, performed by trained, authorised staff using an acceptance checklist; its outcome is binary.
-- **Chain of responsibility** — shipper, operator, loader, crew and technician, each answerable for its own act, no link authorised to perform another link's act.
-- **Discrepancy** — any disagreement between paper and package, or within the paper itself; an unverifiable shipment is an unidentified shipment, and it does not travel.
-- **Quarantine** — physical separation of a held shipment, marked as held, outside the transport flow.
-- **Escalation** — referral of a discrepancy, exactly as found, to the trained and authorised person under the operator's procedures.
+| Term | Meaning |
+|---|---|
+| Shipper's declaration | the formal document in which the shipper describes dangerous goods offered for transport and certifies, by signature, their preparation under the rules. |
+| Certification / signature | the signed attestation that makes a named person at the shipper answerable for the declaration's truth; a regulated act for the shipper's trained, authorised staff only. |
+| NOTOC | notification to the pilot-in-command: the operator's pre-departure statement of the dangerous goods on board, their quantities and loading positions. Information for command — not a loading instruction. |
+| Acceptance | the operator's regulated verification of a shipment against its documentation and the rules, performed by trained, authorised staff using an acceptance checklist; its outcome is binary. |
+| Chain of responsibility | shipper, operator, loader, crew and technician, each answerable for its own act, no link authorised to perform another link's act. |
+| Discrepancy | any disagreement between paper and package, or within the paper itself; an unverifiable shipment is an unidentified shipment, and it does not travel. |
+| Quarantine | physical separation of a held shipment, marked as held, outside the transport flow. |
+| Escalation | referral of a discrepancy, exactly as found, to the trained and authorised person under the operator's procedures. |

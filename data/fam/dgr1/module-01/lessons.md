@@ -146,23 +146,27 @@ Now the boundary this course holds on every page, stated for UN numbers in full:
 
 **Key terms:** *Packing group (PG I / II / III)* — the grading of a substance's degree of danger within its class: I great danger, II medium danger, III minor danger. *UN number* — the four-digit identification number of a substance or article, paired with its proper shipping name. *Proper shipping name* — the regulated name of the goods as listed in the dangerous-goods list. *n.o.s.* — "not otherwise specified", the generic entries for substances with no individual listing. *GHS* — the Globally Harmonized System: workplace and supply labelling, related to but not interchangeable with transport labelling.
 
+**Licence bridge:** Classification is not licence-exam material — it appears in none of the TC AME written examinations, and this module claims none. Where classification becomes a regulated act, it lives inside employer and operator dangerous-goods training: the ICAO competency-based (CBTA) framework for air, Canada's TDG training-certificate regime under Part 6 of the TDG Regulations, and hazmat-employee training under 49 CFR in the United States. At the bench, though, the packing group and the UN number are the first two answers you will ever be asked for when a part or a drum has to travel — this module is why you will be able to give them.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Classification** — assignment of a substance to its class, division and (where applicable) packing group against the UN criteria; the act on which packing, labelling, segregation, documentation and response all depend.
-- **Class** — one of the nine hazard families, numbered 1 to 9; the number is an address, not a ranking of danger.
-- **Division** — a subdivision of a class, written with a decimal (2.1, 4.3, 6.2).
-- **Primary class / subsidiary risk** — the hazard that leads a substance's classification, and any additional hazard it also meets.
-- **Class 1 — Explosives** — substances and articles capable of explosive reaction; orange label, exploding bomb; recognition level only in this course.
-- **Class 2 — Gases** — 2.1 flammable, 2.2 non-flammable non-toxic, 2.3 toxic; no packing group.
-- **Class 3 — Flammable liquids** — liquids giving off ignitable vapour, classified principally by flash point.
-- **Class 4 — Solids family** — 4.1 flammable solids, 4.2 liable to spontaneous combustion, 4.3 dangerous when wet (emits flammable gas on contact with water).
-- **Class 5 — Oxygen family** — 5.1 oxidisers (yield oxygen, feed combustion), 5.2 organic peroxides (thermally unstable).
-- **Class 6 — Toxic family** — 6.1 toxic substances, 6.2 infectious substances (contain pathogens).
-- **Class 7 — Radioactive material** — trefoil label, yellow or white; recognition level only in this course.
-- **Class 8 — Corrosives** — substances that severely damage living tissue or materially damage goods and the aircraft by chemical action.
-- **Class 9 — Miscellaneous** — dangers not covered by Classes 1 to 8, including lithium batteries, dry ice and magnetised material.
-- **Packing group** — degree of danger within a class: **I great danger, II medium danger, III minor danger**; not used by Classes 1, 2 and 7.
-- **UN number / proper shipping name** — the four-digit identifier and regulated name of a substance or article; an identity and cross-reference, carrying no quantity limits in this course.
-- **GHS pictogram** — red-bordered workplace/supply symbol of the Globally Harmonized System; related to transport labels, never a substitute for them.
+| Term | Meaning |
+|---|---|
+| Classification | assignment of a substance to its class, division and (where applicable) packing group against the UN criteria; the act on which packing, labelling, segregation, documentation and response all depend. |
+| Class | one of the nine hazard families, numbered 1 to 9; the number is an address, not a ranking of danger. |
+| Division | a subdivision of a class, written with a decimal (2.1, 4.3, 6.2). |
+| Primary class / subsidiary risk | the hazard that leads a substance's classification, and any additional hazard it also meets. |
+| Class 1 — Explosives | substances and articles capable of explosive reaction; orange label, exploding bomb; recognition level only in this course. |
+| Class 2 — Gases | 2.1 flammable, 2.2 non-flammable non-toxic, 2.3 toxic; no packing group. |
+| Class 3 — Flammable liquids | liquids giving off ignitable vapour, classified principally by flash point. |
+| Class 4 — Solids family | 4.1 flammable solids, 4.2 liable to spontaneous combustion, 4.3 dangerous when wet (emits flammable gas on contact with water). |
+| Class 5 — Oxygen family | 5.1 oxidisers (yield oxygen, feed combustion), 5.2 organic peroxides (thermally unstable). |
+| Class 6 — Toxic family | 6.1 toxic substances, 6.2 infectious substances (contain pathogens). |
+| Class 7 — Radioactive material | trefoil label, yellow or white; recognition level only in this course. |
+| Class 8 — Corrosives | substances that severely damage living tissue or materially damage goods and the aircraft by chemical action. |
+| Class 9 — Miscellaneous | dangers not covered by Classes 1 to 8, including lithium batteries, dry ice and magnetised material. |
+| Packing group | degree of danger within a class: **I great danger, II medium danger, III minor danger**; not used by Classes 1, 2 and 7. |
+| UN number / proper shipping name | the four-digit identifier and regulated name of a substance or article; an identity and cross-reference, carrying no quantity limits in this course. |
+| GHS pictogram | red-bordered workplace/supply symbol of the Globally Harmonized System; related to transport labels, never a substitute for them. |

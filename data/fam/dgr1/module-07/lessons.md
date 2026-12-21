@@ -100,15 +100,19 @@ Close the course where Lesson 0.2 opened it. The regional warning is not a parag
 
 **Key terms:** *Current version* — the regulation text as amended and in force on the day you act, read at the regulator's official source. *Stricter, never looser* — the rule for operator procedures relative to the law. *Review stamp* — the date recording when material was last verified against the official sources.
 
+**Licence bridge:** This module is the course's honesty, stated as law: dangerous-goods training is function training, not licence-exam material — it is part of none of the Transport Canada AME examinations, the FAA mechanic examinations or the ANAC mechanic licensing examinations, as Lesson 7.4 set out, and this course prepares you for none of them. Its regulated home is the training your employer or operator provides under your own region's law — CBTA by function, the TDG training certificate in Canada, hazmat-employee training under 49 CFR in the United States, the operator's programme under RBAC 175 in Brazil. What you carry from here is the working method itself: jurisdiction, current text, operator procedure — in that order, every time.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **TDG Act / TDG Regulations** — Canada's Transportation of Dangerous Goods Act and the regulations under it (Part 6: training), administered by Transport Canada.
-- **49 CFR parts 171–180** — the United States Hazardous Materials Regulations in Title 49 of the Code of Federal Regulations, issued by PHMSA within the Department of Transportation.
-- **PHMSA / FAA** — the DOT administrations for, respectively, writing the hazardous-materials regulations and overseeing their air-carriage side.
-- **ANAC / RBAC 175** — Brazil's civil aviation agency and its regulation on the air transport of dangerous goods (*artigos perigosos*), with ANAC supplementary instructions.
-- **CBTA** — competency-based training and assessment: the framework of regulated, employer-provided dangerous-goods training, designed and assessed by function; this course is not it, in any region.
-- **Function** — a regulated dangerous-goods task (preparing, offering, accepting, handling, loading) that triggers a training requirement under the governing law.
-- **Current version** — the text of the governing law as amended and in force today, verified at the regulator's official source — Justice Laws / Transport Canada, the eCFR / Federal Register, or ANAC's official channels.
-- **State / operator variation** — a binding addition to the international baseline made by a country or an operator; an operator may be stricter than the law, never looser.
+| Term | Meaning |
+|---|---|
+| TDG Act / TDG Regulations | Canada's Transportation of Dangerous Goods Act and the regulations under it (Part 6: training), administered by Transport Canada. |
+| 49 CFR parts 171–180 | the United States Hazardous Materials Regulations in Title 49 of the Code of Federal Regulations, issued by PHMSA within the Department of Transportation. |
+| PHMSA / FAA | the DOT administrations for, respectively, writing the hazardous-materials regulations and overseeing their air-carriage side. |
+| ANAC / RBAC 175 | Brazil's civil aviation agency and its regulation on the air transport of dangerous goods (*artigos perigosos*), with ANAC supplementary instructions. |
+| CBTA | competency-based training and assessment: the framework of regulated, employer-provided dangerous-goods training, designed and assessed by function; this course is not it, in any region. |
+| Function | a regulated dangerous-goods task (preparing, offering, accepting, handling, loading) that triggers a training requirement under the governing law. |
+| Current version | the text of the governing law as amended and in force today, verified at the regulator's official source — Justice Laws / Transport Canada, the eCFR / Federal Register, or ANAC's official channels. |
+| State / operator variation | a binding addition to the international baseline made by a country or an operator; an operator may be stricter than the law, never looser. |

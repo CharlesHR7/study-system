@@ -96,15 +96,19 @@ The professional response to every finding on this list is the same, and it is t
 
 **Key terms:** *Acceptance* — the regulated act of taking dangerous goods for transport after verification; performed only by trained, authorised staff. *Obliteration* — the complete removal or covering of a mark or label that no longer applies.
 
+**Licence bridge:** Reading a label is recognition work, and recognition is every technician's job; affixing labels and performing acceptance are regulated functions, held under your employer or operator's dangerous-goods training — CBTA-based in air transport, a TDG training certificate in Canada, hazmat-employee training under 49 CFR in the United States. Dangerous goods is not a subject of the TC AME written examinations and this module claims no exam coverage: its value is that, on the day a package is speaking badly, you are the person who notices before it moves.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **Hazard label** — the 100 mm diamond displaying colour, symbol and class/division number (bottom corner) of a hazard.
-- **Subsidiary risk label** — the same diamond for an additional hazard, printed **without** a class number.
-- **Placard** — the enlarged label used on vehicles, containers and bulk containment.
-- **Proper shipping name / UN number** — the regulated name and four-digit identifier marked on the package beside the label.
-- **UN specification mark** — the coded certification that a packaging passed the UN performance tests shown in its code.
-- **Lithium battery mark** — rectangular mark with battery pictogram and UN number space, for packages of lithium cells/batteries.
-- **Limited-quantity mark** — square-on-point black-and-white mark; the centred **"Y"** is the air-transport variant.
-- **Cargo Aircraft Only label** — orange label restricting the package to cargo aircraft.
+| Term | Meaning |
+|---|---|
+| Hazard label | the 100 mm diamond displaying colour, symbol and class/division number (bottom corner) of a hazard. |
+| Subsidiary risk label | the same diamond for an additional hazard, printed **without** a class number. |
+| Placard | the enlarged label used on vehicles, containers and bulk containment. |
+| Proper shipping name / UN number | the regulated name and four-digit identifier marked on the package beside the label. |
+| UN specification mark | the coded certification that a packaging passed the UN performance tests shown in its code. |
+| Lithium battery mark | rectangular mark with battery pictogram and UN number space, for packages of lithium cells/batteries. |
+| Limited-quantity mark | square-on-point black-and-white mark; the centred **"Y"** is the air-transport variant. |
+| Cargo Aircraft Only label | orange label restricting the package to cargo aircraft. |

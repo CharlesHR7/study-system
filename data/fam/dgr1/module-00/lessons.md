@@ -74,13 +74,17 @@ This course is built the way this house builds every Training course: house-writ
 
 **Key terms:** *Orange Book* — the UN Recommendations on the Transport of Dangerous Goods, origin of the nine-class system. *Technical Instructions (ICAO Doc 9284)* — the international air-transport baseline, transposed into national law. *ERG* — the Emergency Response Guidebook (PHMSA), free of charge, the first-response reference of Module 6.
 
+**Licence bridge:** Dangerous goods is not a subject of the Transport Canada AME written examinations, and this course claims no exam coverage for it — its regulated home is the dangerous-goods training your employer or operator must provide, designed and assessed under the competency-based (CBTA) framework against the functions each person actually performs. What this module gives you for that training is the ground it stands on: the definition, the regional warning and the named sources, learned here at study depth.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **Dangerous goods / HAZMAT** — articles or substances capable of posing a risk to health, safety, property or the environment when transported (DG in most of the world; HAZMAT in the United States).
-- **Classification** — the assignment of a substance to one of the nine hazard classes and, where applicable, a packing group; the act on which every later rule depends.
-- **CBTA** — competency-based training and assessment: the framework of the regulated training an employer or operator must provide; this course is not it.
-- **State / operator variation** — binding additions to the international baseline made by a country or by an individual operator.
-- **Hidden dangerous goods** — dangerous goods whose presence is not declared or not obvious from the shipment's description.
-- **Review stamp** — the date recording when this course's content was last verified against the official sources (December 2026 for this edition).
+| Term | Meaning |
+|---|---|
+| Dangerous goods / HAZMAT | articles or substances capable of posing a risk to health, safety, property or the environment when transported (DG in most of the world; HAZMAT in the United States). |
+| Classification | the assignment of a substance to one of the nine hazard classes and, where applicable, a packing group; the act on which every later rule depends. |
+| CBTA | competency-based training and assessment: the framework of the regulated training an employer or operator must provide; this course is not it. |
+| State / operator variation | binding additions to the international baseline made by a country or by an individual operator. |
+| Hidden dangerous goods | dangerous goods whose presence is not declared or not obvious from the shipment's description. |
+| Review stamp | the date recording when this course's content was last verified against the official sources (December 2026 for this edition). |

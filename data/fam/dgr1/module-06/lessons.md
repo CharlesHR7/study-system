@@ -128,15 +128,19 @@ Close the module by returning to its first sentence. Prevention failed somewhere
 
 **Key terms:** *CANUTEC* — Transport Canada's 24-hour emergency advisory centre for dangerous-goods incidents; it advises the scene and the responders, it does not itself respond. *Hand-over* — the transfer of the scene, and of everything known about it, from the awareness observer to the trained response. *Occurrence report* — the factual record of the incident made under the operator's procedures and the region's reporting law.
 
+**Licence bridge:** Awareness is not a licence subject and this module is not response training: dangerous goods appears in no TC AME written examination, and the response roles belong to the people your employer or operator has trained, equipped and authorised under its dangerous-goods programme — CBTA-based in air, under the TDG regime in Canada, under 49 CFR in the United States. What is yours, without any certificate, is the quality of the first minutes: recognise, isolate, notify, hand over, report. CANUTEC's specialists advise around the clock; this module's job was to make sure you call early and hand over facts.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Awareness level** — the role of the person who recognises an incident, isolates the area, notifies and hands over — and performs no response.
-- **ERG (Emergency Response Guidebook)** — PHMSA's first-response reference for dangerous-goods incidents, freely distributed; organised in colour-coded sections leading from a UN number or name to a guide, its hazards and its initial isolation and protective-action distances.
-- **Recognise – isolate – notify – do not improvise** — the four awareness moves of this module, in fixed order.
-- **Leak** — the unintended escape of contents from a package, in any amount; the package is left undisturbed and people are what move.
-- **Sign** — smoke, odour, heat or sound indicating a developing incident before its cause is known; signs are reported, not diagnosed, at awareness level.
-- **Thermal runaway** — a lithium cell's self-feeding heat reaction, with venting and possible cell-to-cell spread and reignition.
-- **CANUTEC** — Transport Canada's 24-hour dangerous-goods emergency **advisory** centre.
-- **Hand-over** — the factual transfer of the scene — what, where and when, who, and what you did — to the trained response.
+| Term | Meaning |
+|---|---|
+| Awareness level | the role of the person who recognises an incident, isolates the area, notifies and hands over — and performs no response. |
+| ERG (Emergency Response Guidebook) | PHMSA's first-response reference for dangerous-goods incidents, freely distributed; organised in colour-coded sections leading from a UN number or name to a guide, its hazards and its initial isolation and protective-action distances. |
+| Recognise – isolate – notify – do not improvise | the four awareness moves of this module, in fixed order. |
+| Leak | the unintended escape of contents from a package, in any amount; the package is left undisturbed and people are what move. |
+| Sign | smoke, odour, heat or sound indicating a developing incident before its cause is known; signs are reported, not diagnosed, at awareness level. |
+| Thermal runaway | a lithium cell's self-feeding heat reaction, with venting and possible cell-to-cell spread and reignition. |
+| CANUTEC | Transport Canada's 24-hour dangerous-goods emergency **advisory** centre. |
+| Hand-over | the factual transfer of the scene — what, where and when, who, and what you did — to the trained response. |

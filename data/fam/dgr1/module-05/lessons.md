@@ -105,15 +105,19 @@ So the module ends with the habit it has been building since Lesson 5.1, stated 
 
 **Key terms:** *Workshop consumables inventory* — the written list of a workshop's paints, solvents, aerosols, gases, batteries and chemicals, with their hazards named. *The bench habit* — asking what is in an item, on it, or still inside it before anything leaves the bench for transport.
 
+**Licence bridge:** No licence examination — TC AME included — tests this module, and it claims no exam coverage; the recognition habit it teaches is the awareness layer that every employer's dangerous-goods training presupposes, whether that training is CBTA-based for air, a TDG training certificate in Canada, or hazmat-employee training under 49 CFR. The regulated functions begin after your question is asked: classification, declaration and acceptance belong to the trained people your question summons. Ten seconds at the bench is your whole assignment — and it is not a small one.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Hidden dangerous goods** — dangerous goods whose presence is not declared, not labelled, or not recognisable from the shipment's description.
-- **Generic description** — a vague contents description ("aircraft part", "equipment") that conceals rather than identifies a shipment's contents.
-- **Residual fuel** — fuel, liquid or vapour, remaining inside a drained component; draining is a maintenance state, not a transport classification.
-- **Forbidden** — not acceptable for transport in the setting named — all air transport, passenger aircraft, checked baggage or mail; the setting is part of the meaning.
-- **Conditional** — acceptable for transport only when every condition of the current rule for that item is satisfied and verified by trained, authorised staff.
-- **Passenger provisions** — the defined list of everyday dangerous goods a passenger may carry, each under stated conditions of bag, form and, where required, operator approval.
-- **Air mail** — mail carried by air; dangerous goods are prohibited in it except for narrow items admitted under strict conditions.
-- **Bench habit** — the standing question asked before anything leaves the bench for transport: what is in it, on it, or still inside it?
+| Term | Meaning |
+|---|---|
+| Hidden dangerous goods | dangerous goods whose presence is not declared, not labelled, or not recognisable from the shipment's description. |
+| Generic description | a vague contents description ("aircraft part", "equipment") that conceals rather than identifies a shipment's contents. |
+| Residual fuel | fuel, liquid or vapour, remaining inside a drained component; draining is a maintenance state, not a transport classification. |
+| Forbidden | not acceptable for transport in the setting named — all air transport, passenger aircraft, checked baggage or mail; the setting is part of the meaning. |
+| Conditional | acceptable for transport only when every condition of the current rule for that item is satisfied and verified by trained, authorised staff. |
+| Passenger provisions | the defined list of everyday dangerous goods a passenger may carry, each under stated conditions of bag, form and, where required, operator approval. |
+| Air mail | mail carried by air; dangerous goods are prohibited in it except for narrow items admitted under strict conditions. |
+| Bench habit | the standing question asked before anything leaves the bench for transport: what is in it, on it, or still inside it? |
