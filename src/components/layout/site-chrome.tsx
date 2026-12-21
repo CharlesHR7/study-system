@@ -218,7 +218,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       {/* D6: ouvinte delegado dos cliques nas prateleiras
           (data-funnel-shelf) — não renderiza nada. */}
       <FunnelClickTracker />
-      <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-3">
+      <div className="mx-auto max-w-6xl px-4 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
         <Link href={ROUTES.landing} className="flex items-center gap-3 shrink-0">
           <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">
             <Image src="/logo.png" alt="HANGAR 101" width={26} height={26} priority />
@@ -286,14 +286,14 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
                 variant="ghost"
                 size="sm"
                 asChild
-                className="h-10 text-white/80 hover:text-white hover:bg-white/10"
+                className="h-10 text-white/80 hover:text-white hover:bg-white/10 max-md:px-3 max-sm:hidden"
               >
                 <Link href={ROUTES.account}>
                   <User className="h-4 w-4 mr-1" />
                   {t('myAccount')}
                 </Link>
               </Button>
-              <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+              <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24] max-md:px-3 max-sm:hidden">
                 <Link href={ROUTES.appHome}>{t('libBack')}</Link>
               </Button>
             </>
@@ -302,11 +302,11 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
               <Button
                 asChild
                 variant="outline"
-                className="rounded-full border-white/25 bg-transparent text-white hover:bg-white/10 hover:text-white"
+                className="rounded-full border-white/25 bg-transparent text-white hover:bg-white/10 hover:text-white max-md:px-3 max-sm:hidden"
               >
                 <Link href={ROUTES.login}>{t('prSignIn')}</Link>
               </Button>
-              <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+              <Button asChild className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24] max-md:px-3">
                 <Link href={ROUTES.register} className="flex items-center gap-2">
                   {t('prCreate')} <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -379,6 +379,47 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       {/* Prateleiras — mobile: painel com as 5 prateleiras agrupadas. */}
       {mobileOpen && (
         <nav className="border-t border-white/10 px-4 py-4 lg:hidden">
+          {/* Ações de conta — em ecrãs <sm os botões de texto do
+              cabeçalho escondem-se (não cabiam ao lado do logótipo,
+              do dropdown de idioma e do hambúrguer) e vivem aqui,
+              no topo do painel. */}
+          <div className="mb-4 flex flex-wrap gap-2 sm:hidden">
+            {signedIn ? (
+              <>
+                <Link
+                  href={ROUTES.account}
+                  onClick={() => setMobileOpen(false)}
+                  className="inline-flex h-10 items-center justify-center rounded-full border border-white/25 px-4 text-sm font-medium text-white hover:bg-white/10"
+                >
+                  {t('myAccount')}
+                </Link>
+                <Link
+                  href={ROUTES.appHome}
+                  onClick={() => setMobileOpen(false)}
+                  className="inline-flex h-10 items-center justify-center rounded-full bg-[#f59e0b] px-4 text-sm font-medium text-[#111827] hover:bg-[#fbbf24]"
+                >
+                  {t('libBack')}
+                </Link>
+              </>
+            ) : (
+              <>
+                <Link
+                  href={ROUTES.login}
+                  onClick={() => setMobileOpen(false)}
+                  className="inline-flex h-10 items-center justify-center rounded-full border border-white/25 px-4 text-sm font-medium text-white hover:bg-white/10"
+                >
+                  {t('prSignIn')}
+                </Link>
+                <Link
+                  href={ROUTES.register}
+                  onClick={() => setMobileOpen(false)}
+                  className="inline-flex h-10 items-center justify-center rounded-full bg-[#f59e0b] px-4 text-sm font-medium text-[#111827] hover:bg-[#fbbf24]"
+                >
+                  {t('prCreate')}
+                </Link>
+              </>
+            )}
+          </div>
           <Link
             href={ROUTES.catalog}
             data-funnel-shelf="house"

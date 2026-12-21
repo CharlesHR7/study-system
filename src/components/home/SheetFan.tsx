@@ -563,10 +563,10 @@ export default function SheetFan() {
         </span>
         <span className="text-[13px] font-semibold text-[#64748b]">{chrome.hint}</span>
       </div>
-      <div ref={wrapRef} className="relative mt-3 select-none">
+      <div ref={wrapRef} className="relative mt-3 select-none overflow-hidden">
         <div
           className="relative"
-          style={{ height: viewH + 24 }}
+          style={{ height: viewH + 36 }}
           onPointerDown={(e) => {
             dragX.current = e.clientX;
           }}
@@ -593,7 +593,7 @@ export default function SheetFan() {
                 onClick={() => {
                   if (!dragged.current && i !== cur) go(i);
                 }}
-                className="absolute left-1/2 top-0 overflow-hidden rounded-[10px] shadow-[0_18px_44px_rgba(11,30,58,0.28)]"
+                className="absolute left-1/2 top-3"
                 style={{
                   width: `${Math.min(86, (900 / 1060) * 100)}%`,
                   maxWidth: 900,
@@ -605,17 +605,19 @@ export default function SheetFan() {
                   cursor: off === 0 ? 'default' : 'pointer',
                 }}
               >
-                <span className="absolute left-3 top-3 z-10 rounded-full bg-[#0b1e3a] px-3 py-1 font-mono text-[11px] font-bold text-white shadow">
+                <div className="absolute inset-0 overflow-hidden rounded-[10px] shadow-[0_18px_44px_rgba(11,30,58,0.28)]">
+                  <div
+                    ref={(el) => {
+                      scopeRefs.current[i] = el;
+                    }}
+                    style={{ transform: `scale(${scale})`, transformOrigin: 'top left', width: 1060 }}
+                  >
+                    {page}
+                  </div>
+                </div>
+                <span className="absolute -top-3 left-4 z-20 rounded-full bg-[#0b1e3a] px-3 py-1 font-mono text-[11px] font-bold text-white shadow">
                   {['P05 · Powerplant FAA', en ? 'P05 · page 2' : 'P05 · página 2', en ? 'M2.3 · Math for Mechanics' : 'M2.3 · Math for Mechanics'][i]}
                 </span>
-                <div
-                  ref={(el) => {
-                    scopeRefs.current[i] = el;
-                  }}
-                  style={{ transform: `scale(${scale})`, transformOrigin: 'top left', width: 1060 }}
-                >
-                  {page}
-                </div>
               </div>
             );
           })}

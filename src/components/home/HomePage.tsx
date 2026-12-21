@@ -302,9 +302,9 @@ export default function HomePage({
                 {t('hcSub')}
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
-                <Button asChild size="lg" className="rounded-lg bg-[#f59e0b] font-display font-extrabold text-[#0b1e3a] hover:bg-[#fbbf24]">
-                  <Link href={`/study-sheets/casa/${heroHouse}`} className="flex items-center gap-2">
-                    {t('hmStart')} <ArrowRight className="h-4 w-4" />
+                <Button asChild size="lg" className="rounded-lg bg-[#f59e0b] font-display font-extrabold text-[#0b1e3a] hover:bg-[#fbbf24] max-sm:h-auto max-sm:max-w-full max-sm:shrink max-sm:whitespace-normal max-sm:py-3">
+                  <Link href={`/study-sheets/casa/${heroHouse}`} className="flex items-center gap-2 max-sm:justify-center">
+                    {t('hmStart')} <ArrowRight className="h-4 w-4 shrink-0" />
                   </Link>
                 </Button>
                 <Button
@@ -1186,9 +1186,9 @@ export default function HomePage({
           <p className="text-[#64748b]">
             {t('hmCtaBody')}
           </p>
-          <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
-            <Link href={ROUTES.register} className="flex items-center gap-2">
-              {t('hmStart')} <ArrowRight className="h-4 w-4" />
+          <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24] max-sm:h-auto max-sm:max-w-full max-sm:shrink max-sm:whitespace-normal max-sm:py-3">
+            <Link href={ROUTES.register} className="flex items-center gap-2 max-sm:justify-center">
+              {t('hmStart')} <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
           </Button>
         </section>
