@@ -25,7 +25,7 @@ const chrome = read('src/components/layout/site-chrome.tsx');
 check('nav pública liga revista', chrome.includes('ROUTES.aviationHome'));
 
 const home = read('src/components/home/HomePage.tsx');
-check('landing botão abrir revista', home.includes('ROUTES.aviationHome') && home.includes("t('mgOpen')"));
+check('landing nova: porta da demo HF1 (revista abre pelo cabeçalho)', home.includes('/demo/human-factors-one'));
 
 const i18n = read('src/lib/i18n.tsx');
 check('mgOpen x4', (i18n.match(/mgOpen:/g) || []).length === 4);

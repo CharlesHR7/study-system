@@ -25,10 +25,10 @@ const home = read('src/components/home/HomePage.tsx');
 // clique (faixa do cabeçalho, rodapé e secção completa).
 check('sem faixa de manchete no topo da landing',
   !home.includes('data-funnel-target="headline-top"') && !home.includes('data-funnel-target="news-top"'));
-check('secção revista depois da Casa (zona A Casa)',
-  home.indexOf('id="house"') < home.indexOf('id="magazine"'));
-check('herói de vendas = Variante C aprovada (tagline + porta da casa)', home.includes('A house for') && home.includes('/study-sheets/casa/'));
-check('secção revista completa mantida', home.includes('id="magazine"') && home.includes('headlines.map'));
+check('landing nova sem secção de revista (revista vive em /aviation e no chrome)',
+  !home.includes('id="magazine"') && chrome.includes('ROUTES.aviationHome'));
+check('herói de vendas = landing nova (tagline + ação única demo HF1)', home.includes('A house for') && home.includes('/demo/human-factors-one'));
+check('portas da revista no chrome mantidas (landing limpa)', chrome.includes('ROUTES.publicHistory') && chrome.includes('ROUTES.publicCases'));
 
 const i18n = read('src/lib/i18n.tsx');
 check('chaves faixa x4 idiomas',

@@ -111,13 +111,13 @@ check('plans: hideRefreshButton esconde o Refresh próprio; refreshSignal dispar
 check('plans: grupos nascem colapsados no resumo por família',
   plans.includes('const collapsible = true;') && plans.includes("t('plGroupSummary')"));
 
-/* (6) montra */
-const strip = home.slice(home.indexOf('function FamilyStrip'), home.indexOf('export default function HomePage'));
-check('montra: FamilyStrip sem contagens nem números de detalhe',
-  strip.length > 0 && !strip.includes('pvQuestions') && !strip.includes('familyUniqueQuestions') && !strip.includes('pvLicences'));
-check('montra: FamilyStrip com preço do registo e UMA acção View plans → /pricing',
-  strip.includes("t('pvPassesFrom')") && strip.includes('familyFromPrice') &&
-  strip.includes("t('pvViewPlans')") && strip.includes('ROUTES.pricing'));
+/* (6) montra — landing NOVA (21/dez/2026): a FamilyStrip saiu da
+   landing; a secção de preços própria mostra a tabela final e os
+   cartões apontam para os painéis existentes do /pricing. */
+check('montra nova: sem FamilyStrip na landing',
+  !home.includes('function FamilyStrip'));
+check('montra nova: tabela final 21/dez na landing (AME 128.2/248.2) + CTA → /pricing',
+  home.includes('128.2') && home.includes('248.2') && home.includes('ROUTES.pricing'));
 check('pricing: condição de fundador com data de fim presente (foundingEndsNote)',
   pricing.includes("t('foundingEndsNote')") && i18n.includes('May 31, 2027'));
 

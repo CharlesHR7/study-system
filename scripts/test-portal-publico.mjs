@@ -35,12 +35,12 @@ const chrome = read('src/components/layout/site-chrome.tsx');
 check('nav pública: news/history/cases', chrome.includes('ROUTES.publicNews') && chrome.includes('ROUTES.publicHistory') && chrome.includes('ROUTES.publicCases'));
 
 const home = read('src/components/home/HomePage.tsx');
-check('landing secção revista + manchetes', home.includes('id="magazine"') && home.includes('headlines.map'));
-check('landing herói Variante C aprovada (tagline)', home.includes('A house for'));
-check('landing house cards públicos', home.includes('ROUTES.publicHistory') && home.includes('ROUTES.publicCases'));
+check('landing nova sem revista (portal vive em /aviation)', !home.includes('id="magazine"') && !home.includes('headlines'));
+check('landing herói = tagline aprovada', home.includes('A house for'));
+check('landing nova: portas comerciais = demo HF1 + preços', home.includes('/demo/human-factors-one') && home.includes('ROUTES.pricing'));
 
 const page = read('src/app/page.tsx');
-check('landing busca manchetes no servidor', page.includes('getLatestNews(3)') && page.includes('newsPath(p)'));
+check('wrapper da landing busca só as contagens das folhas', page.includes('STUDY_SHEET_META') && !page.includes('getLatestNews'));
 
 const appHistory = read('src/app/app/history/page.tsx');
 const appCases = read('src/app/app/cases/page.tsx');

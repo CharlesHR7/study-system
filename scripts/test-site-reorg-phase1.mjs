@@ -39,13 +39,14 @@ check(
 );
 check("shHouseTitle EN = 'The House'", i18n.includes("shHouseTitle: 'The House'"));
 
-/* (4) ordem das prateleiras na landing: exams < fam < training <
-   career < house, por id de secção */
-const order = ['id="exams"', 'id="fam"', 'id="training"', 'id="career"', 'id="house"'].map((s) =>
+/* (4) ordem na landing NOVA (21/dez/2026, mock aprovado): a home
+   deixou de ser distribuidora de prateleiras — a ordem é a do
+   molde: demo < preços < FAQ. As prateleiras vivem no cabeçalho. */
+const order = ['id="demo"', 'id="precos"', 'id="faq"'].map((s) =>
   home.indexOf(s),
 );
 check(
-  'landing: secções das 5 prateleiras presentes e na ordem aprovada',
+  'landing nova: demo < preços < FAQ (ordem do mock aprovado)',
   order.every((i) => i >= 0) && order.every((v, i, a) => i === 0 || v > a[i - 1]),
   JSON.stringify(order),
 );
@@ -59,13 +60,14 @@ check(
   JSON.stringify(navOrder),
 );
 
-/* (5) posicionamento presente; H1 e frase-padrão intactos */
-check('landing renderiza a linha de posicionamento', home.includes("t('shPositioning')"));
+/* (5) landing nova: a linha de posicionamento SAIU (mock aprovado:
+   a promessa chega sozinha); H1 continua a tagline da casa */
+check('linha de posicionamento fora da landing nova (mock aprovado 21/dez)', !home.includes("t('shPositioning')"));
 check(
-  'H1 é a tagline aprovada da Variante C (dono, 20/dez/2026)',
-  home.includes('A house for') && home.includes('aircraft mechanics'),
+  'H1 é a tagline aprovada (dono, 20/dez/2026)',
+  home.includes('A house for') && home.includes('mechanics.'),
 );
-check('promessa completa da Variante C (hcPromise)', home.includes("t('hcPromise')"));
+check('parágrafo único da hero (dicionário local da landing nova)', home.includes('heroPara'));
 
 /* contagens honestas computadas (nunca digitadas) */
 check(
@@ -78,10 +80,11 @@ check(
   !/(^|[^0-9])10[.,]?814([^0-9]|$)/.test(home),
 );
 
-/* secção Continuing Training lê os cursos do registro */
+/* Training: a landing computa as contagens do registro e vende
+   os 6 cursos na secção de preços (tabela final 21/dez/2026) */
 check(
-  'secção Training lê FAM_COURSES (category training)',
-  home.includes("c.category === 'training'") && home.includes("t('shTrainingH')"),
+  'Training computado do registo + pacote na tabela final da landing',
+  home.includes("c.category === 'training'") && home.includes('trainingBundle'),
 );
 /* §8 do levantamento completo (20/dez/2026, ordem do Charles):
    a lista de cursos FUTUROS do Training SAIU da home — a vitrine

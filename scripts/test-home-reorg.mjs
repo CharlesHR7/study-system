@@ -1,8 +1,10 @@
-/* Home distribuidora — reorganização 20/dez/2026 (estudo
-   organização site/produto, aprovado pelo Charles): promessa
-   única + números honestos computados + demo jogável sem conta
-   + 4 zonas (Licenças/Aeronaves/Habilidades/A Casa) como portas
-   iguais; lançamentos fora do topo; revista na zona A Casa.
+/* Landing nova — construída do zero a 21/dez/2026 (ordem do
+   Charles, mock aprovado no molde Lockwire): hero de ação única
+   (a demo) + seletor de casas + faixa de números UMA vez + leque
+   + tabela Sem/Com + demo jogável + preços da TABELA FINAL de
+   21/dez/2026 (preço único, sem fundador, mensal em tudo) + FAQ
+   + CTA final. A home-distribuidora anterior (zonas/prateleiras/
+   revista) saiu — cada prateleira vive na sua página e no chrome.
    Run: node scripts/test-home-reorg.mjs */
 import fs from 'node:fs';
 let failures = 0;
@@ -10,35 +12,50 @@ const check = (label, cond) => { console.log(`${cond ? '  ok ' : 'FAIL '} ${labe
 const read = (p) => fs.readFileSync(p, 'utf8');
 
 const home = read('src/components/home/HomePage.tsx');
-const i18n = read('src/lib/i18n.tsx');
 
-check('secção de zonas existe com as 4 portas',
-  home.includes('id="zones"') &&
-  home.includes("'znLicences'") && home.includes("'znAircraft'") &&
-  home.includes("'znSkills'") && home.includes("'znHouse'"));
-check('zonas antes das prateleiras (distribuidor)',
-  home.indexOf('id="zones"') < home.indexOf('id="exams"'));
-check('portas apontam às zonas (#exams/#fam/#skills/#house)',
-  home.includes("'#exams'") && home.includes("'#fam'") &&
-  home.includes("'#skills'") && home.includes("'#house'"));
-check('lançamentos fora do herói (sem cartões New:)',
-  !home.includes('hmEnglishT') && !home.includes('hmMathT') && !home.includes('hmMetrologyT'));
-check('zona Habilidades com os 3 cursos e textos completos',
-  home.includes('id="skills"') &&
-  home.includes('hmEnglishP') && home.includes('hmMathP') && home.includes('hmMetrologyP'));
-check('demo jogável sem conta no herói (sample quiz)',
-  home.includes('ROUTES.sampleQuiz'));
+check('herói: tagline aprovada + ação única (a demo)',
+  home.includes('A house for') && home.includes('href="#demo"') && home.includes('ctaDemo'));
+check('seletor de casas na hero (4 casas + detalhe + abrir a casa)',
+  home.includes('housesLabel') && home.includes('openHouse') && home.includes("useState<HouseId>"));
 check('números honestos computados (total único, sem número à mão)',
-  home.includes('totalUniqueQuestions') && !home.includes('12,077') && !home.includes('12077'));
-check('revista depois da Casa',
-  home.indexOf('id="house"') < home.indexOf('id="magazine"'));
-check('Study Sheets na zona Licenças (banner → /study-sheets)',
-  home.includes('ssHeroTitle') && home.includes('href="/study-sheets"'));
-check('catálogo ligado a partir das zonas',
-  home.includes('ROUTES.catalog'));
-check('chaves zn x4 idiomas',
-  ['znLicences', 'znAircraft', 'znSkills', 'znHouse', 'znSkillsH', 'znCatalogCta']
-    .every((k) => (i18n.match(new RegExp(`${k}:`, 'g')) || []).length === 4));
+  home.includes('totalUniqueQuestions') &&
+  home.includes('examQuestions + famQuestions + trainingQuestions') &&
+  !home.includes('12,077') && !home.includes('12077'));
+check('faixa de números uma vez (sem CommunityStats, sem mini-stats da hero)',
+  !home.includes('CommunityStats') && !home.includes('hcMiniQ'));
+check('leque de folhas reais (SheetFan)', home.includes('<SheetFan />'));
+check('tabela Sem/Com o Hangar 101 nas 4 línguas',
+  home.includes('Sem o Hangar 101') && home.includes('Without Hangar 101') &&
+  home.includes('Sin Hangar 101') && home.includes('Sans Hangar 101'));
+check('demo jogável (HeroDemo) + ponte para a demo completa HF1',
+  home.includes('<HeroDemo />') && home.includes('/demo/human-factors-one'));
+check('preços da tabela final 21/dez (AME 128.2/248.2 · EASA 9.9 · ANAC 4.9 · Training 119)',
+  home.includes('128.2') && home.includes('248.2') && home.includes('9.9') &&
+  home.includes('4.9') && home.includes('119') && home.includes('22.4'));
+check('sem fundador nem preços antigos na landing',
+  !/founding|fundador|fondateur/i.test(home) &&
+  !home.includes('198.40') && !home.includes('61.20') &&
+  !home.includes('36.40') && !home.includes('31 de maio'));
+check('sem consultoria (o dono não faz consultorias)',
+  !/consultor|consultancy|consultation/i.test(home));
+check('compra isolada por licença explícita + período do passe claro',
+  home.includes('priceLead') && home.includes('pricePeriod'));
+check('idiomas só listados, nas 4 línguas',
+  home.includes('Inglês, Francês, Português e Espanhol.') &&
+  home.includes('English, French, Portuguese and Spanish.') &&
+  home.includes('Inglés, Francés, Portugués y Español.') &&
+  home.includes('Anglais, français, portugais et espagnol.'));
+check('ordem aprovada: leque < demo < preços < FAQ',
+  home.indexOf('<SheetFan />') < home.indexOf('<HeroDemo />') &&
+  home.indexOf('<HeroDemo />') < home.indexOf('id="precos"') &&
+  home.indexOf('id="precos"') < home.indexOf('id="faq"'));
+check('sem secções da home antiga (zonas/prateleiras/revista)',
+  !home.includes('id="zones"') && !home.includes('id="exams"') &&
+  !home.includes('id="magazine"') && !home.includes('id="house"'));
+check('botões de compra → painéis/checkout existentes (/pricing)',
+  home.includes('ROUTES.pricing'));
+check('chrome partilhado (SiteHeader/SiteFooter)',
+  home.includes('<SiteHeader />') && home.includes('<SiteFooter />'));
 
 console.log(failures ? `\n${failures} FAIL` : '\nALL PASS');
 process.exit(failures ? 1 : 0);
