@@ -37,7 +37,6 @@ const read = (p) => fs.readFileSync(p, 'utf8');
 const sidebar = read('src/components/layout/AppSidebar.tsx');
 const layout = read('src/app/app/layout.tsx');
 const lobby = read('src/app/app/page.tsx');
-const chooser = read('src/components/chooser/ChooserDoors.tsx');
 const families = read('src/lib/families.ts');
 const i18n = read('src/lib/i18n.tsx');
 const routesSrc = read('src/lib/routes.ts');
@@ -140,12 +139,13 @@ function destinationsOf(src) {
 }
 // Etapa 2: o ChooserDoors já NÃO é renderizado em /app (a Student
 // Home substituiu o Lobby) — saiu da união. A paridade mede-se agora
-// em layout + sidebar + Student Home + registo de famílias. Duas
-// excepções justificadas e verificadas abaixo: /app/hub-one/queue
-// (ligada a partir da página Hub One, ROUTES.hubQueue) e /app/compass
-// (o índice da Bússola é alcançável a partir do índice de folhas que
-// a sidebar e a própria Student Home ligam — a superfície que o mock
-// do estado A aponta).
+// em layout + sidebar + Student Home + registo de famílias. Uma
+// excepção justificada e verificada abaixo: /app/hub-one/queue
+// (ligada a partir da página Hub One, ROUTES.hubQueue). A antiga
+// excepção /app/compass saiu do inventário: a família legada da
+// Bússola foi aposentada (ordem do dono, 21/dez/2026) e o URL antigo
+// redireciona no middleware para o índice de folhas — verificado
+// abaixo.
 const union = new Set([
   ...destinationsOf(layout),
   ...destinationsOf(sidebar),
@@ -158,8 +158,9 @@ check(
   read('src/app/app/hub-one/page.tsx').includes('ROUTES.hubQueue'),
 );
 check(
-  'paridade (Etapa 2): índice da Bússola alcançável a partir do índice de folhas',
-  read('src/app/app/compass/sheets/CompassSheetsIndexClient.tsx').includes('ROUTES.compass'),
+  'aposentação da Bússola: /app/compass redireciona no middleware para o índice de folhas',
+  read('src/middleware.ts').includes("pathname === '/app/compass'") &&
+    read('src/middleware.ts').includes("url.pathname = '/app/compass/sheets'"),
 );
 const BEFORE = [
   // cabeçalho do app
@@ -167,7 +168,6 @@ const BEFORE = [
   '/app/notifications', '/app/ranking', '/app/account',
   // portas do Lobby
   '/app/easa', '/app/training', '/app/hub-one/queue', '/app/logbook',
-  '/app/compass',
   // editorial do Lobby
   '/app/news', '/app/history', '/app/cases', '/app/library',
   // recursos (rodapé do Lobby)
@@ -175,7 +175,7 @@ const BEFORE = [
   '/help', '/feedback', '/about', '/terms', '/privacy',
 ];
 const missing = BEFORE.filter(
-  (d) => !union.has(d) && d !== '/app/hub-one/queue' && d !== '/app/compass',
+  (d) => !union.has(d) && d !== '/app/hub-one/queue',
 );
 check(
   'paridade: todos os destinos do inventário ANTES continuam ligados',

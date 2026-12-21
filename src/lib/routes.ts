@@ -176,16 +176,15 @@ export const ROUTES = {
   // Ranking por licença (Top 10 de mérito por mundo) — o troféu da
   // barra superior do app leva pra cá.
   ranking: '/app/ranking',
-  // Bússola / Compass: guias ilustrados por assunto (agência → licença →
-  // assunto). GRÁTIS pra qualquer conta logada (decisão final do
-  // Charles, 30/nov/2026). Ver lib/compass.ts.
-  // Índice da CASA (30/nov/2026): o resumão das 4 áreas universais —
-  // camada por cima dos mundos, sem substituir nenhum.
-  compass: '/app/compass',
-  compassWorld: (world: string) => `/app/compass/${world}` as const,
-  compassSubject: (world: string, subject: string) =>
-    `/app/compass/${world}/${subject}` as const,
+  // Study Sheets (caminho atual das folhas, 20/dez/2026): entrada da
+  // casa, casa por licença e folha individual. A família legada da
+  // Bússola (/app/compass, /app/compass/[world]/[subject] — guias
+  // ilustrados por assunto) foi APOSENTADA por ordem do dono
+  // (21/dez/2026); os URLs antigos redirecionam no middleware para os
+  // destinos atuais equivalentes.
   compassSheets: '/app/compass/sheets',
+  compassSheetsCasa: (licence: string) =>
+    `/app/compass/sheets/casa/${licence}` as const,
   compassSheet: (sheet: string) => `/app/compass/sheets/${sheet}` as const,
   // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
   // id="plans" na página da conta). Links antigos pra /app/hub#plans são

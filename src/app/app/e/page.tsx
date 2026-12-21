@@ -82,8 +82,7 @@ export default async function EMenuPage() {
           { moduleId: 'rating-avionics', href: ROUTES.eRatingAvionics },
         ],
         regsFrom: 'e',
-        compassWorld: 'e',
-        compassBlurb: 'Illustrated guides for the E subjects — Standard Practices and the Avionics Rating, free for every account.',
+        sheetsBlurb: 'The designed study sheets for the E subjects — Standard Practices and the Avionics Rating, one sheet per topic.',
         hub: {
           href: ROUTES.eHub,
           title: 'E Hub (Module chooser)',

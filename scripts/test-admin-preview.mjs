@@ -8,9 +8,11 @@
       deck — com respostas — era servido a qualquer conta com
       entitlement que chamasse a rota directamente: a flag só vivia
       no cliente);
-   3. as superfícies cliente (ModuleGate, EntitlementGuard,
-      ChooserDoors) ligadas ao isAdmin DERIVADO NO SERVIDOR
-      (/api/me/student → StudentState), nunca afirmado pelo cliente.
+   3. as superfícies cliente (ModuleGate, EntitlementGuard) ligadas
+      ao isAdmin DERIVADO NO SERVIDOR (/api/me/student →
+      StudentState), nunca afirmado pelo cliente. (A terceira
+      superfície histórica, ChooserDoors, saiu com o Lobby na
+      aposentação da família Compass — ordem do dono, 21/dez/2026.)
    ACTUALIZAÇÃO (flip EASA, 12/dez/2026 ~17:32): o módulo
    easa-b1.m11, usado aqui como exemplar coming_soon, foi ACTIVADO
    no lançamento; o pin do estado coming_soon passou para o
@@ -71,8 +73,9 @@ console.log('client surfaces wired to server-derived isAdmin:');
   check('ModuleGate: bypass só em coming_soon, via getAdminUser', /flag\.status === 'coming_soon'/.test(gate) && /await getAdminUser\(\)/.test(gate));
   const guard = read('src/components/EntitlementGuard.tsx');
   check('EntitlementGuard: preview só coming_soon + isAdmin, com faixa', /flagInfo\.status === 'coming_soon' && student\?\.isAdmin === true/.test(guard) && /egAdminPreview/.test(guard));
-  const doors = read('src/components/chooser/ChooserDoors.tsx');
-  check('ChooserDoors: porta EASA coming entra para admin', /EASA\.status === 'coming' && adminPreview/.test(doors) && /state\?\.isAdmin === true/.test(doors) && /chAdminPreview/.test(doors));
+  /* A porta EASA do Lobby (ChooserDoors) saiu com a aposentação da
+     família Compass (21/dez/2026); o preview de admin vive hoje nas
+     superfícies verificadas acima (ModuleGate/EntitlementGuard). */
 }
 
 if (failures) {

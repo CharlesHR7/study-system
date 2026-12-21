@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Compass, ShieldCheck } from 'lucide-react';
+import { FileText, ShieldCheck } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { T } from '@/lib/i18n';
@@ -30,16 +30,17 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
         <div className="flex shrink-0 gap-2">
           <RegsBackButton />
 
-          {/* Bússola / Compass — entrada única do mundo REGS */}
+          {/* Study Sheets — entrada única da casa (a família Compass
+              legada foi aposentada, 21/dez/2026) */}
           <Button
             asChild
             variant="outline"
             size="sm"
             className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
           >
-            <Link href={ROUTES.compassWorld('regs')} className="flex items-center gap-2">
-              <Compass className="h-4 w-4" />
-              <T k="cpTitle" />
+            <Link href={ROUTES.compassSheets} className="flex items-center gap-2">
+              <FileText className="h-4 w-4" />
+              <T k="sbSheets" />
             </Link>
           </Button>
         </div>

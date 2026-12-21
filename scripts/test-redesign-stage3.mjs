@@ -126,7 +126,7 @@ for (const [label, frag] of [
   ['Airframe', 'ROUTES.mAirframe'],
   ['Powerplant', 'ROUTES.mPowerplant'],
   ['REGS com ?from=m', '`${ROUTES.regs}?from=m`'],
-  ['Compass do mundo m', 'CompassEntryCard'],
+  ['Folhas de estudo da casa AME', 'SheetsEntryCard'],
   ['UnlockCard (venda/estado do passe)', '<UnlockCard productId="m" />'],
   ['nota de estudo (guia become-ame)', 'LicenceStudyNote'],
 ]) check(`paridade /app/m: destino ${label}`, mHome.includes(frag));

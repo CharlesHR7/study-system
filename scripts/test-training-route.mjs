@@ -129,17 +129,15 @@ check('fam catalogue has NO training section or card',
 check('fam catalogue still filters training courses out of the list',
   /!isTrainingCourse\(c\)/.test(famPage));
 
-const doors = read('src/components/chooser/ChooserDoors.tsx');
-check('lobby has a Training door to ROUTES.training',
-  /href=\{ROUTES\.training\}/.test(doors) && /chTrainingDesc/.test(doors) && /chTrainingState/.test(doors));
-check('training door closes the study block (after EASA, before Community section)',
-  doors.indexOf('ROUTES.training') > doors.indexOf('EASA') &&
-  doors.indexOf('ROUTES.training') < doors.indexOf('chGroupCommunity'));
-check('fam door state excludes training courses',
-  /!isTrainingCourse\(c\) && state\.products/.test(doors));
+// A porta Training do Lobby (ChooserDoors) saiu com a aposentação
+// da família Compass (ordem do dono, 21/dez/2026); a porta viva é a
+// da sidebar, derivada do registo de famílias.
+const sidebar = read('src/components/layout/AppSidebar.tsx');
+check('sidebar has a Training door to ROUTES.training',
+  /ROUTES\.training/.test(sidebar) && /trChip/.test(sidebar));
 
 const i18nAll = read('src/lib/i18n.tsx');
-for (const k of ['chTrainingDesc', 'chTrainingState', 'pvSeeAllTrainingCourses']) {
+for (const k of ['pvSeeAllTrainingCourses']) {
   check(`i18n key ${k} present in 4 languages`,
     (i18nAll.match(new RegExp(`${k}:`, 'g')) ?? []).length === 4);
 }

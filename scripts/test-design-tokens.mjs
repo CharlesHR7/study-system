@@ -5,14 +5,13 @@
    .page-header keep their own explicit 28px (registered divergence,
    zero served-value change) and --h101-shadow-card keeps the soft
    shadow those global classes actually serve.
-   AD-07: the chooser family (DoorCard.tsx + ChooserDoors.tsx) is the
-   first migrated surface: every palette hex that has an EXACT --h101-*
-   token must appear as var(--h101-*), never as the raw hex; each var()
-   used there must be defined in globals.css with exactly that hex, so
-   the computed colour cannot drift. Hexes with NO exact token
-   (#64748b — deliberately NOT --h101-muted since AD-06 darkened it —
-   the green novelty pill, #c3cedd, #eef4ff) are the only hexes allowed
-   to remain in the family.
+   AD-07: the chooser family (DoorCard.tsx + ChooserDoors.tsx) was the
+   first migrated surface. The family was RETIRED with the Lobby in
+   the Compass-family cleanup (owner's order, 2026-12-21), so the
+   surface checks are gone with it; what remains guarded here is the
+   token side of the equivalence — each migrated token must still be
+   defined in globals.css with exactly its registered hex, so the
+   computed colour cannot drift on the surfaces that use the tokens.
    Run from the repo root:  node scripts/test-design-tokens.mjs
 */
 import fs from 'node:fs';
@@ -27,9 +26,6 @@ function check(label, cond, extra = '') {
 }
 
 const globals = fs.readFileSync('src/app/globals.css', 'utf8');
-const doorCard = fs.readFileSync('src/components/chooser/DoorCard.tsx', 'utf8');
-const chooser = fs.readFileSync('src/components/chooser/ChooserDoors.tsx', 'utf8');
-const family = doorCard + '\n' + chooser;
 
 // Token definitions in globals.css: name -> raw value.
 const defs = new Map();
@@ -58,22 +54,6 @@ const MIGRATED = {
 };
 for (const [token, hex] of Object.entries(MIGRATED)) {
   check(`AD-07 ${token} is defined as exactly ${hex}`, (defs.get(token) ?? '').toLowerCase() === hex, `got ${defs.get(token)}`);
-  check(`AD-07 raw ${hex} no longer appears in the chooser family`, !family.toLowerCase().includes(hex));
-  check(`AD-07 var(${token}) is used in the chooser family`, family.includes(`var(${token})`));
-}
-check('AD-07 DoorShell radius uses the door token', doorCard.includes('rounded-[var(--h101-radius-door)]'));
-
-// Every var(--h101-*) used in the family must be defined in globals.css.
-const usedTokens = new Set([...family.matchAll(/var\((--h101-[a-z-]+)\)/g)].map((m) => m[1]));
-for (const token of usedTokens) {
-  check(`AD-07 used token ${token} is defined in globals.css`, defs.has(token));
-}
-
-// Only no-token hexes may remain in the family.
-const ALLOWED_REMAINING = new Set(['#64748b', '#16a34a', '#dcfce7', '#166534', '#c3cedd', '#eef4ff']);
-const remaining = new Set([...family.toLowerCase().matchAll(/#[0-9a-f]{6}/g)].map((m) => m[0]));
-for (const hex of remaining) {
-  check(`AD-07 remaining hex ${hex} has no exact token (registered)`, ALLOWED_REMAINING.has(hex));
 }
 
 console.log(failures === 0 ? '\nALL CHECKS PASSED' : `\n${failures} CHECK(S) FAILED`);

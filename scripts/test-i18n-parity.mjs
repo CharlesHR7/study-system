@@ -80,47 +80,13 @@ check("provider aceita 'fr' guardado", i18nSrc.includes("saved === 'fr'"));
   check('dicionário sem nós não-literais', warnings.length === 0, warnings.slice(0, 3).join(' | '));
 }
 
-// ---------- 3. Bússola: os 4 idiomas com a mesma forma ----------
-function shapeDiff(a, b, path, out) {
-  if (Array.isArray(a)) {
-    if (!Array.isArray(b) || a.length !== b.length) { out.push(`${path}: comprimento`); return; }
-    a.forEach((v, i) => shapeDiff(v, b[i], `${path}[${i}]`, out));
-    return;
-  }
-  if (a && typeof a === 'object') {
-    if (!b || typeof b !== 'object') { out.push(`${path}: tipo`); return; }
-    const ka = Object.keys(a).sort(), kb = Object.keys(b).sort();
-    if (JSON.stringify(ka) !== JSON.stringify(kb)) { out.push(`${path}: chaves ${ka} vs ${kb}`); return; }
-    for (const k of ka) shapeDiff(a[k], b[k], `${path}.${k}`, out);
-  }
-}
-{
-  const warnings = [];
-  const sf = loadAst('src/lib/compass.ts');
-  const subjects = {};
-  sf.forEachChild((n) => {
-    if (ts.isVariableStatement(n)) {
-      for (const d of n.declarationList.declarations) {
-        if ((d.type ? d.type.getText() : '').includes('Record<Lang, CompassSubjectContent>')) {
-          const v = literalValue(d.initializer, warnings, 'compass');
-          if (v && typeof v === 'object' && !Array.isArray(v)) subjects[d.name.getText()] = v;
-        }
-      }
-    }
-  });
-  const names = Object.keys(subjects);
-  check('bússola: assuntos com conteúdo encontrados', names.length > 0, `${names.length}`);
-  for (const name of names) {
-    const rec = subjects[name];
-    check(`bússola ${name}: tem en/pt/es/fr`, ['en', 'pt', 'es', 'fr'].every((l) => l in rec), Object.keys(rec).join(','));
-    for (const loc of ['pt', 'es', 'fr']) {
-      if (!(loc in rec)) continue;
-      const diffs = [];
-      shapeDiff(rec.en, rec[loc], name, diffs);
-      check(`bússola ${name}.${loc}: mesma forma que en`, diffs.length === 0, diffs.slice(0, 3).join(' | '));
-    }
-  }
-}
+// ---------- 3. Bússola: APOSENTADA (ordem do dono, 21/dez/2026) ----------
+// A família legada da Bússola (src/lib/compass.ts — guias ilustrados
+// por assunto em 4 idiomas) foi removida com as rotas
+// /app/compass/[world]/[subject]; a paridade de forma dos conteúdos
+// da Bússola deixou de existir como objeto de guarda. O caminho das
+// folhas (Study Sheets) tem a sua própria guarda em
+// scripts/test-study-sheets.mjs.
 
 // ---------- 4. Qualquer objeto {en,pt,es} em src tem de ter fr ----------
 {

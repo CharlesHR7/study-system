@@ -156,10 +156,11 @@ check(
 );
 
 // ─── Guarda-chuva (fase 1) — fonte ───────────────────────────────────
-const lobby = read('src/components/chooser/ChooserDoors.tsx');
-check('Lobby: porta única Hub One (huDoorDesc)', lobby.includes("t('huDoorDesc')"));
-check('Lobby: cartão do Fórum removido', !lobby.includes("t('fmDoorName')"));
-check('Lobby: novidade somada das duas casas', lobby.includes('communityNewCount'));
+// As verificações do Lobby (ChooserDoors: porta única Hub One, sem
+// cartão do Fórum, novidade somada) saíram com a superfície: o Lobby
+// foi aposentado no redesign e o ficheiro removido com a família
+// Compass legada (ordem do dono, 21/dez/2026). O guarda-chuva vive
+// hoje na página do Hub One, verificada já a seguir.
 const hubPage = read('src/app/app/hub-one/page.tsx');
 for (const anchor of ['id="hub-cases"', 'id="hub-qa"', 'id="hub-rooms"']) {
   check(`Hub One: âncora ${anchor}`, hubPage.includes(anchor));

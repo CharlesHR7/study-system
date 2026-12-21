@@ -82,8 +82,7 @@ export default async function SMenuPage() {
           { moduleId: 'rating-structures', href: ROUTES.sRatingStructures },
         ],
         regsFrom: 's',
-        compassWorld: 's',
-        compassBlurb: 'Illustrated guides for the S subjects — Standard Practices and the Structures Rating, free for every account.',
+        sheetsBlurb: 'The designed study sheets for the S subjects — Standard Practices and the Structures Rating, one sheet per topic.',
         hub: {
           href: ROUTES.sHub,
           title: 'S Hub (Module chooser)',

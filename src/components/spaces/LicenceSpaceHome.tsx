@@ -8,7 +8,7 @@
 // entram na MESMA concha da Licence M (commit a0be9f2): separadores
 // REAIS e isolados com estado no hash —
 //   Visão geral → próximo passo + resumo curto + cartão do Hub +
-//                 bússola + desbloqueio/acesso + nota de estudo
+//                 folhas + desbloqueio/acesso + nota de estudo
 //   Matérias    → matérias do mundo (e/s) + REGS transversal na
 //                 mesma lista (sem duplicar entradas)
 //   Prática     → sessões e questões praticadas reais, por matéria
@@ -21,8 +21,8 @@
 // A página servidora lê UMA vez a read-model de espaços +
 // getProgressSummary — fonte única dos números, como na M.
 // Paridade de destinos com as páginas antigas: Hub (e/s), REGS
-// (?from=e / ?from=s), Compass do mundo, UnlockCard e a nota de
-// estudo — nada se perde, nada se duplica.
+// (?from=e / ?from=s), folhas de estudo da casa AME, UnlockCard e a
+// nota de estudo — nada se perde, nada se duplica.
 
 import React from 'react';
 import Link from 'next/link';
@@ -30,7 +30,7 @@ import { BookOpen } from 'lucide-react';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
-import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import SheetsEntryCard from '@/components/spaces/SheetsEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -56,8 +56,8 @@ export type LicenceSpaceConfig = {
   subjects: { moduleId: string; href: string }[];
   /** Origem do REGS transversal: 'e' | 's' (porta ?from=). */
   regsFrom: string;
-  compassWorld: 'e' | 's';
-  compassBlurb: string;
+  /** Texto do cartão das Study Sheets (casa AME) na Visão geral. */
+  sheetsBlurb: string;
   /** Cartão do Hub — destino e textos das páginas antigas. */
   hub: { href: string; title: string; description: string; bullets: string[]; cta: string };
 };
@@ -233,8 +233,10 @@ export default function LicenceSpaceHome({
             </div>
           </Link>
 
-          {/* Bússola / Compass — entrada única deste mundo (paridade). */}
-          <CompassEntryCard world={config.compassWorld} blurb={config.compassBlurb} />
+          {/* Study Sheets — entrada única da casa AME (paridade). A
+              família Compass legada foi aposentada (21/dez/2026); o
+              destino atual das folhas é a casa das Study Sheets. */}
+          <SheetsEntryCard href={ROUTES.compassSheetsCasa('ame')} blurb={config.sheetsBlurb} />
 
           {/* Acesso: desbloqueio/estado + cartão do espaço. */}
           <UnlockCard productId={config.productId} />

@@ -2,9 +2,9 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Compass } from 'lucide-react';
+import { FileText } from 'lucide-react';
 
-import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 import {
   Card,
   CardHeader,
@@ -14,47 +14,50 @@ import {
   CardFooter,
 } from '@/components/ui/card';
 
-// Cartão de entrada da Bússola nas homes dos mundos (UM por mundo — um
-// controle por destino). As homes dos mundos são em inglês fixo, então o
-// cartão segue a convenção da página; a página da Bússola em si é i18n.
-export default function CompassEntryCard({
-  world,
+// Cartão de entrada das Study Sheets nas homes dos espaços (UM por
+// espaço — um controlo por destino). Substitui o antigo
+// CompassEntryCard (família Compass legada /app/compass/[world],
+// aposentada por ordem do dono, 21/dez/2026): o destino atual das
+// folhas é a casa das Study Sheets da licença (casa/ame, no caso dos
+// espaços AME que usam este cartão). A cópia segue o i18n da casa —
+// nada de "grátis para todas as contas": as folhas vivem no passe da
+// licença / pack, e a amostra é o modo demo (decisão do dono,
+// 21/dez/2026).
+export default function SheetsEntryCard({
+  href,
   blurb,
 }: {
-  world: string;
+  href: string;
   blurb: string;
 }) {
+  const { t } = useLang();
   return (
     <section className="space-y-2">
       <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-        Compass — illustrated subject guides
+        {t('sbSheets')}
       </h2>
-      <Link href={ROUTES.compassWorld(world)} className="block">
+      <Link href={href} className="block">
         <Card className="relative h-full overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer">
           <div className="relative">
             <CardHeader>
               <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
                 <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                  <Compass className="h-4 w-4 text-[#0d213f]" />
+                  <FileText className="h-4 w-4 text-[#0d213f]" />
                 </span>
-                Compass
+                {t('stCompassT')}
               </CardTitle>
               <CardDescription className="text-xs md:text-sm text-[#334155]">
                 {blurb}
               </CardDescription>
             </CardHeader>
             <CardContent className="text-xs text-[#334155]">
-              <ul className="list-disc pl-4 space-y-1">
-                <li>What it is, what it is for, and how it works — illustrated</li>
-                <li>The key points that matter most, subject by subject</li>
-                <li>Free for every account — no pass needed</li>
-              </ul>
+              <p>{t('stCompassD')}</p>
             </CardContent>
             <CardFooter>
               {/* Visual label only — the whole card is the Link
                   (one control per destination). */}
               <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                Open the Compass
+                {t('shOpenSheets')}
               </div>
             </CardFooter>
           </div>

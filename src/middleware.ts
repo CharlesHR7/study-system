@@ -131,6 +131,51 @@ export async function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // 🔀 Família Compass aposentada (ordem do dono, 21/dez/2026): as
+  // páginas legadas /app/compass (casa), /app/compass/[world] e
+  // /app/compass/[world]/[subject] (guias ilustrados por assunto)
+  // saíram. Os URLs antigos caem, em 308 com a query preservada, no
+  // destino atual equivalente: a casa entra nas folhas; o mundo cai
+  // na home do espaço; o assunto cai na página do módulo irmão. O
+  // caminho atual das folhas (/app/compass/sheets/*) NÃO é tocado —
+  // 'sheets' não está no mapa de mundos, por construção.
+  if (pathname === '/app/compass') {
+    const url = req.nextUrl.clone();
+    url.pathname = '/app/compass/sheets';
+    return NextResponse.redirect(url, 308);
+  }
+  const compassLegacy = pathname.match(/^\/app\/compass\/([a-z-]+)(?:\/([a-z-]+))?$/);
+  if (compassLegacy) {
+    const [, legacyWorld, legacySubject] = compassLegacy;
+    const worldHome: Record<string, string> = {
+      m: '/app/m',
+      e: '/app/e',
+      s: '/app/s',
+      balloons: '/app/balloons',
+      regs: '/app/regs',
+    };
+    const subjectHome: Record<string, string> = {
+      'm/standard-practices': '/app/m/standard-practices',
+      'm/airframe': '/app/m/airframe',
+      'm/powerplant': '/app/m/powerplant',
+      'e/standard-practices': '/app/e/standard-practices',
+      'e/rating-avionics': '/app/e/rating-avionics',
+      's/standard-practices': '/app/s/standard-practices',
+      's/rating-structures': '/app/s/rating-structures',
+      'balloons/bregs': '/app/balloons/bregs',
+      'regs/cars': '/app/regs/cars',
+      'regs/standards': '/app/regs/standards',
+    };
+    const target =
+      (legacySubject && subjectHome[`${legacyWorld}/${legacySubject}`]) ||
+      worldHome[legacyWorld];
+    if (target) {
+      const url = req.nextUrl.clone();
+      url.pathname = target;
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   // Segment match, not prefix: '/apple-icon.png' must stay public.
   const isPrivate =
     pathname === '/app' || pathname.startsWith('/app/') ||

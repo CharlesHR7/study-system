@@ -14,8 +14,8 @@
    ramos `coming` do Lobby (ChooserDoors) e do menu voltam a ser o
    comportamento correcto e esta guarda continua verde; o que ela
    proíbe é a CONTRADIÇÃO entre superfícies;
-   (4) sidebar e Lobby continuam a derivar as famílias dos registos
-   (a prova cruzada de que as três superfícies lêem a mesma fonte).
+   (4) a sidebar continua a derivar as famílias do registo (o Lobby
+   foi aposentado com o redesign; a prova cruzada vive na sidebar).
    Inventário completo: auditoria/inventario-navegacao-etapa0-2026-12-16.md
    Run from the repo root:  node scripts/test-nav-consistency-stage0.mjs
 */
@@ -33,7 +33,6 @@ const read = (p) => fs.readFileSync(p, 'utf8');
 
 const layout = read('src/app/app/layout.tsx');
 const sidebar = read('src/components/layout/AppSidebar.tsx');
-const chooser = read('src/components/chooser/ChooserDoors.tsx');
 const families = read('src/lib/families.ts');
 
 /* (1) CONTRATO NOVO — Etapa 1 do redesign (16/dez/2026): o menu
@@ -88,10 +87,10 @@ check(
   'sidebar: famílias de licença derivam de FAMILIES',
   sidebar.includes('FAMILIES.filter') && sidebar.includes('f.homeRoute'),
 );
-check(
-  'Lobby: portas ANAC/EASA ramificam por status do registo',
-  chooser.includes("ANAC.status === 'coming'") && chooser.includes("EASA.status === 'coming'"),
-);
+/* O Lobby (ChooserDoors) foi aposentado com o redesign (a Student
+   Home substituiu-o) e o ficheiro saiu com a família Compass legada
+   (ordem do dono, 21/dez/2026): já não há superfície de Lobby para
+   ramificar por status — a guarda do ramo `coming` sai com ela. */
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

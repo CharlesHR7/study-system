@@ -58,17 +58,17 @@ console.log('server pages serving paid/account/community content are DB-gated:')
 for (const p of MUST_BE_DB_GATED) check(p, dbGated(p));
 
 // Documented exceptions — server-rendered but with NO paid content:
-// - Compass pages/sheets: the whole Compass is FREE for any logged-in
-//   account by the owner's decision (src/lib/compass.ts access model,
-//   2026-11-30); compass.ts content is also imported by client
-//   components, so it ships to the browser by design.
+// - Folha das Study Sheets: a página carrega a folha pelo loader do
+//   caminho atual (o acesso é conferido dentro da própria página —
+//   hasStudySheetAccess, fail-closed). A família legada da Bússola
+//   (src/lib/compass.ts + rotas /app/compass/[world]) foi aposentada
+//   por ordem do dono (21/dez/2026) e já não existe como exceção.
 // - fam/[course]: renders only the client-safe course registry
 //   metadata; questions/lessons are gated elsewhere (checked above).
 // - student: redirect only. regs/cars + regs/standards: TODO stubs
 //   (F14, another lot — no content served).
 console.log('documented exceptions serve no paid content:');
 check('compass sheet page loads only Compass sheets (free tier)', /loadCompassSheet/.test(read('src/app/app/compass/sheets/[sheet]/page.tsx')));
-check('compass access model: free for any logged-in account', /GRÁTIS pra qualquer conta logada/.test(read('src/lib/compass.ts')));
 check('fam course page renders only registry metadata + client shell',
   /getFamCourse/.test(read('src/app/app/fam/[course]/page.tsx')) && !/prisma|loadLesson/.test(read('src/app/app/fam/[course]/page.tsx')));
 check('student page is a redirect only', /redirect\(ROUTES\.plans\)/.test(read('src/app/app/student/page.tsx')));

@@ -13,7 +13,7 @@
 // sobre uma folha corrida — cada separador mostra SÓ a informação
 // dele, com estado endereçável pelo hash (os hashes antigos
 // #next-step/#subjects/#progress abrem o separador certo):
-//   Visão geral → próximo passo + resumo curto + bússola/acesso/nota
+//   Visão geral → próximo passo + resumo curto + folhas/acesso/nota
 //   Matérias    → a lista de matérias (a mesma de sempre, REGS incl.)
 //   Prática     → sessões de prática e questões praticadas, por
 //                 matéria e no total + histórico recente de sessões
@@ -22,7 +22,7 @@
 //   Progresso   → domínio por matéria + gráfico de evolução nas
 //                 provas (os dois blocos separados de sempre)
 // Paridade de destinos com a antiga home /app/m: atalhos SP/AF/PP,
-// REGS (?from=m), Compass do mundo m, UnlockCard e a nota de estudo
+// REGS (?from=m), folhas de estudo da casa AME, UnlockCard e a nota
 // (guia /become-ame) — guarda scripts/test-redesign-stage3.mjs.
 
 import React from 'react';
@@ -30,7 +30,7 @@ import Link from 'next/link';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
-import CompassEntryCard from '@/components/compass/CompassEntryCard';
+import SheetsEntryCard from '@/components/spaces/SheetsEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -203,10 +203,12 @@ export default function MSpaceHome({
             </ul>
           </section>
 
-          {/* Bússola / Compass — entrada única deste mundo (paridade). */}
-          <CompassEntryCard
-            world="m"
-            blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
+          {/* Study Sheets — entrada única da casa AME (paridade). A
+              família Compass legada foi aposentada (21/dez/2026); o
+              destino atual das folhas é a casa das Study Sheets. */}
+          <SheetsEntryCard
+            href={ROUTES.compassSheetsCasa('ame')}
+            blurb="The designed study sheets for this licence — one sheet per topic: read the sheet first, then drill its linked questions."
           />
 
           {/* Acesso: o cartão de desbloqueio/estado de hoje + o cartão do
