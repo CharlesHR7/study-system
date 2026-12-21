@@ -136,6 +136,45 @@ export default function FamCatalogPage() {
         </p>
       </div>
 
+      {/* Prateleira das aeronaves (mock §9 do padrão aprovado,
+          20/dez/2026): os totais reais da prateleira, computados
+          do registro — aeronaves, módulos, lições e questões. */}
+      {(() => {
+        const fleet = FAM_COURSES.filter((c) => !isTrainingCourse(c));
+        const totals = {
+          aircraft: fleet.length,
+          modules: fleet.reduce((a, c) => a + c.moduleCount, 0),
+          lessons: fleet.reduce((a, c) => a + c.lessonCount, 0),
+          questions: fleet.reduce((a, c) => a + c.questionCount, 0),
+        };
+        return (
+          <section className="rounded-[24px] bg-[#0b1e3a] px-5 py-5 text-white md:px-6">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
+              Shelf 02 · FAM One — Familiarização
+            </div>
+            <div className="mt-3 flex flex-wrap gap-x-8 gap-y-3">
+              {[
+                [String(totals.aircraft), 'aeronaves'],
+                [String(totals.modules), 'módulos'],
+                [String(totals.lessons), 'lições'],
+                [totals.questions.toLocaleString('en-US'), 'questões'],
+              ].map(([v, l]) => (
+                <span key={l}>
+                  <b className="block font-display text-2xl font-extrabold leading-none">{v}</b>
+                  <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                    {l}
+                  </span>
+                </span>
+              ))}
+              <span className="ml-auto max-w-xs text-[13px] leading-relaxed text-slate-300">
+                Cada curso é uma aeronave de verdade, sistema a sistema. Os módulos 0 e 1 de
+                cada curso são grátis com conta — você entra antes de pagar.
+              </span>
+            </div>
+          </section>
+        );
+      })()}
+
       {/* Familiarization ≠ certification notice — linha de aeronaves */}
       <div className="callout-amber text-sm" role="note">
         {t('fmNotCertFull')}

@@ -96,7 +96,7 @@ check('component validates payload before showing', comp.includes('isCommunitySt
 // A landing vive desde a Fase 1 (16/dez/2026) em
 // components/home/HomePage.tsx — src/app/page.tsx é o wrapper de
 // servidor da metadata.
-check('landing renders CommunityStats (dark)', fs.readFileSync('src/components/home/HomePage.tsx', 'utf8').includes('<CommunityStats variant="dark" />'));
+check('landing renders CommunityStats (light)', fs.readFileSync('src/components/home/HomePage.tsx', 'utf8').includes('<CommunityStats variant="light" />'));
 // Etapa 2 do redesign (16/dez/2026, veredicto §6 + mock): os
 // contadores crus registered/online SAÍRAM da Student Home — o bloco
 // "Around the Hangar" mostrava itens reais como portas, não

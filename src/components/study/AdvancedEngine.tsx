@@ -732,7 +732,7 @@ function AdvancedEngine({
   moduleId,
   moduleTitle,
   moduleDescription,
-  sections,
+  sections: rawSections,
   licenseId,
   backHref,
   backLabel,
@@ -744,6 +744,49 @@ function AdvancedEngine({
   // restantes famílias mantêm o molde da casa (70%, 60 s). Fonte
   // única em lib/examConfig.ts — nada de 70/60 hardcoded no motor.
   const examConfig = getExamConfig(licenseId);
+
+  // Ligação folha → banco (correção de rumo, 20/dez/2026): vindo de
+  // uma Study Sheet (?sheet=C01), o deck fica filtrado às questões
+  // cujo sheetIds inclui a folha — a prática e o mini-simulado (modo
+  // test) passam a ser DO TÓPICO da folha, como o legado ligava.
+  // Sem questões ligadas neste deck, cai no deck completo (nunca
+  // página morta). ?mode=test|practice|flashcards pré-seleciona o modo.
+  const [sheetParam] = useState<string | null>(() => {
+    if (typeof window === 'undefined') return null;
+    const v = new URLSearchParams(window.location.search).get('sheet');
+    return v ? v.trim() : null;
+  });
+  const sections = useMemo<DeckSection[]>(() => {
+    if (!sheetParam) return rawSections;
+    const want = sheetParam.toUpperCase();
+    const filtered = rawSections
+      .map((s) => ({
+        ...s,
+        questions: s.questions.filter((q) =>
+          (q.sheetIds ?? []).some((id) => String(id).trim().toUpperCase() === want),
+        ),
+      }))
+      .filter((s) => s.questions.length > 0);
+    return filtered.length > 0 ? filtered : rawSections;
+  }, [rawSections, sheetParam]);
+  const sheetFilterActive =
+    !!sheetParam &&
+    sections !== rawSections &&
+    sections.some((s) =>
+      s.questions.some((q) =>
+        (q.sheetIds ?? []).some(
+          (id) => String(id).trim().toUpperCase() === sheetParam.toUpperCase(),
+        ),
+      ),
+    );
+  const sheetQuestionCount = useMemo(
+    () =>
+      sheetFilterActive
+        ? sections.reduce((a, s) => a + s.questions.length, 0)
+        : 0,
+    [sections, sheetFilterActive],
+  );
+
   const sectionIds = useMemo(() => sections.map((s) => s.id), [sections]);
 
   const [selectedSections, setSelectedSections] = useState<string[]>(() =>
@@ -762,7 +805,11 @@ function AdvancedEngine({
   >(null);
 
   const [studyMode, setStudyMode] = useState<'flashcard' | 'practice' | 'test'>(
-    'flashcard',
+    () => {
+      if (typeof window === 'undefined') return 'flashcard';
+      const m = new URLSearchParams(window.location.search).get('mode');
+      return m === 'test' || m === 'practice' ? m : 'flashcard';
+    },
   );
 
   const [allQuestions, setAllQuestions] = useState<Question[]>([]);
@@ -1790,6 +1837,23 @@ function AdvancedEngine({
             </div>
 
           </div>
+
+          {sheetFilterActive ? (
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-[#fde68a] bg-[#fffbeb] px-4 py-3 text-sm text-amber-900">
+              <GraduationCap className="h-4 w-4 shrink-0" />
+              <p className="min-w-0 flex-1">
+                {t('stSheetFilter')}{' '}
+                <b translate="no" className="notranslate">{sheetParam}</b> ·{' '}
+                {sheetQuestionCount} {t('stSheetFilterCount')}
+              </p>
+              <Link
+                href={typeof window !== 'undefined' ? window.location.pathname : '#'}
+                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+              >
+                {t('stSheetFilterAll')}
+              </Link>
+            </div>
+          ) : null}
 
           {limitNotice ? (
             <div className="flex items-start gap-2 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">

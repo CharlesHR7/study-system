@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { SHEETS } from '@/lib/metrology/sheets.mjs';
 import { hasMetrologyAccess, sheetNeedsMetrology } from '@/lib/metrologyAccess';
 import MetrologyBuy from '@/components/metrology/MetrologyBuy';
@@ -9,6 +11,12 @@ export default async function MetrologyCoursePage() {
   const metrologyAccess = await hasMetrologyAccess();
   return (
     <div className="page-shell space-y-6">
+      <Link
+        href="/app/skills"
+        className="inline-block text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4"
+      >
+        ← Prateleira de Habilidades
+      </Link>
       <header className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-white md:px-10">
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-400">
           Metrology for Mechanics
@@ -27,7 +35,7 @@ export default async function MetrologyCoursePage() {
         </p>
         <p className="mt-2 text-sm text-slate-200">
           {metrologyAccess
-            ? 'Níveis 1–5 desbloqueados na tua conta — as 42 folhas são tuas.'
+            ? 'Níveis 1–5 desbloqueados na sua conta — as 42 folhas são suas.'
             : 'Nível 0 (6 folhas) grátis para registados. Níveis 1–5: Metrology avulso C$39,90/12 meses — add-on sobre qualquer bundle (os bundles mensais não incluem Metrology).'}
         </p>
         {metrologyAccess ? null : <MetrologyBuy />}

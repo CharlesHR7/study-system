@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { SHEETS } from '@/lib/math/sheets.mjs';
 import { hasMathAccess, sheetNeedsMath } from '@/lib/mathAccess';
 import MathBuy from '@/components/math/MathBuy';
@@ -9,6 +11,12 @@ export default async function MathCoursePage() {
   const mathAccess = await hasMathAccess();
   return (
     <div className="page-shell space-y-6">
+      <Link
+        href="/app/skills"
+        className="inline-block text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4"
+      >
+        ← Prateleira de Habilidades
+      </Link>
       <header className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-white md:px-10">
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-400">
           Math for Mechanics
@@ -24,7 +32,7 @@ export default async function MathCoursePage() {
         </p>
         <p className="mt-2 text-sm text-slate-200">
           {mathAccess
-            ? 'Níveis 1–5 desbloqueados na tua conta — as 84 folhas são tuas.'
+            ? 'Níveis 1–5 desbloqueados na sua conta — as 84 folhas são suas.'
             : 'Nível 0 (13 folhas) grátis para registados. Níveis 1–5: bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês ou só a matemática C$39,90/12 meses.'}
         </p>
         {mathAccess ? null : <MathBuy />}

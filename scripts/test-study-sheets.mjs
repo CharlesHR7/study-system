@@ -105,5 +105,52 @@ ok(fs.existsSync('src/app/study-sheets/page.tsx'), 'página pública /study-shee
 ok(fs.existsSync('src/app/study-sheets/[sheet]/page.tsx'), 'rota pública de amostra existe');
 ok(read('src/app/sitemap.ts').includes("'/study-sheets'"), 'sitemap inclui /study-sheets');
 
+// ---- 6: restauração do legado + ligação ao banco + base de erros ----
+// Correção de rumo do Charles (chamada 20/dez/2026): a folha nova
+// reembala o legado — resumão verbatim dentro, ligação ao banco
+// reconstruída dos sheetIds, base de erros documentada sem inventar
+// telemetria.
+const { extractLegacy, buildBankMap, bankLinksFor } = await import('./study-sheets-legacy.mjs');
+const bankMap = buildBankMap(process.cwd());
+let bankSum = 0;
+for (const s of sheets) {
+  const metaFile = (indexSrc.match(new RegExp(`"id":\\s*"${s.id.replace(/[-]/g, '\\-')}"[\\s\\S]*?"file":\\s*"([^"]+)"`)) || [])[1];
+  ok(!!metaFile, `${s.id}: ficheiro legado no índice`);
+  const L = extractLegacy(read(`data/compass-sheets/${metaFile}`));
+  const legacyItems = L.legacyUnits.reduce((a, u) => a + u.items.length, 0);
+  const sheetItems = (s.legacyUnits || []).reduce((a, u) => a + u.items.length, 0);
+  ok(sheetItems === legacyItems && sheetItems >= 3, `${s.id}: resumão legado restaurado (${sheetItems}/${legacyItems} itens)`);
+  ok((s.legacyConcepts || []).length === L.legacyConcepts.length, `${s.id}: conceitos legados (${(s.legacyConcepts || []).length}/${L.legacyConcepts.length})`);
+  ok((s.legacyTraps || []).length === L.legacyTraps.length, `${s.id}: pegadinhas legadas restauradas (${(s.legacyTraps || []).length}/${L.legacyTraps.length})`);
+  const expect = bankLinksFor(bankMap, s.id);
+  ok(s.bankTotal === expect.bankTotal, `${s.id}: bankTotal bate com o banco (${s.bankTotal}/${expect.bankTotal})`);
+  ok((s.bankLinks || []).length === expect.bankLinks.length, `${s.id}: bankLinks por deck`);
+  for (const b of s.bankLinks || []) {
+    ok(b.route.startsWith('/app/') && b.count > 0, `${s.id}: bankLink válido (${b.label})`);
+  }
+  bankSum += s.bankTotal || 0;
+  ok(s.errorBasis?.telemetry === 'none-central', `${s.id}: telemetria honesta (none-central)`);
+  ok(s.errorBasis?.bank?.mappedQuestions === s.bankTotal, `${s.id}: base de erros — banco`);
+  if (s.errorBasis?.official) {
+    for (const e of s.errorBasis.official.exams) {
+      ok([69.59, 74.01, 63.04].includes(e.pass), `${s.id}: taxa oficial conhecida (${e.exam} ${e.pass})`);
+    }
+  }
+}
+ok(bankSum >= 6000, `total de questões ligadas folha→banco ≥6000 (tem ${bankSum})`);
+const c01 = sheets.find((s) => s.id === 'C01');
+ok(c01.bankTotal >= 90, `C01 liga ≥90 questões (tem ${c01.bankTotal})`);
+const p05 = sheets.find((s) => s.id === 'P05');
+ok(p05.bankTotal >= 150, `P05 liga ≥150 questões (tem ${p05.bankTotal})`);
+const view = read('src/components/study-sheets/StudySheetView.tsx');
+ok(view.includes('legacyUnits') && view.includes('bankLinks'), 'leitor mostra resumão legado e ligação ao banco');
+ok(view.includes('legacyTraps'), 'leitor mostra as pegadinhas legadas');
+ok(view.includes('legacyHref'), 'leitor liga à folha legada completa');
+const engine = read('src/components/study/AdvancedEngine.tsx');
+ok(engine.includes("get('sheet')"), 'motor de prática aceita ?sheet=');
+ok(engine.includes("get('mode')"), 'motor de prática aceita ?mode=');
+const sheetPage = read('src/app/app/compass/sheets/[sheet]/page.tsx');
+ok(sheetPage.includes("legacy === '1'"), 'rota da folha serve o legado com ?legacy=1');
+
 console.log(`\n${checks} verificações, ${failures} falhas`);
 process.exit(failures ? 1 : 0);

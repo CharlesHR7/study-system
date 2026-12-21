@@ -14,6 +14,8 @@ import {
 import { checkoutReviewHref } from '@/lib/checkoutClient';
 import type { CheckoutProduct } from '@/lib/checkoutClient';
 import StudySheetsHero from '@/components/study-sheets/StudySheetsHero';
+import { pathItemsAll, publicCanOpen } from '@/lib/studySheets/pathServer';
+import HouseEntry from '@/components/study-sheets/HouseEntry';
 
 // Study Sheets — página pública (20/dez/2026, ordem do Charles:
 // produzir tudo, um único deploy). Primeira tela diz o que é; 3
@@ -55,6 +57,15 @@ export default function StudySheetsPage() {
       <SiteHeader />
       <div className="page-shell w-full flex-1 space-y-6">
         <StudySheetsHero />
+
+        {/* O caminho das casas (20/dez/2026, padrão aprovado): a
+            entrada das 4 casas — cada casa abre a sua prateleira de
+            volumes; sem conta, a amostra grátis de cada casa joga. */}
+        <HouseEntry
+          items={pathItemsAll('/study-sheets', publicCanOpen, '/study-sheets#packs')}
+          access={[]}
+          base="/study-sheets"
+        />
 
         <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
@@ -120,7 +131,10 @@ export default function StudySheetsPage() {
           </div>
         </section>
 
-        <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9">
+        <section
+          id="packs"
+          className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9"
+        >
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
             Os packs por licença
           </p>

@@ -54,8 +54,8 @@ const techFig = (title, inner, h, caption) => `<div style="margin-top:14px;backg
 // ---------- índice Compass (id → meta EN/agência/grupo) ----------
 const indexSrc = fs.readFileSync(path.join(ROOT, 'src', 'lib', 'compassSheetsIndex.ts'), 'utf-8');
 const META = {};
-for (const m of indexSrc.matchAll(/"id":\s*"([^"]+)"[\s\S]*?"title":\s*"([^"]+)"[\s\S]*?"group":\s*"([^"]+)"[\s\S]*?"agency":\s*"([^"]+)"/g)) {
-  META[m[1]] = { titleEn: m[2], group: m[3], agency: m[4] };
+for (const m of indexSrc.matchAll(/"id":\s*"([^"]+)"[\s\S]*?"file":\s*"([^"]+)"[\s\S]*?"title":\s*"([^"]+)"[\s\S]*?"group":\s*"([^"]+)"[\s\S]*?"agency":\s*"([^"]+)"/g)) {
+  META[m[1]] = { file: m[2], titleEn: m[3], group: m[4], agency: m[5] };
 }
 const GROUP_LABEL = { general: 'Standard Practices', airframe: 'Airframe', powerplant: 'Powerplant', avionics: 'Avionics', regulation: 'Regulation', maps: 'Maps', extensions: 'Extensions' };
 const AGENCY_LABEL = { ALL: 'Tronco comum', TC: 'Transport Canada', FAA: 'FAA', ANAC: 'ANAC', EASA: 'EASA' };
@@ -116,6 +116,59 @@ for (const bf of batchFiles) {
   }
 }
 
+// ---------- restauração do legado (correção de rumo, chamada 20/dez) ----------
+// As folhas novas REEMBALAM o Compass legado, não o substituem: o
+// resumão legado entra verbatim (legacyUnits/Concepts/Formulas), a
+// ligação ao banco é reconstruída dos sheetIds das questões
+// (bankLinks), e a base de erros fica documentada por folha
+// (errorBasis: oficial FAA × distratores do banco × telemetria —
+// que NÃO existe central e nunca é afirmada).
+const {
+  extractLegacy, buildBankMap, bankLinksFor, errorBasisFor, trapCoverage, summaryCarry,
+} = await import('./study-sheets-legacy.mjs');
+const bankMap = buildBankMap(ROOT);
+const audit = {};
+for (const s of sheets) {
+  const meta = META[s.id];
+  const md = fs.readFileSync(path.join(ROOT, 'data', 'compass-sheets', meta.file), 'utf8');
+  const L = extractLegacy(md);
+  const bank = bankLinksFor(bankMap, s.id);
+  s.legacyUnits = L.legacyUnits;
+  s.legacyConcepts = L.legacyConcepts;
+  s.legacyFormulas = L.legacyFormulas;
+  s.legacyTraps = L.legacyTraps;
+  s.legacyBankNote = L.legacyBankNote;
+  s.bankLinks = bank.bankLinks;
+  s.bankTotal = bank.bankTotal;
+  s.errorBasis = errorBasisFor({ ...s, _legacyTrapCount: L.legacyTraps.length }, meta, bank);
+  audit[s.id] = {
+    file: meta.file,
+    legacyUnits: L.legacyUnits.length,
+    legacyItems: L.legacyUnits.reduce((a, u) => a + u.items.length, 0),
+    legacyConcepts: L.legacyConcepts.length,
+    legacyFormulaRows: L.legacyFormulas ? (L.legacyFormulas.rows?.length || 0) + (L.legacyFormulas.items?.length || 0) : 0,
+    legacyTraps: L.legacyTraps.length,
+    subtopics: L.subtopicCount,
+    bankTotal: bank.bankTotal,
+    bankDecks: bank.bankLinks.map((d) => `${d.label} (${d.count})`),
+    trapCoverage: trapCoverage(L.legacyTraps, s),
+    summaryCarry: summaryCarry(L.legacyUnits, s),
+  };
+}
+fs.writeFileSync(path.join(SS, 'legacy-audit.json'), JSON.stringify(audit, null, 1));
+
+// ---------- fotos reais dos casos (decisão do Charles, 20/dez) ----------
+// 25 folhas com foto verificada PD/CC/OGL do registo de mídia, cada
+// uma com legenda que ensina (vês → porquê → prova) e crédito/fonte.
+// As 5 "requer clearance" ficam fora. Ficheiros em
+// public/study-sheets-cases/ — a validação abaixo confirma que
+// existem.
+const { PHOTOS } = await import('./study-sheets-photos.mjs');
+for (const s of sheets) {
+  const p = PHOTOS[s.id];
+  if (p) s.casePhoto = p;
+}
+
 // ---------- validação ----------
 const errors = [];
 const ids = new Set();
@@ -134,6 +187,15 @@ for (const s of sheets) {
   }
   const artPath = path.join(SS, 'art', s.artFile || '');
   if (!s.artFile || !fs.existsSync(artPath)) errors.push(`${s.id}: arte em falta (${s.artFile})`);
+  const legacyItems = (s.legacyUnits || []).reduce((a, u) => a + u.items.length, 0);
+  if (!s.legacyUnits?.length || legacyItems < 3) errors.push(`${s.id}: resumão legado não restaurado (${legacyItems} itens)`);
+  if (!Array.isArray(s.bankLinks) || typeof s.bankTotal !== 'number') errors.push(`${s.id}: ligação ao banco ausente`);
+  if (s.errorBasis?.telemetry !== 'none-central') errors.push(`${s.id}: base de erros sem a verdade da telemetria`);
+  if (s.casePhoto) {
+    const photoPath = path.join(ROOT, 'public', s.casePhoto.src.replace(/^\//, ''));
+    if (!fs.existsSync(photoPath)) errors.push(`${s.id}: foto do caso em falta (${s.casePhoto.src})`);
+    if (!s.casePhoto.see?.pt || !s.casePhoto.why?.pt || !s.casePhoto.exam?.pt) errors.push(`${s.id}: legenda da foto incompleta`);
+  }
 }
 for (const id of Object.keys(META)) {
   if (!ids.has(id)) errors.push(`folha Compass sem Study Sheet: ${id}`);

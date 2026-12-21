@@ -5,16 +5,18 @@ import Link from 'next/link';
 import { ArrowLeft, Check, FileText, Layers, Lock } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
-import type { SheetLicence } from '@/lib/studySheets/data';
+import { SHEET_COURSES, type SheetLicence } from '@/lib/studySheets/data';
 import {
   dueCardKeys,
   isMastered,
   loadStore,
   saveStore,
   scheduleCard,
+  sheetsProgress,
   todayStr,
   type StudySheetsStore,
 } from '@/lib/studySheets/progress';
+import CourseHeader from './CourseHeader';
 import { ROUTES } from '@/lib/routes';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -32,6 +34,7 @@ export type SheetListItem = {
   world: string;
   licences: SheetLicence[];
   free: boolean;
+  artFile: string;
   cards: { front: string; back: string }[];
 };
 
@@ -78,7 +81,34 @@ export default function StudySheetsHome({
       .filter((x): x is NonNullable<typeof x> => !!x);
   }, [store, items, today]);
 
-  const masteredCount = items.filter((i) => isMastered(store, i.id)).length;
+  // Cabeçalho de curso (20/dez/2026): o separador ativo é o curso —
+  // nome + assunto em grande, arte do tema, factos do exame quando a
+  // casa os tem, começar/continuar e contadores deste curso.
+  const courseInfo = tab === 'all' ? null : SHEET_COURSES[tab];
+  const heroId = courseInfo?.heroSheetId ?? 'C01';
+  const heroArt = items.find((i) => i.id === heroId)?.artFile ?? visible[0]?.artFile;
+  const progress = sheetsProgress(
+    store,
+    visible.map((i) => i.id),
+  );
+  const nextItem = visible.find((i) => !isMastered(store, i.id)) ?? visible[0];
+  const allMastered = visible.length > 0 && visible.every((i) => isMastered(store, i.id));
+  const ctaHref = nextItem
+    ? hasAccess(nextItem)
+      ? ROUTES.compassSheet(nextItem.slug)
+      : `/app/compass/sheets/${nextItem.slug}?locked=1`
+    : undefined;
+  const ctaLabel = allMastered
+    ? pt
+      ? 'Rever o curso'
+      : 'Review the course'
+    : progress.seen === 0 && progress.answered === 0
+      ? pt
+        ? 'Começar o curso'
+        : 'Start the course'
+      : pt
+        ? 'Continuar'
+        : 'Continue';
 
   const grade = (key: string, correct: boolean) => {
     const next = {
@@ -91,7 +121,7 @@ export default function StudySheetsHome({
   };
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="mx-auto max-w-6xl space-y-6">
       <div>
         <Button asChild variant="outline" className="btn-outline-light">
           <Link href={ROUTES.compass}>
@@ -100,21 +130,27 @@ export default function StudySheetsHome({
         </Button>
       </div>
 
-      <div>
-        <h1 className="flex items-center gap-2 text-2xl font-semibold text-[#0d213f]">
-          <FileText className="h-6 w-6 text-[#d97706]" />
-          Study Sheets
-        </h1>
-        <p className="mt-1 text-sm text-[#64748b]">
-          {pt
-            ? 'O passo 1 do método: a folha ensina → o banco treina → o simulado prova. Um tópico por folha, com o caso real, a pegadinha marcada e a revisão que volta.'
-            : 'Step 1 of the method: the sheet teaches → the bank trains → the mock proves it. One topic per sheet, with the real case, the marked trap and review that comes back.'}
-        </p>
-        <p className="mt-1 text-xs text-[#64748b]">
-          {items.length} {pt ? 'folhas' : 'sheets'} · {masteredCount}{' '}
-          {pt ? 'dominadas neste aparelho' : 'mastered on this device'}
-        </p>
-      </div>
+      <CourseHeader
+        name={courseInfo?.name ?? 'Study Sheets'}
+        subject={
+          courseInfo
+            ? pt
+              ? courseInfo.subject.pt
+              : courseInfo.subject.en
+            : pt
+              ? 'O passo 1 do método: a folha ensina → o banco treina → o simulado prova. Um tópico por folha, com o caso real, a pegadinha marcada e a revisão que volta.'
+              : 'Step 1 of the method: the sheet teaches → the bank trains → the mock proves it. One topic per sheet, with the real case, the marked trap and review that comes back.'
+        }
+        examFacts={
+          courseInfo?.examFacts ? (pt ? courseInfo.examFacts.pt : courseInfo.examFacts.en) : undefined
+        }
+        artFile={heroArt}
+        total={visible.length}
+        progress={progress}
+        ctaHref={ctaHref}
+        ctaLabel={ctaLabel}
+        pt={pt}
+      />
 
       {due.length > 0 ? (
         <section className="rounded-[24px] border border-amber-200 bg-amber-50 p-5">
