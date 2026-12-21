@@ -21,6 +21,22 @@
 // Tons: 'dark' = sobre o cartão navy dos módulos (cores
 // originais); 'light' = sobre os cartões brancos dos espaços
 // (mesma geometria, contraste ajustado).
+//
+// Escala percentual VISÍVEL (dono, 21/dez/2026 11:14 + correção
+// 12:12): grelha rotulada em 70/80/90/100% — as MESMAS linhas e
+// rótulos do ExamTrendCard do Progresso (ProgressCard), pra os
+// dois gráficos lerem igual: ver de relance onde a nota está
+// face à aprovação, sem adivinhar a altura da linha. A primeira
+// passagem (11:14) pôs a grelha só no cartão Exam Results do
+// Progresso; o dono foi conferir a página do módulo ao vivo
+// (/app/m/airframe, 12:12) e o gráfico DA FAIXA continuava sem
+// grelha — "Não tá funcionando". É ESTE componente que desenha
+// o gráfico da faixa (e o dos separadores Testes dos espaços):
+// a grelha vive aqui, uma vez, e os dois sítios renderizam a
+// mesma escala. A geometria cresceu (H 72 → 124, margem
+// esquerda pros rótulos) pra as quatro linhas caberem legíveis;
+// a escala continua 0–100 com a origem no zero — só ganhou
+// leitura, como no Progresso.
 
 import React from 'react';
 
@@ -43,18 +59,22 @@ export default function ExamEvolutionChart({
   if (points.length < 1) return null;
 
   const W = 560;
-  const H = 72;
-  const PAD_X = 6;
-  const PAD_T = 8;
-  const PAD_B = 8;
-  const plotW = W - PAD_X * 2;
+  const H = 124;
+  // PAD_L largo o bastante pra escala percentual visível à
+  // esquerda (rótulos 70/80/90/100%), como no ExamTrendCard.
+  const PAD_L = 30;
+  const PAD_R = 6;
+  const PAD_T = 12;
+  const PAD_B = 12;
+  const plotW = W - PAD_L - PAD_R;
   const plotH = H - PAD_T - PAD_B;
   const y = (pct: number) => PAD_T + plotH * (1 - Math.min(100, Math.max(0, pct)) / 100);
-  // A origem ocupa a borda esquerda (x = PAD_X); as provas dividem o
-  // resto do eixo em ordem de data, a última na borda direita.
-  const x = (i: number) => PAD_X + (plotW * (i + 1)) / points.length;
+  // A origem ocupa a borda esquerda da área de desenho
+  // (x = PAD_L); as provas dividem o resto do eixo em ordem de
+  // data, a última na borda direita.
+  const x = (i: number) => PAD_L + (plotW * (i + 1)) / points.length;
   const line = [
-    `${PAD_X.toFixed(1)},${y(0).toFixed(1)}`,
+    `${PAD_L.toFixed(1)},${y(0).toFixed(1)}`,
     ...points.map((p, i) => `${x(i).toFixed(1)},${y(p.pct).toFixed(1)}`),
   ].join(' ');
 
@@ -63,14 +83,47 @@ export default function ExamEvolutionChart({
   const passOpacity = tone === 'dark' ? 0.35 : 0.55;
   const midFill = tone === 'dark' ? '#0b1e3a' : '#ffffff';
   const captionCls = tone === 'dark' ? 'text-[#9fb3cc]' : 'text-[#64748b]';
+  // Grelha: mesma régua do ExamTrendCard (ProgressCard) — linha
+  // discreta + rótulo à esquerda; no tom escuro, branco a baixa
+  // opacidade sobre o navy e rótulo no cinza-azulado da faixa.
+  const gridStroke = tone === 'dark' ? '#ffffff' : '#e6ebf1';
+  const gridOpacity = tone === 'dark' ? 0.12 : 1;
+  const gridLabelFill = tone === 'dark' ? '#9fb3cc' : '#94a3b8';
 
   return (
     <div>
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={ariaLabel}>
+        {/* Escala percentual visível (dono, 21/dez/2026 11:14,
+            correção 12:12): grelha em 70/80/90/100% com o rótulo
+            de cada linha à esquerda — a mesma do ExamTrendCard
+            do Progresso; a marca de aprovação (tracejada)
+            desenha-se por cima da grelha. */}
+        {[70, 80, 90, 100].map((g) => (
+          <g key={g}>
+            <line
+              x1={PAD_L}
+              x2={W - PAD_R}
+              y1={y(g)}
+              y2={y(g)}
+              stroke={gridStroke}
+              strokeOpacity={gridOpacity}
+              strokeWidth="1"
+            />
+            <text
+              x={PAD_L - 5}
+              y={y(g) + 3}
+              textAnchor="end"
+              fontSize="9"
+              fill={gridLabelFill}
+            >
+              {g}%
+            </text>
+          </g>
+        ))}
         {passMark !== null && (
           <line
-            x1={PAD_X}
-            x2={W - PAD_X}
+            x1={PAD_L}
+            x2={W - PAD_R}
             y1={y(passMark)}
             y2={y(passMark)}
             stroke={passStroke}

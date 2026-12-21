@@ -251,8 +251,12 @@ export default function ModulePerformanceStrip({
   // ExamEvolutionChart (um ponto por prova qualificante, escala
   // 0–100, origem em 0%, linha tracejada na nota de corte) — desde
   // 21/dez/2026 (09:16) os separadores Testes dos espaços usam o
-  // MESMO componente em tom claro. Simples de propósito — o
-  // gráfico completo por licença vive no Progresso do espaço/conta.
+  // MESMO componente em tom claro. Desde 21/dez/2026 (12:12) o
+  // componente desenha também a grelha rotulada 70/80/90/100% —
+  // a mesma escala visível do ExamTrendCard do Progresso — pra
+  // os dois gráficos lerem igual (a primeira passagem pôs a
+  // grelha só no Progresso e o dono, ao conferir esta página ao
+  // vivo, não a viu aqui: "Não tá funcionando").
 
   const bandChip = (band: TopicBreakdownRow['band']) =>
     band === 'mastered'
