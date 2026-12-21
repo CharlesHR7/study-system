@@ -122,7 +122,7 @@ export default function CatalogPage() {
   const fam = getFamily('fam');
   const famCourses = FAM_COURSES.filter((c) => !isTrainingCourse(c));
   const trainingCourses = FAM_COURSES.filter((c) => isTrainingCourse(c));
-  const famFrom = minOneTimePrice(fam);
+  const famFrom = minOneTimePrice(fam, famCourses.map((c) => c.product));
 
   const bundlePriceLine = (product: 'bundle' | 'faa-bundle' | 'anac-bundle' | 'easa-bundle') =>
     `${ONE_TIME_PRICE[product]} · ${MONTHLY_PRICE[product]}${t('stPerMonth')}`;

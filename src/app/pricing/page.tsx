@@ -39,6 +39,7 @@ import {
   type FamilyId,
 } from '@/lib/families';
 import { FAM_COURSES, isDemoCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { purchasableFamProducts } from '@/lib/checkoutGroups';
 import { EASA_TRACKS, trackAvailability } from '@/lib/easa';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
@@ -682,7 +683,7 @@ function OnlyLicenceNote() {
 function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
   const { t } = useLang();
   const fam = getFamily('fam');
-  const famFrom = minOneTimePrice(fam);
+  const famFrom = minOneTimePrice(fam, purchasableFamProducts());
   return (
     <div className="space-y-4">
       <ShelfCaption shelf={t('shExams')} caption={t('shBuyExams')} />

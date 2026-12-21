@@ -385,10 +385,13 @@ export function famFamiliarizationQuestions(): number {
   );
 }
 
-/** Menor passe único da família ("Passes from …"). */
-export function minOneTimePrice(family: Family): string | undefined {
+/** Menor passe único da família ("Passes from …"). Com `ids`, só
+ *  esses produtos contam — a prateleira FAM de aeronaves usa-o com
+ *  os cursos de aeronave, para o "desde" não sair de um curso
+ *  Training (C$29.90) numa faixa que anuncia aeronaves (C$38.40). */
+export function minOneTimePrice(family: Family, ids?: string[]): string | undefined {
   const values = family.products
-    .filter((p) => p.oneTime)
+    .filter((p) => p.oneTime && (!ids || ids.includes(p.id)))
     .map((p) => parsePrice(p.oneTime!.price));
   if (!values.length) return undefined;
   return fmtPrice(Math.min(...values));
