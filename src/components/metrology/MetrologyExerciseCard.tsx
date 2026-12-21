@@ -63,10 +63,10 @@ export default function MetrologyExerciseCard({
   );
   const showLadder = !!onHint && mode !== 'diagnostic';
   return (
-    <article className={`rounded-[18px] border bg-white px-5 py-5 ${result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'}`}>
+    <article className={`rounded-[20px] border bg-white px-5 py-5 ${result ? (result.ok ? 'border-green-300' : 'border-red-300') : guided ? 'border-amber-200 bg-amber-50/40' : 'border-[#d7dee8]'}`}>
       <header className="mb-2 flex items-center gap-2.5">
-        <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-[#0c1f3f] font-black text-white">{i + 1}</span>
-        <span className="text-xs font-extrabold uppercase tracking-[0.1em] text-orange-700">{kind}</span>
+        <span className="grid h-8 w-8 flex-none place-items-center rounded-full bg-[#0b1e3a] font-display font-black text-white">{i + 1}</span>
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">{kind}</span>
         {locked ? <span className="text-xs font-bold text-green-700">✓ certo — trancado</span> : null}
       </header>
       <p className="mb-3 text-[17px] font-semibold text-slate-800">{ex.prompt}</p>
@@ -74,8 +74,8 @@ export default function MetrologyExerciseCard({
         <div className="mb-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: ex.svg }} />
       ) : null}
       {mode === 'sheet' && i === 0 ? (
-        <details className="metrology-no-print mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
-          <summary className="cursor-pointer font-extrabold text-[#0c1f3f]">
+        <details className="metrology-no-print mb-3 rounded-xl border border-[#d7dee8] bg-slate-50 px-4 py-3">
+          <summary className="cursor-pointer font-extrabold text-[#0b1e3a]">
             Resolução anotada — abra só depois de tentar inferir
           </summary>
           <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
@@ -89,12 +89,12 @@ export default function MetrologyExerciseCard({
         </details>
       ) : null}
       {mode === 'sheet' && (i === 1 || i === 2) && fade ? (
-        <div className="mb-3 rounded-xl border border-[#d7dee8] bg-sky-50 px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">{fade.label}:</p>
+        <div className="mb-3 rounded-xl border border-[#d7dee8] bg-slate-50 px-4 py-3">
+          <p className="font-extrabold text-[#0b1e3a]">{fade.label}:</p>
           <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
             {fade.shown.map((s, k) => (<li key={k}><StepText s={s} /></li>))}
             {Array.from({ length: fade.missing }).map((_, k) => (
-              <li key={`m${k}`} className="font-extrabold text-orange-700">
+              <li key={`m${k}`} className="font-extrabold text-[#b45309]">
                 … este passo é seu: faça no rascunho.
               </li>
             ))}
@@ -105,12 +105,12 @@ export default function MetrologyExerciseCard({
         <div className="metrology-no-print mb-3 space-y-2">
           {ladder.slice(0, hintLevel).map((rung) => (
             <div key={rung.level} className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-slate-700">
-              <p className="font-extrabold text-[#0c1f3f]">💡 Dica {rung.level}/4 · {rung.title}</p>
+              <p className="font-extrabold text-[#0b1e3a]">💡 Dica {rung.level}/4 · {rung.title}</p>
               <p className="mt-0.5">{rung.body}</p>
             </div>
           ))}
           {hintLevel < ladder.length ? (
-            <button type="button" onClick={() => onHint?.(hintLevel + 1)} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-orange-700">
+            <button type="button" onClick={() => onHint?.(hintLevel + 1)} className="rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-sm font-extrabold text-[#b45309]">
               {hintLevel === 0 ? 'Travei — ajuda aos poucos'
                 : hintLevel === 1 ? 'Ainda travado — aponta o passo'
                 : hintLevel === 2 ? 'Mostra um exemplo paralelo'
@@ -127,13 +127,23 @@ export default function MetrologyExerciseCard({
           onChange={(e) => onChange(e.target.value)}
           placeholder="só a solução · solution only"
           aria-label={`Solução do exercício ${i + 1}`}
-          className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0c1f3f] focus:border-[#0c1f3f] focus:outline-none disabled:bg-green-50 disabled:text-green-800" />
-        <b className="text-[#0c1f3f]">{ex.unit}</b>
+          className="w-[200px] max-w-[60vw] rounded-xl border-2 border-[#d7dee8] px-3.5 py-2.5 text-lg font-bold text-[#0b1e3a] focus:border-[#0b1e3a] focus:outline-none disabled:bg-green-50 disabled:text-green-800" />
+        <b className="text-[#0b1e3a]">{ex.unit}</b>
       </label>
       {result ? (
-        <p className={`metrology-no-print mt-3 rounded-xl px-4 py-3 font-semibold ${result.ok ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
-          {result.ok ? '✓ ' : '✗ '}{result.msg}
-        </p>
+        result.ok ? (
+          <div className="metrology-no-print mt-3 rounded-[12px] border border-emerald-200 bg-emerald-50 px-4 py-3">
+            <div className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-emerald-800">Por que está certa</div>
+            <p className="mt-1 text-sm font-semibold leading-relaxed text-emerald-900">✓ {result.msg}</p>
+          </div>
+        ) : result.kind === 'trap' ? (
+          <div className="metrology-no-print mt-3 rounded-[12px] border-2 border-[#f59e0b] bg-[#fef3c7] px-4 py-3">
+            <div className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#92400e]">A armadilha</div>
+            <p className="mt-1 text-sm font-semibold leading-relaxed text-[#92400e]">✗ {result.msg}</p>
+          </div>
+        ) : (
+          <p className="metrology-no-print mt-3 rounded-[12px] bg-red-100 px-4 py-3 font-semibold text-red-800">✗ {result.msg}</p>
+        )
       ) : null}
     </article>
   );

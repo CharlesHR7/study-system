@@ -58,7 +58,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
     [sheets],
   );
 
-  if (!store) return <p className="text-slate-500">A carregar o teu progresso…</p>;
+  if (!store) return <p className="text-slate-500">Carregando o seu progresso…</p>;
 
   const st = (id: string) => metrologyPeekState(store, id);
   const mastered = sheets.filter((s) => st(s.id).mastered).length;
@@ -67,7 +67,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
     return !s.locked && x.mastered && x.due && x.due <= metrologyToday();
   }).length;
 
-  // Pacote do dia: construído das folhas desbloqueadas e guardado
+  // Pacote do dia: construído das folhas desbloqueadas e salvo
   // por data (recalcular só enquanto nada foi feito hoje).
   const today = metrologyToday();
   let pkg = store.daily[today];
@@ -124,7 +124,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
     saveMetrologyStore(store2);
     const start = sheets.find((s) => s.id === place.startId);
     setDiagResult(
-      `Diagnóstico: ${place.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — ${checkpoints.map((c) => `Folha ${c.sheetId}: ${c.passed ? '✓' : 'limite aqui'}`).join(' · ')}. ${place.reason} Partida: Folha ${place.startId} · ${start?.title ?? ''}${start?.locked ? ' (faz parte do curso completo — o Nível 0 continua grátis registado)' : ''}.`,
+      `Diagnóstico: ${place.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — ${checkpoints.map((c) => `Folha ${c.sheetId}: ${c.passed ? '✓' : 'limite aqui'}`).join(' · ')}. ${place.reason} Partida: Folha ${place.startId} · ${start?.title ?? ''}${start?.locked ? ' (faz parte do curso completo — o Nível 0 continua grátis registrado)' : ''}.`,
     );
     setDiag(null);
     setRefresh((r) => r + 1);
@@ -148,30 +148,33 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
 
   return (
     <div className="space-y-6">
-      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
+      <section className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8">
         <div className="flex flex-wrap gap-3.5">
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">{mastered}/{sheets.length}</b>
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">{mastered}/{sheets.length}</b>
             <span className="text-sm text-slate-500">folhas dominadas</span>
           </div>
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">{metrologyStreak(store)} 🔥</b>
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">{metrologyStreak(store)} 🔥</b>
             <span className="text-sm text-slate-500">dias seguidos</span>
           </div>
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">{due}</b>
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">{due}</b>
             <span className="text-sm text-slate-500">revisões hoje</span>
           </div>
         </div>
-        <div className="mt-4 h-3 overflow-hidden rounded-full border border-[#d7dee8] bg-slate-50">
+        <div className="mt-4 h-2 overflow-hidden rounded-full bg-[#e7e2d4]">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-orange-500 to-amber-400 transition-all"
+            className="h-full rounded-full bg-amber-500 transition-all"
             style={{ width: `${(mastered / sheets.length) * 100}%` }}
           />
         </div>
 
-        <div className="mt-4 rounded-2xl border border-[#d7dee8] px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">
+        <p className="mt-2 text-[12px] font-bold text-[#0b1e3a]">
+          {Math.round((mastered / sheets.length) * 100)}% dominado · {mastered}/{sheets.length} folhas
+        </p>
+        <div className="mt-4 rounded-[20px] border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0b1e3a]">
             📦 Pacote de hoje · ~{pkg.totalMinutes} min {pkgDone ? '— feito ✓ vitória do dia' : ''}
           </p>
           <ul className="mt-1 space-y-1.5 text-sm text-slate-700">
@@ -187,7 +190,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                   <Link href={`/app/metrology/${it.sheetId}?mode=short`} className="rounded-full border-2 border-[#d7dee8] bg-white px-3 py-0.5 text-sm font-extrabold text-slate-600">Começar</Link>
                 ) : null}
                 {!it.done && (it.kind === 'new' || it.kind === 'confirm') && it.sheetId ? (
-                  <Link href={`/app/metrology/${it.sheetId}`} className="rounded-full bg-[#0c1f3f] px-3 py-0.5 text-sm font-extrabold text-white">Começar</Link>
+                  <Link href={`/app/metrology/${it.sheetId}`} className="rounded-full bg-[#0b1e3a] px-3 py-0.5 text-sm font-extrabold text-white">Começar</Link>
                 ) : null}
               </li>
             ))}
@@ -215,8 +218,8 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
           )}
         </div>
 
-        <div className="mt-3 rounded-2xl border border-[#d7dee8] px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">Diagnóstico de partida</p>
+        <div className="mt-3 rounded-[20px] border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0b1e3a]">Diagnóstico de partida</p>
           <p className="mt-1 text-sm text-slate-600">
             {store.diagnostic
               ? `Último diagnóstico (${store.diagnostic.date}): ${store.diagnostic.passed}/${METROLOGY_CHECKPOINTS.length} checkpoints — partida recomendada na Folha ${store.diagnostic.startId}. ${store.diagnostic.reason}`
@@ -236,7 +239,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
               </p>
               {diag.map((d, i) => (
                 <div key={`${d.sheet.id}-${i}`}>
-                  <p className="text-sm font-extrabold text-orange-700">
+                  <p className="text-sm font-extrabold text-[#b45309]">
                     Item {i + 1}/12 · padrão da Folha {d.sheet.id}
                   </p>
                   <MetrologyExerciseCard
@@ -246,7 +249,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                   />
                 </div>
               ))}
-              <button onClick={finishDiagnostic} className="rounded-full bg-[#0c1f3f] px-6 py-3 font-extrabold text-white">
+              <button onClick={finishDiagnostic} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white">
                 Ver onde começo
               </button>
             </div>
@@ -256,9 +259,9 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
 
       <details
         open={mastered === 0 && !sheets.some((s) => st(s.id).attempts)}
-        className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8"
+        className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8"
       >
-        <summary className="cursor-pointer text-xl font-extrabold text-[#0c1f3f]">
+        <summary className="cursor-pointer font-display text-xl font-extrabold text-[#0b1e3a]">
           Como funciona <small className="text-sm font-semibold text-slate-500">How it works</small>
         </summary>
         <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-slate-700">
@@ -282,7 +285,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
           <li>
             <b>Correção até 100%:</b> conferir só assinala o erro e o tipo; você corrige só a
             parte errada. A solução só abre após a 2ª falha no item. A <b>1ª tentativa fica
-            registada à parte</b> — é ela que conta para o domínio.
+            registrada à parte</b> — é ela que conta para o domínio.
           </li>
           <li>
             <b>Domínio = 6/7 sozinho em 2 dias diferentes</b>, números novos. Depois, revisão
@@ -291,11 +294,11 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
         </ol>
       </details>
 
-      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
-        <p className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">
+      <section className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8">
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           Telemetria local · só neste aparelho
         </p>
-        <h2 className="mt-1 text-xl font-extrabold text-[#0c1f3f]">Onde o material trava</h2>
+        <h2 className="mt-1 font-display text-xl font-extrabold text-[#0b1e3a]">Onde o material trava</h2>
         {tele.length ? (
           <>
             <ul className="mt-2 space-y-1 text-sm text-slate-700">
@@ -319,7 +322,7 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
           </>
         ) : (
           <p className="mt-1 text-sm text-slate-500">
-            Ainda sem dados. Cada folha regista tempo, erros por tipo e dicas usadas — aqui,
+            Ainda sem dados. Cada folha registra tempo, erros por tipo e dicas usadas — aqui,
             nunca num servidor.
           </p>
         )}
@@ -338,11 +341,11 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
         const doneInLevel = inLevel.filter((s) => st(s.id).mastered).length;
         return (
           <section key={lv}>
-            <h2 className="text-xl font-extrabold text-[#0c1f3f]">
+            <h2 className="font-display text-xl font-extrabold text-[#0b1e3a]">
               {lv}{' '}
               <small className="text-sm font-semibold text-slate-500">
                 {doneInLevel}/{inLevel.length}
-                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registado'}
+                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registrado'}
               </small>
             </h2>
             <div className="mt-3 grid gap-2.5">
@@ -357,13 +360,13 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                           ? 'bg-green-600 text-white'
                           : sh.locked
                             ? 'bg-slate-100 text-slate-400'
-                            : 'bg-sky-50 text-[#0c1f3f]'
+                            : 'bg-slate-50 text-[#0b1e3a]'
                       }`}
                     >
                       {s.mastered ? '✓' : sh.locked ? '🔒' : idx + 1}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <b className="block text-[#0c1f3f]">
+                      <b className="block text-[#0b1e3a]">
                         Folha {sh.id} · {sh.title}
                       </b>
                       <small className="text-slate-500">
@@ -386,27 +389,27 @@ export default function MetrologyMap({ sheets }: { sheets: MetrologySheetMeta[] 
                     {sh.locked ? (
                       <button
                         onClick={() => setBuyFor(buyFor === sh.id ? null : sh.id)}
-                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 text-left hover:border-slate-300"
+                        className="flex w-full items-center gap-3.5 rounded-[20px] border border-[#d7dee8] bg-white px-4 py-3.5 text-left shadow-[0_8px_28px_rgba(13,33,63,0.05)] hover:border-amber-300"
                       >
                         {inner}
                       </button>
                     ) : (
                       <Link
                         href={`/app/metrology/${sh.id}`}
-                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 hover:border-slate-300"
+                        className="flex w-full items-center gap-3.5 rounded-[20px] border border-[#d7dee8] bg-white px-4 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] hover:border-amber-300"
                       >
                         {inner}
                       </Link>
                     )}
                     {sh.locked && buyFor === sh.id ? (
-                      <div className="mt-2 rounded-2xl border border-orange-200 bg-orange-50 px-5 py-4">
-                        <p className="font-bold text-[#0c1f3f]">
+                      <div className="mt-2 rounded-[20px] border-2 border-[#f59e0b] bg-[#fef3c7] px-5 py-4">
+                        <p className="font-bold text-[#0b1e3a]">
                           A Folha {sh.id} faz parte dos níveis 1–5 do Metrology for Mechanics.
                         </p>
                         <p className="mt-1 text-sm text-slate-600">
                           Curso completo (42 folhas): C$39,90 por 12 meses, avulso — add-on sobre
                           qualquer bundle (os bundles mensais não incluem Metrology). O Nível 0
-                          continua grátis para registados.
+                          continua grátis para registrados.
                         </p>
                         <MetrologyBuy />
                       </div>

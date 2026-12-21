@@ -17,11 +17,11 @@ export default async function MetrologyCoursePage() {
       >
         ← Prateleira de Habilidades
       </Link>
-      <header className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-white md:px-10">
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-400">
+      <header className="rounded-[24px] bg-[#0b1e3a] px-5 py-8 text-white md:px-10">
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
           Metrology for Mechanics
         </p>
-        <h1 className="mt-3 text-3xl font-extrabold md:text-4xl">
+        <h1 className="mt-3 font-display text-3xl font-black tracking-tight md:text-4xl">
           Medir como profissional, folha a folha.
         </h1>
         <p className="mt-3 max-w-2xl text-slate-200">
@@ -36,7 +36,7 @@ export default async function MetrologyCoursePage() {
         <p className="mt-2 text-sm text-slate-200">
           {metrologyAccess
             ? 'Níveis 1–5 desbloqueados na sua conta — as 42 folhas são suas.'
-            : 'Nível 0 (6 folhas) grátis para registados. Níveis 1–5: Metrology avulso C$39,90/12 meses — add-on sobre qualquer bundle (os bundles mensais não incluem Metrology).'}
+            : 'Nível 0 (6 folhas) grátis para registrados. Níveis 1–5: Metrology avulso C$39,90/12 meses — add-on sobre qualquer bundle (os bundles mensais não incluem Metrology).'}
         </p>
         {metrologyAccess ? null : <MetrologyBuy />}
       </header>

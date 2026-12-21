@@ -12,10 +12,10 @@ export default function EnglishBuy() {
   }
   return (
     <div className="mt-4 flex flex-wrap gap-3">
-      <button disabled={!!busy} onClick={() => buy('english-bundle', 'monthly')} className="rounded-full bg-orange-500 px-5 py-2.5 font-bold text-white disabled:opacity-60">
+      <button disabled={!!busy} onClick={() => buy('english-bundle', 'monthly')} className="rounded-full bg-amber-500 px-5 py-2.5 font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-60">
         Bundle Licença M + Inglês — C$14,90/mês
       </button>
-      <button disabled={!!busy} onClick={() => buy('english', 'one-time')} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-bold text-white disabled:opacity-60">
+      <button disabled={!!busy} onClick={() => buy('english', 'one-time')} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-bold text-white disabled:opacity-60">
         Só o inglês — C$39,90 / 12 meses
       </button>
       {err ? <p className="w-full text-sm text-red-700">{err}</p> : null}

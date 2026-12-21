@@ -136,15 +136,15 @@ export default function MathReview({
   return (
     <section className="space-y-3.5">
       <header>
-        <p className="text-sm font-extrabold text-orange-700">Revisão espaçada · 1→3→7→14→30 dias</p>
-        <h2 className="mt-1 text-2xl font-extrabold text-[#0c1f3f]">Revisão de hoje</h2>
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Revisão espaçada · 1→3→7→14→30 dias</p>
+        <h2 className="mt-1 font-display text-2xl font-extrabold text-[#0b1e3a]">Revisão de hoje</h2>
         <p className="mt-1 text-slate-700">
           Um exercício novo de cada padrão devido A 1ª tentativa manda: acertou sozinho, o intervalo cresce; errou, volta amanhã. Depois corrija só os assinalados até 100% — a solução só aparece após a 2ª falha.
         </p>
       </header>
       {items.map((it, i) => (
         <div key={it.seed} className="space-y-1.5">
-          <p className="font-extrabold text-orange-700">
+          <p className="font-extrabold text-[#b45309]">
             Folha {it.sheet.id} · {it.sheet.title} · semente {it.seed}
           </p>
           <MathExerciseCard
@@ -170,14 +170,14 @@ export default function MathReview({
       <div className="flex">
         <button
           onClick={check}
-          className="flex-1 rounded-full bg-[#0c1f3f] px-6 py-4 text-lg font-extrabold text-white"
+          className="flex-1 rounded-full bg-[#0b1e3a] px-6 py-4 text-lg font-extrabold text-white"
         >
           {phase === 'done' ? 'Voltar ao mapa' : phase === 'first' ? 'Conferir revisão' : 'Corrigi — verificar os assinalados'}
         </button>
       </div>
       {results ? (
-        <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-5 shadow-sm">
-          <h3 className="text-xl font-extrabold text-[#0c1f3f]">
+        <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <h3 className="font-display text-xl font-extrabold text-[#0b1e3a]">
             Revisão (1ª tentativa): {firstScore ?? score}/{items.length}{phase === 'done' ? ' · corrigida até 100%' : ''}
           </h3>
           <p className="mt-1 text-slate-700">

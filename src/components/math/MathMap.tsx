@@ -40,7 +40,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
     [sheets],
   );
 
-  if (!store) return <p className="text-slate-500">A carregar o teu progresso…</p>;
+  if (!store) return <p className="text-slate-500">Carregando o seu progresso…</p>;
 
   const st = (id: string) => store.sheets[id];
   const mastered = sheets.filter((s) => st(s.id)?.mastered).length;
@@ -111,44 +111,47 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8">
+      <section className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8">
         <div className="flex flex-wrap gap-3.5">
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">
               {mastered}/{sheets.length}
             </b>
             <span className="text-sm text-slate-500">folhas dominadas</span>
           </div>
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">{mathStreak(store)} 🔥</b>
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">{mathStreak(store)} 🔥</b>
             <span className="text-sm text-slate-500">dias seguidos</span>
           </div>
-          <div className="min-w-[120px] rounded-2xl border border-[#d7dee8] px-5 py-3">
-            <b className="block text-2xl text-[#0c1f3f]">{due}</b>
+          <div className="min-w-[120px] rounded-[20px] border border-[#d7dee8] px-5 py-3">
+            <b className="block font-display text-2xl font-extrabold text-[#0b1e3a]">{due}</b>
             <span className="text-sm text-slate-500">revisões hoje</span>
           </div>
         </div>
-        <div className="mt-4 h-3 overflow-hidden rounded-full border border-[#d7dee8] bg-slate-50">
+        <div className="mt-4 h-2 overflow-hidden rounded-full bg-[#e7e2d4]">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-orange-500 to-amber-400 transition-all"
+            className="h-full rounded-full bg-amber-500 transition-all"
             style={{ width: `${(mastered / sheets.length) * 100}%` }}
           />
         </div>
-        <p className="mt-4 rounded-2xl bg-sky-50 px-4 py-3 font-semibold text-[#0c1f3f]">
+        <p className="mt-2 text-[12px] font-bold text-[#0b1e3a]">
+          {Math.round((mastered / sheets.length) * 100)}% dominado · {mastered}/{sheets.length} folhas
+        </p>
+        <p className="mt-4 rounded-[20px] bg-slate-50 px-4 py-3 font-semibold text-[#0b1e3a]">
           {nextStep}
         </p>
-        <div className="mt-3 rounded-2xl border border-[#d7dee8] px-4 py-3">
-          <p className="font-extrabold text-[#0c1f3f]">📦 Pacote de hoje · ~20 min {dailyDone ? '— feito ✓ vitória do dia' : ''}</p>
+        <div className="mt-3 rounded-[20px] border border-[#d7dee8] px-4 py-3">
+          <p className="font-extrabold text-[#0b1e3a]">📦 Pacote de hoje · ~20 min {dailyDone ? '— feito ✓ vitória do dia' : ''}</p>
           <p className="mt-1 text-sm text-slate-600">
-            1 folha nova (≈12 min){confirmDue.length ? ` + confirmação da Folha ${confirmDue[0].id}` : ''} + {dailyReviews.length} revisão(ões) curta(s) (≈1–2 min cada). Fechar o pacote é a vitória do dia — mais que isso é bónus, não obrigação.
+            1 folha nova (≈12 min){confirmDue.length ? ` + confirmação da Folha ${confirmDue[0].id}` : ''} + {dailyReviews.length} revisão(ões) curta(s) (≈1–2 min cada). Fechar o pacote é a vitória do dia — mais que isso é bônus, não obrigação.
           </p>
           <div className="mt-2 flex flex-wrap gap-2">
-            {confirmDue[0] ? (<Link href={`/app/math/${confirmDue[0].id}`} className="rounded-full bg-amber-500 px-4 py-1.5 text-sm font-extrabold text-white">Confirmar: Folha {confirmDue[0].id}</Link>) : null}
-            {effectiveNext ? (<Link href={`/app/math/${effectiveNext.id}`} onClick={planDaily} className="rounded-full bg-[#0c1f3f] px-4 py-1.5 text-sm font-extrabold text-white">Nova: Folha {effectiveNext.id} · {effectiveNext.title}</Link>) : null}
+            {confirmDue[0] ? (<Link href={`/app/math/${confirmDue[0].id}`} className="rounded-full bg-amber-500 px-4 py-1.5 text-sm font-extrabold text-[#0b1e3a] hover:bg-amber-400">Confirmar: Folha {confirmDue[0].id}</Link>) : null}
+            {effectiveNext ? (<Link href={`/app/math/${effectiveNext.id}`} onClick={planDaily} className="rounded-full bg-[#0b1e3a] px-4 py-1.5 text-sm font-extrabold text-white">Nova: Folha {effectiveNext.id} · {effectiveNext.title}</Link>) : null}
             {!anyAttempt && !store.placement ? (
               <button onClick={startDiagnostic} className="rounded-full border-2 border-[#d7dee8] bg-white px-4 py-1.5 text-sm font-extrabold text-slate-600">Diagnóstico rápido (6 exercícios)</button>
             ) : null}
-            {store.placement ? <span className="rounded-full bg-sky-50 px-4 py-1.5 text-sm font-bold text-[#0c1f3f]">Partida pelo diagnóstico: Folha {store.placement.sheetId}</span> : null}
+            {store.placement ? <span className="rounded-full bg-[#fef3c7] px-4 py-1.5 text-sm font-bold text-[#92400e]">Partida pelo diagnóstico: Folha {store.placement.sheetId}</span> : null}
           </div>
           {diagResult ? <p className="mt-2 rounded-xl bg-green-50 px-3 py-2 text-sm font-semibold text-green-800">{diagResult}</p> : null}
           {diag ? (
@@ -156,18 +159,18 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
               <p className="text-sm font-semibold text-slate-600">Diagnóstico: 6 exercícios solo, sem ajuda, do fácil ao difícil. Errou não é nota — só marca onde começar, um passo abaixo do limite.</p>
               {diag.map((d, i) => (
                 <div key={d.sheetId}>
-                  <p className="text-sm font-extrabold text-orange-700">Sonda {i + 1}/6 · padrão da Folha {d.sheetId}</p>
+                  <p className="text-sm font-extrabold text-[#b45309]">Sonda {i + 1}/6 · padrão da Folha {d.sheetId}</p>
                   <MathExerciseCard ex={d as never} i={i} mode="review" value={diagAnswers[i] || ''}
                     onChange={(v) => setDiagAnswers((a) => { const c = [...a]; c[i] = v; return c; })} />
                 </div>
               ))}
-              <button onClick={finishDiagnostic} className="rounded-full bg-[#0c1f3f] px-6 py-3 font-extrabold text-white">Ver onde começo</button>
+              <button onClick={finishDiagnostic} className="rounded-full bg-[#0b1e3a] px-6 py-3 font-extrabold text-white">Ver onde começo</button>
             </div>
           ) : null}
         </div>
         {struggling.length ? (
           <div className="mt-3">
-            <p className="text-sm font-extrabold uppercase tracking-wide text-orange-700">
+            <p className="text-sm font-extrabold uppercase tracking-wide text-[#b45309]">
               Para reforçar
             </p>
             <div className="mt-1.5 flex flex-wrap gap-2">
@@ -175,7 +178,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                 <Link
                   key={s.id}
                   href={`/app/math/${s.id}`}
-                  className="rounded-full border-2 border-amber-300 bg-amber-50 px-4 py-1.5 text-sm font-bold text-[#0c1f3f]"
+                  className="rounded-full border-2 border-amber-300 bg-amber-50 px-4 py-1.5 text-sm font-bold text-[#0b1e3a]"
                 >
                   Folha {s.id} · {s.title} — melhor sozinho {st(s.id)?.bestSolo ?? '—'}/7
                 </Link>
@@ -185,7 +188,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
         ) : null}
         <div className="mt-4 flex flex-wrap gap-2.5">
           {effectiveNext ? (
-            <Link href={`/app/math/${effectiveNext.id}`} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white">
+            <Link href={`/app/math/${effectiveNext.id}`} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-extrabold text-white">
               Continuar: Folha {effectiveNext.id} · {effectiveNext.title}
             </Link>
           ) : null}
@@ -199,9 +202,9 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
 
       <details
         open={mastered === 0 && !sheets.some((s) => st(s.id)?.attempts)}
-        className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-6 shadow-sm md:px-8"
+        className="rounded-[24px] border border-[#d7dee8] bg-white px-5 py-6 shadow-[0_8px_28px_rgba(13,33,63,0.05)] md:px-8"
       >
-        <summary className="cursor-pointer text-xl font-extrabold text-[#0c1f3f]">
+        <summary className="cursor-pointer font-display text-xl font-extrabold text-[#0b1e3a]">
           Como funciona <small className="text-sm font-semibold text-slate-500">How it works</small>
         </summary>
         <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-slate-700">
@@ -217,7 +220,7 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
           </li>
           <li>
             Verificar só <b>assinala os erros</b>: corrija só os errados até 100% (solução só após
-            a 2ª falha). A <b>1ª tentativa</b> fica registada à parte.
+            a 2ª falha). A <b>1ª tentativa</b> fica registrada à parte.
           </li>
           <li>
             <b>Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes</b>, números novos. Depois
@@ -236,11 +239,11 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
         const doneInLevel = inLevel.filter((s) => st(s.id)?.mastered).length;
         return (
           <section key={lv}>
-            <h2 className="text-xl font-extrabold text-[#0c1f3f]">
+            <h2 className="font-display text-xl font-extrabold text-[#0b1e3a]">
               {lv}{' '}
               <small className="text-sm font-semibold text-slate-500">
                 {doneInLevel}/{inLevel.length}
-                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registado'}
+                {inLevel[0]?.locked ? ' · 🔒 curso completo' : ' · grátis registrado'}
               </small>
             </h2>
             <div className="mt-3 grid gap-2.5">
@@ -255,20 +258,20 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                           ? 'bg-green-600 text-white'
                           : sh.locked
                             ? 'bg-slate-100 text-slate-400'
-                            : 'bg-sky-50 text-[#0c1f3f]'
+                            : 'bg-slate-50 text-[#0b1e3a]'
                       }`}
                     >
                       {s?.mastered ? '✓' : sh.locked ? '🔒' : idx + 1}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <b className="block text-[#0c1f3f]">
+                      <b className="block text-[#0b1e3a]">
                         Folha {sh.id} · {sh.title}
                       </b>
                       <small className="text-slate-500">
                         {sh.level} · {sh.en}
                         {s?.attempts ? ` · melhor sozinho ${s.bestSolo ?? '—'}/7` : ''}
                         {s && !s.mastered && mathMasteryDays(s).length === 1
-                          ? ` · ✅ 1.º dia de domínio — confirmar ${s.due && s.due <= mathToday() ? 'hoje' : s.due ?? ''}`
+                          ? ` · ✅ 1º dia de domínio — confirmar ${s.due && s.due <= mathToday() ? 'hoje' : s.due ?? ''}`
                           : s?.due && s.mastered
                             ? ` · revisão ${s.due <= mathToday() ? 'hoje' : s.due}`
                             : ''}
@@ -283,28 +286,28 @@ export default function MathMap({ sheets }: { sheets: MathSheetMeta[] }) {
                     {sh.locked ? (
                       <button
                         onClick={() => setBuyFor(buyFor === sh.id ? null : sh.id)}
-                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 text-left hover:border-slate-300"
+                        className="flex w-full items-center gap-3.5 rounded-[20px] border border-[#d7dee8] bg-white px-4 py-3.5 text-left shadow-[0_8px_28px_rgba(13,33,63,0.05)] hover:border-amber-300"
                       >
                         {inner}
                       </button>
                     ) : (
                       <Link
                         href={`/app/math/${sh.id}`}
-                        className="flex w-full items-center gap-3.5 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3.5 hover:border-slate-300"
+                        className="flex w-full items-center gap-3.5 rounded-[20px] border border-[#d7dee8] bg-white px-4 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)] hover:border-amber-300"
                       >
                         {inner}
                       </Link>
                     )}
                     {sh.locked && buyFor === sh.id ? (
-                      <div className="mt-2 rounded-2xl border border-orange-200 bg-orange-50 px-5 py-4">
-                        <p className="font-bold text-[#0c1f3f]">
+                      <div className="mt-2 rounded-[20px] border-2 border-[#f59e0b] bg-[#fef3c7] px-5 py-4">
+                        <p className="font-bold text-[#0b1e3a]">
                           A Folha {sh.id} faz parte dos níveis 1–5 do Math for Mechanics.
                         </p>
                         <p className="mt-1 text-sm text-slate-600">
                           Curso completo (84 folhas): bundle Licença M + Math C$14,90/mês,
                           bundle completo Licença M + English + Math C$16,90/mês, ou só a
                           matemática C$39,90 por 12 meses. O Nível 0 continua
-                          grátis para registados.
+                          grátis para registrados.
                         </p>
                         <MathBuy />
                       </div>

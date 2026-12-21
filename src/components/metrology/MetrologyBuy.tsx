@@ -23,7 +23,7 @@ export default function MetrologyBuy() {
       <button
         disabled={busy}
         onClick={buy}
-        className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-bold text-white disabled:opacity-60"
+        className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-bold text-white disabled:opacity-60"
       >
         Metrology for Mechanics — C$39,90 / 12 meses
       </button>

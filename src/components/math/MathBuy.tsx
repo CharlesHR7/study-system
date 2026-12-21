@@ -26,21 +26,21 @@ export default function MathBuy() {
       <button
         disabled={!!busy}
         onClick={() => buy('licence-math-bundle', 'monthly')}
-        className="rounded-full bg-orange-500 px-5 py-2.5 font-bold text-white disabled:opacity-60"
+        className="rounded-full bg-amber-500 px-5 py-2.5 font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-60"
       >
         Bundle Licença M + Math — C$14,90/mês
       </button>
       <button
         disabled={!!busy}
         onClick={() => buy('math-bundle', 'monthly')}
-        className="rounded-full border border-orange-300 bg-white/10 px-5 py-2.5 font-bold text-inherit disabled:opacity-60"
+        className="rounded-full border border-amber-300 bg-white/10 px-5 py-2.5 font-bold text-inherit disabled:opacity-60"
       >
         Bundle completo Licença M + English + Math — C$16,90/mês
       </button>
       <button
         disabled={!!busy}
         onClick={() => buy('math', 'one-time')}
-        className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-bold text-white disabled:opacity-60"
+        className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-bold text-white disabled:opacity-60"
       >
         Só a matemática — C$39,90 / 12 meses
       </button>

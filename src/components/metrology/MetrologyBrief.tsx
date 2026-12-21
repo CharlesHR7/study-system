@@ -9,11 +9,11 @@ import { briefForSheet } from '@/lib/metrology/briefs.mjs';
 export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
   const b = briefForSheet(sheet);
   return (
-    <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-4 shadow-sm">
-      <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">
+    <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-4 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+      <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
         Brief da ferramenta · Tool brief
       </span>
-      <h2 className="mt-1 text-xl font-extrabold text-[#0c1f3f]">
+      <h2 className="mt-1 font-display text-xl font-extrabold text-[#0b1e3a]">
         {b.name} <small className="text-sm font-semibold text-slate-500">· {b.en}</small>
       </h2>
       <p className="mt-1 font-semibold text-slate-800">{b.what}</p>
@@ -21,7 +21,7 @@ export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
         className="mt-3 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full"
         dangerouslySetInnerHTML={{ __html: b.svg }}
       />
-      <h3 className="mt-4 font-extrabold text-[#0c1f3f]">Partes · Parts</h3>
+      <h3 className="mt-4 font-extrabold text-[#0b1e3a]">Partes · Parts</h3>
       <div className="mt-1 overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
@@ -35,8 +35,8 @@ export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
           <tbody>
             {b.parts.map((p, i) => (
               <tr key={i} className="border-t border-slate-100 align-top">
-                <td className="py-1.5 pr-2 font-bold text-orange-700">{i + 1}</td>
-                <td className="py-1.5 pr-2 font-bold text-[#0c1f3f]">{p[0]}</td>
+                <td className="py-1.5 pr-2 font-bold text-[#b45309]">{i + 1}</td>
+                <td className="py-1.5 pr-2 font-bold text-[#0b1e3a]">{p[0]}</td>
                 <td className="py-1.5 pr-2 text-slate-600">{p[1]}</td>
                 <td className="py-1.5 text-slate-700">{p[2]}</td>
               </tr>
@@ -44,7 +44,7 @@ export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
           </tbody>
         </table>
       </div>
-      <h3 className="mt-4 font-extrabold text-[#0c1f3f]">
+      <h3 className="mt-4 font-extrabold text-[#0b1e3a]">
         Como ler, passo a passo · How to read it
       </h3>
       <ol className="mt-1 list-decimal space-y-1.5 pl-5 text-slate-700">
@@ -52,7 +52,7 @@ export default function MetrologyBrief({ sheet }: { sheet: MetrologySheet }) {
           <li key={i}>{s}</li>
         ))}
       </ol>
-      <h3 className="mt-4 font-extrabold text-[#0c1f3f]">Cuidados · Watch out</h3>
+      <h3 className="mt-4 font-extrabold text-[#0b1e3a]">Cuidados · Watch out</h3>
       <ul className="mt-1 list-disc space-y-1.5 pl-5 text-slate-700">
         {b.care.map((s, i) => (
           <li key={i}>{s}</li>

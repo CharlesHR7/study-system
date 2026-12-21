@@ -17,11 +17,11 @@ export default async function MathCoursePage() {
       >
         ← Prateleira de Habilidades
       </Link>
-      <header className="rounded-[30px] bg-[#0c1f3f] px-5 py-8 text-white md:px-10">
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-400">
+      <header className="rounded-[24px] bg-[#0b1e3a] px-5 py-8 text-white md:px-10">
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
           Math for Mechanics
         </p>
-        <h1 className="mt-3 text-3xl font-extrabold md:text-4xl">
+        <h1 className="mt-3 font-display text-3xl font-black tracking-tight md:text-4xl">
           A matemática que as provas cobram, folha a folha.
         </h1>
         <p className="mt-3 max-w-2xl text-slate-200">
@@ -33,7 +33,7 @@ export default async function MathCoursePage() {
         <p className="mt-2 text-sm text-slate-200">
           {mathAccess
             ? 'Níveis 1–5 desbloqueados na sua conta — as 84 folhas são suas.'
-            : 'Nível 0 (13 folhas) grátis para registados. Níveis 1–5: bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês ou só a matemática C$39,90/12 meses.'}
+            : 'Nível 0 (13 folhas) grátis para registrados. Níveis 1–5: bundle Licença M + Math C$14,90/mês, bundle completo Licença M + English + Math C$16,90/mês ou só a matemática C$39,90/12 meses.'}
         </p>
         {mathAccess ? null : <MathBuy />}
       </header>

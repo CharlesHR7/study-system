@@ -24,7 +24,7 @@ import './metrology.css';
 // pergunta→apontar o passo→exemplo paralelo→solução; verificar só
 // assinala erro+tipo sem revelar resposta, corrige só os errados
 // até 100% (solução de um item só após a 2ª falha nele), 1ª
-// tentativa registada à parte; domínio = 6/7 solo na 1ª tentativa
+// tentativa registrada à parte; domínio = 6/7 solo na 1ª tentativa
 // em 2 dias diferentes, números novos; 2 falhas = recuar um
 // padrão com conjunto curto; telemetria local por folha.
 // mode 'sample': amostra pública sem conta — joga e corrige igual,
@@ -80,7 +80,7 @@ export default function MetrologySheetPlayer({
     [sheet, seed, mode],
   );
   if (!sheet) return <p className="text-slate-600">Folha não encontrada.</p>;
-  if (!seed) return <p className="text-slate-500">A preparar a folha…</p>;
+  if (!seed) return <p className="text-slate-500">Preparando a folha…</p>;
 
   function newAttempt() {
     if (answers.some((a) => a.trim() !== '') && phase === 'first' &&
@@ -128,7 +128,7 @@ export default function MetrologySheetPlayer({
       if (mode === 'sample') {
         const split = `Guiados ${sc.guided}/3 · Sozinho ${sc.solo}/7 (1ª tentativa)`;
         msg = sc.qualifies
-          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. Crie a conta grátis: o Nível 0 inteiro é grátis para registados.' + correctionNote }
+          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. Crie a conta grátis: o Nível 0 inteiro é grátis para registrados.' + correctionNote }
           : { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'O domínio pede 6 dos 7 sozinho na 1ª tentativa, em 2 dias diferentes — os guiados não mascaram, e acerto com a solução vista não conta solo.' + correctionNote };
       } else if (mode === 'short') {
         const store = loadMetrologyStore();
@@ -178,7 +178,7 @@ export default function MetrologySheetPlayer({
             msg = { title: `🎉 Folha dominada — ${split}`, body: `Domínio confirmado: 6/7 sozinho na 1ª tentativa em 2 dias diferentes, números novos. Volta na revisão em ${METROLOGY_INTERVALS[s.interval - 1]} dia(s) (${s.due}).` + (next ? '' : ' Era a última folha do programa. Escada completa dominada.') + correctionNote };
           } else {
             s.due = metrologyAddDays(metrologyToday(), 1); setNeedsConfirm(true);
-            msg = { title: `✅ 1.º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
+            msg = { title: `✅ 1º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
           }
         } else if (sc.qualifies) {
           msg = { title: `${split} — mas esta semente já foi vista`, body: 'Domínio só conta com números novos. Gere outra tentativa.' + correctionNote };
@@ -190,7 +190,7 @@ export default function MetrologySheetPlayer({
             setStepBackId(SHEETS[idx - 1].id);
             msg = { title: `${split} — recuar um padrão`, body: `Duas tentativas sem qualificar: o passo estava grande. Recue um padrão — conjunto curto (5 itens) da Folha ${SHEETS[idx - 1].id} · ${SHEETS[idx - 1].title} — e volte amanhã. Corrige-se o caminho, não se força a folha.` + correctionNote };
           } else {
-            msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registada à parte; a correção até 100% é aprendizagem, não apaga o registo.' + correctionNote };
+            msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registrada à parte; a correção até 100% é aprendizagem, não apaga o registro.' + correctionNote };
           }
         }
         saveMetrologyStore(store);
@@ -214,7 +214,7 @@ export default function MetrologySheetPlayer({
           title: '✓ Folha corrigida até 100%',
           body: mode === 'short'
             ? 'Todos certos. Reforço fechado — volte à folha quando o pacote chamar.'
-            : `Todos certos. A 1ª tentativa ficou registada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
+            : `Todos certos. A 1ª tentativa ficou registrada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
         });
       } else {
         setResultMsg({
@@ -235,14 +235,14 @@ export default function MetrologySheetPlayer({
   return (
     <div className="metrology-print-area space-y-4">
       <header>
-        <Link href={backHref} className="metrology-no-print text-sm font-bold text-orange-700">{backLabel}</Link>
-        <p className="mt-2 text-sm font-extrabold text-orange-700">
+        <Link href={backHref} className="metrology-no-print inline-block text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">{backLabel}</Link>
+        <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {sheet.level} · Semente <b>{seed}</b>
-          {mastered ? ' · ✓ dominada (2 dias)' : needsConfirm ? ' · ✅ 1.º dia de domínio — confirmar outro dia' : ''}
+          {mastered ? ' · ✓ dominada (2 dias)' : needsConfirm ? ' · ✅ 1º dia de domínio — confirmar outro dia' : ''}
           {mode === 'sample' ? ' · amostra grátis, sem conta' : ''}
           {mode === 'short' ? ' · conjunto curto de reforço' : ''}
         </p>
-        <h1 className="mt-1 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">
+        <h1 className="mt-1 font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">
           {mode === 'short' ? `Conjunto curto · Folha ${sheet.id} · ${sheet.title}` : `Folha ${sheet.id} · ${sheet.title}`}
         </h1>
         <p className="mt-2 text-slate-700">
@@ -258,13 +258,13 @@ export default function MetrologySheetPlayer({
         </div>
       </header>
 
-      <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-sm">
-        <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">Primeiro, a ideia · The idea first</span>
+      <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Primeiro, a ideia · The idea first</span>
         <p className="mt-1 font-semibold text-slate-800">{sheet.idea}</p>
       </section>
-      <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-sm">
-        <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">Depois, a conta · Then the calculation</span>
-        <p className="mt-1 text-xl font-black text-[#0c1f3f] md:text-2xl">{sheet.formula}</p>
+      <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Depois, a conta · Then the calculation</span>
+        <p className="mt-1 font-display text-xl font-black text-[#0b1e3a] md:text-2xl">{sheet.formula}</p>
         <p className="mt-1 text-slate-700">{sheet.method}</p>
         <p className="mt-2 text-sm text-slate-500">
           Faça cada conta no rascunho e digite só a solução. Vírgula decimal e fração (3/8) são
@@ -276,15 +276,15 @@ export default function MetrologySheetPlayer({
       {mode !== 'short' ? <MetrologyBrief sheet={sheet} /> : null}
 
       {example ? (
-        <section className="rounded-[18px] border border-amber-200 bg-amber-50/60 px-5 py-4">
-          <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">
+        <section className="rounded-[20px] border border-amber-200 bg-amber-50/60 px-5 py-4">
+          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
             Exemplo resolvido · estude o movimento
           </span>
           <p className="mt-1 text-[17px] font-semibold text-slate-800">{example.prompt}</p>
           {example.svg ? (
             <div className="mt-2 overflow-x-auto rounded-xl border border-[#d7dee8] bg-white p-2.5 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: example.svg }} />
           ) : null}
-          <p className="mt-2 font-extrabold text-[#0c1f3f]">Resolução anotada — o porquê ao lado de cada passo:</p>
+          <p className="mt-2 font-extrabold text-[#0b1e3a]">Resolução anotada — o porquê ao lado de cada passo:</p>
           <ol className="mt-1 list-decimal space-y-2 pl-5 text-slate-700">
             {annotateSteps(example, sheet).map((a, k) => (
               <li key={k}>
@@ -321,42 +321,42 @@ export default function MetrologySheetPlayer({
       </div>
 
       <div className="metrology-no-print sticky bottom-3 z-10 flex items-center gap-3 rounded-full border border-[#d7dee8] bg-white/95 py-2 pl-5 pr-2 shadow-lg backdrop-blur">
-        <span className="text-sm font-extrabold text-[#0c1f3f]">
+        <span className="text-sm font-extrabold text-[#0b1e3a]">
           {firstScore
             ? `1ª tentativa: guiados ${firstScore.guided}/3 · sozinho ${firstScore.solo}/7${phase === 'done' ? ' · folha a 100%' : ` · ${wrongCount} p/ corrigir`}`
             : results && phase !== 'first'
               ? `${count - wrongCount}/${count} certos${phase === 'done' ? ' · corrigido até 100%' : ` · ${wrongCount} p/ corrigir`}`
               : `${answers.filter((a) => a.trim() !== '').length}/${count} respondidos`}
         </span>
-        <span className="hidden h-2 flex-1 overflow-hidden rounded-full bg-slate-100 sm:block">
-          <span className="block h-full rounded-full bg-orange-500 transition-all"
+        <span className="hidden h-2 flex-1 overflow-hidden rounded-full bg-[#e7e2d4] sm:block">
+          <span className="block h-full rounded-full bg-amber-500 transition-all"
             style={{ width: `${(answers.filter((a) => a.trim() !== '').length / count) * 100}%` }} />
         </span>
-        <button onClick={check} className="rounded-full bg-[#0c1f3f] px-6 py-3 text-base font-extrabold text-white">{buttonLabel}</button>
+        <button onClick={check} className="rounded-full bg-[#0b1e3a] px-6 py-3 text-base font-extrabold text-white">{buttonLabel}</button>
       </div>
 
       {resultMsg ? (
-        <section ref={resultRef} className="metrology-no-print rounded-[18px] border border-[#d7dee8] bg-white px-5 py-5 shadow-sm">
-          <h2 className="text-xl font-extrabold text-[#0c1f3f]">{resultMsg.title}</h2>
+        <section ref={resultRef} className="metrology-no-print rounded-[20px] border border-[#d7dee8] bg-white px-5 py-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <h2 className="font-display text-xl font-extrabold text-[#0b1e3a]">{resultMsg.title}</h2>
           <p className="mt-1 text-slate-700">{resultMsg.body}</p>
           <div className="mt-4 flex flex-wrap gap-2.5">
             {mode === 'course' && next && firstScore?.qualifies ? (
-              <Link href={`/app/metrology/${next.id}`} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white">
+              <Link href={`/app/metrology/${next.id}`} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-extrabold text-white">
                 Próxima: Folha {next.id} · {next.title}
               </Link>
             ) : null}
             {mode === 'course' && stepBackId ? (
-              <Link href={`/app/metrology/${stepBackId}?mode=short`} className="rounded-full bg-amber-500 px-5 py-2.5 font-extrabold text-white">
+              <Link href={`/app/metrology/${stepBackId}?mode=short`} className="rounded-full bg-amber-500 px-5 py-2.5 font-extrabold text-[#0b1e3a] hover:bg-amber-400">
                 Conjunto curto da Folha {stepBackId} (recuar um padrão)
               </Link>
             ) : null}
             {mode === 'short' ? (
-              <Link href={`/app/metrology/${sheet.id}`} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white">
+              <Link href={`/app/metrology/${sheet.id}`} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-extrabold text-white">
                 Voltar à Folha {sheet.id}
               </Link>
             ) : null}
             {mode === 'sample' ? (
-              <Link href="/auth/register?source=metrology_sample" className="rounded-full bg-orange-500 px-5 py-2.5 font-extrabold text-white">Criar conta grátis e continuar</Link>
+              <Link href="/auth/register?source=metrology_sample" className="rounded-full bg-amber-500 px-5 py-2.5 font-extrabold text-[#0b1e3a] hover:bg-amber-400">Criar conta grátis e continuar</Link>
             ) : null}
             <button onClick={newAttempt} className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600">↻ Repetir com números novos</button>
             <Link href={backHref} className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600">Mapa das folhas</Link>

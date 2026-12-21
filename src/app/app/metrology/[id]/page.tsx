@@ -7,7 +7,7 @@ import MetrologySheetPlayer from '@/components/metrology/MetrologySheetPlayer';
 
 // Porta do servidor: folha dos níveis 1–5 sem entitlement
 // 'metrology' premium (ou dono/validador pleno) não renderiza
-// exercício nenhum — só a compra. Nível 0 é grátis para registados.
+// exercício nenhum — só a compra. Nível 0 é grátis para registrados.
 // ?mode=short abre o conjunto curto de reforço da folha.
 export default async function MetrologySheetPage({
   params,
@@ -24,15 +24,15 @@ export default async function MetrologySheetPage({
   if (sheetNeedsMetrology(sheet.level) && !(await hasMetrologyAccess())) {
     return (
       <div className="page-shell space-y-4">
-        <Link href="/app/metrology" className="text-sm font-bold text-orange-700">
+        <Link href="/app/metrology" className="text-sm font-bold text-[#b45309]">
           ← Metrology for Mechanics
         </Link>
-        <h1 className="text-2xl font-extrabold text-[#0c1f3f]">
+        <h1 className="font-display text-2xl font-extrabold text-[#0b1e3a]">
           Folha {sheet.id} · {sheet.title} — {sheet.level}
         </h1>
         <p className="text-slate-700">
           Esta folha faz parte dos níveis 1–5 do Metrology for Mechanics. O Nível 0 (6 folhas)
-          continua grátis para registados — comece por lá, ou desbloqueie as 42 folhas:
+          continua grátis para registrados — comece por lá, ou desbloqueie as 42 folhas:
         </p>
         <p className="text-sm text-slate-600">
           Metrology avulso C$39,90 por 12 meses — add-on sobre qualquer bundle (os bundles

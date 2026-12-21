@@ -273,7 +273,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
   }
   function stopRec() { wantStopRef.current = true; timersRef.current.forEach((t) => clearTimeout(t)); timersRef.current = []; if (activeRecRef.current) { try { recRef.current?.stop(); } catch {} } else finishRef.current?.(); }
   useEffect(() => { if (done && pct >= 0.8) setCombo((c) => c + 1); }, [done, attempt]); // eslint-disable-line
-  // Tracking (19/dez/2026): cada tentativa com fala real fica guardada —
+  // Tracking (19/dez/2026): cada tentativa com fala real fica salva —
   // melhor nota do chunk, dia de prática, médias — e alimenta a fila SRS
   // (1x/dia por chunk: acertou ≥80% sobe de caixa, travou volta amanhã).
   // É isto que o aluno vê depois em "Meu progresso" na página do curso.
@@ -295,7 +295,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
 
   if (closed) {
     return (
-      <button onClick={() => setClosed(false)} className="mt-3 w-full rounded-2xl bg-sky-200 px-5 py-3 font-bold text-[#0c1f3f]">
+      <button onClick={() => setClosed(false)} className="mt-3 w-full rounded-[20px] bg-[#0b1e3a] px-5 py-3 font-bold text-white">
         🎧 Abrir drill — Say what you hear
       </button>
     );
@@ -306,36 +306,36 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
     const doneCount = chunksDone(lp, chunks.length);
     const complete = doneCount >= chunks.length;
     return (
-      <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-6 text-center sm:px-6">
+      <div className="mt-3 rounded-[24px] bg-[#0b1e3a] px-4 py-6 text-center sm:px-6">
         <p className="text-4xl">{complete ? '🏆' : '💪'}</p>
-        <p className="mt-2 text-2xl font-extrabold text-slate-900">{complete ? 'Lição concluída!' : 'Drill terminado — quase lá.'}</p>
-        <p className="mx-auto mt-1 max-w-md text-slate-700">
-          {doneCount}/{chunks.length} chunks com 80% ou mais{complete ? ' — progresso guardado, lição marcada como feita.' : '. Repete os que faltaram para fechar a lição — progresso guardado.'}
+        <p className="mt-2 font-display text-2xl font-black tracking-tight text-white">{complete ? 'Lição concluída!' : 'Drill terminado — quase lá.'}</p>
+        <p className="mx-auto mt-1 max-w-md text-slate-200">
+          {doneCount}/{chunks.length} chunks com 80% ou mais{complete ? ' — progresso salvo, lição marcada como feita.' : '. Repete os que faltaram para fechar a lição — progresso salvo.'}
           {' '}Os chunks voltam na revisão espaçada (1 → 3 → 7 → 14 → 30 dias).
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-2">
-          {nextHref && <a href={nextHref} className="rounded-full bg-slate-900 px-6 py-3 font-bold text-white">{nextLabel || 'Próxima lição →'}</a>}
-          <a href="/app/english" className="rounded-full bg-white px-6 py-3 font-bold text-slate-800 shadow-sm">📈 Ver meu progresso</a>
-          <button onClick={restart} className="rounded-full bg-white px-6 py-3 font-bold text-slate-800 shadow-sm">Refazer drill</button>
+          {nextHref && <a href={nextHref} className="rounded-full bg-amber-500 px-6 py-3 font-bold text-[#0b1e3a] hover:bg-amber-400">{nextLabel || 'Próxima lição →'}</a>}
+          <a href="/app/english" className="rounded-full bg-white px-6 py-3 font-bold text-[#0b1e3a]">📈 Ver meu progresso</a>
+          <button onClick={restart} className="rounded-full bg-white px-6 py-3 font-bold text-[#0b1e3a]">Refazer drill</button>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="mt-3 rounded-3xl bg-sky-200 px-4 py-4 [overflow-anchor:none] sm:px-6 sm:py-5">
+    <div className="mt-3 rounded-[24px] bg-[#0b1e3a] px-4 py-4 [overflow-anchor:none] sm:px-6 sm:py-5">
       {/* Barra de progresso + combo, como no modelo */}
       <div className="flex items-center gap-2">
         <button onClick={() => setClosed(true)} aria-label="Close drills" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-lg font-bold text-slate-700 shadow-sm">✕</button>
         <div className="relative h-9 flex-1 overflow-hidden rounded-full bg-white shadow-sm">
-          <div className="h-full rounded-full bg-green-500 transition-all" style={{ width: `${((idx + (done ? 1 : 0)) / chunks.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-amber-500 transition-all" style={{ width: `${((idx + (done ? 1 : 0)) / chunks.length) * 100}%` }} />
           <span className="absolute inset-y-0 right-3 flex items-center text-sm font-bold text-slate-700">{idx + 1} / {chunks.length}</span>
         </div>
         <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-sm font-bold text-slate-700 shadow-sm">Combo {combo}</span>
       </div>
 
-      <p className="mt-4 text-xs font-bold tracking-widest text-slate-600">SAY WHAT YOU HEAR · CHUNKS</p>
-      <p className="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+      <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">Say what you hear · Chunks</p>
+      <p className="mt-1 font-display text-2xl font-black tracking-tight text-white sm:text-3xl">
         {done
           ? (!polish.length
               ? 'Perfect — every word landed. 🏆'
@@ -350,8 +350,8 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
       {!done && (
         <>
           {/* Cartão de ouvir */}
-          <div className="mt-4 rounded-[2rem] bg-white px-4 py-7 text-center shadow-sm">
-            <button onClick={() => speak(target)} aria-label="Play the sentence again" className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95">
+          <div className="mt-4 rounded-[20px] bg-white px-4 py-7 text-center shadow-sm">
+            <button onClick={() => speak(target)} aria-label="Play the sentence again" className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-amber-500 text-[#0b1e3a] shadow-md transition active:scale-95">
               <SpeakerIcon />
             </button>
             <div className="mt-4 flex justify-center gap-2">
@@ -365,13 +365,13 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
           </div>
 
           {/* Cartão de gravar — microfone grande no centro, é aqui que se aperta */}
-          <div className="mt-4 rounded-[2rem] bg-white px-4 py-7 text-center shadow-sm">
+          <div className="mt-4 rounded-[20px] bg-white px-4 py-7 text-center shadow-sm">
             {supported ? (
               <>
                 <button
                   onClick={rec ? stopRec : record}
                   aria-label={rec ? 'Stop recording' : 'Start recording'}
-                  className={`mx-auto flex h-24 w-24 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}
+                  className={`mx-auto flex h-24 w-24 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-amber-500'}`}
                 >
                   <MicIcon />
                 </button>
@@ -386,7 +386,7 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
                 <p className="font-semibold text-slate-700">Este navegador não transcreve (use o Chrome). Escreva o que você disse:</p>
                 <div className="mt-3 flex gap-2">
                   <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Escreva a frase que você ouviu…" className="flex-1 rounded-xl border px-4 py-2" />
-                  <button onClick={() => { if (!typed.trim()) { setError('Escreva a frase que você disse antes de conferir.'); return; } heardRef.current = typed.trim(); setHeard(typed.trim()); setError(''); recordedRef.current = false; setDone(true); }} className="rounded-full bg-slate-900 px-5 py-2 font-bold text-white">Conferir</button>
+                  <button onClick={() => { if (!typed.trim()) { setError('Escreva a frase que você disse antes de conferir.'); return; } heardRef.current = typed.trim(); setHeard(typed.trim()); setError(''); recordedRef.current = false; setDone(true); }} className="rounded-full bg-[#0b1e3a] px-5 py-2 font-bold text-white">Conferir</button>
                 </div>
               </>
             )}
@@ -399,10 +399,10 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
 
       {done && (
         <div className="mt-4">
-          <div className="rounded-[2rem] bg-white px-5 py-5 shadow-sm">
+          <div className="rounded-[20px] bg-white px-5 py-5 shadow-sm">
             <p className="flex flex-wrap gap-1.5">
               {tWords.map((w, i) => (
-                <span key={i} className={`rounded-lg px-2 py-1 font-semibold ${matched[i] ? 'bg-green-400 text-green-950' : 'bg-orange-200 text-orange-950 underline decoration-wavy decoration-orange-500'}`}>{w}</span>
+                <span key={i} className={`rounded-lg px-2 py-1 font-semibold ${matched[i] ? 'bg-green-400 text-green-950' : 'bg-amber-200 text-amber-950 underline decoration-wavy decoration-amber-500'}`}>{w}</span>
               ))}
             </p>
             <p className="mt-3 text-sm text-slate-600"><b>What we heard</b><br />“{heard || '—'}”</p>
@@ -414,12 +414,12 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
           </div>
           {polish.length > 0 && (
             <div className="mt-3">
-              <p className="font-bold text-slate-900">Words to polish</p>
+              <p className="font-display font-extrabold text-white">Words to polish</p>
               <ul className="mt-1 space-y-1.5">
                 {polish.map((w, i) => (
                   <li key={i} className="flex items-center justify-between rounded-xl bg-white px-4 py-2 font-semibold shadow-sm">
                     {w}
-                    <button onClick={() => speak(w, 0.8)} aria-label={`Hear ${w}`} className="flex h-9 w-11 items-center justify-center rounded-xl bg-sky-100 text-slate-700">
+                    <button onClick={() => speak(w, 0.8)} aria-label={`Hear ${w}`} className="flex h-9 w-11 items-center justify-center rounded-xl bg-amber-100 text-slate-700">
                       <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z" /><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
                     </button>
                   </li>
@@ -427,15 +427,15 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
               </ul>
             </div>
           )}
-          {savedChunks !== null && <p className="mt-3 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">✓ Progresso guardado — lição {lesson > 100 ? `entrevista ${lesson - 100}` : lesson}: {savedChunks}/{chunks.length} chunks feitos. Vê o total em “Meu progresso”, na página do curso.</p>}
+          {savedChunks !== null && <p className="mt-3 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">✓ Progresso salvo — lição {lesson > 100 ? `entrevista ${lesson - 100}` : lesson}: {savedChunks}/{chunks.length} chunks feitos. Veja o total em “Meu progresso”, na página do curso.</p>}
           {/* Replay no feedback (Charles, 19/dez/2026: "não consigo
               voltar para escutar o áudio outra vez para ajustar minha
               fala") — ouvir a frase outra vez, normal ou devagar,
               ANTES de gravar de novo. Sem isto o aluno tinha de
               avançar ou gravar às cegas. */}
-          <div className="mt-4 rounded-[2rem] bg-white px-4 py-5 text-center shadow-sm">
+          <div className="mt-4 rounded-[20px] bg-white px-4 py-5 text-center shadow-sm">
             <p className="font-semibold text-slate-700">Ouça outra vez para ajustar a fala:</p>
-            <button onClick={() => speak(target)} disabled={rec} aria-label="Replay the sentence" className="mx-auto mt-3 flex h-20 w-20 items-center justify-center rounded-full bg-green-500 text-white shadow-md transition active:scale-95 disabled:opacity-40">
+            <button onClick={() => speak(target)} disabled={rec} aria-label="Replay the sentence" className="mx-auto mt-3 flex h-20 w-20 items-center justify-center rounded-full bg-amber-500 text-[#0b1e3a] shadow-md transition active:scale-95 disabled:opacity-40">
               <SpeakerIcon />
             </button>
             <div className="mt-3 flex justify-center gap-2">
@@ -444,13 +444,13 @@ export default function RepeatDrill({ lesson, chunks, nextHref, nextLabel }: { l
             </div>
             <p className="mt-2 text-sm text-slate-500">{playing ? 'Playing…' : `Played ${played} time${played === 1 ? '' : 's'}.`}</p>
           </div>
-          <p className="mt-4 text-sm text-slate-600">{rec ? 'Listening… take your time. Tap to stop when you finish.' : 'Tap the microphone to try again — you stay right here.'}</p>
+          <p className="mt-4 text-sm text-slate-300">{rec ? 'Listening… take your time. Tap to stop when you finish.' : 'Tap the microphone to try again — you stay right here.'}</p>
           {error && <p className="mt-2 rounded-xl bg-red-100 px-4 py-2 font-semibold text-red-900">⚠️ {error}</p>}
           <div className="mt-2 flex items-center gap-3">
-            <button onClick={rec ? stopRec : record} aria-label={rec ? 'Stop recording' : 'Start recording'} className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-green-500'}`}>
+            <button onClick={rec ? stopRec : record} aria-label={rec ? 'Stop recording' : 'Start recording'} className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-white shadow-md transition active:scale-95 ${rec ? 'animate-pulse bg-red-600 ring-8 ring-red-200' : 'bg-amber-500'}`}>
               <MicIcon className="h-8 w-8" />
             </button>
-            <button onClick={next} disabled={rec} className="flex-1 rounded-full bg-slate-900 px-5 py-4 font-bold text-white disabled:opacity-40">Next sentence</button>
+            <button onClick={next} disabled={rec} className="flex-1 rounded-full bg-amber-500 px-5 py-4 font-bold text-[#0b1e3a] hover:bg-amber-400 disabled:opacity-40">Next sentence</button>
           </div>
         </div>
       )}

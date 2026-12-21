@@ -17,7 +17,7 @@ import './math.css';
 // faltam os dois últimos, ex.4–10 solo; escada de ajuda
 // pergunta→exemplo→paralelo→solução; verificar só assinala os erros,
 // o aluno corrige só os errados até 100% (solução só após a 2ª falha),
-// 1ª tentativa registada à parte; domínio = 6/7 solo na 1ª tentativa
+// 1ª tentativa registrada à parte; domínio = 6/7 solo na 1ª tentativa
 // em 2 dias diferentes; telemetria local por folha.
 // mode 'sample': amostra pública sem conta — joga e corrige igual,
 // mas não guarda progresso.
@@ -64,7 +64,7 @@ export default function MathSheetPlayer({
 
   const exs = useMemo(() => (sheet && seed ? generateSheet(sheet, seed) : []), [sheet, seed]);
   if (!sheet) return <p className="text-slate-600">Folha não encontrada.</p>;
-  if (!seed) return <p className="text-slate-500">A preparar a folha…</p>;
+  if (!seed) return <p className="text-slate-500">Preparando a folha…</p>;
 
   function newAttempt() {
     if (answers.some((a) => a.trim() !== '') && phase === 'first' &&
@@ -101,7 +101,7 @@ export default function MathSheetPlayer({
       const correctionNote = allOk ? '' : ' Agora corrija só os exercícios assinalados ✗ — os ✓ estão trancados. A solução só aparece se falhar outra vez.';
       if (mode === 'sample') {
         msg = sc.mastered
-          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. Crie a conta grátis: o Nível 0 inteiro é grátis para registados.' + correctionNote }
+          ? { title: `🎉 6/7 sozinho na 1ª tentativa — ${split}`, body: 'No curso, domínio é isto em 2 dias diferentes (hoje + confirmação outro dia, números novos) — é o que prova que ficou. Crie a conta grátis: o Nível 0 inteiro é grátis para registrados.' + correctionNote }
           : { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'O domínio pede 6 dos 7 sozinho na 1ª tentativa, em 2 dias diferentes — os guiados não mascaram, e acerto com a solução vista não conta solo.' + correctionNote };
       } else {
         const store = loadMathStore();
@@ -129,13 +129,13 @@ export default function MathSheetPlayer({
             msg = { title: `🎉 Folha dominada — ${split}`, body: `Domínio confirmado: 6/7 sozinho na 1ª tentativa em 2 dias diferentes, números novos. Volta na revisão em ${MATH_INTERVALS[s.interval - 1]} dia(s) (${s.due}).` + (next ? '' : ' Era a última folha do programa. Escada completa dominada.') + correctionNote };
           } else {
             s.due = mathAddDays(mathToday(), 1); setNeedsConfirm(true);
-            msg = { title: `✅ 1.º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
+            msg = { title: `✅ 1º dia de domínio — ${split}`, body: 'Falta confirmar outro dia: amanhã (ou depois) esta folha volta com números novos; outro 6/7 sozinho na 1ª tentativa e está dominada. Pode seguir para a próxima folha — a confirmação entra no pacote de amanhã.' + correctionNote };
           }
         } else if (sc.mastered) {
           msg = { title: `${split} — mas esta semente já foi vista`, body: 'Domínio só conta com números novos. Gere outra tentativa.' + correctionNote };
         } else {
           s.due = mathAddDays(mathToday(), 1);
-          msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registada à parte; a correção até 100% é aprendizagem, não apaga o registo.' + correctionNote };
+          msg = { title: `${split} — ${sc.solo >= 4 ? 'quase' : 'ainda não, sem drama'}`, body: 'Domínio = 6/7 sozinho na 1ª tentativa em 2 dias diferentes. A 1ª tentativa ficou registrada à parte; a correção até 100% é aprendizagem, não apaga o registro.' + correctionNote };
         }
         saveMathStore(store);
       }
@@ -152,7 +152,7 @@ export default function MathSheetPlayer({
         setResults(res); setPhase('done'); markCorrectedTo100();
         setResultMsg({
           title: '✓ Folha corrigida até 100%',
-          body: `Todos certos. A 1ª tentativa ficou registada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
+          body: `Todos certos. A 1ª tentativa ficou registrada à parte (sozinho ${firstScore?.solo ?? '—'}/7) — é ela que conta para o domínio em 2 dias. Corrigir o próprio erro é onde o padrão fica.`,
         });
       } else if (phase === 'correction') {
         // 2ª falha nos que restam: agora sim, solução visível neles
@@ -184,18 +184,18 @@ export default function MathSheetPlayer({
   return (
     <div className="math-print-area space-y-4">
       <header>
-        <Link href={backHref} className="math-no-print text-sm font-bold text-orange-700">{backLabel}</Link>
-        <p className="mt-2 text-sm font-extrabold text-orange-700">
+        <Link href={backHref} className="math-no-print inline-block text-sm font-semibold text-[#0b1e3a] underline decoration-amber-500/60 underline-offset-4">{backLabel}</Link>
+        <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
           {sheet.level} · Semente <b>{seed}</b>
-          {mastered ? ' · ✓ dominada (2 dias)' : needsConfirm ? ' · ✅ 1.º dia de domínio — confirmar outro dia' : ''}
+          {mastered ? ' · ✓ dominada (2 dias)' : needsConfirm ? ' · ✅ 1º dia de domínio — confirmar outro dia' : ''}
           {mode === 'sample' ? ' · amostra grátis, sem conta' : ''}
         </p>
-        <h1 className="mt-1 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">Folha {sheet.id} · {sheet.title}</h1>
+        <h1 className="mt-1 font-display text-2xl font-black tracking-tight text-[#0b1e3a] md:text-3xl">Folha {sheet.id} · {sheet.title}</h1>
         <p className="mt-2 text-slate-700">
           <b>Hoje você sai capaz de</b> <span className="text-slate-500">(today you will be able to)</span><b>:</b> {sheet.objective}
         </p>
         {seq ? (
-          <p className="mt-2 rounded-xl border border-sky-200 bg-sky-50 px-4 py-2.5 text-sm font-semibold text-[#0c1f3f]">
+          <p className="mt-2 rounded-xl border border-[#d7dee8] bg-slate-50 px-4 py-2.5 text-sm font-semibold text-[#0b1e3a]">
             🪜 {seq.label}
           </p>
         ) : null}
@@ -206,19 +206,19 @@ export default function MathSheetPlayer({
         </div>
       </header>
 
-      <section className="rounded-[18px] border border-amber-200 bg-amber-50/60 px-5 py-3.5">
-        <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">No hangar · In the hangar</span>
-        <p className="mt-1 font-bold text-[#0c1f3f]">{sheet.scenario}</p>
+      <section className="rounded-[20px] border border-amber-200 bg-amber-50/60 px-5 py-3.5">
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">No hangar · In the hangar</span>
+        <p className="mt-1 font-bold text-[#0b1e3a]">{sheet.scenario}</p>
       </section>
-      <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-sm">
-        <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">Primeiro, a ideia · The idea first</span>
+      <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Primeiro, a ideia · The idea first</span>
         <div className="mt-1 space-y-1 text-slate-800">
           {sheet.idea.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/).map((frase, k) => (<p key={k}>{frase}</p>))}
         </div>
       </section>
-      <section className="rounded-[18px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-sm">
-        <span className="text-xs font-extrabold uppercase tracking-[0.12em] text-orange-700">Depois, a conta · Then the calculation</span>
-        <p className="mt-1 text-xl font-black text-[#0c1f3f] md:text-2xl">{sheet.formula}</p>
+      <section className="rounded-[20px] border border-[#d7dee8] bg-white px-5 py-3.5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+        <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">Depois, a conta · Then the calculation</span>
+        <p className="mt-1 font-display text-xl font-black text-[#0b1e3a] md:text-2xl">{sheet.formula}</p>
         <ol className="mt-1 list-decimal space-y-1.5 pl-5 text-slate-700">
           {sheet.method.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(])/).map((frase, k) => (<li key={k}>{frase}</li>))}
         </ol>
@@ -249,30 +249,30 @@ export default function MathSheetPlayer({
       </div>
 
       <div className="math-no-print sticky bottom-3 z-10 flex items-center gap-3 rounded-full border border-[#d7dee8] bg-white/95 py-2 pl-5 pr-2 shadow-lg backdrop-blur">
-        <span className="text-sm font-extrabold text-[#0c1f3f]">
+        <span className="text-sm font-extrabold text-[#0b1e3a]">
           {firstScore
             ? `1ª tentativa: guiados ${firstScore.guided}/3 · sozinho ${firstScore.solo}/7${phase === 'done' ? ' · folha a 100%' : ` · ${wrongCount} p/ corrigir`}`
             : `${answers.filter((a) => a.trim() !== '').length}/10 respondidos`}
         </span>
-        <span className="hidden h-2 flex-1 overflow-hidden rounded-full bg-slate-100 sm:block">
-          <span className="block h-full rounded-full bg-orange-500 transition-all"
+        <span className="hidden h-2 flex-1 overflow-hidden rounded-full bg-[#e7e2d4] sm:block">
+          <span className="block h-full rounded-full bg-amber-500 transition-all"
             style={{ width: `${(answers.filter((a) => a.trim() !== '').length / 10) * 100}%` }} />
         </span>
-        <button onClick={check} className="rounded-full bg-[#0c1f3f] px-6 py-3 text-base font-extrabold text-white">{buttonLabel}</button>
+        <button onClick={check} className="rounded-full bg-[#0b1e3a] px-6 py-3 text-base font-extrabold text-white">{buttonLabel}</button>
       </div>
 
       {resultMsg ? (
-        <section ref={resultRef} className="math-no-print rounded-[18px] border border-[#d7dee8] bg-white px-5 py-5 shadow-sm">
-          <h2 className="text-xl font-extrabold text-[#0c1f3f]">{resultMsg.title}</h2>
+        <section ref={resultRef} className="math-no-print rounded-[20px] border border-[#d7dee8] bg-white px-5 py-5 shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
+          <h2 className="font-display text-xl font-extrabold text-[#0b1e3a]">{resultMsg.title}</h2>
           <p className="mt-1 text-slate-700">{resultMsg.body}</p>
           <div className="mt-4 flex flex-wrap gap-2.5">
             {mode === 'course' && next && firstScore?.mastered ? (
-              <Link href={`/app/math/${next.id}`} className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-extrabold text-white">
+              <Link href={`/app/math/${next.id}`} className="rounded-full bg-[#0b1e3a] px-5 py-2.5 font-extrabold text-white">
                 Próxima: Folha {next.id} · {next.title}
               </Link>
             ) : null}
             {mode === 'sample' ? (
-              <Link href="/auth/register?source=math_sample" className="rounded-full bg-orange-500 px-5 py-2.5 font-extrabold text-white">Criar conta grátis e continuar</Link>
+              <Link href="/auth/register?source=math_sample" className="rounded-full bg-amber-500 px-5 py-2.5 font-extrabold text-[#0b1e3a] hover:bg-amber-400">Criar conta grátis e continuar</Link>
             ) : null}
             <button onClick={newAttempt} className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600">↻ Repetir com números novos</button>
             <Link href={backHref} className="rounded-full border-2 border-[#d7dee8] bg-white px-5 py-2.5 font-extrabold text-slate-600">Mapa das folhas</Link>
