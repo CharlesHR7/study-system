@@ -69,7 +69,17 @@ export interface UserSpace {
 
 export interface StudentHomeModel {
   spaces: UserSpace[];
+  /** Activos ordenados por ACTIVIDADE recente — só para foco/estado da home. */
   active: UserSpace[];
+  /**
+   * Activos na ORDEM FIXA da casa (regra do dono, 21/dez/2026): a home
+   * e o My Hangar mostram SEMPRE o conjunto completo dos espaços com
+   * acesso, primeiro as licenças (na ordem dos defs: M, E, S, …),
+   * depois os cursos FAM, depois os Training. A actividade recente
+   * NUNCA decide quem aparece nem a ordem de apresentação — só o
+   * cartão "Continuar a aprender" (focus).
+   */
+  activeOrdered: UserSpace[];
   expired: UserSpace[];
   available: UserSpace[];
   homeState: HomeState;
@@ -201,8 +211,20 @@ export async function getUserSpaces(user: SessionUser): Promise<StudentHomeModel
   const active = spaces
     .filter((s) => s.state === 'active')
     .sort((a, b) => (b.lastActivityAt ?? '') < (a.lastActivityAt ?? '') ? -1 : (b.lastActivityAt ?? '') > (a.lastActivityAt ?? '') ? 1 : 0);
-  const expired = spaces.filter((s) => s.state === 'expired');
-  const available = spaces.filter((s) => s.state === 'available');
+  // Ordem fixa de apresentação (regra do dono, 21/dez/2026):
+  // licenças primeiro (ordem dos defs), FAM a seguir, Training por
+  // último; dentro de cada grupo, a ordem do registo. `spaces` já
+  // nasce nessa ordem (LICENCE_SPACE_DEFS + registo de cursos) — o
+  // rank de família só garante FAM antes de Training mesmo quando o
+  // registo os intercala.
+  const FAMILY_RANK: Record<SpaceDef['family'], number> = { ame: 0, faa: 0, anac: 0, easa: 0, fam: 1, training: 2 };
+  const defIndex = new Map(spaces.map((s, i) => [s.def.id, i] as const));
+  const byCanonicalOrder = (a: UserSpace, b: UserSpace) =>
+    FAMILY_RANK[a.def.family] - FAMILY_RANK[b.def.family] ||
+    (defIndex.get(a.def.id) ?? 0) - (defIndex.get(b.def.id) ?? 0);
+  const activeOrdered = [...active].sort(byCanonicalOrder);
+  const expired = spaces.filter((s) => s.state === 'expired').sort(byCanonicalOrder);
+  const available = spaces.filter((s) => s.state === 'available').sort(byCanonicalOrder);
   const lastMs = active.reduce<number | null>((acc, s) => {
     if (!s.lastActivityAt) return acc;
     const t = new Date(s.lastActivityAt).getTime();
@@ -211,10 +233,14 @@ export async function getUserSpaces(user: SessionUser): Promise<StudentHomeModel
   const homeState = deriveHomeState({ activeCount: active.length, lastActivityAt: lastMs, now });
   const focus = active.find((s) => s.lastActivityAt && lastMs !== null && new Date(s.lastActivityAt).getTime() === lastMs) ?? active[0] ?? null;
 
-  return { spaces, active, expired, available, homeState, focus, lastActivityAt: lastMs ? new Date(lastMs).toISOString() : null };
+  return { spaces, active, activeOrdered, expired, available, homeState, focus, lastActivityAt: lastMs ? new Date(lastMs).toISOString() : null };
 }
 
-/** Forma serializável para a sidebar (cliente): só espaços activos, máx. `cap`. */
+/**
+ * Forma serializável para a sidebar (cliente): espaços activos na
+ * ORDEM FIXA da casa (nunca por actividade), máx. `cap` — a sidebar é
+ * navegação rápida e a lista completa vive no My Hangar.
+ */
 export function sidebarSpaces(model: StudentHomeModel, cap = 6) {
-  return model.active.slice(0, cap).map((s) => ({ name: s.def.name, home: s.def.home }));
+  return model.activeOrdered.slice(0, cap).map((s) => ({ name: s.def.name, home: s.def.home }));
 }

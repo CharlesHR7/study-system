@@ -135,6 +135,13 @@ check('home: Around SEM cartões nem buscas de actividade (fetches removidos da 
   !home.includes('getLatestNews') && !home.includes('getHubLobbyActivity') && !home.includes('stAroundD'));
 check('home: conquistas escondidas no estado A',
   home.includes("homeState !== 'A' && focus"));
+// REGRA DO DONO (21/dez/2026): a secção de espaços da home mostra o
+// conjunto COMPLETO com acesso, na ordem fixa (activeOrdered) — a
+// prévia slice(0,3) ordenada por actividade escondia a Licence S.
+check('home: espaços = conjunto completo na ordem fixa (activeOrdered, SEM slice)',
+  home.includes('activeOrdered.map') && !home.includes('active.slice(0, 3)') && !home.includes('active.slice(0,3)'));
+check('read-model: activeOrdered existe (licenças → FAM → Training)',
+  spacesServer.includes('activeOrdered') && spacesServer.includes('byCanonicalOrder'));
 
 /* (5) My Hangar */
 check('my-hangar: três secções (active/expired/available)',
@@ -145,6 +152,8 @@ check('my-hangar: nota de fecho — ferramentas não são espaços',
   myHangar.includes('mhToolsNote'));
 check('my-hangar: base partilhada ANAC como ligação (mhSharedBasePre)',
   myHangar.includes('mhSharedBasePre'));
+check('my-hangar: Active na ordem fixa da casa (activeOrdered)',
+  myHangar.includes('model.activeOrdered.map'));
 
 /* (6) sidebar */
 check('sidebar: My Hangar → rota real + espaços via /api/me/spaces',

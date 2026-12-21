@@ -84,13 +84,13 @@ export default async function MyHangarPage() {
         </section>
 
         <Section titleKey="mhActiveT" descKey="mhActiveD">
-          {model.active.length === 0 ? (
+          {model.activeOrdered.length === 0 ? (
             <div className="rounded-[20px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5 text-sm leading-relaxed text-[#64748b]">
               <T k="mhNoActive" />
             </div>
           ) : (
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {model.active.map((s) => (
+              {model.activeOrdered.map((s) => (
                 <div key={s.def.id}>
                   <SpaceCard space={s} />
                   <SharedBaseNote space={s} all={model.spaces} />

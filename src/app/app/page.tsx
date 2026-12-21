@@ -96,7 +96,7 @@ export default async function AppHomePage() {
   if (!user) redirect(ROUTES.login);
 
   const model = await getUserSpaces({ id: user.id, email: user.email });
-  const { homeState, focus, active } = model;
+  const { homeState, focus, active, activeOrdered } = model;
   const ownedFamilies = new Set(active.map((s) => s.def.family));
   const exploreFamilies = FAMILIES.filter((f) => f.homeRoute && !ownedFamilies.has(f.id));
 
@@ -291,7 +291,12 @@ export default async function AppHomePage() {
           </section>
         )}
 
-        {/* ── My Hangar (prévia) — no estado A, honestamente vazio ── */}
+        {/* ── My Hangar — o conjunto COMPLETO dos espaços com acesso,
+            na ordem fixa da casa (licenças → FAM → restantes), SEM
+            corte nem ordenação por actividade (regra do dono,
+            21/dez/2026: a prévia slice(0,3) escondia a Licence S).
+            A actividade recente só alimenta o cartão "Continuar".
+            No estado A, honestamente vazio. ── */}
         <section aria-label="My Hangar" className="space-y-3">
           <div className="flex items-baseline justify-between">
             <div className="eyebrow">
@@ -312,7 +317,7 @@ export default async function AppHomePage() {
             </div>
           ) : (
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {active.slice(0, 3).map((s) => (
+              {activeOrdered.map((s) => (
                 <SpaceCard key={s.def.id} space={s} />
               ))}
             </div>
