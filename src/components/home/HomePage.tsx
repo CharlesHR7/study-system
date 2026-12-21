@@ -438,6 +438,58 @@ export default function HomePage({
           <p className="mt-3 text-center text-xs text-white/45 md:text-left">
             {t('shCountsNote')}
           </p>
+
+          {/* Entrada das casas no herói (20/dez/2026 — a hero no
+              padrão aprovado, coerente com o §1 do mock do caminho):
+              as 4 casas das Study Sheets como cartões desenhados
+              (papel, navy/âmbar) dentro da faixa navy, ligando à
+              prateleira de cada casa. Contagens = as dos packs
+              (AME 56 · FAA 58 · ANAC 53 · EASA 50; 79 folhas
+              únicas, o tronco conta em todas). */}
+          <div className="mt-10 border-t border-white/10 pt-8">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]">
+              {t('hmHousesEyebrow')}
+            </div>
+            <div className="mt-1.5 flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="font-display text-2xl font-black tracking-tight text-white md:text-3xl">
+                {t('hmHousesTitle')}
+              </h2>
+              <p className="max-w-xl text-sm leading-relaxed text-white/65">
+                {t('hmHousesSub')}
+              </p>
+            </div>
+            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {(
+                [
+                  ['faa', 'FAA', 'hmHouseFaa', 58],
+                  ['easa', 'EASA', 'hmHouseEasa', 50],
+                  ['anac', 'ANAC', 'hmHouseAnac', 53],
+                  ['ame', 'TC', 'hmHouseTc', 56],
+                ] as const
+              ).map(([licence, code, key, sheets]) => (
+                <Link
+                  key={licence}
+                  href={`/study-sheets/casa/${licence}`}
+                  className="group rounded-[16px] border border-[#d9d3c3] bg-[#fffdf7] p-4 text-[#0b1e3a] shadow-[0_10px_30px_rgba(0,0,0,0.25)] transition hover:-translate-y-0.5"
+                >
+                  <span className="flex items-baseline justify-between">
+                    <span className="font-display text-[26px] font-black leading-none">
+                      {code}
+                    </span>
+                    <span className="font-mono text-[11px] font-bold text-[#b45309]">
+                      {fill(t('hmHouseSheets'), { n: sheets })}
+                    </span>
+                  </span>
+                  <span className="mt-2 block text-[13px] font-semibold leading-snug text-[#334155]">
+                    {t(key)}
+                  </span>
+                  <span className="mt-3 inline-flex items-center gap-1.5 text-[12.5px] font-extrabold text-[#b45309]">
+                    {t('hmStart')} <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
