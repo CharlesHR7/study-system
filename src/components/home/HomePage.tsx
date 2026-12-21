@@ -167,9 +167,6 @@ const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
  */
 function FamilyStrip({ family }: { family: Family }) {
   const { t, lang } = useLang();
-  // Hero Variante C (dono, 20/dez/2026): casa selecionada no seletor
-  // da hero — a porta «Comece grátis» abre a prateleira dessa casa.
-  const [heroHouse, setHeroHouse] = useState<FamilyId>('faa');
   const regKey = REG_KEY[family.id];
   return (
     <div className="flex flex-col gap-4 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
@@ -221,6 +218,9 @@ export default function HomePage({
   sheetStats?: { sheets: number; fixation: number };
 }) {
   const { t, lang } = useLang();
+  // Hero Variante C (dono, 20/dez/2026): casa selecionada no seletor
+  // da hero — a porta «Comece grátis» abre a prateleira dessa casa.
+  const [heroHouse, setHeroHouse] = useState<FamilyId>('faa');
   // Fase 1 da reorganização (decisões do proprietário, 16/dez/2026):
   // a landing passa a ser o mapa aprovado — herói intacto (H1 e
   // frase-padrão NÃO se tocam), linha de posicionamento sob o herói,
