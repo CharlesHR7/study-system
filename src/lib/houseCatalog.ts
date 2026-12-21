@@ -122,7 +122,7 @@ function courseEntries(category: 'fam' | 'training'): HouseEntry[] {
     name: category === 'training' ? c.title : `${c.aircraft} Familiarization`,
     meta: category === 'training' ? 'Continuing Training course' : 'Aircraft Familiarization course',
     metaKey: category === 'training' ? 'spMetaTrainingCourse' : 'spMetaFamCourse',
-    emblem: '/emblems/fam.png',
+    emblem: category === 'training' ? '/emblems/training.png' : '/emblems/fam.png',
     home: ROUTES.famCourse(c.slug),
     productKey: c.product,
     questions: c.questionCount,
@@ -152,7 +152,7 @@ const HOUSE_META: Record<HouseFamily, { name: string; emblem: string; homeRoute:
   anac: { name: 'ANAC One', emblem: '/emblems/anac.png', homeRoute: '/app/anac', gridTitleKey: 'hsYourLicences', itemsKey: 'hsCountLicences' },
   easa: { name: 'EASA One', emblem: '/emblems/easa.png', homeRoute: '/app/easa', gridTitleKey: 'hsYourLicences', itemsKey: 'hsCountTracks' },
   fam: { name: 'FAM One', emblem: '/emblems/fam.png', homeRoute: '/app/fam', gridTitleKey: 'hsYourCourses', itemsKey: 'hsCountCourses' },
-  training: { name: 'Continuing Training', emblem: '/emblems/fam.png', homeRoute: '/app/training', gridTitleKey: 'hsYourCourses', itemsKey: 'hsCountCourses' },
+  training: { name: 'Continuing Training', emblem: '/emblems/training.png', homeRoute: '/app/training', gridTitleKey: 'hsYourCourses', itemsKey: 'hsCountCourses' },
 };
 
 /** As casas na ordem canónica de apresentação (a de SPACE_HOUSES). */

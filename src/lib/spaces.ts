@@ -148,7 +148,7 @@ export function courseSpaceDef(course: {
     progressWorlds: ['fam'],
     modulePrefix: `fam-${course.slug}-`,
     sharedBaseId: null,
-    emblem: '/emblems/fam.png',
+    emblem: course.category === 'training' ? '/emblems/training.png' : '/emblems/fam.png',
   };
 }
 
@@ -177,7 +177,7 @@ export const SPACE_HOUSES: SpaceHouse[] = [
   { family: 'anac', name: 'ANAC One', emblem: '/emblems/anac.png' },
   { family: 'easa', name: 'EASA One', emblem: '/emblems/easa.png' },
   { family: 'fam', name: 'FAM One', emblem: '/emblems/fam.png' },
-  { family: 'training', name: 'Continuing Training', emblem: '/emblems/fam.png' },
+  { family: 'training', name: 'Continuing Training', emblem: '/emblems/training.png' },
 ];
 
 export interface SpaceHouseGroup<T> {
