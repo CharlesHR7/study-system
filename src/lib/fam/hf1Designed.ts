@@ -29,6 +29,7 @@ import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
 import { INSP1_MEDIA } from './insp1Media';
 import { FTS1_MEDIA } from './fts1Media';
+import { EWIS1_MEDIA } from './ewis1Media';
 
 function slugify(text: string): string {
   return text
@@ -185,6 +186,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);
   if (courseSlug === 'insp1') return loadDesignedModule('insp1', moduleNum, INSP1_MEDIA);
   if (courseSlug === 'fts1') return loadDesignedModule('fts1', moduleNum, FTS1_MEDIA);
+  if (courseSlug === 'ewis1') return loadDesignedModule('ewis1', moduleNum, EWIS1_MEDIA);
   return null;
 }
 

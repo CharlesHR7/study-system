@@ -82,17 +82,21 @@
 
 **Key terms:** *Close-out look* — the post-work inspection confirming protection is removed and wiring condition is restored. *Handover* — the transfer of a job's state, including wiring condition and open findings, between shifts or mechanics. *Zone state* — the actual condition of a zone's installations at a given moment, as distinct from its recorded state. *Restoration* — returning disturbed items to their specified condition and position after work.
 
+**Licence bridge:** Housekeeping will never appear as a standalone EWIS paper in the TC AME written examinations, and this course claims none. It appears instead where the regulations actually put it: in the protection and caution content of the EWIS ICA, and in the training of every target group in Part-145 Appendix IV — including the groups who never call themselves electricians. That breadth is the point of this module: the licence holder's duty to wiring is discharged in other people's zones as much as in wiring tasks.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Approved cleaning agent** — a cleaning material authorised by the data for the area and materials involved.
-- **Close-out** — the final inspection and cleaning that completes work in a zone.
-- **Close-out look** — the post-work inspection confirming protection is removed and wiring condition is restored.
-- **Containment** — limiting the spread of spilled fluid before cleaning begins.
-- **Debris control** — the prevention, collection and accounting of foreign material created or displaced by work.
-- **Drip protection** — material placed to keep fluids from work above off wiring and equipment below.
-- **FOD** — foreign object debris: any loose item that should not be in the aircraft.
-- **Handover** — the transfer of a job's state, including wiring condition and open findings, between shifts or mechanics.
-- **Protection** — covering, capping or shielding of wiring before and during other work in its zone.
-- **Swarf** — metal particles and shavings produced by drilling, filing or cutting.
+| Term | Meaning |
+|---|---|
+| Approved cleaning agent | a cleaning material authorised by the data for the area and materials involved. |
+| Close-out | the final inspection and cleaning that completes work in a zone. |
+| Close-out look | the post-work inspection confirming protection is removed and wiring condition is restored. |
+| Containment | limiting the spread of spilled fluid before cleaning begins. |
+| Debris control | the prevention, collection and accounting of foreign material created or displaced by work. |
+| Drip protection | material placed to keep fluids from work above off wiring and equipment below. |
+| FOD | foreign object debris: any loose item that should not be in the aircraft. |
+| Handover | the transfer of a job's state, including wiring condition and open findings, between shifts or mechanics. |
+| Protection | covering, capping or shielding of wiring before and during other work in its zone. |
+| Swarf | metal particles and shavings produced by drilling, filing or cutting. |

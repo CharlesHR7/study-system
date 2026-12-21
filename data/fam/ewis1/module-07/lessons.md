@@ -66,17 +66,21 @@
 
 **Key terms:** *Competence* — the combination of knowledge, skill and habit that produces correct work reliably. *Close-out look* — the post-work inspection confirming protection is removed and wiring condition is restored. *Approved criteria* — the data's stated limits and conditions for judging a condition. *EWIS discipline* — the whole set of habits by which wiring is treated as a system across all maintenance work.
 
+**Licence bridge:** This capstone closes the course on the same terms it opened: EWIS is not a standalone subject of the TC AME written examinations, and this course has claimed no examination coverage anywhere. Its regulated home is the EWIS training run inside approved maintenance organisations — the target groups of Part-145 Appendix IV, the programme guidance of EASA AMC 20-22, and the ICA tasks that the enhanced zonal analysis produced. What the licence gains from it is a habit of decision: findings read against approved criteria, causes repaired with damage, and records that tell the truth.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **Approved criteria** — the data's stated limits and conditions for judging a condition.
-- **Case** — a complete worked example, from finding to closed record.
-- **Close-out look** — the post-work inspection confirming protection is removed and wiring condition is restored.
-- **Competence** — the combination of knowledge, skill and habit that produces correct work reliably.
-- **Deferral** — the approved carrying of a defect for a limited time under stated conditions and authority.
-- **Rectification** — the approved action that restores a condition to an acceptable standard.
-- **Root cause** — the underlying condition that produced a defect and will reproduce it if uncorrected.
-- **Saturation** — soaking of a material, such as sleeving or a clamp cushion, with fluid.
-- **Weep** — a very slow leak that produces dampness or film rather than dripping.
-- **Witness mark** — the mark left by a component's original position, revealing that it has moved.
+| Term | Meaning |
+|---|---|
+| Approved criteria | the data's stated limits and conditions for judging a condition. |
+| Case | a complete worked example, from finding to closed record. |
+| Close-out look | the post-work inspection confirming protection is removed and wiring condition is restored. |
+| Competence | the combination of knowledge, skill and habit that produces correct work reliably. |
+| Deferral | the approved carrying of a defect for a limited time under stated conditions and authority. |
+| Rectification | the approved action that restores a condition to an acceptable standard. |
+| Root cause | the underlying condition that produced a defect and will reproduce it if uncorrected. |
+| Saturation | soaking of a material, such as sleeving or a clamp cushion, with fluid. |
+| Weep | a very slow leak that produces dampness or film rather than dripping. |
+| Witness mark | the mark left by a component's original position, revealing that it has moved. |

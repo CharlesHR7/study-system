@@ -82,17 +82,21 @@
 
 **Key terms:** *Data bus* — a standardised digital network over dedicated twisted, shielded cable with controlled impedance and termination. *Fibre optic cable* — a cable transmitting data as light through glass or plastic fibres, sensitive to bend and end-face contamination. *Backshell* — the connector accessory that provides shield termination, strain relief and environmental sealing. *Strain relief* — the mechanical support that prevents pull and vibration loads from reaching the electrical contacts.
 
+**Licence bridge:** No TC AME written examination examines EWIS as a subject of its own, and this module claims none. Wire, insulation, identification and connector knowledge is the working foundation beneath the licence's electrical subjects — it is judged in practice every time you read a wiring diagram, size a repair from the AC 43.13-1B Chapter 11 tables the SWPM points to, or restore a wire's identity. Inside an approved maintenance organisation, this same material is the technical core of the EWIS training your target group requires.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Ampacity** — the current a wire can carry continuously within its temperature limits, as installed.
-- **Backshell** — the connector accessory that provides shield termination, strain relief and environmental sealing.
-- **Coaxial cable** — a cable whose conductor geometry sets a controlled impedance for radio-frequency signals.
-- **Data bus** — a standardised digital network over dedicated twisted, shielded cable with controlled impedance and termination.
-- **Gauge (AWG)** — the numbering system for conductor size; lower numbers mean larger conductors.
-- **Insulation family** — a class of jacket materials sharing properties and limits, such as PTFE, ETFE or cross-linked polyolefin.
-- **Shield** — a conductive braid or foil around a conductor or bundle, grounded by design to control interference.
-- **Temperature rating** — the maximum continuous temperature an insulation and its conductor plating are approved to withstand.
-- **Twisted pair** — two wires twisted together so interference cancels and the signal remains.
-- **Wire number** — the printed identification that ties a physical wire to its circuit and diagram entry.
+| Term | Meaning |
+|---|---|
+| Ampacity | the current a wire can carry continuously within its temperature limits, as installed. |
+| Backshell | the connector accessory that provides shield termination, strain relief and environmental sealing. |
+| Coaxial cable | a cable whose conductor geometry sets a controlled impedance for radio-frequency signals. |
+| Data bus | a standardised digital network over dedicated twisted, shielded cable with controlled impedance and termination. |
+| Gauge (AWG) | the numbering system for conductor size; lower numbers mean larger conductors. |
+| Insulation family | a class of jacket materials sharing properties and limits, such as PTFE, ETFE or cross-linked polyolefin. |
+| Shield | a conductive braid or foil around a conductor or bundle, grounded by design to control interference. |
+| Temperature rating | the maximum continuous temperature an insulation and its conductor plating are approved to withstand. |
+| Twisted pair | two wires twisted together so interference cancels and the signal remains. |
+| Wire number | the printed identification that ties a physical wire to its circuit and diagram entry. |

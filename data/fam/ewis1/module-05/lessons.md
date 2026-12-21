@@ -82,17 +82,21 @@
 
 **Key terms:** *Modification* — a change to the aircraft after delivery, including added wiring, that must meet the applicable design standard. *Configuration control* — keeping the physical aircraft in agreement with its approved design and records. *Incorporation* — the formal inclusion of new or changed tasks into the maintenance programme. *Reconciliation* — the approved process of resolving a difference between records and physical condition.
 
+**Licence bridge:** Repair discipline is where this course meets the licence most directly, and still the claim is exact: EWIS is not a standalone TC AME written-examination subject, and no part of this module pretends otherwise. What the licence does examine and certify is work done to approved data — the SWPM, the wiring diagram manual and approved dispositions are that data for wiring. The EWIS-specific layer, keeping the ICA true after a change, belongs to the training programmes of approved maintenance organisations under the AMC 20-22 lineage.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Approved alternative** — a substitute material authorised through the approved process and recorded.
-- **Approved data** — the manuals, schemes and dispositions authorised for the work, including the SWPM.
-- **Configuration control** — keeping the physical aircraft in agreement with its approved design and records.
-- **Crimp** — a mechanical compression joint formed by a specified tool and die.
-- **Engineering disposition** — an approved engineering decision covering damage or a repair outside standard data.
-- **Environmental seal** — sealing of a joint against moisture and fluids, often by adhesive-lined heat-shrink.
-- **Socket spread** — permanent enlargement of a socket contact by oversized probing, causing intermittent connection.
-- **Splice** — a device and procedure that joins two conductor ends into one continuous wire.
-- **Standard repair** — a repair fully described in approved data for damage within stated limits.
-- **Substitution** — use of a material other than the one specified, permitted only where approved data allows it.
+| Term | Meaning |
+|---|---|
+| Approved alternative | a substitute material authorised through the approved process and recorded. |
+| Approved data | the manuals, schemes and dispositions authorised for the work, including the SWPM. |
+| Configuration control | keeping the physical aircraft in agreement with its approved design and records. |
+| Crimp | a mechanical compression joint formed by a specified tool and die. |
+| Engineering disposition | an approved engineering decision covering damage or a repair outside standard data. |
+| Environmental seal | sealing of a joint against moisture and fluids, often by adhesive-lined heat-shrink. |
+| Socket spread | permanent enlargement of a socket contact by oversized probing, causing intermittent connection. |
+| Splice | a device and procedure that joins two conductor ends into one continuous wire. |
+| Standard repair | a repair fully described in approved data for damage within stated limits. |
+| Substitution | use of a material other than the one specified, permitted only where approved data allows it. |

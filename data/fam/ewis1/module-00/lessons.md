@@ -82,17 +82,21 @@
 
 **Key terms:** *Maintenance-induced damage* — damage to wiring caused by maintenance activity rather than by operation or environment. *Harness / loom / bundle* — a group of wires routed and supported together. *Zone* — a defined area of the aircraft used to organise inspection and maintenance tasks. *Housekeeping* — the control of debris, fluids and foreign material in a work area, including its effect on wiring.
 
+**Licence bridge:** EWIS is not a standalone subject of the Transport Canada AME written examinations, and this course claims no examination coverage for it. Its regulated home is the EWIS training programme run inside approved maintenance organisations — the target-group structure of Part-145 Appendix IV and the programme guidance of EASA AMC 20-22 that Lesson 0.4 described. What you gain here is the professional substance behind that training: wiring treated as a system, under the design rules of 14 CFR Part 25 Subpart H and the approved data of your own organisation.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **AMC** — acceptable means of compliance: published guidance showing one accepted way to satisfy a rule.
-- **Arcing** — an electrical discharge across a gap or through damaged insulation, producing intense local heat.
-- **Contamination** — foreign material on or around wiring, including dust, fluids and metal debris.
-- **EWIS** — the electrical wiring interconnection system: all wires, devices, terminations, supports and protection installed to carry electrical energy, signals or data between termination points.
-- **Embrittlement** — loss of flexibility in insulation, making it liable to crack when flexed.
-- **Instructions for continued airworthiness (ICA)** — the manufacturer's approved maintenance instructions, including EWIS inspection, cleaning and protection tasks.
-- **Maintenance-induced damage** — damage to wiring caused by maintenance activity rather than by operation or environment.
-- **Standard wiring practices manual (SWPM)** — the approved data describing how wiring work is performed on the type.
-- **Subpart H** — the part of 14 CFR Part 25 (§§25.1701–25.1739) containing the EWIS design requirements.
-- **Target group** — a category of personnel, defined in Part-145 Appendix IV, that determines the required depth of EWIS training.
+| Term | Meaning |
+|---|---|
+| AMC | acceptable means of compliance: published guidance showing one accepted way to satisfy a rule. |
+| Arcing | an electrical discharge across a gap or through damaged insulation, producing intense local heat. |
+| Contamination | foreign material on or around wiring, including dust, fluids and metal debris. |
+| EWIS | the electrical wiring interconnection system: all wires, devices, terminations, supports and protection installed to carry electrical energy, signals or data between termination points. |
+| Embrittlement | loss of flexibility in insulation, making it liable to crack when flexed. |
+| Instructions for continued airworthiness (ICA) | the manufacturer's approved maintenance instructions, including EWIS inspection, cleaning and protection tasks. |
+| Maintenance-induced damage | damage to wiring caused by maintenance activity rather than by operation or environment. |
+| Standard wiring practices manual (SWPM) | the approved data describing how wiring work is performed on the type. |
+| Subpart H | the part of 14 CFR Part 25 (§§25.1701–25.1739) containing the EWIS design requirements. |
+| Target group | a category of personnel, defined in Part-145 Appendix IV, that determines the required depth of EWIS training. |

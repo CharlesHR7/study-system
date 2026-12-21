@@ -82,17 +82,21 @@
 
 **Key terms:** *Maintenance-induced damage* — damage to wiring caused by maintenance activity rather than by operation or environment. *Aging* — the gradual degradation of wiring materials and condition through time, heat, vibration and environment. *Pinching* — crushing of a bundle between a panel or structure and another surface. *Caution (ICA)* — an instruction in the approved data warning of a specific risk and the required care.
 
+**Licence bridge:** EWIS has no standalone paper in the TC AME written examinations, and this course claims none — failure mechanisms are not examined here, they are recognised on the aircraft. Chafing, corrosion, contamination and arc damage are the conditions the EWIS ICA tasks and the AMO training programmes built under the AMC 20-22 lineage exist to catch. The licence value of this module is diagnostic: the mechanic who can name the mechanism can write the finding that gets it fixed.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **Arcing** — an electrical discharge across a gap or through damaged insulation, producing intense local heat.
-- **Arc tracking** — propagation of an arc along a carbonised conductive path in damaged insulation.
-- **Bonding** — the deliberate electrical connection of parts to keep them at the same potential.
-- **Chafing** — wear of insulation by repeated rubbing against another surface.
-- **Contamination** — foreign material on or around wiring, including fluids, dust and solid debris.
-- **Corrosion** — chemical or electrochemical attack on metal, degrading conductivity and strength.
-- **Fretting** — small-amplitude rubbing wear at a contact or termination.
-- **Maintenance-induced damage** — damage to wiring caused by maintenance activity rather than by operation or environment.
-- **Pitting** — localised corrosion producing small deep holes in a metal surface.
-- **Swarf** — metal particles and shavings produced by drilling, filing or cutting.
+| Term | Meaning |
+|---|---|
+| Arcing | an electrical discharge across a gap or through damaged insulation, producing intense local heat. |
+| Arc tracking | propagation of an arc along a carbonised conductive path in damaged insulation. |
+| Bonding | the deliberate electrical connection of parts to keep them at the same potential. |
+| Chafing | wear of insulation by repeated rubbing against another surface. |
+| Contamination | foreign material on or around wiring, including fluids, dust and solid debris. |
+| Corrosion | chemical or electrochemical attack on metal, degrading conductivity and strength. |
+| Fretting | small-amplitude rubbing wear at a contact or termination. |
+| Maintenance-induced damage | damage to wiring caused by maintenance activity rather than by operation or environment. |
+| Pitting | localised corrosion producing small deep holes in a metal surface. |
+| Swarf | metal particles and shavings produced by drilling, filing or cutting. |

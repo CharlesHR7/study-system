@@ -82,17 +82,21 @@
 
 **Key terms:** *Raceway* — an enclosed channel or tray that carries and protects a wiring run. *Conduit* — a tube enclosing wiring for mechanical and environmental protection. *Sleeving* — a protective covering applied over a bundle against abrasion, fluid or heat. *High-risk zone* — an area whose environment or traffic makes wiring damage especially likely.
 
+**Licence bridge:** Separation, support, bend radius and drainage are design facts before they are maintenance habits: 14 CFR Part 25 Subpart H requires them to be designed in, and the ICA and the SWPM carry them to the hangar floor. EWIS is not a standalone subject of the TC AME written examinations and this module claims no such coverage; its regulated home remains the EWIS training target groups inside approved maintenance organisations. Restoring an installation to its designed separation is licence-level work, judged against approved data — not against how the run looked when you found it.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Bend radius** — the radius of the inside of a bend; each wire type has a minimum that must not be reduced.
-- **Clamp** — a support device that holds a bundle to structure at a set position and spacing.
-- **Clearance** — the free distance between a bundle and a neighbouring item through all movement.
-- **Conduit** — a tube enclosing wiring for mechanical and environmental protection.
-- **Cushion** — the resilient lining of a clamp that protects insulation from the clamp band.
-- **Drip loop** — a downward loop in a run before a termination, arranged so water drips off instead of entering.
-- **Raceway** — an enclosed channel or tray that carries and protects a wiring run.
-- **Segregation** — the separation of wiring categories, such as redundant channels or power and signal, from each other.
-- **Separation** — the designed distance or barrier between wiring and other systems, structure or redundant wiring.
-- **Support spacing** — the specified maximum distance between adjacent supports on a run.
+| Term | Meaning |
+|---|---|
+| Bend radius | the radius of the inside of a bend; each wire type has a minimum that must not be reduced. |
+| Clamp | a support device that holds a bundle to structure at a set position and spacing. |
+| Clearance | the free distance between a bundle and a neighbouring item through all movement. |
+| Conduit | a tube enclosing wiring for mechanical and environmental protection. |
+| Cushion | the resilient lining of a clamp that protects insulation from the clamp band. |
+| Drip loop | a downward loop in a run before a termination, arranged so water drips off instead of entering. |
+| Raceway | an enclosed channel or tray that carries and protects a wiring run. |
+| Segregation | the separation of wiring categories, such as redundant channels or power and signal, from each other. |
+| Separation | the designed distance or barrier between wiring and other systems, structure or redundant wiring. |
+| Support spacing | the specified maximum distance between adjacent supports on a run. |
