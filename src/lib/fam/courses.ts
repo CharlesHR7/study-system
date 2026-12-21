@@ -30,6 +30,10 @@ export type FamModuleMeta = {
   id: string; // "00"..
   slug: string; // "module-00"..
   title: string;
+  /** Título do módulo por idioma, quando o metadata o traz (curso
+   *  demo HF1 primeiro — Adenda 4 do QA, 21/dez/2026). Sem tradução,
+   *  cai no título de origem (conteúdo do curso). */
+  titleByLang?: Partial<Record<'pt' | 'es' | 'fr', string>>;
   lessons: string[];
   lessonCount: number;
   questionCount: number;

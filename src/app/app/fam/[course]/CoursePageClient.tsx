@@ -11,7 +11,9 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { getFamCourse, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { getFamCourse, isFoundingFreeCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { CardArtBand } from '@/components/student-home/HouseBits';
+import type { DictKey } from '@/lib/i18n';
 import { useFamCourseComplete } from '@/lib/fam/completion';
 import { courseMedalCourse } from '@/lib/courseMedals';
 import { casesForCourse } from '@/lib/cases';
@@ -47,10 +49,18 @@ const TAB_TO_HASH: Record<FamTab, string> = {
 };
 
 export default function CoursePageClient({ slug }: { slug: string }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const course = getFamCourse(slug)!;
   const { ready, premium, canAccessModule } = useFamAccess(course);
   const courseComplete = useFamCourseComplete(course);
+  // Curso demo da casa (Adenda 4 do QA, 21/dez/2026): o founding-free
+  // (hoje só o HF1) é a MONTRA — selo "Curso demo" em vez de "amostra
+  // grátis", e os módulos na grelha visual do mock das casas.
+  const isDemoCourse = isFoundingFreeCourse(course);
+  const moduleTitle = (m: (typeof course.modules)[number]) =>
+    lang === 'pt' || lang === 'es' || lang === 'fr'
+      ? (m.titleByLang?.[lang] ?? m.title)
+      : m.title;
 
   // SEPARADORES REAIS (dono, 21/dez/2026 — "o site todo"): o corpo
   // do curso deixa de ser uma folha corrida de temas empilhados
@@ -107,6 +117,17 @@ export default function CoursePageClient({ slug }: { slug: string }) {
               </span>
             ))}
           </div>
+
+          {/* Selo do curso demo (Adenda 4): marca o CURSO como a
+              montra da casa — visível para todos, tenha ou não
+              acesso completo; substitui a leitura de "amostra". */}
+          {isDemoCourse ? (
+            <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
+              <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/60 bg-amber-400/15 px-3 py-1 font-bold uppercase tracking-wide text-amber-300">
+                <Sparkles className="h-3 w-3" /> {t('fmDemoCourse')}
+              </span>
+            </div>
+          ) : null}
 
           {ready ? (
             <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
@@ -190,8 +211,18 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           satélites nesta página, fica onde sempre esteve. */}
       {(!showTabs || effTab === 'final') && <FinalTestCard course={course} />}
 
-      {/* Modules */}
-      {(!showTabs || effTab === 'modules') && (
+      {/* Modules — no curso demo (Adenda 4), a grelha visual do
+          mock das casas; nos outros cursos, a lista de sempre. */}
+      {(!showTabs || effTab === 'modules') && isDemoCourse && (
+        <DemoModuleGrid
+          course={course}
+          ready={ready}
+          canAccessModule={canAccessModule}
+          moduleTitle={moduleTitle}
+          t={t}
+        />
+      )}
+      {(!showTabs || effTab === 'modules') && !isDemoCourse && (
       <div className="space-y-4">
         {course.modules.map((m) => {
           const open = !ready || canAccessModule(m.num);
@@ -208,7 +239,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                     <span className="font-mono text-sm font-semibold tracking-[0.08em] text-amber-400 mr-2">
                       {m.id}
                     </span>
-                    {m.title}
+                    {moduleTitle(m)}
                   </span>
 
                   {!ready ? (
@@ -220,7 +251,8 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                       className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]"
                       variant="outline"
                     >
-                      <Sparkles className="h-3 w-3" /> {t('fmFreeSample')}
+                      <Sparkles className="h-3 w-3" />{' '}
+                      {isDemoCourse ? t('fmDemoCourse') : t('fmFreeSample')}
                     </Badge>
                   ) : locked ? (
                     <Badge className="gap-1 border-[#d7dee8] bg-white text-[#0b1e3a]" variant="outline">
@@ -287,6 +319,90 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           separador; sem satélites, no fim da página, sem interromper
           as lições; devolve null nos cursos sem casos mapeados. */}
       {(!showTabs || effTab === 'cases') && <RelatedCases courseSlug={course.slug} />}
+    </div>
+  );
+}
+
+/**
+ * Grelha de módulos do CURSO DEMO no modelo do mock das casas
+ * (Adenda 4 do QA, 21/dez/2026 — o HF1 é a implementação de
+ * referência do padrão novo): cartões visuais em 2 colunas, faixa
+ * de arte do assunto (blueprint + emblema, como nos cartões de
+ * casa), título grande, contagens, selo de curso demo; o cartão
+ * inteiro é o alvo primário (abre as aulas — padrão da Adenda 3)
+ * e a prova do módulo é a acção secundária, menor e por cima da
+ * camada. Os outros cursos mantêm a lista até migrarem para este
+ * padrão.
+ */
+function DemoModuleGrid({
+  course,
+  ready,
+  canAccessModule,
+  moduleTitle,
+  t,
+}: {
+  course: FamCourse;
+  ready: boolean;
+  canAccessModule: (num: number) => boolean;
+  moduleTitle: (m: FamCourse['modules'][number]) => string;
+  t: (k: DictKey) => string;
+}) {
+  return (
+    <div className="grid gap-4 sm:grid-cols-2">
+      {course.modules.map((m) => {
+        const open = !ready || canAccessModule(m.num);
+        const locked = ready && !open;
+        const lessonsHref = ROUTES.famCourseSub(course.slug, `${m.id}/lessons`);
+        const testHref = ROUTES.famCourseSub(course.slug, `${m.id}/test`);
+        return (
+          <div
+            key={m.id}
+            className="group relative flex flex-col overflow-hidden rounded-[22px] border border-[#d7dee8] bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+          >
+            <div className="relative">
+              <CardArtBand art={null} emblem="/emblems/training.png" label={m.id} />
+              <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full border border-amber-400/60 bg-[#0b1e3a]/85 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-amber-300">
+                <Sparkles className="h-3 w-3" /> {t('fmDemoCourse')}
+              </span>
+            </div>
+            <Link
+              href={lessonsHref}
+              className="absolute inset-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b1e3a]"
+              aria-label={`${t('fmReadLessons')}: ${moduleTitle(m)}`}
+            />
+            <div className="flex flex-1 flex-col p-4">
+              <div className="font-display text-lg font-extrabold leading-tight tracking-tight text-[#0d213f]">
+                {moduleTitle(m)}
+              </div>
+              <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] font-semibold text-[#0d213f]">
+                <span>
+                  {m.lessonCount} {t('fmLessons')}
+                </span>
+                <span>
+                  {m.questionCount} {t('fmQuestions')}
+                </span>
+                {locked ? (
+                  <span className="inline-flex items-center gap-1 text-[#64748b]">
+                    <Lock className="h-3.5 w-3.5" /> {t('fmLocked')}
+                  </span>
+                ) : null}
+              </div>
+              <div className="relative z-10 mt-auto pt-4">
+                <Button
+                  asChild
+                  size="sm"
+                  className="rounded-full bg-[#0b1e3a] font-semibold text-white hover:bg-[#122e56]"
+                >
+                  <Link href={testHref}>
+                    <ClipboardCheck className="h-4 w-4 mr-2" />
+                    {t('fmTakeTest')} ({m.questionCount} {t('fmQuestions')})
+                  </Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }

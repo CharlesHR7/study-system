@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, ClipboardCheck } from 'lucide-react';
 import {
   getFamCourse,
   getFamModule,
+  isFoundingFreeCourse,
   isTrainingCourse,
   parseFamModuleParam,
 } from '@/lib/fam/courses';
@@ -114,11 +115,19 @@ export default async function FamLessonsPage({
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
               {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} ·{' '}
               <T k="fmModule" /> {mod.id}
-              {/* "AMOSTRA GRÁTIS" só quando o acesso É amostra (QA
-                  logado, 21/dez/2026 — P1-H): quem tem o curso
-                  completo não vê o selo de amostra na mesma página
-                  que diz "Curso completo desbloqueado". */}
-              {mod.free && access?.famTiers[course.product] !== 'premium' ? (
+              {/* Selo do curso demo (Adenda 4, 21/dez/2026): no
+                  curso demo da casa (HF1), o selo é "Curso demo" —
+                  marca o curso como montra, para todos. Nos outros
+                  cursos, "AMOSTRA GRÁTIS" só quando o acesso É
+                  amostra (P1-H): quem tem o curso completo não vê o
+                  selo de amostra na página que diz "Curso completo
+                  desbloqueado". */}
+              {isFoundingFreeCourse(course) ? (
+                <>
+                  {' '}
+                  · <T k="fmDemoCourse" />
+                </>
+              ) : mod.free && access?.famTiers[course.product] !== 'premium' ? (
                 <>
                   {' '}
                   · <T k="fmFreeSample" />
