@@ -118,7 +118,9 @@ export default function TrainingIndexPage() {
         {t('trNotCertFull')}
       </div>
 
-      {/* Cursos de treinamento ao vivo */}
+      {/* Cursos de treinamento ao vivo. Enquadramento de POSSE
+          (dono, 21/dez/2026): a grelha fala como cursos do aluno. */}
+      <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('hsYourCourses')}</h2>
       <div className="space-y-4">
         {courses.map((course) => (
           <TrainingCourseCard key={course.slug} course={course} wings={!!wingsBySlug[course.slug]} />

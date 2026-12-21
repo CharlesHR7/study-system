@@ -208,7 +208,7 @@ export default function EasaSpaceHome({ space, licenceId }: { space: UserSpace; 
               com rota real; por abrir com o estado real das flags e a
               etiqueta de incluídos no passe. */}
           <section id="modules" data-space-modules className="space-y-2">
-            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spEasaModulesT')}</h2>
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('hsYourModules')}</h2>
             <p className="text-sm text-[#64748b]">{t('spEasaModulesD')}</p>
             <p className="text-sm text-[#334155]">
               {fill(t('easaAvailSummary'), { available: avail.available.length, total: avail.total })}

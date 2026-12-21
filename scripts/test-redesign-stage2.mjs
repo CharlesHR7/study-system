@@ -142,7 +142,9 @@ check('home: conquistas escondidas no estado A',
 // (SpaceGroups sobre activeOrdered) — cada casa com o seu nome como
 // título e tudo o que ela oferece, nunca uma lista corrida.
 check('home: espaços = conjunto completo na ordem fixa, agrupados por casa (SEM slice)',
-  home.includes('spaces={activeOrdered}') && !home.includes('active.slice(0, 3)') && !home.includes('active.slice(0,3)'));
+  myHangar.includes('activeOrdered') && !home.includes('active.slice(0, 3)') && !home.includes('active.slice(0,3)'));
+check('home: as CASAS são a entrada (getHousesOverview + HouseCard, hierarquia 21/dez 01:23)',
+  home.includes('getHousesOverview') && home.includes('HouseCard') && home.includes('hsHousesT'));
 check('read-model: activeOrdered existe (licenças → FAM → Training)',
   spacesServer.includes('activeOrdered') && spacesServer.includes('byCanonicalOrder'));
 check('casas: SPACE_HOUSES + groupSpacesByHouse registados em lib/spaces (6 casas, ordem fixa)',

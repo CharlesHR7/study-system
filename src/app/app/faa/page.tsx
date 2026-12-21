@@ -1,36 +1,35 @@
-'use client';
-
-import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, BookOpen, FileText, Plane, Wrench } from 'lucide-react';
+import { redirect } from 'next/navigation';
+import { ArrowLeft, FileText } from 'lucide-react';
 
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-  CardContent,
-} from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import { ROUTES } from '@/lib/routes';
-import { useLang } from '@/lib/i18n';
+import { T } from '@/lib/i18n';
+import { getHubUser } from '@/lib/hub/server';
+import { getHouseEntries } from '@/lib/houseCatalogServer';
+import { HouseCatalog } from '@/components/student-home/HouseBits';
+
+export const dynamic = 'force-dynamic';
 
 /**
- * FAA One — home (a "portaria" da família FAA, irmã do AME One).
- * Três provas escritas da FAA (14 CFR Part 65, molde ACS FAA-S-ACS-1),
- * cada uma um produto-licença de um módulo só: General (AMG), Airframe
- * (AMA) e Powerplant (AMP). Lançamento 30/nov/2026.
+ * FAA One — página da CASA (hierarquia do dono, 21/dez/2026):
+ * CASA → LICENÇA → MATÉRIA → MÓDULOS. A casa apresenta as suas três
+ * provas como cartões visuais com enquadramento de posse ("Os seus
+ * exames") e estado real por cartão (liberado abre, com progresso;
+ * bloqueado mostra o selo + Desbloquear para /pricing) — substitui a
+ * antiga portaria de ModuleShortcutCards. O cabeçalho e a nota
+ * obrigatória da família mantêm-se verbatim.
  */
-export default function FaaHomePage() {
-  const { t } = useLang();
+export default async function FaaHomePage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+  const entries = await getHouseEntries({ id: user.id, email: user.email }, 'faa');
 
   return (
     <div className="space-y-6">
-      {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
-          (News/History/Library): um link só, acima do cabeçalho. */}
       <div>
         <Button asChild variant="outline" className="btn-outline-light">
           <Link href={ROUTES.appHome}>
@@ -49,54 +48,18 @@ export default function FaaHomePage() {
             <span>FAA One — United States (FAA)</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            FAA One — Home
-          </h1>
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">FAA One — Home</h1>
 
           <p className="text-sm text-[#334155] max-w-2xl">
-            Preparation for the FAA Mechanic (A&amp;P) written exams, structured
-            by the Mechanic ACS (FAA-S-ACS-1): three exams — General, Airframe
-            and Powerplant — 1,500 questions, each explained with its official
-            source.
+            Preparation for the FAA Mechanic (A&amp;P) written exams, structured by the Mechanic ACS
+            (FAA-S-ACS-1): three exams — General, Airframe and Powerplant — 1,500 questions, each
+            explained with its official source.
           </p>
         </div>
       </div>
 
-      {/* As três provas */}
-      <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-          The three written exams
-        </h2>
-        <p className="text-xs text-[#64748b]">
-          Each exam is its own pass — or take all three in the A&amp;P Bundle.
-        </p>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          <ModuleShortcutCard
-            title="General (AMG)"
-            description="Regulations, physics & math, drawings, weight & balance, materials, fluid lines, corrosion, ground ops, inspection, electricity — 400 questions."
-            href={ROUTES.faaGeneral}
-            moduleKey="faa-general.general"
-            icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Airframe (AMA)"
-            description="Structures and repairs, and every airframe system — 600 questions across the 15 ACS areas."
-            href={ROUTES.faaAirframe}
-            moduleKey="faa-airframe.airframe"
-            icon={<Plane className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Powerplant (AMP)"
-            description="Reciprocating and turbine engines, their systems, propellers and APU — 500 questions."
-            href={ROUTES.faaPowerplant}
-            moduleKey="faa-powerplant.powerplant"
-            icon={<Wrench className="h-4 w-4 text-[#0d213f]" />}
-          />
-        </div>
-      </section>
+      {/* As três provas — catálogo da casa com estados */}
+      <HouseCatalog titleKey="hsYourExams" entries={entries} />
 
       {/* Nota obrigatória (DESIGN): o app prepara pras escritas; a FAA
           concede o certificado. */}
@@ -108,22 +71,28 @@ export default function FaaHomePage() {
                 <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
                   <FileText className="h-4 w-4 text-[#0d213f]" />
                 </span>
-                {t('snTitle')}
+                <T k="snTitle" />
               </CardTitle>
               <CardDescription className="text-xs text-[#334155]">
-                {t('faaNoteDesc')}
+                <T k="faaNoteDesc" />
               </CardDescription>
             </CardHeader>
             <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>{t('faaNoteScope')}</p>
-              <p>{t('faaNoteExam')}</p>
-              <p>{t('faaNoteGrants')}</p>
+              <p>
+                <T k="faaNoteScope" />
+              </p>
+              <p>
+                <T k="faaNoteExam" />
+              </p>
+              <p>
+                <T k="faaNoteGrants" />
+              </p>
               <p>
                 <Link
                   href={ROUTES.becomeAp}
                   className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
                 >
-                  {t('faaNoteGuide')}
+                  <T k="faaNoteGuide" />
                 </Link>
               </p>
             </CardContent>

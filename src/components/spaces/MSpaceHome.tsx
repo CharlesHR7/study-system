@@ -32,6 +32,7 @@ import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
+import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
 import { ContentLine } from '@/components/student-home/SpaceBits';
 import { ROUTES } from '@/lib/routes';
@@ -232,51 +233,29 @@ export default function MSpaceHome({
               nesta lista com os seus dados reais e a porta ?from=m. */}
           <section id="subjects" data-space-subjects className="space-y-3">
             <div>
-              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('spSubjectsT')}</h2>
+              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">{t('hsYourModules')}</h2>
               <p className="mt-1 text-sm text-[#64748b]">{t('spSubjectsD')}</p>
             </div>
-            <div className="rounded-[26px] border border-[#d7dee8] bg-white px-5 shadow-sm">
-              <ul className="divide-y divide-[#eef1f5]">
-                {ROWS.map((row) => {
-                  const mod = moduleFor(row);
-                  const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
-                  const lastExam = mod?.examSeries && mod.examSeries.length > 0 ? mod.examSeries[mod.examSeries.length - 1] : null;
-                  return (
-                    <li key={row.moduleId} className="flex flex-wrap items-center gap-3 py-4">
-                      <div className="min-w-0">
-                        <div className="text-sm font-bold text-[#0d213f]">{nameKey ? t(nameKey) : row.moduleId}</div>
-                        <div className="text-xs text-[#64748b]">
-                          {mod?.total != null ? fill(t('spDeckLine'), { total: mod.total }) : ''}
-                        </div>
-                        {mod && mod.seen > 0 && (
-                          <div className="mt-1 text-xs text-[#64748b]">
-                            {mod.total !== null && (
-                              <>
-                                {fill(t('stSeenOf'), { seen: mod.seen, total: mod.total })}{' '}
-                              </>
-                            )}
-                            {mod.pctMastered !== null && fill(t('stMastered'), { pct: mod.pctMastered })}
-                          </div>
-                        )}
-                      </div>
-                      <span className="ml-auto flex items-center gap-2">
-                        {lastExam && (
-                          <span className="rounded-full bg-[#fef3c7] px-2.5 py-1 text-[11px] font-bold text-[#92400e]">
-                            {fill(t('spExamChip'), { pct: lastExam.pct })}
-                          </span>
-                        )}
-                        <Link
-                          href={row.href}
-                          className="inline-flex h-9 items-center rounded-xl border border-[#d7dee8] bg-white px-3 text-sm font-bold text-[#0d213f] transition hover:bg-[#f7f8fa]"
-                        >
-                          {t('spOpenSubject')}
-                        </Link>
-                      </span>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
+            {/* Matérias em CARTÕES VISUAIS (hierarquia do dono,
+                21/dez/2026): os mesmos dados reais da lista antiga,
+                um cartão por matéria, um controlo por destino. */}
+            <SubjectCards
+              cards={ROWS.map((row) => {
+                const mod = moduleFor(row);
+                const nameKey = progressModule(row.world, row.moduleId)?.nameKey;
+                const lastExam = mod?.examSeries && mod.examSeries.length > 0 ? mod.examSeries[mod.examSeries.length - 1] : null;
+                return {
+                  key: row.moduleId,
+                  name: nameKey ? t(nameKey) : row.moduleId,
+                  total: mod?.total ?? null,
+                  seen: mod?.seen ?? 0,
+                  pctMastered: mod?.pctMastered ?? null,
+                  examPct: lastExam ? lastExam.pct : null,
+                  href: row.href,
+                  art: subjectArt(row.moduleId),
+                };
+              })}
+            />
           </section>
         </>
       )}

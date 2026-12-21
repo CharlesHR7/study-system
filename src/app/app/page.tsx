@@ -5,8 +5,9 @@ import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getUserSpaces, type UserSpace } from '@/lib/spacesServer';
-import { FAMILIES } from '@/lib/families';
-import { ContentLine, ProgressBar, SpaceGroups, SubjectName } from '@/components/student-home/SpaceBits';
+import { getHousesOverview } from '@/lib/houseCatalogServer';
+import { ContentLine, ProgressBar, SubjectName } from '@/components/student-home/SpaceBits';
+import { HouseCard } from '@/components/student-home/HouseBits';
 import { LocalizedDate } from '@/components/student-home/LocalizedDate';
 import { Button } from '@/components/ui/button';
 
@@ -97,9 +98,8 @@ export default async function AppHomePage() {
   if (!user) redirect(ROUTES.login);
 
   const model = await getUserSpaces({ id: user.id, email: user.email });
-  const { homeState, focus, active, activeOrdered } = model;
-  const ownedFamilies = new Set(active.map((s) => s.def.family));
-  const exploreFamilies = FAMILIES.filter((f) => f.homeRoute && !ownedFamilies.has(f.id));
+  const { homeState, focus, active } = model;
+  const houses = await getHousesOverview({ id: user.id, email: user.email });
 
   return (
     <div className="py-2">
@@ -297,36 +297,33 @@ export default async function AppHomePage() {
           </section>
         )}
 
-        {/* ── My Hangar — o conjunto COMPLETO dos espaços com acesso,
-            na ordem fixa da casa (licenças → FAM → restantes), SEM
-            corte nem ordenação por actividade (regra do dono,
-            21/dez/2026: a prévia slice(0,3) escondia a Licence S),
-            AGRUPADO POR CASA (refinamento do dono, 21/dez/2026):
-            cada casa com o seu nome como título e tudo o que ela
-            oferece — nunca uma lista corrida misturada.
-            A actividade recente só alimenta o cartão "Continuar".
-            No estado A, honestamente vazio. ── */}
-        <section aria-label="My Hangar" className="space-y-3">
+        {/* ── AS CASAS — a home é a porta das casas (hierarquia do
+            dono, 21/dez/2026 01:23: "faz a conta, entra, vê as casas
+            dos produtos, outro clique e entra na casa desejada").
+            Depois do cartão de continuar, a home apresenta TODAS as
+            casas como cartões visuais de entrada (nome, emblema,
+            contagens reais do que a casa contém), tenham ou não
+            produtos do aluno lá dentro. Substitui a lista de espaços
+            próprios agrupados + as pílulas "Explorar" — "o que é meu"
+            vive no Meu Hangar (ligação ao lado do título), a home
+            passa a ser "as casas". ── */}
+        <section aria-label="The houses" className="space-y-3">
           <div className="flex items-baseline justify-between">
             <div className="eyebrow">
-              <T k="stMyHangarT" />
+              <T k="hsHousesT" />
             </div>
             <Link href="/app/my-hangar" className="text-sm font-bold text-[#92400e] hover:underline">
               <T k="stOpenMyHangar" />
             </Link>
           </div>
-          {active.length === 0 ? (
-            <div className="rounded-[26px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] p-5">
-              <div className="font-display text-base font-extrabold text-[#0d213f]">
-                <T k="stNoSpacesT" />
-              </div>
-              <p className="mt-1 text-sm leading-relaxed text-[#64748b]">
-                <T k="stNoSpacesD" />
-              </p>
-            </div>
-          ) : (
-            <SpaceGroups spaces={activeOrdered} />
-          )}
+          <p className="text-sm leading-relaxed text-[#64748b]">
+            <T k="hsHousesD" />
+          </p>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {houses.map((h) => (
+              <HouseCard key={h.family} house={h} />
+            ))}
+          </div>
         </section>
 
         {/* ── Conquistas — dois cartões separados; escondido no estado A ── */}
@@ -344,25 +341,6 @@ export default async function AppHomePage() {
                 <T k="mhProgressNA" />
               </p>
             )}
-          </section>
-        )}
-
-        {/* ── Explore — famílias não detidas, abaixo dos espaços ── */}
-        {exploreFamilies.length > 0 && (
-          <section aria-label="Explore" className="space-y-3">
-            <div className="eyebrow">
-              <T k="stExploreT" />
-            </div>
-            <p className="text-sm text-[#64748b]">
-              <T k="stExploreD" />
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {exploreFamilies.map((f) => (
-                <Button key={f.id} asChild variant="outline" className="btn-outline-light h-10">
-                  <Link href={f.homeRoute!}>{f.name}</Link>
-                </Button>
-              ))}
-            </div>
           </section>
         )}
 

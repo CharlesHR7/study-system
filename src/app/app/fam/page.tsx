@@ -180,7 +180,11 @@ export default function FamCatalogPage() {
         {t('fmNotCertFull')}
       </div>
 
-      {/* Live courses — familiarização de aeronaves (FAM One) */}
+      {/* Live courses — familiarização de aeronaves (FAM One).
+          Enquadramento de POSSE (dono, 21/dez/2026): a grelha do
+          catálogo da casa fala como cursos do aluno, com o estado
+          por cartão — nunca linguagem de montra. */}
+      <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0b1e3a]">{t('hsYourCourses')}</h2>
       <div className="space-y-4">
         {FAM_COURSES.filter((c) => !isTrainingCourse(c)).map((course) => (
           <CourseCard key={course.slug} course={course} wings={!!wingsBySlug[course.slug]} />

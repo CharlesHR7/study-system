@@ -1,38 +1,36 @@
-'use client';
-
-import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, BookOpen, FileText, Plane, Radio, Wrench } from 'lucide-react';
+import { redirect } from 'next/navigation';
+import { ArrowLeft, FileText } from 'lucide-react';
 
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-  CardContent,
-} from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
-import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import ForcePtBr from '@/components/anac/ForcePtBr';
 import { ROUTES } from '@/lib/routes';
+import { getHubUser } from '@/lib/hub/server';
+import { getHouseEntries } from '@/lib/houseCatalogServer';
+import { HouseCatalog } from '@/components/student-home/HouseBits';
+
+export const dynamic = 'force-dynamic';
 
 /**
- * ANAC One — home (a "portaria" da família ANAC, irmã do FAA One).
- * Preparação pro exame teórico do MMA (Mecânico de Manutenção
- * Aeronáutica, RBAC 65): o módulo comum Básico + as três habilitações
- * Célula (CEL), Grupo Motopropulsor (GMP) e Aviônicos (AVI). Área TODA
- * em PT-BR (a prova da ANAC é em português). Lançamento 30/nov/2026.
+ * ANAC One — página da CASA (hierarquia do dono, 21/dez/2026):
+ * CASA → LICENÇA → MATÉRIA → MÓDULOS. A casa apresenta os seus
+ * quatro módulos como cartões visuais com enquadramento de posse
+ * ("As suas licenças") e estado real por cartão — substitui a antiga
+ * portaria de ModuleShortcutCards. Área toda em PT-BR (ForcePtBr);
+ * cabeçalho e nota das habilitações mantêm-se verbatim.
  */
-export default function AnacHomePage() {
+export default async function AnacHomePage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+  const entries = await getHouseEntries({ id: user.id, email: user.email }, 'anac');
+
   return (
     <div className="space-y-6">
       <ForcePtBr />
 
-      {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
-          (News/History/Library): um link só, acima do cabeçalho.
-          Rótulo PT = o valor de libBack (a área ANAC é PT-BR fixa). */}
       <div>
         <Button asChild variant="outline" className="btn-outline-light">
           <Link href={ROUTES.appHome}>
@@ -51,62 +49,18 @@ export default function AnacHomePage() {
             <span>ANAC One — Brasil (ANAC)</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            ANAC One — Início
-          </h1>
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">ANAC One — Início</h1>
 
           <p className="text-sm text-[#334155] max-w-2xl">
-            Preparação para o exame teórico do MMA (Mecânico de Manutenção
-            Aeronáutica, RBAC 65), estruturada pelas matérias do blueprint
-            da ANAC: quatro módulos — Básico, Célula, GMP e Aviônicos —
-            1.800 questões, cada uma explicada com a fonte oficial.
+            Preparação para o exame teórico do MMA (Mecânico de Manutenção Aeronáutica, RBAC 65),
+            estruturada pelas matérias do blueprint da ANAC: quatro módulos — Básico, Célula, GMP e
+            Aviônicos — 1.800 questões, cada uma explicada com a fonte oficial.
           </p>
         </div>
       </div>
 
-      {/* Os quatro módulos */}
-      <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
-          Os quatro módulos
-        </h2>
-        <p className="text-xs text-[#64748b]">
-          Cada módulo é um passe próprio — ou os quatro juntos no Pacote MMA.
-        </p>
-
-        <div className="grid gap-3 md:grid-cols-2">
-          <ModuleShortcutCard
-            title="Básico (Módulo Comum)"
-            description="Matemática, ciências, desenho técnico, materiais, eletricidade, peso e balanceamento, regulamentação e mais — 400 questões. Pré-requisito das habilitações, incluído em cada uma delas."
-            href={ROUTES.anacBasico}
-            moduleKey="anac-basico.basico"
-            icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Célula (CEL)"
-            description="Estruturas, entelagem, reparos, soldagem, hidráulico, trem de pouso, pneumático e cabine — 500 questões da habilitação Célula."
-            href={ROUTES.anacCel}
-            moduleKey="anac-cel.cel"
-            icon={<Plane className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Grupo Motopropulsor (GMP)"
-            description="Teoria e construção de motores, combustível, ignição, partida, lubrificação, hélices, instalação e inspeção — 500 questões da habilitação GMP."
-            href={ROUTES.anacGmp}
-            moduleKey="anac-gmp.gmp"
-            icon={<Wrench className="h-4 w-4 text-[#0d213f]" />}
-          />
-
-          <ModuleShortcutCard
-            title="Aviônicos (AVI)"
-            description="Eletrônica básica e digital, instrumentos, sistemas elétricos, comunicação e navegação, inspeção e proteção — 400 questões da habilitação Aviônicos."
-            href={ROUTES.anacAvi}
-            moduleKey="anac-avi.avi"
-            icon={<Radio className="h-4 w-4 text-[#0d213f]" />}
-          />
-        </div>
-      </section>
+      {/* Os quatro módulos — catálogo da casa com estados */}
+      <HouseCatalog titleKey="hsYourLicences" entries={entries} />
 
       {/* Como funcionam as habilitações (DESIGN do ANAC One): o Básico
           é o módulo comum, incluído em cada habilitação; CCT → CHT é a
@@ -127,29 +81,24 @@ export default function AnacHomePage() {
             </CardHeader>
             <CardContent className="text-xs text-[#334155] space-y-2">
               <p>
-                O <strong>Básico</strong> é o módulo comum do RBAC 65,
-                pré-requisito das três habilitações — por isso ele está{' '}
-                <strong>incluído em cada passe de habilitação</strong>{' '}
+                O <strong>Básico</strong> é o módulo comum do RBAC 65, pré-requisito das três
+                habilitações — por isso ele está <strong>incluído em cada passe de habilitação</strong>{' '}
                 (CEL, GMP e AVI) e também pode ser estudado sozinho.
               </p>
               <p>
-                Este app é um suplemento — não substitui as referências
-                oficiais da ANAC. Estude sempre o material oficial para
-                aprofundar.
+                Este app é um suplemento — não substitui as referências oficiais da ANAC. Estude sempre
+                o material oficial para aprofundar.
               </p>
               <p>
-                Aprovado no exame teórico da habilitação, o aluno recebe o{' '}
-                <strong>CCT</strong> e trabalha sob supervisão. A{' '}
-                <strong>CHT</strong> (habilitação plena) vem depois, com a
-                experiência prática comprovada e o exame prático. Este app
-                prepara para o exame teórico e ajuda a organizar o estudo
-                — <strong>CCT e CHT são emitidos pela ANAC</strong>, nunca
+                Aprovado no exame teórico da habilitação, o aluno recebe o <strong>CCT</strong> e
+                trabalha sob supervisão. A <strong>CHT</strong> (habilitação plena) vem depois, com a
+                experiência prática comprovada e o exame prático. Este app prepara para o exame teórico
+                e ajuda a organizar o estudo — <strong>CCT e CHT são emitidos pela ANAC</strong>, nunca
                 pelo app.
               </p>
               <p>
-                O exame teórico é por módulo, em cadernos de 20 questões
-                por matéria, com aprovação a partir de nota 7 (70%). Os
-                simulados aqui espelham o caderno: 20 questões, 70% para
+                O exame teórico é por módulo, em cadernos de 20 questões por matéria, com aprovação a
+                partir de nota 7 (70%). Os simulados aqui espelham o caderno: 20 questões, 70% para
                 passar, 1 minuto por questão.
               </p>
               <p>

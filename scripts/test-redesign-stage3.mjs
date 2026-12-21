@@ -89,13 +89,13 @@ check('progresso M: nota de que práticas/parciais não entram no gráfico',
 check('progresso M: as duas medidas respondem a perguntas diferentes (spDifferentQ)',
   mProgress.includes('spDifferentQ'));
 check('AME M: seen/mastered rotulados em separado (stSeenOf + stMastered, ContentLine)',
-  mHome.includes('stSeenOf') && mHome.includes('stMastered') && mHome.includes('ContentLine'));
+  mHome.includes('ContentLine') && read('src/components/spaces/SubjectCards.tsx').includes('stSeenOf') && read('src/components/spaces/SubjectCards.tsx').includes('stMastered'));
 check('AME M: próximo passo vem do agregador (space.subject) com rota da matéria',
   mHome.includes('space.subject') && mHome.includes('SUBJECT_HREF'));
 check('AME M: sem actividade → arranque honesto em Standard Practices (spStartFirstD)',
   mHome.includes('spStartFirstD') && mHome.includes('ROUTES.mStandardPractices'));
 check('AME M: chip do último exame qualificante por matéria (spExamChip via examSeries)',
-  mHome.includes('spExamChip') && mHome.includes('examSeries'));
+  mHome.includes('examSeries') && mHome.includes('SubjectCards') && read('src/components/spaces/SubjectCards.tsx').includes('spExamChip'));
 
 /* (3) nenhum agregado */
 for (const [label, src] of [['MSpaceHome', mHome], ['MSpaceProgress', mProgress], ['EasaSpaceHome', easaHome], ['SpaceChrome', chrome]]) {
