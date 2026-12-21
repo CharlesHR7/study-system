@@ -82,17 +82,21 @@
 
 **Key terms:** *Bonding jumper* — a conductive lead bridging a joint to maintain the electrical path. *Bonding resistance* — the measured electrical resistance of a bonding path, checked against a specified limit. *Electrical path* — the intended route for charge or current through structure and bonding connections. *Surface preparation* — cleaning and treatment of a contact area so a bonding connection actually conducts.
 
+**Licence bridge:** The design defences in this module are not a standalone subject of the TC AME written examinations, and this course claims none. Their regulated home is twofold: the certification rule the course has already named, 14 CFR 25.981, on the design side, and the recurrent fuel tank safety and CDCCL training of approved maintenance organisations on the maintenance side. That training exists because these defences only protect the aircraft while maintenance keeps them exactly as designed — which is your part of the design case.
+
 ---
 
 ## Module 3 Glossary (entry layer)
 
-- **Air separation module (ASM)** — the component that strips oxygen from air to produce nitrogen-enriched air.
-- **Bonding jumper** — a conductive lead bridging a joint to maintain an electrical path.
-- **Bonding resistance** — the measured resistance of a bonding path, checked against a specified limit.
-- **Energy limitation** — designing electrical systems so fault energy stays below ignition thresholds.
-- **Fail-safe** — a design property by which a failure does not create an unsafe condition.
-- **Flame arrestor** — a device whose fine passages quench a flame front so it cannot enter the tank.
-- **Nitrogen-enriched air (NEA)** — air with much of its oxygen removed, used to inert tanks.
-- **Separation** — maintained physical distance between wiring systems to prevent fault energy transfer.
-- **Shield termination** — the electrical connection of a cable shield, required for the shield to function.
-- **Vent system** — the pipework and outlets that let air move in and out of the tanks as conditions change.
+| Term | Meaning |
+|---|---|
+| Air separation module (ASM) | the component that strips oxygen from air to produce nitrogen-enriched air. |
+| Bonding jumper | a conductive lead bridging a joint to maintain an electrical path. |
+| Bonding resistance | the measured resistance of a bonding path, checked against a specified limit. |
+| Energy limitation | designing electrical systems so fault energy stays below ignition thresholds. |
+| Fail-safe | a design property by which a failure does not create an unsafe condition. |
+| Flame arrestor | a device whose fine passages quench a flame front so it cannot enter the tank. |
+| Nitrogen-enriched air (NEA) | air with much of its oxygen removed, used to inert tanks. |
+| Separation | maintained physical distance between wiring systems to prevent fault energy transfer. |
+| Shield termination | the electrical connection of a cable shield, required for the shield to function. |
+| Vent system | the pipework and outlets that let air move in and out of the tanks as conditions change. |

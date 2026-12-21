@@ -82,17 +82,21 @@
 
 **Key terms:** *Contamination* — any material in the fuel system that should not be there, from debris to wrong fluids. *Blanking* — sealing an open line or component port with an approved cap or blank to exclude contamination. *Fuel spill response* — the procedural steps to control, contain, clean and report spilled fuel. *Swarf* — metal particles produced by drilling, filing or similar work.
 
+**Licence bridge:** Tank entry work is not a standalone subject of the TC AME written examinations, and this course claims none. Its regulated home is the detailed, recurrent fuel tank safety training your approved maintenance organisation runs for the staff who actually enter tanks, inside the phased structure this course described in Module 0. This module is study depth, not that training: the permit, the procedure and your organisation's approved programme remain the authority when you stand at an open panel.
+
 ---
 
 ## Module 5 Glossary (entry layer)
 
-- **Attendant** — the person stationed outside a tank entry who monitors the entrant and never enters.
-- **Bump test** — a functional check of a gas detector against a known gas before use.
-- **Confined space** — a space with limited entry and exit that may contain a hazardous atmosphere.
-- **Controlled zone** — the area around an open tank where equipment, access and ignition sources are controlled.
-- **Defuelling** — removal of fuel from a tank by the approved procedure, under fuel-handling precautions.
-- **Entry permit** — the authorisation document recording conditions, roles and tests for a confined-space entry.
-- **Lower flammable limit (LFL)** — the leanest fuel-air concentration that can burn.
-- **PPE** — personal protective equipment specified for the exposure.
-- **Purging** — ventilating a tank to remove fuel vapour and establish a safe atmosphere.
-- **Tool control** — accounting for every tool and item taken into and out of a tank.
+| Term | Meaning |
+|---|---|
+| Attendant | the person stationed outside a tank entry who monitors the entrant and never enters. |
+| Bump test | a functional check of a gas detector against a known gas before use. |
+| Confined space | a space with limited entry and exit that may contain a hazardous atmosphere. |
+| Controlled zone | the area around an open tank where equipment, access and ignition sources are controlled. |
+| Defuelling | removal of fuel from a tank by the approved procedure, under fuel-handling precautions. |
+| Entry permit | the authorisation document recording conditions, roles and tests for a confined-space entry. |
+| Lower flammable limit (LFL) | the leanest fuel-air concentration that can burn. |
+| PPE | personal protective equipment specified for the exposure. |
+| Purging | ventilating a tank to remove fuel vapour and establish a safe atmosphere. |
+| Tool control | accounting for every tool and item taken into and out of a tank. |

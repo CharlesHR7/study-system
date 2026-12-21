@@ -82,17 +82,21 @@
 
 **Key terms:** *Technical query* — the formal route for questioning or clarifying approved data through engineering. *Material compatibility* — the suitability of a material for contact with fuel and the tank environment. *Specified part* — the exact part identified in the approved data for an application. *Unilateral change* — an alteration made on local authority alone, without approved data.
 
+**Licence bridge:** CDCCL is not a standalone subject of the TC AME written examinations, and this course claims no examination coverage for it. It lives where this course has placed it from the start: in the airworthiness limitations born of the SFAR 88 reviews, and in the recurrent fuel tank safety training that approved maintenance organisations — the Part-145 framework is the named example — require of the people who plan, do and sign tank work. The limitation will meet you on task cards and in audits, not in an examination hall.
+
 ---
 
 ## Module 4 Glossary (entry layer)
 
-- **Airworthiness limitations** — mandatory limitations and tasks forming part of the approved design, including CDCCL items.
-- **Approved equivalent** — a part or method accepted through the approved process as equivalent to the specified item.
-- **CDCCL** — Critical Design Configuration Control Limitations: design features that must not be altered without approved data.
-- **Configuration control** — the discipline of keeping the aircraft in its approved design configuration.
-- **Drift** — gradual departure of the as-found configuration from the approved design through small accumulated changes.
-- **EWIS** — electrical wiring interconnection system, treated as a system in its own right.
-- **Partial mating** — a connector not fully seated and locked, a possible arcing and sealing defect.
-- **Separation distance** — the specified minimum spacing between wiring systems, protected as CDCCL.
-- **Substitution** — fitting a part other than the one specified, with or without local justification.
-- **Technical query** — the formal route for questioning or clarifying approved data through engineering.
+| Term | Meaning |
+|---|---|
+| Airworthiness limitations | mandatory limitations and tasks forming part of the approved design, including CDCCL items. |
+| Approved equivalent | a part or method accepted through the approved process as equivalent to the specified item. |
+| CDCCL | Critical Design Configuration Control Limitations: design features that must not be altered without approved data. |
+| Configuration control | the discipline of keeping the aircraft in its approved design configuration. |
+| Drift | gradual departure of the as-found configuration from the approved design through small accumulated changes. |
+| EWIS | electrical wiring interconnection system, treated as a system in its own right. |
+| Partial mating | a connector not fully seated and locked, a possible arcing and sealing defect. |
+| Separation distance | the specified minimum spacing between wiring systems, protected as CDCCL. |
+| Substitution | fitting a part other than the one specified, with or without local justification. |
+| Technical query | the formal route for questioning or clarifying approved data through engineering. |

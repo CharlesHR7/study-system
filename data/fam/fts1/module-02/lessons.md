@@ -82,17 +82,21 @@
 
 **Key terms:** *Dry running* — operating a fuel pump without fuel present to cool and lubricate it. *Boost pump* — a pump that supplies fuel pressure from a tank to the engine feed system. *Friction spark* — a spark produced by contact, impact or grinding between surfaces. *Foreign object debris (FOD)* — loose material in a tank or system that should not be there.
 
+**Licence bridge:** Ignition sources are not a standalone subject of the TC AME written examinations, and this course claims no examination coverage for them. They are core substance of the fuel tank safety training approved maintenance organisations run recurrently — the training world that grew out of SFAR 88 and, in Europe, the Part-145 framework. Learn the sources here at study depth, and the recurrent training you will sit through — and the task cards it produces — will read as conclusions you can already derive.
+
 ---
 
 ## Module 2 Glossary (entry layer)
 
-- **Arcing** — discharge of electrical energy across a gap, capable of igniting a flammable mixture.
-- **Auto-ignition temperature** — the temperature at which a mixture ignites without a separate ignition source.
-- **Bonding** — deliberate electrical connection of parts so charge and current flow without sparking.
-- **Chafing** — wear of insulation or structure by rubbing contact.
-- **Dry running** — operating a fuel pump without fuel to cool and lubricate it.
-- **Flow electrification** — generation of electrostatic charge as fuel flows through pipes, filters and hoses.
-- **FQIS** — fuel quantity indication system, with probes and wiring inside the tank.
-- **HIRF** — high-intensity radiated fields, strong electromagnetic energy that can induce currents in wiring.
-- **Hot surface ignition** — ignition of a mixture by contact with a sufficiently hot surface.
-- **Relaxation** — the gradual dissipation of electrostatic charge in fuel after flow stops.
+| Term | Meaning |
+|---|---|
+| Arcing | discharge of electrical energy across a gap, capable of igniting a flammable mixture. |
+| Auto-ignition temperature | the temperature at which a mixture ignites without a separate ignition source. |
+| Bonding | deliberate electrical connection of parts so charge and current flow without sparking. |
+| Chafing | wear of insulation or structure by rubbing contact. |
+| Dry running | operating a fuel pump without fuel to cool and lubricate it. |
+| Flow electrification | generation of electrostatic charge as fuel flows through pipes, filters and hoses. |
+| FQIS | fuel quantity indication system, with probes and wiring inside the tank. |
+| HIRF | high-intensity radiated fields, strong electromagnetic energy that can induce currents in wiring. |
+| Hot surface ignition | ignition of a mixture by contact with a sufficiently hot surface. |
+| Relaxation | the gradual dissipation of electrostatic charge in fuel after flow stops. |

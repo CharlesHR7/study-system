@@ -66,17 +66,21 @@
 
 **Key terms:** *Flammability control* — the design and operational measures that limit when a tank can burn. *Ignition exclusion* — the combined design and discipline that keep ignition energy out of the tank. *Entry protection* — the preparation, testing, PPE and rescue system that protects people inside tanks. *Professional standard* — the level of practice this course describes: data-driven, honest and unhurried at the tank.
 
+**Licence bridge:** Fuel tank safety is not a standalone subject of the TC AME written examinations, and this course claims none — this capstone closes by saying so plainly, as Module 0 opened. Its regulated home remains the recurrent fuel tank safety and CDCCL training of approved maintenance organisations, in the SFAR 88 lineage and, as named in this course, the Part-145-style programmes. You will meet this material again on that cycle, and on task cards, for as long as you work on tanks — which is exactly why it was worth learning properly once.
+
 ---
 
 ## Module 7 Glossary (entry layer)
 
-- **Authorised plan** — the outcome of the approved process: an equivalent, a repair, or a controlled deferral.
-- **Closure inspection** — the final internal inspection and reconciliation before a tank is closed.
-- **Decision case** — a realistic scenario worked step by step to practise judgement against approved data.
-- **Deferral route** — the approved process and authority by which a defect may be carried, where the data permits.
-- **Disturbed boundary** — a tank joint or panel recently opened and refitted, a prime suspect in a new leak.
-- **Entry sequence** — the ordered steps of preparation, purging, testing and entry for tank work.
-- **Harmless substitution** — a replacement that fits and functions but is unassessed for the protected characteristics of its application.
-- **Job package** — the assembled task data, permits and requirements for a maintenance job.
-- **Rectification before flight** — a classification action requiring repair before the aircraft flies again.
-- **Unassessed configuration** — an aircraft state that no approved analysis covers.
+| Term | Meaning |
+|---|---|
+| Authorised plan | the outcome of the approved process: an equivalent, a repair, or a controlled deferral. |
+| Closure inspection | the final internal inspection and reconciliation before a tank is closed. |
+| Decision case | a realistic scenario worked step by step to practise judgement against approved data. |
+| Deferral route | the approved process and authority by which a defect may be carried, where the data permits. |
+| Disturbed boundary | a tank joint or panel recently opened and refitted, a prime suspect in a new leak. |
+| Entry sequence | the ordered steps of preparation, purging, testing and entry for tank work. |
+| Harmless substitution | a replacement that fits and functions but is unassessed for the protected characteristics of its application. |
+| Job package | the assembled task data, permits and requirements for a maintenance job. |
+| Rectification before flight | a classification action requiring repair before the aircraft flies again. |
+| Unassessed configuration | an aircraft state that no approved analysis covers. |

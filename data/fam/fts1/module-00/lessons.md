@@ -82,16 +82,20 @@
 
 **Key terms:** *Continuation training* — periodic refresher training that keeps required knowledge current. *Familiarisation* — an introductory level of training giving awareness without detailed task competence. *Approved training* — training delivered and recorded under a regulatory approval, which a study course does not replace. *Human factors* — the study of how human performance, limits and behaviour affect safety in maintenance.
 
+**Licence bridge:** Fuel tank safety is not a standalone subject of the TC AME written examinations, and this course claims no examination coverage. Its regulated home is the phased, recurrent fuel tank safety training that approved maintenance organisations run — the structure the European Part-145 provisions describe — because the hazard SFAR 88 answered does not expire between checks. What this module gives you is the understanding that training assumes: why the tank commands respect before any procedure tells you to respect it.
+
 ---
 
 ## Module 0 Glossary (entry layer)
 
-- **CDCCL** — Critical Design Configuration Control Limitations: features of a design that must not be altered without approved data, because alteration could defeat fuel tank safety defences.
-- **Flammability reduction** — design measures that limit the time a tank ullage spends in the flammable range.
-- **Fuel vapour** — fuel in gas form in the ullage; the flammable element of the tank atmosphere.
-- **Ignition source** — any source of energy capable of igniting a flammable fuel-air mixture.
-- **Inerting** — reducing ullage oxygen, typically with nitrogen-enriched air, below the level combustion needs.
-- **SFAR 88** — the special FAA regulation requiring systematic fuel tank system safety reviews of existing designs.
-- **Ullage** — the space in a tank above the liquid fuel.
-- **14 CFR 25.981** — the US certification rule on fuel tank ignition prevention and flammability.
-- **Part-145** — the European maintenance organisation approval framework, including fuel tank safety training provisions.
+| Term | Meaning |
+|---|---|
+| CDCCL | Critical Design Configuration Control Limitations: features of a design that must not be altered without approved data, because alteration could defeat fuel tank safety defences. |
+| Flammability reduction | design measures that limit the time a tank ullage spends in the flammable range. |
+| Fuel vapour | fuel in gas form in the ullage; the flammable element of the tank atmosphere. |
+| Ignition source | any source of energy capable of igniting a flammable fuel-air mixture. |
+| Inerting | reducing ullage oxygen, typically with nitrogen-enriched air, below the level combustion needs. |
+| SFAR 88 | the special FAA regulation requiring systematic fuel tank system safety reviews of existing designs. |
+| Ullage | the space in a tank above the liquid fuel. |
+| 14 CFR 25.981 | the US certification rule on fuel tank ignition prevention and flammability. |
+| Part-145 | the European maintenance organisation approval framework, including fuel tank safety training provisions. |

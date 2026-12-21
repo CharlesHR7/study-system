@@ -82,17 +82,21 @@
 
 **Key terms:** *EWIS* — electrical wiring interconnection system: wiring, clamps, shields and protection treated as a system. *Fluid soaking* — contamination of wiring by fuel or other fluids, a degradation finding. *Maintenance record* — the documented evidence of work, inspection and decisions for an aircraft or component. *Deferred item* — a defect carried under an approved procedure with limits and required actions.
 
+**Licence bridge:** Inspection and maintenance of tank systems is not a standalone subject of the TC AME written examinations, and this course claims no examination coverage. The tasks themselves live in the maintenance programme — many of them placed there by the SFAR 88-era reviews — and the competence to do them is maintained through the recurrent fuel tank safety and CDCCL training of approved maintenance organisations. What this module adds is the reading skill: seeing a filter, a stain or a wire as evidence in the tank's safety story.
+
 ---
 
 ## Module 6 Glossary (entry layer)
 
-- **Access panel** — a removable panel closing an opening in the tank boundary, with structural and sealing duties.
-- **Check valve** — a valve that permits flow in one direction only.
-- **Cure time** — the specified period for a sealant to reach its required properties before service.
-- **EWIS** — electrical wiring interconnection system, treated as a system in its own right.
-- **Fillet seal** — a sealant bead applied along a joint or edge.
-- **Leak classification** — the categorisation of a leak by type and rate, with a specified action for each class.
-- **Microbial growth** — organisms growing at the fuel-water interface, contaminating fuel systems.
-- **Probe** — the in-tank sensing element of the fuel quantity indication system.
-- **Running leak** — a leak with continuous flow or dripping, requiring immediate action under the data.
-- **Seep** — a slow leak forming a stain or damp area without dripping.
+| Term | Meaning |
+|---|---|
+| Access panel | a removable panel closing an opening in the tank boundary, with structural and sealing duties. |
+| Check valve | a valve that permits flow in one direction only. |
+| Cure time | the specified period for a sealant to reach its required properties before service. |
+| EWIS | electrical wiring interconnection system, treated as a system in its own right. |
+| Fillet seal | a sealant bead applied along a joint or edge. |
+| Leak classification | the categorisation of a leak by type and rate, with a specified action for each class. |
+| Microbial growth | organisms growing at the fuel-water interface, contaminating fuel systems. |
+| Probe | the in-tank sensing element of the fuel quantity indication system. |
+| Running leak | a leak with continuous flow or dripping, requiring immediate action under the data. |
+| Seep | a slow leak forming a stain or damp area without dripping. |

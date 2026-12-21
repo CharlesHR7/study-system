@@ -82,17 +82,21 @@
 
 **Key terms:** *Flammable state* — the condition of an ullage whose mixture and oxygen can support combustion if ignited. *Inerted state* — an ullage whose oxygen is held below the combustion threshold by an inerting system. *Conservative assumption* — treating a tank as flammable unless an approved procedure establishes otherwise. *Gas testing* — measurement of the tank atmosphere to establish its actual condition before and during entry.
 
+**Licence bridge:** None of this science is a standalone subject of the TC AME written examinations, and this course claims none. It is, instead, the substance that fuel tank safety and CDCCL continuation training in approved maintenance organisations keeps returning to on its recurrent cycle — the SFAR 88 lineage made practical. When your organisation's training tells you to treat a warm, nearly empty tank as the dangerous one, this module is the reason standing behind the instruction.
+
 ---
 
 ## Module 1 Glossary (entry layer)
 
-- **Fire triangle** — fuel, oxygen and ignition energy: all three are required for combustion.
-- **Flammable range** — the band of fuel-air concentrations between the lean and rich limits that can burn.
-- **Flash point** — the lowest temperature at which fuel vapour flashes briefly under test conditions with ignition present.
-- **Heat soak** — gradual warming of fuel or structure by a nearby heat source over time.
-- **Minimum ignition energy** — the smallest energy input capable of igniting a given flammable mixture.
-- **Too lean** — a mixture with too little fuel vapour to sustain combustion.
-- **Too rich** — a mixture with so much fuel vapour that combustion cannot be sustained.
-- **Vapour pressure** — the pressure exerted by a fuel's vapour; it rises steeply with temperature.
-- **Volatility** — how readily a fuel evaporates into vapour.
-- **Wide-cut fuel** — a turbine fuel blended with lighter fractions, more volatile than kerosene-type fuel.
+| Term | Meaning |
+|---|---|
+| Fire triangle | fuel, oxygen and ignition energy: all three are required for combustion. |
+| Flammable range | the band of fuel-air concentrations between the lean and rich limits that can burn. |
+| Flash point | the lowest temperature at which fuel vapour flashes briefly under test conditions with ignition present. |
+| Heat soak | gradual warming of fuel or structure by a nearby heat source over time. |
+| Minimum ignition energy | the smallest energy input capable of igniting a given flammable mixture. |
+| Too lean | a mixture with too little fuel vapour to sustain combustion. |
+| Too rich | a mixture with so much fuel vapour that combustion cannot be sustained. |
+| Vapour pressure | the pressure exerted by a fuel's vapour; it rises steeply with temperature. |
+| Volatility | how readily a fuel evaporates into vapour. |
+| Wide-cut fuel | a turbine fuel blended with lighter fractions, more volatile than kerosene-type fuel. |
