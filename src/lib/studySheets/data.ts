@@ -21,6 +21,10 @@ export type StudySheetFixation = {
   options: string[];
   answer: number;
   why: string;
+  /** Índice da pegadinha da folha que esta questão trabalha (quando há). */
+  trap?: number | null;
+  /** Índice do cartão SRS ligado a esta questão (quando há). */
+  cardIndex?: number | null;
 };
 export type StudySheetCard = { front: string; back: string };
 

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Caveat:wght@600;700&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -49,6 +49,7 @@
    Palette · type · surfaces · radii
 ================================ */
 :root {
+  --h101-hand: 'Caveat', cursive; /* nota manuscrita azul do leitor de folhas (padrão aprovado 20/dez/2026) */
   --h101-navy: #0b1e3a;
   --h101-ink: #0d213f;
   --h101-slate: #334155;
