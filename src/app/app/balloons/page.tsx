@@ -26,6 +26,8 @@ import { getLicenseExperience, getStudentState } from '@/lib/entitlementsClient'
 // correspondente e o tratamento de estado da frente da arte (sem
 // passe = preto e branco + cadeado; do aluno = a cores). Textos,
 // links, UnlockCard e a nota de estudo INTOCADOS.
+// (21/dez/2026 15:19: o cartão do Logbook ganhou arte fotográfica
+// própria — ame-balloons-logbook — em vez do blueprint + emblema.)
 
 type Entry = {
   href: string;
@@ -106,7 +108,11 @@ export default function BalloonsMenuPage() {
     },
     {
       href: ROUTES.balloonsLogbook,
-      art: null,
+      // Arte fotográfica própria (dono, 21/dez/2026 15:19 — "isso
+      // do logbook ficou feio, não consegue uma imagem melhor?
+      // Como nos outros?"): logbook aberto na bancada com o hangar
+      // de balões atrás; sai o blueprint + emblema vazio.
+      art: cardArtFor('ame-balloons-logbook'),
       emblem: '/emblems/logbook.png',
       icon: <ClipboardList className="h-4 w-4 text-[#0d213f]" />,
       title: t('blnLogT'),

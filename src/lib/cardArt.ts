@@ -40,6 +40,7 @@ export const ENTRY_ART: Record<string, string> = {
   'ame-e': '/card-art/ame-e.jpg',
   'ame-s': '/card-art/ame-s.jpg',
   'ame-balloons': '/card-art/ame-balloons.jpg',
+  'ame-balloons-logbook': '/card-art/ame-balloons-logbook.jpg',
   'ame-regs': '/card-art/ame-regs.jpg',
   // FAA
   'faa-general': '/card-art/faa-general.jpg',
