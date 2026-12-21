@@ -114,7 +114,7 @@ check('home: quatro estados renderizados (A/B/C/D)',
   ['homeState === \'A\'', 'homeState === \'B\'', 'homeState === \'C\'', 'homeState === \'D\''].every((f) => home.includes(f)));
 check('home A: Sample Quiz é a acção primária (ROUTES.sampleQuiz)',
   home.includes('ROUTES.sampleQuiz') && home.includes('stTakeSample'));
-check('home A: limites reais do free tier + handbooks + compass',
+check('home A: linha de acesso (stFreeLimits) + handbooks + compass',
   home.includes('stFreeLimits') && home.includes('ROUTES.handbook') && home.includes('ROUTES.compassSheets'));
 check('home D: retoma da última posição (stPickUpT + stLastActPre + ContentLine)',
   home.includes('stPickUpT') && home.includes('stLastActPre'));

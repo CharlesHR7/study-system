@@ -4,10 +4,11 @@ import Link from 'next/link';
 import { ArrowRight, FileText } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
-import { STUDY_SHEETS } from '@/lib/studySheets/data';
+import { STUDY_SHEET_META } from '@/lib/studySheets/data';
 
 // Hero pública das Study Sheets (20/dez/2026): primeira tela diz o
-// que é + números honestos + CTA pras folhas grátis. 4 línguas
+// que é + números honestos + CTA pros packs (desde 21/dez/2026 não
+// há folhas grátis — a amostra da casa é o modo demo). 4 línguas
 // (ssHero*), espelho dos heroes de English/Math/Metrology.
 export default function StudySheetsHero() {
   const { t } = useLang();
@@ -24,18 +25,18 @@ export default function StudySheetsHero() {
       </p>
       <div className="mt-6 flex flex-wrap gap-6 font-mono text-sm text-slate-300">
         <span>
-          <b className="text-2xl text-white">{STUDY_SHEETS.length}</b> sheets
+          <b className="text-2xl text-white">{STUDY_SHEET_META.length}</b> sheets
         </span>
         <span>
-          <b className="text-2xl text-white">{STUDY_SHEETS.length * 6}</b> fixation questions
+          <b className="text-2xl text-white">{STUDY_SHEET_META.length * 6}</b> fixation questions
         </span>
         <span>
-          <b className="text-2xl text-white">{STUDY_SHEETS.length * 6}</b> review cards
+          <b className="text-2xl text-white">{STUDY_SHEET_META.length * 6}</b> review cards
         </span>
       </div>
       <div className="mt-7">
         <Link
-          href="#gratis"
+          href="#packs"
           className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-6 py-3 font-bold text-[#0c1f3f] transition hover:bg-amber-400"
         >
           {t('ssHeroFree')} <ArrowRight className="h-4 w-4" />

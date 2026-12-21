@@ -5,12 +5,13 @@ import { Lock } from 'lucide-react';
 import { loadCompassSheet } from '@/lib/compassSheets.server';
 import { compassSheetMeta } from '@/lib/compassSheetsIndex';
 import {
-  STUDY_SHEETS,
-  getStudySheet,
+  STUDY_SHEET_META,
   sheetLicences,
+  studySheetLight,
   studySheetMeta,
   SHEET_PACK_PRODUCT,
 } from '@/lib/studySheets/data';
+import { getStudySheet } from '@/lib/studySheets/data.server';
 import { volumeOfSheet } from '@/lib/studySheets/volumes';
 import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
 import { checkoutReviewHref } from '@/lib/checkoutClient';
@@ -37,16 +38,26 @@ export default async function CompassSheetPage({
   // Legado como reserva (correção de rumo, 20/dez/2026): a folha
   // Compass original completa continua acessível nesta mesma rota
   // com ?legacy=1 — nada foi apagado nem substituído.
+  // PORTA (auditoria de acessos, 21/dez/2026): o resumão legado é a
+  // base verbatim das Study Sheets — servi-lo sem entitlement a
+  // qualquer conta registada furava por completo o paywall do
+  // leitor novo (folha paga inteira via ?legacy=1). Mesma régua do
+  // leitor: amostra grátis aberta; o resto só com passe da licença
+  // ou pack. Sem acesso e com Study Sheet, cai no ramo de baixo,
+  // que mostra a porta de compra; sem Study Sheet, 404.
   if (legacy === '1') {
     const loadedLegacy = await loadCompassSheet(sheet);
     if (loadedLegacy) {
-      return (
-        <CompassSheetClient
-          id={loadedLegacy.meta.id}
-          title={loadedLegacy.meta.title}
-          blocks={loadedLegacy.blocks}
-        />
-      );
+      if (await hasStudySheetAccess(loadedLegacy.meta.id)) {
+        return (
+          <CompassSheetClient
+            id={loadedLegacy.meta.id}
+            title={loadedLegacy.meta.title}
+            blocks={loadedLegacy.blocks}
+          />
+        );
+      }
+      if (!study) notFound();
     }
   }
 
@@ -64,8 +75,9 @@ export default async function CompassSheetPage({
             </h1>
             <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
               Esta Study Sheet está incluída no passe da licença e no pack Study Sheets
-              desta licença (C$39,90 / 12 meses). As folhas de amostra são grátis — e o
-              passo 1 do método é: a folha ensina → o banco treina → o simulado prova.
+              desta licença (C$39,90 / 12 meses). A amostra grátis da casa é o modo
+              demo — e o passo 1 do método é: a folha ensina → o banco treina → o
+              simulado prova.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <Link
@@ -78,15 +90,15 @@ export default async function CompassSheetPage({
                 href="/study-sheets"
                 className="rounded-full border border-slate-300 px-5 py-2.5 font-semibold text-[#0d213f]"
               >
-                Ver as folhas grátis
+                Ver as Study Sheets
               </Link>
             </div>
           </section>
         </div>
       );
     }
-    const idx = STUDY_SHEETS.findIndex((s) => s.id === study.id);
-    const nextSheet = STUDY_SHEETS[idx + 1];
+    const idx = STUDY_SHEET_META.findIndex((s) => s.id === study.id);
+    const nextSheet = STUDY_SHEET_META[idx + 1];
     const nextMeta = nextSheet ? compassSheetMeta(nextSheet.id) : undefined;
     // Contexto do leitor no caminho das casas: a casa primária
     // desta folha, o volume dela, o índice do volume e a volta.
@@ -104,7 +116,7 @@ export default async function CompassSheetPage({
           volumeTitle: vol.title.pt,
           backHref: `${base}/casa/${primary}/${vol.id}`,
           indexSheets: inVolume.map((id) => {
-            const s = getStudySheet(id)!;
+            const s = studySheetLight(id)!;
             const m = studySheetMeta(id);
             return {
               id,
@@ -144,6 +156,10 @@ export default async function CompassSheetPage({
 
   const loaded = await loadCompassSheet(sheet);
   if (!loaded) notFound();
+  // Mesma porta do legado (auditoria de acessos, 21/dez/2026): uma
+  // folha Compass fora do lote Study Sheets também é conteúdo do
+  // pack/passe — fail-closed com a régua geral.
+  if (!(await hasStudySheetAccess(loaded.meta.id))) notFound();
   return (
     <CompassSheetClient
       id={loaded.meta.id}

@@ -3,12 +3,9 @@ import { Check } from 'lucide-react';
 
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import {
-  FREE_SHEETS_BY_LICENCE,
   SHEET_PACK_PRODUCT,
-  STUDY_SHEETS,
+  STUDY_SHEET_META,
   countForLicence,
-  getStudySheet,
-  studySheetMeta,
   type SheetLicence,
 } from '@/lib/studySheets/data';
 import { checkoutReviewHref } from '@/lib/checkoutClient';
@@ -18,15 +15,17 @@ import { pathItemsAll, publicCanOpen } from '@/lib/studySheets/pathServer';
 import HouseEntry from '@/components/study-sheets/HouseEntry';
 
 // Study Sheets — página pública (20/dez/2026, ordem do Charles:
-// produzir tudo, um único deploy). Primeira tela diz o que é; 3
-// folhas grátis sem conta por licença (a união é o piloto aprovado);
+// produzir tudo, um único deploy). Primeira tela diz o que é;
 // incluídas no passe de cada licença; pack avulso por licença
-// C$39,90/12 meses. Sem promessa de aprovação — a promessa é o
-// método: a folha ensina → o banco treina → o simulado prova.
+// C$39,90/12 meses. Desde 21/dez/2026 não há folhas grátis (a
+// amostra da casa é só o modo demo): o catálogo explora-se aqui e
+// cada folha mostra a porta dos packs. Sem promessa de aprovação —
+// a promessa é o método: a folha ensina → o banco treina → o
+// simulado prova.
 export const metadata = {
   title: 'Study Sheets — as notas antes do banco de questões | Hangar 101',
   description:
-    '79 folhas, um tópico por folha: o caso real, a nota que ensina na ordem da apostila oficial, a pegadinha de prova marcada, 6 questões de fixação e revisão espaçada. Incluídas no passe de cada licença; pack avulso C$39,90/12 meses. 3 folhas grátis por licença, sem conta.',
+    '79 folhas, um tópico por folha: o caso real, a nota que ensina na ordem da apostila oficial, a pegadinha de prova marcada, 6 questões de fixação e revisão espaçada. Incluídas no passe de cada licença; pack avulso C$39,90/12 meses. A amostra da casa é a demo.',
   alternates: { canonical: '/study-sheets' },
 };
 
@@ -37,21 +36,8 @@ const LICENCE_LABEL: Record<SheetLicence, string> = {
   easa: 'EASA Part-66',
 };
 
-const FREE_BLURB: Record<string, string> = {
-  C01: 'Conversões: o erro de unidade que pôs um 767 a planar — e que é o distrator padrão do tópico.',
-  C04: 'Hardware e torque: 84 parafusos 0,66 mm mais finos tiraram um para-brisa a 17.300 pés.',
-  C06: 'Corrosão: a célula que come o avião por dentro — ânodo, cátodo, eletrólito e caminho metálico.',
-  C09: 'Peso e balanceamento: CG é momento total ÷ peso total — com os pesos e sinais do estado novo.',
-  C10: 'Eletricidade básica: segue a corrente — série, paralelo e o disjuntor que protege o fio.',
-  P05: 'Ignição: o P-lead partido que deixa o magneto “quente” com o interruptor em OFF.',
-};
 
 export default function StudySheetsPage() {
-  const freeIds = Array.from(new Set(Object.values(FREE_SHEETS_BY_LICENCE).flat()));
-  const freeSheets = freeIds
-    .map((id) => getStudySheet(id))
-    .filter((s): s is NonNullable<typeof s> => !!s);
-
   return (
     <div className="flex min-h-[100dvh] flex-col">
       <SiteHeader />
@@ -60,7 +46,8 @@ export default function StudySheetsPage() {
 
         {/* O caminho das casas (20/dez/2026, padrão aprovado): a
             entrada das 4 casas — cada casa abre a sua prateleira de
-            volumes; sem conta, a amostra grátis de cada casa joga. */}
+            volumes; sem passe, cada folha mostra o cadeado e a
+            porta dos packs (sem folhas grátis desde 21/dez/2026). */}
         <HouseEntry
           items={pathItemsAll('/study-sheets', publicCanOpen, '/study-sheets#packs')}
           access={[]}
@@ -101,35 +88,6 @@ export default function StudySheetsPage() {
           </div>
         </section>
 
-        <section
-          id="gratis"
-          className="rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9"
-        >
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-600">
-            Grátis, sem conta
-          </p>
-          <h2 className="mt-2 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">
-            3 folhas por licença — completas e jogáveis
-          </h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
-            {freeSheets.map((s) => {
-              const slug = studySheetMeta(s.id)?.slug ?? s.id.toLowerCase();
-              return (
-                <Link
-                  key={s.id}
-                  href={`/study-sheets/${slug}`}
-                  className="block rounded-2xl border border-[#d7dee8] px-5 py-4 transition hover:border-amber-400 hover:shadow-md"
-                >
-                  <div className="text-xs font-bold uppercase tracking-wide text-[#64748b]">
-                    {s.id} · {s.world}
-                  </div>
-                  <div className="mt-1 font-bold text-[#0c1f3f]">{s.title}</div>
-                  <p className="mt-1 text-sm text-slate-600">{FREE_BLURB[s.id] ?? s.hook}</p>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
 
         <section
           id="packs"
@@ -161,8 +119,7 @@ export default function StudySheetsPage() {
                   <div className="mt-2 flex gap-2 text-sm font-medium text-emerald-700">
                     <Check className="mt-0.5 h-4 w-4 shrink-0" />
                     <span>
-                      {FREE_SHEETS_BY_LICENCE[licence].length} folhas grátis sem conta — e
-                      incluído no passe {LICENCE_LABEL[licence]}
+                      Incluído no passe {LICENCE_LABEL[licence]}
                     </span>
                   </div>
                   <Link
@@ -176,7 +133,7 @@ export default function StudySheetsPage() {
             })}
           </div>
           <p className="mt-5 text-sm text-slate-500">
-            Total da casa: {STUDY_SHEETS.length} folhas únicas — o tronco comum (práticas
+            Total da casa: {STUDY_SHEET_META.length} folhas únicas — o tronco comum (práticas
             padrão, célula, motor e aviónica) serve as quatro licenças; cada agência soma as
             suas folhas de regulação e de profundidade.
           </p>

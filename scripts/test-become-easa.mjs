@@ -138,7 +138,7 @@ check('experiência: janela de 10 anos + 1 ano recente (beExp5)', (en.beExp5 ?? 
 check('pedido: Formulário 19 e 18 anos (beApp1)', (en.beApp1 ?? '').includes('Form 19') && (en.beApp1 ?? '').includes('18 years'));
 check('validade: 5 anos (beApp2)', (en.beApp2 ?? '').includes('5 years'));
 check('próximos passos: prateleira paga declarada (beNext2)', (en.beNext2 ?? '').includes('paid shelf'));
-check('gratuito honesto: limites do free tier (beNext2)', ['20 flashcards', '2 practice sessions', '1 test per week', 'no card required'].every((w) => (en.beNext2 ?? '').includes(w)));
+check('gratuito honesto: a amostra é a demo (beNext2)', ['explores the tracks', 'tries the demo', 'passes open the full study'].every((w) => (en.beNext2 ?? '').includes(w)));
 check('honestidade: a casa não é Part-147 (beNext4)', (en.beNext4 ?? '').includes('not a Part-147 organisation'));
 check('readiness: diagnóstico contra os 75% reais (beNext3)', (en.beNext3 ?? '').includes('75%') && (en.beNext3 ?? '').includes('20 questions in 20 minutes'));
 

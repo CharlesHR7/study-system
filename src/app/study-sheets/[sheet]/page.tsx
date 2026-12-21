@@ -1,21 +1,18 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Lock } from 'lucide-react';
 
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { compassSheetMeta } from '@/lib/compassSheetsIndex';
-import {
-  getStudySheet,
-  isFreeSheet,
-  sheetLicences,
-  studySheetMeta,
-} from '@/lib/studySheets/data';
-import { volumeOfSheet } from '@/lib/studySheets/volumes';
-import StudySheetView from '@/components/study-sheets/StudySheetView';
+import { studySheetLight } from '@/lib/studySheets/data';
 
-// Folha de amostra pública (20/dez/2026): só as 6 folhas grátis do
-// piloto (3 por licença) vivem aqui, completas e jogáveis sem conta.
-// Qualquer outra folha → 404 honesto (vive dentro da app, no passe
-// da licença ou no pack avulso).
+// Porta pública da folha (21/dez/2026): já não há folhas grátis —
+// até 20/dez/2026 as 6 folhas do piloto viviam aqui completas e
+// jogáveis sem conta; a decisão do dono ("o cara testa só pelo
+// modo demo; e sem folhas grátis também") fechou a amostra das
+// folhas. Folha que existe → a porta de Unlock honesta (título e
+// gancho públicos, o corpo vive no passe da licença ou no pack);
+// folha que não existe → 404.
 export default async function PublicStudySheetPage({
   params,
 }: {
@@ -23,33 +20,8 @@ export default async function PublicStudySheetPage({
 }) {
   const { sheet } = await params;
   const meta = compassSheetMeta(sheet);
-  const study = meta ? getStudySheet(meta.id) : undefined;
-  if (!study || !isFreeSheet(study.id)) notFound();
-
-  // Contexto do leitor no caminho das casas (versão pública): o
-  // índice mostra o volume inteiro; as folhas fora da amostra
-  // apontam para a porta dos packs, sem prometer abertura.
-  const primary = sheetLicences(study.id)[0];
-  const vol = volumeOfSheet(primary, study.id);
-  const reader = vol
-    ? {
-        programme: vol.programme,
-        volumeTitle: vol.title.pt,
-        backHref: `/study-sheets/casa/${primary}/${vol.id}`,
-        indexSheets: vol.sheetIds.map((id) => {
-          const s = getStudySheet(id)!;
-          const m = studySheetMeta(id);
-          return {
-            id,
-            title: s.title,
-            href: isFreeSheet(id)
-              ? `/study-sheets/${m?.slug ?? id.toLowerCase()}`
-              : '/study-sheets#packs',
-          };
-        }),
-        practiseHref: `/study-sheets/casa/${primary}/pratica`,
-      }
-    : undefined;
+  const light = meta ? studySheetLight(meta.id) : undefined;
+  if (!light) notFound();
 
   return (
     <div className="flex min-h-[100dvh] flex-col">
@@ -60,33 +32,38 @@ export default async function PublicStudySheetPage({
             ← Study Sheets
           </Link>
           <div>
-            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-600">
-              Folha grátis · {study.world}
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#b45309]">
+              Study Sheets · {light.world}
             </div>
             <h1 className="mt-1 font-display text-3xl font-extrabold tracking-tight text-[#0c1f3f]">
-              {study.id} — {study.title}
+              {light.id} — {light.title}
             </h1>
-            <p className="mt-1.5 text-[15px] text-slate-600">{study.hook}</p>
+            <p className="mt-1.5 text-[15px] text-slate-600">{light.hook}</p>
           </div>
-          <StudySheetView
-            sheet={study}
-            legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
-            reader={reader}
-          />
-          <section className="rounded-[24px] bg-[#0c1f3f] p-6 text-center text-white">
-            <p className="font-display text-lg font-extrabold">
-              Esta é 1 de 79 folhas.
+          <section className="rounded-[24px] border border-[#d7dee8] bg-white p-6 text-center md:p-10">
+            <Lock className="mx-auto h-8 w-8 text-[#d97706]" />
+            <p className="mx-auto mt-3 max-w-xl font-display text-lg font-extrabold text-[#0c1f3f]">
+              Esta folha abre com o passe da licença ou com o pack Study Sheets.
             </p>
-            <p className="mx-auto mt-1 max-w-lg text-sm text-slate-300">
+            <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-600">
               As Study Sheets estão incluídas no passe de cada licença — ou no pack avulso
-              da licença, C$39,90 por 12 meses.
+              da licença, C$39,90 por 12 meses. A amostra grátis da casa é o modo demo:
+              questões reais, sem conta.
             </p>
-            <Link
-              href="/study-sheets"
-              className="mt-4 inline-block rounded-full bg-amber-500 px-5 py-2.5 font-bold text-[#0c1f3f]"
-            >
-              Ver os packs
-            </Link>
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              <Link
+                href="/study-sheets#packs"
+                className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-semibold text-white"
+              >
+                Ver os packs
+              </Link>
+              <Link
+                href="/sample-quiz"
+                className="rounded-full border border-slate-300 px-5 py-2.5 font-semibold text-[#0c1f3f]"
+              >
+                Experimentar a demo
+              </Link>
+            </div>
           </section>
         </div>
       </div>

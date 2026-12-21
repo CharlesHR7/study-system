@@ -48,14 +48,14 @@ export default async function CompassQuizPage({
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
           As questões de fixação deste âmbito vivem nas folhas da licença — incluídas no
-          passe e no pack Study Sheets (C$39,90 / 12 meses). As folhas de amostra são
-          grátis: comece por elas.
+          passe e no pack Study Sheets (C$39,90 / 12 meses). A amostra grátis da casa
+          é o modo demo.
         </p>
         <Link
           href="/study-sheets"
           className="mt-5 inline-block rounded-full bg-[#0d213f] px-5 py-2.5 font-semibold text-white"
         >
-          Ver as folhas grátis
+          Ver as Study Sheets
         </Link>
       </div>
     );

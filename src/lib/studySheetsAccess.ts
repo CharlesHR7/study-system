@@ -6,7 +6,6 @@ import { getReviewerGrantScope } from '@/lib/grants';
 import {
   SHEET_FAMILY_LICENCES,
   SHEET_PACK_PRODUCT,
-  isFreeSheet,
   sheetLicences,
   type SheetLicence,
 } from '@/lib/studySheets/data';
@@ -14,9 +13,10 @@ import {
 // Study Sheets (20/dez/2026): incluídas no passe de cada licença
 // (qualquer linha premium da família destrava as folhas da família,
 // tronco comum incluído) OU no pack avulso "Study Sheets <Licença>"
-// (C$39,90/12 meses, entitlement 'sheets-<licença>'). As 6 folhas de
-// amostra são grátis para qualquer conta registada (e públicas sem
-// conta em /study-sheets). DONO/ADMIN + validador pleno entram direto.
+// (C$39,90/12 meses, entitlement 'sheets-<licença>'). Desde
+// 21/dez/2026 não há folhas grátis (decisão do dono: a amostra da
+// casa é só o modo demo) — isFreeSheet é sempre falso e nenhuma
+// folha abre sem passe/pack. DONO/ADMIN + validador pleno entram direto.
 
 async function premiumLicenceIds(userId: string): Promise<Set<string>> {
   const rows = await prisma.licenseEntitlement.findMany({
@@ -55,7 +55,8 @@ export async function studySheetLicencesForUser(): Promise<SheetLicence[] | 'all
 export async function hasStudySheetAccess(sheetId: string): Promise<boolean> {
   const user = await getSessionUser();
   if (!user) return false;
-  if (isFreeSheet(sheetId)) return true;
+  // Sem folhas grátis desde 21/dez/2026: o antigo bypass isFreeSheet
+  // saiu — a porta é o passe da licença ou o pack.
   const licences = await studySheetLicencesForUser();
   if (licences === 'all') return true;
   if (!licences) return false;

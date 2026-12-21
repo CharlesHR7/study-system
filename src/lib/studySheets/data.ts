@@ -13,7 +13,15 @@
 // de produção — NÃO editar sheets.json à mão.
 
 import { COMPASS_SHEETS, type CompassSheetMeta } from '@/lib/compassSheetsIndex';
-import rawSheets from './sheets.json';
+import rawMeta from './sheets-meta.json';
+
+// ATENÇÃO (auditoria de acessos, 21/dez/2026): este módulo é
+// importado por componentes de CLIENTE — só pode conter metadados
+// leves (sheets-meta.json: id/título/hook/arte/contagens, gerado por
+// scripts/build-study-sheets-data.mjs). O corpo completo das folhas
+// vive em data.server.ts (server-only). NUNCA voltar a importar
+// sheets.json aqui: foi assim que o conteúdo pago foi parar a um
+// chunk estático público.
 
 export type StudySheetTrap = { type: string; title: string; text: string };
 export type StudySheetFixation = {
@@ -118,12 +126,30 @@ const META_BY_ID = new Map<string, CompassSheetMeta>(
   COMPASS_SHEETS.map((m) => [m.id, m]),
 );
 
-export const STUDY_SHEETS = rawSheets as unknown as StudySheet[];
+/** Metadados leves de uma folha — o máximo que o cliente pode ver
+ * sem entitlement: identificação, título, gancho público, arte e
+ * contagens. O corpo (caso/nota/fixação/SRS/legado) é do servidor. */
+export type StudySheetMetaLight = {
+  id: string;
+  world: string;
+  title: string;
+  en: string;
+  hook: string;
+  artFile: string;
+  bankTotal: number;
+  fixationCount: number;
+  cardsCount: number;
+  next: string | null;
+};
 
-const BY_ID = new Map<string, StudySheet>(STUDY_SHEETS.map((s) => [s.id, s]));
+export const STUDY_SHEET_META = rawMeta as StudySheetMetaLight[];
 
-export function getStudySheet(id: string): StudySheet | undefined {
-  return BY_ID.get(id);
+const LIGHT_BY_ID = new Map<string, StudySheetMetaLight>(
+  STUDY_SHEET_META.map((s) => [s.id, s]),
+);
+
+export function studySheetLight(id: string): StudySheetMetaLight | undefined {
+  return LIGHT_BY_ID.get(id);
 }
 
 export function studySheetMeta(id: string): CompassSheetMeta | undefined {
@@ -140,25 +166,29 @@ export function sheetLicences(id: string): SheetLicence[] {
   return [...SHEET_LICENCES];
 }
 
-/** Folhas de uma licença (packs): tronco comum + folhas da agência. */
-export function sheetsForLicence(licence: SheetLicence): StudySheet[] {
-  return STUDY_SHEETS.filter((s) => sheetLicences(s.id).includes(licence));
+/** Metadados leves das folhas de uma licença (packs): tronco + agência. */
+export function sheetsMetaForLicence(licence: SheetLicence): StudySheetMetaLight[] {
+  return STUDY_SHEET_META.filter((s) => sheetLicences(s.id).includes(licence));
 }
 
 export function countForLicence(licence: SheetLicence): number {
-  return sheetsForLicence(licence).length;
+  return sheetsMetaForLicence(licence).length;
 }
 
 /**
- * Amostra grátis SEM conta: 3 folhas por licença (as de maior erro do
- * levantamento — conversões/hardware/peso no tronco, ignição na FAA).
- * A união é o piloto aprovado: C01, C04, C06, C09, C10, P05.
+ * Folhas grátis: NENHUMA desde 21/dez/2026 — extensão da decisão do
+ * dono ("E sem folhas grátis também. O cara testa só pelo modo
+ * demo."). Até 20/dez/2026 eram 3 por licença (a união era C01, C04,
+ * C06, C09, C10, P05); a amostra gratuita da casa passou a ser só o
+ * modo demo. A estrutura fica (vazia) porque o caminho inteiro —
+ * listagens, leitor público e leitor da app — pergunta isFreeSheet:
+ * sem passe da licença ou pack, a folha mostra a porta de Unlock.
  */
 export const FREE_SHEETS_BY_LICENCE: Record<SheetLicence, string[]> = {
-  ame: ['C01', 'C04', 'C09'],
-  faa: ['P05', 'C10', 'C09'],
-  anac: ['C01', 'C06', 'C09'],
-  easa: ['C01', 'C06', 'C10'],
+  ame: [],
+  faa: [],
+  anac: [],
+  easa: [],
 };
 
 export const FREE_SHEET_IDS: string[] = Array.from(

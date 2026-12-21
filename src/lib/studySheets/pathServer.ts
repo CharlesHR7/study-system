@@ -7,15 +7,13 @@
 // volta a conferir o acesso no servidor).
 
 import {
-  STUDY_SHEETS,
   SHEET_PACK_PRODUCT,
-  getStudySheet,
   isFreeSheet,
   sheetLicences,
-  sheetsForLicence,
   studySheetMeta,
   type SheetLicence,
 } from './data';
+import { STUDY_SHEETS, getStudySheet, sheetsForLicence } from './data.server';
 import {
   EXAM_CUT,
   getVolume,
@@ -190,10 +188,12 @@ export function isSheetLicence(v: string): v is SheetLicence {
   return v === 'ame' || v === 'faa' || v === 'anac' || v === 'easa';
 }
 
-/** Acesso público: só a amostra grátis (3 por licença) abre. */
+/** Acesso público: sem passe nada abre (desde 21/dez/2026 não há
+ * folhas grátis — isFreeSheet é sempre falso; a função fica porque
+ * o caminho inteiro pergunta). */
 export const publicCanOpen = (_licences: SheetLicence[], free: boolean) => free;
 
-/** Acesso na app: amostra grátis, ou o passe/pack da licença. */
+/** Acesso na app: o passe/pack da licença (sem folhas grátis). */
 export function appCanOpen(access: PathAccess | null) {
   return (licences: SheetLicence[], free: boolean) =>
     free || access === 'all' || (access ?? []).some((l) => licences.includes(l));

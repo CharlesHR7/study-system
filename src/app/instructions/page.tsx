@@ -51,7 +51,7 @@ function Bullet({ children }: { children: React.ReactNode }) {
 export const metadata: Metadata = {
   title: 'How to Use Hangar 101',
   description:
-    'How Hangar 101 works: the free tier, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization, Continuing Training, English for Mechanics, Math for Mechanics and Metrology for Mechanics — the complete guide to the house.',
+    'How Hangar 101 works: the demo and the passes, study modes, full exams, medals and the ranking, the logbook, FAM One familiarization, Continuing Training, English for Mechanics, Math for Mechanics and Metrology for Mechanics — the complete guide to the house.',
   alternates: { canonical: '/instructions' },
 };
 
@@ -370,7 +370,7 @@ export default async function InstructionsPage() {
             Compass promovidas — caso real, nota que ensina na ordem da
             apostila, pegadinhas classificadas, fixação e SRS; incluídas
             no passe de cada licença + pack avulso C$39,90/12 meses;
-            3 folhas grátis sem conta por licença em /study-sheets.
+            sem folhas grátis desde 21/dez/2026 (a amostra é a demo).
             Texto nas 4 línguas (insStudySheets*). */}
         <Card className="card-std">
           <CardHeader>

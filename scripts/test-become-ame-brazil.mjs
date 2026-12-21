@@ -14,7 +14,7 @@
        dos 70% do Apêndice B, a certificação por quem supervisionou
        (566.03(4)(e)(iv)), a honestidade dos becos sem saída (sem
        signatário substituto inventado) e o enquadramento gratuito
-       honesto (20 flashcards / 2 práticas / 1 teste); e NENHUM
+       honesto (a amostra é a demo; estudar é do passe); e NENHUM
        conselho de imigração para além da linha neutra de
        autorização de trabalho (bbWorkLine).
    Run from the repo root:  node scripts/test-become-ame-brazil.mjs
@@ -119,7 +119,7 @@ check('certificação: as quatro capacidades (bbCertP2)', ['identificar o padrã
 check('becos sem saída: sem signatário substituto inventado (bbStuckP1)', (pt.bbStuckP1 ?? '').includes('não prevê um signatário substituto'));
 check('becos sem saída: perguntar à TC antes do pedido (bbStuckP2)', (pt.bbStuckP2 ?? '').includes('pergunte diretamente à Transport Canada'));
 check('experiência 48/12/6 nomeada (bbStep3)', ['48 meses', '12 na especialidade', '6 em aviação civil'].every((w) => (pt.bbStep3 ?? '').includes(w)));
-check('gratuito honesto: limites do free tier (bbNext2)', ['20 flashcards', '2 sessões de prática', '1 teste por semana', 'sem cartão'].every((w) => (pt.bbNext2 ?? '').includes(w)));
+check('gratuito honesto: a amostra é a demo (bbNext2)', ['explora as casas', 'experimenta a demo', 'os passes abrem o estudo completo'].every((w) => (pt.bbNext2 ?? '').includes(w)));
 check('logbook da casa: registar é gratuito (bbNext3)', (pt.bbNext3 ?? '').includes('Registar tarefas é gratuito'));
 
 /* nenhum conselho de imigração fora da linha neutra */

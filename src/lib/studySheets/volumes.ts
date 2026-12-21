@@ -17,10 +17,10 @@
 
 import { COMPASS_SHEETS } from '@/lib/compassSheetsIndex';
 import {
-  STUDY_SHEETS,
-  sheetsForLicence,
+  STUDY_SHEET_META,
+  sheetsMetaForLicence,
   type SheetLicence,
-  type StudySheet,
+  type StudySheetMetaLight,
 } from './data';
 
 export type SheetVolumeSection = {
@@ -43,8 +43,8 @@ export type SheetVolume = {
 const GROUP_OF = new Map<string, string>(COMPASS_SHEETS.map((m) => [m.id, m.group]));
 const AGENCY_OF = new Map<string, string>(COMPASS_SHEETS.map((m) => [m.id, m.agency]));
 
-function idsWhere(pred: (s: StudySheet) => boolean): string[] {
-  return STUDY_SHEETS.filter(pred).map((s) => s.id);
+function idsWhere(pred: (s: StudySheetMetaLight) => boolean): string[] {
+  return STUDY_SHEET_META.filter(pred).map((s) => s.id);
 }
 
 const trunk = (group: string) => idsWhere((s) => GROUP_OF.get(s.id) === group);
@@ -99,7 +99,7 @@ function trunkVolume(
       id: g.group,
       title: g.title,
       sheetIds: trunk(g.group).filter((sid) =>
-        sheetsForLicence(licence).some((s) => s.id === sid),
+        sheetsMetaForLicence(licence).some((s) => s.id === sid),
       ),
     }))
     .filter((s) => s.sheetIds.length > 0);
@@ -231,7 +231,7 @@ export function volumeOfSheet(licence: SheetLicence, sheetId: string): SheetVolu
 }
 
 export function volumeBankTotal(volume: SheetVolume): number {
-  const byId = new Map(STUDY_SHEETS.map((s) => [s.id, s]));
+  const byId = new Map(STUDY_SHEET_META.map((s) => [s.id, s]));
   return volume.sheetIds.reduce((acc, id) => acc + (byId.get(id)?.bankTotal ?? 0), 0);
 }
 

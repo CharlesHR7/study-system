@@ -11,8 +11,10 @@ import {
 import { SHEET_COURSES } from '@/lib/studySheets/data';
 import SheetQuiz from '@/components/study-sheets/SheetQuiz';
 
-// Quiz público das folhas: prática/simulado sobre a amostra grátis
-// da casa (3 folhas por licença, sem conta).
+// Quiz público das folhas: prática/simulado sobre as folhas
+// acessíveis sem conta — desde 21/dez/2026 não há folhas grátis,
+// por isso em público o âmbito vem sempre vazio e a página mostra
+// a porta honesta (o quiz joga dentro da app, com passe/pack).
 export default async function PublicQuizPage({
   params,
   searchParams,
@@ -49,8 +51,8 @@ export default async function PublicQuizPage({
             }
             subtitle={
               examMode === 'exam'
-                ? `${questions.length} questões das folhas grátis · ${questions.length} min · corte ${cut.pct}%`
-                : `${questions.length} questões de fixação das folhas grátis`
+                ? `${questions.length} questões das folhas · ${questions.length} min · corte ${cut.pct}%`
+                : `${questions.length} questões de fixação das folhas`
             }
             questions={questions}
             mode={examMode}
@@ -65,15 +67,23 @@ export default async function PublicQuizPage({
               {course.name}
             </h1>
             <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
-              Este âmbito não tem folhas grátis — a amostra de 3 folhas por licença joga na
-              prateleira da casa, e o curso completo vive no passe e no pack.
+              A prática das folhas vive dentro da app, com o passe da licença ou o pack —
+              a amostra grátis da casa é o modo demo, com questões reais e sem conta.
             </p>
-            <Link
-              href={`${base}/casa/${licence}`}
-              className="mt-5 inline-block rounded-full bg-[#0d213f] px-5 py-2.5 font-semibold text-white"
-            >
-              Voltar à prateleira
-            </Link>
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              <Link
+                href={`${base}/casa/${licence}`}
+                className="inline-block rounded-full bg-[#0d213f] px-5 py-2.5 font-semibold text-white"
+              >
+                Voltar à prateleira
+              </Link>
+              <Link
+                href="/sample-quiz"
+                className="inline-block rounded-full border border-slate-300 px-5 py-2.5 font-semibold text-[#0d213f]"
+              >
+                Experimentar a demo
+              </Link>
+            </div>
           </div>
         )}
       </div>

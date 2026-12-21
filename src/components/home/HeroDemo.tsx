@@ -60,7 +60,7 @@ const DEMO: Record<Lang, DemoDict> = {
     done3: 'Você acertou as 3. É esse o ritmo da casa: folha curta, questão ligada, correção que ensina.',
     done2: 'Você acertou 2 de 3. Na casa, a folha P05 explica o ponto que escapou — e as questões dela treinam até fixar.',
     doneLow: 'Você acertou {score} de 3. Sem problema: é para isso que a folha existe. Você lê a P05 em passos pequenos e volta às questões dela até dominar.',
-    freeNote: 'O nível gratuito inclui questões das licenças, 3 folhas por licença sem conta e o Training completo com cadastro.',
+    freeNote: 'A demo é a amostra grátis da casa: o estudo completo — questões, folhas e prática — abre com o passe de cada licença.',
     start: 'Comece grátis',
     questions: [
       {
@@ -120,7 +120,7 @@ const DEMO: Record<Lang, DemoDict> = {
     done3: "You got all 3. That's the house rhythm: short sheet, linked question, a correction that teaches.",
     done2: 'You got 2 of 3. In the house, sheet P05 explains the point that slipped away — and its questions train you until it sticks.',
     doneLow: 'You got {score} of 3. No problem: that is what the sheet is for. You read P05 in small steps and come back to its questions until you master them.',
-    freeNote: 'The free tier includes licence questions, 3 sheets per licence with no account, and the full Training with a free sign-up.',
+    freeNote: 'The demo is the free sample of the house: full study — questions, sheets and practice — opens with each licence’s pass.',
     start: 'Start free',
     questions: [
       {
@@ -180,7 +180,7 @@ const DEMO: Record<Lang, DemoDict> = {
     done3: 'Acertaste las 3. Ese es el ritmo de la casa: hoja corta, pregunta enlazada, corrección que enseña.',
     done2: 'Acertaste 2 de 3. En la casa, la hoja P05 explica el punto que se escapó — y sus preguntas entrenan hasta fijarlo.',
     doneLow: 'Acertaste {score} de 3. Sin problema: para eso existe la hoja. Lees la P05 en pasos pequeños y vuelves a sus preguntas hasta dominarlas.',
-    freeNote: 'El nivel gratuito incluye preguntas de las licencias, 3 hojas por licencia sin cuenta y el Training completo con registro.',
+    freeNote: 'La demo es la muestra gratuita de la casa: el estudio completo — preguntas, fichas y práctica — se abre con el pase de cada licencia.',
     start: 'Empieza gratis',
     questions: [
       {
@@ -240,7 +240,7 @@ const DEMO: Record<Lang, DemoDict> = {
     done3: "Vous avez les 3. C'est le rythme de la maison : fiche courte, question reliée, correction qui enseigne.",
     done2: 'Vous avez 2 sur 3. Dans la maison, la fiche P05 explique le point qui a échappé — et ses questions entraînent jusqu’à le fixer.',
     doneLow: "Vous avez {score} sur 3. Aucun problème : c'est pour ça que la fiche existe. Vous lisez la P05 en petits pas et vous revenez à ses questions jusqu'à les maîtriser.",
-    freeNote: "Le niveau gratuit inclut les questions des licences, 3 fiches par licence sans compte et le Training complet avec une inscription gratuite.",
+    freeNote: "La démo est l’échantillon gratuit de la maison : l’étude complète — questions, fiches et pratique — s’ouvre avec le pass de chaque licence.",
     start: 'Commencez gratuitement',
     questions: [
       {

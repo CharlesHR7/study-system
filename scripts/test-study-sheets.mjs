@@ -5,8 +5,9 @@
       números, 6 questões de fixação com resposta válida e 6 cartões.
    2. Toda a arte referenciada existe em public/study-sheets-art/.
    3. Mapa de licenças: tronco comum (ALL) nas 4; contagens por pack
-      AME 56 · FAA 58 · ANAC 53 · EASA 50; amostra grátis = 3 por
-      licença, união de 6 folhas.
+      AME 56 · FAA 58 · ANAC 53 · EASA 50; sem folhas grátis desde
+      21/dez/2026 (FREE_SHEETS_BY_LICENCE vazio — a amostra da casa
+      é o modo demo).
    4. Fiação comercial: os 4 packs estão em stripe.ts (env), em
       purchaseRules (grantTargetsFor devolve só o próprio), em
       checkoutClient (preço C$39.90, sem mensal) e em checkoutGroups
@@ -74,8 +75,10 @@ ok(counts.anac === 53, `ANAC 53 folhas (tem ${counts.anac})`);
 ok(counts.easa === 50, `EASA 50 folhas (tem ${counts.easa})`);
 
 const dataTs = read('src/lib/studySheets/data.ts');
-for (const id of ['C01', 'C04', 'C06', 'C09', 'C10', 'P05']) {
-  ok(dataTs.includes(`'${id}'`), `amostra inclui ${id}`);
+{
+  const m = dataTs.match(/FREE_SHEETS_BY_LICENCE[^=]*= \{([\s\S]*?)\};/);
+  ok(!!m, 'FREE_SHEETS_BY_LICENCE existe');
+  ok(!!m && !/'[A-Z]\d{2}'/.test(m[1]), 'sem folhas grátis desde 21/dez/2026 (listas vazias — a amostra é a demo)');
 }
 
 // ---- 4: fiação comercial ----
@@ -102,7 +105,7 @@ for (const k of ['coGroupStudySheets', 'shSheetsAme', 'shSheetsFaa', 'shSheetsAn
 ok(read('src/app/instructions/page.tsx').includes('insStudySheets1'), 'instructions usa insStudySheets*');
 ok(read('src/app/catalog/page.tsx').includes('ctSheetsWhat'), 'catálogo usa ctSheets*');
 ok(fs.existsSync('src/app/study-sheets/page.tsx'), 'página pública /study-sheets existe');
-ok(fs.existsSync('src/app/study-sheets/[sheet]/page.tsx'), 'rota pública de amostra existe');
+ok(fs.existsSync('src/app/study-sheets/[sheet]/page.tsx'), 'rota pública da folha existe (porta de Unlock desde 21/dez/2026)');
 ok(read('src/app/sitemap.ts').includes("'/study-sheets'"), 'sitemap inclui /study-sheets');
 
 // ---- 6: restauração do legado + ligação ao banco + base de erros ----

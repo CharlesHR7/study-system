@@ -211,6 +211,25 @@ fs.mkdirSync(ART_OUT, { recursive: true });
 const order = Object.keys(META);
 sheets.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 fs.writeFileSync(OUT_JSON, JSON.stringify(sheets));
+// Metadados leves (auditoria de acessos, 21/dez/2026): o cliente só
+// pode receber id/título/hook/arte/contagens — o corpo das folhas
+// (caso, nota, fixação com respostas, SRS, legado) vive SÓ no
+// servidor (lib/studySheets/data.server.ts). sheets-meta.json é o
+// único ficheiro de dados das folhas que pode entrar num bundle.
+const OUT_META = path.join(ROOT, 'src', 'lib', 'studySheets', 'sheets-meta.json');
+const lightMeta = sheets.map((s) => ({
+  id: s.id,
+  world: s.world,
+  title: s.title,
+  en: s.en,
+  hook: s.hook,
+  artFile: s.artFile,
+  bankTotal: s.bankTotal,
+  fixationCount: s.fixation.length,
+  cardsCount: s.cards.length,
+  next: s.next ?? null,
+}));
+fs.writeFileSync(OUT_META, JSON.stringify(lightMeta, null, 1) + '\n');
 for (const s of sheets) {
   fs.copyFileSync(path.join(SS, 'art', s.artFile), path.join(ART_OUT, s.artFile));
 }

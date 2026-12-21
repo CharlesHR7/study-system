@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import HomePage from '@/components/home/HomePage';
 import { formatEditorialDate, getLatestNews } from '@/lib/editorial';
 import { newsCategory, newsPath } from '@/lib/news-public';
-import { STUDY_SHEETS } from '@/lib/studySheets/data';
+import { STUDY_SHEET_META } from '@/lib/studySheets/data';
 
 // A landing é um componente de cliente (vive do LanguageProvider);
 // este wrapper de servidor existe para a página poder declarar a
@@ -36,8 +36,8 @@ export default async function Page() {
   // registo de folhas — o componente de cliente recebe só os dois
   // números, sem arrastar o sheets.json (1,5 MB) pro bundle.
   const sheetStats = {
-    sheets: STUDY_SHEETS.length,
-    fixation: STUDY_SHEETS.reduce((s, sh) => s + sh.fixation.length, 0),
+    sheets: STUDY_SHEET_META.length,
+    fixation: STUDY_SHEET_META.reduce((s, sh) => s + sh.fixationCount, 0),
   };
   return <HomePage headlines={headlines} sheetStats={sheetStats} />;
 }

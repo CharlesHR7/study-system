@@ -1,4 +1,7 @@
-/* Mission 4 · F1 — tests for the pure free-tier usage rules
+/* Mission 4 · F1 — tests for the pure per-plan usage rules
+   (basic caps are 0/0/0 since 21/dez/2026 — owner decision "o cara
+   testa só pelo modo demo": no pass, no practice; the only free
+   sample is the demo mode)
    (src/lib/studyUsage.ts): planCaps windows, caps per plan/mode,
    remaining balances and start decisions. The atomic server-side
    consumption itself is a single SQL statement in
@@ -37,11 +40,11 @@ function check(label, cond, extra = '') {
   }
 }
 
-/* ---- caps mirror planCaps (basic 20/2/1 · standard ∞/∞/3 · premium ∞/∞/∞) ---- */
+/* ---- caps mirror planCaps (basic 0/0/0 desde 21/dez/2026 · standard ∞/∞/3 · premium ∞/∞/∞) ---- */
 console.log('caps per plan/mode:');
-check('basic flashcards = 20/day', lib.capForMode('basic', 'flashcards') === 20);
-check('basic practice = 2/day', lib.capForMode('basic', 'practice') === 2);
-check('basic test = 1/week', lib.capForMode('basic', 'test') === 1);
+check('basic flashcards = 0 (sem passe, sem prática)', lib.capForMode('basic', 'flashcards') === 0);
+check('basic practice = 0 (sem passe, sem prática)', lib.capForMode('basic', 'practice') === 0);
+check('basic test = 0 (sem passe, sem prática)', lib.capForMode('basic', 'test') === 0);
 check('standard flashcards = ∞', lib.capForMode('standard', 'flashcards') === Infinity);
 check('standard practice = ∞', lib.capForMode('standard', 'practice') === Infinity);
 check('standard test = 3/week', lib.capForMode('standard', 'test') === 3);
@@ -61,18 +64,18 @@ check('test uses the week window', lib.windowKeyFor('test', new Date(Date.UTC(20
 /* ---- remaining + decisions ---- */
 console.log('remaining / canStart / anyUsageAvailable:');
 const fresh = { flashcards: 0, practice: 0, test: 0 };
-check('fresh basic remaining = 20/2/1', JSON.stringify(lib.remainingFor('basic', fresh)) === JSON.stringify({ flashcards: 20, practice: 2, test: 1 }));
+check('fresh basic remaining = 0/0/0', JSON.stringify(lib.remainingFor('basic', fresh)) === JSON.stringify({ flashcards: 0, practice: 0, test: 0 }));
 check('premium remaining = null (unlimited)', JSON.stringify(lib.remainingFor('premium', fresh)) === JSON.stringify({ flashcards: null, practice: null, test: null }));
 const spent = { flashcards: 20, practice: 2, test: 1 };
 check('spent basic remaining clamps at 0', JSON.stringify(lib.remainingFor('basic', spent)) === JSON.stringify({ flashcards: 0, practice: 0, test: 0 }));
 check('over-spent never goes negative', lib.remainingFor('basic', { flashcards: 99, practice: 0, test: 0 }).flashcards === 0);
 check('basic at cap cannot start that mode', lib.canStart('basic', spent, 'practice') === false);
-check('basic below cap can start', lib.canStart('basic', { flashcards: 19, practice: 0, test: 0 }, 'flashcards') === true);
+check('basic can never start (fresco ou gasto)', lib.canStart('basic', fresh, 'flashcards') === false && lib.canStart('basic', fresh, 'practice') === false && lib.canStart('basic', fresh, 'test') === false);
 check('premium always can start', lib.canStart('premium', spent, 'test') === true);
 check('standard test: 3rd ok, 4th blocked', lib.canStart('standard', { flashcards: 0, practice: 0, test: 2 }, 'test') === true && lib.canStart('standard', { flashcards: 0, practice: 0, test: 3 }, 'test') === false);
-check('deck gate: fresh basic has usage available', lib.anyUsageAvailable('basic', fresh) === true);
+check('deck gate: fresh basic has NO usage available (só demo)', lib.anyUsageAvailable('basic', fresh) === false);
 check('deck gate: fully spent basic has none', lib.anyUsageAvailable('basic', spent) === false);
-check('deck gate: one mode left is enough', lib.anyUsageAvailable('basic', { flashcards: 20, practice: 2, test: 0 }) === true);
+check('deck gate: standard test com saldo mantém (∞ nos outros modos)', lib.anyUsageAvailable('standard', { flashcards: 0, practice: 0, test: 2 }) === true);
 check('deck gate: standard always available (∞ modes)', lib.anyUsageAvailable('standard', spent) === true);
 
 /* ---- HIGH-2 (7/dez/2026): counting scope is the LICENCE ----
@@ -86,6 +89,7 @@ check('licence-scope sentinel defined', serverSrc.includes("export const LICENCE
 check('reads key on the sentinel', serverSrc.includes('AND "moduleId" = ${LICENCE_SCOPE_MODULE_ID}'));
 check('consumption writes the sentinel', serverSrc.includes('${LICENCE_SCOPE_MODULE_ID}, ${args.mode}, ${windowKey}, 1, ${now})'));
 check('no caller-module keying remains', !serverSrc.includes('${args.moduleId}'));
+check('cap 0 recusa antes de tocar na tabela (anti-furo do INSERT)', serverSrc.includes('if (args.cap <= 0)'));
 
 if (failures > 0) {
   console.log(`\n${failures} check(s) FAILED`);

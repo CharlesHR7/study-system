@@ -1,8 +1,9 @@
 /* Regression guard (12/dez/2026, caso Cleiton): uma conta registada sem
    a linha LicenseEntitlement de uma licença (conta antiga, licença
-   criada depois do registo) tem de ver o gratuito (basic 20/2/1,
+   criada depois do registo) tem de ver o nível basic (desde
+   21/dez/2026: caps 0/0/0 — explorar é grátis, estudar é do passe;
    logbook fechado) — nunca "sem acesso / não aparece a versão
-   gratuita". O modelo publicado é "toda a licença começa no gratuito".
+   gratuita". O modelo publicado é "toda a licença começa no basic".
    Source-level guard (as rotas precisam de sessão + BD para correr).
    Run from the repo root:  node scripts/test-basic-missing-row.mjs
 */
@@ -31,7 +32,7 @@ const IDS = [
   'easa-a', 'easa-b1', 'easa-b2', 'easa-b3',
 ];
 check('ALL_LICENCE_IDS lists the 16 licences', IDS.every((id) => plan.includes(`'${id}'`)) && /export const ALL_LICENCE_IDS/.test(plan));
-check('basic caps stay 20/2/1', /flashcardsPerDay: 20, practicePerDay: 2, testsPerWeek: 1/.test(plan));
+check('basic caps are 0/0/0 (sem prática grátis desde 21/dez/2026)', /flashcardsPerDay: 0, practicePerDay: 0, testsPerWeek: 0/.test(plan));
 
 check('getUserAccess synthesizes basic for missing rows', /for \(const lic of ALL_LICENCE_IDS\) \{[\s\S]*?licenseEntitlements\[lic\] = \{ plan: 'basic', logbook: false \};/.test(serverAuth));
 check('server canAccessModule defaults missing known licence to basic', /ALL_LICENCE_IDS as readonly string\[\]\)\.includes\(licenseId\)[\s\S]*?\{ plan: 'basic', logbook: false \}/.test(serverAuth));

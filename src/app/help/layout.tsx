@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Help & FAQ',
   description:
-    'Answers about Hangar 101 accounts, the free tier, study modes, payments, the 7-day refund guarantee and the professional logbook.',
+    'Answers about Hangar 101 accounts, the demo and the passes, study modes, payments, the 7-day refund guarantee and the professional logbook.',
   alternates: { canonical: '/help' },
 };
 
