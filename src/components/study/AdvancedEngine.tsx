@@ -112,6 +112,11 @@ export interface DeckSection {
   title: string;
   shortTitle?: string;
   subtitle?: string;
+  // Título da secção por idioma (QA logado, 21/dez/2026): os títulos
+  // dos decks são dados de conteúdo em inglês (ex.: BREGS "01 –
+  // Balloon Regulations & Procedures"); quando o metadata traz a
+  // tradução, o motor mostra-a no idioma activo.
+  titleByLang?: Partial<Record<'pt' | 'es' | 'fr', string>>;
 
   // ✅ Etapa 2: “preview do conteúdo” (TC guide)
   topics?: string[];
@@ -803,8 +808,15 @@ function AdvancedEngine({
 
   const sectionIds = useMemo(() => sections.map((s) => s.id), [sections]);
 
+  // Pré-selecção: TODAS as secções (QA logado, 21/dez/2026). Antes só a
+  // primeira vinha marcada — no Airframe a secção 11 (95 questões)
+  // aparecia pré-selecionada sem explicação enquanto o exame sorteia
+  // 90 do banco inteiro. A régua da casa: o exame sorteia do banco
+  // seleccionado, e a selecção inicial é o banco inteiro; o aluno
+  // desmarca o que não quer. Com filtro de folha activa, `sectionIds`
+  // já é o subconjunto filtrado, por isso a regra mantém-se.
   const [selectedSections, setSelectedSections] = useState<string[]>(() =>
-    sectionIds.length > 0 ? [sectionIds[0]] : [],
+    sectionIds.length > 0 ? [...sectionIds] : [],
   );
 
   const [screenMode, setScreenMode] = useState<
@@ -2005,7 +2017,10 @@ function AdvancedEngine({
                             </span>
                             <div className="flex-1">
   <div className="text-sm font-semibold">
-    {section.shortTitle || section.title}
+    {section.shortTitle ||
+      (lang === 'pt' || lang === 'es' || lang === 'fr'
+        ? (section.titleByLang?.[lang] ?? section.title)
+        : section.title)}
   </div>
 
   <div
@@ -2043,20 +2058,27 @@ function AdvancedEngine({
   ) : null}
 </div>
 
-                            <span
-                              className={[
-                                'text-xs px-2 py-1 rounded-full border',
-                                isActive
-                                  ? 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
-                                  : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
-                              ].join(' ')}
-                            >
-                              <Plural
-                                count={count}
-                                one="stQuestionWordOne"
-                                many="stQuestionWordMany"
-                              />
-                            </span>
+                            {/* Pílula de contagem só quando há um
+                                subtítulo REAL: sem subtítulo, o fallback
+                                já diz "N questões" e a pílula repetia a
+                                mesma contagem ("40 40 questões" —
+                                QA logado, 21/dez/2026). */}
+                            {section.subtitle ? (
+                              <span
+                                className={[
+                                  'text-xs px-2 py-1 rounded-full border',
+                                  isActive
+                                    ? 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
+                                    : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
+                                ].join(' ')}
+                              >
+                                <Plural
+                                  count={count}
+                                  one="stQuestionWordOne"
+                                  many="stQuestionWordMany"
+                                />
+                              </span>
+                            ) : null}
                           </button>
                         </li>
                       );
@@ -2102,7 +2124,12 @@ function AdvancedEngine({
                 </p>
               </div>
 
-              <div className="grid grid-cols-3 gap-3">
+              {/* Quatro cartões separados (QA logado, 21/dez/2026):
+                  tamanho/tempo do exame NÃO é a nota de corte — antes
+                  "90 q · 1 h 30" aparecia com o rótulo "NOTA DE CORTE:
+                  70%". Agora: Banco / Vistas / Exame (nº de questões por
+                  extenso + tempo) / Nota de corte (só a percentagem). */}
+              <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
                 <div className="rounded-2xl bg-white/10 px-4 py-3">
                   <p className="text-2xl font-extrabold">{bankQuestions}</p>
                   <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
@@ -2117,13 +2144,20 @@ function AdvancedEngine({
                 </div>
                 <div className="rounded-2xl bg-white/10 px-4 py-3">
                   <p className="text-2xl font-extrabold">
-                    {examDrawCount} q · {examTimeLabel}
+                    {t('mdExamSizeLine')
+                      .replace('{count}', String(examDrawCount))
+                      .replace('{time}', examTimeLabel)}
                   </p>
                   <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
-                    {t('mdExamRulePass').replace(
-                      '{mark}',
-                      String(examConfig.passMark),
-                    )}
+                    {t('mdStatExam')}
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white/10 px-4 py-3">
+                  <p className="text-2xl font-extrabold">
+                    {examConfig.passMark}%
+                  </p>
+                  <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#9fb3cc]">
+                    {t('pgPassMark')}
                   </p>
                 </div>
               </div>
@@ -2249,10 +2283,12 @@ function AdvancedEngine({
                               {lang === 'pt' ? ms.titlePt : ms.titleEn}
                             </p>
                             <p className="mt-0.5 text-xs text-[#64748b]">
-                              {t('mdSheetQuestions').replace(
-                                '{count}',
-                                String(ms.count),
-                              )}
+                              {ms.count === 1
+                                ? t('mdSheetQuestionsOne')
+                                : t('mdSheetQuestions').replace(
+                                    '{count}',
+                                    String(ms.count),
+                                  )}
                             </p>
                           </div>
                           <div className="flex shrink-0 flex-wrap gap-2">
@@ -2305,7 +2341,10 @@ function AdvancedEngine({
                             </span>
                             <div className="min-w-0 flex-1">
                               <p className="text-sm font-semibold text-[#0d213f]">
-                                {section.shortTitle || section.title}
+                                {section.shortTitle ||
+                                  (lang === 'pt' || lang === 'es' || lang === 'fr'
+                                    ? (section.titleByLang?.[lang] ?? section.title)
+                                    : section.title)}
                               </p>
                               {section.topics && section.topics.length > 0 ? (
                                 <p className="mt-0.5 text-xs leading-relaxed text-[#64748b]">
@@ -2392,7 +2431,12 @@ function AdvancedEngine({
                           '{count}',
                           String(weakQuestions.length),
                         )
-                      : t('mdErrorsNone')}
+                      : seenInModule.seen === 0
+                        ? // Estado zero verdadeiro (QA 21/dez): com 0
+                          // questões vistas NÃO se pode dizer "todas
+                          // dominadas" — ainda não viu nenhuma.
+                          t('mdErrorsNoneYet')
+                        : t('mdErrorsNone')}
                   </p>
                   <Button
                     disabled={weakQuestions.length === 0}
@@ -2449,9 +2493,17 @@ function AdvancedEngine({
                     {t('mdExamT')}
                   </CardTitle>
                   <CardDescription className="text-[#64748b]">
-                    {isEasaLicenseId(licenseId)
-                      ? t('stTestDescEasa')
-                      : t('stTestDesc')}
+                    {examDrawCount >= totalQuestionsSelected &&
+                    totalQuestionsSelected > 0
+                      ? // O sorteio cobre o banco inteiro (ex.: BREGS
+                        // 40/40): "uma prova nova sorteada a cada vez" é
+                        // falso — é sempre a mesma prova (QA 21/dez).
+                        isEasaLicenseId(licenseId)
+                        ? t('stTestDescFullEasa')
+                        : t('stTestDescFull')
+                      : isEasaLicenseId(licenseId)
+                        ? t('stTestDescEasa')
+                        : t('stTestDesc')}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">

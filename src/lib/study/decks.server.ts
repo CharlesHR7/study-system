@@ -185,6 +185,11 @@ async function buildMPowerplant(): Promise<DeckPayload> {
       return {
         id: set.id,
         title: set.name,
+        // Título localizado da secção, quando o metadata o traz
+        // (QA logado, 21/dez/2026 — a secção BREGS aparecia em inglês
+        // na interface PT).
+        titleByLang: (set as { titleByLang?: DeckSection['titleByLang'] })
+          .titleByLang,
         shortTitle: set.shortTitle ?? set.id,
         subtitle: buildSubtitle(set),
         weight: set.weight ?? 1,
@@ -423,6 +428,11 @@ async function buildBregs(): Promise<DeckPayload> {
       return {
         id: set.id,
         title: set.name,
+        // Título localizado da secção, quando o metadata o traz
+        // (QA logado, 21/dez/2026 — a secção BREGS aparecia em inglês
+        // na interface PT).
+        titleByLang: (set as { titleByLang?: DeckSection['titleByLang'] })
+          .titleByLang,
         // BREGS metadata defines no shortTitle (unlike REGS/M/S). Leave it
         // empty — NOT the raw set id — so the section picker falls back to
         // the set name ("01 – Balloon Regulations & Procedures").
