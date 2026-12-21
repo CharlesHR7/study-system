@@ -30,7 +30,6 @@ import { BookOpen } from 'lucide-react';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
-import SheetsEntryCard from '@/components/spaces/SheetsEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -58,8 +57,6 @@ export type LicenceSpaceConfig = {
   subjects: { moduleId: string; href: string }[];
   /** Origem do REGS transversal: 'e' | 's' (porta ?from=). */
   regsFrom: string;
-  /** Texto do cartão das Study Sheets (casa AME) na Visão geral. */
-  sheetsBlurb: string;
   /** Cartão do Hub — destino e textos das páginas antigas. */
   hub: { href: string; title: string; description: string; bullets: string[]; cta: string };
 };
@@ -234,11 +231,6 @@ export default function LicenceSpaceHome({
               </div>
             </div>
           </Link>
-
-          {/* Study Sheets — entrada única da casa AME (paridade). A
-              família Compass legada foi aposentada (21/dez/2026); o
-              destino atual das folhas é a casa das Study Sheets. */}
-          <SheetsEntryCard href={ROUTES.compassSheetsCasa('ame')} blurb={config.sheetsBlurb} />
 
           {/* Acesso: desbloqueio/estado + cartão do espaço. */}
           <UnlockCard productId={config.productId} />

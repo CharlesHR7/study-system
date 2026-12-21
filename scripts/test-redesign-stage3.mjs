@@ -40,6 +40,7 @@ const read = (p) => fs.readFileSync(p, 'utf8');
 
 const chrome = read('src/components/spaces/SpaceChrome.tsx');
 const mHome = read('src/components/spaces/MSpaceHome.tsx');
+const licenceHome = read('src/components/spaces/LicenceSpaceHome.tsx');
 const mProgress = read('src/components/spaces/MSpaceProgress.tsx');
 const mPage = read('src/app/app/m/page.tsx');
 const easaHome = read('src/components/spaces/EasaSpaceHome.tsx');
@@ -126,12 +127,15 @@ for (const [label, frag] of [
   ['Airframe', 'ROUTES.mAirframe'],
   ['Powerplant', 'ROUTES.mPowerplant'],
   ['REGS com ?from=m', '`${ROUTES.regs}?from=m`'],
-  ['Folhas de estudo da casa AME', 'SheetsEntryCard'],
   ['UnlockCard (venda/estado do passe)', '<UnlockCard productId="m" />'],
   ['nota de estudo (guia become-ame)', 'LicenceStudyNote'],
 ]) check(`paridade /app/m: destino ${label}`, mHome.includes(frag));
 check('paridade /app/m: destino compras na conta (SpaceAccessCard → ROUTES.account)',
   mHome.includes('SpaceAccessCard') && chrome.includes('ROUTES.account'));
+/* Cartão-porta das folhas REMOVIDO das homes de licença (ordem do
+   dono, 21/dez/2026): as folhas entram pelo caminho do curso. */
+check('homes de licença: SEM o cartão-porta das folhas (SheetsEntryCard)',
+  !mHome.includes('SheetsEntryCard') && !licenceHome.includes('SheetsEntryCard'));
 for (const [label, frag] of [
   ['UnlockCard da trilha', 'UnlockCard productId={licenceId}'],
   ['cartão em-construção da família', 'easaBuildingTitle'],

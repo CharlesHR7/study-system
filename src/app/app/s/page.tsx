@@ -82,7 +82,6 @@ export default async function SMenuPage() {
           { moduleId: 'rating-structures', href: ROUTES.sRatingStructures },
         ],
         regsFrom: 's',
-        sheetsBlurb: 'The designed study sheets for the S subjects — Standard Practices and the Structures Rating, one sheet per topic.',
         hub: {
           href: ROUTES.sHub,
           title: 'S Hub (Module chooser)',

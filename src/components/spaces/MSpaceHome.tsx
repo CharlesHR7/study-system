@@ -30,7 +30,6 @@ import Link from 'next/link';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
-import SheetsEntryCard from '@/components/spaces/SheetsEntryCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -204,14 +203,6 @@ export default function MSpaceHome({
               })}
             </ul>
           </section>
-
-          {/* Study Sheets — entrada única da casa AME (paridade). A
-              família Compass legada foi aposentada (21/dez/2026); o
-              destino atual das folhas é a casa das Study Sheets. */}
-          <SheetsEntryCard
-            href={ROUTES.compassSheetsCasa('ame')}
-            blurb="The designed study sheets for this licence — one sheet per topic: read the sheet first, then drill its linked questions."
-          />
 
           {/* Acesso: o cartão de desbloqueio/estado de hoje + o cartão do
               espaço com o estado do passe e a porta das compras. */}
