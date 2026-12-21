@@ -25,7 +25,6 @@ import React from 'react';
 import Link from 'next/link';
 import { BookOpen } from 'lucide-react';
 
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import UnlockCard from '@/components/student/UnlockCard';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -170,14 +169,12 @@ export default function EasaSpaceHome({ space, licenceId }: { space: UserSpace; 
           {familyLive ? (
             <UnlockCard productId={licenceId} />
           ) : (
-            <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-              <CardHeader>
-                <CardTitle className="text-base text-[#0d213f]">{t('easaBuildingTitle')}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-sm text-[#334155]">{t('easaBuildingBody')}</p>
-              </CardContent>
-            </Card>
+            <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <h3 className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+                {t('easaBuildingTitle')}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#334155]">{t('easaBuildingBody')}</p>
+            </section>
           )}
 
           <SpaceAccessCard
@@ -188,16 +185,13 @@ export default function EasaSpaceHome({ space, licenceId }: { space: UserSpace; 
             }
           />
 
-          {/* Nota obrigatória: preparação; quem licencia é a autoridade. */}
-          <section>
-            <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-              <CardHeader>
-                <CardTitle className="text-base text-[#0d213f]">{t('easaNoteTitle')}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-sm text-[#334155]">{t('easaNoteBody')}</p>
-              </CardContent>
-            </Card>
+          {/* Nota obrigatória: preparação; quem licencia é a autoridade.
+              Cartão no MODELO NOVO (21/dez/2026); textos verbatim. */}
+          <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <h3 className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+              {t('easaNoteTitle')}
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-[#334155]">{t('easaNoteBody')}</p>
           </section>
         </>
       )}

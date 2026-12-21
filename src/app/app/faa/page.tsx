@@ -1,16 +1,14 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { ArrowLeft, FileText } from 'lucide-react';
-
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
+import { FileText } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { getHubUser } from '@/lib/hub/server';
 import { getHouseEntries } from '@/lib/houseCatalogServer';
 import { HouseCatalog } from '@/components/student-home/HouseBits';
+import { SpaceBreadcrumb } from '@/components/spaces/SpaceChrome';
 
 export const dynamic = 'force-dynamic';
 
@@ -30,74 +28,78 @@ export default async function FaaHomePage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <Button asChild variant="outline" className="btn-outline-light">
-          <Link href={ROUTES.appHome}>
-            <ArrowLeft className="h-4 w-4" /> Back to the Lobby
-          </Link>
-        </Button>
-      </div>
+      {/* MODELO NOVO (dono, 21/dez/2026): breadcrumb + cabeçalho com
+          o selo da casa, na anatomia dos espaços — o botão "Back to
+          the Lobby" sai (o primeiro elo do breadcrumb é o mesmo
+          destino). Textos do cabeçalho verbatim. */}
+      <SpaceBreadcrumb
+        crumbs={[
+          { label: <T k="sbStudentHome" />, href: ROUTES.appHome },
+          { label: <T k="sbMyHangar" />, href: ROUTES.myHangar },
+          { label: 'FAA One' },
+        ]}
+      />
 
       {/* Header */}
-      <div className="flex items-start gap-4">
-        <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
-          <Image src="/emblems/faa.png" alt="FAA One" width={64} height={64} priority />
-        </div>
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
-            <span>FAA One — United States (FAA)</span>
-          </div>
-
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">FAA One — Home</h1>
-
-          <p className="text-sm text-[#334155] max-w-2xl">
-            Preparation for the FAA Mechanic (A&amp;P) written exams, structured by the Mechanic ACS
-            (FAA-S-ACS-1): three exams — General, Airframe and Powerplant — 1,500 questions, each
-            explained with its official source.
-          </p>
+      <div className="mt-3 flex items-center gap-4" data-space-header>
+        <Image
+          src="/emblems/faa.png"
+          alt=""
+          width={58}
+          height={58}
+          priority
+          className="h-[58px] w-[58px] shrink-0 rounded-full"
+          aria-hidden
+        />
+        <div className="min-w-0">
+          <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f] md:text-[28px]">
+            FAA One — Home
+          </h1>
+          <p className="mt-1 text-sm text-[#64748b]">FAA One — United States (FAA)</p>
         </div>
       </div>
+
+      <p className="text-sm text-[#334155] max-w-2xl">
+        Preparation for the FAA Mechanic (A&amp;P) written exams, structured by the Mechanic ACS
+        (FAA-S-ACS-1): three exams — General, Airframe and Powerplant — 1,500 questions, each
+        explained with its official source.
+      </p>
 
       {/* As três provas — catálogo da casa com estados */}
       <HouseCatalog titleKey="hsYourExams" entries={entries} />
 
       {/* Nota obrigatória (DESIGN): o app prepara pras escritas; a FAA
-          concede o certificado. */}
-      <section>
-        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-          <div className="relative">
-            <CardHeader>
-              <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-                <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                  <FileText className="h-4 w-4 text-[#0d213f]" />
-                </span>
-                <T k="snTitle" />
-              </CardTitle>
-              <CardDescription className="text-xs text-[#334155]">
-                <T k="faaNoteDesc" />
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="text-xs text-[#334155] space-y-2">
-              <p>
-                <T k="faaNoteScope" />
-              </p>
-              <p>
-                <T k="faaNoteExam" />
-              </p>
-              <p>
-                <T k="faaNoteGrants" />
-              </p>
-              <p>
-                <Link
-                  href={ROUTES.becomeAp}
-                  className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
-                >
-                  <T k="faaNoteGuide" />
-                </Link>
-              </p>
-            </CardContent>
-          </div>
-        </Card>
+          concede o certificado. Cartão no MODELO NOVO (21/dez/2026);
+          textos verbatim. */}
+      <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+        <h3 className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-2xl border border-[#d7dee8] bg-[#f7f8fa]">
+            <FileText className="h-4 w-4 text-[#0d213f]" />
+          </span>
+          <T k="snTitle" />
+        </h3>
+        <p className="mt-1 text-xs text-[#64748b]">
+          <T k="faaNoteDesc" />
+        </p>
+        <div className="mt-3 space-y-2 text-xs leading-relaxed text-[#334155]">
+          <p>
+            <T k="faaNoteScope" />
+          </p>
+          <p>
+            <T k="faaNoteExam" />
+          </p>
+          <p>
+            <T k="faaNoteGrants" />
+          </p>
+          <p>
+            <Link
+              href={ROUTES.becomeAp}
+              className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
+            >
+              <T k="faaNoteGuide" />
+            </Link>
+          </p>
+        </div>
       </section>
     </div>
   );

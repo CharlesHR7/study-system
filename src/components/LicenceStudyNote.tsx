@@ -4,13 +4,6 @@ import React from 'react';
 import Link from 'next/link';
 import { FileText } from 'lucide-react';
 
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-  CardContent,
-} from '@/components/ui/card';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -23,6 +16,11 @@ import { ROUTES } from '@/lib/routes';
  *   (iii) quem concede — a Transport Canada emite; passar aqui não
  *         concede nada + link para o guia /become-ame.
  * variant 'mes' = M/E/S (técnicos 90 + REGS 50); 'balloons' = BREGS 25.
+ *
+ * MODELO NOVO (dono, 21/dez/2026): o cartão deixa o cinzento antigo
+ * (rounded-[30px] bg-[#f7f8fa]) e entra na anatomia dos cartões dos
+ * espaços — branco, rounded-[26px], sombra suave, título display —
+ * a mesma do SpaceAccessCard. Textos e link INTOCADOS.
  */
 export default function LicenceStudyNote({
   variant,
@@ -32,34 +30,26 @@ export default function LicenceStudyNote({
   const { t } = useLang();
 
   return (
-    <section>
-      <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-        <div className="relative">
-          <CardHeader>
-            <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
-              <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                <FileText className="h-4 w-4 text-[#0d213f]" />
-              </span>
-              {t('snTitle')}
-            </CardTitle>
-            <CardDescription className="text-xs text-[#334155]">
-              {t('snScope')}
-            </CardDescription>
-          </CardHeader>
-          <CardContent className="text-xs text-[#334155] space-y-2">
-            <p>{variant === 'balloons' ? t('snExamBal') : t('snExamMES')}</p>
-            <p>{t('snGrants')}</p>
-            <p>
-              <Link
-                href={ROUTES.becomeAme}
-                className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
-              >
-                {t('snGuide')}
-              </Link>
-            </p>
-          </CardContent>
-        </div>
-      </Card>
+    <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+      <h3 className="flex items-center gap-2 font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-2xl border border-[#d7dee8] bg-[#f7f8fa]">
+          <FileText className="h-4 w-4 text-[#0d213f]" />
+        </span>
+        {t('snTitle')}
+      </h3>
+      <p className="mt-1 text-xs text-[#64748b]">{t('snScope')}</p>
+      <div className="mt-3 space-y-2 text-xs leading-relaxed text-[#334155]">
+        <p>{variant === 'balloons' ? t('snExamBal') : t('snExamMES')}</p>
+        <p>{t('snGrants')}</p>
+        <p>
+          <Link
+            href={ROUTES.becomeAme}
+            className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
+          >
+            {t('snGuide')}
+          </Link>
+        </p>
+      </div>
     </section>
   );
 }
