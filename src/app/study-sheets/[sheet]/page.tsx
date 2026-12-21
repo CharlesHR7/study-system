@@ -43,19 +43,19 @@ export default async function PublicStudySheetPage({
           <section className="rounded-[24px] border border-[#d7dee8] bg-white p-6 text-center md:p-10">
             <Lock className="mx-auto h-8 w-8 text-[#d97706]" />
             <p className="mx-auto mt-3 max-w-xl font-display text-lg font-extrabold text-[#0c1f3f]">
-              Esta folha abre com o passe da licença ou com o pack Study Sheets.
+              Esta folha abre com o passe da licença.
             </p>
             <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-600">
-              As Study Sheets estão incluídas no passe de cada licença — ou no pack avulso
-              da licença, C$39,90 por 12 meses. A amostra grátis da casa é o modo demo:
-              questões reais, sem conta.
+              As Study Sheets estão incluídas no passe de cada licença — quem paga o
+              banco recebe o curso de folhas da mesma licença. A amostra grátis da
+              casa é o modo demo: questões reais, sem conta.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <Link
-                href="/study-sheets#packs"
+                href="/pricing"
                 className="rounded-full bg-[#0c1f3f] px-5 py-2.5 font-semibold text-white"
               >
-                Ver os packs
+                Ver os passes
               </Link>
               <Link
                 href="/sample-quiz"

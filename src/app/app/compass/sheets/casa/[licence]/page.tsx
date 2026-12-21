@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 
-import { studySheetLicencesForUser } from '@/lib/studySheetsAccess';
+import { openSheetIdsForUser, studySheetLicencesForUser } from '@/lib/studySheetsAccess';
 import {
   appCanOpen,
   isSheetLicence,
@@ -20,8 +20,9 @@ export default async function CompassHousePage({
   const { licence } = await params;
   if (!isSheetLicence(licence)) notFound();
   const access = (await studySheetLicencesForUser()) ?? [];
+  const openSheets = await openSheetIdsForUser();
   const base = '/app/compass/sheets';
-  const items = pathItemsForLicence(licence, base, appCanOpen(access), `${base}/:slug`);
+  const items = pathItemsForLicence(licence, base, appCanOpen(openSheets), `${base}/:slug`);
   return (
     <HouseShelf
       licence={licence}

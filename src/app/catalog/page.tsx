@@ -251,7 +251,7 @@ export default function CatalogPage() {
               title="Study Sheets"
               what={t('ctSheetsWhat')}
               who={t('ctSheetsWho')}
-              price={ONE_TIME_PRICE['sheets-ame']}
+              price={t('pvSheetsIncludedPrice')}
               free={t('ctSheetsFree')}
               href="/study-sheets"
               cta={t('ctSeePlans')}
@@ -330,7 +330,7 @@ export default function CatalogPage() {
               title="Study Sheets"
               what={t('ctSheetsWhat')}
               who={t('ctSheetsWho')}
-              price={ONE_TIME_PRICE['sheets-ame']}
+              price={t('pvSheetsIncludedPrice')}
               free={t('ctSheetsFree')}
               href="/study-sheets"
               cta={t('ctSeePlans')}

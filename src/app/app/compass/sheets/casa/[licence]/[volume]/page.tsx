@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 
-import { studySheetLicencesForUser } from '@/lib/studySheetsAccess';
+import { openSheetIdsForUser, studySheetLicencesForUser } from '@/lib/studySheetsAccess';
 import {
   appCanOpen,
   examCut,
@@ -21,8 +21,9 @@ export default async function CompassVolumePage({
   const { licence, volume } = await params;
   if (!isSheetLicence(licence)) notFound();
   const access = (await studySheetLicencesForUser()) ?? [];
+  const openSheets = await openSheetIdsForUser();
   const base = '/app/compass/sheets';
-  const items = pathItemsForLicence(licence, base, appCanOpen(access), `${base}/:slug`);
+  const items = pathItemsForLicence(licence, base, appCanOpen(openSheets), `${base}/:slug`);
   const vol = pathVolume(licence, volume, items);
   if (!vol) notFound();
   const cut = examCut(licence);

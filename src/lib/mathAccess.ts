@@ -5,12 +5,14 @@ import { isSiteAdmin } from '@/lib/siteAdmin';
 import { getReviewerGrantScope } from '@/lib/grants';
 
 // Math for Mechanics (deploy autorizado pelo Charles, 20/dez/2026,
-// espelho do English): Nível 0 (13 folhas) grátis para registados;
-// níveis 1–5 exigem entitlement 'math' premium vigente (standalone
+// espelho do English): desde 21/dez/2026 TODAS as folhas (Nível 0
+// incluído) exigem entitlement 'math' premium vigente (standalone
 // C$39,90/12m, bundle Licença M + Math C$14,90/mês ou bundle completo Licença M + English + Math C$16,90/mês).
 // DONO/ADMIN + validador pleno (blanket) entram direto — o dono
 // nunca compra o próprio produto para o rever/testar.
-export const MATH_FREE_LEVEL_PREFIX = 'Nível 0';
+// Sem nível grátis desde 21/dez/2026 (decisão do dono): o prefixo
+// fica vazio e sheetNeedsMath exige passe para TODAS as folhas.
+export const MATH_FREE_LEVEL_PREFIX = '';
 export async function hasMathAccess(): Promise<boolean> {
   const user = await getSessionUser();
   if (!user) return false;
@@ -25,5 +27,7 @@ export async function hasMathAccess(): Promise<boolean> {
   return effectiveEntitlement(row).plan === 'premium';
 }
 export function sheetNeedsMath(level: string): boolean {
-  return !level.startsWith(MATH_FREE_LEVEL_PREFIX);
+  void level;
+  // Todas as folhas exigem passe desde 21/dez/2026 (o Nível 0 fechou).
+  return true;
 }

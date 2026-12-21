@@ -3,29 +3,26 @@ import { Check } from 'lucide-react';
 
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import {
-  SHEET_PACK_PRODUCT,
   STUDY_SHEET_META,
   countForLicence,
   type SheetLicence,
 } from '@/lib/studySheets/data';
-import { checkoutReviewHref } from '@/lib/checkoutClient';
-import type { CheckoutProduct } from '@/lib/checkoutClient';
 import StudySheetsHero from '@/components/study-sheets/StudySheetsHero';
 import { pathItemsAll, publicCanOpen } from '@/lib/studySheets/pathServer';
 import HouseEntry from '@/components/study-sheets/HouseEntry';
 
 // Study Sheets — página pública (20/dez/2026, ordem do Charles:
 // produzir tudo, um único deploy). Primeira tela diz o que é;
-// incluídas no passe de cada licença; pack avulso por licença
-// C$39,90/12 meses. Desde 21/dez/2026 não há folhas grátis (a
+// incluídas no passe de cada licença (os packs avulsos saíram de
+// venda a 21/dez/2026). Desde 21/dez/2026 não há folhas grátis (a
 // amostra da casa é só o modo demo): o catálogo explora-se aqui e
-// cada folha mostra a porta dos packs. Sem promessa de aprovação —
+// cada folha mostra a porta do passe. Sem promessa de aprovação —
 // a promessa é o método: a folha ensina → o banco treina → o
 // simulado prova.
 export const metadata = {
   title: 'Study Sheets — as notas antes do banco de questões | Hangar 101',
   description:
-    '79 folhas, um tópico por folha: o caso real, a nota que ensina na ordem da apostila oficial, a pegadinha de prova marcada, 6 questões de fixação e revisão espaçada. Incluídas no passe de cada licença; pack avulso C$39,90/12 meses. A amostra da casa é a demo.',
+    '79 folhas, um tópico por folha: o caso real, a nota que ensina na ordem da apostila oficial, a pegadinha de prova marcada, 6 questões de fixação e revisão espaçada. Incluídas no passe de cada licença. A amostra da casa é a demo.',
   alternates: { canonical: '/study-sheets' },
 };
 
@@ -94,39 +91,35 @@ export default function StudySheetsPage() {
           className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white px-5 py-7 shadow-sm md:px-10 md:py-9"
         >
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-600">
-            Os packs por licença
+            Incluídas no passe
           </p>
           <h2 className="mt-2 text-2xl font-extrabold text-[#0c1f3f] md:text-3xl">
-            Incluído no passe — ou avulso, C$39,90
+            As folhas vêm com o passe da licença
           </h2>
           <p className="mt-3 max-w-3xl text-slate-700">
-            Quem tem o passe da licença já tem as Study Sheets dela incluídas, sem custo
-            extra. Sem o passe, cada licença tem o seu pack avulso: compra única,
-            12 meses, o tronco comum conta em todos os packs.
+            Quem paga o banco de questões de uma licença recebe também as Study Sheets
+            dessa licença, sem custo extra — a folha ensina, o banco treina, o simulado
+            prova. As folhas não se vendem à parte: a porta de entrada é o passe.
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {(Object.keys(LICENCE_LABEL) as SheetLicence[]).map((licence) => {
-              const product = SHEET_PACK_PRODUCT[licence] as CheckoutProduct;
               return (
                 <div key={licence} className="rounded-2xl bg-slate-50 px-5 py-5">
                   <div className="font-bold text-[#0c1f3f]">Study Sheets — {LICENCE_LABEL[licence]}</div>
-                  <div className="mt-1 font-mono text-2xl font-bold text-[#0c1f3f]">
-                    C$39.90
-                    <span className="ml-2 align-middle font-sans text-sm font-medium text-slate-500">
-                      / 12 meses · {countForLicence(licence)} folhas
-                    </span>
+                  <div className="mt-1 text-sm font-medium text-slate-500">
+                    {countForLicence(licence)} folhas
                   </div>
                   <div className="mt-2 flex gap-2 text-sm font-medium text-emerald-700">
                     <Check className="mt-0.5 h-4 w-4 shrink-0" />
                     <span>
-                      Incluído no passe {LICENCE_LABEL[licence]}
+                      Incluídas no passe {LICENCE_LABEL[licence]}
                     </span>
                   </div>
                   <Link
-                    href={checkoutReviewHref(product, 'one-time')}
+                    href="/pricing"
                     className="mt-4 inline-block rounded-full bg-[#0c1f3f] px-5 py-2.5 font-semibold text-white"
                   >
-                    Comprar o pack
+                    Ver o passe {LICENCE_LABEL[licence]}
                   </Link>
                 </div>
               );

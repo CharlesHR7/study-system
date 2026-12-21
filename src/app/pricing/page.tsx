@@ -38,7 +38,7 @@ import {
   type Family,
   type FamilyId,
 } from '@/lib/families';
-import { FAM_COURSES, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, isDemoCourse, isFoundingFreeCourse, isTrainingCourse } from '@/lib/fam/courses';
 import { EASA_TRACKS, trackAvailability } from '@/lib/easa';
 import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
@@ -434,13 +434,12 @@ function EnglishMathSection() {
         />
         <Plan
           title="Study Sheets"
-          price={ONE_TIME_PRICE['sheets-ame']}
-          subtitle={t('pvAloneSub')}
+          price={t('pvSheetsIncludedPrice')}
+          subtitle={t('pvSheetsIncludedSub')}
           features={[t('pvSheetsF1'), t('ctSheetsFree')]}
           footer={
             <div className="space-y-2">
-              {buy('sheets-ame', 'one-time', ONE_TIME_PRICE['sheets-ame'])}
-              {sample('/study-sheets', t('ssHeroFree'))}
+              {sample('/study-sheets', t('pvSheetsCta'))}
             </div>
           }
         />
@@ -1004,7 +1003,16 @@ function FamPanel() {
                   {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
                   {course.questionCount} {t('fmQuestions')}
                 </div>
-                {foundingFree ? (
+                {isDemoCourse(course) ? (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+                        {t('fmDemoCourse')}
+                      </span>
+                    </div>
+                    <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
+                  </>
+                ) : foundingFree ? (
                   <>
                     <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
                       <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
@@ -1090,7 +1098,16 @@ function TrainingPanel() {
                   {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
                   {course.questionCount} {t('fmQuestions')}
                 </div>
-                {foundingFree ? (
+                {isDemoCourse(course) ? (
+                  <>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">
+                        {t('fmDemoCourse')}
+                      </span>
+                    </div>
+                    <div className="text-sm text-[#64748b]">{t('fmDemoNote')}</div>
+                  </>
+                ) : foundingFree ? (
                   <>
                     <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
                       <span className="font-display text-2xl font-extrabold tracking-tight text-[#15803d]">

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Lock } from 'lucide-react';
 
-import { studySheetLicencesForUser } from '@/lib/studySheetsAccess';
+import { openSheetIdsForUser, studySheetLicencesForUser } from '@/lib/studySheetsAccess';
 import {
   appCanOpen,
   examCut,
@@ -27,13 +27,14 @@ export default async function CompassQuizPage({
   const { volume, mode } = await searchParams;
   const examMode = mode === 'exam' ? 'exam' : 'practice';
   const access = (await studySheetLicencesForUser()) ?? [];
+  const openSheets = await openSheetIdsForUser();
   const base = '/app/compass/sheets';
   const { questions, volume: vol } = quizQuestions({
     licence,
     volumeId: volume,
     mode: examMode,
     base,
-    canOpen: appCanOpen(access),
+    canOpen: appCanOpen(openSheets),
   });
   const cut = examCut(licence);
   const course = SHEET_COURSES[licence];

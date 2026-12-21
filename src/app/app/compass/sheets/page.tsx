@@ -1,4 +1,4 @@
-import { studySheetLicencesForUser } from '@/lib/studySheetsAccess';
+import { openSheetIdsForUser, studySheetLicencesForUser } from '@/lib/studySheetsAccess';
 import { appCanOpen, pathItemsAll } from '@/lib/studySheets/pathServer';
 import HouseEntry from '@/components/study-sheets/HouseEntry';
 
@@ -9,7 +9,8 @@ import HouseEntry from '@/components/study-sheets/HouseEntry';
 // a conferir o acesso ao abrir.
 export default async function CompassSheetsPage() {
   const access = (await studySheetLicencesForUser()) ?? [];
+  const openSheets = await openSheetIdsForUser();
   const base = '/app/compass/sheets';
-  const items = pathItemsAll(base, appCanOpen(access), `${base}/:slug`);
+  const items = pathItemsAll(base, appCanOpen(openSheets), `${base}/:slug`);
   return <HouseEntry items={items} access={access} base={base} />;
 }

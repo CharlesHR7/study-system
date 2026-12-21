@@ -34,6 +34,17 @@ export async function POST(req: NextRequest) {
   // família esteja 'coming': a venda só abre com o flip da família,
   // por construção. Produto desconhecido segue o caminho de sempre
   // ("Invalid licence or price not configured" abaixo).
+  // Study Sheets avulsas: fora de venda desde 21/dez/2026 (decisão do
+  // dono) — as folhas estão incluídas no passe da licença. Recusa no
+  // servidor, não só na vitrine: POST direto também não compra.
+  // (Os produtos/pagamentos antigos no Stripe ficam intactos; quem
+  // comprou mantém o acesso pelo webhook/entitlement.)
+  if (licence.startsWith('sheets-')) {
+    return NextResponse.json(
+      { ok: false, error: 'Study Sheets are included in the licence pass and are no longer sold separately' },
+      { status: 400 },
+    );
+  }
   const registryEntry = getProduct(licence);
   if (registryEntry && registryEntry.family.status === 'coming') {
     return NextResponse.json(

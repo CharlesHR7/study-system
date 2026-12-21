@@ -12,7 +12,9 @@ import { getReviewerGrantScope } from '@/lib/grants';
 // bundle novo nesta fase). DONO/ADMIN + validador pleno (blanket)
 // entram direto — o dono nunca compra o próprio produto para o
 // rever/testar.
-export const METROLOGY_FREE_LEVEL_PREFIX = 'Nível 0';
+// Sem nível grátis desde 21/dez/2026 (decisão do dono: "nada de
+// graça mais") — o Nível 0 fechou; ver sheetNeedsMetrology.
+export const METROLOGY_FREE_LEVEL_PREFIX = '';
 export async function hasMetrologyAccess(): Promise<boolean> {
   const user = await getSessionUser();
   if (!user) return false;
@@ -27,5 +29,7 @@ export async function hasMetrologyAccess(): Promise<boolean> {
   return effectiveEntitlement(row).plan === 'premium';
 }
 export function sheetNeedsMetrology(level: string): boolean {
-  return !level.startsWith(METROLOGY_FREE_LEVEL_PREFIX);
+  void level;
+  // Todas as folhas exigem passe desde 21/dez/2026 (o Nível 0 fechou).
+  return true;
 }

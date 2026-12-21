@@ -10,8 +10,8 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { ALL_LICENCE_IDS, effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
-import { FAM_COURSES, isFoundingFreeCourse } from '@/lib/fam/courses';
-import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import { isDemoFamProduct } from '@/lib/fam/foundingAccess';
 
 function norm(s: string) {
   return String(s ?? '').trim().toLowerCase().replace(/_/g, '-');
@@ -316,13 +316,12 @@ export async function GET() {
         ? 'premium'
         : 'basic';
   }
-  // Alternative F (decisão do dono, 6/dez/2026): cursos "founding-free"
-  // (Human Factors One) = premium para contas criadas antes do corte de
-  // fundação (1/jun/2027 UTC) — espelho de serverAuth.getUserAccess.
-  if (hasFoundingAccess(me?.createdAt)) {
-    for (const course of FAM_COURSES) {
-      if (isFoundingFreeCourse(course)) products[course.product] = 'premium';
-    }
+  // Curso demo da casa (decisão do dono, 21/dez/2026): Human Factors
+  // One = premium para TODA a conta registada — espelho de
+  // serverAuth.getUserAccess. O modelo antigo "founding-free"
+  // (Alternative F) foi desativado na mesma decisão.
+  for (const course of FAM_COURSES) {
+    if (isDemoFamProduct(course.product)) products[course.product] = 'premium';
   }
 
   // Pacotes com compra ATIVA no histórico (WS2): é a fonte que distingue

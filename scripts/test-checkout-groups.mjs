@@ -131,17 +131,14 @@ check(
   new Set(CHECKOUT_SELECTABLE).size === CHECKOUT_SELECTABLE.length,
 );
 check(
-  'total selecionável = 21 licenças + 8 FAM + 6 cursos/bundles + 4 packs Study Sheets = 39',
-  CHECKOUT_SELECTABLE.length === 39,
+  'total selecionável = 21 licenças + 8 FAM + 6 cursos/bundles = 35 (packs Study Sheets fora de venda desde 21/dez/2026)',
+  CHECKOUT_SELECTABLE.length === 35,
   String(CHECKOUT_SELECTABLE.length),
 );
 for (const p of ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa']) {
   check(
-    `pack Study Sheets ${p} no bloco de cursos, subgrupo próprio`,
-    blockForProduct(p)?.family === 'courses' &&
-      blockForProduct(p)?.groups.some(
-        (g) => g.labelKey === 'coGroupStudySheets' && g.products.includes(p),
-      ),
+    `pack Study Sheets ${p} NÃO selecionável (fora de venda)`,
+    !isCheckoutSelectable(p) && blockForProduct(p) === undefined,
   );
 }
 for (const p of client.CHECKOUT_PRODUCTS) {

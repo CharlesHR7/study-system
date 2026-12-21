@@ -9,13 +9,10 @@ import {
   sheetLicences,
   studySheetLight,
   studySheetMeta,
-  SHEET_PACK_PRODUCT,
 } from '@/lib/studySheets/data';
 import { getStudySheet } from '@/lib/studySheets/data.server';
 import { volumeOfSheet } from '@/lib/studySheets/volumes';
 import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
-import { checkoutReviewHref } from '@/lib/checkoutClient';
-import type { CheckoutProduct } from '@/lib/checkoutClient';
 import StudySheetView from '@/components/study-sheets/StudySheetView';
 import CompassSheetClient from './CompassSheetClient';
 
@@ -64,8 +61,6 @@ export default async function CompassSheetPage({
   if (study) {
     const allowed = await hasStudySheetAccess(study.id);
     if (!allowed) {
-      const licence = sheetLicences(study.id)[0];
-      const pack = SHEET_PACK_PRODUCT[licence] as CheckoutProduct;
       return (
         <div className="mx-auto max-w-3xl space-y-5">
           <section className="rounded-[24px] border border-[#d7dee8] bg-white p-6 text-center md:p-10">
@@ -74,17 +69,17 @@ export default async function CompassSheetPage({
               {study.id} — {study.title}
             </h1>
             <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600">
-              Esta Study Sheet está incluída no passe da licença e no pack Study Sheets
-              desta licença (C$39,90 / 12 meses). A amostra grátis da casa é o modo
-              demo — e o passo 1 do método é: a folha ensina → o banco treina → o
-              simulado prova.
+              Esta Study Sheet está incluída no passe desta licença — quem paga o
+              banco recebe as folhas da mesma licença. A amostra grátis da casa é o
+              modo demo — e o passo 1 do método é: a folha ensina → o banco treina →
+              o simulado prova.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <Link
-                href={checkoutReviewHref(pack, 'one-time')}
+                href="/pricing"
                 className="rounded-full bg-[#0d213f] px-5 py-2.5 font-semibold text-white"
               >
-                Pack Study Sheets — C$39,90
+                Ver o passe da licença
               </Link>
               <Link
                 href="/study-sheets"

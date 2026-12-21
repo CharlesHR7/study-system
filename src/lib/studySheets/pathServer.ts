@@ -7,7 +7,6 @@
 // volta a conferir o acesso no servidor).
 
 import {
-  SHEET_PACK_PRODUCT,
   isFreeSheet,
   sheetLicences,
   studySheetMeta,
@@ -22,8 +21,6 @@ import {
   type SheetVolume,
 } from './volumes';
 import { bundleProduct, getFamily } from '@/lib/families';
-import { checkoutReviewHref } from '@/lib/checkoutClient';
-import type { CheckoutProduct } from '@/lib/checkoutClient';
 import type { PathItem, PathVolume } from '@/components/study-sheets/path-ui';
 import type { ShelfPricing } from '@/components/study-sheets/HouseShelf';
 import type { QuizQuestion } from '@/components/study-sheets/SheetQuiz';
@@ -33,14 +30,14 @@ export type PathAccess = SheetLicence[] | 'all';
 function toItem(
   sheetId: string,
   base: string,
-  canOpen: (licences: SheetLicence[], free: boolean) => boolean,
+  canOpen: (sheetId: string, licences: SheetLicence[], free: boolean) => boolean,
   lockedHref: string,
 ): PathItem | null {
   const sheet = getStudySheet(sheetId);
   if (!sheet) return null;
   const licences = sheetLicences(sheetId);
   const free = isFreeSheet(sheetId);
-  const open = canOpen(licences, free);
+  const open = canOpen(sheetId, licences, free);
   const slug = studySheetMeta(sheetId)?.slug ?? sheetId.toLowerCase();
   return {
     id: sheet.id,
@@ -62,7 +59,7 @@ function toItem(
 export function pathItemsForLicence(
   licence: SheetLicence,
   base: string,
-  canOpen: (licences: SheetLicence[], free: boolean) => boolean,
+  canOpen: (sheetId: string, licences: SheetLicence[], free: boolean) => boolean,
   lockedHref: string,
 ): PathItem[] {
   return sheetsForLicence(licence)
@@ -73,7 +70,7 @@ export function pathItemsForLicence(
 /** Todos os itens (entrada das casas na app). */
 export function pathItemsAll(
   base: string,
-  canOpen: (licences: SheetLicence[], free: boolean) => boolean,
+  canOpen: (sheetId: string, licences: SheetLicence[], free: boolean) => boolean,
   lockedHref: string,
 ): PathItem[] {
   return STUDY_SHEETS.map((s) => toItem(s.id, base, canOpen, lockedHref)).filter(
@@ -106,7 +103,9 @@ export function pathVolume(
   return pathVolumesForLicence(licence, items).find((v) => v.id === volumeId);
 }
 
-/** Preços da prateleira: pack avulso (checkout) e bundle da família. */
+/** Preços da prateleira: só o passe/bundle da família — os packs
+ *  avulsos de folhas SAÍRAM DE VENDA a 21/dez/2026 (decisão do dono:
+ *  as folhas vivem dentro do passe da licença). */
 export function shelfPricing(licence: SheetLicence): ShelfPricing {
   const family = getFamily(licence);
   const bundle = bundleProduct(family);
@@ -124,8 +123,6 @@ export function shelfPricing(licence: SheetLicence): ShelfPricing {
     bundlePriceLine = monthly ? `${oneTime} · ${monthly}/mês` : oneTime;
   }
   return {
-    packPrice: 'C$39.90',
-    packHref: checkoutReviewHref(SHEET_PACK_PRODUCT[licence] as CheckoutProduct, 'one-time'),
     bundleName: bundle ? family.name : undefined,
     bundlePriceLine,
     bundleHref: '/pricing',
@@ -144,7 +141,7 @@ export function quizQuestions(opts: {
   volumeId?: string;
   mode: 'practice' | 'exam';
   base: string;
-  canOpen: (licences: SheetLicence[], free: boolean) => boolean;
+  canOpen: (sheetId: string, licences: SheetLicence[], free: boolean) => boolean;
 }): { questions: QuizQuestion[]; volume?: SheetVolume } {
   const { licence, volumeId, mode, base, canOpen } = opts;
   const volume = volumeId ? getVolume(licence, volumeId) : undefined;
@@ -153,7 +150,7 @@ export function quizQuestions(opts: {
     const inVolume = new Set(volume.sheetIds);
     sheets = sheets.filter((s) => inVolume.has(s.id));
   }
-  sheets = sheets.filter((s) => canOpen(sheetLicences(s.id), isFreeSheet(s.id)));
+  sheets = sheets.filter((s) => canOpen(s.id, sheetLicences(s.id), isFreeSheet(s.id)));
   let questions: QuizQuestion[] = [];
   for (const sheet of sheets) {
     const slug = studySheetMeta(sheet.id)?.slug ?? sheet.id.toLowerCase();
@@ -191,10 +188,12 @@ export function isSheetLicence(v: string): v is SheetLicence {
 /** Acesso público: sem passe nada abre (desde 21/dez/2026 não há
  * folhas grátis — isFreeSheet é sempre falso; a função fica porque
  * o caminho inteiro pergunta). */
-export const publicCanOpen = (_licences: SheetLicence[], free: boolean) => free;
+export const publicCanOpen = (_sheetId: string, _licences: SheetLicence[], free: boolean) => free;
 
-/** Acesso na app: o passe/pack da licença (sem folhas grátis). */
-export function appCanOpen(access: PathAccess | null) {
-  return (licences: SheetLicence[], free: boolean) =>
-    free || access === 'all' || (access ?? []).some((l) => licences.includes(l));
+/** Acesso na app: folha a folha, pelo conjunto aberto do utilizador
+ *  (openSheetIdsForUser — passe da licença com granularidade, pack
+ *  avulso comprado, ou passe pré-corte com a família inteira). */
+export function appCanOpen(openSheets: Set<string> | 'all' | null) {
+  return (sheetId: string, _licences: SheetLicence[], free: boolean) =>
+    free || openSheets === 'all' || (openSheets ?? new Set<string>()).has(sheetId);
 }

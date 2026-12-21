@@ -17,6 +17,7 @@ import b727Meta from '../../../data/fam/b727/metadata.json';
 import a350Meta from '../../../data/fam/a350/metadata.json';
 import atr72Meta from '../../../data/fam/atr72/metadata.json';
 import b737Meta from '../../../data/fam/b737/metadata.json';
+import { isDemoFamProduct } from './foundingAccess';
 import hf1Meta from '../../../data/fam/hf1/metadata.json';
 import dgr1Meta from '../../../data/fam/dgr1/metadata.json';
 import cs1Meta from '../../../data/fam/cs1/metadata.json';
@@ -91,9 +92,26 @@ function toCourse(slug: string, meta: any): FamCourse {
     lessonCount: meta.lessonCount as number,
     questionCount: meta.questionCount as number,
     freeModules: (meta.freeModules ?? [0, 1]) as number[],
-    accessModel: (meta.accessModel as string | undefined) ?? undefined,
+    // Modelo de acesso (21/dez/2026): o curso demo deriva do produto
+    // (DEMO_FAM_PRODUCTS); o antigo 'founding-free' dos metadata está
+    // DESATIVADO — os 6 Training restantes fecharam e comportam-se
+    // como cursos pagos (premium do próprio produto). Ver
+    // src/lib/fam/foundingAccess.ts.
+    accessModel: isDemoFamProduct(meta.product as string)
+      ? 'demo'
+      : (meta.accessModel as string | undefined) === 'founding-free'
+        ? 'paid'
+        : (meta.accessModel as string | undefined) ?? undefined,
     category: meta.category === 'training' ? 'training' : 'fam',
-    modules: meta.modules as FamModuleMeta[],
+    // Selo "free" dos módulos (21/dez/2026, decisão do dono): os
+    // módulos 0–1 grátis dos cursos pagos FECHARAM — o selo passa a
+    // ser verdade só no curso demo (HF1), onde o curso inteiro é a
+    // demo da casa. Os flags nos metadata.json ficam por histórico;
+    // quem manda é esta derivação + isFamModuleFree no servidor.
+    modules: (meta.modules as FamModuleMeta[]).map((m) => ({
+      ...m,
+      free: isDemoFamProduct(meta.product as string),
+    })),
   };
 }
 
@@ -202,12 +220,25 @@ export function parseFamModuleParam(course: FamCourse, raw: string): number | nu
 }
 
 export function isFamModuleFree(course: FamCourse, num: number): boolean {
-  return course.freeModules.includes(num);
+  // Fechado a 21/dez/2026 (decisão do dono: "nada de graça mais") —
+  // os módulos 0–1 dos cursos pagos já não abrem sem o passe do
+  // curso. O curso demo (Human Factors One) não passa por aqui:
+  // abre pela régua DEMO_FAM_PRODUCTS (foundingAccess.ts), anónimo
+  // incluído. O campo freeModules fica nos dados por histórico.
+  void course;
+  void num;
+  return false;
 }
 
-/** True when the course runs on the founding-free access model (Alternative F). */
+/** True when the course runs on the founding-free access model
+ *  (Alternative F) — DESATIVADO a 21/dez/2026: nenhum curso o usa. */
 export function isFoundingFreeCourse(course: FamCourse): boolean {
   return course.accessModel === 'founding-free';
+}
+
+/** True when the course is the house demo course (Human Factors One). */
+export function isDemoCourse(course: FamCourse): boolean {
+  return course.accessModel === 'demo';
 }
 
 /**

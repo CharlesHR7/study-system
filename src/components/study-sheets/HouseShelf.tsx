@@ -17,8 +17,10 @@ import { pathLabels, type PathItem } from './path-ui';
 // à mão aqui.
 
 export type ShelfPricing = {
-  packPrice: string;
-  packHref: string;
+  // Pack avulso: deixou de ser vendido a 21/dez/2026 — sem estes
+  // campos, o cartão "avulso" não renderiza (só o passe/bundle).
+  packPrice?: string;
+  packHref?: string;
   bundleName?: string;
   bundlePriceLine?: string;
   bundleHref?: string;
@@ -171,8 +173,11 @@ export default function HouseShelf({
         })}
       </div>
 
-      {/* Avulso vs. bundle — a conta honesta da prateleira */}
+      {/* Passe/bundle — a conta honesta da prateleira (o pack avulso
+          saiu de venda a 21/dez/2026; o cartão dele só renderiza se
+          o servidor voltar a passar preço/href). */}
       <div className="grid gap-4 md:grid-cols-2">
+        {pricing.packPrice && pricing.packHref ? (
         <div className="rounded-[20px] border border-[#d7dee8] bg-white p-5">
           <div className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-slate-500">
             {L.apart}
@@ -188,6 +193,7 @@ export default function HouseShelf({
             {L.apart} — {course.name}
           </Link>
         </div>
+        ) : null}
         {pricing.bundleName && pricing.bundlePriceLine ? (
           <div className="rounded-[20px] bg-[#0b1e3a] p-5 text-white">
             <div className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-amber-400">

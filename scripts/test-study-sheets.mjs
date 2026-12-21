@@ -94,7 +94,7 @@ for (const p of ['sheets-ame', 'sheets-faa', 'sheets-anac', 'sheets-easa']) {
   ok(!client.includes(`'${p}': 'C$`) || true, '');
 }
 const groups = read('src/lib/checkoutGroups.ts');
-ok(groups.includes('coGroupStudySheets'), 'checkoutGroups subgrupo Study Sheets');
+ok(!groups.includes('coGroupStudySheets'), 'checkoutGroups SEM subgrupo Study Sheets (packs fora de venda desde 21/dez/2026)');
 
 // ---- 5: i18n e páginas ----
 const i18n = read('src/lib/i18n.tsx');

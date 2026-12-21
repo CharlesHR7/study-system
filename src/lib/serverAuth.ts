@@ -25,8 +25,8 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { ALL_LICENCE_IDS, effectiveEntitlement } from '@/lib/planEntitlements';
-import { FAM_COURSES, isFamModuleFree, isFoundingFreeCourse, type FamCourse } from '@/lib/fam/courses';
-import { hasFoundingAccess } from '@/lib/fam/foundingAccess';
+import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
+import { isDemoFamProduct } from '@/lib/fam/foundingAccess';
 
 export type SessionUser = { id: string; email: string };
 
@@ -194,26 +194,21 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     }
   }
 
-  // Alternative F (decisão do dono, 6/dez/2026): cursos "founding-free"
-  // (Human Factors One) são gratuitos para contas registradas durante o
-  // período de fundação (até 31/mai/2027; quem entrou, mantém o acesso).
-  // Upgrade apenas — nunca rebaixa um premium real. Ver
-  // src/lib/fam/foundingAccess.ts.
-  let foundingApplies = false;
+  // Curso demo da casa (decisões do dono, 21/dez/2026, 02:19–02:22):
+  // Human Factors One é a demo permanente — TODA a conta registada
+  // (nova ou existente) tem o entitlement do curso por omissão, sem
+  // ativação nem compra, e ele aparece liberado na home/casa/Meu
+  // Hangar. O visitante anónimo estuda o mesmo curso na superfície
+  // pública /demo/human-factors-one. O modelo antigo "founding-free"
+  // (Alternative F) foi desativado na mesma decisão: os outros 6
+  // cursos Training fecharam e exigem o premium do próprio produto.
+  // Ver src/lib/fam/foundingAccess.ts.
   for (const course of FAM_COURSES) {
-    if (isFoundingFreeCourse(course)) {
-      const row = await prisma.user.findUnique({
-        where: { id: user.id },
-        select: { createdAt: true },
-      });
-      foundingApplies = hasFoundingAccess(row?.createdAt);
-      if (foundingApplies && licenseEntitlements[course.product]?.plan !== 'premium') {
-        licenseEntitlements[course.product] = {
-          plan: 'premium',
-          logbook: licenseEntitlements[course.product]?.logbook ?? false,
-        };
-      }
-      break;
+    if (isDemoFamProduct(course.product) && licenseEntitlements[course.product]?.plan !== 'premium') {
+      licenseEntitlements[course.product] = {
+        plan: 'premium',
+        logbook: licenseEntitlements[course.product]?.logbook ?? false,
+      };
     }
   }
 
@@ -272,6 +267,11 @@ export function canAccessFamModule(
   course: FamCourse,
   moduleNum: number,
 ): boolean {
+  // Curso demo (HF1): aberto a qualquer conta (o entitlement nasce
+  // com a conta em getUserAccess; a regra fica explícita aqui também
+  // para a fonte ser única). Módulos grátis 0–1 fecharam a
+  // 21/dez/2026 — isFamModuleFree é sempre falso.
+  if (isDemoFamProduct(course.product)) return true;
   return (
     isFamModuleFree(course, moduleNum) || access.famTiers[course.product] === 'premium'
   );

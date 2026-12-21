@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { getFamCourse, isFoundingFreeCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { getFamCourse, isDemoCourse as isDemoCourseFn, isFoundingFreeCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { CardArtBand } from '@/components/student-home/HouseBits';
 import type { DictKey } from '@/lib/i18n';
 import { useFamCourseComplete } from '@/lib/fam/completion';
@@ -56,7 +56,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
   // Curso demo da casa (Adenda 4 do QA, 21/dez/2026): o founding-free
   // (hoje só o HF1) é a MONTRA — selo "Curso demo" em vez de "amostra
   // grátis", e os módulos na grelha visual do mock das casas.
-  const isDemoCourse = isFoundingFreeCourse(course);
+  const isDemoCourse = isDemoCourseFn(course);
   const moduleTitle = (m: (typeof course.modules)[number]) =>
     lang === 'pt' || lang === 'es' || lang === 'fr'
       ? (m.titleByLang?.[lang] ?? m.title)
@@ -135,7 +135,12 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                 <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-semibold text-emerald-300">
                   <Unlock className="h-3 w-3" /> {t('fmFullUnlocked')}
                 </span>
-              ) : isFoundingFreeCourse(course) ? (
+              ) : null}
+              {isDemoCourse ? (
+                <span className="inline-flex items-center gap-1 rounded-full border border-sky-400/40 bg-sky-400/10 px-3 py-1 font-semibold text-sky-300">
+                  <Sparkles className="h-3 w-3" /> {t('fmDemoCourse')}
+                </span>
+              ) : premium ? null : isFoundingFreeCourse(course) ? (
                 <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-semibold text-emerald-300">
                   <Sparkles className="h-3 w-3" /> {t('fmFoundingFreeChip')}
                 </span>
