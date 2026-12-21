@@ -17,6 +17,7 @@ import CourseMedalsCard from '@/components/merit/CourseMedalsCard';
 import CertificatesCard from '@/components/merit/CertificatesCard';
 import CertificateProfileFields from '@/components/student/CertificateProfileFields';
 import ProgressCard from '@/components/progress/ProgressCard';
+import { SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -171,8 +172,33 @@ function readStudyProgress(): StudyRow[] {
   return rows;
 }
 
+// SEPARADORES REAIS (dono, 21/dez/2026 — "o site todo", o mesmo
+// princípio da Licence M em a0be9f2): as quatro secções primárias da
+// conta deixam de ser uma folha corrida — cada uma é uma vista
+// isolada, endereçável pelo hash. Os hashes antigos continuam a
+// abrir o separador certo: #profile → Perfil, #plans → Compras e
+// acesso (é lá que os resumos de planos vivem desde 29/nov/2026),
+// #billing → Faturação, #achievements → Conquistas. Os cartões
+// satélite mantêm a casa: Hub One no separador Conquistas (mérito),
+// Logbook e Admin no fim do separador Perfil.
+type AccountTab = 'profile' | 'purchases' | 'billing' | 'achievements';
+const ACCOUNT_HASH_TO_TAB: Record<string, AccountTab> = {
+  profile: 'profile',
+  plans: 'purchases',
+  purchases: 'purchases',
+  billing: 'billing',
+  achievements: 'achievements',
+};
+const ACCOUNT_TAB_TO_HASH: Record<AccountTab, string> = {
+  profile: 'profile',
+  purchases: 'plans',
+  billing: 'billing',
+  achievements: 'achievements',
+};
+
 export default function MyAccountPage() {
   const { t, lang } = useLang();
+  const [tab, select] = useSpaceTab(ACCOUNT_HASH_TO_TAB, ACCOUNT_TAB_TO_HASH, 'profile');
   const [ready, setReady] = useState(false);
   const [data, setData] = useState<AccountData | null>(null);
   const [loadError, setLoadError] = useState(false);
@@ -401,6 +427,18 @@ export default function MyAccountPage() {
               NENHUMA capacidade foi removida: só a ordem, os resumos
               e as expansões mudaram. ══ */}
 
+          <SpaceTabs
+            label={t('myAccount')}
+            tabs={[
+              { labelKey: 'acnProfileSettings', href: '#profile', active: tab === 'profile', onSelect: () => select('profile') },
+              { labelKey: 'acnPurchasesAccess', href: '#plans', active: tab === 'purchases', onSelect: () => select('purchases') },
+              { labelKey: 'acnBillingTitle', href: '#billing', active: tab === 'billing', onSelect: () => select('billing') },
+              { labelKey: 'acnAchievementsTitle', href: '#achievements', active: tab === 'achievements', onSelect: () => select('achievements') },
+            ]}
+          />
+
+          {tab === 'profile' && (
+          <>
           {/* ── (a) PROFILE & SETTINGS ──────────────────────────── */}
           <section id="profile" className="space-y-4 scroll-mt-28">
           <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnProfileSettings')}</h2>
@@ -475,7 +513,11 @@ export default function MyAccountPage() {
             </CardContent>
           </Card>
           </section>
+          </>
+          )}
 
+          {tab === 'purchases' && (
+          <>
           {/* ── (b) MY PURCHASES & ACCESS ─────────────────────────
               PlansSection (id="plans") reapresentada como resumos por
               família com o detalhe por passe dentro de expansões, SEM
@@ -597,7 +639,11 @@ export default function MyAccountPage() {
           </Card>
 
           </section>
+          </>
+          )}
 
+          {tab === 'billing' && (
+          <>
           {/* ── (c) BILLING ─────────────────────────────────────── */}
           <section id="billing" className="space-y-4 scroll-mt-28">
           <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0b1e3a]">{t('acnBillingTitle')}</h2>
@@ -618,7 +664,11 @@ export default function MyAccountPage() {
           </Card>
 
           </section>
+          </>
+          )}
 
+          {tab === 'achievements' && (
+          <>
           {/* ── (d) ACHIEVEMENTS ────────────────────────────────
               Resumo + os cartões completos (mérito, medalhas de
               curso e o ProgressCard INTEIRO, com os dois indicadores
@@ -763,7 +813,11 @@ export default function MyAccountPage() {
               </div>
             </CardContent>
           </Card>
+          </>
+          )}
 
+          {tab === 'profile' && (
+          <>
           {/* ── LOGBOOK ─────────────────────────────────────────── */}
           <Card className="rounded-[20px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.05)]">
             <CardHeader className="pb-2">
@@ -819,6 +873,8 @@ export default function MyAccountPage() {
                 </Button>
               </CardContent>
             </Card>
+          )}
+          </>
           )}
         </>
       )}
