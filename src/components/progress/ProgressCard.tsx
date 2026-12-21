@@ -46,10 +46,14 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // vertical fixa 0–100 (honesta para percentagens: a linha de corte
 // significa o mesmo em qualquer licença) — desde 21/dez/2026
 // (11:14, dono) com a escala VISÍVEL: linhas de grelha rotuladas
-// em 70/80/90/100% ao lado da marca de aprovação tracejada, pra
-// se ler de relance onde a nota está face à aprovação; o eixo
-// horizontal é o TEMPO, partilhado por todas as linhas da licença
-// (se todas as provas caírem no mesmo instante, cai para
+// ao lado da marca de aprovação tracejada, pra se ler de relance
+// onde a nota está face à aprovação; desde 21/dez/2026 (13:14,
+// correção do dono) a grelha cobre a escala INTEIRA, de 0% a
+// 100% de 10 em 10 — "se ele tirar nota baixa ele vai precisar
+// visualizar também": uma nota de 40% tem linha e rótulo, não
+// fica a flutuar por baixo da zona rotulada. O eixo horizontal
+// é o TEMPO, partilhado por todas as linhas da licença (se
+// todas as provas caírem no mesmo instante, cai para
 // espaçamento uniforme).
 // Visibilidade (dono, 16/dez/2026 — "deixa visível mesmo com
 // apenas uma e mostra onde o cara tá"; "antes também como
@@ -123,11 +127,13 @@ export function ExamTrendCard({
   if (!active) return null;
 
   const W = 520;
-  const H = 180;
+  const H = 250;
   // PAD_L largo o bastante pra escala percentual visível à esquerda
-  // (dono, 21/dez/2026 11:14): linhas de grelha em 70/80/90/100%
-  // com os rótulos — ler de relance onde a nota está face à
-  // aprovação, sem adivinhar a altura da linha.
+  // (dono, 21/dez/2026 11:14 + escala inteira 13:14): linhas de
+  // grelha de 0% a 100%, de 10 em 10, com os rótulos — ler de
+  // relance onde a nota está, alta ou baixa, sem adivinhar a
+  // altura da linha. A altura cresceu (180 → 250) pras onze
+  // linhas caberem legíveis.
   const PAD_L = 32;
   const PAD_R = 8;
   const PAD_T = 16;
@@ -188,12 +194,13 @@ export function ExamTrendCard({
         role="img"
         aria-label={`${t('pgTrendTitle')} — ${active.label}`}
       >
-        {/* Escala percentual visível (dono, 21/dez/2026 11:14):
-            grelha em 70/80/90/100% com o rótulo de cada linha à
-            esquerda; a marca de aprovação (tracejada) desenha-se
-            por cima da grelha. A escala continua 0–100 com a
-            origem no zero — só ganhou leitura. */}
-        {[70, 80, 90, 100].map((g) => (
+        {/* Escala percentual visível, INTEIRA (dono, 21/dez/2026
+            11:14 + correção 13:14): grelha de 0% a 100%, de 10 em
+            10, com o rótulo de cada linha à esquerda; a marca de
+            aprovação (tracejada) desenha-se por cima da grelha.
+            A escala continua 0–100 com a origem no zero — só
+            ganhou leitura em todo o eixo. */}
+        {[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map((g) => (
           <g key={g}>
             <line
               x1={PAD_L}

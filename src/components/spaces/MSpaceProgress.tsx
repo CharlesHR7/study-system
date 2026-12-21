@@ -20,7 +20,8 @@
 //       percentagens soltas; com a régua dita em palavras e a
 //       frase de que as duas medidas respondem a perguntas
 //       diferentes. O gráfico de (a) traz a escala percentual
-//       visível (grelha 70/80/90/100% + marca de aprovação).
+//       visível (grelha inteira 0–100% de 10 em 10 + marca de
+//       aprovação; correção do dono, 21/dez/2026 13:14).
 
 import React, { useMemo } from 'react';
 

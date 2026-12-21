@@ -2,11 +2,14 @@
 
 // src/components/study/ExamEvolutionChart.tsx
 //
-// Mini-gráfico de evolução nas provas qualificantes — O MESMO
-// componente da faixa de desempenho do módulo
-// (ModulePerformanceStrip), extraído a 21/dez/2026 (09:16) pra
-// os separadores Testes dos espaços de licença desenharem a
-// evolução por matéria sem duplicar a lógica. Régua visual:
+// Mini-gráfico de evolução nas provas qualificantes — nasceu
+// na antiga faixa de desempenho do módulo e foi extraído a
+// 21/dez/2026 (09:16) pra os separadores Testes dos espaços de
+// licença desenharem a evolução por matéria sem duplicar a
+// lógica. (A faixa fundida saiu da página do módulo a
+// 21/dez/2026 13:12, substituída pelos botões; o Progresso do
+// módulo usa o ExamTrendCard, como o Progresso da licença.)
+// Régua visual:
 // um ponto por prova qualificante, escala vertical fixa 0–100
 // (honesta pra percentagens), linha tracejada na nota de corte
 // quando conhecida. A série NASCE na origem 0% (borda esquerda,
@@ -23,20 +26,26 @@
 // (mesma geometria, contraste ajustado).
 //
 // Escala percentual VISÍVEL (dono, 21/dez/2026 11:14 + correção
-// 12:12): grelha rotulada em 70/80/90/100% — as MESMAS linhas e
-// rótulos do ExamTrendCard do Progresso (ProgressCard), pra os
-// dois gráficos lerem igual: ver de relance onde a nota está
-// face à aprovação, sem adivinhar a altura da linha. A primeira
+// 12:12): grelha rotulada — as MESMAS linhas e rótulos do
+// ExamTrendCard do Progresso (ProgressCard), pra os dois
+// gráficos lerem igual: ver de relance onde a nota está face à
+// aprovação, sem adivinhar a altura da linha. A primeira
 // passagem (11:14) pôs a grelha só no cartão Exam Results do
 // Progresso; o dono foi conferir a página do módulo ao vivo
 // (/app/m/airframe, 12:12) e o gráfico DA FAIXA continuava sem
-// grelha — "Não tá funcionando". É ESTE componente que desenha
-// o gráfico da faixa (e o dos separadores Testes dos espaços):
-// a grelha vive aqui, uma vez, e os dois sítios renderizam a
-// mesma escala. A geometria cresceu (H 72 → 124, margem
-// esquerda pros rótulos) pra as quatro linhas caberem legíveis;
-// a escala continua 0–100 com a origem no zero — só ganhou
-// leitura, como no Progresso.
+// grelha — "Não tá funcionando". Era ESTE componente que
+// desenhava o gráfico da faixa (e desenha o dos separadores
+// Testes dos espaços): a grelha vive aqui, uma vez, e todos os
+// sítios renderizam a mesma escala.
+//
+// ESCALA INTEIRA (correção do dono, 21/dez/2026 13:14): a
+// grelha cobre o eixo TODO, de 0% a 100%, de 10 em 10 — não só
+// 70–100. Razão dele: "se ele tirar nota baixa ele vai precisar
+// visualizar também" — um aluno com 40% tem de ver o ponto dele
+// no gráfico, com a linha e o rótulo dessa altura. A geometria
+// cresceu outra vez (H 124 → 204) pras onze linhas caberem
+// legíveis; a escala continua 0–100 com a origem no zero, e a
+// marca de aprovação tracejada desenha-se por cima da grelha.
 
 import React from 'react';
 
@@ -59,9 +68,9 @@ export default function ExamEvolutionChart({
   if (points.length < 1) return null;
 
   const W = 560;
-  const H = 124;
+  const H = 204;
   // PAD_L largo o bastante pra escala percentual visível à
-  // esquerda (rótulos 70/80/90/100%), como no ExamTrendCard.
+  // esquerda (rótulos 0–100% de 10 em 10), como no ExamTrendCard.
   const PAD_L = 30;
   const PAD_R = 6;
   const PAD_T = 12;
@@ -93,12 +102,12 @@ export default function ExamEvolutionChart({
   return (
     <div>
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={ariaLabel}>
-        {/* Escala percentual visível (dono, 21/dez/2026 11:14,
-            correção 12:12): grelha em 70/80/90/100% com o rótulo
+        {/* Escala percentual visível, INTEIRA (dono, 21/dez/2026
+            13:14): grelha de 0% a 100%, de 10 em 10, com o rótulo
             de cada linha à esquerda — a mesma do ExamTrendCard
             do Progresso; a marca de aprovação (tracejada)
             desenha-se por cima da grelha. */}
-        {[70, 80, 90, 100].map((g) => (
+        {[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map((g) => (
           <g key={g}>
             <line
               x1={PAD_L}

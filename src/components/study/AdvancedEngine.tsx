@@ -8,9 +8,11 @@ import { Plural, useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
-import ModulePerformanceStrip, {
+import { useModuleProgress } from '@/components/study/useModuleProgress';
+import ModuleProgressPanel, {
   type TopicBreakdownRow,
-} from '@/components/study/ModulePerformanceStrip';
+} from '@/components/study/ModuleProgressPanel';
+import ModuleAttemptRecords from '@/components/study/ModuleAttemptRecords';
 import MasteryBandChip from '@/components/spaces/MasteryBandChip';
 import { progressContextFor, progressModule } from '@/lib/progress';
 import { classifyMasteryBand, type MasteryBand } from '@/lib/masteryBand';
@@ -46,9 +48,11 @@ import {
   ClipboardList,
   GraduationCap,
   Layers,
+  LayoutGrid,
   Lock,
   RefreshCw,
   Timer,
+  TrendingUp,
   Trophy,
   X,
 } from 'lucide-react';
@@ -853,22 +857,35 @@ function AdvancedEngine({
     },
   );
 
-  // Separadores da página do módulo (novo padrão aprovado pelo dono,
-  // 20/dez/2026 — mock secção 3): Curso · Prática · Exame. ?tab= vence;
-  // ?mode= (deep links antigos e os links vindos das folhas) cai no
-  // separador do modo correspondente.
-  const [homeTab, setHomeTab] = useState<'curso' | 'pratica' | 'exame'>(
-    () => {
-      if (typeof window === 'undefined') return 'curso';
-      const p = new URLSearchParams(window.location.search);
-      const tab = p.get('tab');
-      if (tab === 'curso' || tab === 'pratica' || tab === 'exame') return tab;
-      const m = p.get('mode');
-      if (m === 'test') return 'exame';
-      if (m === 'practice' || m === 'flashcards') return 'pratica';
-      return 'curso';
-    },
-  );
+  // Separadores da página do módulo (padrão dos botões aprovado
+  // pelo dono, 21/dez/2026 13:09–13:12 — o mesmo padrão do espaço
+  // da licença, cada botão com UMA coisa isolada): Visão geral ·
+  // Curso · Prática · Exame · Progresso, ABAIXO do cabeçalho do
+  // módulo (que se mantém: título, números e barra de progresso).
+  // ?tab= vence; ?mode= (deep links antigos e os links vindos das
+  // folhas) cai no separador do modo correspondente; ?sheet= sem
+  // modo é o botão "praticar" das folhas — cai na Prática. Sem
+  // pista nenhuma, abre a Visão geral.
+  const [homeTab, setHomeTab] = useState<
+    'overview' | 'curso' | 'pratica' | 'exame' | 'progresso'
+  >(() => {
+    if (typeof window === 'undefined') return 'overview';
+    const p = new URLSearchParams(window.location.search);
+    const tab = p.get('tab');
+    if (
+      tab === 'overview' ||
+      tab === 'curso' ||
+      tab === 'pratica' ||
+      tab === 'exame' ||
+      tab === 'progresso'
+    )
+      return tab;
+    const m = p.get('mode');
+    if (m === 'test') return 'exame';
+    if (m === 'practice' || m === 'flashcards') return 'pratica';
+    if (p.get('sheet')) return 'pratica';
+    return 'overview';
+  });
 
   const [allQuestions, setAllQuestions] = useState<Question[]>([]);
   const [questions, setQuestions] = useState<Question[]>([]);
@@ -1035,6 +1052,20 @@ function AdvancedEngine({
     () => progressContextFor(licenseId, moduleId),
     [licenseId, moduleId],
   );
+
+  // Resumo de progresso DESTE módulo (servidor, fonte única via
+  // useModuleProgress): alimenta os contadores dos botões
+  // Prática/Exame, o resumo rápido da Visão geral, os registos de
+  // tentativas e o separador Progresso. Relido quando o aluno
+  // volta ao início (screenMode), pra contar a sessão que acabou
+  // de fazer. Substitui a antiga faixa de desempenho fundida
+  // (dono, 21/dez/2026 13:12): o conteúdo redistribui-se pelos
+  // botões, cada um com a sua coisa isolada.
+  const moduleProgress = useModuleProgress(progressCtx, moduleId, screenMode);
+  const progressMod =
+    moduleProgress.kind === 'ready' ? moduleProgress.mod : null;
+  const progressSessions =
+    moduleProgress.kind === 'ready' ? moduleProgress.sessions : [];
   const progressSyncedRef = useRef<QuestionScoreMap>({});
   const progressSyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const practiceReportedRef = useRef(false);
@@ -2136,6 +2167,21 @@ function AdvancedEngine({
       bankQuestions > 0
         ? Math.round((seenInModule.seen / bankQuestions) * 100)
         : 0;
+    // Resumo rápido da Visão geral: a última nota é o último ponto
+    // da série de provas qualificantes do resumo do servidor, com
+    // a sua data (a mesma régua da antiga faixa — sem série, não
+    // há última nota, nada de 0% fabricado).
+    const fmtSummaryDate = (iso: string): string => {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return '';
+      return new Intl.DateTimeFormat(
+        lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : lang === 'fr' ? 'fr-CA' : 'en-CA',
+        { year: 'numeric', month: 'short', day: 'numeric' },
+      ).format(d);
+    };
+    const overviewSeries = progressMod?.examSeries ?? [];
+    const lastExamPoint =
+      overviewSeries.length > 0 ? overviewSeries[overviewSeries.length - 1] : null;
     const masteredBarPct =
       bankQuestions > 0 ? (seenInModule.mastered / bankQuestions) * 100 : 0;
     const seenBarPct =
@@ -2297,10 +2343,27 @@ function AdvancedEngine({
           </GlassCard>
     );
 
+    // Botões do módulo na ordem de prioridade de navegação do
+    // dono (21/dez/2026 13:12): Visão geral · Curso · Prática ·
+    // Exame · Progresso. Prática e Exame levam o NÚMERO de
+    // tentativas (do resumo do servidor; sem resumo, sem
+    // contador — nunca um zero inventado).
     const homeTabs = [
-      { id: 'curso', label: t('mdTabCourse'), Icon: BookOpen },
-      { id: 'pratica', label: t('mdTabPractice'), Icon: Brain },
-      { id: 'exame', label: t('mdTabExam'), Icon: ClipboardList },
+      { id: 'overview', label: t('mdTabOverview'), Icon: LayoutGrid, count: null },
+      { id: 'curso', label: t('mdTabCourse'), Icon: BookOpen, count: null },
+      {
+        id: 'pratica',
+        label: t('mdTabPractice'),
+        Icon: Brain,
+        count: progressMod ? progressMod.practices : null,
+      },
+      {
+        id: 'exame',
+        label: t('mdTabExam'),
+        Icon: ClipboardList,
+        count: progressMod ? progressMod.tests : null,
+      },
+      { id: 'progresso', label: t('spProgress'), Icon: TrendingUp, count: null },
     ] as const;
 
     return (
@@ -2380,47 +2443,58 @@ function AdvancedEngine({
                 </div>
               </div>
 
-              {/* Faixa de desempenho DESTE módulo (dono, 21/dez/2026):
-                  práticas/questões/testes/melhor nota do resumo de
-                  progresso (fonte única, /api/progress) — o resumo no
-                  sítio onde ele estuda, sem duplicar os separadores
-                  Prática/Testes/Progresso do espaço. Sem contexto de
-                  progresso (mundo fora do registro), nada é mostrado. */}
-              {progressCtx && (
-                <ModulePerformanceStrip
-                  agency={progressCtx.agency}
-                  world={progressCtx.world}
-                  moduleId={moduleId}
-                  bankTotal={bankQuestions}
-                  topicBreakdown={topicBreakdown}
-                />
-              )}
+              {/* A antiga FAIXA de desempenho fundida (estatísticas
+                  + gráfico no mesmo bloco) saiu daqui (dono,
+                  21/dez/2026 13:12): o cabeçalho mantém-se com o
+                  título, os números e a barra de progresso, e o
+                  desempenho redistribui-se pelos botões abaixo —
+                  contadores e registos na Prática e no Exame, as
+                  duas medidas separadas no Progresso. */}
+            </div>
+          </div>
 
-              <div
-                className="flex flex-wrap gap-2 border-t border-white/10 pt-4"
-                role="tablist"
-                aria-label={moduleTitle}
+          {/* Botões do módulo (padrão do espaço da licença, dono
+              21/dez/2026 13:09–13:12): ABAIXO do cabeçalho, cada
+              botão com UMA coisa isolada — Visão geral · Curso ·
+              Prática (nº de tentativas) · Exame (nº de tentativas)
+              · Progresso. Os contadores vêm do resumo do servidor
+              (useModuleProgress); sem resumo, o botão vai sem
+              contador em vez de inventar um zero. */}
+          <div
+            className="flex flex-wrap gap-x-1 gap-y-0 border-b border-[#d7dee8]"
+            role="tablist"
+            aria-label={moduleTitle}
+          >
+            {homeTabs.map(({ id, label, Icon, count }) => (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={homeTab === id}
+                onClick={() => setHomeTab(id)}
+                className={[
+                  '-mb-px inline-flex items-center gap-1.5 border-b-2 px-3 py-2.5 text-sm font-semibold transition',
+                  homeTab === id
+                    ? 'border-[#f59e0b] text-[#0b1e3a]'
+                    : 'border-transparent text-[#64748b] hover:border-[#d7dee8] hover:text-[#0b1e3a]',
+                ].join(' ')}
               >
-                {homeTabs.map(({ id, label, Icon }) => (
-                  <button
-                    key={id}
-                    type="button"
-                    role="tab"
-                    aria-selected={homeTab === id}
-                    onClick={() => setHomeTab(id)}
+                <Icon className="h-4 w-4" />
+                {label}
+                {count !== null && count !== undefined && (
+                  <span
                     className={[
-                      'inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-bold transition',
+                      'rounded-full px-1.5 py-0.5 text-[11px] font-bold leading-none',
                       homeTab === id
-                        ? 'bg-[#f59e0b] text-[#0b1e3a]'
-                        : 'bg-white/10 text-white hover:bg-white/20',
+                        ? 'bg-[#f59e0b]/20 text-[#92400e]'
+                        : 'bg-[#e6ebf1] text-[#64748b]',
                     ].join(' ')}
                   >
-                    <Icon className="h-4 w-4" />
-                    {label}
-                  </button>
-                ))}
-              </div>
-            </div>
+                    {count}
+                  </span>
+                )}
+              </button>
+            ))}
           </div>
 
 {sheetFilterActive ? (
@@ -2460,6 +2534,90 @@ function AdvancedEngine({
               </p>
             </div>
           ) : null}
+
+          {homeTab === 'overview' && (
+            <div className="space-y-6">
+              {/* Visão geral (dono, 21/dez/2026 13:12): o resumo
+                  rápido do módulo — última nota com data, melhor
+                  nota quando difere, e os contadores de atividade.
+                  Os números do módulo (banco, vistas, formato,
+                  nota de corte) vivem no cabeçalho, que se mantém;
+                  aqui não se mistura medida nenhuma: sem gráfico
+                  (é do Progresso) e sem repartição por tópico
+                  (também do Progresso). Sem resumo do servidor,
+                  diz-se isso mesmo em vez de inventar números. */}
+              <GlassCard>
+                <CardHeader>
+                  <CardTitle className="text-[#0d213f]">
+                    {t('mdSummaryT')}
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  {moduleProgress.kind === 'loading' ? (
+                    <p className="text-sm text-[#64748b]">{t('acnLoading')}</p>
+                  ) : moduleProgress.kind !== 'ready' || !progressMod ? (
+                    <p className="text-sm text-[#64748b]">
+                      {t('mdSummaryUnavailable')}
+                    </p>
+                  ) : progressMod.tests === 0 && progressMod.practices === 0 ? (
+                    <p className="text-sm text-[#64748b]">{t('pgEmpty')}</p>
+                  ) : (
+                    <ul className="divide-y divide-[#eef1f5]">
+                      {lastExamPoint && (
+                        <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
+                          <span className="text-sm text-[#64748b]">
+                            {t('mdPerfLast')}
+                          </span>
+                          <span className="text-sm font-semibold text-[#0d213f]">
+                            {lastExamPoint.pct}%{' '}
+                            <span className="font-normal text-[#64748b]">
+                              · {fmtSummaryDate(lastExamPoint.date)}
+                            </span>
+                          </span>
+                        </li>
+                      )}
+                      {progressMod.bestExamPct !== null &&
+                        lastExamPoint &&
+                        progressMod.bestExamPct !== lastExamPoint.pct && (
+                          <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
+                            <span className="text-sm text-[#64748b]">
+                              {t('mdPerfBest')}
+                            </span>
+                            <span className="text-sm font-semibold text-[#0d213f]">
+                              {progressMod.bestExamPct}%
+                            </span>
+                          </li>
+                        )}
+                      <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
+                        <span className="text-sm text-[#64748b]">
+                          {t('mdPerfTests')}
+                        </span>
+                        <span className="text-sm font-semibold text-[#0d213f]">
+                          {progressMod.tests}
+                        </span>
+                      </li>
+                      <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
+                        <span className="text-sm text-[#64748b]">
+                          {t('mdPerfPractices')}
+                        </span>
+                        <span className="text-sm font-semibold text-[#0d213f]">
+                          {progressMod.practices}
+                        </span>
+                      </li>
+                      <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
+                        <span className="text-sm text-[#64748b]">
+                          {t('mdPerfQuestions')}
+                        </span>
+                        <span className="text-sm font-semibold text-[#0d213f]">
+                          {progressMod.practicedQuestions ?? 0}
+                        </span>
+                      </li>
+                    </ul>
+                  )}
+                </CardContent>
+              </GlassCard>
+            </div>
+          )}
 
           {homeTab === 'curso' && (
             <div className="space-y-6">
@@ -2708,6 +2866,20 @@ function AdvancedEngine({
               </div>
 
               {sectionsCard}
+
+              {/* Registo das últimas tentativas de prática (dono,
+                  21/dez/2026 13:12 — "pra se ter métrica"): data e
+                  resultado de cada sessão, da fonte única do
+                  servidor. Sem resumo, o registo não aparece
+                  (fail-soft da antiga faixa). */}
+              {progressMod && (
+                <ModuleAttemptRecords
+                  mode="practice"
+                  sessions={progressSessions.filter((s) => s.mode === 'practice')}
+                  totalCount={progressMod.practices}
+                  passMark={examConfig.passMark}
+                />
+              )}
             </div>
           )}
 
@@ -2794,7 +2966,30 @@ function AdvancedEngine({
               </GlassCard>
 
               {sectionsCard}
+
+              {/* Registo das últimas tentativas de exame (dono,
+                  21/dez/2026 13:12): data, nota e o veredito face
+                  à nota de corte de cada tentativa — a métrica do
+                  separador. Da fonte única do servidor; sem
+                  resumo, não aparece. */}
+              {progressMod && (
+                <ModuleAttemptRecords
+                  mode="test"
+                  sessions={progressSessions.filter((s) => s.mode === 'test')}
+                  totalCount={progressMod.tests}
+                  passMark={examConfig.passMark}
+                />
+              )}
             </div>
+          )}
+
+          {homeTab === 'progresso' && (
+            <ModuleProgressPanel
+              mod={progressMod}
+              topicBreakdown={topicBreakdown}
+              moduleTitle={moduleTitle}
+              passMarkFallback={examConfig.passMark}
+            />
           )}
 
 <div className="flex justify-between items-center gap-3 text-xs text-[#64748b]">
