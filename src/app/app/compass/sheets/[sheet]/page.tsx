@@ -22,12 +22,31 @@ import CompassSheetClient from './CompassSheetClient';
 // legado fica como reserva para qualquer folha fora do lote.
 export default async function CompassSheetPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ sheet: string }>;
+  searchParams: Promise<{ legacy?: string }>;
 }) {
   const { sheet } = await params;
+  const { legacy } = await searchParams;
   const meta = compassSheetMeta(sheet);
   const study = meta ? getStudySheet(meta.id) : undefined;
+
+  // Legado como reserva (correção de rumo, 20/dez/2026): a folha
+  // Compass original completa continua acessível nesta mesma rota
+  // com ?legacy=1 — nada foi apagado nem substituído.
+  if (legacy === '1') {
+    const loadedLegacy = await loadCompassSheet(sheet);
+    if (loadedLegacy) {
+      return (
+        <CompassSheetClient
+          id={loadedLegacy.meta.id}
+          title={loadedLegacy.meta.title}
+          blocks={loadedLegacy.blocks}
+        />
+      );
+    }
+  }
 
   if (study) {
     const allowed = await hasStudySheetAccess(study.id);
@@ -68,7 +87,7 @@ export default async function CompassSheetPage({
     const nextSheet = STUDY_SHEETS[idx + 1];
     const nextMeta = nextSheet ? compassSheetMeta(nextSheet.id) : undefined;
     return (
-      <div className="mx-auto max-w-3xl space-y-5">
+      <div className="mx-auto max-w-6xl space-y-5">
         <div>
           <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-600">
             Study Sheets · {study.world}
@@ -80,6 +99,7 @@ export default async function CompassSheetPage({
         </div>
         <StudySheetView
           sheet={study}
+          legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
           nextHref={
             nextSheet && nextMeta
               ? `/app/compass/sheets/${nextMeta.slug}`

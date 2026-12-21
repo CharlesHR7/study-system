@@ -24,7 +24,7 @@ export default async function PublicStudySheetPage({
     <div className="flex min-h-[100dvh] flex-col">
       <SiteHeader />
       <div className="page-shell w-full flex-1">
-        <div className="mx-auto max-w-3xl space-y-5">
+        <div className="mx-auto w-full max-w-6xl space-y-5">
           <Link href="/study-sheets" className="text-sm font-semibold text-[#0c1f3f] underline underline-offset-4">
             ← Study Sheets
           </Link>
@@ -37,7 +37,10 @@ export default async function PublicStudySheetPage({
             </h1>
             <p className="mt-1.5 text-[15px] text-slate-600">{study.hook}</p>
           </div>
-          <StudySheetView sheet={study} />
+          <StudySheetView
+            sheet={study}
+            legacyHref={`/app/compass/sheets/${sheet}?legacy=1`}
+          />
           <section className="rounded-[24px] bg-[#0c1f3f] p-6 text-center text-white">
             <p className="font-display text-lg font-extrabold">
               Esta é 1 de 79 folhas.

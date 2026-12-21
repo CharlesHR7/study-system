@@ -24,6 +24,41 @@ export type StudySheetFixation = {
 };
 export type StudySheetCard = { front: string; back: string };
 
+/** Unidade do resumão legado Compass (correção de rumo, 20/dez/2026):
+ * a folha nova reembala este texto — não o substitui. */
+export type StudySheetLegacyUnit = { title: string; items: string[] };
+export type StudySheetLegacyFormulas = {
+  header: string[] | null;
+  rows: string[][];
+  items?: string[];
+} | null;
+export type StudySheetBankLink = {
+  license: string;
+  module: string;
+  route: string;
+  label: string;
+  count: number;
+};
+export type StudySheetErrorBasis = {
+  official: { exams: { exam: string; pass: number; source: string }[]; note: string } | null;
+  bank: { mappedQuestions: number; decks: string[]; legacyTrapThemes: number };
+  /** Telemetria central de alunos não existe — nunca afirmar o contrário. */
+  telemetry: 'none-central';
+};
+
+/** Foto real do caso (registo de mídia verificado PD/CC/OGL), com
+ *  legenda que ensina em 3 partes: o que vês → por que aconteceu →
+ *  o que a prova cobra. Só existe nas folhas com foto verificada. */
+export type StudySheetCasePhoto = {
+  src: string;
+  page: string;
+  credit: { pt: string; en: string };
+  license: string;
+  see: { pt: string; en: string };
+  why: { pt: string; en: string };
+  exam: { pt: string; en: string };
+};
+
 export type StudySheet = {
   id: string;
   world: string;
@@ -31,6 +66,7 @@ export type StudySheet = {
   en: string;
   hook: string;
   case: { title: string; text: string; source: string; lesson: string };
+  casePhoto?: StudySheetCasePhoto;
   caseLink: { page: string | null; title: string | null; training: string | null };
   note: string[];
   /** Painel completo (ilustração numerada + diagrama técnico + como funciona), HTML da casa. */
@@ -41,6 +77,17 @@ export type StudySheet = {
   cards: StudySheetCard[];
   artFile: string;
   next?: string;
+  /** Resumão Compass legado, verbatim (a base desta folha). */
+  legacyUnits: StudySheetLegacyUnit[];
+  legacyConcepts: { term: string; text: string }[];
+  legacyFormulas: StudySheetLegacyFormulas;
+  /** Pegadinhas legadas (§5) verbatim — os pontos de falha conhecidos. */
+  legacyTraps: string[];
+  legacyBankNote: string | null;
+  /** Ligação ao banco: prática do tópico por deck (sheetIds das questões). */
+  bankLinks: StudySheetBankLink[];
+  bankTotal: number;
+  errorBasis: StudySheetErrorBasis;
 };
 
 export type SheetLicence = 'ame' | 'faa' | 'anac' | 'easa';
@@ -117,3 +164,68 @@ export const FREE_SHEET_IDS: string[] = Array.from(
 export function isFreeSheet(id: string): boolean {
   return FREE_SHEET_IDS.includes(id);
 }
+
+/**
+ * Cursos das Study Sheets (cabeçalho de curso, 20/dez/2026 — print do
+ * Charles do Módulo 9 da Lockwire: nome do curso + assunto em grande,
+ * visual forte, linha de factos do exame, começar/continuar,
+ * contadores). Factos de exame SÓ onde a casa os tem verificados:
+ * FAA (formato oficial dos três exames), EASA (Appendix II via
+ * examConfig/easa.ts), ANAC (matriz oficial: módulos de 60 questões).
+ * AME/TC sem linha de exame — não inventamos números oficiais.
+ * heroSheetId: folha cuja arte é a imagem do curso (a amostra grátis
+ * emblemática da licença).
+ */
+export type SheetCourseInfo = {
+  name: string;
+  subject: { en: string; pt: string };
+  examFacts?: { en: string; pt: string };
+  heroSheetId: string;
+};
+
+export const SHEET_COURSES: Record<SheetLicence, SheetCourseInfo> = {
+  ame: {
+    name: 'AME — Transport Canada',
+    subject: {
+      en: 'M, E and S licences: standard practices, airframe, powerplant and regulation — the Canadian AME path',
+      pt: 'Licenças M, E e S: práticas padrão, estrutura, motores e regulação — o caminho do AME no Canadá',
+    },
+    heroSheetId: 'C09',
+  },
+  faa: {
+    name: 'FAA A&P',
+    subject: {
+      en: 'General · Airframe · Powerplant — the three written exams of the FAA mechanic',
+      pt: 'General · Airframe · Powerplant — os três exames escritos do mecânico FAA',
+    },
+    examFacts: {
+      en: 'General 60 questions · Airframe 100 · Powerplant 100 — 2 h each · 70% to pass',
+      pt: 'General 60 questões · Airframe 100 · Powerplant 100 — 2 h cada · corte de 70%',
+    },
+    heroSheetId: 'P05',
+  },
+  anac: {
+    name: 'ANAC MMA',
+    subject: {
+      en: 'Basic · Airframe · Powerplant · Avionics — the MMA modules, sheet by sheet',
+      pt: 'Básico · Célula · Motopropulsor · Aviônicos — os módulos do MMA, folha a folha',
+    },
+    examFacts: {
+      en: 'Official matrix: 60-question modules',
+      pt: 'Matriz oficial: módulos de 60 questões',
+    },
+    heroSheetId: 'C06',
+  },
+  easa: {
+    name: 'EASA Part-66',
+    subject: {
+      en: 'Categories A · B1 · B2 · B3 — the 17 Part-66 modules, one topic per sheet',
+      pt: 'Categorias A · B1 · B2 · B3 — os 17 módulos do Part-66, um tópico por folha',
+    },
+    examFacts: {
+      en: 'Per-module exams (Appendix II) · 75% to pass · 75 seconds per question',
+      pt: 'Provas por módulo (Appendix II) · corte de 75% · 75 segundos por questão',
+    },
+    heroSheetId: 'C10',
+  },
+};

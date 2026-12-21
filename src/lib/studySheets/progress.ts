@@ -24,9 +24,11 @@ export type StudySheetsStore = {
   cards: Record<string, CardState>;
   fixation: Record<string, SheetFixationState>;
   telemetry: TelemetryEvent[];
+  /** Folhas abertas (lidas) neste aparelho: sheetId → data da 1ª abertura. */
+  seen: Record<string, string>;
 };
 
-export const EMPTY_STORE: StudySheetsStore = { cards: {}, fixation: {}, telemetry: [] };
+export const EMPTY_STORE: StudySheetsStore = { cards: {}, fixation: {}, telemetry: [], seen: {} };
 
 export function addDays(date: string, n: number): string {
   const x = new Date(date + 'T12:00:00');
@@ -85,6 +87,37 @@ export function isMastered(store: StudySheetsStore, sheetId: string): boolean {
   return (store.fixation[sheetId]?.days || []).length >= 2;
 }
 
+/** Marca a folha como lida (aberta) — idempotente, guarda a 1ª data. */
+export function markSeen(store: StudySheetsStore, sheetId: string, date: string): StudySheetsStore {
+  if (store.seen[sheetId]) return store;
+  return { ...store, seen: { ...store.seen, [sheetId]: date } };
+}
+
+export type SheetsProgressSummary = {
+  /** Folhas abertas pelo menos uma vez. */
+  seen: number;
+  mastered: number;
+  /** Questões de fixação respondidas (telemetria local). */
+  answered: number;
+  correct: number;
+  /** 0–100, ou null quando ainda não há respostas. */
+  accuracy: number | null;
+};
+
+/** Contadores de progresso de um conjunto de folhas (um curso). */
+export function sheetsProgress(store: StudySheetsStore, sheetIds: string[]): SheetsProgressSummary {
+  const set = new Set(sheetIds);
+  const events = store.telemetry.filter((t) => set.has(t.sheetId));
+  const correct = events.filter((t) => t.ok).length;
+  return {
+    seen: sheetIds.filter((id) => store.seen[id]).length,
+    mastered: sheetIds.filter((id) => isMastered(store, id)).length,
+    answered: events.length,
+    correct,
+    accuracy: events.length ? Math.round((correct / events.length) * 100) : null,
+  };
+}
+
 export function dueCardKeys(store: StudySheetsStore, today: string): string[] {
   return Object.entries(store.cards)
     .filter(([, s]) => s.due && s.due <= today)
@@ -101,6 +134,7 @@ export function loadStore(): StudySheetsStore {
       cards: parsed.cards || {},
       fixation: parsed.fixation || {},
       telemetry: Array.isArray(parsed.telemetry) ? parsed.telemetry : [],
+      seen: parsed.seen || {},
     };
   } catch {
     return EMPTY_STORE;

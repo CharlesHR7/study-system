@@ -18,6 +18,7 @@ export default async function CompassSheetsPage() {
     world: s.world,
     licences: sheetLicences(s.id),
     free: isFreeSheet(s.id),
+    artFile: s.artFile,
     cards: s.cards,
   }));
   return <StudySheetsHome items={items} access={access} />;

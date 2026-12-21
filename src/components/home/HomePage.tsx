@@ -534,7 +534,7 @@ export default function HomePage({
                 ['sqTitle', 'sqIntro', ROUTES.sampleQuiz, 'sqHeroCta', 'sample-quiz'],
                 ['hmGuarFreeT', 'hmGuarFreeP', ROUTES.register, 'hmStart', 'free-tier'],
                 ['shTraining', 'shTrainingP', '/app/training', 'shTrainingFree', 'training'],
-                ['ssHeroTitle', 'ctSheetsFree', '/study-sheets', 'ssHeroFree', 'sheets'],
+                ['frSheetsT', 'frSheetsP', '/study-sheets', 'frSheetsCta', 'sheets'],
                 ['frSkillsT', 'frSkillsP', '#skills', 'znSkills', 'skills-samples'],
                 ['pbBandTitle', 'pbBandBody', ROUTES.handbook, 'shHandbookCta', 'handbook'],
               ] as [DictKey, DictKey, string, DictKey, string][]
@@ -555,6 +555,38 @@ export default function HomePage({
                 >
                   {t(ctaKey)} <ArrowRight className="h-4 w-4" />
                 </Link>
+              </div>
+            ))}
+            {/* Os handbooks FAA completos (domínio público) ao
+                lado do Handbook Part-66: 30B/31B/32B descarregam
+                da página oficial da FAA — o mesmo destino que a
+                Biblioteca usa; o 11B (balão) está alojado na casa
+                em /library. Decisão do Charles, 20/dez/2026. */}
+            {(
+              [
+                ['frFaa30T', 'frFaa30P', 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation', 'faa-8083-30b', true],
+                ['frFaa31T', 'frFaa31P', 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation', 'faa-8083-31b', true],
+                ['frFaa32T', 'frFaa32P', 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation', 'faa-8083-32b', true],
+                ['frFaa11T', 'frFaa11P', '/library/FAA-H-8083-11B.pdf', 'faa-8083-11b', false],
+              ] as [DictKey, DictKey, string, string, boolean][]
+            ).map(([titleKey, bodyKey, href, target, external]) => (
+              <div
+                key={target}
+                className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+              >
+                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                  {t(titleKey)}
+                </div>
+                <p className="flex-1 text-sm leading-relaxed text-[#64748b]">{t(bodyKey)}</p>
+                <a
+                  href={href}
+                  {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
+                  data-funnel-shelf="free"
+                  data-funnel-target={target}
+                  className="inline-flex items-center gap-2 font-semibold text-[#b45309] hover:text-[#92400e]"
+                >
+                  {t('frFaaCta')} <ArrowRight className="h-4 w-4" />
+                </a>
               </div>
             ))}
           </div>
