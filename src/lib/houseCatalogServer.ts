@@ -22,10 +22,11 @@ import { HOUSES, houseEntries, type HouseEntry, type HouseFamily, type HouseInfo
 // getUserAccess (serverAuth) — EXACTAMENTE a resolução que as
 // páginas de espaço/módulo aplicam (canAccessModule sobre a mesma
 // UserAccess). Nenhuma segunda fonte pode nascer aqui. E a régua de
-// apresentação do estado 'available' (sem passe, sem actividade) é
-// a do modelo das páginas: o nível gratuito ABRE a licença com
-// limites — 'available' apresenta-se "Não adquirido" e o cartão
-// abre a casa da licença; nunca "bloqueado".
+// apresentação do estado 'available' (sem passe, sem actividade):
+// apresenta-se "Não adquirido" e o cartão abre a casa da licença
+// (navegável; o estudo pede passe e a porta de Unlock vive na
+// página do módulo) — nunca "bloqueado" com cadeado, que era a
+// queixa do dono na própria conta.
 
 export type HouseEntryState = 'active' | 'expired' | 'available' | 'free';
 

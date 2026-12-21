@@ -13,13 +13,12 @@ import { LocalizedDate } from './LocalizedDate';
 // na casa. A página da casa apresenta TODAS as suas licenças/provas/
 // cursos em cartões visuais com enquadramento de POSSE ("Os seus
 // módulos" e família) e estado honesto por cartão: liberado abre
-// (com progresso quando existe); sem passe ("available") abre
-// TAMBÉM — no nível gratuito, como as páginas de módulo fazem —
-// com o selo "Não adquirido"; só o expirado vai para a renovação
-// em /pricing. Um controlo por destino: o cartão é ele próprio o
-// link (correcção da Adenda 2, 21/dez/2026 — o "BLOQUEADO" com
-// cadeado para licenças que o aluno abre no nível gratuito era a
-// queixa do dono na própria conta).
+// (com progresso quando existe); sem passe ("available") abre a
+// casa da licença TAMBÉM — com o selo "Não adquirido"; só o
+// expirado vai para a renovação em /pricing. Um controlo por
+// destino: o cartão é ele próprio o link (correcção da Adenda 2,
+// 21/dez/2026 — o "BLOQUEADO" com cadeado era a queixa do dono
+// na própria conta, sobre licenças onde ele tem acesso).
 
 /** Cartão de casa na Student Home. */
 export function HouseCard({ house }: { house: HouseOverview }) {
@@ -119,13 +118,14 @@ function StateChip({ entry }: { entry: HouseEntryWithState }) {
       </span>
     );
   // 'available' = sem passe e sem actividade AINDA — mas NÃO é um
-  // cadeado (QA do dono na conta dele, 21/dez/2026 — Adenda 2): no
-  // modelo de acesso que as páginas de módulo aplicam (getUserAccess
-  // + canAccessModule), o nível gratuito ABRE todas as licenças com
-  // limites; "BLOQUEADO" aqui dizia ao dono que ele não podia entrar
-  // onde ele estuda todos os dias. O selo honesto é o da read-model:
-  // "Não adquirido" (mhNotOwned, o mesmo do SpaceCard) — e o cartão
-  // abre a casa da licença, como as páginas fazem.
+  // cadeado (QA do dono na conta dele, 21/dez/2026 — Adenda 2):
+  // "BLOQUEADO" aqui dizia ao dono que as licenças onde ele tem
+  // acesso efectivo estavam trancadas. O selo honesto é o da
+  // read-model: "Não adquirido" (mhNotOwned, o mesmo do SpaceCard)
+  // — e o cartão abre a casa da licença, que é navegável e mostra
+  // conteúdos e a porta de Unlock (o estudo em si pede passe desde
+  // o fim do free tier de prática, 99b3edc — a porta vive na página
+  // do módulo, via DeckLocked, não neste cartão).
   return (
     <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#e2e8f0] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#475569]">
       <T k="mhNotOwned" />
@@ -216,10 +216,10 @@ export function CatalogCard({ entry }: { entry: HouseEntryWithState }) {
     </div>
   );
   // 'available' abre como os outros (Adenda 2, 21/dez/2026): a casa
-  // da licença é onde o nível gratuito estuda e onde o UnlockCard
-  // apresenta o passe — mandar o aluno para /pricing com um cadeado
-  // era a mentira do "BLOQUEADO". Só 'expired' fica no cartão de
-  // renovação abaixo (passe que existiu e caducou).
+  // da licença é navegável e é onde o UnlockCard apresenta o passe —
+  // mandar o aluno para /pricing com um cadeado era a mentira do
+  // "BLOQUEADO". Só 'expired' fica no cartão de renovação abaixo
+  // (passe que existiu e caducou).
   if (entry.state === 'active' || entry.state === 'free' || entry.state === 'available') {
     return (
       <Link href={entry.home} className="card-link-focus block h-full transition hover:-translate-y-0.5">
