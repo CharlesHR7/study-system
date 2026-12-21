@@ -31,6 +31,9 @@ import {
 import { FAM_COURSES } from '@/lib/fam/courses';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import CommunityStats from '@/components/community/CommunityStats';
+import HeroDemo from '@/components/home/HeroDemo';
+import SheetFan from '@/components/home/SheetFan';
+import { useState } from 'react';
 
 import { Button } from '@/components/ui/button';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -164,6 +167,9 @@ const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
  */
 function FamilyStrip({ family }: { family: Family }) {
   const { t, lang } = useLang();
+  // Hero Variante C (dono, 20/dez/2026): casa selecionada no seletor
+  // da hero — a porta «Comece grátis» abre a prateleira dessa casa.
+  const [heroHouse, setHeroHouse] = useState<FamilyId>('faa');
   const regKey = REG_KEY[family.id];
   return (
     <div className="flex flex-col gap-4 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
@@ -271,229 +277,190 @@ export default function HomePage({
           ganha também o comportamento de sessão do chrome). */}
       <SiteHeader />
 
-      {/* Hero — navy blueprint band */}
-      <section className="blueprint-navy text-white">
-        <div className="mx-auto max-w-6xl px-4 pt-10 pb-8 md:pt-16 md:pb-10">
-          <div className="grid gap-10 md:grid-cols-[1.15fr_0.85fr] items-center">
-            <div className="space-y-5">
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
-                <ShieldCheck className="h-4 w-4" />
-                {t('hmBadgeFree')}
+      {/* Hero — Variante C aprovada (dono, 20/dez/2026, 22:31):
+          promessa da A ("A house for aircraft mechanics", tagline em
+          inglês americano como no site, + promessa completa) +
+          seletor das 4 casas + leque de folhas reais fechando a
+          hero; a demo jogável entra logo abaixo, em <main>. Papel,
+          navy e âmbar — o padrão de apresentação da casa. Substitui
+          a faixa navy anterior (e a entrada de casas da Fase 1 que
+          vivia dentro dela). Textos PT em pt-BR. */}
+      <section className="border-b border-[#e3ddcb] bg-[#fffdf7]">
+        <div className="mx-auto max-w-6xl px-4 pb-12 pt-10 md:pt-14">
+          <div className="grid gap-10 lg:grid-cols-[1.05fr_1fr]">
+            <div>
+              <div className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#b45309]">
+                {t('hcKicker')}
               </div>
-
-              <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
-                {t('hmH1a')}
-                <span className="block text-[#fbbf24]">{t('hmH1b')}</span>
+              <h1 className="mt-3 font-display text-[34px] font-black leading-[1.08] tracking-tight text-[#0b1e3a] md:text-[42px]">
+                A house for <span className="text-[#b45309]">aircraft mechanics</span>.
               </h1>
-
-              {/* Frase-padrão da casa (dono, 4/dez/2026) — promessa
-                  pública de qualidade, logo abaixo do H1. */}
-              <p className="max-w-2xl border-l-2 border-[#f59e0b] pl-3 text-sm italic leading-relaxed text-white/85 md:text-base">
-                {t('hmPromise')}
+              <p className="mt-3 max-w-[480px] text-[17.5px] font-bold leading-relaxed text-[#1e293b]">
+                {t('hcPromise')}
               </p>
-
-              <p className="text-white/75 md:text-lg max-w-2xl">
-                {t('hmHero')}
+              <p className="mt-2.5 max-w-[480px] text-[15px] leading-relaxed text-[#64748b]">
+                {t('hcSub')}
               </p>
-
-              {/* Reorganização 20/dez/2026 (estudo organização
-                  site/produto): os cartões de lançamento de English/
-                  Math/Metrology SAEM do herói — lançamento não é
-                  bloco no topo da home. Os três cursos vivem na
-                  zona Habilidades (secção #skills), como portas da
-                  sua zona. O herói fica com a promessa única, os
-                  números honestos e a demo jogável sem conta. */}
-
-              <div className="flex flex-wrap items-center gap-3">
-                <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
-                  <Link href={ROUTES.register} className="flex items-center gap-2">
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <Button asChild size="lg" className="rounded-lg bg-[#f59e0b] font-display font-extrabold text-[#0b1e3a] hover:bg-[#fbbf24]">
+                  <Link href={`/study-sheets/casa/${heroHouse}`} className="flex items-center gap-2">
                     {t('hmStart')} <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
-
                 <Button
                   asChild
                   size="lg"
                   variant="outline"
-                  className="rounded-full border-2 border-white/60 bg-white/5 font-semibold text-white shadow-none hover:border-white hover:bg-white/15 hover:text-white"
+                  className="rounded-lg border-[1.5px] border-[#0b1e3a] bg-white font-display font-extrabold text-[#0b1e3a] shadow-none hover:bg-[#0b1e3a] hover:text-white"
                 >
                   <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
                 </Button>
-
-                {/* Amostra pública sem registo (16/dez/2026): a porta
-                    de entrada gratuita — 10 questões reais AME com
-                    feedback imediato, antes de qualquer conta. */}
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="rounded-full border-2 border-[#f59e0b]/70 bg-[#f59e0b]/10 font-semibold text-[#fde68a] shadow-none hover:border-[#f59e0b] hover:bg-[#f59e0b]/20 hover:text-[#fef3c7]"
-                >
-                  <Link href={ROUTES.sampleQuiz}>{t('sqHeroCta')}</Link>
-                </Button>
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="rounded-full border-2 border-white/40 bg-white/5 font-semibold text-white shadow-none hover:border-white/70 hover:bg-white/10 hover:text-white"
-                >
-                  <Link href={ROUTES.handbook}>{t('pbBandTitle')}</Link>
-                </Button>
               </div>
-
+              <p className="mt-2.5 text-[12.5px] font-semibold text-[#64748b]">{t('hcCtaSmall')}</p>
               {/* Linha-âncora de preço — computada do registro
                   (design 3.5); texto, nunca botão. */}
-              <p className="font-mono text-xs font-semibold leading-relaxed text-[#fbbf24] md:text-sm">
+              <p className="mt-4 font-mono text-xs font-semibold leading-relaxed text-[#b45309] md:text-sm">
                 {anchorLine}
               </p>
-
-              {/* Garantias junto aos CTAs (ordem do dono, 14/dez/2026
-                  — «deixar isso claro já na landing»): o nível
-                  gratuito que se liga no registo e a garantia de
-                  reembolso de 7 dias. São factos já vigentes
-                  (insMayP · Termos tmS4P3 · FAQ hpFaq4/5); aqui só
-                  ganham visibilidade na entrada — fecha a lacuna de
-                  comunicação nº 1 (a entrada não dizia que o
-                  gratuito começa no registo). */}
-              <div className="grid gap-3 sm:grid-cols-2">
-                <div className="flex gap-3 rounded-2xl border border-white/15 bg-white/5 p-4">
-                  <Gift className="mt-0.5 h-5 w-5 shrink-0 text-[#fbbf24]" />
-                  <div>
-                    <div className="text-sm font-bold text-white">{t('hmGuarFreeT')}</div>
-                    <p className="mt-1 text-sm leading-relaxed text-white/70">
-                      {t('hmGuarFreeP')}
-                    </p>
+              {/* Mini-stats da Variante C: questões únicas e folhas
+                  computadas; contas/pagantes = factos verificados no
+                  levantamento de 20/dez/2026 (53 · 3). */}
+              <div className="mt-6 flex max-w-[480px] overflow-hidden rounded-xl border-[1.5px] border-[#e3ddcb] bg-white">
+                {[
+                  [fmtNum(totalUniqueQuestions), t('hcMiniQ')],
+                  [sheetStats ? fmtNum(sheetStats.sheets) : '79', 'Study Sheets'],
+                  ['53', t('hcMiniAccounts')],
+                ].map(([num, label], i) => (
+                  <div key={label} className={`flex-1 px-4 py-3 ${i > 0 ? 'border-l border-[#e3ddcb]' : ''}`}>
+                    <div className="font-display text-[21px] font-black leading-none text-[#0b1e3a]">{num}</div>
+                    <div className="mt-1.5 text-[10.5px] font-bold uppercase leading-tight tracking-[0.07em] text-[#64748b]">{label}</div>
                   </div>
-                </div>
-                <div className="flex gap-3 rounded-2xl border border-white/15 bg-white/5 p-4">
-                  <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#fbbf24]" />
-                  <div>
-                    <div className="text-sm font-bold text-white">{t('hmGuarRefundT')}</div>
-                    <p className="mt-1 text-sm leading-relaxed text-white/70">
-                      {t('hmGuarRefundP')}
-                    </p>
-                  </div>
-                </div>
+                ))}
               </div>
-
-              {/* NF-02 (dono, 3/dez): contadores públicos da comunidade
-                  — números reais de /api/community/stats; o componente
-                  esconde-se em caso de erro. */}
-              <CommunityStats variant="dark" />
             </div>
 
-            {/* Mascot */}
-            <div className="relative mx-auto w-full max-w-sm md:max-w-none">
-              <div className="overflow-hidden rounded-[28px] border border-white/15 bg-white/5 shadow-2xl">
-                <Image
-                  src="/mascot.webp"
-                  alt={t('hmMascotAlt')}
-                  width={880}
-                  height={880}
-                  className="h-auto w-full object-cover"
-                  priority
-                />
+            <div id="casas" className="scroll-mt-24">
+              <div className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#b45309]">
+                {t('hcChoose')}
               </div>
-              <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#f59e0b] px-4 py-1.5 text-xs font-bold text-[#111827] shadow-lg">
-                HANGAR 101
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                {(
+                  [
+                    ['faa', 'FAA', 'hcHouseFaaSub', 'hcHouseFaaP', 58, null],
+                    ['easa', 'EASA', 'hcHouseEasaSub', 'hcHouseEasaP', 50, 'hcHouseEasaNote'],
+                    ['anac', 'ANAC', 'hcHouseAnacSub', 'hcHouseAnacP', 53, null],
+                    ['ame', 'AME', 'hcHouseTcSub', 'hcHouseTcP', 56, null],
+                  ] as const
+                ).map(([id, code, subKey, pKey, sheets, noteKey]) => {
+                  const fam = getFamily(id);
+                  const active = heroHouse === id;
+                  return (
+                    <button
+                      key={id}
+                      type="button"
+                      onClick={() => setHeroHouse(id)}
+                      aria-pressed={active}
+                      className={`relative w-full rounded-xl border-2 bg-white p-4 text-left transition ${
+                        active
+                          ? 'border-[#0b1e3a] shadow-[0_10px_26px_rgba(11,30,58,0.16)]'
+                          : 'border-[#e3ddcb] hover:border-[#0b1e3a]/50'
+                      }`}
+                    >
+                      {active ? (
+                        <span className="absolute right-3 top-3 rounded-full bg-[#0b1e3a] px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wide text-white">
+                          {t('hcSelected')}
+                        </span>
+                      ) : null}
+                      <span className="font-display text-[23px] font-black leading-none text-[#0b1e3a]">{code}</span>
+                      <span className="mt-1 block text-[11px] font-extrabold uppercase tracking-[0.13em] text-[#b45309]">
+                        {t(subKey)}
+                      </span>
+                      <span className="mt-2 block text-[13.5px] leading-relaxed text-[#64748b]">{t(pKey)}</span>
+                      <span className="mt-3 block border-t border-dashed border-[#e3ddcb] pt-2.5 font-mono text-xs text-[#0b1e3a]">
+                        {fill(t('hcHouseMeta'), { q: fmtNum(familyUniqueQuestions(fam)), s: sheets })}
+                      </span>
+                      {noteKey ? (
+                        <span className="mt-2.5 block rounded-lg border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1.5 text-xs leading-relaxed text-[#92400e]">
+                          {t(noteKey)}
+                        </span>
+                      ) : null}
+                    </button>
+                  );
+                })}
               </div>
+              <Link
+                href={`/study-sheets/casa/${heroHouse}`}
+                className="mt-3 inline-flex items-center gap-1.5 text-sm font-extrabold text-[#b45309]"
+              >
+                {fill(t('hcOpenShelf'), { house: heroHouse.toUpperCase() === 'AME' ? 'AME' : heroHouse.toUpperCase() })}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
           </div>
 
-          {/* Fase 1: as três filas de portas do herói saem — o seu
-              conteúdo vive agora nas prateleiras abaixo (famílias na
-              Prateleira 1, FAM na 2, editorial na faixa da Casa) e
-              nos menus do cabeçalho. A faixa de contagens passa a
-              ser A faixa honesta da plataforma: exame · FAM ·
-              Training · TOTAL ÚNICO, tudo computado dos registos. */}
-          <div
-            className={`mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 ${
-              sheetStats ? 'md:grid-cols-5' : 'md:grid-cols-4'
-            }`}
-          >
-            {[
-              [fmtNum(examQuestions), t('hmStatQuestions')],
-              [fmtNum(famQuestions), t('hmStatFam')],
-              [fmtNum(trainingQuestions), t('shStatTraining')],
-              [fmtNum(totalUniqueQuestions), t('shStatTotal')],
-              // Study Sheets na faixa de números do herói (§8 do
-              // levantamento, 20/dez/2026): o produto novo deixa de
-              // ser invisível na primeira tela — folhas + fixações,
-              // computadas no servidor a partir do registo.
-              ...(sheetStats
-                ? [
-                    [
-                      fmtNum(sheetStats.sheets),
-                      fill(t('hmStatSheets'), { fix: fmtNum(sheetStats.fixation) }),
-                    ],
-                  ]
-                : []),
-            ].map(([num, label]) => (
-              <div key={label} className="text-center md:text-left">
-                <div className="font-mono text-xl font-bold text-[#fbbf24] md:text-2xl">{num}</div>
-                <div className="text-xs text-white/65">{label}</div>
-              </div>
-            ))}
-          </div>
-          <p className="mt-3 text-center text-xs text-white/45 md:text-left">
-            {t('shCountsNote')}
-          </p>
-
-          {/* Entrada das casas no herói (20/dez/2026 — a hero no
-              padrão aprovado, coerente com o §1 do mock do caminho):
-              as 4 casas das Study Sheets como cartões desenhados
-              (papel, navy/âmbar) dentro da faixa navy, ligando à
-              prateleira de cada casa. Contagens = as dos packs
-              (AME 56 · FAA 58 · ANAC 53 · EASA 50; 79 folhas
-              únicas, o tronco conta em todas). */}
-          <div className="mt-10 border-t border-white/10 pt-8">
-            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]">
-              {t('hmHousesEyebrow')}
-            </div>
-            <div className="mt-1.5 flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="font-display text-2xl font-black tracking-tight text-white md:text-3xl">
-                {t('hmHousesTitle')}
-              </h2>
-              <p className="max-w-xl text-sm leading-relaxed text-white/65">
-                {t('hmHousesSub')}
-              </p>
-            </div>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {(
-                [
-                  ['faa', 'FAA', 'hmHouseFaa', 58],
-                  ['easa', 'EASA', 'hmHouseEasa', 50],
-                  ['anac', 'ANAC', 'hmHouseAnac', 53],
-                  ['ame', 'TC', 'hmHouseTc', 56],
-                ] as const
-              ).map(([licence, code, key, sheets]) => (
-                <Link
-                  key={licence}
-                  href={`/study-sheets/casa/${licence}`}
-                  className="group rounded-[16px] border border-[#d9d3c3] bg-[#fffdf7] p-4 text-[#0b1e3a] shadow-[0_10px_30px_rgba(0,0,0,0.25)] transition hover:-translate-y-0.5"
-                >
-                  <span className="flex items-baseline justify-between">
-                    <span className="font-display text-[26px] font-black leading-none">
-                      {code}
-                    </span>
-                    <span className="font-mono text-[11px] font-bold text-[#b45309]">
-                      {fill(t('hmHouseSheets'), { n: sheets })}
-                    </span>
-                  </span>
-                  <span className="mt-2 block text-[13px] font-semibold leading-snug text-[#334155]">
-                    {t(key)}
-                  </span>
-                  <span className="mt-3 inline-flex items-center gap-1.5 text-[12.5px] font-extrabold text-[#b45309]">
-                    {t('hmStart')} <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </div>
+          {/* O leque de folhas reais fecha a hero (Variante C). */}
+          <SheetFan />
         </div>
       </section>
 
       <main className="mx-auto max-w-6xl px-4 py-10 md:py-14 space-y-14">
+        {/* Demo jogável logo abaixo da hero (Variante C): 3 questões
+            reais de Ignição com correção na hora, sem conta. A
+            amostra AME de 10 questões continua ligada na zona
+            Licenças abaixo. */}
+        <HeroDemo />
+
+        {/* Garantias junto à entrada (ordem do dono, 14/dez/2026 —
+            «deixar isso claro já na landing»): o nível gratuito que
+            se liga no registo e a garantia de reembolso de 7 dias.
+            Viviam na coluna da hero antiga; na Variante C descem
+            para logo abaixo da demo, em cartões claros. */}
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="flex gap-3 rounded-2xl border border-[#d7dee8] bg-white p-4">
+            <Gift className="mt-0.5 h-5 w-5 shrink-0 text-[#b45309]" />
+            <div>
+              <div className="text-sm font-bold text-[#0b1e3a]">{t('hmGuarFreeT')}</div>
+              <p className="mt-1 text-sm leading-relaxed text-[#64748b]">{t('hmGuarFreeP')}</p>
+            </div>
+          </div>
+          <div className="flex gap-3 rounded-2xl border border-[#d7dee8] bg-white p-4">
+            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#b45309]" />
+            <div>
+              <div className="text-sm font-bold text-[#0b1e3a]">{t('hmGuarRefundT')}</div>
+              <p className="mt-1 text-sm leading-relaxed text-[#64748b]">{t('hmGuarRefundP')}</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Faixa de números completa da Variante C (a que o mock
+            mostra sob a demo): únicos · folhas · fixação · sistemas
+            · contas · pagantes — computados dos registos, excepto
+            contas/pagantes (factos verificados a 20/dez/2026). */}
+        <div>
+          <div className="flex flex-wrap overflow-hidden rounded-xl border-[1.5px] border-[#e3ddcb] bg-white" aria-label="House numbers">
+            {[
+              [fmtNum(totalUniqueQuestions), t('hcMiniQ')],
+              [sheetStats ? fmtNum(sheetStats.sheets) : '79', t('hcStatSheetsLbl')],
+              [sheetStats ? fmtNum(sheetStats.fixation) : '474', t('hcStatFix')],
+              ['4', t('hcStatSystems')],
+              ['53', t('hcStatAccounts')],
+              ['3', t('hcStatPaying')],
+            ].map(([num, label], i) => (
+              <div key={label} className={`min-w-[140px] flex-1 px-4 py-3.5 ${i > 0 ? 'border-l border-[#e3ddcb]' : ''}`}>
+                <div className="font-display text-[21px] font-black leading-none text-[#0b1e3a]">{num}</div>
+                <div className="mt-1.5 text-[10.5px] font-bold uppercase leading-tight tracking-[0.07em] text-[#64748b]">{label}</div>
+              </div>
+            ))}
+          </div>
+          <p className="mt-3 text-xs text-[#94a3b8]">{t('shCountsNote')}</p>
+          {/* NF-02 (dono, 3/dez): contadores públicos da comunidade
+              — números reais de /api/community/stats; o componente
+              esconde-se em caso de erro. Saiu da hero (Variante C)
+              para debaixo da faixa de números. */}
+          <div className="mt-3">
+            <CommunityStats variant="light" />
+          </div>
+        </div>
         {/* Linha de posicionamento (decisão 5 do dono, 16/dez/2026):
             sob o herói, SEM tocar no H1 nem na frase-padrão — a casa
             inteira numa frase, com o enquadramento de desenvolvimento
