@@ -26,10 +26,20 @@ export default function FamLessonTracker({
   courseSlug,
   moduleId,
   sections,
+  variant = 'full',
 }: {
   courseSlug: string;
   moduleId: string;
   sections: FamTrackerSection[];
+  /**
+   * 'full' (default): contagem + barra + a lista de aulas com o botão
+   * "Marcar como concluída" de cada uma. 'status': só contagem, barra
+   * e estado da prova — para as páginas onde OUTRA lista já é a lista
+   * única de aulas (cursos Training, com o FamLessonFlow): a página
+   * mostrava a lista DUAS vezes, cada uma com o seu controlo
+   * (QA logado, 21/dez/2026 — P1.9).
+   */
+  variant?: 'full' | 'status';
 }) {
   const { t } = useLang();
   const [done, setDone] = useState<string[]>([]);
@@ -96,6 +106,7 @@ export default function FamLessonTracker({
             {sections.length ? Math.round((done.length / sections.length) * 100) : 0}%
           </div>
         </div>
+        {variant === 'full' ? (
         <ul className="divide-y divide-[#eef1f5]">
           {sections.map((s) => {
             const isDone = done.includes(s.id);
@@ -124,6 +135,7 @@ export default function FamLessonTracker({
             );
           })}
         </ul>
+        ) : null}
 
         <div className="flex flex-wrap items-center gap-2 border-t border-[#eef1f5] pt-3 text-xs">
           <ClipboardCheck className="h-3.5 w-3.5 text-[#64748b]" />

@@ -17,7 +17,12 @@ import { LocalizedDate } from '@/components/student-home/LocalizedDate';
 
 export function SubjectName({ space }: { space: UserSpace }) {
   if (!space.subject) return null;
-  return space.subject.nameKey ? <T k={space.subject.nameKey} /> : <>{space.subject.moduleId}</>;
+  // Chave do dicionário → título do curso (dados) → NADA. O moduleId
+  // cru ("fam-a320-m04") é código interno e nunca chega ao aluno
+  // (QA logado, 21/dez/2026).
+  if (space.subject.nameKey) return <T k={space.subject.nameKey} />;
+  if (space.subject.nameText) return <>{space.subject.nameText}</>;
+  return null;
 }
 
 /** Linha de progresso de conteúdo: seen e mastered rotulados em separado. */
@@ -31,7 +36,11 @@ export function ContentLine({ space }: { space: UserSpace }) {
           <T k="stSeenOf" vars={{ seen: String(s.seen), total: String(s.total) }} />{' '}
         </>
       )}
-      {s.total === null && <>{s.seen} seen </>}
+      {s.total === null && (
+        <>
+          <T k="stSeenOnly" vars={{ seen: String(s.seen) }} />{' '}
+        </>
+      )}
       {s.masteredPct !== null && <T k="stMastered" vars={{ pct: String(s.masteredPct) }} />}
     </p>
   );
@@ -81,7 +90,7 @@ export function SpaceCard({ space, quiet = false }: { space: UserSpace; quiet?: 
         <Image src={d.emblem} alt="" width={40} height={40} className="h-10 w-10 shrink-0" aria-hidden />
         <div className="min-w-0">
           <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">{d.name}</div>
-          <div className="truncate text-xs text-[#64748b]">
+          <div className="line-clamp-2 text-xs text-[#64748b]">
             {d.metaKey ? <T k={d.metaKey as DictKey} /> : d.meta}
           </div>
         </div>

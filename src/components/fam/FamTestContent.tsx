@@ -114,7 +114,9 @@ export default function FamTestContent({
         <AdvancedEngine
           moduleId={`fam-${course.slug}-m${mod.id}`}
           moduleTitle={title}
-          moduleDescription={`${t('fmTestDescA')} ${mod.id}${t('fmTestDescB')}`}
+          moduleDescription={t('fmTestDesc')
+            .replace('{course}', course.title)
+            .replace('{id}', mod.id)}
           sections={sections}
           backHref={ROUTES.famCourse(course.slug)}
           backLabel={t('fmBackToCourse')}
@@ -122,20 +124,17 @@ export default function FamTestContent({
         />
       ) : loadError ? (
         <div className="p-4 md:p-8 space-y-3">
-          <p className="text-sm text-[#334155]">
-            The questions could not be loaded. Please check your connection
-            and try again.
-          </p>
+          <p className="text-sm text-[#334155]">{t('rgLoadError')}</p>
           <button
             type="button"
             onClick={() => window.location.reload()}
             className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white hover:bg-[#122e56]"
           >
-            Reload
+            {t('rgReload')}
           </button>
         </div>
       ) : (
-        <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
+        <div className="p-4 md:p-8 text-sm text-[#334155]">{t('fbLoading')}</div>
       )}
     </FamGate>
   );

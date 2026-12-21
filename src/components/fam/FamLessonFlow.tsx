@@ -67,10 +67,12 @@ export default function FamLessonFlow({
     () => sections.filter((s) => s.topicCode !== null),
     [sections],
   );
-  const titledIds = useMemo(
-    () => sections.filter((s) => s.title).map((s) => s.id),
-    [sections],
-  );
+  // O total de conclusões conta SÓ aulas de verdade (secções com
+  // topicCode = títulos "Lesson N.M"): o glossário e as pontes têm
+  // título mas não são aulas — o módulo 00 do HF1 dizia "4 aulas" no
+  // cabeçalho e contava "0/5" no progresso (QA logado, 21/dez/2026 —
+  // P1.8).
+  const lessonIds = useMemo(() => lessons.map((s) => s.id), [lessons]);
 
   useEffect(() => {
     const rec = loadLessonTests(courseSlug, moduleId);
@@ -97,8 +99,8 @@ export default function FamLessonFlow({
     const done = new Set(rec.done);
     done.add(section.id);
     saveLessonsDone(courseSlug, moduleId, {
-      total: titledIds.length,
-      done: [...done].filter((id) => titledIds.includes(id)),
+      total: lessonIds.length,
+      done: [...done].filter((id) => lessonIds.includes(id)),
     });
     window.dispatchEvent(new CustomEvent('fam:lessonsDoneChanged'));
   }

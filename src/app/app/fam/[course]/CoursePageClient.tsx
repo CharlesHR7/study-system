@@ -215,7 +215,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                     <Badge className="border-[#d7dee8] bg-white text-[#0b1e3a]" variant="outline">
                       …
                     </Badge>
-                  ) : m.free ? (
+                  ) : m.free && !premium ? (
                     <Badge
                       className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]"
                       variant="outline"

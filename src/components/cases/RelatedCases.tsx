@@ -51,8 +51,8 @@ export default function RelatedCases({ courseSlug }: { courseSlug: string }) {
               <img
                 src={c.imageUrl}
                 alt={c.imageCaption ?? c.title}
-                className="h-36 w-full object-cover"
-                loading="lazy"
+                className="h-36 w-full bg-[#e6ebf1] object-cover"
+                loading="eager"
               />
             ) : null}
             <div className="space-y-1.5 p-4">

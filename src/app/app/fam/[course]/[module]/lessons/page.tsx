@@ -114,7 +114,11 @@ export default async function FamLessonsPage({
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
               {isTrainingCourse(course) ? <T k="trChip" /> : 'FAM One'} · {course.title} ·{' '}
               <T k="fmModule" /> {mod.id}
-              {mod.free ? (
+              {/* "AMOSTRA GRÁTIS" só quando o acesso É amostra (QA
+                  logado, 21/dez/2026 — P1-H): quem tem o curso
+                  completo não vê o selo de amostra na mesma página
+                  que diz "Curso completo desbloqueado". */}
+              {mod.free && access?.famTiers[course.product] !== 'premium' ? (
                 <>
                   {' '}
                   · <T k="fmFreeSample" />
@@ -166,13 +170,24 @@ export default async function FamLessonsPage({
         <FamProgressSync courseSlug={course.slug} />
 
         {/* Module progress: mark lessons done + module test state.
-            Feeds the FAM course-completion rule (wings pin). */}
+            Feeds the FAM course-completion rule (wings pin).
+            QA logado, 21/dez/2026 (P1.8/P1.9): o tracker conta SÓ
+            aulas ("Lesson N.M") — o glossário titulava e inflava o
+            total (4 aulas → "0/5") — e nos cursos Training rende em
+            modo 'status' (sem a lista): a lista única de aulas é a
+            do FamLessonFlow, um controlo por destino. */}
         <FamLessonTracker
           courseSlug={course.slug}
           moduleId={mod.id}
-          sections={displaySections
-            .filter((s) => s.title)
-            .map((s) => ({ id: s.id, title: s.title! }))}
+          variant={isTrainingCourse(course) ? 'status' : 'full'}
+          sections={(() => {
+            const titled = displaySections.filter((s) => s.title);
+            const lessonsOnly = titled.filter((s) => /^Lesson\s+\d+\.\d+/.test(s.title!));
+            return (lessonsOnly.length > 0 ? lessonsOnly : titled).map((s) => ({
+              id: s.id,
+              title: s.title!,
+            }));
+          })()}
         />
 
         {/* Lesson sections. Nos cursos Training, a progressão é por

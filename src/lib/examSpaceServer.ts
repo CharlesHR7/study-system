@@ -124,6 +124,7 @@ export async function getExamSpace(user: SessionUser, def: SpaceDef): Promise<Us
         subject = {
           moduleId: agg.moduleId,
           nameKey: progressModule(agg.world, agg.moduleId)?.nameKey ?? null,
+          nameText: null,
           seen: agg.seen,
           total: agg.total,
           masteredPct: agg.masteredPct,
@@ -136,6 +137,7 @@ export async function getExamSpace(user: SessionUser, def: SpaceDef): Promise<Us
         subject = {
           moduleId: agg.moduleId,
           nameKey: progressModule(agg.world, agg.moduleId)?.nameKey ?? null,
+          nameText: null,
           seen: agg.seen,
           total: agg.total,
           masteredPct: agg.masteredPct,

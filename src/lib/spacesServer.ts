@@ -39,9 +39,26 @@ import {
 export interface SpaceSubject {
   moduleId: string;
   nameKey: DictKey | null;
+  /**
+   * Nome legível vindo dos dados do curso (módulos FAM/Training), para
+   * quando não há chave de dicionário: o cartão mostrava o moduleId cru
+   * ("fam-a320-m04") ao aluno (QA logado, 21/dez/2026). Sem nameKey nem
+   * nameText, a linha do nome NÃO se rende — código interno nunca.
+   */
+  nameText: string | null;
   seen: number;
   total: number | null;
   masteredPct: number | null;
+}
+
+/** Título do módulo FAM/Training a partir do moduleId de progresso
+ * ("fam-a320-m04" → curso product "a320", módulo num 4). */
+function famSubjectName(moduleId: string): string | null {
+  const m = moduleId.match(/^fam-(.+)-m(\d+)$/);
+  if (!m) return null;
+  const course = FAM_COURSES.find((c) => c.product === m[1]);
+  const mod = course?.modules.find((mm) => mm.num === parseInt(m[2], 10));
+  return mod?.title ?? null;
 }
 
 export interface SpaceExam {
@@ -188,6 +205,7 @@ export async function getUserSpaces(user: SessionUser): Promise<StudentHomeModel
           subject = {
             moduleId: agg.moduleId,
             nameKey: progressModule(agg.world, agg.moduleId)?.nameKey ?? null,
+            nameText: famSubjectName(agg.moduleId),
             seen: agg.seen,
             total: agg.total,
             masteredPct: agg.masteredPct,
@@ -200,6 +218,7 @@ export async function getUserSpaces(user: SessionUser): Promise<StudentHomeModel
         subject = {
           moduleId: agg.moduleId,
           nameKey: progressModule(agg.world, agg.moduleId)?.nameKey ?? null,
+          nameText: famSubjectName(agg.moduleId),
           seen: agg.seen,
           total: agg.total,
           masteredPct: agg.masteredPct,

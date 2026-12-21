@@ -100,7 +100,10 @@ function ItemLink({
           : 'text-[#475569] hover:bg-[#f7f8fa] hover:text-[#0d213f]'
       }`}
     >
-      <span className="min-w-0 truncate">{item.label}</span>
+      {/* Sem truncate (QA logado, 21/dez/2026 — P2.11): rótulos longos
+          ("Os meus espaços de apre…") cortavam a meio da palavra; o
+          texto quebra em duas linhas e respira. */}
+      <span className="min-w-0 leading-snug">{item.label}</span>
     </Link>
   );
 }
@@ -307,7 +310,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
 
       {/* Recursos da casa — Instruções + Ajuda, grupo final pequeno */}
       <div className="mt-5">
-        <GroupHead title={t('chResources')} tag="HOUSE" />
+        <GroupHead title={t('chResources')} tag={t('sbTagHouse')} />
         <div className="space-y-0.5">
           {houseHelp.map((item) => (
             <ItemLink key={`house:${item.href}:${item.label}`} item={item} pathname={pathname} />
@@ -374,16 +377,26 @@ export default function AppSidebar({ collapsed = false }: { collapsed?: boolean 
           animação) e fica inert — fora da ordem de tabulação e da
           árvore de acessibilidade. Aberta, é exactamente o cartão de
           sempre (paridade de destinos intacta). */}
+      {/* QA logado, 21/dez/2026 (P2.13): o invólucro no layout já é
+          sticky (top-24) e contém o botão SidebarToggle ACIMA deste
+          cartão; com o sticky próprio também activo em desktop, o
+          cartão deslizava dentro do invólucro até à altura do botão
+          e a pílula "Menu" cortava o topo da sidebar. Correção: em
+          lg o top do sticky próprio é neutralizado (lg:top-auto) —
+          quem fixa a zona é o invólucro, o cartão acompanha sem
+          deslizar por cima do botão — e a altura máxima conta com
+          o botão. As classes base ficam (o sticky continua a ser o
+          mecanismo em qualquer contexto sem invólucro). */}
       <aside
         aria-label={t('sbMyHangar')}
         aria-hidden={collapsed || undefined}
-        className={`sticky top-24 hidden shrink-0 overflow-hidden transition-all duration-300 ease-in-out lg:block ${
+        className={`sticky top-24 hidden shrink-0 overflow-hidden transition-all duration-300 ease-in-out lg:top-auto lg:block ${
           collapsed ? 'w-0 opacity-0' : 'w-[264px] opacity-100'
         }`}
       >
         <div
           inert={collapsed}
-          className={`max-h-[calc(100vh-7.5rem)] w-[264px] overflow-y-auto rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm transition-transform duration-300 ease-in-out ${
+          className={`max-h-[calc(100dvh-11rem)] w-[264px] overflow-y-auto rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm transition-transform duration-300 ease-in-out ${
             collapsed ? '-translate-x-6' : 'translate-x-0'
           }`}
         >
