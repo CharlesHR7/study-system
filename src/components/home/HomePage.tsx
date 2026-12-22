@@ -171,6 +171,8 @@ type Dict = {
   faaFreeLink: string;
   faqTitle: string;
   faq: { q: string; a: string }[];
+  langQ: string;
+  langA: string;
   finalTitle: string;
   finalSub: string;
   finalBtn: string;
@@ -405,6 +407,8 @@ const PT: Dict = {
       a: 'Nos passes únicos, tens **7 dias de reembolso total**. Nos mensais, o reembolso vai até ao fim do período já pago. Sem letras pequenas.',
     },
   ],
+  langQ: 'Porque é que os cursos e as questões são em inglês?',
+  langA: 'Porque a **prova é em inglês**. Treinas com a **fraseologia real do exame** — no dia da prova, nenhuma pergunta te apanha de surpresa. A interface fala a tua língua: navegas em português, e o conteúdo prepara-te para a prova verdadeira. (No Canadá, a prova da Transport Canada é bilingue: inglês e francês.) E recomendamos: quando te sentires pronto, muda também a interface para a língua da prova — essa **imersão** diária no ambiente do exame reforça a preparação. (Os cursos ANAC são em português, porque a prova da ANAC é em português.)',
   finalTitle: 'Entra pronto.',
   finalSub: 'Passes desde **{price}** · acesso imediato',
   finalBtn: 'Escolher a minha casa',
@@ -639,6 +643,8 @@ const EN: Dict = {
       a: 'On one-time passes, you have a **full 7-day refund**. On monthly plans, the refund runs to the end of the period already paid. No fine print.',
     },
   ],
+  langQ: 'Why are the courses and questions in English?',
+  langA: 'Because the **exam is in English**. You train with the **real wording of the test**, so on exam day no question catches you off guard. The interface speaks your language — you browse in your own language while the content prepares you for the real exam. (In Canada, the Transport Canada exam is bilingual: English and French.) And our recommendation: when you feel ready, switch the interface to the exam’s language too — that daily **immersion** in the exam’s environment strengthens your preparation. (ANAC courses are in Portuguese, because the ANAC exam is in Portuguese.)',
   finalTitle: 'Walk in ready.',
   finalSub: 'Passes from **{price}** · instant access',
   finalBtn: 'Choose my house',
@@ -873,6 +879,8 @@ const ES: Dict = {
       a: 'En los pases únicos, tienes **7 días de reembolso total**. En los mensuales, el reembolso va hasta el fin del período ya pagado. Sin letra pequeña.',
     },
   ],
+  langQ: '¿Por qué los cursos y las preguntas están en inglés?',
+  langA: 'Porque el **examen es en inglés**. Practicas con la **redacción real de la prueba**, así el día del examen ninguna pregunta te toma por sorpresa. La interfaz habla tu idioma: navegas en español mientras el contenido te prepara para el examen verdadero. (En Canadá, el examen de Transport Canada es bilingüe: inglés y francés.) Y una recomendación: cuando te sientas listo, cambia también la interfaz al idioma del examen — esa **inmersión** diaria en el ambiente de la prueba refuerza tu preparación. (Los cursos de ANAC están en portugués, porque el examen de ANAC es en portugués.)',
   finalTitle: 'Entra listo.',
   finalSub: 'Pases desde **{price}** · acceso inmediato',
   finalBtn: 'Elegir mi casa',
@@ -1107,6 +1115,8 @@ const FR: Dict = {
       a: 'Sur les pass uniques, vous avez **7 jours de remboursement total**. Sur les mensuels, le remboursement court jusqu’à la fin de la période déjà payée. Sans petits caractères.',
     },
   ],
+  langQ: 'Pourquoi les cours et les questions sont-ils en anglais ?',
+  langA: 'Parce que l’**examen est en anglais**. Vous vous entraînez avec la **formulation réelle de l’épreuve** : le jour de l’examen, aucune question ne vous prend au dépourvu. L’interface parle votre langue : vous naviguez en français, pendant que le contenu vous prépare au véritable examen. (Au Canada, l’examen de Transports Canada est bilingue : anglais et français.) Et notre recommandation : quand vous vous sentez prêt, basculez aussi l’interface dans la langue de l’examen — cette **immersion** quotidienne dans l’environnement de l’épreuve renforce votre préparation. (Les cours ANAC sont en portugais, parce que l’examen de l’ANAC est en portugais.)',
   finalTitle: 'Entrez prêt.',
   finalSub: 'Pass dès **{price}** · accès immédiat',
   finalBtn: 'Choisir ma maison',
@@ -1704,6 +1714,10 @@ export default function HomePage({
                 <p className="max-w-[66ch] pb-5 text-[15.5px] leading-relaxed text-[#51637c] [&_strong]:text-[#122540]">{rich(f.a)}</p>
               </details>
             ))}
+          </div>
+          <div className="mt-3 rounded-[14px] border border-[#e3ddcb] bg-[#f59e0b]/[0.08] px-5 py-5">
+            <h3 className="font-display text-[16.5px] font-extrabold text-[#122540]">{d.langQ}</h3>
+            <p className="mt-1.5 max-w-[66ch] text-[15.5px] leading-relaxed text-[#51637c] [&_strong]:text-[#122540]">{rich(d.langA)}</p>
           </div>
         </section>
 

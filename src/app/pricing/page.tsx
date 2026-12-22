@@ -1359,6 +1359,13 @@ export default function PricingPage() {
           </div>
         </HousePanel>
 
+        <HousePanel className="p-6">
+          <div className="space-y-2">
+            <div className="text-[#0b1e3a] font-semibold">{t('prLangTitle')}</div>
+            <p className="text-sm text-[#334155] max-w-3xl">{t('prLangBody')}</p>
+          </div>
+        </HousePanel>
+
         <SupportBlock />
 
         <div className="flex items-center justify-between text-sm text-[#64748b]">
