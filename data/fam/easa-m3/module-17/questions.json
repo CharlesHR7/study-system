@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "f = (8/2) × rev/s → rev/s = 100 → 6,000 RPM.",
+   "whyOthersAreWrong": {
+    "B": "That would be a 4-pole machine's speed for 400 Hz.",
+    "C": "That gives 4 × 53.3 ≈ 213 Hz — not 400.",
+    "D": "That confuses frequency with rotational speed."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "6,000 RPM"
+   },
+   {
+    "id": "B",
+    "text": "12,000 RPM"
+   },
+   {
+    "id": "C",
+    "text": "3,200 RPM"
+   },
+   {
+    "id": "D",
+    "text": "400 RPM"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "f = (8/2) × rev/s → rev/s = 100 → 6,000 RPM.",
+    "topic": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "status": "draft",
+  "stem": "An 8-pole alternator must produce 400 Hz. Its required speed is:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Rotating Loop: How an Alternator Makes Its Waveform",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.1",
+    "title": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Induction follows the rate of flux cutting; parallel motion cuts nothing.",
+   "whyOthersAreWrong": {
+    "A": "That is the maximum-EMF position.",
+    "C": "At 90° (sides crossing the field) EMF is at its peak.",
+    "D": "Field strength scales the EMF; the zero is a position, not a strength."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its sides cut the flux at maximum rate"
+   },
+   {
+    "id": "B",
+    "text": "Its sides move parallel to the flux, cutting none"
+   },
+   {
+    "id": "C",
+    "text": "The loop is at 90 degrees to the field"
+   },
+   {
+    "id": "D",
+    "text": "The field is at its strongest"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Induction follows the rate of flux cutting; parallel motion cuts nothing.",
+    "topic": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "status": "draft",
+  "stem": "The EMF of a rotating loop is zero when:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Rotating Loop: How an Alternator Makes Its Waveform",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.1",
+    "title": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "An alternator wants AC as generated; nothing needs rectifying or reversing.",
+   "whyOthersAreWrong": {
+    "A": "That is the commutator's DC-machine duty.",
+    "B": "Frequency is set by poles and speed, not the rings.",
+    "D": "Regulation is done through the field, not the rings."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rectify the output to DC"
+   },
+   {
+    "id": "B",
+    "text": "Increase the frequency"
+   },
+   {
+    "id": "C",
+    "text": "Pass the winding's AC out unchanged — continuous rings, no segment switching"
+   },
+   {
+    "id": "D",
+    "text": "Regulate the voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "An alternator wants AC as generated; nothing needs rectifying or reversing.",
+    "topic": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "status": "draft",
+  "stem": "Slip rings, unlike a commutator:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Rotating Loop: How an Alternator Makes Its Waveform",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.1",
+    "title": "The Rotating Loop: How an Alternator Makes Its Waveform"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Power from fixed terminals, small field current across any rings — reliability and cooling both win.",
+   "whyOthersAreWrong": {
+    "A": "Both constructions produce AC; rectification is separate.",
+    "B": "The field still needs DC — from an exciter or through small rings.",
+    "C": "Both constructions use cores and flux paths."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "It produces DC directly"
+   },
+   {
+    "id": "B",
+    "text": "It needs no field supply at all"
+   },
+   {
+    "id": "C",
+    "text": "It eliminates the need for a core"
+   },
+   {
+    "id": "D",
+    "text": "The heavy output winding is stationary (no high-power sliding contacts), and the rotating field is light and easily excited"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Power from fixed terminals, small field current across any rings — reliability and cooling both win.",
+    "topic": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "status": "draft",
+  "stem": "Aircraft main alternators use the revolving-field construction chiefly because:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Revolving Armature and Revolving Field Generators",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.2",
+    "title": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "No brushes anywhere: the exciter's armature and the rectifier rotate with the field they feed.",
+   "whyOthersAreWrong": {
+    "B": "That is the brushed revolving-field arrangement the brushless design replaces.",
+    "C": "Battery field flashing may start some machines, but running excitation is the exciter's.",
+    "D": "Permanent magnets serve small PMGs; the main field is wound and controlled."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "An exciter on the same shaft, its AC output rectified by rotating diodes"
+   },
+   {
+    "id": "B",
+    "text": "Slip rings and carbon brushes"
+   },
+   {
+    "id": "C",
+    "text": "The battery, through the airframe"
+   },
+   {
+    "id": "D",
+    "text": "Permanent magnets only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "No brushes anywhere: the exciter's armature and the rectifier rotate with the field they feed.",
+    "topic": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a brushless alternator, the main field is supplied by:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Revolving Armature and Revolving Field Generators",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.2",
+    "title": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Sliding contacts carrying main power are the design's weakness.",
+   "whyOthersAreWrong": {
+    "A": "It produces the same waveform; delivery is the problem.",
+    "C": "Its field exists — stationary — around the rotating armature.",
+    "D": "Speed follows poles and frequency for any construction."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cannot produce a sine wave"
+   },
+   {
+    "id": "B",
+    "text": "The full output current must cross slip rings and brushes — wear, sparking and insulation difficulty on a rotating winding"
+   },
+   {
+    "id": "C",
+    "text": "It has no field winding"
+   },
+   {
+    "id": "D",
+    "text": "It must run at exactly 400 RPM"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Sliding contacts carrying main power are the design's weakness.",
+    "topic": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "status": "draft",
+  "stem": "The revolving-armature alternator's main drawback at high power is:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Revolving Armature and Revolving Field Generators",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.2",
+    "title": "Revolving Armature and Revolving Field Generators"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Mixed single- and three-phase loads need the neutral star offers.",
+   "whyOthersAreWrong": {
+    "A": "Frequency comes from poles and speed, not connection.",
+    "B": "No connection of an alternator gives DC without rectification.",
+    "D": "Star machines need voltage regulation like any other."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Higher frequency"
+   },
+   {
+    "id": "B",
+    "text": "DC output"
+   },
+   {
+    "id": "C",
+    "text": "A neutral point and two usable voltages (115 V phase, 200 V line) for mixed loads"
+   },
+   {
+    "id": "D",
+    "text": "Freedom from regulation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Mixed single- and three-phase loads need the neutral star offers.",
+    "topic": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "status": "draft",
+  "stem": "Aircraft main alternators are usually star-connected because star provides:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Single, Two and Three Phase Alternators; Star and Delta",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.3",
+    "title": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Delta: V_L = V_ph (and I_L = √3 × I_ph) — the mirror of star.",
+   "whyOthersAreWrong": {
+    "A": "That is star's voltage relation.",
+    "B": "No connection multiplies voltage by three.",
+    "C": "No standard connection halves the voltage."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "√3 × phase voltage"
+   },
+   {
+    "id": "B",
+    "text": "Three times phase voltage"
+   },
+   {
+    "id": "C",
+    "text": "Half the phase voltage"
+   },
+   {
+    "id": "D",
+    "text": "Phase voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Delta: V_L = V_ph (and I_L = √3 × I_ph) — the mirror of star.",
+    "topic": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a delta-connected alternator, line voltage equals:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Single, Two and Three Phase Alternators; Star and Delta",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.3",
+    "title": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Main power went three-phase; two-phase remains in instruments.",
+   "whyOthersAreWrong": {
+    "B": "Main AC generation is three-phase.",
+    "C": "Charging is DC work done by TRUs and chargers.",
+    "D": "Starting is DC or pneumatic, not two-phase AC."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Instrument and servo applications (e.g. synchros)"
+   },
+   {
+    "id": "B",
+    "text": "Main power generation"
+   },
+   {
+    "id": "C",
+    "text": "Battery charging"
+   },
+   {
+    "id": "D",
+    "text": "Engine starting"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Main power went three-phase; two-phase remains in instruments.",
+    "topic": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "status": "draft",
+  "stem": "Two-phase systems survive in aircraft mainly in:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Single, Two and Three Phase Alternators; Star and Delta",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.3",
+    "title": "Single, Two and Three Phase Alternators; Star and Delta"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "No field winding means no field control; regulation, if needed, is external.",
+   "whyOthersAreWrong": {
+    "A": "There is no field current to vary.",
+    "C": "PMGs are AC machines with no commutator.",
+    "D": "Load affects any source slightly, but it is not a control method."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A voltage regulator varying its field current"
+   },
+   {
+    "id": "B",
+    "text": "Nothing in the machine — flux is fixed by the magnets, so voltage follows speed"
+   },
+   {
+    "id": "C",
+    "text": "Its commutator"
+   },
+   {
+    "id": "D",
+    "text": "The load connected to it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "No field winding means no field control; regulation, if needed, is external.",
+    "topic": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "status": "draft",
+  "stem": "A permanent magnet generator's output voltage is controlled by:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "Permanent Magnet Generators and the Constant-Frequency Problem",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.4",
+    "title": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The referee must not depend on the players — independence is the design point.",
+   "whyOthersAreWrong": {
+    "A": "Cost is not the reason; independence is.",
+    "B": "A PMG produces AC and serves control power, not battery charging.",
+    "D": "It is far too small; it powers control, not the bus."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the cheapest possible supply"
+   },
+   {
+    "id": "B",
+    "text": "It produces DC for the batteries"
+   },
+   {
+    "id": "C",
+    "text": "It powers the protection independently of the main system it supervises"
+   },
+   {
+    "id": "D",
+    "text": "It replaces the main alternator in an emergency"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "The referee must not depend on the players — independence is the design point.",
+    "topic": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "status": "draft",
+  "stem": "A dedicated PMG is fitted to supply a generator control unit because:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "Permanent Magnet Generators and the Constant-Frequency Problem",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.4",
+    "title": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Frequency follows alternator speed; the CSD holds the speed constant.",
+   "whyOthersAreWrong": {
+    "A": "They can — at variable frequency, which classical buses reject.",
+    "B": "Voltage is governed by the field/regulator, not the drive.",
+    "C": "Conversion is the TRU's job; the CSD governs speed."
+   }
+  },
+  "id": "FAM-EASA-M3-M17-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alternators cannot be driven directly by engines"
+   },
+   {
+    "id": "B",
+    "text": "It increases the alternator's voltage"
+   },
+   {
+    "id": "C",
+    "text": "It converts AC to DC"
+   },
+   {
+    "id": "D",
+    "text": "Bus frequency must stay at 400 Hz while engine speed varies with thrust"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.17",
+    "note": "Frequency follows alternator speed; the CSD holds the speed constant.",
+    "topic": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "status": "draft",
+  "stem": "The constant-speed drive exists because:",
+  "tags": [
+   "B1:2",
+   "3.17"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M3 - 3.17 AC Generators",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "Permanent Magnet Generators and the Constant-Frequency Problem",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M3 - 3.17 AC Generators"
+   },
+   {
+    "code": "17.4",
+    "title": "Permanent Magnet Generators and the Constant-Frequency Problem"
+   }
+  ],
+  "version": 1
+ }
+]

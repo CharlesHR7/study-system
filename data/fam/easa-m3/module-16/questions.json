@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Choke and reservoir capacitor form a low pass network between rectifier and load.",
+   "whyOthersAreWrong": {
+    "B": "A high pass would pass the ripple and block the DC — the opposite of smoothing.",
+    "C": "Band stop removes a band in the middle of a range, not everything above DC.",
+    "D": "The supply wants DC only, not a band of frequencies."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low pass — it passes the DC and attenuates the AC ripple"
+   },
+   {
+    "id": "B",
+    "text": "High pass"
+   },
+   {
+    "id": "C",
+    "text": "Band stop"
+   },
+   {
+    "id": "D",
+    "text": "Band pass"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Choke and reservoir capacitor form a low pass network between rectifier and load.",
+    "topic": "Low Pass and High Pass Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "The smoothing circuit of a DC power supply is which kind of filter?",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Low Pass and High Pass Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.1",
+    "title": "Low Pass and High Pass Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "X_C = 1/(2πfC) — the frequency dependence does the filtering.",
+   "whyOthersAreWrong": {
+    "A": "Capacitors pass AC increasingly well as frequency rises.",
+    "C": "Resistance is frequency-independent; the capacitor does the selecting.",
+    "D": "The mechanism is reactance, not attraction."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Capacitors block all AC"
+   },
+   {
+    "id": "B",
+    "text": "The capacitor's reactance is high at low frequencies (blocking them) and low at high frequencies (passing them)"
+   },
+   {
+    "id": "C",
+    "text": "The resistor changes value with frequency"
+   },
+   {
+    "id": "D",
+    "text": "High frequencies are attracted to capacitors"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "X_C = 1/(2πfC) — the frequency dependence does the filtering.",
+    "topic": "Low Pass and High Pass Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "A series capacitor with a shunt resistor forms a high pass filter because:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Low Pass and High Pass Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.1",
+    "title": "Low Pass and High Pass Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The same 0.707 as the RMS ratio — the half-power point of the filter.",
+   "whyOthersAreWrong": {
+    "A": "Attenuation is gradual; cut-off is a defined convention, not extinction.",
+    "B": "Cut-off is a property of the filter's values, not a fraction of any input.",
+    "D": "No such definition exists for cut-off."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Zero"
+   },
+   {
+    "id": "B",
+    "text": "Half the input frequency"
+   },
+   {
+    "id": "C",
+    "text": "0.707 of its pass-band value (the −3 dB point)"
+   },
+   {
+    "id": "D",
+    "text": "Twice the resonant frequency"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "The same 0.707 as the RMS ratio — the half-power point of the filter.",
+    "topic": "Low Pass and High Pass Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "Cut-off frequency is conventionally the point where the output falls to:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Low Pass and High Pass Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.1",
+    "title": "Low Pass and High Pass Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Tuning is repositioning the pass band; selectivity is its narrowness.",
+   "whyOthersAreWrong": {
+    "A": "A low pass would keep everything below a frequency, not one channel.",
+    "B": "Stopping one band cannot isolate a channel from both sides.",
+    "C": "A high pass keeps everything above a frequency — again, not one channel."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low pass filters alone"
+   },
+   {
+    "id": "B",
+    "text": "Band stop filters"
+   },
+   {
+    "id": "C",
+    "text": "High pass filters"
+   },
+   {
+    "id": "D",
+    "text": "Band pass filters, moved to the wanted channel"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Tuning is repositioning the pass band; selectivity is its narrowness.",
+    "topic": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "A radio receiver's tuning selects one station from the whole spectrum using chiefly:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Band Pass and Band Stop Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.2",
+    "title": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The notch kills a narrow band and passes the spectrum on both sides.",
+   "whyOthersAreWrong": {
+    "B": "That would remove everything above its cut-off, signal included.",
+    "C": "That would keep only a band — the opposite surgery.",
+    "D": "That removes lows wholesale, not one tone."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Band stop (notch)"
+   },
+   {
+    "id": "B",
+    "text": "Low pass"
+   },
+   {
+    "id": "C",
+    "text": "Band pass"
+   },
+   {
+    "id": "D",
+    "text": "High pass"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "The notch kills a narrow band and passes the spectrum on both sides.",
+    "topic": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "To remove a single interfering tone while keeping the rest of a signal, the filter is:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Band Pass and Band Stop Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.2",
+    "title": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The tank's high resonant impedance in series is the classic trap.",
+   "whyOthersAreWrong": {
+    "A": "Its action is centred on one frequency, not a low band.",
+    "C": "Passive LC networks cannot amplify.",
+    "D": "It is a high impedance at resonance and low elsewhere."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "A low pass filter"
+   },
+   {
+    "id": "B",
+    "text": "A band stop element — its impedance peaks at resonance, blocking that frequency"
+   },
+   {
+    "id": "C",
+    "text": "An amplifier"
+   },
+   {
+    "id": "D",
+    "text": "A short circuit at all frequencies"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "The tank's high resonant impedance in series is the classic trap.",
+    "topic": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "A parallel LC circuit at resonance, placed in series in a signal line, acts as:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Band Pass and Band Stop Filters",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.2",
+    "title": "Band Pass and Band Stop Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "RPM-tracking pitch fingerprints the alternator; the filter should have removed its ripple.",
+   "whyOthersAreWrong": {
+    "A": "Correct filtering would not pass the whine.",
+    "B": "Microphones do not generate RPM-tracking hum.",
+    "D": "Power factor does not write pitch into audio."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "A band pass filter correctly tuned"
+   },
+   {
+    "id": "B",
+    "text": "The microphone's piezoelectric element"
+   },
+   {
+    "id": "C",
+    "text": "Alternator ripple reaching the audio system — a supply filtering (low pass) failure"
+   },
+   {
+    "id": "D",
+    "text": "Excessive power factor"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "RPM-tracking pitch fingerprints the alternator; the filter should have removed its ripple.",
+    "topic": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "status": "draft",
+  "stem": "Audio hum whose pitch rises with engine RPM most likely indicates:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Filters at Work: Power Supplies, Radios and Interference",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.3",
+    "title": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Band-specific deafness points at the band-specific network.",
+   "whyOthersAreWrong": {
+    "A": "Supply faults disturb all bands alike.",
+    "B": "Audio-stage faults do not select RF bands.",
+    "C": "Aerial finish does not select bands."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The power supply's smoothing capacitor"
+   },
+   {
+    "id": "B",
+    "text": "A failed notch filter in the audio stage"
+   },
+   {
+    "id": "C",
+    "text": "The aerial's colour"
+   },
+   {
+    "id": "D",
+    "text": "A fault in that band's preselector (band pass) filtering"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Band-specific deafness points at the band-specific network.",
+    "topic": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "status": "draft",
+  "stem": "A receiver that is deaf on one band but normal on others suggests:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Filters at Work: Power Supplies, Radios and Interference",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.3",
+    "title": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The sub-module's whole content in one breath — operation and application.",
+   "whyOthersAreWrong": {
+    "B": "Only low pass behaviour resembles that; the others differ.",
+    "C": "They are opposites: keep the middle versus kill the middle.",
+    "D": "Passive filters attenuate; they never amplify."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low pass keeps lows; high pass keeps highs; band pass keeps a middle band; band stop rejects a middle band"
+   },
+   {
+    "id": "B",
+    "text": "All four pass DC and block AC"
+   },
+   {
+    "id": "C",
+    "text": "Band pass and band stop are the same circuit"
+   },
+   {
+    "id": "D",
+    "text": "Filters amplify their pass bands"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "The sub-module's whole content in one breath — operation and application.",
+    "topic": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "status": "draft",
+  "stem": "The four filter families, in one line each, are:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Filters at Work: Power Supplies, Radios and Interference",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.3",
+    "title": "Filters at Work: Power Supplies, Radios and Interference"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Slope is bought with sections; nothing about a passive filter is free.",
+   "whyOthersAreWrong": {
+    "A": "Cliffs are not available from passive networks.",
+    "C": "Passive filters only attenuate.",
+    "D": "Cut-off defines every filter, whatever its order."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Makes the cut-off infinitely sharp at no cost"
+   },
+   {
+    "id": "B",
+    "text": "Steepens the attenuation slope beyond cut-off, at the price of size, cost and insertion loss"
+   },
+   {
+    "id": "C",
+    "text": "Amplifies the pass band"
+   },
+   {
+    "id": "D",
+    "text": "Removes the need for cut-off frequency"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Slope is bought with sections; nothing about a passive filter is free.",
+    "topic": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Increasing a passive filter's order (more sections) chiefly:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Choosing a Filter: Cut-Off, Order and Honest Limits",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.4",
+    "title": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Filters treat frequencies, not causes; the cause continues to grow behind them.",
+   "whyOthersAreWrong": {
+    "A": "That defers a worsening fault.",
+    "B": "Removing designed filtering is not diagnosis.",
+    "D": "Fuses protect against current, not interference."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Be accepted as the complete repair in all cases"
+   },
+   {
+    "id": "B",
+    "text": "Be removed so the fault can be heard"
+   },
+   {
+    "id": "C",
+    "text": "Be accompanied by investigation of the interference's source"
+   },
+   {
+    "id": "D",
+    "text": "Be replaced by a larger fuse"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Filters treat frequencies, not causes; the cause continues to grow behind them.",
+    "topic": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "status": "draft",
+  "stem": "A filter fitted to hide worsening interference in a maintenance context should:",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Choosing a Filter: Cut-Off, Order and Honest Limits",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.4",
+    "title": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Passive slopes are gradual; near-cliff demands need many sections or active/digital filtering.",
+   "whyOthersAreWrong": {
+    "A": "A routine low pass duty.",
+    "B": "A routine band pass duty.",
+    "C": "A routine notch duty."
+   }
+  },
+  "id": "FAM-EASA-M3-M16-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Passing DC while reducing 400 Hz ripple"
+   },
+   {
+    "id": "B",
+    "text": "Selecting one radio channel from its neighbours"
+   },
+   {
+    "id": "C",
+    "text": "Removing one interference tone"
+   },
+   {
+    "id": "D",
+    "text": "Full pass at one frequency and total rejection at a very close frequency (a cliff edge)"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.16",
+    "note": "Passive slopes are gradual; near-cliff demands need many sections or active/digital filtering.",
+    "topic": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which demand exceeds what a simple passive filter can deliver?",
+  "tags": [
+   "B1:1",
+   "3.16"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M3 - 3.16 Filters",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Choosing a Filter: Cut-Off, Order and Honest Limits",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M3 - 3.16 Filters"
+   },
+   {
+    "code": "16.4",
+    "title": "Choosing a Filter: Cut-Off, Order and Honest Limits"
+   }
+  ],
+  "version": 1
+ }
+]

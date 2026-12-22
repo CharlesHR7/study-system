@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "n_s = 120 × 400 ÷ 6 = 8,000 RPM.",
+   "whyOthersAreWrong": {
+    "B": "That is a 4-pole machine's synchronous speed at 400 Hz.",
+    "C": "That would be 12 poles at 400 Hz.",
+    "D": "Frequency in Hz is not the shaft speed."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "8,000 RPM"
+   },
+   {
+    "id": "B",
+    "text": "12,000 RPM"
+   },
+   {
+    "id": "C",
+    "text": "4,000 RPM"
+   },
+   {
+    "id": "D",
+    "text": "400 RPM"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "n_s = 120 × 400 ÷ 6 = 8,000 RPM.",
+    "topic": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "status": "draft",
+  "stem": "The synchronous speed of a 6-pole motor on 400 Hz is:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "The Rotating Field: How Polyphase Motors Turn",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.1",
+    "title": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Reversing phase sequence reverses the rotating field.",
+   "whyOthersAreWrong": {
+    "A": "Swapping all three is not a defined operation — two swapped reverses the sequence; the third is common.",
+    "C": "Motors are commonly three-wire; the neutral plays no part.",
+    "D": "Voltage changes torque and heating, not direction."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reversing all three lines"
+   },
+   {
+    "id": "B",
+    "text": "Swapping any two of its three supply lines"
+   },
+   {
+    "id": "C",
+    "text": "Reversing the neutral connection"
+   },
+   {
+    "id": "D",
+    "text": "Changing the supply voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Reversing phase sequence reverses the rotating field.",
+    "topic": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "status": "draft",
+  "stem": "A three-phase motor's direction is reversed by:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "The Rotating Field: How Polyphase Motors Turn",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.1",
+    "title": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Constant strength at constant speed is what makes induction motor torque smooth.",
+   "whyOthersAreWrong": {
+    "A": "That describes a single-phase field, not the polyphase sum.",
+    "B": "The field is set by the supply and windings, not by the load.",
+    "D": "The field exists whenever the stator is energised."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pulsating to zero twice per cycle"
+   },
+   {
+    "id": "B",
+    "text": "Proportional to the load"
+   },
+   {
+    "id": "C",
+    "text": "Constant as it rotates — the three phase fields sum to a constant vector"
+   },
+   {
+    "id": "D",
+    "text": "Zero until the rotor moves"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Constant strength at constant speed is what makes induction motor torque smooth.",
+    "topic": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "status": "draft",
+  "stem": "The rotating field's strength, in an ideal polyphase machine, is:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "The Rotating Field: How Polyphase Motors Turn",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.1",
+    "title": "The Rotating Field: How Polyphase Motors Turn"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Slip is not a defect; it is the motor's working principle.",
+   "whyOthersAreWrong": {
+    "A": "Friction is trivial beside the induction principle at stake.",
+    "B": "The field rotates at synchronous speed regardless.",
+    "C": "The limit is electromagnetic, not mechanical."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Friction prevents it"
+   },
+   {
+    "id": "B",
+    "text": "The field stops at that speed"
+   },
+   {
+    "id": "C",
+    "text": "Its bearings are not rated for it"
+   },
+   {
+    "id": "D",
+    "text": "At synchronism there is no relative motion, no induced rotor current and therefore no torque"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Slip is not a defect; it is the motor's working principle.",
+    "topic": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "status": "draft",
+  "stem": "An induction motor can never run at exactly synchronous speed because:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.2",
+  "tcTopicTitle": "The Induction Motor: The Aircraft's Workhorse",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.2",
+    "title": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Synchronous speed is 12,000; slip = (12,000 − 11,640)/12,000 = 3%.",
+   "whyOthersAreWrong": {
+    "B": "A decimal slip: 360/12,000 is 0.03.",
+    "C": "That is the speed ratio, not the slip.",
+    "D": "Slip is a small fraction; 360 is the RPM difference, not the percentage."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 percent"
+   },
+   {
+    "id": "B",
+    "text": "30 percent"
+   },
+   {
+    "id": "C",
+    "text": "97 percent"
+   },
+   {
+    "id": "D",
+    "text": "360 percent"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Synchronous speed is 12,000; slip = (12,000 − 11,640)/12,000 = 3%.",
+    "topic": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 4-pole 400 Hz induction motor runs at 11,640 RPM. Its slip is:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.2",
+  "tcTopicTitle": "The Induction Motor: The Aircraft's Workhorse",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.2",
+    "title": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Two phases keep a turning rotor going badly; they cannot start it from rest.",
+   "whyOthersAreWrong": {
+    "A": "Many motors keep running and cook — protection must catch it.",
+    "C": "Phase loss does not reverse the field's sequence.",
+    "D": "There are no spare phases in a three-phase motor."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Instant, safe shutdown in all cases"
+   },
+   {
+    "id": "B",
+    "text": "Continued running at reduced torque with overheating — and inability to restart if it stops"
+   },
+   {
+    "id": "C",
+    "text": "Reversal of rotation"
+   },
+   {
+    "id": "D",
+    "text": "No effect — the third phase is spare"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Two phases keep a turning rotor going badly; they cannot start it from rest.",
+    "topic": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "status": "draft",
+  "stem": "Single-phasing of a running three-phase induction motor causes:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.2",
+  "tcTopicTitle": "The Induction Motor: The Aircraft's Workhorse",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.2",
+    "title": "The Induction Motor: The Aircraft's Workhorse"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Locked to the field: no slip in normal running — its defining trait.",
+   "whyOthersAreWrong": {
+    "A": "That is the induction motor's slip.",
+    "B": "Speed is fixed by frequency and poles while it stays in step.",
+    "D": "No normal motor exceeds its field's speed."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "A few percent below synchronous speed"
+   },
+   {
+    "id": "B",
+    "text": "Whatever speed its load dictates"
+   },
+   {
+    "id": "C",
+    "text": "Exactly synchronous speed, until excessive load pulls it out of step"
+   },
+   {
+    "id": "D",
+    "text": "Twice synchronous speed at light load"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Locked to the field: no slip in normal running — its defining trait.",
+    "topic": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "A synchronous motor runs at:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.3",
+  "tcTopicTitle": "The Synchronous Motor and Single-Phase Motors",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.3",
+    "title": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "A starting aid must break the symmetry before net torque exists.",
+   "whyOthersAreWrong": {
+    "A": "Current size is not the issue; field geometry is.",
+    "B": "Its cage rotor is standard; the stator field is the problem.",
+    "C": "Friction is not the principle at stake."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Single-phase current is too weak"
+   },
+   {
+    "id": "B",
+    "text": "It has no rotor bars"
+   },
+   {
+    "id": "C",
+    "text": "Friction is higher in single-phase motors"
+   },
+   {
+    "id": "D",
+    "text": "Its pulsating field resolves into two equal counter-rotating fields whose torques cancel at standstill"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "A starting aid must break the symmetry before net torque exists.",
+    "topic": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "A single-phase induction motor has no starting torque because:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.3",
+  "tcTopicTitle": "The Synchronous Motor and Single-Phase Motors",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.3",
+    "title": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Over-excited synchronous machines act partly as capacitors — power-factor correction as a by-product.",
+   "whyOthersAreWrong": {
+    "B": "Speed is locked to frequency and poles; excitation does not move it.",
+    "C": "Direction follows phase sequence, not excitation.",
+    "D": "Excitation changes reactive behaviour, not the machine's role."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Make it draw leading current, improving (correcting) the system's power factor"
+   },
+   {
+    "id": "B",
+    "text": "Change its speed"
+   },
+   {
+    "id": "C",
+    "text": "Reverse its direction"
+   },
+   {
+    "id": "D",
+    "text": "Convert it into a generator permanently"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Over-excited synchronous machines act partly as capacitors — power-factor correction as a by-product.",
+    "topic": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "Adjusting a synchronous motor's field excitation can:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.3",
+  "tcTopicTitle": "The Synchronous Motor and Single-Phase Motors",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.3",
+    "title": "The Synchronous Motor and Single-Phase Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The delayed partial flux makes the field move across the pole face — weak but sufficient for small fans.",
+   "whyOthersAreWrong": {
+    "A": "That is the capacitor-start method.",
+    "C": "The shaded pole exists precisely because there is only one phase.",
+    "D": "Shaded-pole motors are induction machines without commutators."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A capacitor in series with the main winding"
+   },
+   {
+    "id": "B",
+    "text": "A shorted copper ring delaying the flux in the shaded part of each pole"
+   },
+   {
+    "id": "C",
+    "text": "A second supply phase"
+   },
+   {
+    "id": "D",
+    "text": "A commutator"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "The delayed partial flux makes the field move across the pole face — weak but sufficient for small fans.",
+    "topic": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "status": "draft",
+  "stem": "A shaded-pole motor produces its starting field sweep by:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.4",
+  "tcTopicTitle": "Producing a Rotating Field from One Phase; Speed Control",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.4",
+    "title": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Frequency control moves the field's speed; the motor follows with its working slip.",
+   "whyOthersAreWrong": {
+    "A": "That wastes power as heat and gives poor, load-dependent control.",
+    "B": "The gap is a construction constant, not a control.",
+    "D": "Voltage control works crudely for small fan loads only."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adding resistance in series with the stator"
+   },
+   {
+    "id": "B",
+    "text": "Varying the air gap"
+   },
+   {
+    "id": "C",
+    "text": "Varying the supply frequency, which moves the synchronous speed itself"
+   },
+   {
+    "id": "D",
+    "text": "Changing the supply voltage alone for all duties"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Frequency control moves the field's speed; the motor follows with its working slip.",
+    "topic": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "status": "draft",
+  "stem": "The most effective modern method of AC motor speed control is:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.4",
+  "tcTopicTitle": "Producing a Rotating Field from One Phase; Speed Control",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.4",
+    "title": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Start-only capacitors are switched out (often by a centrifugal switch); run capacitors remain.",
+   "whyOthersAreWrong": {
+    "A": "Both types use an auxiliary winding with the capacitor.",
+    "B": "It remains an AC machine throughout.",
+    "C": "Size follows duty, not the start/run distinction itself."
+   }
+  },
+  "id": "FAM-EASA-M3-M18-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "It has no auxiliary winding"
+   },
+   {
+    "id": "B",
+    "text": "It runs on DC after starting"
+   },
+   {
+    "id": "C",
+    "text": "Its capacitor is larger by definition"
+   },
+   {
+    "id": "D",
+    "text": "Its capacitor stays in circuit during running, improving running performance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.18",
+    "note": "Start-only capacitors are switched out (often by a centrifugal switch); run capacitors remain.",
+    "topic": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "status": "draft",
+  "stem": "A capacitor-run single-phase motor differs from a capacitor-start type in that:",
+  "tags": [
+   "B1:2",
+   "3.18"
+  ],
+  "tcSectionCode": "18",
+  "tcSectionTitle": "EASA M3 - 3.18 AC Motors",
+  "tcTopicCode": "18.4",
+  "tcTopicTitle": "Producing a Rotating Field from One Phase; Speed Control",
+  "topicPath": [
+   {
+    "code": "18",
+    "title": "EASA M3 - 3.18 AC Motors"
+   },
+   {
+    "code": "18.4",
+    "title": "Producing a Rotating Field from One Phase; Speed Control"
+   }
+  ],
+  "version": 1
+ }
+]

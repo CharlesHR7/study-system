@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Back EMF opposes change, so current follows voltage a quarter-cycle late.",
+   "whyOthersAreWrong": {
+    "B": "That is the capacitor.",
+    "C": "That is the resistor.",
+    "D": "A quarter-cycle (90°) is the pure inductor's lag."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lags the voltage by 90 degrees"
+   },
+   {
+    "id": "B",
+    "text": "Leads the voltage by 90 degrees"
+   },
+   {
+    "id": "C",
+    "text": "Is in phase with the voltage"
+   },
+   {
+    "id": "D",
+    "text": "Lags by 180 degrees"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Back EMF opposes change, so current follows voltage a quarter-cycle late.",
+    "topic": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a pure inductor on AC, the current:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Phase Relationships in R, L and C Circuits",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.1",
+    "title": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Both f and L multiply the reactance directly.",
+   "whyOthersAreWrong": {
+    "A": "Lower frequency means lower X_L — at DC it is zero.",
+    "C": "Capacitance is not in the X_L formula.",
+    "D": "Resistance is a separate quantity; it does not change reactance."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Frequency decreases"
+   },
+   {
+    "id": "B",
+    "text": "Frequency or inductance increases (X_L = 2πfL)"
+   },
+   {
+    "id": "C",
+    "text": "Capacitance increases"
+   },
+   {
+    "id": "D",
+    "text": "Resistance increases"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Both f and L multiply the reactance directly.",
+    "topic": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Inductive reactance increases when:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Phase Relationships in R, L and C Circuits",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.1",
+    "title": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "X_C = 1/(2πfC): eight times the frequency, one eighth the reactance.",
+   "whyOthersAreWrong": {
+    "A": "That is the inductor's direction of travel, not the capacitor's.",
+    "B": "Reactance is frequency-dependent by definition.",
+    "D": "Only at infinite frequency would X_C approach zero."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Eight times greater"
+   },
+   {
+    "id": "B",
+    "text": "Unchanged"
+   },
+   {
+    "id": "C",
+    "text": "One eighth — X_C falls in proportion to frequency"
+   },
+   {
+    "id": "D",
+    "text": "Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "X_C = 1/(2πfC): eight times the frequency, one eighth the reactance.",
+    "topic": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "A capacitor's reactance at 400 Hz, compared with 50 Hz (same capacitor), is:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Phase Relationships in R, L and C Circuits",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.1",
+    "title": "Phase Relationships in R, L and C Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Z = √(40² + 30²) = √2500 = 50 Ω — phasor (Pythagorean) addition, not arithmetic.",
+   "whyOthersAreWrong": {
+    "A": "That adds R and X arithmetically — the classic error.",
+    "B": "That subtracts them, which no rule permits.",
+    "C": "That multiplies them, which is meaningless here."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "70 Ω"
+   },
+   {
+    "id": "B",
+    "text": "10 Ω"
+   },
+   {
+    "id": "C",
+    "text": "1200 Ω"
+   },
+   {
+    "id": "D",
+    "text": "50 Ω"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Z = √(40² + 30²) = √2500 = 50 Ω — phasor (Pythagorean) addition, not arithmetic.",
+    "topic": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A series circuit has R = 40 Ω and net reactance of 30 Ω. Its impedance is:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Impedance, Phase Angle and Series-Parallel Calculation",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.2",
+    "title": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The reactances cancel; only resistance opposes — hence maximum current at that frequency.",
+   "whyOthersAreWrong": {
+    "B": "That describes parallel resonance's supply behaviour.",
+    "C": "The opposite: current peaks at resonance.",
+    "D": "At resonance current is in phase with voltage — power factor is unity."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "X_L = X_C, impedance is minimum and equal to R, and current is maximum"
+   },
+   {
+    "id": "B",
+    "text": "Impedance is maximum and current minimum"
+   },
+   {
+    "id": "C",
+    "text": "The circuit draws no current"
+   },
+   {
+    "id": "D",
+    "text": "Power factor is zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "The reactances cancel; only resistance opposes — hence maximum current at that frequency.",
+    "topic": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "status": "draft",
+  "stem": "At series resonance:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Impedance, Phase Angle and Series-Parallel Calculation",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.2",
+    "title": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Only resistance dissipates; pure reactance borrows and repays energy each cycle.",
+   "whyOthersAreWrong": {
+    "A": "That product in a pure reactance is reactive power, exchanged not consumed.",
+    "C": "No such rule exists; the average is zero for a pure reactance.",
+    "D": "Reactance sets the current, but dissipates nothing itself."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "V × I, as in a resistor"
+   },
+   {
+    "id": "B",
+    "text": "Zero — energy is stored and returned, not dissipated"
+   },
+   {
+    "id": "C",
+    "text": "Half of V × I"
+   },
+   {
+    "id": "D",
+    "text": "Determined by the reactance in ohms"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Only resistance dissipates; pure reactance borrows and repays energy each cycle.",
+    "topic": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "status": "draft",
+  "stem": "In an ideal inductor or capacitor, the average power dissipated over a cycle is:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Impedance, Phase Angle and Series-Parallel Calculation",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.2",
+    "title": "Impedance, Phase Angle and Series-Parallel Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "P = V × I × cos φ = 115 × 10 × 0.8 = 920 W (apparent power is 1150 VA).",
+   "whyOthersAreWrong": {
+    "A": "That is the apparent power in VA, ignoring the power factor.",
+    "B": "That applies the factor twice (× 0.8 × 0.8).",
+    "D": "A decimal slip in the multiplication."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "1150 W"
+   },
+   {
+    "id": "B",
+    "text": "736 W"
+   },
+   {
+    "id": "C",
+    "text": "920 W"
+   },
+   {
+    "id": "D",
+    "text": "92 W"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "P = V × I × cos φ = 115 × 10 × 0.8 = 920 W (apparent power is 1150 VA).",
+    "topic": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "status": "draft",
+  "stem": "A load takes 10 A at 115 V with a power factor of 0.8. Its true power is:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "True, Apparent and Reactive Power; Power Factor",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.3",
+    "title": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Watts for true, VA for apparent, vars for reactive — three quantities, three units.",
+   "whyOthersAreWrong": {
+    "A": "Watts measure true power only.",
+    "B": "Ohms measure resistance, reactance and impedance.",
+    "C": "Henries measure inductance."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Watts"
+   },
+   {
+    "id": "B",
+    "text": "Ohms"
+   },
+   {
+    "id": "C",
+    "text": "Henries"
+   },
+   {
+    "id": "D",
+    "text": "Vars (volt-amperes reactive)"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Watts for true, VA for apparent, vars for reactive — three quantities, three units.",
+    "topic": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "status": "draft",
+  "stem": "Reactive power is measured in:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "True, Apparent and Reactive Power; Power Factor",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.3",
+    "title": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Capacitive reactive power cancels inductive reactive power locally, relieving the supply.",
+   "whyOthersAreWrong": {
+    "B": "That deepens the lag it was meant to cure.",
+    "C": "Resistance consumes more true power without correcting phase.",
+    "D": "Oversizing carries the vars; correction removes the need."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Capacitance in parallel with the load"
+   },
+   {
+    "id": "B",
+    "text": "More inductance"
+   },
+   {
+    "id": "C",
+    "text": "Resistance in series"
+   },
+   {
+    "id": "D",
+    "text": "A larger generator only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Capacitive reactive power cancels inductive reactive power locally, relieving the supply.",
+    "topic": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "status": "draft",
+  "stem": "A lagging power factor (inductive load) can be corrected toward unity by adding:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "True, Apparent and Reactive Power; Power Factor",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.3",
+    "title": "True, Apparent and Reactive Power; Power Factor"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Net X = 40 Ω; Z = √(30² + 40²) = 50 Ω; I = 200 ÷ 50 = 4 A.",
+   "whyOthersAreWrong": {
+    "A": "That adds all three quantities arithmetically (200 ÷ 90).",
+    "C": "That uses R alone and ignores reactance.",
+    "D": "That uses Z = 40 (the net reactance alone)."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "2.22 A"
+   },
+   {
+    "id": "B",
+    "text": "4 A"
+   },
+   {
+    "id": "C",
+    "text": "6.67 A"
+   },
+   {
+    "id": "D",
+    "text": "5 A"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Net X = 40 Ω; Z = √(30² + 40²) = 50 Ω; I = 200 ÷ 50 = 4 A.",
+    "topic": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "A series circuit on 200 V has R = 30 Ω, X_L = 50 Ω, X_C = 10 Ω. The current is:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Power Dissipation in L, C and R Circuits: Worked Calculations",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.4",
+    "title": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The supply feeds only the resistive losses; the reactive exchange is internal.",
+   "whyOthersAreWrong": {
+    "A": "Branch currents are at their largest relative to the supply's.",
+    "B": "Branch reactances are finite; their currents cancel phasorially.",
+    "D": "Resonance occurs at a definite non-zero frequency."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The branches stop drawing current"
+   },
+   {
+    "id": "B",
+    "text": "The impedance of each branch becomes zero"
+   },
+   {
+    "id": "C",
+    "text": "The L and C branch currents are equal and opposite, cancelling in the supply while circulating between the branches"
+   },
+   {
+    "id": "D",
+    "text": "The frequency has become zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "The supply feeds only the resistive losses; the reactive exchange is internal.",
+    "topic": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a parallel circuit at resonance, the supply current is small because:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Power Dissipation in L, C and R Circuits: Worked Calculations",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.4",
+    "title": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Only resistance dissipates; locate the watts there and the account balances.",
+   "whyOthersAreWrong": {
+    "A": "That gives apparent power when phase shift exists.",
+    "B": "Reactive powers are exchanged, not dissipated.",
+    "C": "Power uses RMS values."
+   }
+  },
+  "id": "FAM-EASA-M3-M14-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Multiplying total voltage by total current in every case"
+   },
+   {
+    "id": "B",
+    "text": "Adding the reactive powers of L and C"
+   },
+   {
+    "id": "C",
+    "text": "Using peak values throughout"
+   },
+   {
+    "id": "D",
+    "text": "Summing the I²R losses in all its resistive parts"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.14",
+    "note": "Only resistance dissipates; locate the watts there and the account balances.",
+    "topic": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "The true power dissipated by a network can always be found by:",
+  "tags": [
+   "B1:2",
+   "3.14"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "Power Dissipation in L, C and R Circuits: Worked Calculations",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M3 - 3.14 Resistive, Capacitive and Inductive Circuits"
+   },
+   {
+    "code": "14.4",
+    "title": "Power Dissipation in L, C and R Circuits: Worked Calculations"
+   }
+  ],
+  "version": 1
+ }
+]

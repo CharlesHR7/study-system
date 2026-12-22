@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "V_s = V_p × N_s/N_p = 200 × 100/1000 = 20 V — a step-down of 10:1.",
+   "whyOthersAreWrong": {
+    "B": "That inverts the ratio.",
+    "C": "Equal voltages need equal turns.",
+    "D": "A decimal slip in the ratio."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "20 V"
+   },
+   {
+    "id": "B",
+    "text": "2000 V"
+   },
+   {
+    "id": "C",
+    "text": "200 V"
+   },
+   {
+    "id": "D",
+    "text": "2 V"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "V_s = V_p × N_s/N_p = 200 × 100/1000 = 20 V — a step-down of 10:1.",
+    "topic": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A transformer has 1000 primary turns and 100 secondary turns. On a 200 V supply, the secondary voltage is:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Transformer Principles: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.1",
+    "title": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Transformers are AC devices; DC leaves only the winding's small resistance across the supply.",
+   "whyOthersAreWrong": {
+    "A": "It cannot work at all on steady DC.",
+    "C": "No changing flux means no secondary EMF.",
+    "D": "The opposite: current is limited only by winding resistance."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Work normally at lower efficiency"
+   },
+   {
+    "id": "B",
+    "text": "Draw excessive current and overheat — with steady flux there is no induction to oppose the supply"
+   },
+   {
+    "id": "C",
+    "text": "Produce a steady DC output"
+   },
+   {
+    "id": "D",
+    "text": "Draw no current at all"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Transformers are AC devices; DC leaves only the winding's small resistance across the supply.",
+    "topic": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A transformer connected to a DC supply of its rated voltage will:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Transformer Principles: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.1",
+    "title": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Power is conserved: V doubles, I halves.",
+   "whyOthersAreWrong": {
+    "A": "That would quadruple the power — impossible without a source.",
+    "B": "That would double the power.",
+    "D": "A loaded secondary draws current in inverse ratio."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Twice the primary current"
+   },
+   {
+    "id": "B",
+    "text": "Equal to the primary current"
+   },
+   {
+    "id": "C",
+    "text": "Half the primary current"
+   },
+   {
+    "id": "D",
+    "text": "Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Power is conserved: V doubles, I halves.",
+    "topic": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "In an ideal transformer, if the secondary voltage is twice the primary, the secondary current (for the same power) is:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Transformer Principles: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.1",
+    "title": "Transformer Principles: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The classic maximum-efficiency condition for transformers.",
+   "whyOthersAreWrong": {
+    "A": "At no load, output is zero and efficiency is zero.",
+    "B": "Copper loss is zero only at no load, where efficiency vanishes.",
+    "C": "Saturation is a fault region, not an efficiency peak."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The load is zero"
+   },
+   {
+    "id": "B",
+    "text": "Copper losses are zero"
+   },
+   {
+    "id": "C",
+    "text": "The core saturates"
+   },
+   {
+    "id": "D",
+    "text": "The variable copper losses equal the constant iron losses"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "The classic maximum-efficiency condition for transformers.",
+    "topic": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "status": "draft",
+  "stem": "Transformer efficiency is greatest at the load where:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.2",
+  "tcTopicTitle": "Transformer Losses, Efficiency and Action Under Load",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.2",
+    "title": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Load current is added (reflected) only when the secondary is loaded.",
+   "whyOthersAreWrong": {
+    "B": "Full-load current appears only under load.",
+    "C": "The primary must still magnetise the core and pay iron losses.",
+    "D": "Magnetising current lags by nearly 90 degrees — mostly reactive."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Small and largely reactive — the magnetising current, supplying flux and iron losses"
+   },
+   {
+    "id": "B",
+    "text": "Equal to the full-load current"
+   },
+   {
+    "id": "C",
+    "text": "Zero, since the secondary is open"
+   },
+   {
+    "id": "D",
+    "text": "Purely resistive"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Load current is added (reflected) only when the secondary is loaded.",
+    "topic": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "status": "draft",
+  "stem": "At no load, a transformer's primary current is:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.2",
+  "tcTopicTitle": "Transformer Losses, Efficiency and Action Under Load",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.2",
+    "title": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Polarity markings exist to prevent exactly this fight.",
+   "whyOthersAreWrong": {
+    "A": "Reversed polarity makes them fight, not share.",
+    "C": "The output is the least of it — the circulating current can destroy windings.",
+    "D": "No ratio change occurs; the fault is opposition."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Share the load equally"
+   },
+   {
+    "id": "B",
+    "text": "Drive a large circulating current between themselves, as their voltages oppose"
+   },
+   {
+    "id": "C",
+    "text": "Cancel and deliver no output only"
+   },
+   {
+    "id": "D",
+    "text": "Step the voltage up"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Polarity markings exist to prevent exactly this fight.",
+    "topic": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "status": "draft",
+  "stem": "Two transformer secondaries connected in parallel with reversed polarity will:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.2",
+  "tcTopicTitle": "Transformer Losses, Efficiency and Action Under Load",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.2",
+    "title": "Transformer Losses, Efficiency and Action Under Load"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "P = √3 × V_L × I_L × cos φ = 1.732 × 200 × 10 × 0.85 ≈ 2,945 W.",
+   "whyOthersAreWrong": {
+    "A": "That omits the √3 line factor and undercounts the three-phase total.",
+    "B": "That is the apparent power in VA, without the power factor.",
+    "D": "That multiplies 200 × 10 × 3 without the √3 relation or power factor."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "1,700 W"
+   },
+   {
+    "id": "B",
+    "text": "3,464 W"
+   },
+   {
+    "id": "C",
+    "text": "2,945 W"
+   },
+   {
+    "id": "D",
+    "text": "6,000 W"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "P = √3 × V_L × I_L × cos φ = 1.732 × 200 × 10 × 0.85 ≈ 2,945 W.",
+    "topic": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "A balanced three-phase load draws 10 A per line at 200 V line voltage and 0.85 power factor. The true power is approximately:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.3",
+  "tcTopicTitle": "Three-Phase Transformers and Power Calculations",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.3",
+    "title": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Delta: V_L = V_ph, I_L = √3 × I_ph — the mirror of star.",
+   "whyOthersAreWrong": {
+    "A": "That is star's current relation, not delta's.",
+    "B": "A category error — voltage does not convert into current.",
+    "C": "The factor is √3, not 3."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Equal to phase current, as in star"
+   },
+   {
+    "id": "B",
+    "text": "√3 × phase voltage's value in amperes"
+   },
+   {
+    "id": "C",
+    "text": "Three times phase current"
+   },
+   {
+    "id": "D",
+    "text": "√3 × phase current, with line voltage equal to phase voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Delta: V_L = V_ph, I_L = √3 × I_ph — the mirror of star.",
+    "topic": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a delta connection, line current is:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.3",
+  "tcTopicTitle": "Three-Phase Transformers and Power Calculations",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.3",
+    "title": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "The TRU transforms by this sub-module's rules, then rectifies — electronics from Module 4.",
+   "whyOthersAreWrong": {
+    "B": "A TRU contains no cells; it converts AC to DC electronically.",
+    "C": "Crystals play no part in a TRU.",
+    "D": "Isolation and voltage matching require the transformer."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mutual induction with a turns ratio setting the AC voltage before rectification"
+   },
+   {
+    "id": "B",
+    "text": "Chemical action, like a battery"
+   },
+   {
+    "id": "C",
+    "text": "Piezoelectric conversion"
+   },
+   {
+    "id": "D",
+    "text": "Direct connection — no transformer is needed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "The TRU transforms by this sub-module's rules, then rectifies — electronics from Module 4.",
+    "topic": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "status": "draft",
+  "stem": "A TRU's transformer section obeys which principle?",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.3",
+  "tcTopicTitle": "Three-Phase Transformers and Power Calculations",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.3",
+    "title": "Three-Phase Transformers and Power Calculations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Economy is bought with a conducting connection between the circuits.",
+   "whyOthersAreWrong": {
+    "A": "It steps up or down by taps exactly as a transformer does.",
+    "C": "Like all transformers it is an AC device.",
+    "D": "Its efficiency is generally HIGHER — that is its attraction."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cannot step voltage up"
+   },
+   {
+    "id": "B",
+    "text": "No electrical isolation between input and output — they share part of one winding"
+   },
+   {
+    "id": "C",
+    "text": "It works only on DC"
+   },
+   {
+    "id": "D",
+    "text": "Its efficiency is always lower"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Economy is bought with a conducting connection between the circuits.",
+    "topic": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "status": "draft",
+  "stem": "The auto transformer's chief disadvantage compared with a two-winding transformer is:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.4",
+  "tcTopicTitle": "Auto Transformers: One Winding, Two Duties",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.4",
+    "title": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Near-unity ratios and shared connection are acceptable there, and economy is real.",
+   "whyOthersAreWrong": {
+    "A": "Isolation is exactly what it cannot give.",
+    "B": "Rectification needs diodes (Module 4), not a tapped winding.",
+    "D": "It stores nothing and needs an AC supply."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Isolating a test bench from the mains"
+   },
+   {
+    "id": "B",
+    "text": "Rectifying AC to DC"
+   },
+   {
+    "id": "C",
+    "text": "Motor starting and modest voltage adjustment where isolation is not required"
+   },
+   {
+    "id": "D",
+    "text": "Replacing a battery"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "Near-unity ratios and shared connection are acceptable there, and economy is real.",
+    "topic": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "status": "draft",
+  "stem": "An auto transformer is well suited to:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.4",
+  "tcTopicTitle": "Auto Transformers: One Winding, Two Duties",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.4",
+    "title": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "That split is why the unit can be smaller than a two-winding transformer of the same throughput.",
+   "whyOthersAreWrong": {
+    "A": "Cores do not radiate the load's power.",
+    "B": "No chemistry is involved.",
+    "C": "The shared winding conducts part directly — the defining difference."
+   }
+  },
+  "id": "FAM-EASA-M3-M15-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "By radiation from the core"
+   },
+   {
+    "id": "B",
+    "text": "By chemical action in the tap"
+   },
+   {
+    "id": "C",
+    "text": "Entirely by induction, as in any transformer"
+   },
+   {
+    "id": "D",
+    "text": "By direct electrical conduction through the shared winding, the rest by induction"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.15",
+    "note": "That split is why the unit can be smaller than a two-winding transformer of the same throughput.",
+    "topic": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "status": "draft",
+  "stem": "Part of an auto transformer's output power reaches the load:",
+  "tags": [
+   "B1:2",
+   "3.15"
+  ],
+  "tcSectionCode": "15",
+  "tcSectionTitle": "EASA M3 - 3.15 Transformers",
+  "tcTopicCode": "15.4",
+  "tcTopicTitle": "Auto Transformers: One Winding, Two Duties",
+  "topicPath": [
+   {
+    "code": "15",
+    "title": "EASA M3 - 3.15 Transformers"
+   },
+   {
+    "code": "15.4",
+    "title": "Auto Transformers: One Winding, Two Duties"
+   }
+  ],
+  "version": 1
+ }
+]

@@ -5,6 +5,7 @@ import EntitlementGuard from '@/components/EntitlementGuard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
+import EasaM3CourseCard from '@/components/spaces/EasaM3CourseCard';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
@@ -46,6 +47,7 @@ export default function EasaStudyPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<EasaM3CourseCard licenceId="easa-a" bare />}
           defaultTestQuestionCount={20}
         />
       ) : locked ? (

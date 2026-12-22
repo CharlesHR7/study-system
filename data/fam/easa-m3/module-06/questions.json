@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "R = V ÷ I = 28 ÷ 7 = 4 Ω.",
+   "whyOthersAreWrong": {
+    "B": "That inverts the division (7 ÷ 28).",
+    "C": "That adds instead of dividing.",
+    "D": "That multiplies V × I — which gives power, not resistance."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 ohms"
+   },
+   {
+    "id": "B",
+    "text": "0.25 ohms"
+   },
+   {
+    "id": "C",
+    "text": "35 ohms"
+   },
+   {
+    "id": "D",
+    "text": "196 ohms"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "R = V ÷ I = 28 ÷ 7 = 4 Ω.",
+    "topic": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 28-volt load draws 7 amperes. Its resistance is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Ohm's Law: The Triangle That Runs the Hangar",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.1",
+    "title": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "V = I × R = 20 × 0.15 = 3 V — volts the load never sees.",
+   "whyOthersAreWrong": {
+    "A": "That divides I by R with a decimal slip.",
+    "C": "That is V ÷ R confusion (20 ÷ 0.15).",
+    "D": "Quantities are never simply added in Ohm's Law."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.0075 volts"
+   },
+   {
+    "id": "B",
+    "text": "3 volts"
+   },
+   {
+    "id": "C",
+    "text": "133 volts"
+   },
+   {
+    "id": "D",
+    "text": "20.15 volts"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "V = I × R = 20 × 0.15 = 3 V — volts the load never sees.",
+    "topic": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "status": "draft",
+  "stem": "A cable of 0.15 ohm resistance carries 20 amperes. The voltage dropped along the cable is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Ohm's Law: The Triangle That Runs the Hangar",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.1",
+    "title": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Cold resistance is a fraction of hot; Ohm's Law gives a surge until the filament heats.",
+   "whyOthersAreWrong": {
+    "A": "Bus voltage is the same; the resistance is what changes.",
+    "B": "It is lowest when cold — that is the cause of the surge.",
+    "D": "Inrush is real, measurable, and the reason for many lamp and fuse behaviours."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "The voltage is higher at switch-on"
+   },
+   {
+    "id": "B",
+    "text": "The filament's resistance is highest when cold"
+   },
+   {
+    "id": "C",
+    "text": "Its cold filament has low resistance, so the switch-on current surges far above the running current"
+   },
+   {
+    "id": "D",
+    "text": "Inrush current is a myth of old lamps"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Cold resistance is a fraction of hot; Ohm's Law gives a surge until the filament heats.",
+    "topic": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "status": "draft",
+  "stem": "A lamp fails most often at the instant of switch-on because:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Ohm's Law: The Triangle That Runs the Hangar",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.1",
+    "title": "Ohm's Law: The Triangle That Runs the Hangar"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "KCL: in = out, so 12 = 5 + 7; the third current leaves.",
+   "whyOthersAreWrong": {
+    "A": "That adds the two given currents instead of balancing them.",
+    "B": "Entering would make 19 A in against 5 A out — the books would not balance.",
+    "C": "Junctions store nothing; charge is conserved at every instant."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "17 A, leaving"
+   },
+   {
+    "id": "B",
+    "text": "7 A, entering"
+   },
+   {
+    "id": "C",
+    "text": "0 A — junctions store the difference"
+   },
+   {
+    "id": "D",
+    "text": "7 A, leaving the junction"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "KCL: in = out, so 12 = 5 + 7; the third current leaves.",
+    "topic": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "status": "draft",
+  "stem": "A junction has 12 A entering on one wire and 5 A leaving on another. The third wire carries:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Kirchhoff's Current Law: What Goes In Must Come Out",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.2",
+    "title": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Parallel branch currents add: 6 + 9 + 4 = 19 A — the KCL sum at the bus junction.",
+   "whyOthersAreWrong": {
+    "B": "The feeder carries the sum, not the largest part.",
+    "C": "Averages have no place in KCL; currents add.",
+    "D": "That multiplies the branches — meaningless here."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "19 A"
+   },
+   {
+    "id": "B",
+    "text": "9 A — the largest branch"
+   },
+   {
+    "id": "C",
+    "text": "6.33 A — the average"
+   },
+   {
+    "id": "D",
+    "text": "216 A"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Parallel branch currents add: 6 + 9 + 4 = 19 A — the KCL sum at the bus junction.",
+    "topic": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 28 V bus feeds loads of 6 A, 9 A and 4 A in parallel. The feeder current is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Kirchhoff's Current Law: What Goes In Must Come Out",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.2",
+    "title": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "KCL guarantees the current went somewhere; the imbalance is the fault clue.",
+   "whyOthersAreWrong": {
+    "A": "The law does not fail; an unaccounted path exists.",
+    "C": "Possible but last: first assume the books are honest and find the path.",
+    "D": "A battery in the circuit is a branch like any other and would appear in the accounts."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Kirchhoff's Law has failed"
+   },
+   {
+    "id": "B",
+    "text": "About 3 A is flowing by an unintended path — an earth leak or an unlisted load"
+   },
+   {
+    "id": "C",
+    "text": "The meter must be faulty"
+   },
+   {
+    "id": "D",
+    "text": "The battery absorbs the difference"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "KCL guarantees the current went somewhere; the imbalance is the fault clue.",
+    "topic": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "status": "draft",
+  "stem": "A feeder carries 20 A but the known loads account for only 17 A. The sound conclusion is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Kirchhoff's Current Law: What Goes In Must Come Out",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.2",
+    "title": "Kirchhoff's Current Law: What Goes In Must Come Out"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Divider: 6/(6+2) × 24 = 18 V across the larger resistor.",
+   "whyOthersAreWrong": {
+    "A": "That gives the small resistor's share to the large one.",
+    "B": "Equal shares need equal resistances.",
+    "D": "The full EMF appears across one element only if the other is a short circuit."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 V"
+   },
+   {
+    "id": "B",
+    "text": "12 V"
+   },
+   {
+    "id": "C",
+    "text": "18 V"
+   },
+   {
+    "id": "D",
+    "text": "24 V"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Divider: 6/(6+2) × 24 = 18 V across the larger resistor.",
+    "topic": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 24 V source feeds two series resistors of 6 Ω and 2 Ω. The voltage across the 6 Ω resistor is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Kirchhoff's Voltage Law: The Loop Must Balance",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.3",
+    "title": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "With no current, nothing else drops voltage; KVL puts the entire EMF across the open point.",
+   "whyOthersAreWrong": {
+    "A": "A short drops approximately zero volts.",
+    "B": "With current flowing it would take the largest share, but here there is no current at all.",
+    "C": "Position in the loop does not decide the drop; the fault does."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Short circuited"
+   },
+   {
+    "id": "B",
+    "text": "The highest-value resistor"
+   },
+   {
+    "id": "C",
+    "text": "The component nearest the battery"
+   },
+   {
+    "id": "D",
+    "text": "Open circuit — the break takes the whole drop"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "With no current, nothing else drops voltage; KVL puts the entire EMF across the open point.",
+    "topic": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a dead series circuit, full supply voltage is measured across one component. That component is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Kirchhoff's Voltage Law: The Loop Must Balance",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.3",
+    "title": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Each coulomb gains the EMF's energy from the source and spends exactly that in the loop.",
+   "whyOthersAreWrong": {
+    "B": "That is Kirchhoff's Current Law.",
+    "C": "Heating is a consequence of power dissipation, not KVL.",
+    "D": "Magnetism is a different effect, built on in 3.10."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conservation of energy around a loop — EMFs equal the sum of the voltage drops"
+   },
+   {
+    "id": "B",
+    "text": "Conservation of charge at a junction"
+   },
+   {
+    "id": "C",
+    "text": "The heating effect of current"
+   },
+   {
+    "id": "D",
+    "text": "The magnetic effect of current"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Each coulomb gains the EMF's energy from the source and spends exactly that in the loop.",
+    "topic": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "KVL is a statement of:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Kirchhoff's Voltage Law: The Loop Must Balance",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.3",
+    "title": "Kirchhoff's Voltage Law: The Loop Must Balance"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "I = EMF ÷ r = 28 ÷ 0.07 = 400 A — internal resistance alone limits it.",
+   "whyOthersAreWrong": {
+    "A": "Internal resistance always limits a real source.",
+    "C": "A decimal slip: 28 ÷ 0.7 would be 40.",
+    "D": "Two decimal places astray; the quotient is 400."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unlimited"
+   },
+   {
+    "id": "B",
+    "text": "400 A"
+   },
+   {
+    "id": "C",
+    "text": "40 A"
+   },
+   {
+    "id": "D",
+    "text": "4 A"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "I = EMF ÷ r = 28 ÷ 0.07 = 400 A — internal resistance alone limits it.",
+    "topic": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "status": "draft",
+  "stem": "The maximum current a 28 V source with 0.07 ohm internal resistance can deliver into a short circuit is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Circuit Calculations and the Internal Resistance of a Supply",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.4",
+    "title": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Ohm's Law plus KCL and KVL, applied in that order, solve every syllabus network.",
+   "whyOthersAreWrong": {
+    "A": "The divider works only within a series chain, after reduction.",
+    "B": "The laws give the currents directly; guessing is not a method.",
+    "D": "Series parts must be added, not reciprocated."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apply the voltage divider to the whole network at once"
+   },
+   {
+    "id": "B",
+    "text": "Guess the branch currents and check"
+   },
+   {
+    "id": "C",
+    "text": "Reduce it step by step to one equivalent resistance, find the total current, then unwind for branch voltages and currents"
+   },
+   {
+    "id": "D",
+    "text": "Treat all resistors as parallel"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Ohm's Law plus KCL and KVL, applied in that order, solve every syllabus network.",
+    "topic": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "status": "draft",
+  "stem": "To solve a mixed series-parallel DC network, the standard method is:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Circuit Calculations and the Internal Resistance of a Supply",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.4",
+    "title": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M3",
+  "explanation": {
+   "correct": "Real systems use load resistances far above r, keeping efficiency and terminal voltage high.",
+   "whyOthersAreWrong": {
+    "A": "It receives maximum power — at unacceptable efficiency.",
+    "B": "EMF is a property of the source and survives; it is the efficiency that suffers.",
+    "C": "The laws hold in every case; design choice, not law, rules it out."
+   }
+  },
+  "id": "FAM-EASA-M3-M06-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "The load would receive no power at all"
+   },
+   {
+    "id": "B",
+    "text": "The EMF would be destroyed"
+   },
+   {
+    "id": "C",
+    "text": "Kirchhoff's Laws would be violated"
+   },
+   {
+    "id": "D",
+    "text": "Half the power would be wasted heating the source itself — efficiency would be only 50 percent"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 3: Electrical Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 3, sub-module 3.6",
+    "note": "Real systems use load resistances far above r, keeping efficiency and terminal voltage high.",
+    "topic": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "status": "draft",
+  "stem": "A source delivers maximum power to a load when the load resistance equals the internal resistance — but aircraft power systems are NOT designed that way, because:",
+  "tags": [
+   "B1:2",
+   "3.6"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M3 - 3.6 DC Circuits",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Circuit Calculations and the Internal Resistance of a Supply",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M3 - 3.6 DC Circuits"
+   },
+   {
+    "code": "6.4",
+    "title": "Circuit Calculations and the Internal Resistance of a Supply"
+   }
+  ],
+  "version": 1
+ }
+]
