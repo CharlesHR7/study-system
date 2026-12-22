@@ -82,6 +82,14 @@ export default async function EMenuPage() {
           { moduleId: 'rating-avionics', href: ROUTES.eRatingAvionics },
         ],
         regsFrom: 'e',
+        courseCard: {
+          href: ROUTES.famCourse('tce1'),
+          artKey: 'ame-e',
+          titleKey: 'tce1CourseT',
+          descKey: 'tce1CourseD',
+          lineKeys: ['tce1CourseL1', 'tce1CourseL2', 'tce1CourseL3'],
+          openKey: 'tce1CourseOpen',
+        },
       }}
     />
   );

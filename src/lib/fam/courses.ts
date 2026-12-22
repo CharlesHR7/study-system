@@ -29,6 +29,7 @@ import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
 import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
+import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
@@ -278,6 +279,15 @@ export const FAM_COURSES: FamCourse[] = [
   // (TP 14038 §11.0), NÃO em SPM — e PP. O banco M (exame TC) NÃO é
   // tocado — as perguntas do curso têm examCode próprio (FAM-TCM1).
   // Páginas desenhadas como o HF1/Balões/REGS/Structures.
+  // Licence E — The E Licence Course (tce1, 22/dez/2026): curso
+  // de LICENÇA sobre este motor (category 'licence'). Produto = a
+  // própria licença 'e': quem tem o passe E tem o curso
+  // (accessProducts ['e']) — não se vende avulso. 12 módulos,
+  // 48 lições, 144 perguntas, espinha no guia TC da licença E
+  // (TP 14038): SPE — com a aerodinâmica básica em Standard
+  // Practices (§2.0), como na S, NÃO no mapeamento da M — e AV.
+  // O banco E (exame TC) NÃO é tocado — examCode próprio (FAM-TCE1).
+  toCourse('tce1', tce1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

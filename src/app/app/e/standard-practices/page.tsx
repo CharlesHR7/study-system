@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
 
+import Tce1CourseCard from '@/components/spaces/Tce1CourseCard';
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
 
@@ -44,6 +45,7 @@ export default function EStandardPracticesPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<Tce1CourseCard licenceId="e" bare />}
           defaultTestQuestionCount={90}
         />
       ) : locked ? (

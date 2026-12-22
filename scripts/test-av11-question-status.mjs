@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 26719, `draft count is 26,719 (got ${draft})`); // 26,551 + 168 perguntas de curso do tcm1 (Licence M, 22/dez/2026 — perguntas de curso FAM-TCM1, NÃO banco de exame)
+check(draft === 26863, `draft count is 26,863 (got ${draft})`); // 26,719 + 144 perguntas de curso do tce1 (Licence E, 22/dez/2026 — perguntas de curso FAM-TCE1, NÃO banco de exame)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 
