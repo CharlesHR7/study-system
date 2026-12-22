@@ -48,7 +48,16 @@ function loadTs(rel, out, rewrites = {}) {
 }
 
 /* ---- módulos reais (progress + índice + ligação) ---- */
-const progress = loadTs('src/lib/progress.ts', '/tmp/h101-progress.cjs');
+// progress.ts passou a gerar os mundos EASA da matriz lib/easa.ts
+// (alinhamento EASA, 21/dez/2026): transpilar a cadeia antes, com os
+// caminhos reescritos pros ficheiros temporários.
+loadTs('src/lib/moduleFlags.ts', '/tmp/h101-module-flags.cjs');
+loadTs('src/lib/easa.ts', '/tmp/h101-easa.cjs', {
+  './moduleFlags': '/tmp/h101-module-flags.cjs',
+});
+const progress = loadTs('src/lib/progress.ts', '/tmp/h101-progress.cjs', {
+  '@/lib/easa': '/tmp/h101-easa.cjs',
+});
 const compass = loadTs('src/lib/compassSheetsIndex.ts', '/tmp/h101-compass-index.cjs');
 const ms = loadTs('src/lib/studySheets/moduleSheets.ts', '/tmp/h101-module-sheets.cjs', {
   "@/lib/compassSheetsIndex": '/tmp/h101-compass-index.cjs',

@@ -219,6 +219,14 @@ interface AdvancedEngineProps {
   // licence finals (M/E/S modules) = 90; REGS (CARs) = 50, deliberately;
   // BREGS passes 50 but its bank is 40, so it serves the whole bank.
   defaultTestQuestionCount?: number;
+
+  // Curso desenhado DESTE módulo (alinhamento EASA, 21/dez/2026):
+  // quando o módulo tem um curso da casa (hoje: EASA M10 nas 4
+  // trilhas), a página passa o cartão de entrada e ele renderiza
+  // DENTRO do separador Curso, como primeiro bloco — o separador
+  // mostra o curso em vez da frase "sem folhas ligadas". Sem
+  // courseSlot, o separador fica como sempre (folhas + roteiro).
+  courseSlot?: React.ReactNode;
 }
 
 // --------------------------------------------------------
@@ -775,6 +783,7 @@ function AdvancedEngine({
   backHref,
   backLabel,
   defaultTestQuestionCount = 50,
+  courseSlot,
 }: AdvancedEngineProps) {
   const { t, lang } = useLang();
   // Configuração de exame DESTA licença (12/dez/2026): EASA Part-66
@@ -2606,6 +2615,12 @@ function AdvancedEngine({
 
           {homeTab === 'curso' && (
             <div className="space-y-6">
+              {/* Curso desenhado do módulo (quando existe) é o
+                  primeiro bloco do separador — alinhamento EASA
+                  21/dez/2026: o curso vive DENTRO do separador
+                  Curso, não como cartão solto por cima do motor. */}
+              {courseSlot}
+              {(moduleSheets.length > 0 || !courseSlot) && (
               <GlassCard>
                 <CardHeader>
                   <CardTitle className="text-[#0d213f]">
@@ -2685,6 +2700,7 @@ function AdvancedEngine({
                   )}
                 </CardContent>
               </GlassCard>
+              )}
 
               <GlassCard>
                 <CardHeader>

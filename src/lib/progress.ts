@@ -24,6 +24,7 @@
 // que é de onde sai o TOTAL de questões da matéria.
 
 import type { DictKey } from '@/lib/i18n';
+import { EASA_TRACKS } from '@/lib/easa';
 
 export type ProgressAgency = {
   key: string;
@@ -69,9 +70,14 @@ export const PROGRESS_AGENCIES: ProgressAgency[] = [
   // ANAC One lançou em 30/nov/2026 — a agência entra no registro com os
   // quatro módulos em PROGRESS_WORLDS (agency 'anac').
   { key: 'anac', nameKey: 'pgAgencyAnac', emblem: '/emblems/anac.png' },
-  // Futuro (quando o irmão lançar — as licenças entram em
-  // PROGRESS_WORLDS com agency 'easa'):
-  // { key: 'easa', nameKey: 'pgAgencyEasa', emblem: '/emblems/easa.png' },
+  // EASA One (alinhamento 21/dez/2026): a agência entra no registro —
+  // as 4 trilhas Part-66 estão em PROGRESS_WORLDS (agency 'easa'),
+  // geradas da matriz única lib/easa.ts. Era a peça em falta para as
+  // páginas de módulo EASA terem progresso no servidor como as AME:
+  // sem mundo registado, progressContextFor devolvia null e os
+  // botões Prática/Exame iam sem contadores, a Visão geral dizia
+  // "resumo indisponível" e o Progresso nascia vazio.
+  { key: 'easa', nameKey: 'pgAgencyEasa', emblem: '/emblems/easa.png' },
 ];
 
 export const PROGRESS_WORLDS: ProgressWorld[] = [
@@ -180,6 +186,33 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
       { moduleId: 'avi', deckLicense: 'anac-avi', deckModule: 'avi', nameKey: 'pgModAnacAvi', testQuestions: 20 },
     ],
   },
+  // EASA One (21/dez/2026): cada trilha Part-66 é um mundo e cada
+  // módulo um deck dentro dela — gerados da matriz única
+  // (lib/easa.ts: módulos e nº de questões da prova real, Appendix
+  // II), para o registro nunca divergir da estrutura da família.
+  // deckLicense/deckModule = a chave do deck em decks.server.ts
+  // (easa-<trilha>/<módulo>); testQuestions = as questões da prova
+  // real da trilha, a régua de completude das provas qualificantes
+  // (a mesma semântica das outras casas: min(testQuestions, total)).
+  ...EASA_TRACKS.map((track) => ({
+    key: track.licenceId,
+    agency: 'easa',
+    nameKey: (
+      {
+        'easa-a': 'rkWorldEasaA',
+        'easa-b1': 'rkWorldEasaB1',
+        'easa-b2': 'rkWorldEasaB2',
+        'easa-b3': 'rkWorldEasaB3',
+      } as const
+    )[track.licenceId],
+    modules: track.modules.map((m) => ({
+      moduleId: m.id,
+      deckLicense: track.licenceId,
+      deckModule: m.id,
+      nameKey: `pgModEasa${m.id.toUpperCase()}` as DictKey,
+      testQuestions: m.examQuestions,
+    })),
+  })),
 ];
 
 /**

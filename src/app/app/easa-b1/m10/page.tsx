@@ -39,10 +39,6 @@ export default function EasaStudyPage() {
   const title = deck?.title ?? 'Module 10 – Aviation Legislation (Category B1)';
 
   return (
-    <>
-      {/* O Curso do Módulo 10 (21/dez/2026): curso desenhado da casa
-          incluído no passe da trilha — cartão de entrada sobre o motor. */}
-      <EasaM10CourseCard licenceId="easa-b1" />
     <EntitlementGuard moduleKey="easa-b1.m10" title={title}>
       {deck ? (
         <AdvancedEngine
@@ -51,6 +47,7 @@ export default function EasaStudyPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<EasaM10CourseCard licenceId="easa-b1" bare />}
           defaultTestQuestionCount={44}
         />
       ) : locked ? (
@@ -73,6 +70,5 @@ export default function EasaStudyPage() {
         <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
       )}
     </EntitlementGuard>
-    </>
   );
 }

@@ -21,7 +21,15 @@ import { getLicenseExperience, getStudentState } from '@/lib/entitlementsClient'
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
-export default function EasaM10CourseCard({ licenceId }: { licenceId: string }) {
+export default function EasaM10CourseCard({
+  licenceId,
+  bare = false,
+}: {
+  licenceId: string;
+  /** bare = sem a moldura de página (o cartão vive DENTRO do
+   *  separador Curso do motor, alinhamento EASA 21/dez/2026). */
+  bare?: boolean;
+}) {
   const { t } = useLang();
   const [locked, setLocked] = useState(false);
 
@@ -39,7 +47,7 @@ export default function EasaM10CourseCard({ licenceId }: { licenceId: string }) 
   }, [licenceId]);
 
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 pt-6">
+    <div className={bare ? 'w-full' : 'mx-auto w-full max-w-3xl px-4 pt-6'}>
       <Link
         href={ROUTES.famCourse('easa-m10')}
         className="card-link-focus block transition hover:-translate-y-0.5"
