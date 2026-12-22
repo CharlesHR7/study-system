@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
 
+import Tcm1CourseCard from '@/components/spaces/Tcm1CourseCard';
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
 
@@ -44,6 +45,7 @@ export default function PowerplantPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<Tcm1CourseCard licenceId="m" bare />}
           defaultTestQuestionCount={90}
         />
       ) : locked ? (

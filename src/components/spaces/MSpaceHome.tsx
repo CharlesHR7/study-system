@@ -30,6 +30,7 @@ import Link from 'next/link';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
+import Tcm1CourseCard from '@/components/spaces/Tcm1CourseCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
@@ -207,6 +208,9 @@ export default function MSpaceHome({
           {/* Acesso: o cartão de desbloqueio/estado de hoje + o cartão do
               espaço com o estado do passe e a porta das compras. */}
           <UnlockCard productId="m" />
+          {/* O Curso da Licença M (tcm1, 22/dez/2026): cartão do curso
+              desenhado na Visão geral, como o str1 na home da S. */}
+          <Tcm1CourseCard licenceId="m" />
           <SpaceAccessCard
             body={space.state === 'active' ? t('spAccessActive') : space.state === 'expired' ? t('spAccessExpired') : t('spAccessFree')}
           />

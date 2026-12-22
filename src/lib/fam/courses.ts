@@ -28,6 +28,7 @@ import fts1Meta from '../../../data/fam/fts1/metadata.json';
 import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
+import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
@@ -268,6 +269,16 @@ export const FAM_COURSES: FamCourse[] = [
   // tópicos) — nenhum dos dois módulos fica órfão. O banco S (313
   // questões) NÃO é tocado — as perguntas do curso têm examCode
   // próprio (FAM-STR1). Páginas desenhadas como o HF1/Balões/REGS.
+  // Licence M — The M Licence Course (tcm1, 22/dez/2026): o quarto
+  // curso de LICENÇA sobre este motor (category 'licence'). Produto =
+  // a própria licença 'm': quem tem o passe M tem o curso
+  // (accessProducts ['m']) — não se vende avulso. 14 módulos,
+  // 56 lições, 168 perguntas, espinha no guia TC da licença M
+  // (TP 14038): SPM, AF — com a aerodinâmica básica em Airframe
+  // (TP 14038 §11.0), NÃO em SPM — e PP. O banco M (exame TC) NÃO é
+  // tocado — as perguntas do curso têm examCode próprio (FAM-TCM1).
+  // Páginas desenhadas como o HF1/Balões/REGS/Structures.
+  toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do
   // dono "Fazer um curso regs para ame transporte Canada"): o segundo
